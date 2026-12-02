@@ -7,7 +7,7 @@ from django.contrib.auth import get_user_model
 from django.contrib.auth.password_validation import validate_password
 from django.core.management.base import BaseCommand, CommandError
 
-from apps.accounts import services
+from apps.accounts.services import invitations
 
 
 class Command(BaseCommand):
@@ -32,5 +32,5 @@ class Command(BaseCommand):
         user.save()
         self.stdout.write(self.style.SUCCESS(f"Konto {user.username} angelegt"))
         if o["invite"] or not o["password"]:
-            link = services.send_invite(user)
+            link = invitations.send_invite(user)
             self.stdout.write(f"Link zum Passwortsetzen: {link}")

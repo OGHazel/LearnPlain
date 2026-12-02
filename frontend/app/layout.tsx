@@ -1,6 +1,6 @@
 import "./globals.css";
 import type { Metadata, Viewport } from "next";
-import Header from "@/components/Header";
+import Header from "@/views/layout/Header";
 
 export const metadata: Metadata = { title: "Spanisch lernen", description: "Lernapp A1–C1" };
 export const viewport: Viewport = { width: "device-width", initialScale: 1 };
