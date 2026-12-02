@@ -1,0 +1,12037 @@
+[
+ {
+  "id": "requerimiento_oficial",
+  "es": "el requerimiento oficial",
+  "de": [
+   "die amtliche Aufforderung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llega un requerimiento oficial.",
+   "Es kommt eine amtliche Aufforderung."
+  ]
+ },
+ {
+  "id": "escrito_k17",
+  "es": "el escrito",
+  "de": [
+   "das Schreiben"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presento un escrito.",
+   "Ich reiche ein Schreiben ein."
+  ]
+ },
+ {
+  "id": "oficio",
+  "es": "el oficio",
+  "de": [
+   "das amtliche Schreiben"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llega un oficio.",
+   "Es kommt ein amtliches Schreiben."
+  ]
+ },
+ {
+  "id": "instancia_solicitud",
+  "es": "la instancia (solicitud)",
+  "de": [
+   "der Antrag"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presento una instancia.",
+   "Ich reiche einen Antrag ein."
+  ]
+ },
+ {
+  "id": "solicitante",
+  "es": "el solicitante",
+  "de": [
+   "der Antragsteller"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la solicitante",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El solicitante firma.",
+   "Der Antragsteller unterschreibt."
+  ]
+ },
+ {
+  "id": "interesado",
+  "es": "el interesado",
+  "de": [
+   "der Betroffene"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la interesada",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El interesado recibe la carta.",
+   "Der Betroffene erhält den Brief."
+  ]
+ },
+ {
+  "id": "acuse_de_recibo",
+  "es": "el acuse de recibo",
+  "de": [
+   "die Empfangsbestätigung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido acuse de recibo.",
+   "Ich bitte um Empfangsbestätigung."
+  ]
+ },
+ {
+  "id": "certificado_empadronamiento",
+  "es": "el certificado de empadronamiento",
+  "de": [
+   "die Meldebescheinigung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito un certificado de empadronamiento.",
+   "Ich brauche eine Meldebescheinigung."
+  ]
+ },
+ {
+  "id": "domicilio",
+  "es": "el domicilio",
+  "de": [
+   "der Wohnsitz"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi domicilio es en Madrid.",
+   "Mein Wohnsitz ist in Madrid."
+  ]
+ },
+ {
+  "id": "domicilio_fiscal",
+  "es": "el domicilio fiscal",
+  "de": [
+   "der Steuerwohnsitz"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi domicilio fiscal es en Madrid.",
+   "Mein Steuerwohnsitz ist in Madrid."
+  ]
+ },
+ {
+  "id": "fiscal",
+  "es": "fiscal",
+  "de": [
+   "steuerlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "fiscales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un trámite fiscal.",
+   "Es ist ein Steuervorgang."
+  ]
+ },
+ {
+  "id": "extranjeria",
+  "es": "la extranjería",
+  "de": [
+   "das Ausländeramt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy a extranjería.",
+   "Ich gehe zum Ausländeramt."
+  ]
+ },
+ {
+  "id": "permiso_de_residencia",
+  "es": "el permiso de residencia",
+  "de": [
+   "die Aufenthaltserlaubnis"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido un permiso de residencia.",
+   "Ich beantrage eine Aufenthaltserlaubnis."
+  ]
+ },
+ {
+  "id": "permiso_de_trabajo",
+  "es": "el permiso de trabajo",
+  "de": [
+   "die Arbeitserlaubnis"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito un permiso de trabajo.",
+   "Ich brauche eine Arbeitserlaubnis."
+  ]
+ },
+ {
+  "id": "nacionalidad",
+  "es": "la nacionalidad",
+  "de": [
+   "die Staatsangehörigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido la nacionalidad.",
+   "Ich beantrage die Staatsbürgerschaft."
+  ]
+ },
+ {
+  "id": "documento_de_identidad",
+  "es": "el documento de identidad",
+  "de": [
+   "der Personalausweis"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presento el documento de identidad.",
+   "Ich zeige den Personalausweis."
+  ]
+ },
+ {
+  "id": "copia_compulsada",
+  "es": "la copia compulsada",
+  "de": [
+   "die beglaubigte Kopie"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido una copia compulsada.",
+   "Ich beantrage eine beglaubigte Kopie."
+  ]
+ },
+ {
+  "id": "compulsar",
+  "es": "compulsar",
+  "de": [
+   "beglaubigen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo que compulsar el documento.",
+   "Ich muss das Dokument beglaubigen lassen."
+  ]
+ },
+ {
+  "id": "legalizar",
+  "es": "legalizar",
+  "de": [
+   "beglaubigen"
+  ],
+  "wt": "V",
+  "forms": [
+   "legalicé"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Legalizo la firma.",
+   "Ich beglaubige die Unterschrift."
+  ]
+ },
+ {
+  "id": "apostilla",
+  "es": "la apostilla",
+  "de": [
+   "die Apostille"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito la apostilla.",
+   "Ich brauche die Apostille."
+  ]
+ },
+ {
+  "id": "traduccion_jurada",
+  "es": "la traducción jurada",
+  "de": [
+   "die beglaubigte Übersetzung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito una traducción jurada.",
+   "Ich brauche eine beglaubigte Übersetzung."
+  ]
+ },
+ {
+  "id": "sede",
+  "es": "la sede",
+  "de": [
+   "der Sitz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La sede está en Madrid.",
+   "Der Sitz ist in Madrid."
+  ]
+ },
+ {
+  "id": "numero_de_registro",
+  "es": "el número de registro",
+  "de": [
+   "die Registriernummer"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo el número de registro.",
+   "Ich habe die Registriernummer."
+  ]
+ },
+ {
+  "id": "plazo_de_alegaciones",
+  "es": "el plazo de alegaciones",
+  "de": [
+   "die Einspruchsfrist"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El plazo de alegaciones termina hoy.",
+   "Die Einspruchsfrist endet heute."
+  ]
+ },
+ {
+  "id": "alegacion",
+  "es": "la alegación",
+  "de": [
+   "die Stellungnahme"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las alegaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presento una alegación.",
+   "Ich reiche eine Stellungnahme ein."
+  ]
+ },
+ {
+  "id": "recurso_de_alzada",
+  "es": "el recurso de alzada",
+  "de": [
+   "der Widerspruch"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presento un recurso de alzada.",
+   "Ich lege Widerspruch ein."
+  ]
+ },
+ {
+  "id": "subsanacion",
+  "es": "la subsanación",
+  "de": [
+   "die Nachbesserung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las subsanaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un plazo de subsanación.",
+   "Es gibt eine Nachbesserungsfrist."
+  ]
+ },
+ {
+  "id": "denegacion",
+  "es": "la denegación",
+  "de": [
+   "die Ablehnung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las denegaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Recibo la denegación.",
+   "Ich erhalte die Ablehnung."
+  ]
+ },
+ {
+  "id": "conceder",
+  "es": "conceder",
+  "de": [
+   "bewilligen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me conceden el permiso.",
+   "Man bewilligt mir die Genehmigung."
+  ]
+ },
+ {
+  "id": "expediente_administrativo",
+  "es": "el expediente administrativo",
+  "de": [
+   "die Verwaltungsakte"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reviso el expediente administrativo.",
+   "Ich prüfe die Verwaltungsakte."
+  ]
+ },
+ {
+  "id": "impreso",
+  "es": "el impreso",
+  "de": [
+   "das Formular"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Relleno el impreso.",
+   "Ich fülle das Formular aus."
+  ]
+ },
+ {
+  "id": "modelo_formulario",
+  "es": "el modelo (formulario)",
+  "de": [
+   "das Formular"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso el modelo oficial.",
+   "Ich benutze das offizielle Formular."
+  ]
+ },
+ {
+  "id": "comparecencia",
+  "es": "la comparecencia",
+  "de": [
+   "das Erscheinen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La comparecencia es obligatoria.",
+   "Das Erscheinen ist Pflicht."
+  ]
+ },
+ {
+  "id": "citacion",
+  "es": "la citación",
+  "de": [
+   "die Vorladung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las citaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Recibo una citación.",
+   "Ich erhalte eine Vorladung."
+  ]
+ },
+ {
+  "id": "citar_a",
+  "es": "citar a",
+  "de": [
+   "vorladen"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "me citan"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me citan a declarar.",
+   "Man lädt mich zur Aussage vor."
+  ]
+ },
+ {
+  "id": "denunciante",
+  "es": "el denunciante",
+  "de": [
+   "der Anzeigeerstatter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la denunciante",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El denunciante declara.",
+   "Der Anzeigeerstatter sagt aus."
+  ]
+ },
+ {
+  "id": "demanda_judicial",
+  "es": "la demanda (judicial)",
+  "de": [
+   "die Klage"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las demandas",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presento una demanda.",
+   "Ich reiche eine Klage ein."
+  ]
+ },
+ {
+  "id": "demandante",
+  "es": "el demandante",
+  "de": [
+   "der Kläger"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la demandante",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El demandante pide una indemnización.",
+   "Der Kläger fordert Entschädigung."
+  ]
+ },
+ {
+  "id": "demandado",
+  "es": "el demandado",
+  "de": [
+   "der Beklagte"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la demandada",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El demandado niega los hechos.",
+   "Der Beklagte bestreitet die Tatsachen."
+  ]
+ },
+ {
+  "id": "querella",
+  "es": "la querella",
+  "de": [
+   "die Strafanzeige"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presento una querella.",
+   "Ich stelle Strafanzeige."
+  ]
+ },
+ {
+  "id": "acusado",
+  "es": "el acusado",
+  "de": [
+   "der Angeklagte"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la acusada",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El acusado declara.",
+   "Der Angeklagte sagt aus."
+  ]
+ },
+ {
+  "id": "fiscalia",
+  "es": "la fiscalía",
+  "de": [
+   "die Staatsanwaltschaft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La fiscalía investiga.",
+   "Die Staatsanwaltschaft ermittelt."
+  ]
+ },
+ {
+  "id": "fiscal_b",
+  "es": "el fiscal",
+  "de": [
+   "der Staatsanwalt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la fiscal",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El fiscal pide una pena.",
+   "Der Staatsanwalt fordert eine Strafe."
+  ]
+ },
+ {
+  "id": "pena",
+  "es": "la pena",
+  "de": [
+   "die Strafe"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La pena es de dos años.",
+   "Die Strafe beträgt zwei Jahre."
+  ]
+ },
+ {
+  "id": "multar",
+  "es": "multar",
+  "de": [
+   "bestrafen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me multaron.",
+   "Man gab mir ein Bußgeld."
+  ]
+ },
+ {
+  "id": "condena",
+  "es": "la condena",
+  "de": [
+   "die Verurteilung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La condena es de un año.",
+   "Die Verurteilung beträgt ein Jahr."
+  ]
+ },
+ {
+  "id": "absolucion",
+  "es": "la absolución",
+  "de": [
+   "der Freispruch"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las absoluciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay absolución.",
+   "Es gibt einen Freispruch."
+  ]
+ },
+ {
+  "id": "absolver",
+  "es": "absolver",
+  "de": [
+   "freisprechen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "forms": [
+   "absuelvo",
+   "absuelves",
+   "absuelve",
+   "absolvemos",
+   "absuelven"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Absuelven al acusado.",
+   "Man spricht den Angeklagten frei."
+  ]
+ },
+ {
+  "id": "inocente",
+  "es": "inocente",
+  "de": [
+   "unschuldig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "inocentes"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy inocente.",
+   "Ich bin unschuldig."
+  ]
+ },
+ {
+  "id": "inocencia",
+  "es": "la inocencia",
+  "de": [
+   "die Unschuld"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Defiendo mi inocencia.",
+   "Ich verteidige meine Unschuld."
+  ]
+ },
+ {
+  "id": "presuncion_de_inocencia",
+  "es": "la presunción de inocencia",
+  "de": [
+   "die Unschuldsvermutung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Existe la presunción de inocencia.",
+   "Es gibt die Unschuldsvermutung."
+  ]
+ },
+ {
+  "id": "defensa",
+  "es": "la defensa",
+  "de": [
+   "die Verteidigung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La defensa pide una prueba.",
+   "Die Verteidigung fordert einen Beweis."
+  ]
+ },
+ {
+  "id": "acusacion_juridica",
+  "es": "la acusación (jurídica)",
+  "de": [
+   "die Anklage"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La acusación es grave.",
+   "Die Anklage ist ernst."
+  ]
+ },
+ {
+  "id": "recurso_de_apelacion",
+  "es": "el recurso de apelación",
+  "de": [
+   "die Berufung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presento un recurso de apelación.",
+   "Ich lege Berufung ein."
+  ]
+ },
+ {
+  "id": "apelacion",
+  "es": "la apelación",
+  "de": [
+   "die Berufung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las apelaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La apelación es en un mes.",
+   "Die Berufung ist in einem Monat."
+  ]
+ },
+ {
+  "id": "favorable",
+  "es": "favorable",
+  "de": [
+   "günstig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "favorables"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La resolución es favorable.",
+   "Der Bescheid ist günstig."
+  ]
+ },
+ {
+  "id": "desfavorable",
+  "es": "desfavorable",
+  "de": [
+   "ungünstig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "desfavorables"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La resolución es desfavorable.",
+   "Der Bescheid ist ungünstig."
+  ]
+ },
+ {
+  "id": "audiencia",
+  "es": "la audiencia",
+  "de": [
+   "die Anhörung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La audiencia es pública.",
+   "Die Anhörung ist öffentlich."
+  ]
+ },
+ {
+  "id": "procurador",
+  "es": "el procurador",
+  "de": [
+   "der Prozessvertreter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la procuradora",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El procurador presenta el escrito.",
+   "Der Prozessvertreter reicht das Schreiben ein."
+  ]
+ },
+ {
+  "id": "asistencia_juridica",
+  "es": "la asistencia jurídica",
+  "de": [
+   "die Rechtshilfe"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido asistencia jurídica.",
+   "Ich beantrage Rechtshilfe."
+  ]
+ },
+ {
+  "id": "honorarios",
+  "es": "los honorarios",
+  "de": [
+   "das Honorar"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los honorarios son altos.",
+   "Das Honorar ist hoch."
+  ]
+ },
+ {
+  "id": "minuta",
+  "es": "la minuta",
+  "de": [
+   "die Honorarnote"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Recibo la minuta.",
+   "Ich erhalte die Honorarnote."
+  ]
+ },
+ {
+  "id": "poder_notarial",
+  "es": "el poder notarial",
+  "de": [
+   "die Vollmacht"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Firmo un poder notarial.",
+   "Ich unterschreibe eine Vollmacht."
+  ]
+ },
+ {
+  "id": "poder_vollmacht",
+  "es": "el poder",
+  "de": [
+   "die Vollmacht"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Doy un poder.",
+   "Ich erteile eine Vollmacht."
+  ]
+ },
+ {
+  "id": "herencia",
+  "es": "la herencia",
+  "de": [
+   "das Erbe"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La herencia es grande.",
+   "Das Erbe ist groß."
+  ]
+ },
+ {
+  "id": "testamento",
+  "es": "el testamento",
+  "de": [
+   "das Testament"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago un testamento.",
+   "Ich mache ein Testament."
+  ]
+ },
+ {
+  "id": "heredero",
+  "es": "el heredero",
+  "de": [
+   "der Erbe"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la heredera",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El heredero firma.",
+   "Der Erbe unterschreibt."
+  ]
+ },
+ {
+  "id": "sucesion",
+  "es": "la sucesión",
+  "de": [
+   "die Erbfolge"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las sucesiones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La sucesión es compleja.",
+   "Die Erbfolge ist komplex."
+  ]
+ },
+ {
+  "id": "divorcio",
+  "es": "el divorcio",
+  "de": [
+   "die Scheidung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El divorcio es amistoso.",
+   "Die Scheidung ist einvernehmlich."
+  ]
+ },
+ {
+  "id": "custodia",
+  "es": "la custodia",
+  "de": [
+   "das Sorgerecht"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido la custodia.",
+   "Ich beantrage das Sorgerecht."
+  ]
+ },
+ {
+  "id": "pension_alimenticia",
+  "es": "la pensión alimenticia",
+  "de": [
+   "der Unterhalt"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pago la pensión alimenticia.",
+   "Ich zahle Unterhalt."
+  ]
+ },
+ {
+  "id": "pension",
+  "es": "la pensión",
+  "de": [
+   "die Rente"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las pensiones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cobro la pensión.",
+   "Ich beziehe die Rente."
+  ]
+ },
+ {
+  "id": "regimen_economico",
+  "es": "el régimen económico",
+  "de": [
+   "der Güterstand"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un régimen económico.",
+   "Es gibt einen Güterstand."
+  ]
+ },
+ {
+  "id": "civil",
+  "es": "civil",
+  "de": [
+   "zivil"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "civiles"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un matrimonio civil.",
+   "Es ist eine zivile Ehe."
+  ]
+ },
+ {
+  "id": "registro_civil",
+  "es": "el registro civil",
+  "de": [
+   "das Standesamt"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy al registro civil.",
+   "Ich gehe zum Standesamt."
+  ]
+ },
+ {
+  "id": "partida_de_nacimiento",
+  "es": "la partida de nacimiento",
+  "de": [
+   "die Geburtsurkunde"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito la partida de nacimiento.",
+   "Ich brauche die Geburtsurkunde."
+  ]
+ },
+ {
+  "id": "libro_de_familia",
+  "es": "el libro de familia",
+  "de": [
+   "das Stammbuch"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Traigo el libro de familia.",
+   "Ich bringe das Stammbuch mit."
+  ]
+ },
+ {
+  "id": "antecedente",
+  "es": "el antecedente",
+  "de": [
+   "die Vorgeschichte"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tengo antecedentes.",
+   "Ich habe keine Vorstrafen."
+  ]
+ },
+ {
+  "id": "antecedentes_penales",
+  "es": "los antecedentes penales",
+  "de": [
+   "die Vorstrafen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tengo antecedentes penales.",
+   "Ich habe keine Vorstrafen."
+  ]
+ },
+ {
+  "id": "penal",
+  "es": "penal",
+  "de": [
+   "Straf-"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "penales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un asunto penal.",
+   "Es ist eine Strafsache."
+  ]
+ },
+ {
+  "id": "derecho_civil",
+  "es": "el derecho civil",
+  "de": [
+   "das Zivilrecht"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estudio derecho civil.",
+   "Ich studiere Zivilrecht."
+  ]
+ },
+ {
+  "id": "derecho_laboral",
+  "es": "el derecho laboral",
+  "de": [
+   "das Arbeitsrecht"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estudio derecho laboral.",
+   "Ich studiere Arbeitsrecht."
+  ]
+ },
+ {
+  "id": "derecho_mercantil",
+  "es": "el derecho mercantil",
+  "de": [
+   "das Handelsrecht"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estudio derecho mercantil.",
+   "Ich studiere Handelsrecht."
+  ]
+ },
+ {
+  "id": "mercantil",
+  "es": "mercantil",
+  "de": [
+   "handelsrechtlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "mercantiles"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una sociedad mercantil.",
+   "Es ist eine Handelsgesellschaft."
+  ]
+ },
+ {
+  "id": "sociedad_limitada",
+  "es": "la sociedad limitada",
+  "de": [
+   "die GmbH"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fundo una sociedad limitada.",
+   "Ich gründe eine GmbH."
+  ]
+ },
+ {
+  "id": "sociedad_anonima",
+  "es": "la sociedad anónima",
+  "de": [
+   "die AG"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una sociedad anónima.",
+   "Es ist eine AG."
+  ]
+ },
+ {
+  "id": "capital_social",
+  "es": "el capital social",
+  "de": [
+   "das Stammkapital"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El capital social es bajo.",
+   "Das Stammkapital ist niedrig."
+  ]
+ },
+ {
+  "id": "estatuto",
+  "es": "el estatuto",
+  "de": [
+   "die Satzung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El estatuto regula la sociedad.",
+   "Die Satzung regelt die Gesellschaft."
+  ]
+ },
+ {
+  "id": "accionista",
+  "es": "el accionista",
+  "de": [
+   "der Aktionär"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la accionista",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El accionista vota.",
+   "Der Aktionär stimmt ab."
+  ]
+ },
+ {
+  "id": "accion_bolsa",
+  "es": "la acción",
+  "de": [
+   "die Aktie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las acciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compro acciones.",
+   "Ich kaufe Aktien."
+  ]
+ },
+ {
+  "id": "quiebra",
+  "es": "la quiebra",
+  "de": [
+   "der Konkurs"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La empresa está en quiebra.",
+   "Die Firma ist pleite."
+  ]
+ },
+ {
+  "id": "concurso_de_acreedores",
+  "es": "el concurso de acreedores",
+  "de": [
+   "das Insolvenzverfahren"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un concurso de acreedores.",
+   "Es gibt ein Insolvenzverfahren."
+  ]
+ },
+ {
+  "id": "acreedor",
+  "es": "el acreedor",
+  "de": [
+   "der Gläubiger"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la acreedora",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El acreedor reclama.",
+   "Der Gläubiger fordert."
+  ]
+ },
+ {
+  "id": "deudor",
+  "es": "el deudor",
+  "de": [
+   "der Schuldner"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la deudora",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El deudor paga.",
+   "Der Schuldner zahlt."
+  ]
+ },
+ {
+  "id": "endeudarse",
+  "es": "endeudarse",
+  "de": [
+   "sich verschulden"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me endeudo.",
+   "Ich verschulde mich."
+  ]
+ },
+ {
+  "id": "embargo",
+  "es": "el embargo",
+  "de": [
+   "die Pfändung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un embargo.",
+   "Es gibt eine Pfändung."
+  ]
+ },
+ {
+  "id": "embargar",
+  "es": "embargar",
+  "de": [
+   "pfänden"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me embargan el sueldo.",
+   "Man pfändet mein Gehalt."
+  ]
+ },
+ {
+  "id": "avalista",
+  "es": "el avalista",
+  "de": [
+   "der Bürge"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la avalista",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El avalista firma.",
+   "Der Bürge unterschreibt."
+  ]
+ },
+ {
+  "id": "propiedad",
+  "es": "la propiedad",
+  "de": [
+   "das Eigentum"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es propiedad privada.",
+   "Es ist Privateigentum."
+  ]
+ },
+ {
+  "id": "titulo_de_propiedad",
+  "es": "el título de propiedad",
+  "de": [
+   "der Eigentumstitel"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo el título de propiedad.",
+   "Ich habe den Eigentumstitel."
+  ]
+ },
+ {
+  "id": "escritura_publica",
+  "es": "la escritura pública",
+  "de": [
+   "die notarielle Urkunde"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Firmo la escritura pública.",
+   "Ich unterschreibe die notarielle Urkunde."
+  ]
+ },
+ {
+  "id": "catastro",
+  "es": "el catastro",
+  "de": [
+   "das Grundbuchamt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Miro el catastro.",
+   "Ich schaue ins Kataster."
+  ]
+ },
+ {
+  "id": "registro_de_la_propiedad",
+  "es": "el registro de la propiedad",
+  "de": [
+   "das Grundbuch"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Miro el registro de la propiedad.",
+   "Ich schaue ins Grundbuch."
+  ]
+ },
+ {
+  "id": "licencia",
+  "es": "la licencia",
+  "de": [
+   "die Lizenz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido una licencia.",
+   "Ich beantrage eine Genehmigung."
+  ]
+ },
+ {
+  "id": "licencia_de_obra",
+  "es": "la licencia de obra",
+  "de": [
+   "die Baugenehmigung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido una licencia de obra.",
+   "Ich beantrage eine Baugenehmigung."
+  ]
+ },
+ {
+  "id": "inspeccion_tecnica",
+  "es": "la inspección técnica",
+  "de": [
+   "die technische Prüfung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una inspección técnica.",
+   "Es gibt eine technische Prüfung."
+  ]
+ },
+ {
+  "id": "investigacion",
+  "es": "la investigación",
+  "de": [
+   "die Forschung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las investigaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La investigación avanza.",
+   "Die Forschung schreitet voran."
+  ]
+ },
+ {
+  "id": "investigador",
+  "es": "el investigador",
+  "de": [
+   "der Forscher"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la investigadora",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El investigador publica un estudio.",
+   "Der Forscher veröffentlicht eine Studie."
+  ]
+ },
+ {
+  "id": "cientifico",
+  "es": "el científico",
+  "de": [
+   "der Wissenschaftler"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la científica",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El científico explica el resultado.",
+   "Der Wissenschaftler erklärt das Ergebnis."
+  ]
+ },
+ {
+  "id": "cientifico_adj",
+  "es": "científico",
+  "de": [
+   "wissenschaftlich"
+  ],
+  "wt": "Adj",
+  "f": "científica",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un estudio científico.",
+   "Es ist eine wissenschaftliche Studie."
+  ]
+ },
+ {
+  "id": "experimento",
+  "es": "el experimento",
+  "de": [
+   "das Experiment"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El experimento funciona.",
+   "Das Experiment funktioniert."
+  ]
+ },
+ {
+  "id": "metodologia",
+  "es": "la metodología",
+  "de": [
+   "die Methodik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La metodología es rigurosa.",
+   "Die Methodik ist streng."
+  ]
+ },
+ {
+  "id": "metodo_cientifico",
+  "es": "el método científico",
+  "de": [
+   "die wissenschaftliche Methode"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso el método científico.",
+   "Ich benutze die wissenschaftliche Methode."
+  ]
+ },
+ {
+  "id": "variable_independiente",
+  "es": "la variable independiente",
+  "de": [
+   "die unabhängige Variable"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cambio la variable independiente.",
+   "Ich ändere die unabhängige Variable."
+  ]
+ },
+ {
+  "id": "correlacion",
+  "es": "la correlación",
+  "de": [
+   "die Korrelation"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las correlaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una correlación.",
+   "Es gibt eine Korrelation."
+  ]
+ },
+ {
+  "id": "causalidad",
+  "es": "la causalidad",
+  "de": [
+   "die Kausalität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No hay causalidad.",
+   "Es gibt keine Kausalität."
+  ]
+ },
+ {
+  "id": "relacion_causal",
+  "es": "la relación causal",
+  "de": [
+   "der Kausalzusammenhang"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una relación causal.",
+   "Es gibt einen Kausalzusammenhang."
+  ]
+ },
+ {
+  "id": "causal",
+  "es": "causal",
+  "de": [
+   "ursächlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "causales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La relación es causal.",
+   "Die Beziehung ist kausal."
+  ]
+ },
+ {
+  "id": "grupo_de_control",
+  "es": "el grupo de control",
+  "de": [
+   "die Kontrollgruppe"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un grupo de control.",
+   "Es gibt eine Kontrollgruppe."
+  ]
+ },
+ {
+  "id": "significacion",
+  "es": "la significación",
+  "de": [
+   "die Signifikanz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las significaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay significación estadística.",
+   "Es gibt statistische Signifikanz."
+  ]
+ },
+ {
+  "id": "estadistico",
+  "es": "estadístico",
+  "de": [
+   "statistisch"
+  ],
+  "wt": "Adj",
+  "f": "estadística",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un análisis estadístico.",
+   "Es ist eine statistische Analyse."
+  ]
+ },
+ {
+  "id": "hallazgo",
+  "es": "el hallazgo",
+  "de": [
+   "der Befund"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un hallazgo importante.",
+   "Es ist ein wichtiger Befund."
+  ]
+ },
+ {
+  "id": "descubrimiento",
+  "es": "el descubrimiento",
+  "de": [
+   "die Entdeckung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un descubrimiento.",
+   "Es ist eine Entdeckung."
+  ]
+ },
+ {
+  "id": "virus_cientifico",
+  "es": "el virus (científico)",
+  "de": [
+   "der Erreger"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un virus nuevo.",
+   "Es ist ein neuer Virus."
+  ]
+ },
+ {
+  "id": "celula",
+  "es": "la célula",
+  "de": [
+   "die Zelle"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La célula es pequeña.",
+   "Die Zelle ist klein."
+  ]
+ },
+ {
+  "id": "gen",
+  "es": "el gen",
+  "de": [
+   "das Gen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un gen raro.",
+   "Es ist ein seltenes Gen."
+  ]
+ },
+ {
+  "id": "adn",
+  "es": "el ADN",
+  "de": [
+   "die DNA"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ADN es una molécula.",
+   "Die DNA ist ein Molekül."
+  ]
+ },
+ {
+  "id": "molecula",
+  "es": "la molécula",
+  "de": [
+   "das Molekül"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La molécula es pequeña.",
+   "Das Molekül ist klein."
+  ]
+ },
+ {
+  "id": "atomo",
+  "es": "el átomo",
+  "de": [
+   "das Atom"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El átomo es pequeño.",
+   "Das Atom ist klein."
+  ]
+ },
+ {
+  "id": "particula",
+  "es": "la partícula",
+  "de": [
+   "das Teilchen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La partícula es pequeña.",
+   "Das Teilchen ist klein."
+  ]
+ },
+ {
+  "id": "energia_eolica",
+  "es": "la energía eólica",
+  "de": [
+   "die Windenergie"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La energía eólica crece.",
+   "Die Windenergie wächst."
+  ]
+ },
+ {
+  "id": "combustible",
+  "es": "el combustible",
+  "de": [
+   "der Brennstoff"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El combustible es caro.",
+   "Der Brennstoff ist teuer."
+  ]
+ },
+ {
+  "id": "combustible_fosil",
+  "es": "el combustible fósil",
+  "de": [
+   "der fossile Brennstoff"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El combustible fósil contamina.",
+   "Fossile Brennstoffe verschmutzen."
+  ]
+ },
+ {
+  "id": "fosil",
+  "es": "fósil",
+  "de": [
+   "fossil"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "fósiles"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un combustible fósil.",
+   "Es ist ein fossiler Brennstoff."
+  ]
+ },
+ {
+  "id": "climatico",
+  "es": "climático",
+  "de": [
+   "klimatisch"
+  ],
+  "wt": "Adj",
+  "f": "climática",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una crisis climática.",
+   "Es ist eine Klimakrise."
+  ]
+ },
+ {
+  "id": "calentamiento_global",
+  "es": "el calentamiento global",
+  "de": [
+   "die globale Erwärmung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El calentamiento global preocupa.",
+   "Die globale Erwärmung macht Sorgen."
+  ]
+ },
+ {
+  "id": "global",
+  "es": "global",
+  "de": [
+   "global"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "globales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un problema global.",
+   "Es ist ein globales Problem."
+  ]
+ },
+ {
+  "id": "efecto_invernadero",
+  "es": "el efecto invernadero",
+  "de": [
+   "der Treibhauseffekt"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El efecto invernadero aumenta.",
+   "Der Treibhauseffekt nimmt zu."
+  ]
+ },
+ {
+  "id": "emisiones",
+  "es": "las emisiones",
+  "de": [
+   "die Emissionen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reducimos las emisiones.",
+   "Wir reduzieren die Emissionen."
+  ]
+ },
+ {
+  "id": "atmosfera",
+  "es": "la atmósfera",
+  "de": [
+   "die Atmosphäre"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La atmósfera se calienta.",
+   "Die Atmosphäre erwärmt sich."
+  ]
+ },
+ {
+  "id": "ecosistema",
+  "es": "el ecosistema",
+  "de": [
+   "das Ökosystem"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ecosistema es frágil.",
+   "Das Ökosystem ist fragil."
+  ]
+ },
+ {
+  "id": "biodiversidad",
+  "es": "la biodiversidad",
+  "de": [
+   "die Biodiversität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La biodiversidad disminuye.",
+   "Die Biodiversität sinkt."
+  ]
+ },
+ {
+  "id": "extincion",
+  "es": "la extinción",
+  "de": [
+   "das Aussterben"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las extinciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay riesgo de extinción.",
+   "Es besteht Gefahr des Aussterbens."
+  ]
+ },
+ {
+  "id": "extinguirse",
+  "es": "extinguirse",
+  "de": [
+   "aussterben"
+  ],
+  "wt": "V",
+  "forms": [
+   "se extingue",
+   "extinguirse"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La especie se extingue.",
+   "Die Art stirbt aus."
+  ]
+ },
+ {
+  "id": "terremoto",
+  "es": "el terremoto",
+  "de": [
+   "das Erdbeben"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hubo un terremoto.",
+   "Es gab ein Erdbeben."
+  ]
+ },
+ {
+  "id": "volcan",
+  "es": "el volcán",
+  "de": [
+   "der Vulkan"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los volcanes",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El volcán es activo.",
+   "Der Vulkan ist aktiv."
+  ]
+ },
+ {
+  "id": "erupcion",
+  "es": "la erupción",
+  "de": [
+   "der Ausbruch"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las erupciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una erupción.",
+   "Es gibt einen Ausbruch."
+  ]
+ },
+ {
+  "id": "glaciar",
+  "es": "el glaciar",
+  "de": [
+   "der Gletscher"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El glaciar se derrite.",
+   "Der Gletscher schmilzt."
+  ]
+ },
+ {
+  "id": "derretirse",
+  "es": "derretirse",
+  "de": [
+   "schmelzen"
+  ],
+  "wt": "V",
+  "vt": "e→i",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El hielo se derrite.",
+   "Das Eis schmilzt."
+  ]
+ },
+ {
+  "id": "nivel_del_mar",
+  "es": "el nivel del mar",
+  "de": [
+   "der Meeresspiegel"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El nivel del mar sube.",
+   "Der Meeresspiegel steigt."
+  ]
+ },
+ {
+  "id": "planeta",
+  "es": "el planeta",
+  "de": [
+   "der Planet"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El planeta se calienta.",
+   "Der Planet erwärmt sich."
+  ]
+ },
+ {
+  "id": "universo",
+  "es": "el universo",
+  "de": [
+   "das Universum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El universo es grande.",
+   "Das Universum ist groß."
+  ]
+ },
+ {
+  "id": "galaxia",
+  "es": "la galaxia",
+  "de": [
+   "die Galaxie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La galaxia es grande.",
+   "Die Galaxie ist groß."
+  ]
+ },
+ {
+  "id": "telescopio",
+  "es": "el telescopio",
+  "de": [
+   "das Teleskop"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El telescopio es potente.",
+   "Das Teleskop ist leistungsstark."
+  ]
+ },
+ {
+  "id": "potente",
+  "es": "potente",
+  "de": [
+   "leistungsstark"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "potentes"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una máquina potente.",
+   "Es ist eine leistungsstarke Maschine."
+  ]
+ },
+ {
+  "id": "orbita",
+  "es": "la órbita",
+  "de": [
+   "die Umlaufbahn"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El planeta tiene una órbita.",
+   "Der Planet hat eine Umlaufbahn."
+  ]
+ },
+ {
+  "id": "masa",
+  "es": "la masa",
+  "de": [
+   "die Masse"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La masa es grande.",
+   "Die Masse ist groß."
+  ]
+ },
+ {
+  "id": "materia",
+  "es": "la materia",
+  "de": [
+   "die Materie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La materia es energía.",
+   "Materie ist Energie."
+  ]
+ },
+ {
+  "id": "elemento",
+  "es": "el elemento",
+  "de": [
+   "das Element"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un elemento químico.",
+   "Es ist ein chemisches Element."
+  ]
+ },
+ {
+  "id": "quimico",
+  "es": "químico",
+  "de": [
+   "chemisch"
+  ],
+  "wt": "Adj",
+  "f": "química",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una reacción química.",
+   "Es ist eine chemische Reaktion."
+  ]
+ },
+ {
+  "id": "reaccion",
+  "es": "la reacción",
+  "de": [
+   "die Reaktion"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las reacciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La reacción es rápida.",
+   "Die Reaktion ist schnell."
+  ]
+ },
+ {
+  "id": "quimica_ciencia",
+  "es": "la química",
+  "de": [
+   "die Chemie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estudio química.",
+   "Ich studiere Chemie."
+  ]
+ },
+ {
+  "id": "fisica_ciencia",
+  "es": "la física",
+  "de": [
+   "die Physik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estudio física.",
+   "Ich studiere Physik."
+  ]
+ },
+ {
+  "id": "biologia",
+  "es": "la biología",
+  "de": [
+   "die Biologie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estudio biología.",
+   "Ich studiere Biologie."
+  ]
+ },
+ {
+  "id": "neurociencia",
+  "es": "la neurociencia",
+  "de": [
+   "die Neurowissenschaft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La neurociencia avanza.",
+   "Die Neurowissenschaft schreitet voran."
+  ]
+ },
+ {
+  "id": "cerebro",
+  "es": "el cerebro",
+  "de": [
+   "das Gehirn"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cerebro es complejo.",
+   "Das Gehirn ist komplex."
+  ]
+ },
+ {
+  "id": "neurona",
+  "es": "la neurona",
+  "de": [
+   "die Nervenzelle"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La neurona transmite señales.",
+   "Die Nervenzelle überträgt Signale."
+  ]
+ },
+ {
+  "id": "sistema_nervioso",
+  "es": "el sistema nervioso",
+  "de": [
+   "das Nervensystem"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El sistema nervioso es complejo.",
+   "Das Nervensystem ist komplex."
+  ]
+ },
+ {
+  "id": "inmunidad",
+  "es": "la inmunidad",
+  "de": [
+   "die Immunität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay inmunidad.",
+   "Es gibt Immunität."
+  ]
+ },
+ {
+  "id": "causa_cientifica",
+  "es": "la causa (científica)",
+  "de": [
+   "die Ursache"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La causa es desconocida.",
+   "Die Ursache ist unbekannt."
+  ]
+ },
+ {
+  "id": "desconocido",
+  "es": "desconocido",
+  "de": [
+   "unbekannt"
+  ],
+  "wt": "Adj",
+  "f": "desconocida",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La causa es desconocida.",
+   "Die Ursache ist unbekannt."
+  ]
+ },
+ {
+  "id": "efecto_secundario",
+  "es": "el efecto secundario",
+  "de": [
+   "die Nebenwirkung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un efecto secundario.",
+   "Es gibt eine Nebenwirkung."
+  ]
+ },
+ {
+  "id": "ensayo_clinico",
+  "es": "el ensayo clínico",
+  "de": [
+   "die klinische Studie"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un ensayo clínico.",
+   "Es gibt eine klinische Studie."
+  ]
+ },
+ {
+  "id": "clinico",
+  "es": "clínico",
+  "de": [
+   "klinisch"
+  ],
+  "wt": "Adj",
+  "f": "clínica",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un estudio clínico.",
+   "Es ist eine klinische Studie."
+  ]
+ },
+ {
+  "id": "revista_cientifica",
+  "es": "la revista científica",
+  "de": [
+   "die Fachzeitschrift"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Publico en una revista científica.",
+   "Ich veröffentliche in einer Fachzeitschrift."
+  ]
+ },
+ {
+  "id": "revision_por_pares",
+  "es": "la revisión por pares",
+  "de": [
+   "das Peer-Review"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay revisión por pares.",
+   "Es gibt ein Peer-Review."
+  ]
+ },
+ {
+  "id": "cita_academica",
+  "es": "la cita (académica)",
+  "de": [
+   "das Zitat"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Incluyo una cita.",
+   "Ich füge ein Zitat ein."
+  ]
+ },
+ {
+  "id": "bibliografia",
+  "es": "la bibliografía",
+  "de": [
+   "die Literaturliste"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago la bibliografía.",
+   "Ich mache das Literaturverzeichnis."
+  ]
+ },
+ {
+  "id": "resumen_articulo",
+  "es": "el resumen (artículo)",
+  "de": [
+   "die Zusammenfassung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo el resumen.",
+   "Ich lese die Zusammenfassung."
+  ]
+ },
+ {
+  "id": "articulo_cientifico",
+  "es": "el artículo científico",
+  "de": [
+   "der wissenschaftliche Artikel"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo un artículo científico.",
+   "Ich lese einen wissenschaftlichen Artikel."
+  ]
+ },
+ {
+  "id": "tesis_doctoral",
+  "es": "la tesis doctoral",
+  "de": [
+   "die Dissertation"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Escribo una tesis doctoral.",
+   "Ich schreibe eine Dissertation."
+  ]
+ },
+ {
+  "id": "doctorando",
+  "es": "el doctorando",
+  "de": [
+   "der Doktorand"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la doctoranda",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El doctorando presenta su tesis.",
+   "Der Doktorand legt seine Arbeit vor."
+  ]
+ },
+ {
+  "id": "catedratico",
+  "es": "el catedrático",
+  "de": [
+   "der Professor"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la catedrática",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El catedrático dirige la tesis.",
+   "Der Professor betreut die Arbeit."
+  ]
+ },
+ {
+  "id": "tribunal_de_tesis",
+  "es": "el tribunal de tesis",
+  "de": [
+   "der Prüfungsausschuss"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un tribunal de tesis.",
+   "Es gibt einen Prüfungsausschuss."
+  ]
+ },
+ {
+  "id": "facultad",
+  "es": "la facultad",
+  "de": [
+   "die Fakultät"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La facultad es grande.",
+   "Die Fakultät ist groß."
+  ]
+ },
+ {
+  "id": "laboratorio",
+  "es": "el laboratorio",
+  "de": [
+   "das Labor"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El laboratorio es nuevo.",
+   "Das Labor ist neu."
+  ]
+ },
+ {
+  "id": "equipo_de_investigacion",
+  "es": "el equipo de investigación",
+  "de": [
+   "das Forschungsteam"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El equipo de investigación publica.",
+   "Das Forschungsteam veröffentlicht."
+  ]
+ },
+ {
+  "id": "muestra_laboratorio",
+  "es": "la muestra (laboratorio)",
+  "de": [
+   "die Probe"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La muestra es pequeña.",
+   "Die Probe ist klein."
+  ]
+ },
+ {
+  "id": "medicion",
+  "es": "la medición",
+  "de": [
+   "die Messung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las mediciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La medición es exacta.",
+   "Die Messung ist genau."
+  ]
+ },
+ {
+  "id": "margen_de_error",
+  "es": "el margen de error",
+  "de": [
+   "die Fehlerspanne"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un margen de error.",
+   "Es gibt eine Fehlerspanne."
+  ]
+ },
+ {
+  "id": "desviacion",
+  "es": "la desviación",
+  "de": [
+   "die Abweichung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las desviaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una desviación.",
+   "Es gibt eine Abweichung."
+  ]
+ },
+ {
+  "id": "reproducir",
+  "es": "reproducir",
+  "de": [
+   "reproduzieren"
+  ],
+  "wt": "V",
+  "forms": [
+   "reproduzco",
+   "reproduces",
+   "reproduce",
+   "reproducimos",
+   "reproducen",
+   "reprodujo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reproducimos el experimento.",
+   "Wir reproduzieren das Experiment."
+  ]
+ },
+ {
+  "id": "replicar_experimento",
+  "es": "replicar (experimento)",
+  "de": [
+   "wiederholen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero replicar el experimento.",
+   "Ich will das Experiment wiederholen."
+  ]
+ },
+ {
+  "id": "confirmar_hipotesis",
+  "es": "confirmar la hipótesis",
+  "de": [
+   "die Hypothese bestätigen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los datos confirman la hipótesis.",
+   "Die Daten bestätigen die Hypothese."
+  ]
+ },
+ {
+  "id": "refutar",
+  "es": "refutar",
+  "de": [
+   "widerlegen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los datos refutan la hipótesis.",
+   "Die Daten widerlegen die Hypothese."
+  ]
+ },
+ {
+  "id": "evidencia",
+  "es": "la evidencia",
+  "de": [
+   "der Beleg"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay evidencia clara.",
+   "Es gibt klare Belege."
+  ]
+ },
+ {
+  "id": "evidencia_cientifica",
+  "es": "la evidencia científica",
+  "de": [
+   "der wissenschaftliche Beleg"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay evidencia científica.",
+   "Es gibt wissenschaftliche Belege."
+  ]
+ },
+ {
+  "id": "consenso_cientifico",
+  "es": "el consenso científico",
+  "de": [
+   "der wissenschaftliche Konsens"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay consenso científico.",
+   "Es gibt wissenschaftlichen Konsens."
+  ]
+ },
+ {
+  "id": "paradigma",
+  "es": "el paradigma",
+  "de": [
+   "das Paradigma"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cambia el paradigma.",
+   "Das Paradigma ändert sich."
+  ]
+ },
+ {
+  "id": "innovacion",
+  "es": "la innovación",
+  "de": [
+   "die Innovation"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las innovaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La innovación es clave.",
+   "Innovation ist entscheidend."
+  ]
+ },
+ {
+  "id": "innovador",
+  "es": "innovador",
+  "de": [
+   "innovativ"
+  ],
+  "wt": "Adj",
+  "f": "innovadora",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un proyecto innovador.",
+   "Es ist ein innovatives Projekt."
+  ]
+ },
+ {
+  "id": "avance",
+  "es": "el avance",
+  "de": [
+   "der Fortschritt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un avance.",
+   "Es ist ein Fortschritt."
+  ]
+ },
+ {
+  "id": "desarrollo_sostenible",
+  "es": "el desarrollo sostenible",
+  "de": [
+   "die nachhaltige Entwicklung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El desarrollo sostenible es clave.",
+   "Nachhaltige Entwicklung ist entscheidend."
+  ]
+ },
+ {
+  "id": "recursos_naturales",
+  "es": "los recursos naturales",
+  "de": [
+   "die natürlichen Ressourcen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los recursos naturales se agotan.",
+   "Die natürlichen Ressourcen gehen zur Neige."
+  ]
+ },
+ {
+  "id": "natural",
+  "es": "natural",
+  "de": [
+   "natürlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "naturales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un recurso natural.",
+   "Es ist eine natürliche Ressource."
+  ]
+ },
+ {
+  "id": "agua_potable",
+  "es": "el agua potable",
+  "de": [
+   "das Trinkwasser"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Falta agua potable.",
+   "Es fehlt Trinkwasser."
+  ]
+ },
+ {
+  "id": "potable",
+  "es": "potable",
+  "de": [
+   "trinkbar"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "potables"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El agua es potable.",
+   "Das Wasser ist trinkbar."
+  ]
+ },
+ {
+  "id": "escaso",
+  "es": "escaso",
+  "de": [
+   "knapp"
+  ],
+  "wt": "Adj",
+  "f": "escasa",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El agua es escasa.",
+   "Das Wasser ist knapp."
+  ]
+ },
+ {
+  "id": "desperdiciar",
+  "es": "desperdiciar",
+  "de": [
+   "verschwenden"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No hay que desperdiciar agua.",
+   "Man darf kein Wasser verschwenden."
+  ]
+ },
+ {
+  "id": "huella_ecologica",
+  "es": "la huella ecológica",
+  "de": [
+   "der ökologische Fußabdruck"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reduzco mi huella ecológica.",
+   "Ich reduziere meinen ökologischen Fußabdruck."
+  ]
+ },
+ {
+  "id": "agricultura",
+  "es": "la agricultura",
+  "de": [
+   "die Landwirtschaft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La agricultura consume agua.",
+   "Die Landwirtschaft verbraucht Wasser."
+  ]
+ },
+ {
+  "id": "cultivo",
+  "es": "el cultivo",
+  "de": [
+   "der Anbau"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cultivo es ecológico.",
+   "Der Anbau ist ökologisch."
+  ]
+ },
+ {
+  "id": "cultivar",
+  "es": "cultivar",
+  "de": [
+   "anbauen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cultivamos tomates.",
+   "Wir bauen Tomaten an."
+  ]
+ },
+ {
+  "id": "cosecha",
+  "es": "la cosecha",
+  "de": [
+   "die Ernte"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cosecha es buena.",
+   "Die Ernte ist gut."
+  ]
+ },
+ {
+  "id": "plaga",
+  "es": "la plaga",
+  "de": [
+   "die Plage"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una plaga.",
+   "Es gibt eine Plage."
+  ]
+ },
+ {
+  "id": "fertilidad",
+  "es": "la fertilidad",
+  "de": [
+   "die Fruchtbarkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La fertilidad del suelo es alta.",
+   "Die Fruchtbarkeit des Bodens ist hoch."
+  ]
+ },
+ {
+  "id": "fertil",
+  "es": "fértil",
+  "de": [
+   "fruchtbar"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "fértiles"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El suelo es fértil.",
+   "Der Boden ist fruchtbar."
+  ]
+ },
+ {
+  "id": "pesticida",
+  "es": "el pesticida",
+  "de": [
+   "das Pestizid"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pesticida contamina.",
+   "Das Pestizid verschmutzt."
+  ]
+ },
+ {
+  "id": "fertilizante",
+  "es": "el fertilizante",
+  "de": [
+   "der Dünger"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso fertilizante.",
+   "Ich benutze Dünger."
+  ]
+ },
+ {
+  "id": "transgenico",
+  "es": "transgénico",
+  "de": [
+   "gentechnisch verändert"
+  ],
+  "wt": "Adj",
+  "f": "transgénica",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un alimento transgénico.",
+   "Es ist ein gentechnisch verändertes Lebensmittel."
+  ]
+ },
+ {
+  "id": "manipulacion_genetica",
+  "es": "la manipulación genética",
+  "de": [
+   "die Genmanipulation"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay manipulación genética.",
+   "Es gibt Genmanipulation."
+  ]
+ },
+ {
+  "id": "etica",
+  "es": "la ética",
+  "de": [
+   "die Ethik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ética es importante.",
+   "Ethik ist wichtig."
+  ]
+ },
+ {
+  "id": "etico",
+  "es": "ético",
+  "de": [
+   "ethisch"
+  ],
+  "wt": "Adj",
+  "f": "ética",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una cuestión ética.",
+   "Es ist eine ethische Frage."
+  ]
+ },
+ {
+  "id": "dilema_etico",
+  "es": "el dilema ético",
+  "de": [
+   "das ethische Dilemma"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un dilema ético.",
+   "Es ist ein ethisches Dilemma."
+  ]
+ },
+ {
+  "id": "clonacion",
+  "es": "la clonación",
+  "de": [
+   "das Klonen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las clonaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La clonación es polémica.",
+   "Klonen ist umstritten."
+  ]
+ },
+ {
+  "id": "inteligencia",
+  "es": "la inteligencia",
+  "de": [
+   "die Intelligenz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La inteligencia es compleja.",
+   "Intelligenz ist komplex."
+  ]
+ },
+ {
+  "id": "aprendizaje_automatico",
+  "es": "el aprendizaje automático",
+  "de": [
+   "das maschinelle Lernen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El aprendizaje automático avanza.",
+   "Maschinelles Lernen schreitet voran."
+  ]
+ },
+ {
+  "id": "automatico_maquina",
+  "es": "automático (máquina)",
+  "de": [
+   "automatisch"
+  ],
+  "wt": "Adj",
+  "f": "automática",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un sistema automático.",
+   "Es ist ein automatisches System."
+  ]
+ },
+ {
+  "id": "robot",
+  "es": "el robot",
+  "de": [
+   "der Roboter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El robot trabaja.",
+   "Der Roboter arbeitet."
+  ]
+ },
+ {
+  "id": "robotica",
+  "es": "la robótica",
+  "de": [
+   "die Robotik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La robótica avanza.",
+   "Die Robotik schreitet voran."
+  ]
+ },
+ {
+  "id": "nanotecnologia",
+  "es": "la nanotecnología",
+  "de": [
+   "die Nanotechnologie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La nanotecnología es nueva.",
+   "Die Nanotechnologie ist neu."
+  ]
+ },
+ {
+  "id": "impuestos_pl",
+  "es": "los impuestos",
+  "de": [
+   "die Steuern"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pago impuestos.",
+   "Ich zahle Steuern."
+  ]
+ },
+ {
+  "id": "hacienda",
+  "es": "la Hacienda",
+  "de": [
+   "das Finanzamt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Voy a Hacienda.",
+   "Ich gehe zum Finanzamt."
+  ]
+ },
+ {
+  "id": "agencia_tributaria",
+  "es": "la Agencia Tributaria",
+  "de": [
+   "die Steuerbehörde"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La Agencia Tributaria envía una carta.",
+   "Die Steuerbehörde schickt einen Brief."
+  ]
+ },
+ {
+  "id": "tributario",
+  "es": "tributario",
+  "de": [
+   "steuerlich"
+  ],
+  "wt": "Adj",
+  "f": "tributaria",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un trámite tributario.",
+   "Es ist ein Steuervorgang."
+  ]
+ },
+ {
+  "id": "tributo",
+  "es": "el tributo",
+  "de": [
+   "die Abgabe"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un tributo nuevo.",
+   "Es ist eine neue Abgabe."
+  ]
+ },
+ {
+  "id": "declaracion_de_la_renta",
+  "es": "la declaración de la renta",
+  "de": [
+   "die Steuererklärung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago la declaración de la renta.",
+   "Ich mache die Steuererklärung."
+  ]
+ },
+ {
+  "id": "irpf",
+  "es": "el IRPF",
+  "de": [
+   "die Einkommensteuer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El IRPF es progresivo.",
+   "Die Einkommensteuer ist progressiv."
+  ]
+ },
+ {
+  "id": "progresivo",
+  "es": "progresivo",
+  "de": [
+   "progressiv"
+  ],
+  "wt": "Adj",
+  "f": "progresiva",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El impuesto es progresivo.",
+   "Die Steuer ist progressiv."
+  ]
+ },
+ {
+  "id": "tipo_impositivo",
+  "es": "el tipo impositivo",
+  "de": [
+   "der Steuersatz"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tipo impositivo sube.",
+   "Der Steuersatz steigt."
+  ]
+ },
+ {
+  "id": "tramo",
+  "es": "el tramo",
+  "de": [
+   "die Stufe"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy en el tramo más alto.",
+   "Ich bin in der höchsten Stufe."
+  ]
+ },
+ {
+  "id": "base_imponible",
+  "es": "la base imponible",
+  "de": [
+   "die Bemessungsgrundlage"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La base imponible es alta.",
+   "Die Bemessungsgrundlage ist hoch."
+  ]
+ },
+ {
+  "id": "deduccion",
+  "es": "la deducción",
+  "de": [
+   "der Abzug"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las deducciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una deducción.",
+   "Es gibt einen Abzug."
+  ]
+ },
+ {
+  "id": "deducir",
+  "es": "deducir",
+  "de": [
+   "abziehen"
+  ],
+  "wt": "V",
+  "forms": [
+   "deduzco",
+   "deduces",
+   "deduce",
+   "deducimos",
+   "deducen",
+   "dedujo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Puedo deducir los gastos.",
+   "Ich kann die Ausgaben abziehen."
+  ]
+ },
+ {
+  "id": "desgravar",
+  "es": "desgravar",
+  "de": [
+   "absetzen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Puedo desgravar el seguro.",
+   "Ich kann die Versicherung absetzen."
+  ]
+ },
+ {
+  "id": "desgravacion",
+  "es": "la desgravación",
+  "de": [
+   "die Absetzbarkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las desgravaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay desgravación.",
+   "Es gibt Absetzbarkeit."
+  ]
+ },
+ {
+  "id": "gasto_deducible",
+  "es": "el gasto deducible",
+  "de": [
+   "die abzugsfähige Ausgabe"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un gasto deducible.",
+   "Es ist eine abzugsfähige Ausgabe."
+  ]
+ },
+ {
+  "id": "deducible",
+  "es": "deducible",
+  "de": [
+   "abzugsfähig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "deducibles"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El gasto es deducible.",
+   "Die Ausgabe ist absetzbar."
+  ]
+ },
+ {
+  "id": "bonificacion_fiscal",
+  "es": "la bonificación fiscal",
+  "de": [
+   "die Steuervergünstigung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una bonificación fiscal.",
+   "Es gibt eine Steuervergünstigung."
+  ]
+ },
+ {
+  "id": "exencion_fiscal",
+  "es": "la exención fiscal",
+  "de": [
+   "die Steuerbefreiung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una exención fiscal.",
+   "Es gibt eine Steuerbefreiung."
+  ]
+ },
+ {
+  "id": "evasion_fiscal",
+  "es": "la evasión fiscal",
+  "de": [
+   "die Steuerhinterziehung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La evasión fiscal es un delito.",
+   "Steuerhinterziehung ist eine Straftat."
+  ]
+ },
+ {
+  "id": "delito",
+  "es": "el delito",
+  "de": [
+   "die Straftat"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un delito.",
+   "Es ist eine Straftat."
+  ]
+ },
+ {
+  "id": "fraude_fiscal",
+  "es": "el fraude fiscal",
+  "de": [
+   "der Steuerbetrug"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El fraude fiscal es grave.",
+   "Steuerbetrug ist ernst."
+  ]
+ },
+ {
+  "id": "paraiso_fiscal",
+  "es": "el paraíso fiscal",
+  "de": [
+   "die Steueroase"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un paraíso fiscal.",
+   "Es ist eine Steueroase."
+  ]
+ },
+ {
+  "id": "elusion",
+  "es": "la elusión",
+  "de": [
+   "die Umgehung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las elusiones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es elusión fiscal.",
+   "Es ist Steuervermeidung."
+  ]
+ },
+ {
+  "id": "presion_fiscal",
+  "es": "la presión fiscal",
+  "de": [
+   "die Steuerlast"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La presión fiscal es alta.",
+   "Die Steuerlast ist hoch."
+  ]
+ },
+ {
+  "id": "recaudacion_fiscal",
+  "es": "la recaudación fiscal",
+  "de": [
+   "das Steueraufkommen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La recaudación fiscal sube.",
+   "Das Steueraufkommen steigt."
+  ]
+ },
+ {
+  "id": "reforma_fiscal",
+  "es": "la reforma fiscal",
+  "de": [
+   "die Steuerreform"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una reforma fiscal.",
+   "Es gibt eine Steuerreform."
+  ]
+ },
+ {
+  "id": "plazo_fiscal",
+  "es": "el plazo de presentación fiscal",
+  "de": [
+   "die Abgabefrist"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El plazo termina en junio.",
+   "Die Frist endet im Juni."
+  ]
+ },
+ {
+  "id": "borrador",
+  "es": "el borrador",
+  "de": [
+   "der Entwurf"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reviso el borrador.",
+   "Ich prüfe den Entwurf."
+  ]
+ },
+ {
+  "id": "ingreso_a_cuenta",
+  "es": "el ingreso a cuenta",
+  "de": [
+   "die Vorauszahlung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago un ingreso a cuenta.",
+   "Ich leiste eine Vorauszahlung."
+  ]
+ },
+ {
+  "id": "multa_fiscal",
+  "es": "la multa fiscal",
+  "de": [
+   "das Steuerbußgeld"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una multa fiscal.",
+   "Es gibt ein Steuerbußgeld."
+  ]
+ },
+ {
+  "id": "iva_soportado",
+  "es": "el IVA soportado",
+  "de": [
+   "die Vorsteuer"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Deduzco el IVA soportado.",
+   "Ich ziehe die Vorsteuer ab."
+  ]
+ },
+ {
+  "id": "autonomo_trabajador",
+  "es": "el autónomo (trabajador)",
+  "de": [
+   "der Selbstständige"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la autónoma",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy autónomo.",
+   "Ich bin selbstständig."
+  ]
+ },
+ {
+  "id": "cuota_de_autonomo",
+  "es": "la cuota de autónomo",
+  "de": [
+   "der Selbstständigenbeitrag"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pago la cuota de autónomo.",
+   "Ich zahle den Selbstständigenbeitrag."
+  ]
+ },
+ {
+  "id": "trabajador_cuenta_propia",
+  "es": "el trabajador por cuenta propia",
+  "de": [
+   "der Selbstständige"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy trabajador por cuenta propia.",
+   "Ich bin selbstständig."
+  ]
+ },
+ {
+  "id": "por_cuenta_ajena",
+  "es": "la cuenta ajena",
+  "de": [
+   "die Anstellung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Trabajo por cuenta ajena.",
+   "Ich bin angestellt."
+  ]
+ },
+ {
+  "id": "gestor",
+  "es": "el gestor",
+  "de": [
+   "der Steuerberater"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la gestora",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi gestor hace los impuestos.",
+   "Mein Berater macht die Steuern."
+  ]
+ },
+ {
+  "id": "asesoria",
+  "es": "la asesoría",
+  "de": [
+   "die Beratung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy a la asesoría.",
+   "Ich gehe zur Beratung."
+  ]
+ },
+ {
+  "id": "asesor",
+  "es": "el asesor",
+  "de": [
+   "der Berater"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la asesora",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El asesor explica.",
+   "Der Berater erklärt."
+  ]
+ },
+ {
+  "id": "asesorar",
+  "es": "asesorar",
+  "de": [
+   "beraten"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me asesora un gestor.",
+   "Ein Berater berät mich."
+  ]
+ },
+ {
+  "id": "contabilidad",
+  "es": "la contabilidad",
+  "de": [
+   "die Buchhaltung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La contabilidad es difícil.",
+   "Die Buchhaltung ist schwierig."
+  ]
+ },
+ {
+  "id": "contable",
+  "es": "el contable",
+  "de": [
+   "der Buchhalter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la contable",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El contable revisa las cuentas.",
+   "Der Buchhalter prüft die Konten."
+  ]
+ },
+ {
+  "id": "auditoria",
+  "es": "la auditoría",
+  "de": [
+   "die Prüfung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una auditoría.",
+   "Es gibt eine Prüfung."
+  ]
+ },
+ {
+  "id": "auditor",
+  "es": "el auditor",
+  "de": [
+   "der Prüfer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la auditora",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El auditor revisa las cuentas.",
+   "Der Prüfer prüft die Konten."
+  ]
+ },
+ {
+  "id": "activo",
+  "es": "el activo",
+  "de": [
+   "das Aktivum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El activo es alto.",
+   "Das Vermögen ist hoch."
+  ]
+ },
+ {
+  "id": "pasivo",
+  "es": "el pasivo",
+  "de": [
+   "das Passivum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pasivo es alto.",
+   "Die Verbindlichkeit ist hoch."
+  ]
+ },
+ {
+  "id": "patrimonio",
+  "es": "el patrimonio",
+  "de": [
+   "das Vermögen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El patrimonio es grande.",
+   "Das Vermögen ist groß."
+  ]
+ },
+ {
+  "id": "riqueza",
+  "es": "la riqueza",
+  "de": [
+   "der Reichtum"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La riqueza se reparte mal.",
+   "Der Reichtum ist schlecht verteilt."
+  ]
+ },
+ {
+  "id": "ahorros",
+  "es": "los ahorros",
+  "de": [
+   "die Ersparnisse"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo ahorros.",
+   "Ich habe Ersparnisse."
+  ]
+ },
+ {
+  "id": "inversion_bolsa",
+  "es": "la inversión (bolsa)",
+  "de": [
+   "die Geldanlage"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una buena inversión.",
+   "Es ist eine gute Anlage."
+  ]
+ },
+ {
+  "id": "inversor",
+  "es": "el inversor",
+  "de": [
+   "der Anleger"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la inversora",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El inversor compra acciones.",
+   "Der Anleger kauft Aktien."
+  ]
+ },
+ {
+  "id": "fondo_de_inversion",
+  "es": "el fondo de inversión",
+  "de": [
+   "der Investmentfonds"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Invierto en un fondo de inversión.",
+   "Ich investiere in einen Fonds."
+  ]
+ },
+ {
+  "id": "mercado_financiero",
+  "es": "el mercado financiero",
+  "de": [
+   "der Finanzmarkt"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El mercado financiero es volátil.",
+   "Der Finanzmarkt ist volatil."
+  ]
+ },
+ {
+  "id": "financiero",
+  "es": "financiero",
+  "de": [
+   "finanziell"
+  ],
+  "wt": "Adj",
+  "f": "financiera",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un problema financiero.",
+   "Es ist ein finanzielles Problem."
+  ]
+ },
+ {
+  "id": "volatil",
+  "es": "volátil",
+  "de": [
+   "volatil"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "volátiles"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El mercado es volátil.",
+   "Der Markt ist volatil."
+  ]
+ },
+ {
+  "id": "rentabilidad_inversion",
+  "es": "la rentabilidad (inversión)",
+  "de": [
+   "die Rendite"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La rentabilidad es baja.",
+   "Die Rendite ist niedrig."
+  ]
+ },
+ {
+  "id": "tipo_de_interes",
+  "es": "el tipo de interés",
+  "de": [
+   "der Zinssatz"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tipo de interés sube.",
+   "Der Zinssatz steigt."
+  ]
+ },
+ {
+  "id": "interes_compuesto",
+  "es": "el interés compuesto",
+  "de": [
+   "der Zinseszins"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El interés compuesto crece.",
+   "Der Zinseszins wächst."
+  ]
+ },
+ {
+  "id": "compuesto",
+  "es": "compuesto",
+  "de": [
+   "zusammengesetzt"
+  ],
+  "wt": "Adj",
+  "f": "compuesta",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un interés compuesto.",
+   "Es ist ein Zinseszins."
+  ]
+ },
+ {
+  "id": "credito",
+  "es": "el crédito",
+  "de": [
+   "der Kredit"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los créditos",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El crédito es caro.",
+   "Der Kredit ist teuer."
+  ]
+ },
+ {
+  "id": "cuota_prestamo",
+  "es": "la cuota (préstamo)",
+  "de": [
+   "die Rate"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pago una cuota mensual.",
+   "Ich zahle eine Monatsrate."
+  ]
+ },
+ {
+  "id": "plazo_del_prestamo",
+  "es": "el plazo del préstamo",
+  "de": [
+   "die Laufzeit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El plazo es de diez años.",
+   "Die Laufzeit beträgt zehn Jahre."
+  ]
+ },
+ {
+  "id": "amortizacion",
+  "es": "la amortización",
+  "de": [
+   "die Tilgung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las amortizaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La amortización es mensual.",
+   "Die Tilgung ist monatlich."
+  ]
+ },
+ {
+  "id": "amortizar",
+  "es": "amortizar",
+  "de": [
+   "tilgen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero amortizar la deuda.",
+   "Ich will die Schuld tilgen."
+  ]
+ },
+ {
+  "id": "capital",
+  "es": "el capital",
+  "de": [
+   "das Kapital"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El capital es de mil euros.",
+   "Das Kapital beträgt tausend Euro."
+  ]
+ },
+ {
+  "id": "liquidez",
+  "es": "la liquidez",
+  "de": [
+   "die Liquidität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las liquideces",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Falta liquidez.",
+   "Es fehlt Liquidität."
+  ]
+ },
+ {
+  "id": "liquido",
+  "es": "líquido",
+  "de": [
+   "flüssig"
+  ],
+  "wt": "Adj",
+  "f": "líquida",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es dinero líquido.",
+   "Es ist Bargeld."
+  ]
+ },
+ {
+  "id": "solvencia",
+  "es": "la solvencia",
+  "de": [
+   "die Zahlungsfähigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La solvencia es buena.",
+   "Die Zahlungsfähigkeit ist gut."
+  ]
+ },
+ {
+  "id": "solvente",
+  "es": "solvente",
+  "de": [
+   "zahlungsfähig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "solventes"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La empresa es solvente.",
+   "Die Firma ist zahlungsfähig."
+  ]
+ },
+ {
+  "id": "morosidad",
+  "es": "la morosidad",
+  "de": [
+   "der Zahlungsverzug"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay morosidad.",
+   "Es gibt Zahlungsverzug."
+  ]
+ },
+ {
+  "id": "banca",
+  "es": "la banca",
+  "de": [
+   "das Bankwesen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La banca es fuerte.",
+   "Das Bankwesen ist stark."
+  ]
+ },
+ {
+  "id": "banco_central",
+  "es": "el banco central",
+  "de": [
+   "die Zentralbank"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El banco central decide.",
+   "Die Zentralbank entscheidet."
+  ]
+ },
+ {
+  "id": "entidad_financiera",
+  "es": "la entidad financiera",
+  "de": [
+   "das Finanzinstitut"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una entidad financiera.",
+   "Es ist ein Finanzinstitut."
+  ]
+ },
+ {
+  "id": "comision_bancaria",
+  "es": "la comisión bancaria",
+  "de": [
+   "die Bankgebühr"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pago una comisión bancaria.",
+   "Ich zahle eine Bankgebühr."
+  ]
+ },
+ {
+  "id": "comision_porcentaje",
+  "es": "la comisión (porcentaje)",
+  "de": [
+   "die Provision"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La comisión es alta.",
+   "Die Provision ist hoch."
+  ]
+ },
+ {
+  "id": "domiciliacion",
+  "es": "la domiciliación",
+  "de": [
+   "der Dauerauftrag"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las domiciliaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una domiciliación.",
+   "Es gibt eine Lastschrift."
+  ]
+ },
+ {
+  "id": "domiciliar",
+  "es": "domiciliar",
+  "de": [
+   "per Lastschrift zahlen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Domicilio el recibo.",
+   "Ich lasse die Rechnung abbuchen."
+  ]
+ },
+ {
+  "id": "recibo",
+  "es": "el recibo",
+  "de": [
+   "die Quittung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El recibo llega mañana.",
+   "Die Rechnung kommt morgen."
+  ]
+ },
+ {
+  "id": "extracto",
+  "es": "el extracto",
+  "de": [
+   "der Auszug"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reviso el extracto.",
+   "Ich prüfe den Auszug."
+  ]
+ },
+ {
+  "id": "descubierto",
+  "es": "el descubierto",
+  "de": [
+   "die Überziehung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy en descubierto.",
+   "Ich bin überzogen."
+  ]
+ },
+ {
+  "id": "transferencia",
+  "es": "la transferencia",
+  "de": [
+   "die Überweisung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago una transferencia.",
+   "Ich mache eine Überweisung."
+  ]
+ },
+ {
+  "id": "cuenta_corriente",
+  "es": "la cuenta corriente",
+  "de": [
+   "das Girokonto"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo una cuenta corriente.",
+   "Ich habe ein Girokonto."
+  ]
+ },
+ {
+  "id": "cuenta_de_ahorro",
+  "es": "la cuenta de ahorro",
+  "de": [
+   "das Sparkonto"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo una cuenta de ahorro.",
+   "Ich habe ein Sparkonto."
+  ]
+ },
+ {
+  "id": "titular_de_la_cuenta",
+  "es": "el titular de la cuenta",
+  "de": [
+   "der Kontoinhaber"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy el titular de la cuenta.",
+   "Ich bin der Kontoinhaber."
+  ]
+ },
+ {
+  "id": "iban",
+  "es": "el IBAN",
+  "de": [
+   "die IBAN"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Doy el IBAN.",
+   "Ich gebe die IBAN an."
+  ]
+ },
+ {
+  "id": "divisa",
+  "es": "la divisa",
+  "de": [
+   "die Währung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La divisa es el euro.",
+   "Die Währung ist der Euro."
+  ]
+ },
+ {
+  "id": "tipo_de_cambio",
+  "es": "el tipo de cambio",
+  "de": [
+   "der Wechselkurs"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tipo de cambio sube.",
+   "Der Wechselkurs steigt."
+  ]
+ },
+ {
+  "id": "cambiar_divisas",
+  "es": "cambiar divisas",
+  "de": [
+   "Währung wechseln"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cambio divisas.",
+   "Ich wechsle Währung."
+  ]
+ },
+ {
+  "id": "inflacion",
+  "es": "la inflación",
+  "de": [
+   "die Inflation"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las inflaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La inflación es alta.",
+   "Die Inflation ist hoch."
+  ]
+ },
+ {
+  "id": "deflacion",
+  "es": "la deflación",
+  "de": [
+   "die Deflation"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las deflaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay deflación.",
+   "Es gibt Deflation."
+  ]
+ },
+ {
+  "id": "poder_adquisitivo",
+  "es": "el poder adquisitivo",
+  "de": [
+   "die Kaufkraft"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El poder adquisitivo baja.",
+   "Die Kaufkraft sinkt."
+  ]
+ },
+ {
+  "id": "adquisitivo",
+  "es": "adquisitivo",
+  "de": [
+   "Kauf-"
+  ],
+  "wt": "Adj",
+  "f": "adquisitiva",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es poder adquisitivo.",
+   "Es ist Kaufkraft."
+  ]
+ },
+ {
+  "id": "coste_de_la_vida",
+  "es": "el coste de la vida",
+  "de": [
+   "die Lebenshaltungskosten"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El coste de la vida sube.",
+   "Die Lebenshaltungskosten steigen."
+  ]
+ },
+ {
+  "id": "pib",
+  "es": "el PIB",
+  "de": [
+   "das BIP"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El PIB crece.",
+   "Das BIP wächst."
+  ]
+ },
+ {
+  "id": "recesion",
+  "es": "la recesión",
+  "de": [
+   "die Rezession"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las recesiones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay recesión.",
+   "Es gibt eine Rezession."
+  ]
+ },
+ {
+  "id": "desempleo",
+  "es": "el desempleo",
+  "de": [
+   "die Arbeitslosigkeit"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El desempleo baja.",
+   "Die Arbeitslosigkeit sinkt."
+  ]
+ },
+ {
+  "id": "tasa_de_paro",
+  "es": "la tasa de paro",
+  "de": [
+   "die Arbeitslosenquote"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La tasa de paro es alta.",
+   "Die Arbeitslosenquote ist hoch."
+  ]
+ },
+ {
+  "id": "subsidio",
+  "es": "el subsidio",
+  "de": [
+   "die Beihilfe"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cobro un subsidio.",
+   "Ich beziehe eine Beihilfe."
+  ]
+ },
+ {
+  "id": "subsidio_de_desempleo",
+  "es": "el subsidio de desempleo",
+  "de": [
+   "das Arbeitslosengeld"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cobro el subsidio de desempleo.",
+   "Ich beziehe Arbeitslosengeld."
+  ]
+ },
+ {
+  "id": "prestacion",
+  "es": "la prestación",
+  "de": [
+   "die Leistung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las prestaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cobro una prestación.",
+   "Ich beziehe eine Leistung."
+  ]
+ },
+ {
+  "id": "estado_del_bienestar",
+  "es": "el estado del bienestar",
+  "de": [
+   "der Sozialstaat"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El estado del bienestar protege.",
+   "Der Sozialstaat schützt."
+  ]
+ },
+ {
+  "id": "deuda_publica",
+  "es": "la deuda pública",
+  "de": [
+   "die Staatsschuld"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La deuda pública crece.",
+   "Die Staatsschuld wächst."
+  ]
+ },
+ {
+  "id": "deficit_publico",
+  "es": "el déficit público",
+  "de": [
+   "das Staatsdefizit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El déficit público baja.",
+   "Das Staatsdefizit sinkt."
+  ]
+ },
+ {
+  "id": "gasto_publico",
+  "es": "el gasto público",
+  "de": [
+   "die Staatsausgaben"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El gasto público sube.",
+   "Die Staatsausgaben steigen."
+  ]
+ },
+ {
+  "id": "presupuestos_pl",
+  "es": "los presupuestos",
+  "de": [
+   "der Haushalt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Aprueban los presupuestos.",
+   "Man verabschiedet den Haushalt."
+  ]
+ },
+ {
+  "id": "austeridad",
+  "es": "la austeridad",
+  "de": [
+   "die Sparsamkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay austeridad.",
+   "Es gibt Sparkurs."
+  ]
+ },
+ {
+  "id": "globalizacion",
+  "es": "la globalización",
+  "de": [
+   "die Globalisierung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las globalizaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La globalización crece.",
+   "Die Globalisierung wächst."
+  ]
+ },
+ {
+  "id": "exportacion",
+  "es": "la exportación",
+  "de": [
+   "der Export"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las exportaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La exportación crece.",
+   "Der Export wächst."
+  ]
+ },
+ {
+  "id": "importacion",
+  "es": "la importación",
+  "de": [
+   "der Import"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las importaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La importación baja.",
+   "Der Import sinkt."
+  ]
+ },
+ {
+  "id": "exportar",
+  "es": "exportar",
+  "de": [
+   "exportieren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Exportamos vino.",
+   "Wir exportieren Wein."
+  ]
+ },
+ {
+  "id": "arancel",
+  "es": "el arancel",
+  "de": [
+   "der Zoll"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El arancel es alto.",
+   "Der Zoll ist hoch."
+  ]
+ },
+ {
+  "id": "comercio_exterior",
+  "es": "el comercio exterior",
+  "de": [
+   "der Außenhandel"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El comercio exterior crece.",
+   "Der Außenhandel wächst."
+  ]
+ },
+ {
+  "id": "sector_servicios",
+  "es": "el sector servicios",
+  "de": [
+   "der Dienstleistungssektor"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El sector servicios crece.",
+   "Der Dienstleistungssektor wächst."
+  ]
+ },
+ {
+  "id": "empresa_emergente",
+  "es": "la empresa emergente",
+  "de": [
+   "das Start-up"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una empresa emergente.",
+   "Es ist ein Start-up."
+  ]
+ },
+ {
+  "id": "emergente",
+  "es": "emergente",
+  "de": [
+   "aufstrebend"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "emergentes"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un mercado emergente.",
+   "Es ist ein aufstrebender Markt."
+  ]
+ },
+ {
+  "id": "emprendedor",
+  "es": "el emprendedor",
+  "de": [
+   "der Unternehmer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la emprendedora",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El emprendedor busca fondos.",
+   "Der Gründer sucht Geld."
+  ]
+ },
+ {
+  "id": "emprender_negocio",
+  "es": "emprender (negocio)",
+  "de": [
+   "gründen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero emprender un negocio.",
+   "Ich will ein Geschäft gründen."
+  ]
+ },
+ {
+  "id": "pyme",
+  "es": "la pyme",
+  "de": [
+   "der Mittelstandsbetrieb"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La pyme crece.",
+   "Das Unternehmen wächst."
+  ]
+ },
+ {
+  "id": "plantilla_fija",
+  "es": "la plantilla fija",
+  "de": [
+   "die Stammbelegschaft"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tenemos plantilla fija.",
+   "Wir haben Stammbelegschaft."
+  ]
+ },
+ {
+  "id": "cadena_de_suministro",
+  "es": "la cadena de suministro",
+  "de": [
+   "die Lieferkette"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cadena de suministro falla.",
+   "Die Lieferkette versagt."
+  ]
+ },
+ {
+  "id": "suministro",
+  "es": "el suministro",
+  "de": [
+   "die Lieferung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El suministro es lento.",
+   "Die Lieferung ist langsam."
+  ]
+ },
+ {
+  "id": "cuota_finanzas",
+  "es": "la cuota de mercado (finanzas)",
+  "de": [
+   "der Marktanteil"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tenemos buena cuota.",
+   "Wir haben guten Anteil."
+  ]
+ },
+ {
+  "id": "ganancia",
+  "es": "la ganancia",
+  "de": [
+   "der Gewinn"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ganancia es alta.",
+   "Der Gewinn ist hoch."
+  ]
+ },
+ {
+  "id": "lucro",
+  "es": "el lucro",
+  "de": [
+   "der Gewinn"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Busca el lucro.",
+   "Er sucht Profit."
+  ]
+ },
+ {
+  "id": "coste_fijo",
+  "es": "el coste fijo",
+  "de": [
+   "die Fixkosten"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El coste fijo es alto.",
+   "Die Fixkosten sind hoch."
+  ]
+ },
+ {
+  "id": "coste_variable",
+  "es": "el coste variable",
+  "de": [
+   "die variablen Kosten"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El coste variable baja.",
+   "Die variablen Kosten sinken."
+  ]
+ },
+ {
+  "id": "fijo",
+  "es": "fijo",
+  "de": [
+   "fest"
+  ],
+  "wt": "Adj",
+  "f": "fija",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un coste fijo.",
+   "Es ist ein fester Kostenpunkt."
+  ]
+ },
+ {
+  "id": "margen_de_beneficio",
+  "es": "el margen de beneficio",
+  "de": [
+   "die Gewinnspanne"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El margen de beneficio es bajo.",
+   "Die Gewinnspanne ist niedrig."
+  ]
+ },
+ {
+  "id": "punto_de_equilibrio",
+  "es": "el punto de equilibrio",
+  "de": [
+   "der Break-even"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llegamos al punto de equilibrio.",
+   "Wir erreichen den Break-even."
+  ]
+ },
+ {
+  "id": "rentabilidad_economica",
+  "es": "la rentabilidad económica",
+  "de": [
+   "die Wirtschaftlichkeit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La rentabilidad económica es alta.",
+   "Die Wirtschaftlichkeit ist hoch."
+  ]
+ },
+ {
+  "id": "amortizacion_contable",
+  "es": "la amortización contable",
+  "de": [
+   "die Abschreibung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una amortización contable.",
+   "Es gibt eine Abschreibung."
+  ]
+ },
+ {
+  "id": "ejercicio_fiscal",
+  "es": "el ejercicio fiscal",
+  "de": [
+   "das Steuerjahr"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ejercicio fiscal termina en diciembre.",
+   "Das Steuerjahr endet im Dezember."
+  ]
+ },
+ {
+  "id": "periodo",
+  "es": "el período",
+  "de": [
+   "der Zeitraum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El período es de un año.",
+   "Der Zeitraum beträgt ein Jahr."
+  ]
+ },
+ {
+  "id": "vencido",
+  "es": "vencido",
+  "de": [
+   "fällig"
+  ],
+  "wt": "Adj",
+  "f": "vencida",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El plazo está vencido.",
+   "Die Frist ist abgelaufen."
+  ]
+ },
+ {
+  "id": "liquidar",
+  "es": "liquidar",
+  "de": [
+   "begleichen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Liquido la deuda.",
+   "Ich begleiche die Schuld."
+  ]
+ },
+ {
+  "id": "adeudar",
+  "es": "adeudar",
+  "de": [
+   "schulden"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Adeudo mil euros.",
+   "Ich schulde tausend Euro."
+  ]
+ },
+ {
+  "id": "adeudo",
+  "es": "el adeudo",
+  "de": [
+   "die Belastung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un adeudo.",
+   "Es gibt eine Belastung."
+  ]
+ },
+ {
+  "id": "cobro_dinero",
+  "es": "el cobro (dinero)",
+  "de": [
+   "die Einziehung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cobro es mañana.",
+   "Die Einziehung ist morgen."
+  ]
+ },
+ {
+  "id": "tarifa_plana",
+  "es": "la tarifa plana",
+  "de": [
+   "die Pauschale"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pago una tarifa plana.",
+   "Ich zahle eine Pauschale."
+  ]
+ },
+ {
+  "id": "cuantia_total",
+  "es": "la cuantía total",
+  "de": [
+   "der Gesamtbetrag"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cuantía total es alta.",
+   "Der Gesamtbetrag ist hoch."
+  ]
+ },
+ {
+  "id": "desglose",
+  "es": "el desglose",
+  "de": [
+   "die Aufschlüsselung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido el desglose.",
+   "Ich bitte um die Aufschlüsselung."
+  ]
+ },
+ {
+  "id": "desglosar",
+  "es": "desglosar",
+  "de": [
+   "aufschlüsseln"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Desgloso los gastos.",
+   "Ich schlüssle die Ausgaben auf."
+  ]
+ },
+ {
+  "id": "abogar_por",
+  "es": "abogar por",
+  "de": [
+   "eintreten für"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "abogo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Abogo por una reforma.",
+   "Ich trete für eine Reform ein."
+  ]
+ },
+ {
+  "id": "abolir",
+  "es": "abolir",
+  "de": [
+   "abschaffen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quieren abolir la ley.",
+   "Man will das Gesetz abschaffen."
+  ]
+ },
+ {
+  "id": "acogerse_a",
+  "es": "acogerse a",
+  "de": [
+   "sich berufen auf"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "me acojo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me acojo a la ley.",
+   "Ich berufe mich auf das Gesetz."
+  ]
+ },
+ {
+  "id": "acumular",
+  "es": "acumular",
+  "de": [
+   "ansammeln"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Acumulo deudas.",
+   "Ich häufe Schulden an."
+  ]
+ },
+ {
+  "id": "adherir_adjuntar",
+  "es": "adherir",
+  "de": [
+   "haften"
+  ],
+  "wt": "V",
+  "forms": [
+   "adjunto"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Adjunto el documento.",
+   "Ich füge das Dokument bei."
+  ]
+ },
+ {
+  "id": "adquirir",
+  "es": "adquirir",
+  "de": [
+   "erwerben"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "forms": [
+   "adquiero",
+   "adquieres",
+   "adquiere",
+   "adquirimos",
+   "adquieren"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Adquiero una vivienda.",
+   "Ich erwerbe eine Wohnung."
+  ]
+ },
+ {
+  "id": "afrontar_gastos",
+  "es": "afrontar gastos",
+  "de": [
+   "Kosten tragen"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "afronto"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Afronto los gastos.",
+   "Ich trage die Kosten."
+  ]
+ },
+ {
+  "id": "agilizar",
+  "es": "agilizar",
+  "de": [
+   "beschleunigen"
+  ],
+  "wt": "V",
+  "forms": [
+   "agilicé"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quieren agilizar el trámite.",
+   "Man will den Vorgang beschleunigen."
+  ]
+ },
+ {
+  "id": "ajustar",
+  "es": "ajustar",
+  "de": [
+   "anpassen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ajusto el presupuesto.",
+   "Ich passe das Budget an."
+  ]
+ },
+ {
+  "id": "alegar_excusa",
+  "es": "alegar (excusa)",
+  "de": [
+   "geltend machen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Alego un error.",
+   "Ich mache einen Fehler geltend."
+  ]
+ },
+ {
+  "id": "amortiguar",
+  "es": "amortiguar",
+  "de": [
+   "abfedern"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quieren amortiguar el efecto.",
+   "Man will die Wirkung abfedern."
+  ]
+ },
+ {
+  "id": "anular",
+  "es": "anular",
+  "de": [
+   "annullieren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Anulo la cita.",
+   "Ich storniere den Termin."
+  ]
+ },
+ {
+  "id": "aplicar",
+  "es": "aplicar",
+  "de": [
+   "anwenden"
+  ],
+  "wt": "V",
+  "forms": [
+   "apliqué"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Aplico la ley.",
+   "Ich wende das Gesetz an."
+  ]
+ },
+ {
+  "id": "apoderarse",
+  "es": "apoderarse",
+  "de": [
+   "sich bemächtigen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se apoderan del dinero.",
+   "Sie bemächtigen sich des Geldes."
+  ]
+ },
+ {
+  "id": "apropiarse",
+  "es": "apropiarse",
+  "de": [
+   "sich aneignen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se apropia del dinero.",
+   "Er eignet sich das Geld an."
+  ]
+ },
+ {
+  "id": "arrojar",
+  "es": "arrojar",
+  "de": [
+   "ergeben"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El balance arroja un déficit.",
+   "Die Bilanz weist ein Defizit aus."
+  ]
+ },
+ {
+  "id": "atenerse_a",
+  "es": "atenerse a",
+  "de": [
+   "sich halten an"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "me atengo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me atengo a la ley.",
+   "Ich halte mich an das Gesetz."
+  ]
+ },
+ {
+  "id": "autofinanciar",
+  "es": "autofinanciar",
+  "de": [
+   "selbst finanzieren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Nos autofinanciamos.",
+   "Wir finanzieren uns selbst."
+  ]
+ },
+ {
+  "id": "bonificar",
+  "es": "bonificar",
+  "de": [
+   "vergüten"
+  ],
+  "wt": "V",
+  "forms": [
+   "bonifiqué"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me bonifican el gasto.",
+   "Man erstattet mir die Ausgabe."
+  ]
+ },
+ {
+  "id": "bloquear",
+  "es": "bloquear",
+  "de": [
+   "sperren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Bloquean la cuenta.",
+   "Man sperrt das Konto."
+  ]
+ },
+ {
+  "id": "cotejar",
+  "es": "cotejar",
+  "de": [
+   "abgleichen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Coteja los documentos.",
+   "Er gleicht die Dokumente ab."
+  ]
+ },
+ {
+  "id": "cuantificar",
+  "es": "cuantificar",
+  "de": [
+   "beziffern"
+  ],
+  "wt": "V",
+  "forms": [
+   "cuantifiqué"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No puedo cuantificar el daño.",
+   "Ich kann den Schaden nicht beziffern."
+  ]
+ },
+ {
+  "id": "declinar",
+  "es": "declinar",
+  "de": [
+   "ablehnen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Declino la oferta.",
+   "Ich lehne das Angebot ab."
+  ]
+ },
+ {
+  "id": "depender_de",
+  "es": "depender de",
+  "de": [
+   "abhängen von"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "depende"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Depende del precio.",
+   "Es hängt vom Preis ab."
+  ]
+ },
+ {
+  "id": "depositar",
+  "es": "depositar",
+  "de": [
+   "hinterlegen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Deposito dinero.",
+   "Ich hinterlege Geld."
+  ]
+ },
+ {
+  "id": "derogar",
+  "es": "derogar",
+  "de": [
+   "aufheben"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Derogan la ley.",
+   "Man hebt das Gesetz auf."
+  ]
+ },
+ {
+  "id": "desembolsar",
+  "es": "desembolsar",
+  "de": [
+   "ausgeben"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Desembolso mil euros.",
+   "Ich zahle tausend Euro aus."
+  ]
+ },
+ {
+  "id": "desestimar_peticion",
+  "es": "desestimar (petición)",
+  "de": [
+   "zurückweisen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Desestiman mi petición.",
+   "Man weist meinen Antrag zurück."
+  ]
+ },
+ {
+  "id": "desglosar_gastos",
+  "es": "desglosar (gastos)",
+  "de": [
+   "aufteilen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Desglosan los gastos.",
+   "Man schlüsselt die Kosten auf."
+  ]
+ },
+ {
+  "id": "desvincular",
+  "es": "desvincular",
+  "de": [
+   "lösen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me desvinculo del contrato.",
+   "Ich löse mich vom Vertrag."
+  ]
+ },
+ {
+  "id": "devengar",
+  "es": "devengar",
+  "de": [
+   "anfallen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Devenga intereses.",
+   "Es fallen Zinsen an."
+  ]
+ },
+ {
+  "id": "dilatar",
+  "es": "dilatar",
+  "de": [
+   "hinauszögern"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dilatan el proceso.",
+   "Man zieht den Prozess in die Länge."
+  ]
+ },
+ {
+  "id": "dirimir",
+  "es": "dirimir",
+  "de": [
+   "beilegen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El juez dirime el conflicto.",
+   "Der Richter legt den Streit bei."
+  ]
+ },
+ {
+  "id": "discernir",
+  "es": "discernir",
+  "de": [
+   "unterscheiden"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay que discernir los casos.",
+   "Man muss die Fälle unterscheiden."
+  ]
+ },
+ {
+  "id": "disponer",
+  "es": "disponer",
+  "de": [
+   "verfügen"
+  ],
+  "wt": "V",
+  "forms": [
+   "dispongo",
+   "dispones",
+   "dispone",
+   "disponemos",
+   "disponen",
+   "dispuso",
+   "dispuesto"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ley dispone un plazo.",
+   "Das Gesetz sieht eine Frist vor."
+  ]
+ },
+ {
+  "id": "disuadir",
+  "es": "disuadir",
+  "de": [
+   "abraten"
+  ],
+  "wt": "V",
+  "forms": [
+   "disuadirte",
+   "disuado",
+   "disuades"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero disuadirte.",
+   "Ich will dir abraten."
+  ]
+ },
+ {
+  "id": "eximir",
+  "es": "eximir",
+  "de": [
+   "befreien"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me eximen del pago.",
+   "Man befreit mich von der Zahlung."
+  ]
+ },
+ {
+  "id": "enajenar",
+  "es": "enajenar",
+  "de": [
+   "veräußern"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Enajenan una propiedad.",
+   "Man veräußert ein Grundstück."
+  ]
+ },
+ {
+  "id": "encuadrar",
+  "es": "encuadrar",
+  "de": [
+   "einordnen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Encuadro el caso.",
+   "Ich ordne den Fall ein."
+  ]
+ },
+ {
+  "id": "enmarcar",
+  "es": "enmarcar",
+  "de": [
+   "einrahmen"
+  ],
+  "wt": "V",
+  "forms": [
+   "enmarqué"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Enmarcamos el proyecto.",
+   "Wir ordnen das Projekt ein."
+  ]
+ },
+ {
+  "id": "ejercer",
+  "es": "ejercer",
+  "de": [
+   "ausüben"
+  ],
+  "wt": "V",
+  "forms": [
+   "ejerzo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ejerzo mis derechos.",
+   "Ich übe meine Rechte aus."
+  ]
+ },
+ {
+  "id": "ejecutar",
+  "es": "ejecutar",
+  "de": [
+   "vollstrecken"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ejecutan la sentencia.",
+   "Man vollstreckt das Urteil."
+  ]
+ },
+ {
+  "id": "esgrimir",
+  "es": "esgrimir",
+  "de": [
+   "ins Feld führen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Esgrime un argumento.",
+   "Er führt ein Argument ins Feld."
+  ]
+ },
+ {
+  "id": "excluir",
+  "es": "excluir",
+  "de": [
+   "ausschließen"
+  ],
+  "wt": "V",
+  "forms": [
+   "excluyo",
+   "excluyes",
+   "excluye",
+   "excluimos",
+   "excluyen",
+   "excluyó"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Excluyen a un candidato.",
+   "Man schließt einen Kandidaten aus."
+  ]
+ },
+ {
+  "id": "exigir_cumplimiento",
+  "es": "exigir (cumplimiento)",
+  "de": [
+   "einfordern"
+  ],
+  "wt": "V",
+  "forms": [
+   "exijo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Exijo el cumplimiento.",
+   "Ich fordere die Einhaltung."
+  ]
+ },
+ {
+  "id": "fiscalizar",
+  "es": "fiscalizar",
+  "de": [
+   "überwachen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fiscalizan las cuentas.",
+   "Man prüft die Konten."
+  ]
+ },
+ {
+  "id": "formalizar",
+  "es": "formalizar",
+  "de": [
+   "formalisieren"
+  ],
+  "wt": "V",
+  "forms": [
+   "formalicé"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Formalizo el contrato.",
+   "Ich schließe den Vertrag ab."
+  ]
+ },
+ {
+  "id": "fraccionar",
+  "es": "fraccionar",
+  "de": [
+   "stückeln"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fraccionamos el pago.",
+   "Wir stückeln die Zahlung."
+  ]
+ },
+ {
+  "id": "fusionar",
+  "es": "fusionar",
+  "de": [
+   "fusionieren"
+  ],
+  "wt": "V",
+  "forms": [
+   "fusionarse",
+   "fusionan",
+   "fusionamos"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Las empresas quieren fusionarse.",
+   "Die Firmen wollen fusionieren."
+  ]
+ },
+ {
+  "id": "gravitar",
+  "es": "gravitar",
+  "de": [
+   "lasten"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La deuda gravita sobre ellos.",
+   "Die Schuld lastet auf ihnen."
+  ]
+ },
+ {
+  "id": "hacer_efectivo",
+  "es": "hacer efectivo",
+  "de": [
+   "wirksam machen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago efectivo el pago.",
+   "Ich leiste die Zahlung."
+  ]
+ },
+ {
+  "id": "homologar",
+  "es": "homologar",
+  "de": [
+   "anerkennen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Homologan el título.",
+   "Man erkennt den Abschluss an."
+  ]
+ },
+ {
+  "id": "incautar",
+  "es": "incautar",
+  "de": [
+   "beschlagnahmen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Incautan el material.",
+   "Man beschlagnahmt das Material."
+  ]
+ },
+ {
+  "id": "incidir_en",
+  "es": "incidir en",
+  "de": [
+   "beeinflussen"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "incide"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Eso incide en el precio.",
+   "Das wirkt sich auf den Preis aus."
+  ]
+ },
+ {
+  "id": "incoar",
+  "es": "incoar",
+  "de": [
+   "einleiten"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Incoan un expediente.",
+   "Man leitet ein Verfahren ein."
+  ]
+ },
+ {
+  "id": "inhabilitar",
+  "es": "inhabilitar",
+  "de": [
+   "disqualifizieren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Lo inhabilitan para el cargo.",
+   "Man disqualifiziert ihn für das Amt."
+  ]
+ },
+ {
+  "id": "instruir",
+  "es": "instruir",
+  "de": [
+   "anleiten"
+  ],
+  "wt": "V",
+  "forms": [
+   "instruyo",
+   "instruyes",
+   "instruye",
+   "instruimos",
+   "instruyen"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Instruyen un caso.",
+   "Man führt ein Verfahren."
+  ]
+ },
+ {
+  "id": "interceder",
+  "es": "interceder",
+  "de": [
+   "sich verwenden"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Intercedo por ti.",
+   "Ich setze mich für dich ein."
+  ]
+ },
+ {
+  "id": "invalidar",
+  "es": "invalidar",
+  "de": [
+   "ungültig machen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Invalidan el contrato.",
+   "Man erklärt den Vertrag für ungültig."
+  ]
+ },
+ {
+  "id": "invocar",
+  "es": "invocar",
+  "de": [
+   "sich berufen"
+  ],
+  "wt": "V",
+  "forms": [
+   "invoqué"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Invoco la ley.",
+   "Ich berufe mich auf das Gesetz."
+  ]
+ },
+ {
+  "id": "irrogar",
+  "es": "irrogar",
+  "de": [
+   "zufügen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Irroga un daño.",
+   "Es fügt Schaden zu."
+  ]
+ },
+ {
+  "id": "legitimar",
+  "es": "legitimar",
+  "de": [
+   "legitimieren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Legitima la decisión.",
+   "Es legitimiert die Entscheidung."
+  ]
+ },
+ {
+  "id": "liberar",
+  "es": "liberar",
+  "de": [
+   "befreien"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Liberan los fondos.",
+   "Man gibt die Gelder frei."
+  ]
+ },
+ {
+  "id": "litigar",
+  "es": "litigar",
+  "de": [
+   "prozessieren"
+  ],
+  "wt": "V",
+  "forms": [
+   "litigué"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Litigamos con la empresa.",
+   "Wir prozessieren mit der Firma."
+  ]
+ },
+ {
+  "id": "mediar_juicio",
+  "es": "mediar (juicio)",
+  "de": [
+   "vermitteln"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El juez media.",
+   "Der Richter vermittelt."
+  ]
+ },
+ {
+  "id": "minorar",
+  "es": "minorar",
+  "de": [
+   "verringern"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Minoran los gastos.",
+   "Man verringert die Ausgaben."
+  ]
+ },
+ {
+  "id": "moderar",
+  "es": "moderar",
+  "de": [
+   "mäßigen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Moderamos el gasto.",
+   "Wir mäßigen die Ausgaben."
+  ]
+ },
+ {
+  "id": "motivar",
+  "es": "motivar",
+  "de": [
+   "begründen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Motivan la resolución.",
+   "Man begründet den Bescheid."
+  ]
+ },
+ {
+  "id": "obstaculizar",
+  "es": "obstaculizar",
+  "de": [
+   "behindern"
+  ],
+  "wt": "V",
+  "forms": [
+   "obstaculicé"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Obstaculizan el trámite.",
+   "Man behindert den Vorgang."
+  ]
+ },
+ {
+  "id": "ostentar",
+  "es": "ostentar",
+  "de": [
+   "innehaben"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ostenta un cargo.",
+   "Er hat ein Amt inne."
+  ]
+ },
+ {
+  "id": "penalizar",
+  "es": "penalizar",
+  "de": [
+   "bestrafen"
+  ],
+  "wt": "V",
+  "forms": [
+   "penalicé"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Penalizan el retraso.",
+   "Man bestraft die Verspätung."
+  ]
+ },
+ {
+  "id": "percibir_dinero",
+  "es": "percibir (dinero)",
+  "de": [
+   "beziehen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Percibo una pensión.",
+   "Ich beziehe eine Rente."
+  ]
+ },
+ {
+  "id": "perpetrar",
+  "es": "perpetrar",
+  "de": [
+   "begehen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Perpetran un delito.",
+   "Man begeht eine Straftat."
+  ]
+ },
+ {
+  "id": "perseguir_delito",
+  "es": "perseguir (delito)",
+  "de": [
+   "verfolgen"
+  ],
+  "wt": "V",
+  "vt": "e→i",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Persiguen el delito.",
+   "Man verfolgt die Straftat."
+  ]
+ },
+ {
+  "id": "pignorar",
+  "es": "pignorar",
+  "de": [
+   "verpfänden"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pignoran un bien.",
+   "Man verpfändet einen Wert."
+  ]
+ },
+ {
+  "id": "ponderar_valor",
+  "es": "ponderar (valor)",
+  "de": [
+   "abwägen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ponderamos el riesgo.",
+   "Wir wägen das Risiko ab."
+  ]
+ },
+ {
+  "id": "presupuestar",
+  "es": "presupuestar",
+  "de": [
+   "veranschlagen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presupuestamos los gastos.",
+   "Wir veranschlagen die Ausgaben."
+  ]
+ },
+ {
+  "id": "prescindir_de",
+  "es": "prescindir de",
+  "de": [
+   "verzichten auf"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "prescindimos"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Prescindimos de los gastos.",
+   "Wir verzichten auf die Ausgaben."
+  ]
+ },
+ {
+  "id": "prestar_servicios",
+  "es": "prestar servicios",
+  "de": [
+   "Dienste leisten"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "presto servicios"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presto servicios a la empresa.",
+   "Ich leiste der Firma Dienste."
+  ]
+ },
+ {
+  "id": "proveer",
+  "es": "proveer",
+  "de": [
+   "versorgen"
+  ],
+  "wt": "V",
+  "forms": [
+   "proveo",
+   "provees",
+   "provee",
+   "proveemos",
+   "proveen",
+   "proveyó",
+   "provisto"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Proveemos de fondos.",
+   "Wir versorgen mit Mitteln."
+  ]
+ },
+ {
+  "id": "quebrar",
+  "es": "quebrar",
+  "de": [
+   "pleitegehen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La empresa quiebra.",
+   "Die Firma geht pleite."
+  ]
+ },
+ {
+  "id": "ratificar",
+  "es": "ratificar",
+  "de": [
+   "bekräftigen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ratifico el acuerdo.",
+   "Ich bestätige die Vereinbarung."
+  ]
+ },
+ {
+  "id": "recaer",
+  "es": "recaer",
+  "de": [
+   "fallen auf"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La culpa recae en él.",
+   "Die Schuld fällt auf ihn."
+  ]
+ },
+ {
+  "id": "reclamar_derecho2",
+  "es": "reclamar (derecho)",
+  "de": [
+   "fordern"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reclamo una indemnización.",
+   "Ich fordere eine Entschädigung."
+  ]
+ },
+ {
+  "id": "recurrir_a",
+  "es": "recurrir a",
+  "de": [
+   "zurückgreifen"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "recurro"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Recurro a un préstamo.",
+   "Ich greife auf ein Darlehen zurück."
+  ]
+ },
+ {
+  "id": "redactar",
+  "es": "redactar",
+  "de": [
+   "verfassen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Redacto el escrito.",
+   "Ich verfasse das Schreiben."
+  ]
+ },
+ {
+  "id": "refrendar",
+  "es": "refrendar",
+  "de": [
+   "gegenzeichnen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Refrendan el acuerdo.",
+   "Man bestätigt die Vereinbarung."
+  ]
+ },
+ {
+  "id": "regularizar",
+  "es": "regularizar",
+  "de": [
+   "bereinigen"
+  ],
+  "wt": "V",
+  "forms": [
+   "regularicé"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Regularizo mi situación.",
+   "Ich bereinige meine Lage."
+  ]
+ },
+ {
+  "id": "rehusar",
+  "es": "rehusar",
+  "de": [
+   "ablehnen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Rehusamos la oferta.",
+   "Wir lehnen das Angebot ab."
+  ]
+ },
+ {
+  "id": "remunerado",
+  "es": "remunerado",
+  "de": [
+   "bezahlt"
+  ],
+  "wt": "Adj",
+  "f": "remunerada",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un trabajo remunerado.",
+   "Es ist eine bezahlte Arbeit."
+  ]
+ },
+ {
+  "id": "renegociar",
+  "es": "renegociar",
+  "de": [
+   "neu verhandeln"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Renegociamos la deuda.",
+   "Wir verhandeln die Schuld neu."
+  ]
+ },
+ {
+  "id": "reparar_el_dano",
+  "es": "reparar el daño",
+  "de": [
+   "den Schaden beheben"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "reparo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reparo el daño.",
+   "Ich behebe den Schaden."
+  ]
+ },
+ {
+  "id": "repercutir",
+  "es": "repercutir",
+  "de": [
+   "sich auswirken"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Eso repercute en el precio.",
+   "Das wirkt sich auf den Preis aus."
+  ]
+ },
+ {
+  "id": "reponer",
+  "es": "reponer",
+  "de": [
+   "ersetzen"
+  ],
+  "wt": "V",
+  "forms": [
+   "repongo",
+   "repones",
+   "repone",
+   "reponemos",
+   "reponen",
+   "repuso",
+   "repuesto"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reponen el dinero.",
+   "Man ersetzt das Geld."
+  ]
+ },
+ {
+  "id": "resarcir",
+  "es": "resarcir",
+  "de": [
+   "entschädigen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me resarcen del daño.",
+   "Man entschädigt mich für den Schaden."
+  ]
+ },
+ {
+  "id": "retrasar_el_pago",
+  "es": "retrasar el pago",
+  "de": [
+   "die Zahlung verzögern"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "retraso"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Retraso el pago.",
+   "Ich verzögere die Zahlung."
+  ]
+ },
+ {
+  "id": "retener",
+  "es": "retener",
+  "de": [
+   "einbehalten"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "forms": [
+   "retengo",
+   "retienes",
+   "retiene",
+   "retenemos",
+   "retienen"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Retienen una parte.",
+   "Man behält einen Teil ein."
+  ]
+ },
+ {
+  "id": "revertir",
+  "es": "revertir",
+  "de": [
+   "rückgängig machen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Revierten la decisión.",
+   "Man macht die Entscheidung rückgängig."
+  ]
+ },
+ {
+  "id": "revocar",
+  "es": "revocar",
+  "de": [
+   "widerrufen"
+  ],
+  "wt": "V",
+  "forms": [
+   "revoqué"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Revocan el permiso.",
+   "Man widerruft die Genehmigung."
+  ]
+ },
+ {
+  "id": "sancionar_conducta",
+  "es": "sancionar (conducta)",
+  "de": [
+   "ahnden"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sancionan la falta.",
+   "Man ahndet den Verstoß."
+  ]
+ },
+ {
+  "id": "sobreseer",
+  "es": "sobreseer",
+  "de": [
+   "einstellen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sobreseen el caso.",
+   "Man stellt den Fall ein."
+  ]
+ },
+ {
+  "id": "subvencionar",
+  "es": "subvencionar",
+  "de": [
+   "subventionieren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Subvencionan el proyecto.",
+   "Man subventioniert das Projekt."
+  ]
+ },
+ {
+  "id": "sufragar_gastos",
+  "es": "sufragar gastos",
+  "de": [
+   "Kosten tragen"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "sufrago"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sufrago los gastos.",
+   "Ich trage die Kosten."
+  ]
+ },
+ {
+  "id": "tasar",
+  "es": "tasar",
+  "de": [
+   "schätzen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tasan el piso.",
+   "Man schätzt die Wohnung."
+  ]
+ },
+ {
+  "id": "tipificar",
+  "es": "tipificar",
+  "de": [
+   "einordnen"
+  ],
+  "wt": "V",
+  "forms": [
+   "tipifiqué"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tipifican el delito.",
+   "Man ordnet die Straftat ein."
+  ]
+ },
+ {
+  "id": "tributar",
+  "es": "tributar",
+  "de": [
+   "Steuern zahlen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tributo en España.",
+   "Ich zahle Steuern in Spanien."
+  ]
+ },
+ {
+  "id": "vulnerar",
+  "es": "vulnerar",
+  "de": [
+   "verletzen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vulneran un derecho.",
+   "Man verletzt ein Recht."
+  ]
+ },
+ {
+  "id": "zanjar",
+  "es": "zanjar",
+  "de": [
+   "beilegen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Zanjamos la cuestión.",
+   "Wir legen die Frage bei."
+  ]
+ },
+ {
+  "id": "abuso_de_poder",
+  "es": "el abuso de poder",
+  "de": [
+   "der Machtmissbrauch"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un abuso de poder.",
+   "Es ist Machtmissbrauch."
+  ]
+ },
+ {
+  "id": "ambiguedad",
+  "es": "la ambigüedad",
+  "de": [
+   "die Mehrdeutigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay ambigüedad.",
+   "Es gibt Mehrdeutigkeit."
+  ]
+ },
+ {
+  "id": "atenuante",
+  "es": "la atenuante",
+  "de": [
+   "der Milderungsgrund"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una atenuante.",
+   "Es gibt einen Milderungsgrund."
+  ]
+ },
+ {
+  "id": "agravante",
+  "es": "la agravante",
+  "de": [
+   "der Erschwerungsgrund"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una agravante.",
+   "Es gibt einen Erschwerungsgrund."
+  ]
+ },
+ {
+  "id": "aval_bancario",
+  "es": "el aval bancario",
+  "de": [
+   "die Bankbürgschaft"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un aval bancario.",
+   "Ich habe eine Bankbürgschaft."
+  ]
+ },
+ {
+  "id": "cauce",
+  "es": "el cauce",
+  "de": [
+   "der Weg"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sigo el cauce legal.",
+   "Ich gehe den Rechtsweg."
+  ]
+ },
+ {
+  "id": "causa_judicial",
+  "es": "la causa judicial",
+  "de": [
+   "der Gerichtsfall"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una causa judicial.",
+   "Es gibt einen Gerichtsfall."
+  ]
+ },
+ {
+  "id": "cautela",
+  "es": "la cautela",
+  "de": [
+   "die Vorsicht"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Actúo con cautela.",
+   "Ich handle mit Vorsicht."
+  ]
+ },
+ {
+  "id": "competencia_desleal",
+  "es": "la competencia desleal",
+  "de": [
+   "der unlautere Wettbewerb"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay competencia desleal.",
+   "Es gibt unlauteren Wettbewerb."
+  ]
+ },
+ {
+  "id": "desleal",
+  "es": "desleal",
+  "de": [
+   "unlauter"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "desleales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un acto desleal.",
+   "Es ist ein unlauterer Akt."
+  ]
+ },
+ {
+  "id": "consentir",
+  "es": "consentir",
+  "de": [
+   "zustimmen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No consiento el cambio.",
+   "Ich stimme der Änderung nicht zu."
+  ]
+ },
+ {
+  "id": "cuantia_de_la_multa",
+  "es": "la cuantía de la multa",
+  "de": [
+   "die Höhe der Strafe"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cuantía de la multa es alta.",
+   "Die Höhe der Strafe ist hoch."
+  ]
+ },
+ {
+  "id": "danos_y_perjuicios",
+  "es": "los daños y perjuicios",
+  "de": [
+   "Schaden und Nachteil"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido daños y perjuicios.",
+   "Ich fordere Schadenersatz."
+  ]
+ },
+ {
+  "id": "perjuicio",
+  "es": "el perjuicio",
+  "de": [
+   "der Nachteil"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un perjuicio grave.",
+   "Es ist ein schwerer Nachteil."
+  ]
+ },
+ {
+  "id": "defensa_juridica",
+  "es": "la defensa jurídica",
+  "de": [
+   "die Rechtsverteidigung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido defensa jurídica.",
+   "Ich bitte um Rechtsverteidigung."
+  ]
+ },
+ {
+  "id": "derecho_de_defensa",
+  "es": "el derecho de defensa",
+  "de": [
+   "das Recht auf Verteidigung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo derecho de defensa.",
+   "Ich habe das Recht auf Verteidigung."
+  ]
+ },
+ {
+  "id": "desacato",
+  "es": "el desacato",
+  "de": [
+   "die Missachtung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un desacato.",
+   "Es ist eine Missachtung."
+  ]
+ },
+ {
+  "id": "diligencia",
+  "es": "la diligencia",
+  "de": [
+   "die Sorgfalt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Actúo con diligencia.",
+   "Ich handle mit Sorgfalt."
+  ]
+ },
+ {
+  "id": "excepcion",
+  "es": "la excepción",
+  "de": [
+   "die Ausnahme"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las excepciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una excepción.",
+   "Es ist eine Ausnahme."
+  ]
+ },
+ {
+  "id": "eximente",
+  "es": "la eximente",
+  "de": [
+   "der Befreiungsgrund"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una eximente.",
+   "Es gibt einen Befreiungsgrund."
+  ]
+ },
+ {
+  "id": "hecho_probado",
+  "es": "el hecho probado",
+  "de": [
+   "die erwiesene Tatsache"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un hecho probado.",
+   "Es ist eine erwiesene Tatsache."
+  ]
+ },
+ {
+  "id": "ilegalidad",
+  "es": "la ilegalidad",
+  "de": [
+   "die Rechtswidrigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay ilegalidad.",
+   "Es gibt Rechtswidrigkeit."
+  ]
+ },
+ {
+  "id": "impunidad",
+  "es": "la impunidad",
+  "de": [
+   "die Straflosigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay impunidad.",
+   "Es gibt Straflosigkeit."
+  ]
+ },
+ {
+  "id": "indefension",
+  "es": "la indefensión",
+  "de": [
+   "die Schutzlosigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las indefensiones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay indefensión.",
+   "Es gibt Rechtlosigkeit."
+  ]
+ },
+ {
+  "id": "jurisprudencia",
+  "es": "la jurisprudencia",
+  "de": [
+   "die Rechtsprechung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La jurisprudencia es clara.",
+   "Die Rechtsprechung ist klar."
+  ]
+ },
+ {
+  "id": "legalidad",
+  "es": "la legalidad",
+  "de": [
+   "die Legalität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La legalidad es clara.",
+   "Die Legalität ist klar."
+  ]
+ },
+ {
+  "id": "legislacion",
+  "es": "la legislación",
+  "de": [
+   "die Gesetzgebung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las legislaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La legislación cambia.",
+   "Die Gesetzgebung ändert sich."
+  ]
+ },
+ {
+  "id": "licitacion",
+  "es": "la licitación",
+  "de": [
+   "die Ausschreibung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las licitaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una licitación.",
+   "Es gibt eine Ausschreibung."
+  ]
+ },
+ {
+  "id": "litigio",
+  "es": "el litigio",
+  "de": [
+   "der Rechtsstreit"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un litigio.",
+   "Es gibt einen Rechtsstreit."
+  ]
+ },
+ {
+  "id": "ordenamiento",
+  "es": "el ordenamiento",
+  "de": [
+   "die Rechtsordnung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ordenamiento es claro.",
+   "Die Rechtsordnung ist klar."
+  ]
+ },
+ {
+  "id": "plazo_perentorio",
+  "es": "el plazo perentorio",
+  "de": [
+   "die Ausschlussfrist"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El plazo es perentorio.",
+   "Die Frist ist zwingend."
+  ]
+ },
+ {
+  "id": "precepto",
+  "es": "el precepto",
+  "de": [
+   "die Vorschrift"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un precepto legal.",
+   "Es ist eine gesetzliche Vorschrift."
+  ]
+ },
+ {
+  "id": "recurso_extraordinario",
+  "es": "el recurso extraordinario",
+  "de": [
+   "das außerordentliche Rechtsmittel"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un recurso extraordinario.",
+   "Es ist ein außerordentliches Rechtsmittel."
+  ]
+ },
+ {
+  "id": "responsabilidad_penal",
+  "es": "la responsabilidad penal",
+  "de": [
+   "die Strafbarkeit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay responsabilidad penal.",
+   "Es gibt Strafbarkeit."
+  ]
+ },
+ {
+  "id": "vacio_legal",
+  "es": "el vacío legal",
+  "de": [
+   "die Gesetzeslücke"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un vacío legal.",
+   "Es gibt eine Gesetzeslücke."
+  ]
+ },
+ {
+  "id": "vulneracion",
+  "es": "la vulneración",
+  "de": [
+   "der Verstoß"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las vulneraciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una vulneración de derechos.",
+   "Es gibt eine Rechtsverletzung."
+  ]
+ },
+ {
+  "id": "abanico",
+  "es": "el abanico",
+  "de": [
+   "die Bandbreite"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un abanico de opciones.",
+   "Es gibt eine Bandbreite an Optionen."
+  ]
+ },
+ {
+  "id": "aportacion_cientifica",
+  "es": "la aportación científica",
+  "de": [
+   "der wissenschaftliche Beitrag"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una aportación científica.",
+   "Es ist ein wissenschaftlicher Beitrag."
+  ]
+ },
+ {
+  "id": "argumento_de_peso",
+  "es": "el argumento de peso",
+  "de": [
+   "das gewichtige Argument"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un argumento de peso.",
+   "Es ist ein gewichtiges Argument."
+  ]
+ },
+ {
+  "id": "atajo",
+  "es": "el atajo",
+  "de": [
+   "die Abkürzung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No hay atajos.",
+   "Es gibt keine Abkürzungen."
+  ]
+ },
+ {
+  "id": "auge",
+  "es": "el auge",
+  "de": [
+   "der Aufschwung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un auge económico.",
+   "Es gibt einen Wirtschaftsboom."
+  ]
+ },
+ {
+  "id": "brecha",
+  "es": "la brecha",
+  "de": [
+   "die Lücke"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una brecha.",
+   "Es gibt eine Lücke."
+  ]
+ },
+ {
+  "id": "calculo",
+  "es": "el cálculo",
+  "de": [
+   "die Berechnung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cálculo es fácil.",
+   "Die Berechnung ist einfach."
+  ]
+ },
+ {
+  "id": "calcular",
+  "es": "calcular",
+  "de": [
+   "berechnen"
+  ],
+  "wt": "V",
+  "forms": [
+   "calculé"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Calculo los gastos.",
+   "Ich berechne die Ausgaben."
+  ]
+ },
+ {
+  "id": "cauce_legal",
+  "es": "el cauce legal",
+  "de": [
+   "der Rechtsweg"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sigo el cauce legal.",
+   "Ich gehe den Rechtsweg."
+  ]
+ },
+ {
+  "id": "cociente",
+  "es": "el cociente",
+  "de": [
+   "der Quotient"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cociente es dos.",
+   "Der Quotient ist zwei."
+  ]
+ },
+ {
+  "id": "conjetura",
+  "es": "la conjetura",
+  "de": [
+   "die Vermutung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una conjetura.",
+   "Es ist eine Vermutung."
+  ]
+ },
+ {
+  "id": "corolario",
+  "es": "el corolario",
+  "de": [
+   "das Korollar"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un corolario.",
+   "Es ist ein Korollar."
+  ]
+ },
+ {
+  "id": "cuota_de_pantalla",
+  "es": "la cuota de pantalla",
+  "de": [
+   "der Marktanteil (Medien)"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene buena cuota de pantalla.",
+   "Er hat guten Marktanteil."
+  ]
+ },
+ {
+  "id": "deficit_comercial",
+  "es": "el déficit comercial",
+  "de": [
+   "das Handelsdefizit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un déficit comercial.",
+   "Es gibt ein Handelsdefizit."
+  ]
+ },
+ {
+  "id": "deterioro",
+  "es": "el deterioro",
+  "de": [
+   "die Verschlechterung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un deterioro.",
+   "Es gibt eine Verschlechterung."
+  ]
+ },
+ {
+  "id": "dictamen",
+  "es": "el dictamen",
+  "de": [
+   "das Gutachten"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El dictamen es favorable.",
+   "Das Gutachten ist günstig."
+  ]
+ },
+ {
+  "id": "diligencia_debida",
+  "es": "la diligencia debida",
+  "de": [
+   "die Sorgfaltspflicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay diligencia debida.",
+   "Es gibt Sorgfaltspflicht."
+  ]
+ },
+ {
+  "id": "dotacion",
+  "es": "la dotación",
+  "de": [
+   "die Ausstattung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las dotaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La dotación es baja.",
+   "Die Ausstattung ist niedrig."
+  ]
+ },
+ {
+  "id": "efecto_domino",
+  "es": "el efecto dominó",
+  "de": [
+   "der Dominoeffekt"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un efecto dominó.",
+   "Es gibt einen Dominoeffekt."
+  ]
+ },
+ {
+  "id": "embrion",
+  "es": "el embrión",
+  "de": [
+   "der Embryo"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los embriones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un embrión.",
+   "Es ist ein Embryo."
+  ]
+ },
+ {
+  "id": "envergadura",
+  "es": "la envergadura",
+  "de": [
+   "die Tragweite"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un proyecto de envergadura.",
+   "Es ist ein Projekt großen Ausmaßes."
+  ]
+ },
+ {
+  "id": "formula",
+  "es": "la fórmula",
+  "de": [
+   "die Formel"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La fórmula es fácil.",
+   "Die Formel ist einfach."
+  ]
+ },
+ {
+  "id": "hoja_de_ruta",
+  "es": "la hoja de ruta",
+  "de": [
+   "die Roadmap"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una hoja de ruta.",
+   "Es gibt eine Roadmap."
+  ]
+ },
+ {
+  "id": "hipoteca_inversa",
+  "es": "la hipoteca inversa",
+  "de": [
+   "die Umkehrhypothek"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido una hipoteca inversa.",
+   "Ich beantrage eine Umkehrhypothek."
+  ]
+ },
+ {
+  "id": "incertidumbre",
+  "es": "la incertidumbre",
+  "de": [
+   "die Unsicherheit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay incertidumbre.",
+   "Es gibt Unsicherheit."
+  ]
+ },
+ {
+  "id": "intercambio",
+  "es": "el intercambio",
+  "de": [
+   "der Austausch"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El intercambio es útil.",
+   "Der Austausch ist nützlich."
+  ]
+ },
+ {
+  "id": "logro",
+  "es": "el logro",
+  "de": [
+   "die Leistung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un logro.",
+   "Es ist eine Leistung."
+  ]
+ },
+ {
+  "id": "logica",
+  "es": "la lógica",
+  "de": [
+   "die Logik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La lógica es clara.",
+   "Die Logik ist klar."
+  ]
+ },
+ {
+  "id": "marco",
+  "es": "el marco",
+  "de": [
+   "der Rahmen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El marco legal es claro.",
+   "Der Rechtsrahmen ist klar."
+  ]
+ },
+ {
+  "id": "marco_legal",
+  "es": "el marco legal",
+  "de": [
+   "der Rechtsrahmen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El marco legal es claro.",
+   "Der Rechtsrahmen ist klar."
+  ]
+ },
+ {
+  "id": "margen_de_maniobra",
+  "es": "el margen de maniobra",
+  "de": [
+   "der Handlungsspielraum"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay poco margen de maniobra.",
+   "Es gibt wenig Handlungsspielraum."
+  ]
+ },
+ {
+  "id": "medida_cautelar",
+  "es": "la medida cautelar",
+  "de": [
+   "die einstweilige Maßnahme"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una medida cautelar.",
+   "Es gibt eine einstweilige Maßnahme."
+  ]
+ },
+ {
+  "id": "modelo_economico",
+  "es": "el modelo económico",
+  "de": [
+   "das Wirtschaftsmodell"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un modelo económico nuevo.",
+   "Es ist ein neues Wirtschaftsmodell."
+  ]
+ },
+ {
+  "id": "paradoja",
+  "es": "la paradoja",
+  "de": [
+   "das Paradoxon"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una paradoja.",
+   "Es ist ein Paradoxon."
+  ]
+ },
+ {
+  "id": "pilar",
+  "es": "el pilar",
+  "de": [
+   "die Säule"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un pilar.",
+   "Es ist eine Säule."
+  ]
+ },
+ {
+  "id": "plazo_medio",
+  "es": "el plazo medio",
+  "de": [
+   "die mittlere Frist"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El plazo medio es largo.",
+   "Die mittlere Frist ist lang."
+  ]
+ },
+ {
+  "id": "plusvalia",
+  "es": "la plusvalía",
+  "de": [
+   "der Wertzuwachs"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay plusvalía.",
+   "Es gibt Wertzuwachs."
+  ]
+ },
+ {
+  "id": "quiebra_tecnica",
+  "es": "la quiebra técnica",
+  "de": [
+   "die technische Insolvenz"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una quiebra técnica.",
+   "Es gibt eine technische Insolvenz."
+  ]
+ },
+ {
+  "id": "reparto_de_beneficios",
+  "es": "el reparto de beneficios",
+  "de": [
+   "die Gewinnverteilung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un reparto de beneficios.",
+   "Es gibt eine Gewinnverteilung."
+  ]
+ },
+ {
+  "id": "repunte",
+  "es": "el repunte",
+  "de": [
+   "der Anstieg"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un repunte.",
+   "Es gibt einen Anstieg."
+  ]
+ },
+ {
+  "id": "resultado_neto",
+  "es": "el resultado neto",
+  "de": [
+   "das Nettoergebnis"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El resultado neto es positivo.",
+   "Das Nettoergebnis ist positiv."
+  ]
+ },
+ {
+  "id": "rigurosidad",
+  "es": "la rigurosidad",
+  "de": [
+   "die Genauigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay rigurosidad.",
+   "Es gibt Genauigkeit."
+  ]
+ },
+ {
+  "id": "saneamiento",
+  "es": "el saneamiento",
+  "de": [
+   "die Sanierung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay saneamiento.",
+   "Es gibt Sanierung."
+  ]
+ },
+ {
+  "id": "sesgo",
+  "es": "el sesgo",
+  "de": [
+   "die Verzerrung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un sesgo.",
+   "Es gibt eine Verzerrung."
+  ]
+ },
+ {
+  "id": "superavit_comercial",
+  "es": "el superávit comercial",
+  "de": [
+   "der Handelsüberschuss"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un superávit comercial.",
+   "Es gibt einen Handelsüberschuss."
+  ]
+ },
+ {
+  "id": "supervision",
+  "es": "la supervisión",
+  "de": [
+   "die Aufsicht"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las supervisiones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La supervisión es estricta.",
+   "Die Aufsicht ist streng."
+  ]
+ },
+ {
+  "id": "vaiven",
+  "es": "el vaivén",
+  "de": [
+   "das Auf und Ab"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los vaivenes",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un vaivén.",
+   "Es gibt ein Auf und Ab."
+  ]
+ },
+ {
+  "id": "vencimiento_del_plazo",
+  "es": "el vencimiento del plazo",
+  "de": [
+   "der Fristablauf"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay vencimiento del plazo.",
+   "Es gibt einen Fristablauf."
+  ]
+ },
+ {
+  "id": "via_administrativa",
+  "es": "la vía administrativa",
+  "de": [
+   "der Verwaltungsweg"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy por la vía administrativa.",
+   "Ich gehe den Verwaltungsweg."
+  ]
+ },
+ {
+  "id": "afectado",
+  "es": "afectado",
+  "de": [
+   "betroffen"
+  ],
+  "wt": "Adj",
+  "f": "afectada",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy afectado.",
+   "Ich bin betroffen."
+  ]
+ },
+ {
+  "id": "alarmante",
+  "es": "alarmante",
+  "de": [
+   "alarmierend"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "alarmantes"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cifra es alarmante.",
+   "Die Zahl ist alarmierend."
+  ]
+ },
+ {
+  "id": "aleatorio",
+  "es": "aleatorio",
+  "de": [
+   "zufällig"
+  ],
+  "wt": "Adj",
+  "f": "aleatoria",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una muestra aleatoria.",
+   "Es ist eine Zufallsstichprobe."
+  ]
+ },
+ {
+  "id": "beneficioso",
+  "es": "beneficioso",
+  "de": [
+   "vorteilhaft"
+  ],
+  "wt": "Adj",
+  "f": "beneficiosa",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es beneficioso.",
+   "Es ist vorteilhaft."
+  ]
+ },
+ {
+  "id": "coyuntural",
+  "es": "coyuntural",
+  "de": [
+   "konjunkturell"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "coyunturales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un problema coyuntural.",
+   "Es ist ein konjunkturelles Problem."
+  ]
+ },
+ {
+  "id": "deficitario",
+  "es": "deficitario",
+  "de": [
+   "defizitär"
+  ],
+  "wt": "Adj",
+  "f": "deficitaria",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El negocio es deficitario.",
+   "Das Geschäft ist defizitär."
+  ]
+ },
+ {
+  "id": "estructural",
+  "es": "estructural",
+  "de": [
+   "strukturell"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "estructurales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un problema estructural.",
+   "Es ist ein strukturelles Problem."
+  ]
+ },
+ {
+  "id": "ficticio",
+  "es": "ficticio",
+  "de": [
+   "fiktiv"
+  ],
+  "wt": "Adj",
+  "f": "ficticia",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una cifra ficticia.",
+   "Es ist eine fiktive Zahl."
+  ]
+ },
+ {
+  "id": "holgado",
+  "es": "holgado",
+  "de": [
+   "großzügig"
+  ],
+  "wt": "Adj",
+  "f": "holgada",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El margen es holgado.",
+   "Der Spielraum ist großzügig."
+  ]
+ },
+ {
+  "id": "impagado",
+  "es": "impagado",
+  "de": [
+   "unbezahlt"
+  ],
+  "wt": "Adj",
+  "f": "impagada",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El recibo está impagado.",
+   "Die Rechnung ist unbezahlt."
+  ]
+ },
+ {
+  "id": "imponible",
+  "es": "imponible",
+  "de": [
+   "steuerpflichtig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "imponibles"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un ingreso imponible.",
+   "Es ist ein steuerpflichtiges Einkommen."
+  ]
+ },
+ {
+  "id": "incuestionable",
+  "es": "incuestionable",
+  "de": [
+   "unbestreitbar"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "incuestionables"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un hecho incuestionable.",
+   "Es ist eine unbestreitbare Tatsache."
+  ]
+ },
+ {
+  "id": "inequivoco",
+  "es": "inequívoco",
+  "de": [
+   "eindeutig"
+  ],
+  "wt": "Adj",
+  "f": "inequívoca",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un resultado inequívoco.",
+   "Es ist ein eindeutiges Ergebnis."
+  ]
+ },
+ {
+  "id": "infundado",
+  "es": "infundado",
+  "de": [
+   "unbegründet"
+  ],
+  "wt": "Adj",
+  "f": "infundada",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El reproche es infundado.",
+   "Der Vorwurf ist unbegründet."
+  ]
+ },
+ {
+  "id": "ingente",
+  "es": "ingente",
+  "de": [
+   "gewaltig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "ingentes"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una cantidad ingente.",
+   "Es ist eine gewaltige Menge."
+  ]
+ },
+ {
+  "id": "insolvente",
+  "es": "insolvente",
+  "de": [
+   "zahlungsunfähig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "insolventes"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La empresa es insolvente.",
+   "Die Firma ist zahlungsunfähig."
+  ]
+ },
+ {
+  "id": "lucrativo",
+  "es": "lucrativo",
+  "de": [
+   "gewinnbringend"
+  ],
+  "wt": "Adj",
+  "f": "lucrativa",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un negocio lucrativo.",
+   "Es ist ein lukratives Geschäft."
+  ]
+ },
+ {
+  "id": "mensurable",
+  "es": "mensurable",
+  "de": [
+   "messbar"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "mensurables"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El efecto es mensurable.",
+   "Die Wirkung ist messbar."
+  ]
+ },
+ {
+  "id": "nocivo",
+  "es": "nocivo",
+  "de": [
+   "schädlich"
+  ],
+  "wt": "Adj",
+  "f": "nociva",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El efecto es nocivo.",
+   "Die Wirkung ist schädlich."
+  ]
+ },
+ {
+  "id": "ostensible",
+  "es": "ostensible",
+  "de": [
+   "offenkundig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "ostensibles"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un cambio ostensible.",
+   "Es ist eine offenkundige Änderung."
+  ]
+ },
+ {
+  "id": "penoso",
+  "es": "penoso",
+  "de": [
+   "mühsam"
+  ],
+  "wt": "Adj",
+  "f": "penosa",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un trámite penoso.",
+   "Es ist ein mühsamer Vorgang."
+  ]
+ },
+ {
+  "id": "perjudicial",
+  "es": "perjudicial",
+  "de": [
+   "schädlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "perjudiciales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es perjudicial.",
+   "Es ist schädlich."
+  ]
+ },
+ {
+  "id": "pertinente_dato",
+  "es": "pertinente (dato)",
+  "de": [
+   "einschlägig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "pertinentes"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un dato pertinente.",
+   "Es ist eine einschlägige Angabe."
+  ]
+ },
+ {
+  "id": "procedente",
+  "es": "procedente",
+  "de": [
+   "zulässig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "procedentes"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El recurso es procedente.",
+   "Der Widerspruch ist zulässig."
+  ]
+ },
+ {
+  "id": "improcedente",
+  "es": "improcedente",
+  "de": [
+   "unzulässig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "improcedentes"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El recurso es improcedente.",
+   "Der Widerspruch ist unzulässig."
+  ]
+ },
+ {
+  "id": "punible",
+  "es": "punible",
+  "de": [
+   "strafbar"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "punibles"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un acto punible.",
+   "Es ist ein strafbarer Akt."
+  ]
+ },
+ {
+  "id": "reglamentario",
+  "es": "reglamentario",
+  "de": [
+   "vorschriftsmäßig"
+  ],
+  "wt": "Adj",
+  "f": "reglamentaria",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un trámite reglamentario.",
+   "Es ist ein vorgeschriebener Vorgang."
+  ]
+ },
+ {
+  "id": "sistematico",
+  "es": "sistemático",
+  "de": [
+   "systematisch"
+  ],
+  "wt": "Adj",
+  "f": "sistemática",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un análisis sistemático.",
+   "Es ist eine systematische Analyse."
+  ]
+ },
+ {
+  "id": "sucinto",
+  "es": "sucinto",
+  "de": [
+   "knapp"
+  ],
+  "wt": "Adj",
+  "f": "sucinta",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un informe sucinto.",
+   "Es ist ein knapper Bericht."
+  ]
+ },
+ {
+  "id": "tangible",
+  "es": "tangible",
+  "de": [
+   "greifbar"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "tangibles"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un resultado tangible.",
+   "Es ist ein greifbares Ergebnis."
+  ]
+ },
+ {
+  "id": "tributable",
+  "es": "tributable",
+  "de": [
+   "steuerpflichtig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "tributables"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un ingreso tributable.",
+   "Es ist ein steuerpflichtiges Einkommen."
+  ]
+ },
+ {
+  "id": "verosimil",
+  "es": "verosímil",
+  "de": [
+   "glaubhaft"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "verosímiles"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La versión es verosímil.",
+   "Die Version ist glaubhaft."
+  ]
+ },
+ {
+  "id": "bufete",
+  "es": "el bufete",
+  "de": [
+   "die Anwaltskanzlei"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Trabajo en un bufete.",
+   "Ich arbeite in einer Kanzlei."
+  ],
+  "ff": "Nicht „Büfett“: el bufete = Anwaltskanzlei. Das Büfett heißt el bufé."
+ }
+]

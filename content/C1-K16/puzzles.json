@@ -1,0 +1,205 @@
+{
+ "cl": "C1-K16",
+ "items": [
+  {
+   "id": "C1-K16-P01",
+   "scen": 53,
+   "es": "Aceptaría la oferta siempre y cuando el contrato fuera indefinido desde el principio.",
+   "de": "Ich würde das Angebot annehmen, sofern der Vertrag von Anfang an unbefristet wäre.",
+   "traps": [
+    "era",
+    "sea"
+   ]
+  },
+  {
+   "id": "C1-K16-P02",
+   "scen": 53,
+   "es": "Por mucho que insistan, no voy a renunciar a la parte variable del sueldo.",
+   "de": "So sehr sie auch drängen, ich verzichte nicht auf den variablen Gehaltsanteil.",
+   "traps": [
+    "insisten",
+    "insistieron"
+   ]
+  },
+  {
+   "id": "C1-K16-P03",
+   "scen": 53,
+   "es": "A pesar de que la empresa tiene beneficios, no ha subido los salarios este año.",
+   "de": "Obwohl die Firma Gewinne macht, hat sie die Gehälter dieses Jahr nicht erhöht.",
+   "traps": [
+    "tenga",
+    "tuvo"
+   ]
+  },
+  {
+   "id": "C1-K16-P04",
+   "scen": 53,
+   "es": "En caso de que no lleguemos a un acuerdo, hablaré con el comité de empresa.",
+   "de": "Falls wir uns nicht einigen, spreche ich mit dem Betriebsrat.",
+   "traps": [
+    "llegamos",
+    "llegaremos"
+   ]
+  },
+  {
+   "id": "C1-K16-P05",
+   "scen": 53,
+   "es": "Me sorprende que no hayan valorado mi experiencia durante la negociación.",
+   "de": "Es überrascht mich, dass sie meine Erfahrung in der Verhandlung nicht geschätzt haben.",
+   "traps": [
+    "han",
+    "habían"
+   ]
+  },
+  {
+   "id": "C1-K16-P06",
+   "scen": 54,
+   "es": "En primer lugar, quiero agradecer a todos su atención y su tiempo.",
+   "de": "Zunächst möchte ich allen für ihre Aufmerksamkeit und ihre Zeit danken.",
+   "traps": [
+    "agradezco",
+    "agradecí"
+   ]
+  },
+  {
+   "id": "C1-K16-P07",
+   "scen": 54,
+   "es": "Como se puede ver en el gráfico, las ventas crecieron un diez por ciento.",
+   "de": "Wie man in der Grafik sieht, stiegen die Verkäufe um zehn Prozent.",
+   "traps": [
+    "crecen",
+    "crecían"
+   ]
+  },
+  {
+   "id": "C1-K16-P08",
+   "scen": 54,
+   "es": "Cabe destacar que estos datos no incluyen los resultados del último trimestre.",
+   "de": "Hervorzuheben ist, dass diese Daten die Ergebnisse des letzten Quartals nicht enthalten.",
+   "traps": [
+    "incluía",
+    "incluían"
+   ]
+  },
+  {
+   "id": "C1-K16-P09",
+   "scen": 54,
+   "es": "Para concluir, me gustaría resumir las tres ideas más importantes de esta presentación.",
+   "de": "Abschließend möchte ich die drei wichtigsten Ideen dieser Präsentation zusammenfassen.",
+   "traps": [
+    "gusta",
+    "gustaba"
+   ]
+  },
+  {
+   "id": "C1-K16-P10",
+   "scen": 54,
+   "es": "No es que el plan sea malo, sino que necesitamos más tiempo para hacerlo.",
+   "de": "Nicht dass der Plan schlecht wäre, sondern wir brauchen mehr Zeit dafür.",
+   "traps": [
+    "está",
+    "era"
+   ]
+  },
+  {
+   "id": "C1-K16-P11",
+   "scen": 54,
+   "es": "En definitiva, el proyecto es viable siempre que contemos con el apoyo necesario.",
+   "de": "Letztlich ist das Projekt machbar, sofern wir die nötige Unterstützung haben.",
+   "traps": [
+    "contamos",
+    "contaremos"
+   ]
+  },
+  {
+   "id": "C1-K16-P12",
+   "scen": 61,
+   "es": "Se acuerda por unanimidad aprobar el presupuesto para el próximo ejercicio.",
+   "de": "Es wird einstimmig beschlossen, das Budget für das nächste Geschäftsjahr zu genehmigen.",
+   "traps": [
+    "acuerdan",
+    "acordó"
+   ]
+  },
+  {
+   "id": "C1-K16-P13",
+   "scen": 61,
+   "es": "El secretario hace constar que el presidente estuvo ausente durante la votación.",
+   "de": "Der Schriftführer hält fest, dass der Vorsitzende während der Abstimmung abwesend war.",
+   "traps": [
+    "está",
+    "esté"
+   ]
+  },
+  {
+   "id": "C1-K16-P14",
+   "scen": 61,
+   "es": "Se somete a votación la propuesta y se aprueba por mayoría absoluta.",
+   "de": "Der Vorschlag wird zur Abstimmung gestellt und mit absoluter Mehrheit angenommen.",
+   "traps": [
+    "aprueban",
+    "aprobó"
+   ]
+  },
+  {
+   "id": "C1-K16-P15",
+   "scen": 61,
+   "es": "Siendo las doce, el presidente levanta la sesión y agradece la asistencia.",
+   "de": "Um zwölf schließt der Vorsitzende die Sitzung und dankt für die Teilnahme.",
+   "traps": [
+    "levantó",
+    "levante"
+   ]
+  },
+  {
+   "id": "C1-K16-P16",
+   "scen": 61,
+   "es": "Antes de que termine la sesión, quiero añadir un punto al orden del día.",
+   "de": "Bevor die Sitzung endet, möchte ich einen Punkt zur Tagesordnung hinzufügen.",
+   "traps": [
+    "termina",
+    "terminó"
+   ]
+  },
+  {
+   "id": "C1-K16-P17",
+   "scen": 62,
+   "es": "Buscamos voluntarios que puedan dedicar dos horas a la semana al banco de alimentos.",
+   "de": "Wir suchen Freiwillige, die der Tafel zwei Stunden pro Woche widmen können.",
+   "traps": [
+    "pueden",
+    "podían"
+   ]
+  },
+  {
+   "id": "C1-K16-P18",
+   "scen": 62,
+   "es": "Sea cual sea el resultado, seguiremos ayudando a las familias necesitadas.",
+   "de": "Wie auch immer das Ergebnis ausfällt, wir helfen den bedürftigen Familien weiter.",
+   "traps": [
+    "es",
+    "fue"
+   ]
+  },
+  {
+   "id": "C1-K16-P19",
+   "scen": 62,
+   "es": "Quien quiera colaborar con la asociación puede escribirnos un correo.",
+   "de": "Wer mit dem Verein zusammenarbeiten möchte, kann uns eine Mail schreiben.",
+   "traps": [
+    "quiere",
+    "quería"
+   ]
+  },
+  {
+   "id": "C1-K16-P20",
+   "scen": 62,
+   "es": "No creo que la campaña tenga éxito si no hacemos más difusión.",
+   "de": "Ich glaube nicht, dass die Kampagne Erfolg hat, wenn wir sie nicht mehr verbreiten.",
+   "traps": [
+    "tiene",
+    "tuvo"
+   ]
+  }
+ ]
+}

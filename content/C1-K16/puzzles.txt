@@ -1,0 +1,20 @@
+53 | Aceptaría la oferta siempre y cuando el contrato fuera indefinido desde el principio. | Ich würde das Angebot annehmen, sofern der Vertrag von Anfang an unbefristet wäre. | era,sea
+53 | Por mucho que insistan, no voy a renunciar a la parte variable del sueldo. | So sehr sie auch drängen, ich verzichte nicht auf den variablen Gehaltsanteil. | insisten,insistieron
+53 | A pesar de que la empresa tiene beneficios, no ha subido los salarios este año. | Obwohl die Firma Gewinne macht, hat sie die Gehälter dieses Jahr nicht erhöht. | tenga,tuvo
+53 | En caso de que no lleguemos a un acuerdo, hablaré con el comité de empresa. | Falls wir uns nicht einigen, spreche ich mit dem Betriebsrat. | llegamos,llegaremos
+53 | Me sorprende que no hayan valorado mi experiencia durante la negociación. | Es überrascht mich, dass sie meine Erfahrung in der Verhandlung nicht geschätzt haben. | han,habían
+54 | En primer lugar, quiero agradecer a todos su atención y su tiempo. | Zunächst möchte ich allen für ihre Aufmerksamkeit und ihre Zeit danken. | agradezco,agradecí
+54 | Como se puede ver en el gráfico, las ventas crecieron un diez por ciento. | Wie man in der Grafik sieht, stiegen die Verkäufe um zehn Prozent. | crecen,crecían
+54 | Cabe destacar que estos datos no incluyen los resultados del último trimestre. | Hervorzuheben ist, dass diese Daten die Ergebnisse des letzten Quartals nicht enthalten. | incluía,incluían
+54 | Para concluir, me gustaría resumir las tres ideas más importantes de esta presentación. | Abschließend möchte ich die drei wichtigsten Ideen dieser Präsentation zusammenfassen. | gusta,gustaba
+54 | No es que el plan sea malo, sino que necesitamos más tiempo para hacerlo. | Nicht dass der Plan schlecht wäre, sondern wir brauchen mehr Zeit dafür. | está,era
+54 | En definitiva, el proyecto es viable siempre que contemos con el apoyo necesario. | Letztlich ist das Projekt machbar, sofern wir die nötige Unterstützung haben. | contamos,contaremos
+61 | Se acuerda por unanimidad aprobar el presupuesto para el próximo ejercicio. | Es wird einstimmig beschlossen, das Budget für das nächste Geschäftsjahr zu genehmigen. | acuerdan,acordó
+61 | El secretario hace constar que el presidente estuvo ausente durante la votación. | Der Schriftführer hält fest, dass der Vorsitzende während der Abstimmung abwesend war. | está,esté
+61 | Se somete a votación la propuesta y se aprueba por mayoría absoluta. | Der Vorschlag wird zur Abstimmung gestellt und mit absoluter Mehrheit angenommen. | aprueban,aprobó
+61 | Siendo las doce, el presidente levanta la sesión y agradece la asistencia. | Um zwölf schließt der Vorsitzende die Sitzung und dankt für die Teilnahme. | levantó,levante
+61 | Antes de que termine la sesión, quiero añadir un punto al orden del día. | Bevor die Sitzung endet, möchte ich einen Punkt zur Tagesordnung hinzufügen. | termina,terminó
+62 | Buscamos voluntarios que puedan dedicar dos horas a la semana al banco de alimentos. | Wir suchen Freiwillige, die der Tafel zwei Stunden pro Woche widmen können. | pueden,podían
+62 | Sea cual sea el resultado, seguiremos ayudando a las familias necesitadas. | Wie auch immer das Ergebnis ausfällt, wir helfen den bedürftigen Familien weiter. | es,fue
+62 | Quien quiera colaborar con la asociación puede escribirnos un correo. | Wer mit dem Verein zusammenarbeiten möchte, kann uns eine Mail schreiben. | quiere,quería
+62 | No creo que la campaña tenga éxito si no hacemos más difusión. | Ich glaube nicht, dass die Kampagne Erfolg hat, wenn wir sie nicht mehr verbreiten. | tiene,tuvo

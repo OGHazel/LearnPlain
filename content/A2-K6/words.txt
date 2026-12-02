@@ -1,0 +1,203 @@
+# ---- Restaurant (13)
+el menú del día | das Tagesmenü | Ch | 13 | El menú del día cuesta quince euros. | Das Tagesmenü kostet fünfzehn Euro. | id=menu_del_dia | mn=El menú del día: 3 Gänge, Getränk und Brot, mittags zu festem Preis.
+el primer plato | die Vorspeise | Ch | 13 | De primer plato quiero una sopa. | Als Vorspeise möchte ich eine Suppe. | id=primer_plato
+el segundo plato | der Hauptgang | Ch | 13 | De segundo plato quiero pescado. | Als Hauptgang möchte ich Fisch. | id=segundo_plato
+el plato | der Teller, das Gericht | N | 13 | El plato es muy grande. | Der Teller ist sehr groß.
+el postre | der Nachtisch | N | 13 | De postre quiero un helado. | Als Nachtisch möchte ich ein Eis.
+la bebida | das Getränk | N | 13 | La bebida es agua. | Das Getränk ist Wasser.
+la camarera | die Kellnerin | N | 13 | La camarera es muy simpática. | Die Kellnerin ist sehr nett. | id=camarera
+la propina | das Trinkgeld | N | 13 | Dejamos una propina. | Wir ließen Trinkgeld da. | mn=In Spanien gibt man nur kleine Beträge.
+la sopa | die Suppe | N | 13 | La sopa está caliente. | Die Suppe ist heiß.
+la ensalada | der Salat | N | 13 | De primero, una ensalada. | Als Vorspeise einen Salat.
+el filete | das Steak, das Filet | N | 13 | El filete está muy bueno. | Das Steak ist sehr gut.
+las patatas fritas | die Pommes | N | 13 | Quiero patatas fritas. | Ich möchte Pommes. | g=f | na | id=patatas_fritas
+la paella | die Paella | N | 13 | La paella es de Valencia. | Die Paella kommt aus Valencia. | t | e=🥘
+las tapas | die Tapas | N | 13 | Pedimos unas tapas. | Wir bestellten ein paar Tapas. | g=f | na | id=tapas
+la ración | die Portion | N | 13 | Una ración de jamón. | Eine Portion Schinken. | pl=las raciones
+el flan | der Karamellpudding | N | 13 | De postre, flan. | Als Nachtisch Flan. | t
+el helado | das Eis | N | 13 | Me gusta el helado de fresa. | Ich mag Erdbeereis. | e=🍦
+el pastel | der Kuchen | N | 13 | El pastel es muy dulce. | Der Kuchen ist sehr süß. | ff=Nicht „Pastell“: el pastel = Kuchen, Torte.
+la servilleta | die Serviette | N | 13 | Necesito una servilleta. | Ich brauche eine Serviette.
+el cuchillo | das Messer | N | 13,21 | Necesito un cuchillo. | Ich brauche ein Messer.
+el tenedor | die Gabel | N | 13 | El tenedor está sucio. | Die Gabel ist schmutzig. | pl=los tenedores
+la cuchara | der Löffel | N | 13 | Una cuchara, por favor. | Einen Löffel, bitte.
+la copa | das Glas (Stiel) | N | 13 | Una copa de vino tinto. | Ein Glas Rotwein.
+sucio | schmutzig | Adj | 13 | El vaso está sucio. | Das Glas ist schmutzig. | f=sucia
+la especialidad | die Spezialität | N | 13 | La especialidad es el pescado. | Die Spezialität ist Fisch.
+vegetariano | vegetarisch | Adj | 13 | Soy vegetariano. | Ich bin Vegetarier. | f=vegetariana
+picante | scharf | Adj | 13 | La salsa es muy picante. | Die Soße ist sehr scharf. | fm=picantes
+salado | salzig | Adj | 13 | La sopa está muy salada. | Die Suppe ist sehr salzig. | f=salada
+frito | gebraten, frittiert | Adj | 13 | El pescado frito está muy bueno. | Der frittierte Fisch ist sehr gut. | f=frita
+rico | lecker | Adj | 13 | La paella está muy rica. | Die Paella ist sehr lecker. | f=rica | mn=estar rico = lecker sein; ser rico = reich sein.
+delicioso | köstlich | Adj | 13 | El postre estaba delicioso. | Der Nachtisch war köstlich. | f=deliciosa
+la salsa | die Soße | N | 13 | La salsa es picante. | Die Soße ist scharf.
+la plancha | die Grillplatte | N | 13 | El pescado a la plancha. | Fisch vom Grill. | t
+a la plancha | gegrillt | Ch | 13 | Quiero el pescado a la plancha. | Ich möchte den Fisch gegrillt. | id=a_la_plancha
+recomendar | empfehlen | V | 13 | ¿Qué me recomienda? | Was empfehlen Sie mir? | vt=e→ie
+traer (restaurante) | bringen | V | 13 | ¿Me trae la cuenta? | Bringen Sie mir die Rechnung? | id=traer_restaurante
+invitar | einladen | V | 13 | Hoy invito yo. | Heute lade ich ein.
+incluir | enthalten | V | 13 | El menú incluye bebida. | Das Menü enthält ein Getränk. | fm=incluyo,incluyes,incluye,incluimos,incluís,incluyen
+compartir (plato) | teilen | V | 13 | Compartimos una ración. | Wir teilen uns eine Portion. | id=compartir_plato
+disfrutar | genießen | V | 13 | Disfruté mucho de la comida. | Ich genoss das Essen sehr.
+buen provecho | guten Appetit | Ch | 13 | ¡Buen provecho! | Guten Appetit! | id=buen_provecho
+salud (brindis) | Prost | Ch | 13 | ¡Salud! | Prost! | id=salud_brindis
+la cuenta, por favor | die Rechnung, bitte | Ch | 13 | La cuenta, por favor. | Die Rechnung, bitte. | id=la_cuenta_por_favor
+dividir la cuenta | die Rechnung teilen | Ch | 13 | ¿Podemos dividir la cuenta? | Können wir getrennt zahlen? | id=dividir_cuenta
+una mesa para dos | ein Tisch für zwei | Ch | 13 | Quiero una mesa para dos. | Ich möchte einen Tisch für zwei. | id=mesa_para_dos
+# ---- Arzt (15)
+la doctora | die Ärztin | N | 15 | La doctora habla alemán. | Die Ärztin spricht Deutsch. | id=doctora
+la consulta | die Sprechstunde, die Praxis | N | 15 | La consulta está en el centro. | Die Praxis ist im Zentrum.
+la cita | der Termin | N | 15 | Tengo cita con el médico. | Ich habe einen Arzttermin. | mn=cita = Termin; die romantische Verabredung heißt auch cita.
+pedir cita | einen Termin machen | Ch | 15 | Quiero pedir cita. | Ich möchte einen Termin machen. | id=pedir_cita
+el seguro | die Versicherung | N | 15 | Tengo seguro médico. | Ich habe eine Krankenversicherung. | t
+el paciente | der Patient | N | 15 | El paciente está en la consulta. | Der Patient ist in der Praxis. | f=la paciente
+el síntoma | das Symptom | N | 15 | Tengo un síntoma. | Ich habe ein Symptom. | pl=los síntomas | mn=el síntoma ist männlich (Wörter auf -ma).
+la gripe | die Grippe | N | 15 | Tengo gripe. | Ich habe Grippe.
+el catarro | der Schnupfen | N | 15 | Tengo catarro. | Ich habe einen Schnupfen.
+el brazo | der Arm | N | 15 | Me duele el brazo. | Mir tut der Arm weh.
+la pierna | das Bein | N | 15 | Me duele la pierna. | Mir tut das Bein weh.
+el cuello | der Hals, der Nacken | N | 15 | Me duele el cuello. | Mir tut der Nacken weh.
+la boca | der Mund | N | 15 | Abra la boca. | Öffnen Sie den Mund.
+el diente | der Zahn | N | 15 | Me duele un diente. | Mir tut ein Zahn weh.
+el oído | das Ohr (innen), das Gehör | N | 15 | Me duele el oído. | Mir tut das Ohr weh.
+la nariz | die Nase | N | 15 | Tengo la nariz roja. | Meine Nase ist rot. | pl=las narices
+la piel | die Haut | N | 15 | Tengo la piel roja. | Meine Haut ist rot. | pl=las pieles
+el corazón | das Herz | N | 15 | El corazón está bien. | Das Herz ist in Ordnung. | pl=los corazones
+el pecho | die Brust | N | 15 | Me duele el pecho. | Mir tut die Brust weh.
+la analítica | die Blutuntersuchung | N | 15 | Necesito una analítica. | Ich brauche eine Blutuntersuchung. | t
+la radiografía | das Röntgenbild | N | 15 | Hicieron una radiografía. | Man machte ein Röntgenbild. | t
+la herida | die Wunde | N | 15 | La herida es pequeña. | Die Wunde ist klein.
+grave | schwer, ernst | Adj | 15 | No es grave. | Es ist nicht schlimm. | fm=graves
+sano | gesund | Adj | 15 | Mi hijo está sano. | Mein Sohn ist gesund. | f=sana
+respirar | atmen | V | 15 | Respire, por favor. | Atmen Sie, bitte.
+toser | husten | V | 15 | Toso mucho por la noche. | Ich huste nachts viel.
+mejorar | besser werden | V | 15 | Me siento mejor, estoy mejorando. | Ich fühle mich besser, es wird besser.
+recuperarse | sich erholen | V | 15 | Me recuperé en una semana. | Ich erholte mich in einer Woche.
+marearse | schwindlig werden | V | 15 | Me mareo mucho. | Mir wird oft schwindlig.
+sentarse | sich setzen | V | 15 | Siéntese, por favor. | Setzen Sie sich, bitte. | vt=e→ie | fm=siéntese,siéntate,siento
+tumbarse | sich hinlegen | V | 15 | Túmbese aquí, por favor. | Legen Sie sich hierher, bitte. | fm=túmbese
+guardar cama | im Bett bleiben | Ch | 15 | Tiene que guardar cama. | Sie müssen im Bett bleiben. | id=guardar_cama
+desde hace | seit (Dauer) | Ch | 15 | Tengo fiebre desde hace tres días. | Ich habe seit drei Tagen Fieber. | id=desde_hace | mn=desde hace + Dauer = seit.
+desde cuándo | seit wann | Ch | 15 | ¿Desde cuándo tiene dolor? | Seit wann haben Sie Schmerzen? | id=desde_cuando
+en punto | Punkt, genau | Ch | 15 | La cita es a las diez en punto. | Der Termin ist Punkt zehn. | id=en_punto
+beber mucha agua | viel Wasser trinken | Ch | 15 | Tiene que beber mucha agua. | Sie müssen viel Wasser trinken. | id=beber_mucha_agua
+# ---- Kochen (21)
+el ingrediente | die Zutat | N | 21 | Necesito los ingredientes. | Ich brauche die Zutaten.
+la sartén | die Pfanne | N | 21 | Pon la sartén al fuego. | Stell die Pfanne aufs Feuer. | pl=las sartenes | mn=la sartén (f).
+la olla | der Topf | N | 21 | Echa el agua en la olla. | Gib das Wasser in den Topf.
+el fuego | das Feuer, die Flamme | N | 21 | Pon el fuego bajo. | Stell das Feuer klein. | mn=a fuego lento = bei kleiner Hitze.
+la pimienta | der Pfeffer | N | 21 | Añade sal y pimienta. | Gib Salz und Pfeffer dazu.
+el ajo | der Knoblauch | N | 21 | Corta el ajo. | Schneide den Knoblauch.
+la harina | das Mehl | N | 21 | Necesito harina. | Ich brauche Mehl.
+la cucharada | der Löffel (Menge) | N | 21 | Añade una cucharada de aceite. | Gib einen Löffel Öl dazu. | t
+el trozo | das Stück | N | 21 | Corta un trozo de queso. | Schneide ein Stück Käse ab.
+cortar | schneiden | V | 21 | Corta la cebolla. | Schneide die Zwiebel.
+pelar | schälen | V | 21 | Pela las patatas. | Schäle die Kartoffeln.
+lavar | waschen | V | 21 | Lava las verduras. | Wasche das Gemüse.
+mezclar | mischen | V | 21 | Mezcla los huevos con la harina. | Mische die Eier mit dem Mehl.
+añadir | hinzufügen | V | 21 | Añade un poco de sal. | Gib ein bisschen Salz dazu.
+echar | geben, werfen | V | 21 | Echa aceite en la sartén. | Gib Öl in die Pfanne.
+freír | braten, frittieren | V | 21 | Fríe las patatas. | Brate die Kartoffeln. | vt=e→i | fm=frío,fríes,fríe,freímos,freís,fríen,frito,frita
+hervir | kochen (Wasser) | V | 21 | El agua hierve. | Das Wasser kocht. | vt=e→ie
+cocer | garen | V | 21 | Cuece el arroz veinte minutos. | Gare den Reis zwanzig Minuten. | vt=o→ue | fm=cuezo,cueces,cuece,cocemos,cocéis,cuecen
+hornear | backen | V | 21 | Hornea el pastel una hora. | Backe den Kuchen eine Stunde.
+calentar | erhitzen | V | 21 | Calienta el aceite. | Erhitze das Öl. | vt=e→ie
+remover | umrühren | V | 21 | Remueve la sopa. | Rühre die Suppe um. | vt=o→ue
+a fuego lento | bei kleiner Hitze | Ch | 21 | Cuece la sopa a fuego lento. | Lass die Suppe auf kleiner Flamme garen. | id=a_fuego_lento
+listo | fertig, bereit | Adj | 21 | ¿Está lista la cena? | Ist das Abendessen fertig? | f=lista | mn=estar listo = fertig sein; ser listo = klug sein.
+crudo | roh | Adj | 21 | El pescado está crudo. | Der Fisch ist roh. | f=cruda
+suficiente | genug | Adj | 21 | Es suficiente. | Das reicht. | fm=suficientes
+la receta (cocina) | das Kochrezept | N | 21 | Es una receta fácil. | Es ist ein einfaches Rezept. | id=receta_cocina
+el delantal | die Schürze | N | 21 | Pon el delantal. | Zieh die Schürze an. | t
+# ---- Kindheit und Lebenslauf (24)
+la infancia | die Kindheit | N | 24 | Mi infancia fue feliz. | Meine Kindheit war glücklich.
+de pequeño | als Kind | Ch | 24 | De pequeño vivía en un pueblo. | Als Kind wohnte ich in einem Dorf. | id=de_pequeno | f=de pequeña
+el colegio | die Schule | N | 24 | Iba al colegio a pie. | Ich ging zu Fuß zur Schule. | syn=la escuela | ff=Nicht „Kollege“ oder „College“: el colegio = Schule.
+la escuela | die Schule | N | 24 | Mi escuela estaba cerca. | Meine Schule war in der Nähe. | mn=el colegio = Schule allgemein; la escuela = Grundschule oder Fachschule.
+el instituto | das Gymnasium | N | 24 | Estudié en el instituto de mi barrio. | Ich besuchte das Gymnasium in meinem Viertel. | mn=el instituto (Sekundarstufe) in Spanien. | ff=Nicht „Institut“: el instituto = weiterführende Schule (Gymnasium).
+la universidad | die Universität | N | 24 | Estudié en la universidad. | Ich studierte an der Universität.
+la carrera | das Studium, die Laufbahn | N | 24 | Hice la carrera de ingeniero. | Ich studierte Ingenieurwesen. | mn=hacer la carrera = studieren. | ff=Nicht „Karriere“: la carrera = Studium oder Rennen. Die Karriere heißt la trayectoria.
+el título | der Abschluss, der Titel | N | 24 | Tengo el título de ingeniero. | Ich habe den Abschluss als Ingenieur.
+el recuerdo | die Erinnerung | N | 24 | Tengo buenos recuerdos. | Ich habe gute Erinnerungen. | mn=el recuerdo = Erinnerung; als Mitbringsel auch Souvenir.
+la vida | das Leben | N | 24 | Mi vida es muy tranquila. | Mein Leben ist sehr ruhig.
+el juego | das Spiel | N | 24 | El juego era muy divertido. | Das Spiel war sehr lustig. | mn=el juego (Spielen); el partido = Wettkampf.
+el juguete | das Spielzeug | N | 24 | Tenía muchos juguetes. | Ich hatte viel Spielzeug.
+la empresa | das Unternehmen | N | 24 | Trabajo en una empresa grande. | Ich arbeite in einem großen Unternehmen. | pl=las empresas
+la experiencia | die Erfahrung | N | 24 | Tengo mucha experiencia. | Ich habe viel Erfahrung.
+el currículum | der Lebenslauf | N | 24 | Mi currículum tiene dos páginas. | Mein Lebenslauf hat zwei Seiten. | syn=el CV
+la página | die Seite | N | 24 | Leí la página tres. | Ich las Seite drei.
+el idioma | die Sprache | N | 24 | Hablo tres idiomas. | Ich spreche drei Sprachen. | mn=el idioma ist männlich (Wörter auf -ma).
+la lengua | die Sprache, die Zunge | N | 24 | El español es mi segunda lengua. | Spanisch ist meine zweite Sprache.
+nacer | geboren werden | V | 24 | Nací en Hamburgo. | Ich wurde in Hamburg geboren. | fm=nazco,naces,nace,nacemos,nacéis,nacen
+crecer | aufwachsen | V | 24 | Crecí en un pueblo. | Ich bin in einem Dorf aufgewachsen. | fm=crezco,creces,crece,crecemos,crecéis,crecen
+aprender | lernen | V | 24 | Aprendí español en Valencia. | Ich lernte Spanisch in Valencia.
+mudarse | umziehen | V | 24 | Me mudé a Madrid. | Ich zog nach Madrid um.
+casarse | heiraten | V | 24 | Me casé hace dos años. | Ich habe vor zwei Jahren geheiratet.
+trabajar como | arbeiten als | Ch | 24 | Trabajé como camarero. | Ich arbeitete als Kellner. | id=trabajar_como
+dejar (trabajo) | kündigen, verlassen | V | 24 | Dejé el trabajo en abril. | Ich verließ die Stelle im April. | id=dejar_trabajo
+todos los días | jeden Tag | Ch | 24 | Todos los días iba al colegio. | Jeden Tag ging ich zur Schule. | id=todos_los_dias
+a menudo | oft | Ch | 24 | A menudo jugaba en la calle. | Oft spielte ich auf der Straße. | id=a_menudo
+muchas veces | oft | Ch | 24 | Muchas veces cenábamos fuera. | Oft aßen wir auswärts. | id=muchas_veces
+entonces (antes) | damals | Adv | 24 | Entonces vivía en un pueblo. | Damals wohnte ich in einem Dorf. | id=entonces_antes
+en aquella época | damals | Ch | 24 | En aquella época no había móviles. | Damals gab es keine Handys. | id=en_aquella_epoca
+la época | die Zeit, die Epoche | N | 24 | Fue una época feliz. | Es war eine glückliche Zeit.
+ya no | nicht mehr | Ch | 24 | Ya no vivo allí. | Ich wohne nicht mehr dort. | id=ya_no
+# ---- Ergänzungen (Essen, Körper, Alltag)
+el aperitivo | der Aperitif, der Snack | N | 13 | Tomamos un aperitivo antes de comer. | Wir nahmen vor dem Essen einen Aperitif. | mn=el aperitivo = Häppchen vor dem Mittagessen.
+la ternera | das Rindfleisch | N | 13 | La ternera está muy rica. | Das Rindfleisch ist sehr lecker.
+el cerdo | das Schweinefleisch | N | 13 | No como cerdo. | Ich esse kein Schweinefleisch. | mn=el cerdo = Schwein und Fleisch.
+el cordero | das Lamm | N | 13 | El cordero está muy bueno. | Das Lamm ist sehr gut.
+las gambas | die Garnelen | N | 13 | Pedimos gambas a la plancha. | Wir bestellten gegrillte Garnelen. | g=f | na | id=gambas | e=🦐
+el marisco | die Meeresfrüchte | N | 13 | Me gusta el marisco. | Ich mag Meeresfrüchte.
+la merluza | der Seehecht | N | 13 | La merluza está fresca. | Der Seehecht ist frisch. | t
+el atún | der Thunfisch | N | 13 | Una ensalada con atún. | Ein Salat mit Thunfisch. | pl=los atunes
+el salmón | der Lachs | N | 13 | El salmón es muy caro. | Der Lachs ist sehr teuer. | pl=los salmones
+las lentejas | die Linsen | N | 13 | Me gustan las lentejas. | Ich mag Linsen. | g=f | na | id=lentejas
+los garbanzos | die Kichererbsen | N | 13 | El plato lleva garbanzos. | Das Gericht enthält Kichererbsen. | g=m | na | id=garbanzos
+el champiñón | der Champignon | N | 21 | Corta los champiñones. | Schneide die Champignons. | pl=los champiñones
+el pepino | die Gurke | N | 21 | Pela el pepino. | Schäle die Gurke.
+la miel | der Honig | N | 21 | Quiero pan con miel. | Ich möchte Brot mit Honig.
+la nata | die Sahne | N | 21 | Añade un poco de nata. | Gib ein bisschen Sahne dazu.
+el chocolate | die Schokolade | N | 13 | Me encanta el chocolate. | Ich liebe Schokolade. | e=🍫
+la galleta | der Keks | N | 21 | Compré unas galletas. | Ich kaufte ein paar Kekse.
+el sabor | der Geschmack | N | 21 | El sabor es muy bueno. | Der Geschmack ist sehr gut. | pl=los sabores
+el vinagre | der Essig | N | 21 | Echa un poco de vinagre. | Gib ein bisschen Essig dazu.
+el desayuno (hotel) | das Frühstücksbuffet | N | 13 | El desayuno está incluido. | Das Frühstück ist inklusive. | id=desayuno_hotel
+el hospital | das Krankenhaus | N | 15 | Fui al hospital. | Ich ging ins Krankenhaus.
+la urgencia | der Notfall | N | 15 | Fue una urgencia. | Es war ein Notfall. | t | pl=las urgencias
+la salud | die Gesundheit | N | 15 | La salud es muy importante. | Die Gesundheit ist sehr wichtig.
+el ejercicio | die Übung, die Bewegung | N | 15 | Hago ejercicio cada día. | Ich bewege mich jeden Tag.
+el estrés | der Stress | N | 15 | Tengo mucho estrés en el trabajo. | Ich habe viel Stress bei der Arbeit.
+la sangre | das Blut | N | 15 | Hicieron una analítica de sangre. | Man machte eine Blutuntersuchung.
+el hueso | der Knochen | N | 15 | Me duele un hueso. | Mir tut ein Knochen weh.
+ponerse | anziehen, werden | V | 15,24 | Me pongo la chaqueta. | Ich ziehe die Jacke an. | fm=puse,pongo,pone,ponemos,ponen | mn=ponerse + Kleidung; ponerse + Adj = werden.
+quitarse | ausziehen | V | 15 | Quítese la camisa, por favor. | Ziehen Sie das Hemd aus, bitte. | fm=quítese,quítate
+lavarse | sich waschen | V | 15 | Me lavo las manos. | Ich wasche mir die Hände.
+acordarse | sich erinnern | V | 24 | Me acuerdo de mi infancia. | Ich erinnere mich an meine Kindheit. | vt=o→ue
+preocuparse | sich Sorgen machen | V | 15 | No se preocupe. | Machen Sie sich keine Sorgen. | fm=preocupe,preocupes
+deber | müssen, schulden | V | 15 | Debes beber mucha agua. | Du musst viel Wasser trinken. | mn=deber + Infinitiv = sollen/müssen (milder als tener que).
+conseguir | schaffen, erreichen | V | 24 | Conseguí un buen trabajo. | Ich bekam eine gute Stelle. | vt=e→i
+intentar | versuchen | V | 24 | Intenté hablar español. | Ich versuchte, Spanisch zu sprechen.
+ofrecer | anbieten | V | 13 | Me ofreció un café. | Er bot mir einen Kaffee an. | fm=ofrezco,ofreces,ofrece,ofrecemos,ofrecéis,ofrecen
+cantar | singen | V | 24 | Cantábamos en el coche. | Wir sangen im Auto.
+reír | lachen | V | 24 | Nos reímos mucho. | Wir lachten viel. | vt=e→i | fm=río,ríes,ríe,reímos,reís,ríen,reímos
+llorar | weinen | V | 24 | El bebé llora. | Das Baby weint.
+montar | reiten, fahren | V | 24 | Montaba en bici con mis amigos. | Ich fuhr mit meinen Freunden Rad.
+la formación | die Ausbildung | N | 24 | Mi formación es de ingeniero. | Meine Ausbildung ist Ingenieur.
+el curso | der Kurs | N | 24 | Hice un curso de español. | Ich machte einen Spanischkurs.
+el jefe | der Chef | N | 24 | Mi jefe es muy simpático. | Mein Chef ist sehr nett. | f=la jefa
+el cliente | der Kunde | N | 24 | El cliente espera. | Der Kunde wartet. | f=la clienta
+la jornada | der Arbeitstag | N | 24 | La jornada empieza a las ocho. | Der Arbeitstag beginnt um acht. | t
+el idioma (nivel) | die Sprachkenntnis | N | 24 | Mi nivel de español es bueno. | Mein Spanischniveau ist gut. | id=nivel_idioma
+el nivel | das Niveau | N | 24 | Mi nivel es bueno. | Mein Niveau ist gut. | pl=los niveles
+la beca | das Stipendium | N | 24 | Tuve una beca. | Ich hatte ein Stipendium. | t
+el trabajo (puesto) | die Stelle | N | 24 | Busco un trabajo nuevo. | Ich suche eine neue Stelle. | id=trabajo_puesto
+tranquilamente | in Ruhe | Adv | 21 | Comimos tranquilamente. | Wir aßen in Ruhe.
+solo (adj) | allein | Adj | 24 | Vivía solo. | Ich wohnte allein. | f=sola | id=solo_adj
+cuando era niño | als ich ein Kind war | Ch | 24 | Cuando era niño, jugaba mucho. | Als ich Kind war, spielte ich viel. | id=cuando_era_nino
+
+# ---- False Friends
+embarazada | schwanger | Adj | 15 | Mi hermana está embarazada. | Meine Schwester ist schwanger. | ff=Nicht „verlegen“ (engl. embarrassed): embarazada = schwanger. Verlegen = avergonzado.
+constipado | erkältet | Adj | 15 | Estoy constipado. | Ich bin erkältet. | f=constipada | ff=Nicht „verstopft“: constipado = erkältet.
+el mantel | die Tischdecke | N | 21 | El mantel está en la mesa. | Die Tischdecke liegt auf dem Tisch. | pl=los manteles | ff=Nicht „Mantel“: el mantel = Tischdecke. Der Mantel heißt el abrigo.
+la tapa | das Häppchen, der Deckel | N | 13 | Pedimos unas tapas. | Wir bestellen ein paar Häppchen. | ff=Nicht „Tapete“: la tapa = Häppchen oder Deckel.

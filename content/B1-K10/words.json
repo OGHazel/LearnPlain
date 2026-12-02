@@ -1,0 +1,4950 @@
+[
+ {
+  "id": "vuelo",
+  "es": "el vuelo",
+  "de": [
+   "der Flug"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El vuelo sale a las ocho.",
+   "Der Flug geht um acht."
+  ]
+ },
+ {
+  "id": "avion",
+  "es": "el avión",
+  "de": [
+   "das Flugzeug"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los aviones",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El avión llega tarde.",
+   "Das Flugzeug kommt spät."
+  ],
+  "e": "✈️"
+ },
+ {
+  "id": "aerolinea",
+  "es": "la aerolínea",
+  "de": [
+   "die Fluggesellschaft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La aerolínea cancela el vuelo.",
+   "Die Fluggesellschaft streicht den Flug."
+  ]
+ },
+ {
+  "id": "puerta_de_embarque",
+  "es": "la puerta de embarque",
+  "de": [
+   "das Gate"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La puerta de embarque es la doce.",
+   "Das Gate ist die zwölf."
+  ]
+ },
+ {
+  "id": "embarque",
+  "es": "el embarque",
+  "de": [
+   "das Boarding"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El embarque empieza a las siete.",
+   "Das Boarding beginnt um sieben."
+  ]
+ },
+ {
+  "id": "tarjeta_de_embarque",
+  "es": "la tarjeta de embarque",
+  "de": [
+   "die Bordkarte"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo la tarjeta de embarque en el móvil.",
+   "Ich habe die Bordkarte auf dem Handy."
+  ]
+ },
+ {
+  "id": "control_de_seguridad",
+  "es": "el control de seguridad",
+  "de": [
+   "die Sicherheitskontrolle"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El control de seguridad es lento.",
+   "Die Sicherheitskontrolle ist langsam."
+  ]
+ },
+ {
+  "id": "seguridad",
+  "es": "la seguridad",
+  "de": [
+   "die Sicherheit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La seguridad es muy importante.",
+   "Sicherheit ist sehr wichtig."
+  ]
+ },
+ {
+  "id": "aduana",
+  "es": "la aduana",
+  "de": [
+   "der Zoll"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Paso por la aduana.",
+   "Ich gehe durch den Zoll."
+  ]
+ },
+ {
+  "id": "facturacion",
+  "es": "la facturación",
+  "de": [
+   "der Check-in (Gepäck)"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las facturaciones",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La facturación abre a las cinco.",
+   "Der Check-in öffnet um fünf."
+  ]
+ },
+ {
+  "id": "facturar",
+  "es": "facturar",
+  "de": [
+   "aufgeben (Gepäck)"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero facturar la maleta.",
+   "Ich möchte den Koffer aufgeben."
+  ]
+ },
+ {
+  "id": "escala",
+  "es": "la escala",
+  "de": [
+   "der Zwischenstopp"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El vuelo tiene una escala en Madrid.",
+   "Der Flug hat einen Zwischenstopp in Madrid."
+  ]
+ },
+ {
+  "id": "cancelacion",
+  "es": "la cancelación",
+  "de": [
+   "die Stornierung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las cancelaciones",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una cancelación del vuelo.",
+   "Der Flug wurde gestrichen."
+  ]
+ },
+ {
+  "id": "reembolso",
+  "es": "el reembolso",
+  "de": [
+   "die Erstattung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero un reembolso.",
+   "Ich möchte eine Erstattung."
+  ]
+ },
+ {
+  "id": "reembolsar",
+  "es": "reembolsar",
+  "de": [
+   "erstatten"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me van a reembolsar el billete.",
+   "Man wird mir die Fahrkarte erstatten."
+  ]
+ },
+ {
+  "id": "indemnizacion",
+  "es": "la indemnización",
+  "de": [
+   "die Entschädigung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las indemnizaciones",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido una indemnización.",
+   "Ich verlange eine Entschädigung."
+  ]
+ },
+ {
+  "id": "huelga",
+  "es": "la huelga",
+  "de": [
+   "der Streik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una huelga de trenes.",
+   "Es gibt einen Bahnstreik."
+  ]
+ },
+ {
+  "id": "extraviar",
+  "es": "extraviar",
+  "de": [
+   "verlieren (Gepäck)"
+  ],
+  "wt": "V",
+  "forms": [
+   "extravío",
+   "extravías",
+   "extravía",
+   "extraviaron"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Extraviaron mi maleta.",
+   "Man hat meinen Koffer verloren."
+  ]
+ },
+ {
+  "id": "objeto_perdido",
+  "es": "el objeto perdido",
+  "de": [
+   "der Fundgegenstand"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un objeto perdido.",
+   "Es gibt einen Fundgegenstand."
+  ]
+ },
+ {
+  "id": "perdido",
+  "es": "perdido",
+  "de": [
+   "verloren"
+  ],
+  "wt": "Adj",
+  "f": "perdida",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La maleta está perdida.",
+   "Der Koffer ist verloren."
+  ]
+ },
+ {
+  "id": "despegue",
+  "es": "el despegue",
+  "de": [
+   "der Start"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El despegue es a las ocho.",
+   "Der Start ist um acht."
+  ]
+ },
+ {
+  "id": "aterrizaje",
+  "es": "el aterrizaje",
+  "de": [
+   "die Landung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El aterrizaje fue muy suave.",
+   "Die Landung war sehr sanft."
+  ]
+ },
+ {
+  "id": "aterrizar",
+  "es": "aterrizar",
+  "de": [
+   "landen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El avión aterrizó a las diez.",
+   "Das Flugzeug landete um zehn."
+  ]
+ },
+ {
+  "id": "despegar",
+  "es": "despegar",
+  "de": [
+   "starten"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El avión despegó con retraso.",
+   "Das Flugzeug startete verspätet."
+  ]
+ },
+ {
+  "id": "cinturon",
+  "es": "el cinturón",
+  "de": [
+   "der Gürtel, Sicherheitsgurt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los cinturones",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cinturón es negro.",
+   "Der Gürtel ist schwarz."
+  ]
+ },
+ {
+  "id": "recogida_equipajes",
+  "es": "la recogida de equipajes",
+  "de": [
+   "die Gepäckausgabe"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La recogida de equipajes está abajo.",
+   "Die Gepäckausgabe ist unten."
+  ]
+ },
+ {
+  "id": "alquilar_coche",
+  "es": "alquilar un coche",
+  "de": [
+   "ein Auto mieten"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero alquilar un coche.",
+   "Ich möchte ein Auto mieten."
+  ]
+ },
+ {
+  "id": "gasolina",
+  "es": "la gasolina",
+  "de": [
+   "das Benzin"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito gasolina.",
+   "Ich brauche Benzin."
+  ]
+ },
+ {
+  "id": "gasolinera",
+  "es": "la gasolinera",
+  "de": [
+   "die Tankstelle"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La gasolinera está cerca.",
+   "Die Tankstelle ist in der Nähe."
+  ]
+ },
+ {
+  "id": "repostar",
+  "es": "repostar",
+  "de": [
+   "tanken"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo que repostar.",
+   "Ich muss tanken."
+  ]
+ },
+ {
+  "id": "neumatico",
+  "es": "el neumático",
+  "de": [
+   "der Reifen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El neumático está pinchado.",
+   "Der Reifen ist platt."
+  ]
+ },
+ {
+  "id": "pinchar",
+  "es": "pinchar",
+  "de": [
+   "platt gehen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pinchó una rueda.",
+   "Ein Reifen ging platt."
+  ]
+ },
+ {
+  "id": "rueda",
+  "es": "la rueda",
+  "de": [
+   "das Rad"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La rueda está rota.",
+   "Das Rad ist kaputt."
+  ]
+ },
+ {
+  "id": "grua",
+  "es": "la grúa",
+  "de": [
+   "der Abschleppwagen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llamé a la grúa.",
+   "Ich rief den Abschleppwagen."
+  ]
+ },
+ {
+  "id": "taller",
+  "es": "el taller",
+  "de": [
+   "die Werkstatt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El coche está en el taller.",
+   "Das Auto ist in der Werkstatt."
+  ]
+ },
+ {
+  "id": "mecanico",
+  "es": "el mecánico",
+  "de": [
+   "der Mechaniker"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la mecánica",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El mecánico revisa el motor.",
+   "Der Mechaniker prüft den Motor."
+  ]
+ },
+ {
+  "id": "motor",
+  "es": "el motor",
+  "de": [
+   "der Motor"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los motores",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El motor no arranca.",
+   "Der Motor springt nicht an."
+  ]
+ },
+ {
+  "id": "freno",
+  "es": "el freno",
+  "de": [
+   "die Bremse"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El freno no funciona.",
+   "Die Bremse funktioniert nicht."
+  ]
+ },
+ {
+  "id": "arrancar",
+  "es": "arrancar",
+  "de": [
+   "anspringen, starten"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El coche no arranca.",
+   "Das Auto springt nicht an."
+  ]
+ },
+ {
+  "id": "carretera",
+  "es": "la carretera",
+  "de": [
+   "die Landstraße"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La carretera está cerrada.",
+   "Die Straße ist gesperrt."
+  ]
+ },
+ {
+  "id": "autopista",
+  "es": "la autopista",
+  "de": [
+   "die Autobahn"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy por la autopista.",
+   "Ich fahre auf der Autobahn."
+  ]
+ },
+ {
+  "id": "peaje",
+  "es": "el peaje",
+  "de": [
+   "die Maut"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El peaje es caro.",
+   "Die Maut ist teuer."
+  ]
+ },
+ {
+  "id": "carne_de_conducir",
+  "es": "el carné de conducir",
+  "de": [
+   "der Führerschein"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo el carné de conducir.",
+   "Ich habe den Führerschein."
+  ]
+ },
+ {
+  "id": "conducir",
+  "es": "conducir",
+  "de": [
+   "fahren (Auto)"
+  ],
+  "wt": "V",
+  "forms": [
+   "conduzco",
+   "conduces",
+   "conduce",
+   "conducimos",
+   "conducen"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Conduzco desde hace diez años.",
+   "Ich fahre seit zehn Jahren Auto."
+  ]
+ },
+ {
+  "id": "trafico",
+  "es": "el tráfico",
+  "de": [
+   "der Verkehr"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay mucho tráfico.",
+   "Es gibt viel Verkehr."
+  ]
+ },
+ {
+  "id": "multa",
+  "es": "la multa",
+  "de": [
+   "der Strafzettel"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me pusieron una multa.",
+   "Man gab mir einen Strafzettel."
+  ]
+ },
+ {
+  "id": "aparcar",
+  "es": "aparcar",
+  "de": [
+   "parken"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No puedo aparcar aquí.",
+   "Ich kann hier nicht parken."
+  ],
+  "mn": "aparcar (ES) = estacionar (Lat.am.)"
+ },
+ {
+  "id": "desvio",
+  "es": "el desvío",
+  "de": [
+   "die Umleitung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un desvío por la obra.",
+   "Es gibt eine Umleitung wegen der Baustelle."
+  ]
+ },
+ {
+  "id": "obra",
+  "es": "la obra",
+  "de": [
+   "die Baustelle, das Werk"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay obras en la calle.",
+   "Auf der Straße sind Bauarbeiten."
+  ]
+ },
+ {
+  "id": "ya_habia_salido",
+  "es": "ya había salido",
+  "de": [
+   "war schon abgefahren"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tren ya había salido.",
+   "Der Zug war schon abgefahren."
+  ],
+  "mn": "ya había + Partizip = Vorvergangenheit."
+ },
+ {
+  "id": "cuando_llegue",
+  "es": "cuando llegué",
+  "de": [
+   "als ich ankam"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cuando llegué, el vuelo ya había salido.",
+   "Als ich ankam, war der Flug schon weg."
+  ]
+ },
+ {
+  "id": "todavia_no_habia",
+  "es": "todavía no había",
+  "de": [
+   "war noch nicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Todavía no había llegado.",
+   "Er war noch nicht angekommen."
+  ]
+ },
+ {
+  "id": "hasta_entonces",
+  "es": "hasta entonces",
+  "de": [
+   "bis dahin"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hasta entonces no había problemas.",
+   "Bis dahin gab es keine Probleme."
+  ]
+ },
+ {
+  "id": "aquel_dia",
+  "es": "aquel día",
+  "de": [
+   "an jenem Tag"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Aquel día perdí el vuelo.",
+   "An jenem Tag verpasste ich den Flug."
+  ]
+ },
+ {
+  "id": "en_ese_momento",
+  "es": "en ese momento",
+  "de": [
+   "in diesem Moment"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En ese momento llegó el taxi.",
+   "In diesem Moment kam das Taxi."
+  ]
+ },
+ {
+  "id": "turbulencia",
+  "es": "la turbulencia",
+  "de": [
+   "die Turbulenz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hubo turbulencias.",
+   "Es gab Turbulenzen."
+  ]
+ },
+ {
+  "id": "pasillo_avion",
+  "es": "el pasillo (avión)",
+  "de": [
+   "der Gang"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Prefiero el pasillo.",
+   "Ich bevorzuge den Gang."
+  ]
+ },
+ {
+  "id": "urgencias_sala",
+  "es": "urgencias",
+  "de": [
+   "die Notaufnahme"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fui a urgencias.",
+   "Ich ging in die Notaufnahme."
+  ]
+ },
+ {
+  "id": "ambulancia",
+  "es": "la ambulancia",
+  "de": [
+   "der Krankenwagen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llamaron a una ambulancia.",
+   "Man rief einen Krankenwagen."
+  ]
+ },
+ {
+  "id": "accidente",
+  "es": "el accidente",
+  "de": [
+   "der Unfall"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tuve un accidente.",
+   "Ich hatte einen Unfall."
+  ]
+ },
+ {
+  "id": "caida",
+  "es": "la caída",
+  "de": [
+   "der Sturz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fue una caída fuerte.",
+   "Es war ein schwerer Sturz."
+  ]
+ },
+ {
+  "id": "caerse",
+  "es": "caerse",
+  "de": [
+   "hinfallen"
+  ],
+  "wt": "V",
+  "forms": [
+   "me caigo",
+   "me caí",
+   "cayó",
+   "cayeron",
+   "caído"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me caí en la calle.",
+   "Ich fiel auf der Straße hin."
+  ]
+ },
+ {
+  "id": "fractura",
+  "es": "la fractura",
+  "de": [
+   "der Bruch"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene una fractura en el brazo.",
+   "Er hat einen Armbruch."
+  ]
+ },
+ {
+  "id": "esguince",
+  "es": "el esguince",
+  "de": [
+   "die Verstauchung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Tengo un esguince en el pie.",
+   "Ich habe eine Verstauchung am Fuß."
+  ]
+ },
+ {
+  "id": "golpe",
+  "es": "el golpe",
+  "de": [
+   "der Schlag, Stoß"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me di un golpe en la cabeza.",
+   "Ich stieß mir den Kopf."
+  ]
+ },
+ {
+  "id": "sangrar",
+  "es": "sangrar",
+  "de": [
+   "bluten"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La herida sangra.",
+   "Die Wunde blutet."
+  ]
+ },
+ {
+  "id": "inyeccion",
+  "es": "la inyección",
+  "de": [
+   "die Spritze"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las inyecciones",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me pusieron una inyección.",
+   "Man gab mir eine Spritze."
+  ]
+ },
+ {
+  "id": "vacuna",
+  "es": "la vacuna",
+  "de": [
+   "die Impfung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo todas las vacunas.",
+   "Ich habe alle Impfungen."
+  ]
+ },
+ {
+  "id": "enfermero",
+  "es": "el enfermero",
+  "de": [
+   "der Pfleger"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la enfermera",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La enfermera es muy amable.",
+   "Die Krankenschwester ist sehr freundlich."
+  ]
+ },
+ {
+  "id": "amable",
+  "es": "amable",
+  "de": [
+   "freundlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "amables"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El médico es muy amable.",
+   "Der Arzt ist sehr freundlich."
+  ]
+ },
+ {
+  "id": "operacion",
+  "es": "la operación",
+  "de": [
+   "die Operation"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las operaciones",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La operación fue bien.",
+   "Die Operation verlief gut."
+  ]
+ },
+ {
+  "id": "operar",
+  "es": "operar",
+  "de": [
+   "operieren"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Lo operaron ayer.",
+   "Man operierte ihn gestern."
+  ]
+ },
+ {
+  "id": "ingreso",
+  "es": "el ingreso",
+  "de": [
+   "die Aufnahme"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ingreso fue por la noche.",
+   "Die Aufnahme war nachts."
+  ]
+ },
+ {
+  "id": "ingresar",
+  "es": "ingresar",
+  "de": [
+   "einliefern, einzahlen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Lo ingresaron en el hospital.",
+   "Man lieferte ihn ins Krankenhaus ein."
+  ]
+ },
+ {
+  "id": "dar_de_alta",
+  "es": "dar de alta",
+  "de": [
+   "entlassen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me dieron de alta hoy.",
+   "Man entließ mich heute."
+  ]
+ },
+ {
+  "id": "baja",
+  "es": "la baja",
+  "de": [
+   "die Krankschreibung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo la baja por enfermedad.",
+   "Ich bin krankgeschrieben."
+  ],
+  "mn": "estar de baja = krankgeschrieben sein."
+ },
+ {
+  "id": "enfermedad",
+  "es": "la enfermedad",
+  "de": [
+   "die Krankheit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las enfermedades",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La enfermedad es leve.",
+   "Die Krankheit ist leicht."
+  ]
+ },
+ {
+  "id": "informe_medico",
+  "es": "el informe médico",
+  "de": [
+   "der Arztbericht"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito el informe médico.",
+   "Ich brauche den Arztbericht."
+  ]
+ },
+ {
+  "id": "informe",
+  "es": "el informe",
+  "de": [
+   "der Bericht"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los informes",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El informe llega mañana.",
+   "Der Bericht kommt morgen."
+  ]
+ },
+ {
+  "id": "poliza",
+  "es": "la póliza",
+  "de": [
+   "die Police"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La póliza cubre el viaje.",
+   "Die Police deckt die Reise ab."
+  ]
+ },
+ {
+  "id": "seguro_de_viaje",
+  "es": "el seguro de viaje",
+  "de": [
+   "die Reiseversicherung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo seguro de viaje.",
+   "Ich habe eine Reiseversicherung."
+  ]
+ },
+ {
+  "id": "franquicia",
+  "es": "la franquicia",
+  "de": [
+   "der Selbstbehalt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La franquicia es de cien euros.",
+   "Der Selbstbehalt beträgt hundert Euro."
+  ]
+ },
+ {
+  "id": "prima",
+  "es": "la prima",
+  "de": [
+   "die Prämie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La prima es muy cara.",
+   "Die Prämie ist sehr teuer."
+  ]
+ },
+ {
+  "id": "siniestro",
+  "es": "el siniestro",
+  "de": [
+   "der Versicherungsfall"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hay un siniestro.",
+   "Es gibt einen Versicherungsfall."
+  ]
+ },
+ {
+  "id": "cubrir",
+  "es": "cubrir",
+  "de": [
+   "abdecken"
+  ],
+  "wt": "V",
+  "forms": [
+   "cubro",
+   "cubres",
+   "cubre",
+   "cubrimos",
+   "cubren",
+   "cubierto"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El seguro cubre los gastos.",
+   "Die Versicherung deckt die Kosten ab."
+  ]
+ },
+ {
+  "id": "asegurar",
+  "es": "asegurar",
+  "de": [
+   "versichern"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero asegurar el coche.",
+   "Ich möchte das Auto versichern."
+  ]
+ },
+ {
+  "id": "asegurado",
+  "es": "asegurado",
+  "de": [
+   "versichert"
+  ],
+  "wt": "Adj",
+  "f": "asegurada",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy asegurado.",
+   "Ich bin versichert."
+  ]
+ },
+ {
+  "id": "titular",
+  "es": "el titular",
+  "de": [
+   "der Inhaber"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la titular",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy el titular de la póliza.",
+   "Ich bin der Policeninhaber."
+  ]
+ },
+ {
+  "id": "testigo",
+  "es": "el testigo",
+  "de": [
+   "der Zeuge"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la testigo",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un testigo.",
+   "Es gibt einen Zeugen."
+  ]
+ },
+ {
+  "id": "lesion",
+  "es": "la lesión",
+  "de": [
+   "die Verletzung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las lesiones",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene una lesión en la pierna.",
+   "Er hat eine Beinverletzung."
+  ]
+ },
+ {
+  "id": "herido",
+  "es": "herido",
+  "de": [
+   "verletzt"
+  ],
+  "wt": "Adj",
+  "f": "herida",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay dos heridos.",
+   "Es gibt zwei Verletzte."
+  ]
+ },
+ {
+  "id": "leve",
+  "es": "leve",
+  "de": [
+   "leicht"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "leves"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La lesión es leve.",
+   "Die Verletzung ist leicht."
+  ]
+ },
+ {
+  "id": "inconsciente",
+  "es": "inconsciente",
+  "de": [
+   "bewusstlos"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "inconscientes"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estaba inconsciente.",
+   "Er war bewusstlos."
+  ]
+ },
+ {
+  "id": "alergico",
+  "es": "alérgico",
+  "de": [
+   "allergisch"
+  ],
+  "wt": "Adj",
+  "f": "alérgica",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy alérgico al pescado.",
+   "Ich bin allergisch gegen Fisch."
+  ]
+ },
+ {
+  "id": "medicamento",
+  "es": "el medicamento",
+  "de": [
+   "das Medikament"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tomo un medicamento.",
+   "Ich nehme ein Medikament."
+  ]
+ },
+ {
+  "id": "dosis",
+  "es": "la dosis",
+  "de": [
+   "die Dosis"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las dosis",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La dosis es de una pastilla.",
+   "Die Dosis ist eine Tablette."
+  ]
+ },
+ {
+  "id": "tratamiento",
+  "es": "el tratamiento",
+  "de": [
+   "die Behandlung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tratamiento dura una semana.",
+   "Die Behandlung dauert eine Woche."
+  ]
+ },
+ {
+  "id": "efectos_secundarios",
+  "es": "los efectos secundarios",
+  "de": [
+   "die Nebenwirkungen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene efectos secundarios.",
+   "Es hat Nebenwirkungen."
+  ]
+ },
+ {
+  "id": "efecto",
+  "es": "el efecto",
+  "de": [
+   "die Wirkung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El efecto es rápido.",
+   "Die Wirkung ist schnell."
+  ]
+ },
+ {
+  "id": "pomada",
+  "es": "la pomada",
+  "de": [
+   "die Salbe"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me puse una pomada.",
+   "Ich trug eine Salbe auf."
+  ]
+ },
+ {
+  "id": "venda",
+  "es": "la venda",
+  "de": [
+   "der Verband"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me pusieron una venda.",
+   "Man legte mir einen Verband an."
+  ]
+ },
+ {
+  "id": "muletas",
+  "es": "las muletas",
+  "de": [
+   "die Krücken"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Camino con muletas.",
+   "Ich gehe an Krücken."
+  ]
+ },
+ {
+  "id": "escayola",
+  "es": "la escayola",
+  "de": [
+   "der Gips"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llevo una escayola.",
+   "Ich trage einen Gips."
+  ]
+ },
+ {
+  "id": "tension",
+  "es": "la tensión",
+  "de": [
+   "der Blutdruck"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las tensiones",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La tensión es normal.",
+   "Der Blutdruck ist normal."
+  ]
+ },
+ {
+  "id": "pulso",
+  "es": "el pulso",
+  "de": [
+   "der Puls"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pulso es normal.",
+   "Der Puls ist normal."
+  ]
+ },
+ {
+  "id": "analisis",
+  "es": "el análisis",
+  "de": [
+   "die Untersuchung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los análisis",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hicieron un análisis de sangre.",
+   "Man machte eine Blutuntersuchung."
+  ]
+ },
+ {
+  "id": "parte_meldung",
+  "es": "el parte",
+  "de": [
+   "die Meldung, das Protokoll"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Relleno el parte del accidente.",
+   "Ich fülle das Unfallprotokoll aus."
+  ]
+ },
+ {
+  "id": "seguro_del_coche",
+  "es": "el seguro del coche",
+  "de": [
+   "die Autoversicherung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El seguro del coche cubre el daño.",
+   "Die Autoversicherung deckt den Schaden."
+  ]
+ },
+ {
+  "id": "compania_de_seguros",
+  "es": "la compañía de seguros",
+  "de": [
+   "die Versicherungsgesellschaft"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llamo a la compañía de seguros.",
+   "Ich rufe die Versicherung an."
+  ]
+ },
+ {
+  "id": "tarjeta_sanitaria",
+  "es": "la tarjeta sanitaria",
+  "de": [
+   "die Gesundheitskarte"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo la tarjeta sanitaria.",
+   "Ich habe die Gesundheitskarte."
+  ]
+ },
+ {
+  "id": "mareo",
+  "es": "el mareo",
+  "de": [
+   "der Schwindel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un mareo.",
+   "Mir ist schwindlig."
+  ]
+ },
+ {
+  "id": "nauseas",
+  "es": "las náuseas",
+  "de": [
+   "die Übelkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo náuseas.",
+   "Mir ist übel."
+  ]
+ },
+ {
+  "id": "vomitar",
+  "es": "vomitar",
+  "de": [
+   "sich übergeben"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vomité por la noche.",
+   "Ich übergab mich nachts."
+  ]
+ },
+ {
+  "id": "herida_grave",
+  "es": "la herida grave",
+  "de": [
+   "die schwere Verletzung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No es una herida grave.",
+   "Es ist keine schwere Verletzung."
+  ]
+ },
+ {
+  "id": "habia_caido",
+  "es": "había caído",
+  "de": [
+   "war gestürzt"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se había caído en la calle.",
+   "Er war auf der Straße gestürzt."
+  ]
+ },
+ {
+  "id": "nunca_habia",
+  "es": "nunca había",
+  "de": [
+   "hatte noch nie"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Nunca había tenido un accidente.",
+   "Ich hatte noch nie einen Unfall."
+  ]
+ },
+ {
+  "id": "ya_habia_llamado",
+  "es": "ya había llamado",
+  "de": [
+   "hatte schon angerufen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ya había llamado a la ambulancia.",
+   "Er hatte schon den Krankenwagen gerufen."
+  ]
+ },
+ {
+  "id": "descolgar",
+  "es": "descolgar",
+  "de": [
+   "abheben"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No descolgó el teléfono.",
+   "Er hob das Telefon nicht ab."
+  ]
+ },
+ {
+  "id": "colgar",
+  "es": "colgar",
+  "de": [
+   "auflegen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Colgó sin decir nada.",
+   "Er legte auf, ohne etwas zu sagen."
+  ]
+ },
+ {
+  "id": "dejar_un_mensaje",
+  "es": "dejar un mensaje",
+  "de": [
+   "eine Nachricht hinterlassen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Puedo dejar un mensaje?",
+   "Kann ich eine Nachricht hinterlassen?"
+  ]
+ },
+ {
+  "id": "buzon_de_voz",
+  "es": "el buzón de voz",
+  "de": [
+   "die Mailbox"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dejé un mensaje en el buzón de voz.",
+   "Ich hinterließ eine Nachricht auf der Mailbox."
+  ]
+ },
+ {
+  "id": "llamada_perdida",
+  "es": "la llamada perdida",
+  "de": [
+   "der verpasste Anruf"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo tres llamadas perdidas.",
+   "Ich habe drei verpasste Anrufe."
+  ]
+ },
+ {
+  "id": "devolver_la_llamada",
+  "es": "devolver la llamada",
+  "de": [
+   "zurückrufen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te devuelvo la llamada.",
+   "Ich rufe dich zurück."
+  ]
+ },
+ {
+  "id": "volver_a_llamar",
+  "es": "volver a llamar",
+  "de": [
+   "nochmal anrufen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vuelvo a llamar más tarde.",
+   "Ich rufe später nochmal an."
+  ]
+ },
+ {
+  "id": "diga",
+  "es": "diga",
+  "de": [
+   "hallo (am Telefon)"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Diga?",
+   "Hallo?"
+  ]
+ },
+ {
+  "id": "digame",
+  "es": "dígame",
+  "de": [
+   "bitte sagen Sie"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dígame, por favor.",
+   "Sagen Sie, bitte."
+  ]
+ },
+ {
+  "id": "de_parte_de_quien",
+  "es": "de parte de quién",
+  "de": [
+   "wer spricht da"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿De parte de quién?",
+   "Wer ist am Apparat?"
+  ]
+ },
+ {
+  "id": "quien_llama",
+  "es": "quién llama",
+  "de": [
+   "wer ruft an"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Quién llama?",
+   "Wer ruft an?"
+  ]
+ },
+ {
+  "id": "un_momento",
+  "es": "un momento",
+  "de": [
+   "einen Moment"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Un momento, por favor.",
+   "Einen Moment, bitte."
+  ]
+ },
+ {
+  "id": "no_se_oye",
+  "es": "no se oye",
+  "de": [
+   "man hört nichts"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No se oye bien.",
+   "Man hört schlecht."
+  ]
+ },
+ {
+  "id": "se_corta",
+  "es": "se corta",
+  "de": [
+   "die Verbindung bricht ab"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se corta la llamada.",
+   "Die Verbindung bricht ab."
+  ]
+ },
+ {
+  "id": "voz",
+  "es": "la voz",
+  "de": [
+   "die Stimme"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las voces",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tienes la voz cansada.",
+   "Du klingst müde."
+  ]
+ },
+ {
+  "id": "mas_alto",
+  "es": "más alto",
+  "de": [
+   "lauter"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Habla más alto, por favor.",
+   "Sprich bitte lauter."
+  ]
+ },
+ {
+  "id": "deletrear",
+  "es": "deletrear",
+  "de": [
+   "buchstabieren"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Puede deletrear su apellido?",
+   "Können Sie Ihren Nachnamen buchstabieren?"
+  ]
+ },
+ {
+  "id": "apuntar",
+  "es": "apuntar",
+  "de": [
+   "notieren"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Apunto su número.",
+   "Ich notiere Ihre Nummer."
+  ]
+ },
+ {
+  "id": "anotar",
+  "es": "anotar",
+  "de": [
+   "aufschreiben"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy a anotar la dirección.",
+   "Ich schreibe die Adresse auf."
+  ]
+ },
+ {
+  "id": "recado",
+  "es": "el recado",
+  "de": [
+   "die Nachricht, Besorgung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Quiere dejar un recado?",
+   "Möchten Sie etwas ausrichten?"
+  ]
+ },
+ {
+  "id": "transmitir",
+  "es": "transmitir",
+  "de": [
+   "ausrichten"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Le transmito el recado.",
+   "Ich richte ihm die Nachricht aus."
+  ]
+ },
+ {
+  "id": "pasar_llamada",
+  "es": "pasar (llamada)",
+  "de": [
+   "durchstellen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Le paso con mi jefe.",
+   "Ich verbinde Sie mit meinem Chef."
+  ]
+ },
+ {
+  "id": "extension",
+  "es": "la extensión",
+  "de": [
+   "die Durchwahl"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las extensiones",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llame a la extensión tres.",
+   "Rufen Sie die Durchwahl drei an."
+  ]
+ },
+ {
+  "id": "centralita",
+  "es": "la centralita",
+  "de": [
+   "die Zentrale"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La centralita está ocupada.",
+   "Die Zentrale ist besetzt."
+  ]
+ },
+ {
+  "id": "aplazar",
+  "es": "aplazar",
+  "de": [
+   "verschieben"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero aplazar la cita.",
+   "Ich möchte den Termin verschieben."
+  ]
+ },
+ {
+  "id": "adelantar",
+  "es": "adelantar",
+  "de": [
+   "vorverlegen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Podemos adelantar la reunión?",
+   "Können wir das Meeting vorverlegen?"
+  ]
+ },
+ {
+  "id": "posponer",
+  "es": "posponer",
+  "de": [
+   "verschieben"
+  ],
+  "wt": "V",
+  "forms": [
+   "pospongo",
+   "pospones",
+   "pospone",
+   "posponemos",
+   "posponen"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo que posponer la cita.",
+   "Ich muss den Termin verschieben."
+  ]
+ },
+ {
+  "id": "disponibilidad",
+  "es": "la disponibilidad",
+  "de": [
+   "die Verfügbarkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Qué disponibilidad tienes?",
+   "Wann hast du Zeit?"
+  ]
+ },
+ {
+  "id": "a_primera_hora",
+  "es": "a primera hora",
+  "de": [
+   "gleich morgens"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te llamo a primera hora.",
+   "Ich rufe dich gleich morgens an."
+  ]
+ },
+ {
+  "id": "a_ultima_hora",
+  "es": "a última hora",
+  "de": [
+   "in letzter Minute"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cancelaron a última hora.",
+   "Sie sagten in letzter Minute ab."
+  ]
+ },
+ {
+  "id": "a_mediodia",
+  "es": "a mediodía",
+  "de": [
+   "mittags"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quedamos a mediodía.",
+   "Wir treffen uns mittags."
+  ]
+ },
+ {
+  "id": "mediodia",
+  "es": "el mediodía",
+  "de": [
+   "der Mittag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llego al mediodía.",
+   "Ich komme mittags."
+  ]
+ },
+ {
+  "id": "sobre_las",
+  "es": "sobre las",
+  "de": [
+   "gegen (Uhrzeit)"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llego sobre las seis.",
+   "Ich komme gegen sechs."
+  ]
+ },
+ {
+  "id": "mas_o_menos",
+  "es": "más o menos",
+  "de": [
+   "ungefähr"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Son más o menos las diez.",
+   "Es ist ungefähr zehn."
+  ]
+ },
+ {
+  "id": "retrasarse",
+  "es": "retrasarse",
+  "de": [
+   "sich verspäten"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me retraso diez minutos.",
+   "Ich verspäte mich zehn Minuten."
+  ]
+ },
+ {
+  "id": "llegar_tarde",
+  "es": "llegar tarde",
+  "de": [
+   "zu spät kommen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Siento llegar tarde.",
+   "Entschuldige, dass ich zu spät komme."
+  ]
+ },
+ {
+  "id": "recado_de_voz",
+  "es": "el recado de voz",
+  "de": [
+   "die Sprachnotiz"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te mando un recado de voz.",
+   "Ich schicke dir eine Sprachnotiz."
+  ]
+ },
+ {
+  "id": "director",
+  "es": "el director",
+  "de": [
+   "der Direktor, Leiter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la directora",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El director no está.",
+   "Der Direktor ist nicht da."
+  ]
+ },
+ {
+  "id": "viajero",
+  "es": "el viajero",
+  "de": [
+   "der Reisende"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la viajera",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los viajeros esperan en la puerta.",
+   "Die Reisenden warten am Gate."
+  ]
+ },
+ {
+  "id": "turista",
+  "es": "el turista",
+  "de": [
+   "der Tourist"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la turista",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay muchos turistas en Valencia.",
+   "In Valencia gibt es viele Touristen."
+  ]
+ },
+ {
+  "id": "turismo",
+  "es": "el turismo",
+  "de": [
+   "der Tourismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El turismo es muy importante.",
+   "Der Tourismus ist sehr wichtig."
+  ]
+ },
+ {
+  "id": "habitacion_doble",
+  "es": "la habitación doble",
+  "de": [
+   "das Doppelzimmer"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero una habitación doble.",
+   "Ich möchte ein Doppelzimmer."
+  ]
+ },
+ {
+  "id": "habitacion_individual",
+  "es": "la habitación individual",
+  "de": [
+   "das Einzelzimmer"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reservé una habitación individual.",
+   "Ich reservierte ein Einzelzimmer."
+  ]
+ },
+ {
+  "id": "recepcion",
+  "es": "la recepción",
+  "de": [
+   "die Rezeption"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las recepciones",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La recepción está abierta.",
+   "Die Rezeption ist besetzt."
+  ]
+ },
+ {
+  "id": "recepcionista",
+  "es": "el recepcionista",
+  "de": [
+   "der Rezeptionist"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la recepcionista",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El recepcionista habla alemán.",
+   "Der Rezeptionist spricht Deutsch."
+  ]
+ },
+ {
+  "id": "agencia_de_viajes",
+  "es": "la agencia de viajes",
+  "de": [
+   "das Reisebüro"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reservé en una agencia de viajes.",
+   "Ich buchte im Reisebüro."
+  ]
+ },
+ {
+  "id": "folleto",
+  "es": "el folleto",
+  "de": [
+   "der Prospekt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un folleto del hotel.",
+   "Ich habe einen Prospekt vom Hotel."
+  ]
+ },
+ {
+  "id": "camping",
+  "es": "el camping",
+  "de": [
+   "der Campingplatz"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los campings",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dormimos en un camping.",
+   "Wir schliefen auf einem Campingplatz."
+  ]
+ },
+ {
+  "id": "tienda_de_campana",
+  "es": "la tienda de campaña",
+  "de": [
+   "das Zelt"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tenemos una tienda de campaña.",
+   "Wir haben ein Zelt."
+  ]
+ },
+ {
+  "id": "albergue",
+  "es": "el albergue",
+  "de": [
+   "die Herberge"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dormí en un albergue.",
+   "Ich schlief in einer Herberge."
+  ]
+ },
+ {
+  "id": "guia",
+  "es": "el guía",
+  "de": [
+   "der Reiseführer (Person)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la guía",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El guía habla español.",
+   "Der Reiseführer spricht Spanisch."
+  ]
+ },
+ {
+  "id": "entrada",
+  "es": "la entrada",
+  "de": [
+   "der Eintritt, die Eintrittskarte"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La entrada cuesta diez euros.",
+   "Der Eintritt kostet zehn Euro."
+  ]
+ },
+ {
+  "id": "postal",
+  "es": "la postal",
+  "de": [
+   "die Postkarte"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mando una postal a mi madre.",
+   "Ich schicke meiner Mutter eine Postkarte."
+  ]
+ },
+ {
+  "id": "cajero_automatico",
+  "es": "el cajero automático",
+  "de": [
+   "der Geldautomat"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cajero automático no funciona.",
+   "Der Geldautomat funktioniert nicht."
+  ]
+ },
+ {
+  "id": "sacar_dinero",
+  "es": "sacar dinero",
+  "de": [
+   "Geld abheben"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero sacar dinero.",
+   "Ich möchte Geld abheben."
+  ]
+ },
+ {
+  "id": "dinero",
+  "es": "el dinero",
+  "de": [
+   "das Geld"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tengo dinero.",
+   "Ich habe kein Geld."
+  ]
+ },
+ {
+  "id": "efectivo",
+  "es": "el efectivo",
+  "de": [
+   "das Bargeld"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pago en efectivo.",
+   "Ich zahle bar."
+  ]
+ },
+ {
+  "id": "comision",
+  "es": "la comisión",
+  "de": [
+   "die Gebühr, Provision"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las comisiones",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cajero tiene comisión.",
+   "Der Automat hat eine Gebühr."
+  ]
+ },
+ {
+  "id": "moneda",
+  "es": "la moneda",
+  "de": [
+   "die Münze, Währung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tengo monedas.",
+   "Ich habe keine Münzen."
+  ]
+ },
+ {
+  "id": "cartera",
+  "es": "la cartera",
+  "de": [
+   "die Geldbörse"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Perdí la cartera.",
+   "Ich verlor die Geldbörse."
+  ]
+ },
+ {
+  "id": "bolso",
+  "es": "el bolso",
+  "de": [
+   "die Handtasche"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi bolso está en el taxi.",
+   "Meine Handtasche ist im Taxi."
+  ]
+ },
+ {
+  "id": "robo",
+  "es": "el robo",
+  "de": [
+   "der Diebstahl"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hubo un robo en el hotel.",
+   "Im Hotel gab es einen Diebstahl."
+  ]
+ },
+ {
+  "id": "robar",
+  "es": "robar",
+  "de": [
+   "stehlen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me robaron el móvil.",
+   "Man stahl mein Handy."
+  ]
+ },
+ {
+  "id": "ladron",
+  "es": "el ladrón",
+  "de": [
+   "der Dieb"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la ladrona",
+  "pl": "los ladrones",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ladrón es joven.",
+   "Der Dieb ist jung."
+  ]
+ },
+ {
+  "id": "policia",
+  "es": "la policía",
+  "de": [
+   "die Polizei"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llamé a la policía.",
+   "Ich rief die Polizei."
+  ],
+  "mn": "la policía = Polizei; el policía = Polizist."
+ },
+ {
+  "id": "denunciar",
+  "es": "denunciar",
+  "de": [
+   "anzeigen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero denunciar el robo.",
+   "Ich möchte den Diebstahl anzeigen."
+  ]
+ },
+ {
+  "id": "embajada",
+  "es": "la embajada",
+  "de": [
+   "die Botschaft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La embajada está en Madrid.",
+   "Die Botschaft ist in Madrid."
+  ]
+ },
+ {
+  "id": "trayecto",
+  "es": "el trayecto",
+  "de": [
+   "die Strecke"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El trayecto dura dos horas.",
+   "Die Fahrt dauert zwei Stunden."
+  ]
+ },
+ {
+  "id": "distancia",
+  "es": "la distancia",
+  "de": [
+   "die Entfernung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La distancia es de cien kilómetros.",
+   "Die Entfernung beträgt hundert Kilometer."
+  ]
+ },
+ {
+  "id": "kilometro",
+  "es": "el kilómetro",
+  "de": [
+   "der Kilometer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Son cien kilómetros.",
+   "Es sind hundert Kilometer."
+  ]
+ },
+ {
+  "id": "velocidad",
+  "es": "la velocidad",
+  "de": [
+   "die Geschwindigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La velocidad es de cien.",
+   "Die Geschwindigkeit beträgt hundert."
+  ]
+ },
+ {
+  "id": "limite",
+  "es": "el límite",
+  "de": [
+   "die Grenze"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El límite de velocidad es de ochenta.",
+   "Das Tempolimit beträgt achtzig."
+  ]
+ },
+ {
+  "id": "cruce",
+  "es": "el cruce",
+  "de": [
+   "die Kreuzung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los cruces",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Gira en el cruce.",
+   "Biege an der Kreuzung ab."
+  ]
+ },
+ {
+  "id": "rotonda",
+  "es": "la rotonda",
+  "de": [
+   "der Kreisverkehr"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En la rotonda, la segunda salida.",
+   "Im Kreisverkehr die zweite Ausfahrt."
+  ]
+ },
+ {
+  "id": "cuerpo",
+  "es": "el cuerpo",
+  "de": [
+   "der Körper"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele todo el cuerpo.",
+   "Mir tut der ganze Körper weh."
+  ]
+ },
+ {
+  "id": "cara",
+  "es": "la cara",
+  "de": [
+   "das Gesicht"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene la cara roja.",
+   "Er hat ein rotes Gesicht."
+  ]
+ },
+ {
+  "id": "frente",
+  "es": "la frente",
+  "de": [
+   "die Stirn"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo fiebre en la frente.",
+   "Meine Stirn ist heiß."
+  ]
+ },
+ {
+  "id": "dedo",
+  "es": "el dedo",
+  "de": [
+   "der Finger"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele un dedo.",
+   "Mir tut ein Finger weh."
+  ]
+ },
+ {
+  "id": "rodilla",
+  "es": "la rodilla",
+  "de": [
+   "das Knie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele la rodilla.",
+   "Mir tut das Knie weh."
+  ]
+ },
+ {
+  "id": "tobillo",
+  "es": "el tobillo",
+  "de": [
+   "der Knöchel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele el tobillo.",
+   "Mir tut der Knöchel weh."
+  ]
+ },
+ {
+  "id": "hombro",
+  "es": "el hombro",
+  "de": [
+   "die Schulter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele el hombro.",
+   "Mir tut die Schulter weh."
+  ]
+ },
+ {
+  "id": "muneca",
+  "es": "la muñeca",
+  "de": [
+   "das Handgelenk"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele la muñeca.",
+   "Mir tut das Handgelenk weh."
+  ]
+ },
+ {
+  "id": "sueno",
+  "es": "el sueño",
+  "de": [
+   "der Schlaf, Traum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo mucho sueño.",
+   "Ich bin sehr müde."
+  ],
+  "mn": "tener sueño = müde sein."
+ },
+ {
+  "id": "humor",
+  "es": "el humor",
+  "de": [
+   "die Laune"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy de buen humor.",
+   "Ich habe gute Laune."
+  ]
+ },
+ {
+  "id": "miedo",
+  "es": "el miedo",
+  "de": [
+   "die Angst"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo miedo.",
+   "Ich habe Angst."
+  ]
+ },
+ {
+  "id": "alegria",
+  "es": "la alegría",
+  "de": [
+   "die Freude"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Qué alegría.",
+   "Wie schön."
+  ]
+ },
+ {
+  "id": "tristeza",
+  "es": "la tristeza",
+  "de": [
+   "die Traurigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Siento mucha tristeza.",
+   "Ich bin sehr traurig."
+  ]
+ },
+ {
+  "id": "sorpresa",
+  "es": "la sorpresa",
+  "de": [
+   "die Überraschung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Qué sorpresa.",
+   "Was für eine Überraschung."
+  ]
+ },
+ {
+  "id": "verguenza",
+  "es": "la vergüenza",
+  "de": [
+   "die Scham"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me da vergüenza.",
+   "Es ist mir peinlich."
+  ]
+ },
+ {
+  "id": "susto",
+  "es": "el susto",
+  "de": [
+   "der Schreck"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Qué susto.",
+   "Was für ein Schreck."
+  ]
+ },
+ {
+  "id": "nervioso",
+  "es": "nervioso",
+  "de": [
+   "nervös"
+  ],
+  "wt": "Adj",
+  "f": "nerviosa",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy muy nervioso.",
+   "Ich bin sehr nervös."
+  ]
+ },
+ {
+  "id": "preocupado",
+  "es": "preocupado",
+  "de": [
+   "besorgt"
+  ],
+  "wt": "Adj",
+  "f": "preocupada",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi madre está preocupada.",
+   "Meine Mutter ist besorgt."
+  ]
+ },
+ {
+  "id": "asustado",
+  "es": "asustado",
+  "de": [
+   "erschrocken"
+  ],
+  "wt": "Adj",
+  "f": "asustada",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy asustado.",
+   "Ich bin erschrocken."
+  ]
+ },
+ {
+  "id": "enfadado",
+  "es": "enfadado",
+  "de": [
+   "verärgert"
+  ],
+  "wt": "Adj",
+  "f": "enfadada",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi jefe está enfadado.",
+   "Mein Chef ist verärgert."
+  ]
+ },
+ {
+  "id": "triste",
+  "es": "triste",
+  "de": [
+   "traurig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "tristes"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy muy triste.",
+   "Ich bin sehr traurig."
+  ]
+ },
+ {
+  "id": "alegre",
+  "es": "alegre",
+  "de": [
+   "fröhlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "alegres"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hermana es muy alegre.",
+   "Meine Schwester ist sehr fröhlich."
+  ]
+ },
+ {
+  "id": "sorprendido",
+  "es": "sorprendido",
+  "de": [
+   "überrascht"
+  ],
+  "wt": "Adj",
+  "f": "sorprendida",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy sorprendido.",
+   "Ich bin überrascht."
+  ]
+ },
+ {
+  "id": "orgulloso",
+  "es": "orgulloso",
+  "de": [
+   "stolz"
+  ],
+  "wt": "Adj",
+  "f": "orgullosa",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy orgulloso de ti.",
+   "Ich bin stolz auf dich."
+  ]
+ },
+ {
+  "id": "asustarse",
+  "es": "asustarse",
+  "de": [
+   "erschrecken"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me asusté mucho.",
+   "Ich erschrak sehr."
+  ]
+ },
+ {
+  "id": "enfadarse",
+  "es": "enfadarse",
+  "de": [
+   "sich ärgern"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me enfadé con mi hermano.",
+   "Ich ärgerte mich über meinen Bruder."
+  ]
+ },
+ {
+  "id": "alegrarse",
+  "es": "alegrarse",
+  "de": [
+   "sich freuen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me alegro mucho.",
+   "Ich freue mich sehr."
+  ]
+ },
+ {
+  "id": "relajarse",
+  "es": "relajarse",
+  "de": [
+   "sich entspannen"
+  ],
+  "wt": "V",
+  "forms": [
+   "relajarme"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero relajarme.",
+   "Ich will mich entspannen."
+  ]
+ },
+ {
+  "id": "calmarse",
+  "es": "calmarse",
+  "de": [
+   "sich beruhigen"
+  ],
+  "wt": "V",
+  "forms": [
+   "cálmate"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cálmate, por favor.",
+   "Beruhige dich, bitte."
+  ]
+ },
+ {
+  "id": "sentir",
+  "es": "sentir",
+  "de": [
+   "fühlen, bedauern"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Lo siento mucho.",
+   "Es tut mir sehr leid."
+  ]
+ },
+ {
+  "id": "rabia",
+  "es": "la rabia",
+  "de": [
+   "die Wut"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Siento rabia.",
+   "Ich spüre Wut."
+  ]
+ },
+ {
+  "id": "acompanar",
+  "es": "acompañar",
+  "de": [
+   "begleiten"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te acompaño al aeropuerto.",
+   "Ich begleite dich zum Flughafen."
+  ]
+ },
+ {
+  "id": "sugerir",
+  "es": "sugerir",
+  "de": [
+   "vorschlagen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te sugiero llamar mañana.",
+   "Ich schlage vor, morgen anzurufen."
+  ]
+ },
+ {
+  "id": "proponer",
+  "es": "proponer",
+  "de": [
+   "vorschlagen"
+  ],
+  "wt": "V",
+  "forms": [
+   "propongo",
+   "propones",
+   "propone",
+   "proponemos",
+   "proponen"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Propongo quedar el lunes.",
+   "Ich schlage vor, uns Montag zu treffen."
+  ]
+ },
+ {
+  "id": "agradecer",
+  "es": "agradecer",
+  "de": [
+   "danken"
+  ],
+  "wt": "V",
+  "forms": [
+   "agradezco",
+   "agradeces",
+   "agradece",
+   "agradecemos",
+   "agradecen"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te agradezco la ayuda.",
+   "Ich danke dir für die Hilfe."
+  ]
+ },
+ {
+  "id": "disculparse",
+  "es": "disculparse",
+  "de": [
+   "sich entschuldigen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me disculpo por el retraso.",
+   "Ich entschuldige mich für die Verspätung."
+  ]
+ },
+ {
+  "id": "lamentar",
+  "es": "lamentar",
+  "de": [
+   "bedauern"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Lamento el retraso.",
+   "Ich bedauere die Verspätung."
+  ]
+ },
+ {
+  "id": "acordar",
+  "es": "acordar",
+  "de": [
+   "vereinbaren"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Acordamos una cita.",
+   "Wir vereinbarten einen Termin."
+  ]
+ },
+ {
+  "id": "quedar_en",
+  "es": "quedar en",
+  "de": [
+   "vereinbaren, verabreden"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quedamos en llamar mañana.",
+   "Wir verabredeten, morgen anzurufen."
+  ]
+ },
+ {
+  "id": "ponerse_de_acuerdo",
+  "es": "ponerse de acuerdo",
+  "de": [
+   "sich einigen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Nos pusimos de acuerdo.",
+   "Wir einigten uns."
+  ]
+ },
+ {
+  "id": "organizar",
+  "es": "organizar",
+  "de": [
+   "organisieren"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Organizo el viaje.",
+   "Ich organisiere die Reise."
+  ]
+ },
+ {
+  "id": "preparar",
+  "es": "preparar",
+  "de": [
+   "vorbereiten"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Preparo la maleta.",
+   "Ich packe den Koffer."
+  ]
+ },
+ {
+  "id": "planear",
+  "es": "planear",
+  "de": [
+   "planen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Planeamos un viaje.",
+   "Wir planen eine Reise."
+  ]
+ },
+ {
+  "id": "arrepentirse",
+  "es": "arrepentirse",
+  "de": [
+   "bereuen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me arrepiento mucho.",
+   "Ich bereue es sehr."
+  ]
+ },
+ {
+  "id": "darse_prisa",
+  "es": "darse prisa",
+  "de": [
+   "sich beeilen"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "date"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo prisa, por favor.",
+   "Ich habe es eilig, bitte."
+  ]
+ },
+ {
+  "id": "dejar_de",
+  "es": "dejar de",
+  "de": [
+   "aufhören zu"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "He dejado de fumar.",
+   "Ich habe aufgehört zu rauchen."
+  ]
+ },
+ {
+  "id": "ponerse_a",
+  "es": "ponerse a",
+  "de": [
+   "anfangen zu"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se puso a llover.",
+   "Es begann zu regnen."
+  ]
+ },
+ {
+  "id": "echar_de_menos",
+  "es": "echar de menos",
+  "de": [
+   "vermissen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te echo de menos.",
+   "Ich vermisse dich."
+  ]
+ },
+ {
+  "id": "tener_ganas_de",
+  "es": "tener ganas de",
+  "de": [
+   "Lust haben auf"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo ganas de viajar.",
+   "Ich habe Lust zu reisen."
+  ]
+ },
+ {
+  "id": "gana",
+  "es": "la gana",
+  "de": [
+   "die Lust"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las ganas",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tengo ganas.",
+   "Ich habe keine Lust."
+  ]
+ },
+ {
+  "id": "dar_igual",
+  "es": "dar igual",
+  "de": [
+   "egal sein"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me da igual.",
+   "Es ist mir egal."
+  ]
+ },
+ {
+  "id": "caer_bien",
+  "es": "caer bien",
+  "de": [
+   "sympathisch sein"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me cae bien tu hermano.",
+   "Dein Bruder ist mir sympathisch."
+  ]
+ },
+ {
+  "id": "caer_mal",
+  "es": "caer mal",
+  "de": [
+   "unsympathisch sein"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me cae mal el jefe.",
+   "Der Chef ist mir unsympathisch."
+  ]
+ },
+ {
+  "id": "tener_razon",
+  "es": "tener razón",
+  "de": [
+   "Recht haben"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tienes razón.",
+   "Du hast Recht."
+  ]
+ },
+ {
+  "id": "tener_exito",
+  "es": "tener éxito",
+  "de": [
+   "Erfolg haben"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tuvo mucho éxito.",
+   "Er hatte viel Erfolg."
+  ]
+ },
+ {
+  "id": "exito",
+  "es": "el éxito",
+  "de": [
+   "der Erfolg"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El viaje fue un éxito.",
+   "Die Reise war ein Erfolg."
+  ],
+  "ff": "Nicht „Exit“ oder „Exitus“: el éxito = Erfolg. Der Ausgang heißt la salida."
+ }
+]

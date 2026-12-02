@@ -1,0 +1,254 @@
+# ---- Rückgabe und Reklamation (29)
+el pedido | die Bestellung | N | 29 | El pedido llega mañana. | Die Bestellung kommt morgen.
+la tienda online | der Online-Shop | Ch | 29 | Compré en una tienda online. | Ich kaufte in einem Online-Shop. | id=tienda_online
+el defecto | der Mangel | N | 29 | El abrigo tiene un defecto. | Der Mantel hat einen Mangel.
+defectuoso | fehlerhaft | Adj | 29 | El producto es defectuoso. | Das Produkt ist fehlerhaft. | f=defectuosa
+el vale (Gutschein) | der Gutschein | N | 29 | Me dieron un vale. | Man gab mir einen Gutschein. | id=vale_gutschein | mn=un vale = Gutschein; vale = okay.
+la hoja de reclamaciones | das Beschwerdeformular | Ch | 29 | Quiero la hoja de reclamaciones. | Ich möchte das Beschwerdeformular. | id=hoja_de_reclamaciones
+el servicio de atención al cliente | der Kundenservice | Ch | 29 | Llamo al servicio de atención al cliente. | Ich rufe den Kundenservice an. | id=atencion_al_cliente
+el encargado | der Verantwortliche, Filialleiter | N | 29 | Quiero hablar con el encargado. | Ich möchte mit dem Filialleiter sprechen. | f=la encargada
+el dependiente | der Verkäufer | N | 29 | El dependiente me ayudó. | Der Verkäufer half mir. | f=la dependienta
+el vendedor | der Verkäufer | N | 29 | El vendedor no está. | Der Verkäufer ist nicht da. | f=la vendedora
+el comprador | der Käufer | N | 29 | El comprador tiene derechos. | Der Käufer hat Rechte. | f=la compradora
+la compra (producto) | der Kauf | N | 29 | La compra fue ayer. | Der Kauf war gestern. | id=compra_producto
+la marca | die Marke | N | 29 | Es una marca conocida. | Es ist eine bekannte Marke.
+conocido | bekannt | Adj | 29 | Es un actor conocido. | Er ist ein bekannter Schauspieler. | f=conocida
+el actor | der Schauspieler | N | 29 | El actor es famoso. | Der Schauspieler ist berühmt. | f=la actriz
+famoso | berühmt | Adj | 29 | Es un restaurante famoso. | Es ist ein berühmtes Restaurant. | f=famosa
+el modelo | das Modell | N | 29 | Es el mismo modelo. | Es ist dasselbe Modell.
+la calidad | die Qualität | N | 29 | La calidad es mala. | Die Qualität ist schlecht. | pl=las calidades
+el estado | der Zustand, der Staat | N | 29 | El estado del producto es bueno. | Der Zustand des Produkts ist gut.
+usado | gebraucht | Adj | 29 | El móvil está usado. | Das Handy ist gebraucht. | f=usada
+sin usar | unbenutzt | Ch | 29 | Está sin usar. | Es ist unbenutzt. | id=sin_usar
+la etiqueta | das Etikett | N | 29 | Tiene la etiqueta. | Es hat das Etikett.
+dentro del plazo | innerhalb der Frist | Ch | 29 | Estoy dentro del plazo. | Ich bin innerhalb der Frist. | id=dentro_del_plazo
+fuera de plazo | nach Fristablauf | Ch | 29 | Está fuera de plazo. | Die Frist ist abgelaufen. | id=fuera_de_plazo
+el derecho | das Recht | N | 29 | Tengo derecho a devolverlo. | Ich habe das Recht, es zurückzugeben.
+el consumidor | der Verbraucher | N | 29 | Los consumidores tienen derechos. | Verbraucher haben Rechte. | f=la consumidora
+exigir | verlangen | V | 29 | Exijo un reembolso. | Ich verlange eine Erstattung. | fm=exijo,exiges,exige,exigimos,exigen
+negarse a | sich weigern | Ch | 29 | Se niega a devolver el dinero. | Er weigert sich, das Geld zurückzugeben. | id=negarse_a | fm=se niega
+la tarjeta de crédito | die Kreditkarte | Ch | 29 | Pago con tarjeta de crédito. | Ich zahle mit Kreditkarte. | id=tarjeta_de_credito
+la cuenta bancaria | das Bankkonto | Ch | 29 | Mi cuenta bancaria está vacía. | Mein Bankkonto ist leer. | id=cuenta_bancaria
+el pago | die Zahlung | N | 29 | El pago es seguro. | Die Zahlung ist sicher.
+pagar a plazos | in Raten zahlen | Ch | 29 | Quiero pagar a plazos. | Ich möchte in Raten zahlen. | id=pagar_a_plazos
+agotado | ausverkauft, erschöpft | Adj | 29 | El modelo está agotado. | Das Modell ist ausverkauft. | f=agotada
+hacer un pedido | bestellen | Ch | 29 | Hice un pedido ayer. | Ich bestellte gestern. | id=hacer_un_pedido
+no me lo des | gib es mir nicht | Ch | 29 | No me lo des así. | Gib es mir nicht so. | id=no_me_lo_des
+no se lo digas | sag es ihm nicht | Ch | 29 | No se lo digas a nadie. | Sag es niemandem. | id=no_se_lo_digas
+no lo hagas | tu es nicht | Ch | 29 | No lo hagas ahora. | Tu es nicht jetzt. | id=no_lo_hagas
+no hables | sprich nicht | Ch | 29 | No hables tan rápido. | Sprich nicht so schnell. | id=no_hables
+no vengas | komm nicht | Ch | 29 | No vengas tarde. | Komm nicht spät. | id=no_vengas
+no te vayas | geh nicht weg | Ch | 29 | No te vayas todavía. | Geh noch nicht weg. | id=no_te_vayas
+no te olvides | vergiss nicht | Ch | 29 | No te olvides de la llave. | Vergiss den Schlüssel nicht. | id=no_te_olvides
+no tengas miedo | hab keine Angst | Ch | 29 | No tengas miedo. | Hab keine Angst. | id=no_tengas_miedo
+no pierdas | verlier nicht | Ch | 29 | No pierdas el ticket. | Verlier den Kassenbon nicht. | id=no_pierdas
+no pagues | zahl nicht | Ch | 29 | No pagues todavía. | Zahl noch nicht. | id=no_pagues
+no te preocupes por | mach dir keine Sorgen um | Ch | 29 | No te preocupes por el dinero. | Mach dir keine Sorgen ums Geld. | id=no_te_preocupes_por
+nos lo | es uns | Ch | 29 | Nos lo traen mañana. | Sie bringen es uns morgen. | id=nos_lo
+me los | sie mir | Ch | 29 | Me los envían hoy. | Sie schicken sie mir heute. | id=me_los
+se la | sie ihm | Ch | 29 | Se la mando por correo. | Ich schicke sie ihm per Post. | id=se_la
+se los | sie ihm | Ch | 29 | Se los devuelvo hoy. | Ich gebe sie ihm heute zurück. | id=se_los
+# ---- Nachrichten verstehen (36)
+las noticias | die Nachrichten | N | 36 | Veo las noticias por la noche. | Ich sehe abends die Nachrichten. | g=f | na | id=noticias
+el telediario | die Tagesschau | N | 36 | El telediario empieza a las nueve. | Die Tagesschau beginnt um neun.
+la radio | das Radio | N | 36 | Escucho la radio en el coche. | Ich höre im Auto Radio. | mn=la radio (f).
+el programa | die Sendung, das Programm | N | 36 | Es un programa muy bueno. | Es ist eine sehr gute Sendung. | mn=el programa (m): Wörter auf -ma.
+el canal | der Kanal | N | 36 | Cambio de canal. | Ich wechsle den Kanal. | pl=los canales
+el reportaje | die Reportage | N | 36 | Vi un reportaje sobre Valencia. | Ich sah eine Reportage über Valencia.
+el periodista | der Journalist | N | 36 | La periodista habla con el alcalde. | Die Journalistin spricht mit dem Bürgermeister. | f=la periodista
+el presentador | der Moderator | N | 36 | El presentador es muy conocido. | Der Moderator ist sehr bekannt. | f=la presentadora
+el titular (noticia) | die Schlagzeile | N | 36 | Leo el titular. | Ich lese die Schlagzeile. | id=titular_noticia
+los medios | die Medien | N | 36 | Los medios hablan del tema. | Die Medien sprechen über das Thema. | g=m | na | id=medios
+la red social | das soziale Netzwerk | Ch | 36 | Uso mucho las redes sociales. | Ich nutze oft soziale Netzwerke. | id=red_social
+el bulo | die Falschmeldung | N | 36 | Es un bulo. | Das ist eine Falschmeldung. | t
+la fuente | die Quelle | N | 36 | ¿Cuál es la fuente? | Was ist die Quelle?
+fiable | zuverlässig | Adj | 36 | La fuente es fiable. | Die Quelle ist zuverlässig. | fm=fiables
+dudoso | zweifelhaft | Adj | 36 | La noticia es dudosa. | Die Nachricht ist zweifelhaft. | f=dudosa
+el gobierno | die Regierung | N | 36 | El gobierno anuncia una ley. | Die Regierung kündigt ein Gesetz an.
+el presidente | der Präsident | N | 36 | El presidente habla hoy. | Der Präsident spricht heute. | f=la presidenta
+el ministro | der Minister | N | 36 | La ministra habla de la economía. | Die Ministerin spricht über die Wirtschaft. | f=la ministra
+la ley | das Gesetz | N | 36 | Hay una ley nueva. | Es gibt ein neues Gesetz. | pl=las leyes
+el político | der Politiker | N | 36 | Los políticos hablan mucho. | Die Politiker reden viel. | f=la política
+la política | die Politik | N | 36 | No me interesa la política. | Politik interessiert mich nicht.
+las elecciones | die Wahlen | N | 36 | Las elecciones son en mayo. | Die Wahlen sind im Mai. | g=f | na | id=elecciones
+votar | wählen | V | 36 | Voto en las elecciones. | Ich wähle bei den Wahlen.
+el voto | die Stimme | N | 36 | Mi voto es importante. | Meine Stimme ist wichtig.
+la manifestación | die Demonstration | N | 36 | Hay una manifestación en la plaza. | Auf dem Platz gibt es eine Demonstration. | pl=las manifestaciones | ff=Nicht „Manifest“: la manifestación = Demonstration.
+el ciudadano | der Bürger | N | 36 | Los ciudadanos protestan. | Die Bürger protestieren. | f=la ciudadana
+protestar | protestieren | V | 36 | La gente protesta. | Die Leute protestieren.
+la sociedad | die Gesellschaft | N | 36 | La sociedad cambia. | Die Gesellschaft verändert sich. | pl=las sociedades
+el alcalde | der Bürgermeister | N | 36 | La alcaldesa habla en el ayuntamiento. | Die Bürgermeisterin spricht im Rathaus. | f=la alcaldesa
+la población | die Bevölkerung | N | 36 | La población de Valencia crece. | Die Bevölkerung Valencias wächst.
+el habitante | der Einwohner | N | 36 | Valencia tiene muchos habitantes. | Valencia hat viele Einwohner. | f=la habitante
+anunciar | ankündigen | V | 36 | El gobierno anuncia cambios. | Die Regierung kündigt Änderungen an.
+declarar | erklären | V | 36 | El ministro declara que no hay problema. | Der Minister erklärt, es gebe kein Problem.
+afirmar | behaupten | V | 36 | Afirma que es verdad. | Er behauptet, es sei wahr.
+asegurar (decir) | versichern | V | 36 | Asegura que viene mañana. | Er versichert, dass er morgen kommt. | id=asegurar_decir
+advertir | warnen | V | 36 | Advierten del riesgo. | Man warnt vor dem Risiko. | vt=e→ie
+comentar | kommentieren | V | 36 | Comenta la noticia. | Er kommentiert die Nachricht.
+señalar | hinweisen | V | 36 | Señala que hay problemas. | Er weist darauf hin, dass es Probleme gibt.
+indicar | angeben | V | 36 | El informe indica que no hay riesgo. | Der Bericht gibt an, dass es kein Risiko gibt.
+dice que | er sagt, dass | Ch | 36 | Dice que viene mañana. | Er sagt, dass er morgen kommt. | id=dice_que
+me dijo que | er sagte mir, dass | Ch | 36 | Me dijo que no podía venir. | Er sagte mir, er könne nicht kommen. | id=me_dijo_que
+pregunta si | er fragt, ob | Ch | 36 | Pregunta si hay entradas. | Er fragt, ob es Karten gibt. | id=pregunta_si
+pide que | er bittet darum, dass | Ch | 36 | Pide que vengas. | Er bittet, dass du kommst. | id=pide_que
+se dice que | man sagt | Ch | 36 | Se dice que habrá lluvia. | Man sagt, es wird regnen. | id=se_dice_que
+al parecer | anscheinend | Ch | 36 | Al parecer, no hay problema. | Anscheinend gibt es kein Problem. | id=al_parecer
+parece que | es scheint, dass | Ch | 36 | Parece que va a llover. | Es sieht nach Regen aus. | id=parece_que
+resulta que | es stellt sich heraus | Ch | 36 | Resulta que no era verdad. | Es stellt sich heraus, dass es nicht wahr war. | id=resulta_que
+el rumor | das Gerücht | N | 36 | Es solo un rumor. | Es ist nur ein Gerücht.
+la desinformación | die Falschinformation | N | 36 | La desinformación es peligrosa. | Falschinformation ist gefährlich.
+según la noticia | laut Nachricht | Ch | 36 | Según la noticia, hay huelga. | Laut Nachricht gibt es einen Streik. | id=segun_la_noticia
+en resumen | zusammengefasst | Ch | 36 | En resumen, no hay problema. | Zusammengefasst gibt es kein Problem. | id=en_resumen
+en conclusión | abschließend | Ch | 36 | En conclusión, tienes razón. | Abschließend: du hast Recht. | id=en_conclusion
+por una parte | einerseits | Ch | 36 | Por una parte, es caro. | Einerseits ist es teuer. | id=por_una_parte
+por otra parte | andererseits | Ch | 36 | Por otra parte, es útil. | Andererseits ist es nützlich. | id=por_otra_parte
+además de | außer, zusätzlich zu | Ch | 36 | Además del precio, hay otro problema. | Zusätzlich zum Preis gibt es ein anderes Problem. | id=ademas_de
+en primer lugar (texto) | erstens | Ch | 36 | En primer lugar, el precio. | Erstens der Preis. | id=en_primer_lugar_texto
+en segundo lugar | zweitens | Ch | 36 | En segundo lugar, la calidad. | Zweitens die Qualität. | id=en_segundo_lugar
+finalmente | schließlich | Adv | 36 | Finalmente, llegó el tren. | Schließlich kam der Zug.
+por consiguiente | folglich | Ch | 36 | Por consiguiente, no voy. | Folglich gehe ich nicht. | id=por_consiguiente
+debido a | aufgrund von | Ch | 36 | Debido a la lluvia, no salimos. | Wegen des Regens gingen wir nicht aus. | id=debido_a
+a causa de | wegen | Ch | 36 | A causa de la huelga, hay retraso. | Wegen des Streiks gibt es Verspätung. | id=a_causa_de
+ya que | da, weil | Ch | 36 | Ya que llueve, me quedo. | Da es regnet, bleibe ich. | id=ya_que
+puesto que | da | Ch | 36 | Puesto que es caro, no lo compro. | Da es teuer ist, kaufe ich es nicht. | id=puesto_que
+mientras que | während (Gegensatz) | Ch | 36 | Yo trabajo, mientras que tú descansas. | Ich arbeite, während du dich ausruhst. | id=mientras_que
+# ---- Feste und Traditionen (37)
+la tradición | die Tradition | N | 37 | Es una tradición de mi familia. | Es ist eine Tradition meiner Familie. | pl=las tradiciones
+la costumbre | die Gewohnheit, der Brauch | N | 37 | Es una costumbre antigua. | Es ist ein alter Brauch.
+el festival | das Festival | N | 37 | El festival es en verano. | Das Festival ist im Sommer. | pl=los festivales
+la feria | die Messe, das Volksfest | N | 37 | La feria es en julio. | Das Volksfest ist im Juli.
+las Fallas | die Fallas | N | 37 | Las Fallas son en marzo. | Die Fallas sind im März. | g=f | na | id=fallas | t | e=🔥
+la Semana Santa | die Karwoche | Ch | 37 | En Semana Santa hay procesiones. | In der Karwoche gibt es Prozessionen. | id=semana_santa
+la Navidad | Weihnachten | N | 37 | En Navidad vamos a casa. | An Weihnachten fahren wir nach Hause. | e=🎄
+la Nochebuena | der Heilige Abend | N | 37 | En Nochebuena cenamos con la familia. | Am Heiligen Abend essen wir mit der Familie.
+la Nochevieja | Silvester | N | 37 | En Nochevieja tomamos doce uvas. | An Silvester essen wir zwölf Trauben. | mn=Tradition: zwölf Trauben zu den zwölf Glockenschlägen.
+el Año Nuevo | Neujahr | Ch | 37 | Feliz Año Nuevo. | Frohes neues Jahr. | id=ano_nuevo
+los Reyes Magos | die Heiligen Drei Könige | Ch | 37 | Los Reyes Magos traen regalos. | Die Heiligen Drei Könige bringen Geschenke. | id=reyes_magos
+el carnaval | der Karneval | N | 37 | En carnaval me disfrazo. | An Karneval verkleide ich mich.
+la procesión | die Prozession | N | 37 | La procesión pasa por la calle. | Die Prozession zieht durch die Straße. | pl=las procesiones
+el desfile | der Umzug | N | 37 | El desfile empieza a las cinco. | Der Umzug beginnt um fünf.
+los fuegos artificiales | das Feuerwerk | Ch | 37 | Hay fuegos artificiales por la noche. | Nachts gibt es ein Feuerwerk. | id=fuegos_artificiales
+la hoguera | das Feuer | N | 37 | Hacemos una hoguera en la playa. | Wir machen ein Feuer am Strand.
+quemar | verbrennen | V | 37 | Queman las figuras. | Man verbrennt die Figuren.
+la figura | die Figur | N | 37 | La figura es muy grande. | Die Figur ist sehr groß.
+el día festivo | der Feiertag | Ch | 37 | Mañana es día festivo. | Morgen ist Feiertag. | id=dia_festivo
+el festivo | der Feiertag | N | 37 | El lunes es festivo. | Montag ist Feiertag.
+disfrazarse | sich verkleiden | V | 37 | Me disfrazo de médico. | Ich verkleide mich als Arzt.
+el disfraz | das Kostüm | N | 37 | Mi disfraz es muy bonito. | Mein Kostüm ist sehr schön. | pl=los disfraces
+el baile | der Tanz | N | 37 | El baile es tradicional. | Der Tanz ist traditionell.
+la banda | die Kapelle, Band | N | 37 | La banda toca en la plaza. | Die Kapelle spielt auf dem Platz.
+la orquesta | das Orchester | N | 37 | La orquesta toca música clásica. | Das Orchester spielt klassische Musik.
+clásico | klassisch | Adj | 37 | Me gusta la música clásica. | Ich mag klassische Musik. | f=clásica
+típico | typisch | Adj | 37 | La paella es un plato típico. | Paella ist ein typisches Gericht. | f=típica
+tradicional | traditionell | Adj | 37 | Es una fiesta tradicional. | Es ist ein traditionelles Fest. | fm=tradicionales
+el dulce | die Süßigkeit | N | 37 | Comemos dulces en Navidad. | An Weihnachten essen wir Süßes. | id=dulce_nomen
+el turrón | der Turrón | N | 37 | En Navidad comemos turrón. | An Weihnachten essen wir Turrón. | t
+la decoración | die Dekoration | N | 37 | La decoración es muy bonita. | Die Dekoration ist sehr schön. | pl=las decoraciones
+decorar | dekorieren | V | 37 | Decoramos la casa. | Wir dekorieren das Haus.
+el árbol | der Baum | N | 37 | El árbol está en el salón. | Der Baum steht im Wohnzimmer. | pl=los árboles
+la cabalgata | der Umzug (Dreikönig) | N | 37 | La cabalgata es el cinco de enero. | Der Umzug ist am fünften Januar. | t
+la multitud | die Menschenmenge | N | 37 | Hay una multitud en la calle. | Auf der Straße ist eine Menschenmenge.
+el ambiente | die Stimmung | N | 37 | El ambiente es muy bueno. | Die Stimmung ist sehr gut.
+el origen | der Ursprung | N | 37 | El origen de la fiesta es antiguo. | Der Ursprung des Festes ist alt. | pl=los orígenes
+la leyenda | die Legende | N | 37 | Es una leyenda de mi pueblo. | Es ist eine Legende meines Dorfes.
+el significado | die Bedeutung | N | 37 | ¿Cuál es el significado? | Was ist die Bedeutung?
+significar | bedeuten | V | 37 | ¿Qué significa esta palabra? | Was bedeutet dieses Wort?
+la palabra | das Wort | N | 37 | No conozco esta palabra. | Ich kenne dieses Wort nicht.
+el símbolo | das Symbol | N | 37 | Es un símbolo de la ciudad. | Es ist ein Symbol der Stadt.
+la religión | die Religion | N | 37 | La religión es importante para ella. | Religion ist ihr wichtig. | pl=las religiones
+religioso | religiös | Adj | 37 | Es una fiesta religiosa. | Es ist ein religiöses Fest. | f=religiosa
+la iglesia | die Kirche | N | 37 | La iglesia está en la plaza. | Die Kirche ist auf dem Platz.
+la catedral | die Kathedrale | N | 37 | La catedral es muy antigua. | Die Kathedrale ist sehr alt.
+la misa | die Messe | N | 37 | La misa es a las doce. | Die Messe ist um zwölf.
+la creencia | der Glaube | N | 37 | Es una creencia antigua. | Es ist ein alter Glaube.
+la boda (fiesta) | die Hochzeit | N | 37 | Fuimos a una boda. | Wir waren auf einer Hochzeit. | id=boda_fiesta
+el bautizo | die Taufe | N | 37 | El bautizo es el domingo. | Die Taufe ist am Sonntag.
+la comunión | die Kommunion | N | 37 | Mi sobrina hace la comunión. | Meine Nichte hat Kommunion. | pl=las comuniones
+el funeral | die Beerdigung | N | 37 | El funeral es mañana. | Die Beerdigung ist morgen.
+el aniversario | der Jahrestag | N | 37 | Celebramos nuestro aniversario. | Wir feiern unseren Jahrestag.
+el brindis | der Trinkspruch | N | 37 | Hacemos un brindis. | Wir stoßen an.
+brindar | anstoßen | V | 37 | Brindamos por ti. | Wir stoßen auf dich an.
+el patrón | der Schutzpatron | N | 37 | Es la fiesta del patrón. | Es ist das Fest des Schutzpatrons. | f=la patrona
+el santo | der Heilige | N | 37 | Es el día del santo. | Es ist der Namenstag. | f=la santa
+# ---- Umwelt im Alltag (38)
+el medio ambiente | die Umwelt | Ch | 38 | Hay que cuidar el medio ambiente. | Man muss die Umwelt schützen. | id=medio_ambiente
+el clima | das Klima | N | 38 | El clima de Valencia es suave. | Das Klima in Valencia ist mild.
+el cambio climático | der Klimawandel | Ch | 38 | El cambio climático es un problema. | Der Klimawandel ist ein Problem. | id=cambio_climatico
+la contaminación | die Verschmutzung | N | 38 | Hay mucha contaminación. | Es gibt viel Verschmutzung.
+contaminar | verschmutzen | V | 38 | Los coches contaminan. | Autos verschmutzen die Luft.
+el aire | die Luft | N | 38 | El aire es limpio. | Die Luft ist sauber.
+la energía | die Energie | N | 38 | Ahorro energía en casa. | Ich spare zuhause Energie. | pl=las energías
+la energía solar | die Solarenergie | Ch | 38 | Tenemos energía solar. | Wir haben Solarenergie. | id=energia_solar
+renovable | erneuerbar | Adj | 38 | La energía es renovable. | Die Energie ist erneuerbar. | fm=renovables
+la electricidad | der Strom | N | 38 | La electricidad es cara. | Der Strom ist teuer.
+los residuos | der Abfall | N | 38 | Separamos los residuos. | Wir trennen den Abfall. | g=m | na | id=residuos
+el plástico | das Plastik | N | 38 | Uso poco plástico. | Ich benutze wenig Plastik.
+el envase | die Verpackung | N | 38 | El envase es de plástico. | Die Verpackung ist aus Plastik.
+reutilizar | wiederverwenden | V | 38 | Reutilizo las bolsas. | Ich verwende die Tüten wieder.
+el cartón | der Karton | N | 38 | Tiro el cartón al contenedor azul. | Ich werfe den Karton in die blaue Tonne.
+el vidrio | das Glas (Material) | N | 38 | El vidrio va al contenedor verde. | Glas kommt in die grüne Tonne.
+orgánico | organisch | Adj | 38 | Los residuos orgánicos van en otro contenedor. | Biomüll kommt in eine andere Tonne. | f=orgánica
+el coche eléctrico | das Elektroauto | Ch | 38 | Quiero un coche eléctrico. | Ich möchte ein Elektroauto. | id=coche_electrico
+eléctrico | elektrisch | Adj | 38 | La bici es eléctrica. | Das Rad ist elektrisch. | f=eléctrica
+el transporte público | der öffentliche Verkehr | Ch | 38 | Uso el transporte público. | Ich nutze den öffentlichen Verkehr. | id=transporte_publico
+público | öffentlich | Adj | 38 | El parque es público. | Der Park ist öffentlich. | f=pública
+el carril bici | der Radweg | Ch | 38 | Hay un carril bici nuevo. | Es gibt einen neuen Radweg. | id=carril_bici
+la sostenibilidad | die Nachhaltigkeit | N | 38 | La sostenibilidad es importante. | Nachhaltigkeit ist wichtig.
+sostenible | nachhaltig | Adj | 38 | Quiero una vida sostenible. | Ich will ein nachhaltiges Leben. | fm=sostenibles
+ecológico | ökologisch | Adj | 38 | Compro productos ecológicos. | Ich kaufe Ökoprodukte. | f=ecológica
+el huerto | der Gemüsegarten | N | 38 | Tengo un huerto urbano. | Ich habe einen Stadtgarten.
+urbano | städtisch | Adj | 38 | La vida urbana es muy ruidosa. | Das Stadtleben ist sehr laut. | f=urbana
+la planta (Pflanze) | die Pflanze | N | 38 | Tengo muchas plantas en casa. | Ich habe viele Pflanzen zuhause. | id=planta_pflanze | pl=las plantas | e=🪴
+la flor | die Blume | N | 38 | Las flores son rojas. | Die Blumen sind rot. | pl=las flores | e=🌸
+la hoja | das Blatt | N | 38 | Las hojas son verdes. | Die Blätter sind grün.
+el animal | das Tier | N | 38 | Tengo dos animales en casa. | Ich habe zwei Tiere zuhause. | pl=los animales
+la especie | die Art | N | 38 | Hay muchas especies. | Es gibt viele Arten.
+el incendio | der Brand | N | 38 | Hay un incendio en el bosque. | Im Wald gibt es einen Brand.
+la sequía | die Dürre | N | 38 | Hay sequía este año. | Dieses Jahr gibt es Dürre.
+la inundación | die Überschwemmung | N | 38 | Hubo una inundación. | Es gab eine Überschwemmung. | pl=las inundaciones
+la ola de calor | die Hitzewelle | Ch | 38 | Hay una ola de calor. | Es gibt eine Hitzewelle. | id=ola_de_calor
+la escasez | die Knappheit | N | 38 | Hay escasez de agua. | Es gibt Wasserknappheit.
+el consumo | der Verbrauch | N | 38 | El consumo de agua es alto. | Der Wasserverbrauch ist hoch.
+consumir | verbrauchen | V | 38 | Consumimos mucha energía. | Wir verbrauchen viel Energie.
+el desperdicio | die Verschwendung | N | 38 | El desperdicio de comida es un problema. | Lebensmittelverschwendung ist ein Problem.
+la huella | der Fußabdruck | N | 38 | Quiero reducir mi huella. | Ich will meinen Fußabdruck verkleinern.
+proteger | schützen | V | 38 | Hay que proteger la naturaleza. | Man muss die Natur schützen. | fm=protejo,proteges,protege,protegemos,protegen
+la protección | der Schutz | N | 38 | La protección de la naturaleza es importante. | Naturschutz ist wichtig.
+cuidar | pflegen, aufpassen | V | 38 | Cuido las plantas. | Ich pflege die Pflanzen.
+conservar | bewahren | V | 38 | Quiero conservar la naturaleza. | Ich will die Natur bewahren.
+el parque natural | der Naturpark | Ch | 38 | Visitamos un parque natural. | Wir besuchten einen Naturpark. | id=parque_natural
+apagar la luz | das Licht ausmachen | Ch | 38 | Apago la luz al salir. | Ich mache beim Gehen das Licht aus. | id=apagar_la_luz
+separar | trennen | V | 38 | Separo la basura. | Ich trenne den Müll.
+# ---- Für Besuch vermitteln (40)
+el visitante | der Besucher | N | 40 | Los visitantes llegan hoy. | Die Besucher kommen heute. | f=la visitante
+el casco antiguo | die Altstadt | Ch | 40 | El casco antiguo es muy bonito. | Die Altstadt ist sehr schön. | id=casco_antiguo
+el monumento | das Denkmal | N | 40 | Es un monumento muy famoso. | Es ist ein sehr berühmtes Denkmal.
+el castillo | das Schloss | N | 40 | Visitamos el castillo. | Wir besuchten das Schloss.
+el palacio | der Palast | N | 40 | El palacio está en el centro. | Der Palast ist im Zentrum.
+traducir | übersetzen | V | 40 | Te traduzco la carta. | Ich übersetze dir den Brief. | fm=traduzco,traduces,traduce,traducimos,traducen
+la traducción | die Übersetzung | N | 40 | La traducción es difícil. | Die Übersetzung ist schwierig. | pl=las traducciones
+el intérprete | der Dolmetscher | N | 40 | Soy intérprete. | Ich bin Dolmetscher. | f=la intérprete
+querer decir | bedeuten | Ch | 40 | ¿Qué quiere decir esto? | Was bedeutet das? | id=querer_decir
+o sea | das heißt | Ch | 40 | O sea, no hay entradas. | Das heißt, es gibt keine Karten. | id=o_sea
+en otras palabras | mit anderen Worten | Ch | 40 | En otras palabras, es caro. | Mit anderen Worten, es ist teuer. | id=en_otras_palabras
+pronunciar | aussprechen | V | 40 | No sé pronunciar esta palabra. | Ich kann dieses Wort nicht aussprechen.
+la frase | der Satz | N | 40 | La frase es muy larga. | Der Satz ist sehr lang.
+el dialecto | der Dialekt | N | 40 | Hablan un dialecto. | Sie sprechen einen Dialekt.
+el acento | der Akzent | N | 40 | Tienes un acento muy bonito. | Du hast einen sehr schönen Akzent.
+el valenciano | das Valencianische | N | 40 | En Valencia hablan valenciano. | In Valencia spricht man Valencianisch. | t
+el catalán | das Katalanische | N | 40 | El catalán es parecido al valenciano. | Katalanisch ist dem Valencianischen ähnlich. | t
+el castellano | das Kastilische | N | 40 | El castellano es el español. | Kastilisch ist Spanisch.
+bilingüe | zweisprachig | Adj | 40 | Valencia es bilingüe. | Valencia ist zweisprachig. | fm=bilingües
+el plano | der Stadtplan | N | 40 | Tengo un plano de la ciudad. | Ich habe einen Stadtplan.
+la oficina de turismo | das Touristenbüro | Ch | 40 | La oficina de turismo está en la plaza. | Das Touristenbüro ist am Platz. | id=oficina_de_turismo
+el horario de apertura | die Öffnungszeiten | Ch | 40 | El horario de apertura es de diez a seis. | Die Öffnungszeiten sind von zehn bis sechs. | id=horario_de_apertura
+la visita guiada | die Führung | Ch | 40 | Hay una visita guiada a las once. | Um elf gibt es eine Führung. | id=visita_guiada
+guiado | geführt | Adj | 40 | La visita es guiada. | Die Besichtigung ist geführt. | f=guiada
+el descuento de estudiantes | der Studentenrabatt | Ch | 40 | Hay descuento de estudiantes. | Es gibt Studentenrabatt. | id=descuento_estudiantes
+hacer de intérprete | dolmetschen | Ch | 40 | Hago de intérprete para mi amigo. | Ich dolmetsche für meinen Freund. | id=hacer_de_interprete
+el itinerario | die Reiseroute | N | 40 | El itinerario es muy completo. | Die Route ist sehr vollständig.
+la recomendación | die Empfehlung | N | 40 | Te doy una recomendación. | Ich gebe dir eine Empfehlung. | pl=las recomendaciones
+imprescindible | unverzichtbar | Adj | 40 | Es imprescindible reservar. | Reservieren ist unverzichtbar. | fm=imprescindibles
+merecer la pena | sich lohnen | Ch | 40 | Merece la pena visitar el museo. | Das Museum zu besuchen lohnt sich. | id=merecer_la_pena | fm=merece
+conviene | es empfiehlt sich | Ch | 40 | Conviene llegar temprano. | Es empfiehlt sich, früh zu kommen. | id=conviene

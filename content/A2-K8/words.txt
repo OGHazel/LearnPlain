@@ -1,0 +1,172 @@
+# ---- Handyvertrag (17)
+la tarifa | der Tarif | N | 17 | La tarifa cuesta veinte euros al mes. | Der Tarif kostet zwanzig Euro im Monat.
+la tarjeta SIM | die SIM-Karte | Ch | 17 | Necesito una tarjeta SIM nueva. | Ich brauche eine neue SIM-Karte. | id=tarjeta_sim | mn=SIM sprichst du „sim“.
+los datos | die Daten, das Datenvolumen | N | 17 | La tarifa tiene muchos datos. | Der Tarif hat viel Datenvolumen. | g=m | na | id=datos
+el giga | das Gigabyte | N | 17 | Tengo veinte gigas al mes. | Ich habe zwanzig Gigabyte im Monat. | t | pl=los gigas
+el saldo | das Guthaben | N | 17 | No tengo saldo. | Ich habe kein Guthaben.
+la recarga | das Aufladen | N | 17 | Quiero hacer una recarga. | Ich möchte aufladen.
+recargar | aufladen | V | 17 | Recargo el móvil con diez euros. | Ich lade das Handy mit zehn Euro auf.
+la llamada | der Anruf | N | 17 | Tengo una llamada de mi madre. | Ich habe einen Anruf von meiner Mutter.
+la cobertura | der Empfang | N | 17 | Aquí no hay cobertura. | Hier gibt es keinen Empfang.
+la señal | das Signal | N | 17 | No hay señal en el sótano. | Im Keller gibt es kein Signal. | pl=las señales
+la factura | die Rechnung | N | 17 | La factura llega por correo. | Die Rechnung kommt per Post. | mn=la factura = Rechnung (Dienstleistung); la cuenta = Rechnung im Restaurant.
+la compañía | die Firma, der Anbieter | N | 17 | Cambio de compañía. | Ich wechsle den Anbieter. | ff=la compañía = Firma/Gesellschaft; auch Begleitung.
+la permanencia | die Mindestlaufzeit | N | 17 | La tarifa no tiene permanencia. | Der Tarif hat keine Mindestlaufzeit. | t
+sin permanencia | ohne Mindestlaufzeit | Ch | 17 | Busco una tarifa sin permanencia. | Ich suche einen Tarif ohne Mindestlaufzeit. | id=sin_permanencia
+la portabilidad | die Rufnummernmitnahme | N | 17 | Quiero la portabilidad de mi número. | Ich möchte meine Nummer mitnehmen. | t
+el cargador | das Ladegerät | N | 17 | No tengo el cargador. | Ich habe das Ladegerät nicht.
+la batería | der Akku | N | 17 | La batería está baja. | Der Akku ist schwach.
+la pantalla | der Bildschirm | N | 17 | La pantalla está rota. | Der Bildschirm ist kaputt.
+el cable | das Kabel | N | 17 | Necesito un cable. | Ich brauche ein Kabel.
+la aplicación | die App | N | 17 | Descargo una aplicación. | Ich lade eine App herunter. | pl=las aplicaciones | syn=la app
+la conexión | die Verbindung | N | 17 | La conexión es muy lenta. | Die Verbindung ist sehr langsam. | pl=las conexiones
+internet | das Internet | N | 17 | No hay internet en casa. | Es gibt kein Internet zuhause. | g=m | na | id=internet
+la fibra | das Glasfaser-Internet | N | 17 | El piso tiene fibra. | Die Wohnung hat Glasfaser.
+el router | der Router | N | 17 | El router está en el salón. | Der Router steht im Wohnzimmer. | pl=los routers
+la red | das Netz | N | 17 | La red no funciona. | Das Netz funktioniert nicht. | pl=las redes | ff=Nicht „Rede“: la red = Netz. Die Rede heißt el discurso.
+lento | langsam | Adj | 17 | El internet es muy lento. | Das Internet ist sehr langsam. | f=lenta
+ilimitado | unbegrenzt | Adj | 17 | La tarifa tiene llamadas ilimitadas. | Der Tarif hat unbegrenzte Anrufe. | f=ilimitada
+contratar | abschließen, buchen | V | 17 | Quiero contratar una tarifa. | Ich möchte einen Tarif abschließen.
+activar | aktivieren | V | 17 | Activo la tarjeta SIM. | Ich aktiviere die SIM-Karte.
+descargar | herunterladen | V | 17 | Descargo la aplicación. | Ich lade die App herunter.
+instalar | installieren | V | 17 | Instalo la aplicación. | Ich installiere die App.
+conectar | verbinden | V | 17 | Conecto el móvil al wifi. | Ich verbinde das Handy mit dem WLAN.
+apagar | ausschalten | V | 17 | Apago el móvil. | Ich schalte das Handy aus.
+encender | einschalten | V | 17 | Enciendo el router. | Ich schalte den Router ein. | vt=e→ie
+cargar | laden | V | 17 | Cargo el móvil por la noche. | Ich lade das Handy nachts.
+comprobar | prüfen | V | 17 | Compruebo el saldo. | Ich prüfe das Guthaben. | vt=o→ue
+solicitar | beantragen | V | 17 | Solicito una tarjeta nueva. | Ich beantrage eine neue Karte.
+dar de baja | kündigen | Ch | 17 | Quiero dar de baja el contrato. | Ich möchte den Vertrag kündigen. | id=dar_de_baja
+cambiar de compañía | den Anbieter wechseln | Ch | 17 | Quiero cambiar de compañía. | Ich möchte den Anbieter wechseln. | id=cambiar_de_compania
+# ---- Post und Paket (18)
+el sobre | der Umschlag | N | 18 | Necesito un sobre. | Ich brauche einen Umschlag.
+el sello | die Briefmarke | N | 18 | Quiero un sello para Alemania. | Ich möchte eine Briefmarke für Deutschland.
+correos | die Post | N | 18 | Voy a correos. | Ich gehe zur Post. | g=m | na | id=correos | mn=Correos (mit großem C) ist die spanische Post.
+la oficina de correos | das Postamt | Ch | 18 | La oficina de correos está cerca. | Das Postamt ist in der Nähe. | id=oficina_de_correos
+el cartero | der Briefträger | N | 18 | El cartero llega por la mañana. | Der Briefträger kommt morgens. | f=la cartera | ff=la cartera ist auch die Geldbörse.
+el remitente | der Absender | N | 18 | El remitente es mi madre. | Der Absender ist meine Mutter. | f=la remitente
+el destinatario | der Empfänger | N | 18 | El destinatario soy yo. | Der Empfänger bin ich. | f=la destinataria
+el código postal | die Postleitzahl | Ch | 18 | ¿Cuál es el código postal? | Wie ist die Postleitzahl? | id=codigo_postal
+el envío | die Sendung | N | 18 | El envío tarda tres días. | Die Sendung braucht drei Tage. | pl=los envíos
+la entrega | die Zustellung | N | 18 | La entrega es mañana. | Die Zustellung ist morgen.
+el seguimiento | die Sendungsverfolgung | N | 18 | Tengo el número de seguimiento. | Ich habe die Sendungsnummer. | t
+el aviso | die Benachrichtigung | N | 18 | Recibí un aviso de correos. | Ich bekam eine Benachrichtigung von der Post.
+el certificado | das Einschreiben | N | 18 | Es un envío certificado. | Es ist eine Einschreiben-Sendung. | t
+el extranjero | das Ausland | N | 18 | Envío un paquete al extranjero. | Ich schicke ein Paket ins Ausland. | mn=en el extranjero = im Ausland.
+la devolución | die Rücksendung | N | 18 | Quiero hacer una devolución. | Ich möchte etwas zurückschicken. | pl=las devoluciones
+el embalaje | die Verpackung | N | 18 | El embalaje es muy grande. | Die Verpackung ist sehr groß. | t
+enviar | schicken | V | 18 | Quiero enviar este paquete. | Ich möchte dieses Paket schicken. | fm=envío,envías,envía,enviamos,enviáis,envían
+mandar | senden | V | 18 | Mando una carta a mi madre. | Ich schicke meiner Mutter einen Brief.
+recoger | abholen | V | 18 | Voy a recoger el paquete. | Ich hole das Paket ab. | fm=recojo,recoges,recoge,recogemos,recogéis,recogen
+devolver | zurückgeben | V | 18 | Quiero devolver el abrigo. | Ich möchte den Mantel zurückgeben. | vt=o→ue
+embalar | verpacken | V | 18 | Embalo la caja. | Ich verpacke den Karton.
+pesar | wiegen | V | 18 | El paquete pesa dos kilos. | Das Paket wiegt zwei Kilo.
+frágil | zerbrechlich | Adj | 18 | El paquete es frágil. | Das Paket ist zerbrechlich. | fm=frágiles
+urgente | eilig | Adj | 18 | Es un envío urgente. | Es ist eine eilige Sendung. | fm=urgentes
+nacional | inländisch | Adj | 18 | El envío es nacional. | Die Sendung ist inländisch. | fm=nacionales
+internacional | international | Adj | 18 | Es un envío internacional. | Es ist eine internationale Sendung. | fm=internacionales
+a domicilio | nach Hause | Ch | 18 | La entrega es a domicilio. | Die Zustellung erfolgt nach Hause. | id=a_domicilio
+estar ausente | nicht da sein | Ch | 18 | Estaba ausente cuando llegó el cartero. | Ich war nicht da, als der Briefträger kam. | id=estar_ausente
+ausente | abwesend | Adj | 18 | Estoy ausente. | Ich bin nicht da. | fm=ausentes
+# ---- Friseur (22)
+la peluquería | der Friseursalon | N | 22 | La peluquería está cerca. | Der Friseursalon ist in der Nähe.
+el peluquero | der Friseur | N | 22 | El peluquero es muy simpático. | Der Friseur ist sehr nett. | f=la peluquera
+el corte | der Haarschnitt | N | 22 | Quiero un corte nuevo. | Ich möchte einen neuen Haarschnitt. | pl=los cortes
+el flequillo | der Pony | N | 22 | Quiero cortar el flequillo. | Ich möchte den Pony schneiden.
+las puntas | die Spitzen | N | 22 | Solo las puntas, por favor. | Nur die Spitzen, bitte. | g=f | na | id=puntas
+el tinte | die Haarfarbe | N | 22 | Quiero un tinte rubio. | Ich möchte eine blonde Haarfarbe.
+el champú | das Shampoo | N | 22 | Uso un champú suave. | Ich benutze ein mildes Shampoo. | pl=los champús
+la barba | der Bart | N | 22 | Quiero cortar la barba. | Ich möchte den Bart schneiden.
+el secador | der Föhn | N | 22 | Uso el secador. | Ich benutze den Föhn.
+el peine | der Kamm | N | 22 | Necesito un peine. | Ich brauche einen Kamm.
+la cabeza (pelo) | der Kopf | N | 22 | Me lavo la cabeza. | Ich wasche mir die Haare. | id=cabeza_pelo
+las canas | die grauen Haare | N | 22 | Tengo canas. | Ich habe graue Haare. | g=f | na | id=canas
+el lado | die Seite | N | 22 | Más corto en los lados. | An den Seiten kürzer. | pl=los lados
+liso | glatt | Adj | 22 | Tengo el pelo liso. | Ich habe glattes Haar. | f=lisa
+rizado | lockig | Adj | 22 | Mi hermana tiene el pelo rizado. | Meine Schwester hat lockiges Haar. | f=rizada
+castaño | braun (Haar) | Adj | 22 | Tengo el pelo castaño. | Ich habe braunes Haar. | f=castaña
+calvo | kahl | Adj | 22 | Mi padre es calvo. | Mein Vater ist kahl. | f=calva
+seco | trocken | Adj | 22 | Tengo el pelo seco. | Ich habe trockenes Haar. | f=seca
+mojado | nass | Adj | 22 | El pelo está mojado. | Das Haar ist nass. | f=mojada
+suave | weich, mild | Adj | 22 | El champú es suave. | Das Shampoo ist mild. | fm=suaves
+secar | trocknen | V | 22 | Seco el pelo. | Ich trockne das Haar.
+peinar | kämmen | V | 22 | Me peino por la mañana. | Ich kämme mich morgens.
+teñir | färben | V | 22 | Quiero teñir el pelo. | Ich möchte die Haare färben. | vt=e→i | fm=tiño,tiñes,tiñe,teñimos,teñís,tiñen
+afeitar | rasieren | V | 22 | Me afeito cada día. | Ich rasiere mich jeden Tag.
+cortarse el pelo | sich die Haare schneiden lassen | Ch | 22 | Me corto el pelo cada mes. | Ich lasse mir jeden Monat die Haare schneiden. | id=cortarse_el_pelo
+un poco más corto | ein bisschen kürzer | Ch | 22 | Un poco más corto, por favor. | Ein bisschen kürzer, bitte. | id=un_poco_mas_corto
+como en la foto | wie auf dem Foto | Ch | 22 | Quiero el corte como en la foto. | Ich möchte den Schnitt wie auf dem Foto. | id=como_en_la_foto
+igual que antes | wie vorher | Ch | 22 | Igual que antes, por favor. | Wie vorher, bitte. | id=igual_que_antes
+arriba | oben | Adv | 22 | Arriba más largo. | Oben länger.
+abajo | unten | Adv | 22 | Abajo más corto. | Unten kürzer.
+atrás | hinten | Adv | 22 | Atrás más corto. | Hinten kürzer.
+delante | vorn | Adv | 22 | Delante más largo. | Vorn länger.
+# ---- Objektpronomen und Relativsätze
+enseñar | zeigen, lehren | V | 17,18 | Te enseño el móvil. | Ich zeige dir das Handy.
+explicar | erklären | V | 17,18 | Te explico la tarifa. | Ich erkläre dir den Tarif.
+contestar | antworten | V | 17 | Le contesto por mensaje. | Ich antworte ihm per Nachricht.
+responder | antworten | V | 17 | Respondo a la llamada. | Ich beantworte den Anruf.
+prestar | leihen | V | 17 | Te presto mi cargador. | Ich leihe dir mein Ladegerät.
+regalar | schenken | V | 18 | Le regalo un libro. | Ich schenke ihm ein Buch.
+ayudar a | helfen bei | Ch | 17 | Te ayudo a instalar la aplicación. | Ich helfe dir, die App zu installieren. | id=ayudar_a
+lo que | was | Ch | 17 | No entiendo lo que dice. | Ich verstehe nicht, was er sagt. | id=lo_que
+donde | wo | Kj | 18 | Es la oficina donde trabajo. | Es ist das Büro, in dem ich arbeite. | id=donde_rel
+quien | wer, der | Pn | 18 | Ana es la chica con quien trabajo. | Ana ist das Mädchen, mit dem ich arbeite. | id=quien_rel
+el que | derjenige, der | Ch | 17 | El que llama es mi amigo. | Der, der anruft, ist mein Freund. | id=el_que
+lo | ihn, es | Pn | 17 | ¿El móvil? Lo tengo aquí. | Das Handy? Ich habe es hier. | id=lo_pron
+le | ihm, ihr | Pn | 18 | Le mando un mensaje. | Ich schicke ihm eine Nachricht. | id=le_pron
+se lo | ihm/ihr es | Ch | 18 | Se lo doy mañana. | Ich gebe es ihm morgen. | id=se_lo | mn=le lo → se lo (nie le lo).
+me lo | mir es | Ch | 18 | Me lo envía hoy. | Er schickt es mir heute. | id=me_lo
+te lo | dir es | Ch | 18 | Te lo explico ahora. | Ich erkläre es dir jetzt. | id=te_lo
+dímelo | sag es mir | Ch | 18 | Dímelo, por favor. | Sag es mir, bitte. | id=dimelo
+dámelo | gib es mir | Ch | 18 | Dámelo, por favor. | Gib es mir, bitte. | id=damelo
+# ---- Ergänzungen
+el portátil | der Laptop | N | 17 | El portátil está en la mesa. | Der Laptop liegt auf dem Tisch.
+la tableta | das Tablet | N | 17 | Leo en la tableta. | Ich lese auf dem Tablet.
+el teclado | die Tastatur | N | 17 | El teclado no funciona. | Die Tastatur funktioniert nicht.
+el archivo | die Datei | N | 17 | Envío el archivo por correo. | Ich schicke die Datei per E-Mail.
+el correo | die E-Mail, die Post | N | 17,18 | Te mando un correo. | Ich schicke dir eine E-Mail. | mn=el correo = Post und E-Mail (el correo electrónico).
+el enlace | der Link | N | 17 | Te mando el enlace. | Ich schicke dir den Link.
+el usuario | der Nutzer | N | 17 | Mi usuario es Jonas. | Mein Benutzername ist Jonas. | f=la usuaria
+la página web | die Webseite | Ch | 17 | La página web es muy lenta. | Die Webseite ist sehr langsam. | id=pagina_web
+la videollamada | der Videoanruf | N | 17 | Hacemos una videollamada. | Wir machen einen Videoanruf.
+el mensaje de voz | die Sprachnachricht | Ch | 17 | Te mando un mensaje de voz. | Ich schicke dir eine Sprachnachricht. | id=mensaje_de_voz
+imprimir | drucken | V | 17 | Imprimo el billete. | Ich drucke die Fahrkarte aus.
+la impresora | der Drucker | N | 17 | La impresora no funciona. | Der Drucker funktioniert nicht.
+guardar | speichern, aufbewahren | V | 17 | Guardo la foto en el móvil. | Ich speichere das Foto auf dem Handy.
+borrar | löschen | V | 17 | Borro el mensaje. | Ich lösche die Nachricht.
+grabar | aufnehmen | V | 17 | Grabo un mensaje de voz. | Ich nehme eine Sprachnachricht auf.
+el turno | die Reihe, die Schicht | N | 18 | Es mi turno. | Ich bin dran.
+atender | bedienen | V | 18 | La señora me atiende. | Die Dame bedient mich. | vt=e→ie
+el horario de atención | die Öffnungszeiten (Amt) | Ch | 18 | El horario de atención es de nueve a dos. | Die Öffnungszeiten sind von neun bis zwei. | id=horario_de_atencion
+el apartado de correos | das Postfach | Ch | 18 | Tengo un apartado de correos. | Ich habe ein Postfach. | id=apartado_correos
+la carta certificada | das Einschreiben | Ch | 18 | Envío una carta certificada. | Ich schicke ein Einschreiben. | id=carta_certificada
+las tijeras | die Schere | N | 22 | Corto el papel con las tijeras. | Ich schneide das Papier mit der Schere. | g=f | na | id=tijeras
+el cepillo | die Bürste | N | 22 | Uso un cepillo suave. | Ich benutze eine weiche Bürste.
+el jabón | die Seife | N | 22 | Necesito jabón. | Ich brauche Seife. | pl=los jabones
+el maquillaje | das Make-up | N | 22 | Uso poco maquillaje. | Ich benutze wenig Make-up.
+el perfume | das Parfüm | N | 22 | El perfume es caro. | Das Parfüm ist teuer.
+el peinado | die Frisur | N | 22 | Me gusta tu peinado. | Mir gefällt deine Frisur.
+pelirrojo | rothaarig | Adj | 22 | Mi hermana es pelirroja. | Meine Schwester ist rothaarig. | f=pelirroja
+claro | klar | Adv | 17,18 | ¿Puedes llamar a Ana? — Claro. | Kannst du Ana anrufen? — Klar. | id=claro_adv
+por supuesto | selbstverständlich | Ch | 17,18 | ¿Puedo pagar con tarjeta? — Por supuesto. | Kann ich mit Karte zahlen? — Selbstverständlich. | id=por_supuesto
+de acuerdo | einverstanden | Ch | 17 | De acuerdo, lo hacemos así. | Einverstanden, wir machen es so. | id=de_acuerdo
+por cierto | übrigens | Ch | 17 | Por cierto, ¿tienes mi llave? | Übrigens, hast du meinen Schlüssel? | id=por_cierto
+es que | es ist nämlich so | Ch | 17 | Es que no tengo saldo. | Es ist nämlich so, ich habe kein Guthaben. | id=es_que
+oye | hör mal | Ch | 17 | Oye, ¿tienes un cargador? | Hör mal, hast du ein Ladegerät? | id=oye
+oiga | hören Sie | Ch | 17 | Oiga, perdone, ¿tiene sellos? | Hören Sie, Entschuldigung, haben Sie Briefmarken? | id=oiga
+mira | schau | Ch | 17 | Mira, es muy fácil. | Schau, es ist ganz einfach. | id=mira
+venga | los, na gut | Ch | 17 | Venga, vamos a casa. | Komm, gehen wir nach Hause. | id=venga
+bueno (interj) | also, na ja | Int | 17 | Bueno, no sé. | Na ja, ich weiß nicht. | id=bueno_interj
+quizá | vielleicht | Adv | 17 | Quizá sí, quizá no. | Vielleicht ja, vielleicht nein. | id=quiza
+tal vez | vielleicht | Ch | 17 | Tal vez mañana. | Vielleicht morgen. | id=tal_vez
+seguro (adj) | sicher | Adj | 17 | ¿Estás seguro? — Sí, seguro. | Bist du sicher? — Ja, sicher. | f=segura | id=seguro_adj
+la tienda de móviles | der Handyshop | Ch | 17 | La tienda de móviles está cerca. | Der Handyshop ist in der Nähe. | id=tienda_de_moviles
+el contrato de móvil | der Handyvertrag | Ch | 17 | Tengo un contrato de móvil. | Ich habe einen Handyvertrag. | id=contrato_de_movil
+el paquete (correos) | das Paket | N | 18 | Recibí un paquete. | Ich bekam ein Paket. | id=paquete_correos
+el peso del paquete | das Paketgewicht | Ch | 18 | El peso del paquete es dos kilos. | Das Paketgewicht beträgt zwei Kilo. | id=peso_paquete
+la cita en la peluquería | der Friseurtermin | Ch | 22 | Tengo cita en la peluquería. | Ich habe einen Friseurtermin. | id=cita_peluqueria
+el señor | der Herr | N | 18 | El señor espera en la cola. | Der Herr wartet in der Schlange. | f=la señora | mn=señor/señora: höfliche Anrede, auch Herr/Frau.
+
+# ---- False Friends
+la pila | die Batterie | N | 17 | Necesito pilas nuevas. | Ich brauche neue Batterien. | ff=Nicht „Pille“: la pila = Batterie. Die Pille heißt la pastilla.

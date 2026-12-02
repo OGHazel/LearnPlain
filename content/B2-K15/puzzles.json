@@ -1,0 +1,205 @@
+{
+ "cl": "B2-K15",
+ "items": [
+  {
+   "id": "B2-K15-P01",
+   "scen": 46,
+   "es": "El nuevo parque fue aprobado por el ayuntamiento la semana pasada.",
+   "de": "Der neue Park wurde letzte Woche vom Rathaus genehmigt.",
+   "traps": [
+    "es",
+    "será"
+   ]
+  },
+  {
+   "id": "B2-K15-P02",
+   "scen": 46,
+   "es": "Se espera que la obra termine antes del verano.",
+   "de": "Man erwartet, dass die Baustelle vor dem Sommer fertig wird.",
+   "traps": [
+    "termina",
+    "terminó"
+   ]
+  },
+  {
+   "id": "B2-K15-P03",
+   "scen": 46,
+   "es": "Para el lunes, el alcalde ya habrá respondido a nuestra propuesta.",
+   "de": "Bis Montag wird der Bürgermeister auf unseren Vorschlag geantwortet haben.",
+   "traps": [
+    "ha",
+    "había"
+   ]
+  },
+  {
+   "id": "B2-K15-P04",
+   "scen": 46,
+   "es": "En la asamblea de ayer se votó la propuesta de los vecinos.",
+   "de": "In der Versammlung gestern wurde über den Vorschlag der Anwohner abgestimmt.",
+   "traps": [
+    "votaron",
+    "voto"
+   ]
+  },
+  {
+   "id": "B2-K15-P05",
+   "scen": 46,
+   "es": "Sin la subvención, el proyecto no se habría realizado nunca.",
+   "de": "Ohne die Förderung wäre das Projekt nie umgesetzt worden.",
+   "traps": [
+    "ha",
+    "había"
+   ]
+  },
+  {
+   "id": "B2-K15-P06",
+   "scen": 47,
+   "es": "La película se rodó en Madrid hace dos años.",
+   "de": "Der Film wurde vor zwei Jahren in Madrid gedreht.",
+   "traps": [
+    "ruedan",
+    "rodaron"
+   ]
+  },
+  {
+   "id": "B2-K15-P07",
+   "scen": 47,
+   "es": "Se dice que la segunda temporada es mucho mejor que la primera.",
+   "de": "Man sagt, die zweite Staffel sei viel besser als die erste.",
+   "traps": [
+    "dicen",
+    "dijo"
+   ]
+  },
+  {
+   "id": "B2-K15-P08",
+   "scen": 47,
+   "es": "A estas horas, la serie ya habrá terminado en la tele.",
+   "de": "Um diese Zeit wird die Serie im Fernsehen schon zu Ende sein.",
+   "traps": [
+    "ha",
+    "había"
+   ]
+  },
+  {
+   "id": "B2-K15-P09",
+   "scen": 47,
+   "es": "Yo habría elegido otro final para esta novela.",
+   "de": "Ich hätte für diesen Roman ein anderes Ende gewählt.",
+   "traps": [
+    "he",
+    "había"
+   ]
+  },
+  {
+   "id": "B2-K15-P10",
+   "scen": 49,
+   "es": "Se necesita una contraseña nueva para iniciar sesión en el sistema.",
+   "de": "Man braucht ein neues Passwort, um sich im System anzumelden.",
+   "traps": [
+    "necesitan",
+    "es"
+   ]
+  },
+  {
+   "id": "B2-K15-P11",
+   "scen": 49,
+   "es": "El problema técnico será resuelto mañana por la mañana.",
+   "de": "Das technische Problem wird morgen früh gelöst.",
+   "traps": [
+    "fue",
+    "es"
+   ]
+  },
+  {
+   "id": "B2-K15-P12",
+   "scen": 49,
+   "es": "Si hubieras reiniciado el router, la conexión habría funcionado.",
+   "de": "Hättest du den Router neu gestartet, hätte die Verbindung funktioniert.",
+   "traps": [
+    "reinicias",
+    "funciona"
+   ]
+  },
+  {
+   "id": "B2-K15-P13",
+   "scen": 49,
+   "es": "Para las cinco ya habrán instalado la última actualización del sistema.",
+   "de": "Bis fünf werden sie das letzte System-Update installiert haben.",
+   "traps": [
+    "han",
+    "habían"
+   ]
+  },
+  {
+   "id": "B2-K15-P14",
+   "scen": 50,
+   "es": "Tío, me lo pasé genial el finde con los colegas.",
+   "de": "Mann, ich hatte am Wochenende mit den Kumpels richtig Spaß.",
+   "traps": [
+    "la",
+    "le"
+   ]
+  },
+  {
+   "id": "B2-K15-P15",
+   "scen": 50,
+   "es": "No pasa nada, quedamos otro día para ver la peli.",
+   "de": "Kein Problem, wir treffen uns an einem anderen Tag, um den Film zu sehen.",
+   "traps": [
+    "quedo",
+    "quedan"
+   ]
+  },
+  {
+   "id": "B2-K15-P16",
+   "scen": 50,
+   "es": "Mi colega metió la pata, pero al final todo salió bien.",
+   "de": "Mein Kumpel ist ins Fettnäpfchen getreten, aber am Ende ging alles gut.",
+   "traps": [
+    "mete",
+    "sale"
+   ]
+  },
+  {
+   "id": "B2-K15-P17",
+   "scen": 52,
+   "es": "Entiendo tu punto de vista, pero también hay que escuchar a Pablo.",
+   "de": "Ich verstehe deinen Standpunkt, aber man muss auch Pablo zuhören.",
+   "traps": [
+    "entiendes",
+    "tiene"
+   ]
+  },
+  {
+   "id": "B2-K15-P18",
+   "scen": 52,
+   "es": "Llegamos a un compromiso que fue aceptado por las dos partes.",
+   "de": "Wir kamen zu einem Kompromiss, der von beiden Parteien akzeptiert wurde.",
+   "traps": [
+    "es",
+    "son"
+   ]
+  },
+  {
+   "id": "B2-K15-P19",
+   "scen": 52,
+   "es": "Habría sido mejor hablar antes de tomar una decisión.",
+   "de": "Es wäre besser gewesen, vor der Entscheidung zu reden.",
+   "traps": [
+    "ha",
+    "había"
+   ]
+  },
+  {
+   "id": "B2-K15-P20",
+   "scen": 52,
+   "es": "Se busca una solución intermedia para que nadie salga perdiendo.",
+   "de": "Man sucht eine Zwischenlösung, damit niemand verliert.",
+   "traps": [
+    "sale",
+    "salió"
+   ]
+  }
+ ]
+}

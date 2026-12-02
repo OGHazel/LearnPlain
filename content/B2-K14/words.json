@@ -1,0 +1,8815 @@
+[
+ {
+  "id": "malentendido",
+  "es": "el malentendido",
+  "de": [
+   "das Missverständnis"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fue un malentendido.",
+   "Es war ein Missverständnis."
+  ]
+ },
+ {
+  "id": "tension_equipo",
+  "es": "la tensión (equipo)",
+  "de": [
+   "die Spannung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las tensiones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay tensión en el equipo.",
+   "Im Team herrscht Spannung."
+  ]
+ },
+ {
+  "id": "enfrentamiento",
+  "es": "el enfrentamiento",
+  "de": [
+   "die Konfrontation"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hubo un enfrentamiento entre dos colegas.",
+   "Es gab eine Konfrontation zwischen zwei Kollegen."
+  ]
+ },
+ {
+  "id": "critica",
+  "es": "la crítica",
+  "de": [
+   "die Kritik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Acepto la crítica.",
+   "Ich akzeptiere die Kritik."
+  ]
+ },
+ {
+  "id": "reproche",
+  "es": "el reproche",
+  "de": [
+   "der Vorwurf"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un reproche injusto.",
+   "Es ist ein ungerechter Vorwurf."
+  ]
+ },
+ {
+  "id": "reprochar",
+  "es": "reprochar",
+  "de": [
+   "vorwerfen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me reprochó el retraso.",
+   "Er warf mir die Verspätung vor."
+  ]
+ },
+ {
+  "id": "culpar",
+  "es": "culpar",
+  "de": [
+   "beschuldigen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No quiero culpar a nadie.",
+   "Ich will niemanden beschuldigen."
+  ]
+ },
+ {
+  "id": "acusar",
+  "es": "acusar",
+  "de": [
+   "anklagen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me acusa de mentir.",
+   "Er beschuldigt mich zu lügen."
+  ]
+ },
+ {
+  "id": "acusacion",
+  "es": "la acusación",
+  "de": [
+   "die Anschuldigung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las acusaciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La acusación es falsa.",
+   "Die Anschuldigung ist falsch."
+  ]
+ },
+ {
+  "id": "disculpa",
+  "es": "la disculpa",
+  "de": [
+   "die Entschuldigung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te pido disculpas.",
+   "Ich bitte dich um Entschuldigung."
+  ]
+ },
+ {
+  "id": "dialogo",
+  "es": "el diálogo",
+  "de": [
+   "der Dialog"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hace falta diálogo.",
+   "Es braucht Dialog."
+  ]
+ },
+ {
+  "id": "dialogar",
+  "es": "dialogar",
+  "de": [
+   "sprechen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tenemos que dialogar.",
+   "Wir müssen miteinander reden."
+  ]
+ },
+ {
+  "id": "consenso",
+  "es": "el consenso",
+  "de": [
+   "der Konsens"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Buscamos un consenso.",
+   "Wir suchen einen Konsens."
+  ]
+ },
+ {
+  "id": "tolerancia",
+  "es": "la tolerancia",
+  "de": [
+   "die Toleranz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La tolerancia es necesaria.",
+   "Toleranz ist nötig."
+  ]
+ },
+ {
+  "id": "tolerante",
+  "es": "tolerante",
+  "de": [
+   "tolerant"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "tolerantes"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi jefe es muy tolerante.",
+   "Mein Chef ist sehr tolerant."
+  ]
+ },
+ {
+  "id": "respeto",
+  "es": "el respeto",
+  "de": [
+   "der Respekt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Falta respeto.",
+   "Es fehlt Respekt."
+  ]
+ },
+ {
+  "id": "falta_de_respeto",
+  "es": "la falta de respeto",
+  "de": [
+   "die Respektlosigkeit"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una falta de respeto.",
+   "Das ist respektlos."
+  ]
+ },
+ {
+  "id": "actitud",
+  "es": "la actitud",
+  "de": [
+   "die Haltung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tienes una actitud positiva.",
+   "Du hast eine positive Haltung."
+  ]
+ },
+ {
+  "id": "positivo",
+  "es": "positivo",
+  "de": [
+   "positiv"
+  ],
+  "wt": "Adj",
+  "f": "positiva",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La actitud es positiva.",
+   "Die Haltung ist positiv."
+  ]
+ },
+ {
+  "id": "negativo",
+  "es": "negativo",
+  "de": [
+   "negativ"
+  ],
+  "wt": "Adj",
+  "f": "negativa",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El resultado es negativo.",
+   "Das Ergebnis ist negativ."
+  ]
+ },
+ {
+  "id": "comportamiento",
+  "es": "el comportamiento",
+  "de": [
+   "das Verhalten"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Su comportamiento es extraño.",
+   "Sein Verhalten ist seltsam."
+  ]
+ },
+ {
+  "id": "rendimiento",
+  "es": "el rendimiento",
+  "de": [
+   "die Leistung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Su rendimiento es bueno.",
+   "Seine Leistung ist gut."
+  ]
+ },
+ {
+  "id": "reparto",
+  "es": "el reparto",
+  "de": [
+   "die Verteilung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El reparto del trabajo es injusto.",
+   "Die Arbeitsverteilung ist ungerecht."
+  ]
+ },
+ {
+  "id": "repartir",
+  "es": "repartir",
+  "de": [
+   "verteilen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Repartimos las tareas.",
+   "Wir verteilen die Aufgaben."
+  ]
+ },
+ {
+  "id": "carga_de_trabajo",
+  "es": "la carga de trabajo",
+  "de": [
+   "die Arbeitsbelastung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La carga de trabajo es alta.",
+   "Die Arbeitsbelastung ist hoch."
+  ]
+ },
+ {
+  "id": "sobrecarga",
+  "es": "la sobrecarga",
+  "de": [
+   "die Überlastung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay sobrecarga en el equipo.",
+   "Das Team ist überlastet."
+  ]
+ },
+ {
+  "id": "agotamiento",
+  "es": "el agotamiento",
+  "de": [
+   "die Erschöpfung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Siento agotamiento.",
+   "Ich fühle Erschöpfung."
+  ]
+ },
+ {
+  "id": "quemarse",
+  "es": "quemarse",
+  "de": [
+   "ausbrennen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me estoy quemando en el trabajo.",
+   "Ich brenne bei der Arbeit aus."
+  ]
+ },
+ {
+  "id": "acoso",
+  "es": "el acoso",
+  "de": [
+   "die Belästigung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un caso de acoso.",
+   "Es ist ein Fall von Belästigung."
+  ]
+ },
+ {
+  "id": "ambiente_laboral",
+  "es": "el ambiente laboral",
+  "de": [
+   "das Arbeitsklima"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ambiente laboral es bueno.",
+   "Das Arbeitsklima ist gut."
+  ]
+ },
+ {
+  "id": "laboral",
+  "es": "laboral",
+  "de": [
+   "beruflich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "laborales"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un conflicto laboral.",
+   "Es ist ein Arbeitskonflikt."
+  ]
+ },
+ {
+  "id": "cooperacion",
+  "es": "la cooperación",
+  "de": [
+   "die Zusammenarbeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las cooperaciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cooperación es esencial.",
+   "Zusammenarbeit ist wesentlich."
+  ]
+ },
+ {
+  "id": "cooperar",
+  "es": "cooperar",
+  "de": [
+   "kooperieren"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cooperamos con otros equipos.",
+   "Wir kooperieren mit anderen Teams."
+  ]
+ },
+ {
+  "id": "liderazgo",
+  "es": "el liderazgo",
+  "de": [
+   "die Führung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El liderazgo es importante.",
+   "Führung ist wichtig."
+  ]
+ },
+ {
+  "id": "lider",
+  "es": "el líder",
+  "de": [
+   "der Anführer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la líder",
+  "pl": "los líderes",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un buen líder.",
+   "Er ist ein guter Anführer."
+  ]
+ },
+ {
+  "id": "liderar",
+  "es": "liderar",
+  "de": [
+   "anführen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Lidero el proyecto.",
+   "Ich leite das Projekt."
+  ]
+ },
+ {
+  "id": "superior",
+  "es": "el superior",
+  "de": [
+   "der Vorgesetzte"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la superior",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hablo con mi superior.",
+   "Ich spreche mit meinem Vorgesetzten."
+  ]
+ },
+ {
+  "id": "subordinado",
+  "es": "el subordinado",
+  "de": [
+   "der Untergebene"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la subordinada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los subordinados esperan una decisión.",
+   "Die Mitarbeiter warten auf eine Entscheidung."
+  ]
+ },
+ {
+  "id": "delegar",
+  "es": "delegar",
+  "de": [
+   "delegieren"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tienes que delegar tareas.",
+   "Du musst Aufgaben delegieren."
+  ]
+ },
+ {
+  "id": "asignar",
+  "es": "asignar",
+  "de": [
+   "zuweisen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me asignaron un proyecto.",
+   "Man wies mir ein Projekt zu."
+  ]
+ },
+ {
+  "id": "responsabilizarse",
+  "es": "responsabilizarse",
+  "de": [
+   "Verantwortung übernehmen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me responsabilizo del error.",
+   "Ich übernehme die Verantwortung für den Fehler."
+  ]
+ },
+ {
+  "id": "error",
+  "es": "el error",
+  "de": [
+   "der Fehler"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los errores",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fue un error mío.",
+   "Es war mein Fehler."
+  ]
+ },
+ {
+  "id": "retrasar",
+  "es": "retrasar",
+  "de": [
+   "verzögern"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El problema retrasa el proyecto.",
+   "Das Problem verzögert das Projekt."
+  ]
+ },
+ {
+  "id": "comunicacion",
+  "es": "la comunicación",
+  "de": [
+   "die Kommunikation"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las comunicaciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La comunicación es mala.",
+   "Die Kommunikation ist schlecht."
+  ]
+ },
+ {
+  "id": "comunicarse",
+  "es": "comunicarse",
+  "de": [
+   "sich verständigen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Nos comunicamos por correo.",
+   "Wir kommunizieren per E-Mail."
+  ]
+ },
+ {
+  "id": "transparencia",
+  "es": "la transparencia",
+  "de": [
+   "die Transparenz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pedimos transparencia.",
+   "Wir fordern Transparenz."
+  ]
+ },
+ {
+  "id": "transparente",
+  "es": "transparente",
+  "de": [
+   "transparent"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "transparentes"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El proceso es transparente.",
+   "Der Prozess ist transparent."
+  ]
+ },
+ {
+  "id": "chisme",
+  "es": "el chisme",
+  "de": [
+   "der Klatsch"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No me gustan los chismes.",
+   "Ich mag keinen Klatsch."
+  ]
+ },
+ {
+  "id": "envidia",
+  "es": "la envidia",
+  "de": [
+   "der Neid"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay envidia en la oficina.",
+   "Im Büro gibt es Neid."
+  ]
+ },
+ {
+  "id": "envidiar",
+  "es": "envidiar",
+  "de": [
+   "beneiden"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No te envidio.",
+   "Ich beneide dich nicht."
+  ]
+ },
+ {
+  "id": "rivalidad",
+  "es": "la rivalidad",
+  "de": [
+   "die Rivalität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay rivalidad entre los dos.",
+   "Zwischen den beiden gibt es Rivalität."
+  ]
+ },
+ {
+  "id": "competir",
+  "es": "competir",
+  "de": [
+   "konkurrieren"
+  ],
+  "wt": "V",
+  "vt": "e→i",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Competimos con otras empresas.",
+   "Wir konkurrieren mit anderen Firmen."
+  ]
+ },
+ {
+  "id": "competencia",
+  "es": "la competencia",
+  "de": [
+   "die Konkurrenz, Kompetenz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La competencia es fuerte.",
+   "Die Konkurrenz ist stark."
+  ],
+  "ff": "Meist „Konkurrenz“. Kompetenzen im Lebenslauf heißen las competencias."
+ },
+ {
+  "id": "orgullo",
+  "es": "el orgullo",
+  "de": [
+   "der Stolz"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El orgullo es un problema.",
+   "Stolz ist ein Problem."
+  ]
+ },
+ {
+  "id": "herir",
+  "es": "herir",
+  "de": [
+   "verletzen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "forms": [
+   "hirieron"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sus palabras me hirieron.",
+   "Seine Worte verletzten mich."
+  ]
+ },
+ {
+  "id": "ofender",
+  "es": "ofender",
+  "de": [
+   "beleidigen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ofendes a tu compañero.",
+   "Du beleidigst deinen Kollegen."
+  ]
+ },
+ {
+  "id": "insulto",
+  "es": "el insulto",
+  "de": [
+   "die Beleidigung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fue un insulto.",
+   "Es war eine Beleidigung."
+  ]
+ },
+ {
+  "id": "insultar",
+  "es": "insultar",
+  "de": [
+   "beleidigen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No insultes a nadie.",
+   "Beleidige niemanden."
+  ]
+ },
+ {
+  "id": "gritar",
+  "es": "gritar",
+  "de": [
+   "schreien"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No grites, por favor.",
+   "Schrei nicht, bitte."
+  ]
+ },
+ {
+  "id": "alzar_la_voz",
+  "es": "alzar la voz",
+  "de": [
+   "laut werden"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "alces"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No alces la voz.",
+   "Werde nicht laut."
+  ]
+ },
+ {
+  "id": "intermediar",
+  "es": "intermediar",
+  "de": [
+   "vermitteln"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El director intermedia en el conflicto.",
+   "Der Direktor vermittelt im Konflikt."
+  ]
+ },
+ {
+  "id": "arbitro",
+  "es": "el árbitro",
+  "de": [
+   "der Schiedsrichter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El árbitro decide.",
+   "Der Schiedsrichter entscheidet."
+  ]
+ },
+ {
+  "id": "pacto",
+  "es": "el pacto",
+  "de": [
+   "die Vereinbarung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hicimos un pacto.",
+   "Wir trafen eine Vereinbarung."
+  ]
+ },
+ {
+  "id": "entenderse",
+  "es": "entenderse",
+  "de": [
+   "sich verstehen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Nos entendemos bien.",
+   "Wir verstehen uns gut."
+  ]
+ },
+ {
+  "id": "reconciliarse",
+  "es": "reconciliarse",
+  "de": [
+   "sich versöhnen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se reconciliaron.",
+   "Sie versöhnten sich."
+  ]
+ },
+ {
+  "id": "reconciliacion",
+  "es": "la reconciliación",
+  "de": [
+   "die Versöhnung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las reconciliaciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La reconciliación fue buena.",
+   "Die Versöhnung war gut."
+  ]
+ },
+ {
+  "id": "replicar",
+  "es": "replicar",
+  "de": [
+   "erwidern"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Replicó que no era verdad.",
+   "Er erwiderte, es sei nicht wahr."
+  ]
+ },
+ {
+  "id": "confesar",
+  "es": "confesar",
+  "de": [
+   "gestehen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Confesó que había mentido.",
+   "Er gestand, dass er gelogen hatte."
+  ]
+ },
+ {
+  "id": "amenazar",
+  "es": "amenazar",
+  "de": [
+   "drohen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Amenazó con dimitir.",
+   "Er drohte zu kündigen."
+  ]
+ },
+ {
+  "id": "ordenar",
+  "es": "ordenar",
+  "de": [
+   "anordnen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El jefe ordenó cambiar el plan.",
+   "Der Chef ordnete an, den Plan zu ändern."
+  ]
+ },
+ {
+  "id": "dijo_que",
+  "es": "dijo que",
+  "de": [
+   "sagte, dass"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dijo que iba a llamar.",
+   "Er sagte, er werde anrufen."
+  ]
+ },
+ {
+  "id": "me_pregunto_si",
+  "es": "me preguntó si",
+  "de": [
+   "fragte mich, ob"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me preguntó si tenía tiempo.",
+   "Er fragte mich, ob ich Zeit hätte."
+  ]
+ },
+ {
+  "id": "me_pidio_que",
+  "es": "me pidió que",
+  "de": [
+   "bat mich, dass"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me pidió que viniera.",
+   "Er bat mich zu kommen."
+  ]
+ },
+ {
+  "id": "me_aseguro_que",
+  "es": "me aseguró que",
+  "de": [
+   "versicherte mir, dass"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me aseguró que no pasaba nada.",
+   "Er versicherte mir, es sei nichts."
+  ]
+ },
+ {
+  "id": "me_comento_que",
+  "es": "me comentó que",
+  "de": [
+   "erzählte mir, dass"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me comentó que estaba cansado.",
+   "Er erzählte mir, er sei müde."
+  ]
+ },
+ {
+  "id": "me_conto_que",
+  "es": "me contó que",
+  "de": [
+   "erzählte mir, dass"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me contó que había perdido el trabajo.",
+   "Er erzählte mir, er habe die Stelle verloren."
+  ]
+ },
+ {
+  "id": "queria_saber",
+  "es": "quería saber",
+  "de": [
+   "wollte wissen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quería saber si venías.",
+   "Er wollte wissen, ob du kommst."
+  ]
+ },
+ {
+  "id": "aquel_dia_me_dijo",
+  "es": "aquel día me dijo",
+  "de": [
+   "an jenem Tag sagte er mir"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Aquel día me dijo la verdad.",
+   "An jenem Tag sagte er mir die Wahrheit."
+  ]
+ },
+ {
+  "id": "candidatura",
+  "es": "la candidatura",
+  "de": [
+   "die Bewerbung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presento mi candidatura.",
+   "Ich reiche meine Bewerbung ein."
+  ]
+ },
+ {
+  "id": "candidato",
+  "es": "el candidato",
+  "de": [
+   "der Kandidat"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la candidata",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay tres candidatos.",
+   "Es gibt drei Kandidaten."
+  ]
+ },
+ {
+  "id": "presentarse_a",
+  "es": "presentarse a",
+  "de": [
+   "sich bewerben"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "me presento"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me presento al puesto.",
+   "Ich bewerbe mich auf die Stelle."
+  ]
+ },
+ {
+  "id": "carta_de_presentacion",
+  "es": "la carta de presentación",
+  "de": [
+   "das Anschreiben"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Escribo la carta de presentación.",
+   "Ich schreibe das Anschreiben."
+  ]
+ },
+ {
+  "id": "perfil",
+  "es": "el perfil",
+  "de": [
+   "das Profil"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los perfiles",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo el perfil adecuado.",
+   "Ich habe das passende Profil."
+  ]
+ },
+ {
+  "id": "trayectoria",
+  "es": "la trayectoria",
+  "de": [
+   "der Werdegang"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi trayectoria es larga.",
+   "Mein Werdegang ist lang."
+  ]
+ },
+ {
+  "id": "competencias",
+  "es": "las competencias",
+  "de": [
+   "die Kompetenzen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo muchas competencias.",
+   "Ich habe viele Kompetenzen."
+  ]
+ },
+ {
+  "id": "habilidad",
+  "es": "la habilidad",
+  "de": [
+   "die Fähigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las habilidades",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo habilidad para negociar.",
+   "Ich habe Verhandlungsgeschick."
+  ]
+ },
+ {
+  "id": "capacidad",
+  "es": "la capacidad",
+  "de": [
+   "die Fähigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las capacidades",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo capacidad de trabajo.",
+   "Ich bin belastbar."
+  ]
+ },
+ {
+  "id": "punto_fuerte",
+  "es": "el punto fuerte",
+  "de": [
+   "die Stärke"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi punto fuerte es el trabajo en equipo.",
+   "Meine Stärke ist die Teamarbeit."
+  ]
+ },
+ {
+  "id": "punto_debil",
+  "es": "el punto débil",
+  "de": [
+   "die Schwäche"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi punto débil es la impaciencia.",
+   "Meine Schwäche ist die Ungeduld."
+  ]
+ },
+ {
+  "id": "impaciencia",
+  "es": "la impaciencia",
+  "de": [
+   "die Ungeduld"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo impaciencia.",
+   "Ich bin ungeduldig."
+  ]
+ },
+ {
+  "id": "referencia",
+  "es": "la referencia",
+  "de": [
+   "die Referenz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo buenas referencias.",
+   "Ich habe gute Referenzen."
+  ]
+ },
+ {
+  "id": "practicas",
+  "es": "las prácticas",
+  "de": [
+   "das Praktikum"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hice prácticas en una empresa.",
+   "Ich machte ein Praktikum in einer Firma."
+  ]
+ },
+ {
+  "id": "becario",
+  "es": "el becario",
+  "de": [
+   "der Praktikant, Stipendiat"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la becaria",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy becario.",
+   "Ich bin Praktikant."
+  ]
+ },
+ {
+  "id": "nivel_de_idioma",
+  "es": "el nivel de idioma",
+  "de": [
+   "das Sprachniveau"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi nivel de idioma es alto.",
+   "Mein Sprachniveau ist hoch."
+  ]
+ },
+ {
+  "id": "dominar",
+  "es": "dominar",
+  "de": [
+   "beherrschen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Domino tres idiomas.",
+   "Ich beherrsche drei Sprachen."
+  ]
+ },
+ {
+  "id": "dominio",
+  "es": "el dominio",
+  "de": [
+   "die Beherrschung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo dominio del español.",
+   "Ich beherrsche Spanisch."
+  ]
+ },
+ {
+  "id": "manejar",
+  "es": "manejar",
+  "de": [
+   "bedienen, beherrschen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Manejo bien el ordenador.",
+   "Ich komme gut mit dem Computer klar."
+  ]
+ },
+ {
+  "id": "conocimiento",
+  "es": "el conocimiento",
+  "de": [
+   "das Wissen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo conocimientos de inglés.",
+   "Ich habe Englischkenntnisse."
+  ]
+ },
+ {
+  "id": "titulacion",
+  "es": "la titulación",
+  "de": [
+   "der Abschluss"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las titulaciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo la titulación necesaria.",
+   "Ich habe den nötigen Abschluss."
+  ]
+ },
+ {
+  "id": "licenciado",
+  "es": "el licenciado",
+  "de": [
+   "der Hochschulabsolvent"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la licenciada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy licenciado en historia.",
+   "Ich bin Absolvent in Geschichte."
+  ]
+ },
+ {
+  "id": "graduado",
+  "es": "el graduado",
+  "de": [
+   "der Absolvent"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la graduada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy graduado en economía.",
+   "Ich bin Absolvent in Wirtschaft."
+  ]
+ },
+ {
+  "id": "doctorado",
+  "es": "el doctorado",
+  "de": [
+   "die Promotion"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hice un doctorado.",
+   "Ich promovierte."
+  ]
+ },
+ {
+  "id": "tesis",
+  "es": "la tesis",
+  "de": [
+   "die Abschlussarbeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las tesis",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Escribo mi tesis.",
+   "Ich schreibe meine Abschlussarbeit."
+  ]
+ },
+ {
+  "id": "nota_media",
+  "es": "la nota media",
+  "de": [
+   "der Notendurchschnitt"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi nota media es alta.",
+   "Mein Notendurchschnitt ist hoch."
+  ]
+ },
+ {
+  "id": "certificacion",
+  "es": "la certificación",
+  "de": [
+   "die Zertifizierung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las certificaciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo una certificación.",
+   "Ich habe eine Zertifizierung."
+  ]
+ },
+ {
+  "id": "vacante",
+  "es": "la vacante",
+  "de": [
+   "die freie Stelle"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una vacante en ventas.",
+   "Im Vertrieb gibt es eine freie Stelle."
+  ]
+ },
+ {
+  "id": "descripcion",
+  "es": "la descripción",
+  "de": [
+   "die Beschreibung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las descripciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo la descripción del puesto.",
+   "Ich lese die Stellenbeschreibung."
+  ]
+ },
+ {
+  "id": "funciones",
+  "es": "las funciones",
+  "de": [
+   "die Aufgaben"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Las funciones son importantes.",
+   "Die Aufgaben sind wichtig."
+  ]
+ },
+ {
+  "id": "plantilla",
+  "es": "la plantilla",
+  "de": [
+   "die Belegschaft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La plantilla tiene cien personas.",
+   "Die Belegschaft hat hundert Personen."
+  ]
+ },
+ {
+  "id": "reclutador",
+  "es": "el reclutador",
+  "de": [
+   "der Personalvermittler"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la reclutadora",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hablo con el reclutador.",
+   "Ich spreche mit dem Personalvermittler."
+  ]
+ },
+ {
+  "id": "seleccion",
+  "es": "la selección",
+  "de": [
+   "die Auswahl"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las selecciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El proceso de selección es largo.",
+   "Der Auswahlprozess ist lang."
+  ]
+ },
+ {
+  "id": "seleccionar",
+  "es": "seleccionar",
+  "de": [
+   "auswählen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Seleccionaron a tres candidatos.",
+   "Man wählte drei Kandidaten aus."
+  ]
+ },
+ {
+  "id": "convocar",
+  "es": "convocar",
+  "de": [
+   "einladen, einberufen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me convocaron a una entrevista.",
+   "Man lud mich zu einem Vorstellungsgespräch ein."
+  ]
+ },
+ {
+  "id": "convocatoria",
+  "es": "la convocatoria",
+  "de": [
+   "die Ausschreibung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La convocatoria está abierta.",
+   "Die Ausschreibung ist offen."
+  ]
+ },
+ {
+  "id": "entrevistar",
+  "es": "entrevistar",
+  "de": [
+   "befragen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me entrevistaron ayer.",
+   "Man interviewte mich gestern."
+  ]
+ },
+ {
+  "id": "entrevistador",
+  "es": "el entrevistador",
+  "de": [
+   "der Interviewer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la entrevistadora",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El entrevistador es amable.",
+   "Der Interviewer ist freundlich."
+  ]
+ },
+ {
+  "id": "dinamica_de_grupo",
+  "es": "la dinámica de grupo",
+  "de": [
+   "die Gruppenübung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una dinámica de grupo.",
+   "Es gibt eine Gruppenübung."
+  ]
+ },
+ {
+  "id": "expectativa_salarial",
+  "es": "la expectativa salarial",
+  "de": [
+   "die Gehaltsvorstellung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi expectativa salarial es de dos mil euros.",
+   "Meine Gehaltsvorstellung beträgt zweitausend Euro."
+  ]
+ },
+ {
+  "id": "bruto",
+  "es": "bruto",
+  "de": [
+   "brutto"
+  ],
+  "wt": "Adj",
+  "f": "bruta",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El salario bruto es de dos mil euros.",
+   "Das Bruttogehalt beträgt zweitausend Euro."
+  ]
+ },
+ {
+  "id": "neto",
+  "es": "neto",
+  "de": [
+   "netto"
+  ],
+  "wt": "Adj",
+  "f": "neta",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El salario neto es de mil quinientos.",
+   "Das Nettogehalt beträgt tausendfünfhundert."
+  ]
+ },
+ {
+  "id": "paga_extra",
+  "es": "la paga extra",
+  "de": [
+   "das zusätzliche Gehalt"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay dos pagas extra al año.",
+   "Es gibt zwei Sonderzahlungen im Jahr."
+  ]
+ },
+ {
+  "id": "convenio",
+  "es": "el convenio",
+  "de": [
+   "der Tarifvertrag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El convenio establece el salario.",
+   "Der Tarifvertrag legt das Gehalt fest."
+  ]
+ },
+ {
+  "id": "periodo_de_prueba",
+  "es": "el periodo de prueba",
+  "de": [
+   "die Probezeit"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El periodo de prueba es de seis meses.",
+   "Die Probezeit beträgt sechs Monate."
+  ]
+ },
+ {
+  "id": "jornada_completa",
+  "es": "la jornada completa",
+  "de": [
+   "die Vollzeit"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un trabajo de jornada completa.",
+   "Es ist eine Vollzeitstelle."
+  ]
+ },
+ {
+  "id": "a_tiempo_parcial",
+  "es": "a tiempo parcial",
+  "de": [
+   "in Teilzeit"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Trabajo a tiempo parcial.",
+   "Ich arbeite in Teilzeit."
+  ]
+ },
+ {
+  "id": "incorporarse",
+  "es": "incorporarse",
+  "de": [
+   "eintreten"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me incorporo el uno de mayo.",
+   "Ich trete am ersten Mai ein."
+  ]
+ },
+ {
+  "id": "incorporacion",
+  "es": "la incorporación",
+  "de": [
+   "der Eintritt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las incorporaciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La incorporación es en mayo.",
+   "Der Eintritt ist im Mai."
+  ]
+ },
+ {
+  "id": "carta_de_recomendacion",
+  "es": "la carta de recomendación",
+  "de": [
+   "das Empfehlungsschreiben"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito una carta de recomendación.",
+   "Ich brauche ein Empfehlungsschreiben."
+  ]
+ },
+ {
+  "id": "plazo_de_presentacion",
+  "es": "el plazo de presentación",
+  "de": [
+   "die Bewerbungsfrist"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El plazo de presentación termina el lunes.",
+   "Die Bewerbungsfrist endet am Montag."
+  ]
+ },
+ {
+  "id": "lista_seleccion",
+  "es": "la lista (selección)",
+  "de": [
+   "die Liste"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy en la lista final.",
+   "Ich bin auf der Endliste."
+  ]
+ },
+ {
+  "id": "ocupar",
+  "es": "ocupar",
+  "de": [
+   "besetzen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero ocupar el puesto.",
+   "Ich will die Stelle besetzen."
+  ]
+ },
+ {
+  "id": "destacar_por",
+  "es": "destacar por",
+  "de": [
+   "sich auszeichnen durch"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "destaco"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Destaco por mi experiencia.",
+   "Ich zeichne mich durch meine Erfahrung aus."
+  ]
+ },
+ {
+  "id": "aportar_valor",
+  "es": "aportar valor",
+  "de": [
+   "Mehrwert bringen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Puedo aportar valor al equipo.",
+   "Ich kann dem Team Mehrwert bringen."
+  ]
+ },
+ {
+  "id": "trabajar_en_equipo",
+  "es": "trabajar en equipo",
+  "de": [
+   "im Team arbeiten"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me gusta trabajar en equipo.",
+   "Ich arbeite gern im Team."
+  ]
+ },
+ {
+  "id": "bajo_presion",
+  "es": "bajo presión",
+  "de": [
+   "unter Druck"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Trabajo bien bajo presión.",
+   "Ich arbeite gut unter Druck."
+  ]
+ },
+ {
+  "id": "presion",
+  "es": "la presión",
+  "de": [
+   "der Druck"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las presiones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La presión es alta.",
+   "Der Druck ist hoch."
+  ]
+ },
+ {
+  "id": "motivacion",
+  "es": "la motivación",
+  "de": [
+   "die Motivation"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las motivaciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo mucha motivación.",
+   "Ich habe viel Motivation."
+  ]
+ },
+ {
+  "id": "motivado",
+  "es": "motivado",
+  "de": [
+   "motiviert"
+  ],
+  "wt": "Adj",
+  "f": "motivada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy muy motivado.",
+   "Ich bin sehr motiviert."
+  ]
+ },
+ {
+  "id": "iniciativa",
+  "es": "la iniciativa",
+  "de": [
+   "die Initiative"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo iniciativa.",
+   "Ich habe Initiative."
+  ]
+ },
+ {
+  "id": "autonomia",
+  "es": "la autonomía",
+  "de": [
+   "die Selbstständigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Trabajo con autonomía.",
+   "Ich arbeite selbstständig."
+  ]
+ },
+ {
+  "id": "autonomo",
+  "es": "autónomo",
+  "de": [
+   "selbstständig"
+  ],
+  "wt": "Adj",
+  "f": "autónoma",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy autónomo.",
+   "Ich bin selbstständig."
+  ]
+ },
+ {
+  "id": "flexible_persona",
+  "es": "flexible (persona)",
+  "de": [
+   "flexibel"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "flexibles"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy muy flexible.",
+   "Ich bin sehr flexibel."
+  ]
+ },
+ {
+  "id": "adaptabilidad",
+  "es": "la adaptabilidad",
+  "de": [
+   "die Anpassungsfähigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo adaptabilidad.",
+   "Ich bin anpassungsfähig."
+  ]
+ },
+ {
+  "id": "centro_educativo",
+  "es": "el centro educativo",
+  "de": [
+   "die Bildungseinrichtung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El centro educativo está cerca.",
+   "Die Schule ist in der Nähe."
+  ]
+ },
+ {
+  "id": "tutor",
+  "es": "el tutor",
+  "de": [
+   "der Klassenlehrer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la tutora",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tutor habla con los padres.",
+   "Der Klassenlehrer spricht mit den Eltern."
+  ]
+ },
+ {
+  "id": "tutoria",
+  "es": "la tutoría",
+  "de": [
+   "das Elterngespräch"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo tutoría el lunes.",
+   "Ich habe am Montag ein Elterngespräch."
+  ]
+ },
+ {
+  "id": "maestro",
+  "es": "el maestro",
+  "de": [
+   "der Lehrer (Grundschule)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la maestra",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La maestra es muy buena.",
+   "Die Lehrerin ist sehr gut."
+  ]
+ },
+ {
+  "id": "profesorado",
+  "es": "el profesorado",
+  "de": [
+   "das Lehrerkollegium"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El profesorado está de acuerdo.",
+   "Das Kollegium ist einverstanden."
+  ]
+ },
+ {
+  "id": "ampa",
+  "es": "el AMPA",
+  "de": [
+   "der Elternverein"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Soy miembro del AMPA.",
+   "Ich bin Mitglied im Elternverein."
+  ]
+ },
+ {
+  "id": "consejo_escolar",
+  "es": "el consejo escolar",
+  "de": [
+   "der Schulrat"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El consejo escolar decide.",
+   "Der Schulrat entscheidet."
+  ]
+ },
+ {
+  "id": "escolar",
+  "es": "escolar",
+  "de": [
+   "schulisch"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "escolares"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El año escolar empieza en septiembre.",
+   "Das Schuljahr beginnt im September."
+  ]
+ },
+ {
+  "id": "reunion_de_padres",
+  "es": "la reunión de padres",
+  "de": [
+   "der Elternabend"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La reunión de padres es el jueves.",
+   "Der Elternabend ist am Donnerstag."
+  ]
+ },
+ {
+  "id": "boletin_de_notas",
+  "es": "el boletín de notas",
+  "de": [
+   "das Zeugnis"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Recibimos el boletín de notas.",
+   "Wir bekamen das Zeugnis."
+  ]
+ },
+ {
+  "id": "calificaciones",
+  "es": "las calificaciones",
+  "de": [
+   "die Noten"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Las calificaciones son buenas.",
+   "Die Noten sind gut."
+  ]
+ },
+ {
+  "id": "rendimiento_escolar",
+  "es": "el rendimiento escolar",
+  "de": [
+   "die Schulleistung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El rendimiento escolar mejora.",
+   "Die Schulleistung verbessert sich."
+  ]
+ },
+ {
+  "id": "fracaso_escolar",
+  "es": "el fracaso escolar",
+  "de": [
+   "das Scheitern in der Schule"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El fracaso escolar es un problema.",
+   "Schulversagen ist ein Problem."
+  ]
+ },
+ {
+  "id": "absentismo",
+  "es": "el absentismo",
+  "de": [
+   "das Fehlen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El absentismo es alto.",
+   "Die Fehlzeiten sind hoch."
+  ]
+ },
+ {
+  "id": "asistencia",
+  "es": "la asistencia",
+  "de": [
+   "die Anwesenheit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La asistencia es obligatoria.",
+   "Die Anwesenheit ist Pflicht."
+  ]
+ },
+ {
+  "id": "faltar_a_clase",
+  "es": "faltar a clase",
+  "de": [
+   "den Unterricht schwänzen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No quiero faltar a clase.",
+   "Ich will den Unterricht nicht versäumen."
+  ]
+ },
+ {
+  "id": "justificar_la_falta",
+  "es": "justificar la falta",
+  "de": [
+   "das Fehlen entschuldigen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo que justificar la falta.",
+   "Ich muss das Fehlen entschuldigen."
+  ]
+ },
+ {
+  "id": "horario_escolar",
+  "es": "el horario escolar",
+  "de": [
+   "der Stundenplan"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El horario escolar es de nueve a cinco.",
+   "Der Stundenplan geht von neun bis fünf."
+  ]
+ },
+ {
+  "id": "comedor_escolar",
+  "es": "el comedor escolar",
+  "de": [
+   "die Schulkantine"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hijo come en el comedor escolar.",
+   "Mein Sohn isst in der Schulkantine."
+  ]
+ },
+ {
+  "id": "extraescolar",
+  "es": "la extraescolar",
+  "de": [
+   "die Nachmittags-AG"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hija tiene extraescolares.",
+   "Meine Tochter hat Nachmittagsangebote."
+  ]
+ },
+ {
+  "id": "actividades_extraescolares",
+  "es": "las actividades extraescolares",
+  "de": [
+   "die außerschulischen Aktivitäten"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Las actividades extraescolares son por la tarde.",
+   "Die Aktivitäten sind nachmittags."
+  ]
+ },
+ {
+  "id": "trabajo_en_grupo",
+  "es": "el trabajo en grupo",
+  "de": [
+   "die Gruppenarbeit"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hacemos un trabajo en grupo.",
+   "Wir machen eine Gruppenarbeit."
+  ]
+ },
+ {
+  "id": "evaluacion",
+  "es": "la evaluación",
+  "de": [
+   "die Bewertung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las evaluaciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La evaluación es cada trimestre.",
+   "Die Bewertung ist jedes Trimester."
+  ]
+ },
+ {
+  "id": "trimestre",
+  "es": "el trimestre",
+  "de": [
+   "das Trimester"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El primer trimestre termina en diciembre.",
+   "Das erste Trimester endet im Dezember."
+  ]
+ },
+ {
+  "id": "repetir_curso",
+  "es": "repetir curso",
+  "de": [
+   "die Klasse wiederholen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hijo tiene que repetir curso.",
+   "Mein Sohn muss die Klasse wiederholen."
+  ]
+ },
+ {
+  "id": "pasar_de_curso",
+  "es": "pasar de curso",
+  "de": [
+   "versetzt werden"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hija pasa de curso.",
+   "Meine Tochter wird versetzt."
+  ]
+ },
+ {
+  "id": "refuerzo",
+  "es": "el refuerzo",
+  "de": [
+   "die Nachhilfe"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hijo necesita refuerzo.",
+   "Mein Sohn braucht Förderung."
+  ]
+ },
+ {
+  "id": "disciplina",
+  "es": "la disciplina",
+  "de": [
+   "die Disziplin"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La disciplina es importante.",
+   "Disziplin ist wichtig."
+  ]
+ },
+ {
+  "id": "castigar",
+  "es": "castigar",
+  "de": [
+   "bestrafen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No me gusta castigar.",
+   "Ich bestrafe nicht gern."
+  ]
+ },
+ {
+  "id": "castigo",
+  "es": "el castigo",
+  "de": [
+   "die Strafe"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El castigo es injusto.",
+   "Die Strafe ist ungerecht."
+  ]
+ },
+ {
+  "id": "acoso_escolar",
+  "es": "el acoso escolar",
+  "de": [
+   "das Mobbing in der Schule"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El acoso escolar es grave.",
+   "Mobbing in der Schule ist ernst."
+  ]
+ },
+ {
+  "id": "convivencia",
+  "es": "la convivencia",
+  "de": [
+   "das Zusammenleben"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La convivencia es buena.",
+   "Das Zusammenleben ist gut."
+  ]
+ },
+ {
+  "id": "convivir",
+  "es": "convivir",
+  "de": [
+   "zusammenleben"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Convivimos en paz.",
+   "Wir leben friedlich zusammen."
+  ]
+ },
+ {
+  "id": "paz",
+  "es": "la paz",
+  "de": [
+   "der Frieden"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las paces",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Queremos paz.",
+   "Wir wollen Frieden."
+  ]
+ },
+ {
+  "id": "valores",
+  "es": "los valores",
+  "de": [
+   "die Werte"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Enseñamos valores.",
+   "Wir vermitteln Werte."
+  ]
+ },
+ {
+  "id": "educacion",
+  "es": "la educación",
+  "de": [
+   "die Bildung, Erziehung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las educaciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La educación es importante.",
+   "Bildung ist wichtig."
+  ]
+ },
+ {
+  "id": "educar",
+  "es": "educar",
+  "de": [
+   "erziehen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Educar es difícil.",
+   "Erziehen ist schwierig."
+  ]
+ },
+ {
+  "id": "pedagogia",
+  "es": "la pedagogía",
+  "de": [
+   "die Pädagogik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estudio pedagogía.",
+   "Ich studiere Pädagogik."
+  ]
+ },
+ {
+  "id": "atencion",
+  "es": "la atención",
+  "de": [
+   "die Aufmerksamkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las atenciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presta atención, por favor.",
+   "Pass bitte auf."
+  ],
+  "mn": "prestar atención = aufpassen."
+ },
+ {
+  "id": "distraerse",
+  "es": "distraerse",
+  "de": [
+   "abgelenkt sein"
+  ],
+  "wt": "V",
+  "forms": [
+   "me distraigo",
+   "se distrae"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hijo se distrae mucho.",
+   "Mein Sohn ist leicht abgelenkt."
+  ]
+ },
+ {
+  "id": "concentracion",
+  "es": "la concentración",
+  "de": [
+   "die Konzentration"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las concentraciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Le falta concentración.",
+   "Ihm fehlt Konzentration."
+  ]
+ },
+ {
+  "id": "progreso",
+  "es": "el progreso",
+  "de": [
+   "der Fortschritt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hace progresos.",
+   "Er macht Fortschritte."
+  ]
+ },
+ {
+  "id": "progresar",
+  "es": "progresar",
+  "de": [
+   "Fortschritte machen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hijo progresa mucho.",
+   "Mein Sohn macht große Fortschritte."
+  ]
+ },
+ {
+  "id": "avanzar",
+  "es": "avanzar",
+  "de": [
+   "vorankommen"
+  ],
+  "wt": "V",
+  "forms": [
+   "avancé"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Avanzamos poco a poco.",
+   "Wir kommen langsam voran."
+  ]
+ },
+ {
+  "id": "dificultad_aprendizaje",
+  "es": "la dificultad de aprendizaje",
+  "de": [
+   "die Lernschwierigkeit"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene dificultades de aprendizaje.",
+   "Er hat Lernschwierigkeiten."
+  ]
+ },
+ {
+  "id": "orientador",
+  "es": "el orientador",
+  "de": [
+   "der Schulberater"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la orientadora",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El orientador habla con la familia.",
+   "Der Berater spricht mit der Familie."
+  ]
+ },
+ {
+  "id": "orientar",
+  "es": "orientar",
+  "de": [
+   "beraten, orientieren"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Nos orienta el tutor.",
+   "Der Klassenlehrer berät uns."
+  ]
+ },
+ {
+  "id": "bachillerato",
+  "es": "el bachillerato",
+  "de": [
+   "das Abitur (Stufe)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hija está en bachillerato.",
+   "Meine Tochter ist in der Oberstufe."
+  ],
+  "ff": "Nicht „Bachelor“: el bachillerato = Oberstufe/Abitur. Der Bachelor heißt el grado."
+ },
+ {
+  "id": "selectividad",
+  "es": "la selectividad",
+  "de": [
+   "die Aufnahmeprüfung (Uni)"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La selectividad es en junio.",
+   "Die Hochschulzugangsprüfung ist im Juni."
+  ]
+ },
+ {
+  "id": "formacion_profesional",
+  "es": "la formación profesional",
+  "de": [
+   "die Berufsausbildung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiere hacer formación profesional.",
+   "Er will eine Berufsausbildung machen."
+  ]
+ },
+ {
+  "id": "profesional",
+  "es": "profesional",
+  "de": [
+   "beruflich, Profi"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "profesionales"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una formación profesional.",
+   "Es ist eine Berufsausbildung."
+  ]
+ },
+ {
+  "id": "ensenanza",
+  "es": "la enseñanza",
+  "de": [
+   "der Unterricht, das Bildungswesen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La enseñanza pública es gratuita.",
+   "Das öffentliche Bildungswesen ist kostenlos."
+  ]
+ },
+ {
+  "id": "privado",
+  "es": "privado",
+  "de": [
+   "privat"
+  ],
+  "wt": "Adj",
+  "f": "privada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un colegio privado.",
+   "Es ist eine Privatschule."
+  ]
+ },
+ {
+  "id": "concertado",
+  "es": "concertado",
+  "de": [
+   "teilfinanziert"
+  ],
+  "wt": "Adj",
+  "f": "concertada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es un colegio concertado.",
+   "Es ist eine teilstaatliche Schule."
+  ]
+ },
+ {
+  "id": "admision",
+  "es": "la admisión",
+  "de": [
+   "die Aufnahme"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las admisiones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La admisión es en marzo.",
+   "Die Aufnahme ist im März."
+  ]
+ },
+ {
+  "id": "curso_escolar",
+  "es": "el curso escolar",
+  "de": [
+   "das Schuljahr"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El curso escolar empieza en septiembre.",
+   "Das Schuljahr beginnt im September."
+  ]
+ },
+ {
+  "id": "autoridad",
+  "es": "la autoridad",
+  "de": [
+   "die Autorität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las autoridades",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los profesores tienen autoridad.",
+   "Die Lehrer haben Autorität."
+  ]
+ },
+ {
+  "id": "nino_con_necesidades",
+  "es": "el niño con necesidades",
+  "de": [
+   "das Kind mit Förderbedarf"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay niños con necesidades especiales.",
+   "Es gibt Kinder mit besonderem Förderbedarf."
+  ]
+ },
+ {
+  "id": "necesidad",
+  "es": "la necesidad",
+  "de": [
+   "die Notwendigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las necesidades",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay necesidad de refuerzo.",
+   "Es besteht Förderbedarf."
+  ]
+ },
+ {
+  "id": "ley_de_consumo",
+  "es": "la ley de consumo",
+  "de": [
+   "das Verbraucherrecht"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ley de consumo protege al comprador.",
+   "Das Verbraucherrecht schützt den Käufer."
+  ]
+ },
+ {
+  "id": "garantia_legal",
+  "es": "la garantía legal",
+  "de": [
+   "die gesetzliche Gewährleistung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La garantía legal es de dos años.",
+   "Die gesetzliche Gewährleistung beträgt zwei Jahre."
+  ]
+ },
+ {
+  "id": "conformidad",
+  "es": "la conformidad",
+  "de": [
+   "die Vertragsmäßigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay falta de conformidad.",
+   "Es liegt ein Mangel vor."
+  ]
+ },
+ {
+  "id": "falta_de_conformidad",
+  "es": "la falta de conformidad",
+  "de": [
+   "der Mangel"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El producto tiene falta de conformidad.",
+   "Das Produkt hat einen Mangel."
+  ]
+ },
+ {
+  "id": "derecho_de_desistimiento",
+  "es": "el derecho de desistimiento",
+  "de": [
+   "das Widerrufsrecht"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo derecho de desistimiento.",
+   "Ich habe ein Widerrufsrecht."
+  ]
+ },
+ {
+  "id": "desistir",
+  "es": "desistir",
+  "de": [
+   "zurücktreten"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero desistir de la compra.",
+   "Ich will vom Kauf zurücktreten."
+  ]
+ },
+ {
+  "id": "compra_a_distancia",
+  "es": "la compra a distancia",
+  "de": [
+   "der Fernabsatz"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La compra a distancia tiene catorce días.",
+   "Beim Fernabsatz gibt es vierzehn Tage."
+  ]
+ },
+ {
+  "id": "comercio_electronico",
+  "es": "el comercio electrónico",
+  "de": [
+   "der Onlinehandel"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El comercio electrónico crece.",
+   "Der Onlinehandel wächst."
+  ]
+ },
+ {
+  "id": "electronico",
+  "es": "electrónico",
+  "de": [
+   "elektronisch"
+  ],
+  "wt": "Adj",
+  "f": "electrónica",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un documento electrónico.",
+   "Es ist ein elektronisches Dokument."
+  ]
+ },
+ {
+  "id": "tienda_virtual",
+  "es": "la tienda virtual",
+  "de": [
+   "der Webshop"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compro en una tienda virtual.",
+   "Ich kaufe in einem Webshop."
+  ]
+ },
+ {
+  "id": "virtual",
+  "es": "virtual",
+  "de": [
+   "virtuell"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "virtuales"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La reunión es virtual.",
+   "Das Meeting ist virtuell."
+  ]
+ },
+ {
+  "id": "servicio_tecnico",
+  "es": "el servicio técnico",
+  "de": [
+   "der technische Kundendienst"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llamo al servicio técnico.",
+   "Ich rufe den Kundendienst an."
+  ]
+ },
+ {
+  "id": "servicio_posventa",
+  "es": "el servicio posventa",
+  "de": [
+   "der Kundendienst nach dem Kauf"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El servicio posventa es malo.",
+   "Der Kundendienst ist schlecht."
+  ]
+ },
+ {
+  "id": "gastos_de_envio",
+  "es": "los gastos de envío",
+  "de": [
+   "die Versandkosten"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los gastos de envío son gratis.",
+   "Die Versandkosten sind gratis."
+  ]
+ },
+ {
+  "id": "transportista",
+  "es": "el transportista",
+  "de": [
+   "der Spediteur"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la transportista",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El transportista llega mañana.",
+   "Der Spediteur kommt morgen."
+  ]
+ },
+ {
+  "id": "mensajeria",
+  "es": "la mensajería",
+  "de": [
+   "der Kurierdienst"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso una mensajería.",
+   "Ich nutze einen Kurierdienst."
+  ]
+ },
+ {
+  "id": "repartidor",
+  "es": "el repartidor",
+  "de": [
+   "der Zusteller"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la repartidora",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El repartidor llamó al timbre.",
+   "Der Zusteller klingelte."
+  ]
+ },
+ {
+  "id": "albaran",
+  "es": "el albarán",
+  "de": [
+   "der Lieferschein"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los albaranes",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Firmo el albarán.",
+   "Ich unterschreibe den Lieferschein."
+  ]
+ },
+ {
+  "id": "publicidad",
+  "es": "la publicidad",
+  "de": [
+   "die Werbung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La publicidad es engañosa.",
+   "Die Werbung ist irreführend."
+  ]
+ },
+ {
+  "id": "enganoso",
+  "es": "engañoso",
+  "de": [
+   "irreführend"
+  ],
+  "wt": "Adj",
+  "f": "engañosa",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La oferta es engañosa.",
+   "Das Angebot ist irreführend."
+  ]
+ },
+ {
+  "id": "engano",
+  "es": "el engaño",
+  "de": [
+   "der Betrug"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un engaño.",
+   "Das ist Betrug."
+  ]
+ },
+ {
+  "id": "enganar",
+  "es": "engañar",
+  "de": [
+   "täuschen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me engañaron con el precio.",
+   "Man täuschte mich beim Preis."
+  ]
+ },
+ {
+  "id": "estafa",
+  "es": "la estafa",
+  "de": [
+   "der Betrug"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una estafa.",
+   "Das ist Betrug."
+  ]
+ },
+ {
+  "id": "estafar",
+  "es": "estafar",
+  "de": [
+   "betrügen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me quisieron estafar.",
+   "Man wollte mich betrügen."
+  ]
+ },
+ {
+  "id": "fraude",
+  "es": "el fraude",
+  "de": [
+   "der Betrug"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un fraude.",
+   "Das ist ein Betrug."
+  ]
+ },
+ {
+  "id": "abusivo",
+  "es": "abusivo",
+  "de": [
+   "missbräuchlich"
+  ],
+  "wt": "Adj",
+  "f": "abusiva",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cláusula es abusiva.",
+   "Die Klausel ist missbräuchlich."
+  ]
+ },
+ {
+  "id": "abuso",
+  "es": "el abuso",
+  "de": [
+   "der Missbrauch"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un abuso.",
+   "Das ist Missbrauch."
+  ]
+ },
+ {
+  "id": "condiciones_generales",
+  "es": "las condiciones generales",
+  "de": [
+   "die AGB"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo las condiciones generales.",
+   "Ich lese die AGB."
+  ]
+ },
+ {
+  "id": "politica_de_privacidad",
+  "es": "la política de privacidad",
+  "de": [
+   "die Datenschutzerklärung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Acepto la política de privacidad.",
+   "Ich akzeptiere die Datenschutzerklärung."
+  ]
+ },
+ {
+  "id": "privacidad",
+  "es": "la privacidad",
+  "de": [
+   "die Privatsphäre"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La privacidad es importante.",
+   "Privatsphäre ist wichtig."
+  ]
+ },
+ {
+  "id": "datos_personales",
+  "es": "los datos personales",
+  "de": [
+   "die persönlichen Daten"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Doy mis datos personales.",
+   "Ich gebe meine persönlichen Daten an."
+  ]
+ },
+ {
+  "id": "proteccion_de_datos",
+  "es": "la protección de datos",
+  "de": [
+   "der Datenschutz"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La protección de datos es una ley.",
+   "Datenschutz ist ein Gesetz."
+  ]
+ },
+ {
+  "id": "cobro",
+  "es": "el cobro",
+  "de": [
+   "die Abbuchung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un cobro que no entiendo.",
+   "Es gibt eine Abbuchung, die ich nicht verstehe."
+  ]
+ },
+ {
+  "id": "cobrar",
+  "es": "cobrar",
+  "de": [
+   "kassieren, verlangen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me cobraron dos veces.",
+   "Man kassierte zweimal bei mir."
+  ]
+ },
+ {
+  "id": "indebido",
+  "es": "indebido",
+  "de": [
+   "unberechtigt"
+  ],
+  "wt": "Adj",
+  "f": "indebida",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un cobro indebido.",
+   "Es ist eine unberechtigte Abbuchung."
+  ]
+ },
+ {
+  "id": "libro_de_reclamaciones",
+  "es": "el libro de reclamaciones",
+  "de": [
+   "das Beschwerdebuch"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido el libro de reclamaciones.",
+   "Ich verlange das Beschwerdebuch."
+  ]
+ },
+ {
+  "id": "oficina_de_consumo",
+  "es": "la oficina de consumo",
+  "de": [
+   "die Verbraucherzentrale"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy a la oficina de consumo.",
+   "Ich gehe zur Verbraucherzentrale."
+  ]
+ },
+ {
+  "id": "asociacion",
+  "es": "la asociación",
+  "de": [
+   "der Verband, Verein"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las asociaciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una asociación de consumidores.",
+   "Es ist ein Verbraucherverband."
+  ]
+ },
+ {
+  "id": "arbitraje",
+  "es": "el arbitraje",
+  "de": [
+   "die Schlichtung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido un arbitraje de consumo.",
+   "Ich beantrage eine Verbraucherschlichtung."
+  ]
+ },
+ {
+  "id": "queja_formal",
+  "es": "la queja formal",
+  "de": [
+   "die formelle Beschwerde"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presento una queja formal.",
+   "Ich reiche eine formelle Beschwerde ein."
+  ]
+ },
+ {
+  "id": "requerimiento",
+  "es": "el requerimiento",
+  "de": [
+   "die Aufforderung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Envío un requerimiento.",
+   "Ich schicke eine Aufforderung."
+  ]
+ },
+ {
+  "id": "via_judicial",
+  "es": "la vía judicial",
+  "de": [
+   "der Rechtsweg"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy por la vía judicial.",
+   "Ich gehe den Rechtsweg."
+  ]
+ },
+ {
+  "id": "judicial",
+  "es": "judicial",
+  "de": [
+   "gerichtlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "judiciales"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un proceso judicial.",
+   "Es ist ein Gerichtsverfahren."
+  ]
+ },
+ {
+  "id": "amistoso",
+  "es": "amistoso",
+  "de": [
+   "gütlich"
+  ],
+  "wt": "Adj",
+  "f": "amistosa",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Buscamos una solución amistosa.",
+   "Wir suchen eine gütliche Lösung."
+  ]
+ },
+ {
+  "id": "juzgado",
+  "es": "el juzgado",
+  "de": [
+   "das Amtsgericht"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Presento la demanda en el juzgado.",
+   "Ich reiche die Klage beim Gericht ein."
+  ]
+ },
+ {
+  "id": "consumo_responsable",
+  "es": "el consumo responsable",
+  "de": [
+   "der verantwortungsvolle Konsum"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Defiendo el consumo responsable.",
+   "Ich trete für verantwortungsvollen Konsum ein."
+  ]
+ },
+ {
+  "id": "obsolescencia",
+  "es": "la obsolescencia",
+  "de": [
+   "die Obsoleszenz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La obsolescencia es un problema.",
+   "Obsoleszenz ist ein Problem."
+  ]
+ },
+ {
+  "id": "durabilidad",
+  "es": "la durabilidad",
+  "de": [
+   "die Haltbarkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La durabilidad es importante.",
+   "Haltbarkeit ist wichtig."
+  ]
+ },
+ {
+  "id": "precio_final",
+  "es": "el precio final",
+  "de": [
+   "der Endpreis"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El precio final incluye los impuestos.",
+   "Der Endpreis enthält die Steuern."
+  ]
+ },
+ {
+  "id": "iva",
+  "es": "el IVA",
+  "de": [
+   "die Mehrwertsteuer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El IVA es del veintiuno por ciento.",
+   "Die Mehrwertsteuer beträgt einundzwanzig Prozent."
+  ]
+ },
+ {
+  "id": "cupon",
+  "es": "el cupón",
+  "de": [
+   "der Gutschein"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los cupones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un cupón de descuento.",
+   "Ich habe einen Rabattgutschein."
+  ]
+ },
+ {
+  "id": "codigo_promocional",
+  "es": "el código promocional",
+  "de": [
+   "der Aktionscode"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso un código promocional.",
+   "Ich benutze einen Aktionscode."
+  ]
+ },
+ {
+  "id": "suscripcion",
+  "es": "la suscripción",
+  "de": [
+   "das Abonnement"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las suscripciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cancelo la suscripción.",
+   "Ich kündige das Abo."
+  ]
+ },
+ {
+  "id": "suscribirse",
+  "es": "suscribirse",
+  "de": [
+   "abonnieren"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me suscribí a un servicio.",
+   "Ich habe einen Dienst abonniert."
+  ]
+ },
+ {
+  "id": "renovacion_automatica",
+  "es": "la renovación automática",
+  "de": [
+   "die automatische Verlängerung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay renovación automática.",
+   "Es gibt eine automatische Verlängerung."
+  ]
+ },
+ {
+  "id": "automatico",
+  "es": "automático",
+  "de": [
+   "automatisch"
+  ],
+  "wt": "Adj",
+  "f": "automática",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pago es automático.",
+   "Die Zahlung ist automatisch."
+  ]
+ },
+ {
+  "id": "reparabilidad",
+  "es": "la reparabilidad",
+  "de": [
+   "die Reparierbarkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La reparabilidad es baja.",
+   "Die Reparierbarkeit ist niedrig."
+  ]
+ },
+ {
+  "id": "sustituir_producto",
+  "es": "sustituir (producto)",
+  "de": [
+   "ersetzen"
+  ],
+  "wt": "V",
+  "forms": [
+   "sustituyeron"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me sustituyeron el producto.",
+   "Man ersetzte mir das Produkt."
+  ]
+ },
+ {
+  "id": "rebaja_del_precio",
+  "es": "la rebaja del precio",
+  "de": [
+   "die Preisminderung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido una rebaja del precio.",
+   "Ich bitte um eine Preisminderung."
+  ]
+ },
+ {
+  "id": "resolucion_del_contrato",
+  "es": "la resolución del contrato",
+  "de": [
+   "die Vertragsauflösung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido la resolución del contrato.",
+   "Ich verlange die Vertragsauflösung."
+  ]
+ },
+ {
+  "id": "vicio_oculto",
+  "es": "el vicio oculto",
+  "de": [
+   "der versteckte Mangel"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un vicio oculto.",
+   "Es ist ein versteckter Mangel."
+  ]
+ },
+ {
+  "id": "oculto",
+  "es": "oculto",
+  "de": [
+   "versteckt"
+  ],
+  "wt": "Adj",
+  "f": "oculta",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El defecto está oculto.",
+   "Der Mangel ist versteckt."
+  ]
+ },
+ {
+  "id": "acercarse",
+  "es": "acercarse",
+  "de": [
+   "sich nähern"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me acerco a la puerta.",
+   "Ich nähere mich der Tür."
+  ]
+ },
+ {
+  "id": "acostumbrarse",
+  "es": "acostumbrarse",
+  "de": [
+   "sich gewöhnen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me acostumbro al ruido.",
+   "Ich gewöhne mich an den Lärm."
+  ]
+ },
+ {
+  "id": "acudir",
+  "es": "acudir",
+  "de": [
+   "hingehen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Acudo a la reunión.",
+   "Ich gehe zum Treffen."
+  ]
+ },
+ {
+  "id": "afrontar",
+  "es": "afrontar",
+  "de": [
+   "sich stellen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero afrontar el problema.",
+   "Ich will mich dem Problem stellen."
+  ]
+ },
+ {
+  "id": "alejarse",
+  "es": "alejarse",
+  "de": [
+   "sich entfernen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me alejo del conflicto.",
+   "Ich entferne mich vom Konflikt."
+  ]
+ },
+ {
+  "id": "alimentar",
+  "es": "alimentar",
+  "de": [
+   "ernähren"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Alimento al gato.",
+   "Ich füttere die Katze."
+  ]
+ },
+ {
+  "id": "alojarse",
+  "es": "alojarse",
+  "de": [
+   "übernachten"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me alojo en un hotel.",
+   "Ich übernachte in einem Hotel."
+  ]
+ },
+ {
+  "id": "animar",
+  "es": "animar",
+  "de": [
+   "ermutigen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te animo a hablar con él.",
+   "Ich ermutige dich, mit ihm zu sprechen."
+  ]
+ },
+ {
+  "id": "apostar",
+  "es": "apostar",
+  "de": [
+   "wetten, setzen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Apuesto por el proyecto.",
+   "Ich setze auf das Projekt."
+  ]
+ },
+ {
+  "id": "arriesgar",
+  "es": "arriesgar",
+  "de": [
+   "riskieren"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No quiero arriesgar.",
+   "Ich will nicht riskieren."
+  ]
+ },
+ {
+  "id": "asistir",
+  "es": "asistir",
+  "de": [
+   "teilnehmen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Asisto a la reunión de padres.",
+   "Ich nehme am Elternabend teil."
+  ]
+ },
+ {
+  "id": "aspirar_a",
+  "es": "aspirar a",
+  "de": [
+   "anstreben"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "aspiro"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Aspiro a un puesto mejor.",
+   "Ich strebe eine bessere Stelle an."
+  ]
+ },
+ {
+  "id": "bromear",
+  "es": "bromear",
+  "de": [
+   "scherzen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me gusta bromear.",
+   "Ich scherze gern."
+  ]
+ },
+ {
+  "id": "burlarse",
+  "es": "burlarse",
+  "de": [
+   "sich lustig machen"
+  ],
+  "wt": "V",
+  "forms": [
+   "burles"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No te burles de él.",
+   "Mach dich nicht über ihn lustig."
+  ]
+ },
+ {
+  "id": "cometer",
+  "es": "cometer",
+  "de": [
+   "begehen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cometí un error.",
+   "Ich machte einen Fehler."
+  ]
+ },
+ {
+  "id": "compensar",
+  "es": "compensar",
+  "de": [
+   "ausgleichen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La empresa compensa el daño.",
+   "Die Firma gleicht den Schaden aus."
+  ]
+ },
+ {
+  "id": "complicar",
+  "es": "complicar",
+  "de": [
+   "verkomplizieren"
+  ],
+  "wt": "V",
+  "forms": [
+   "compliques"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No compliques las cosas.",
+   "Mach es nicht kompliziert."
+  ]
+ },
+ {
+  "id": "comprender",
+  "es": "comprender",
+  "de": [
+   "verstehen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te comprendo.",
+   "Ich verstehe dich."
+  ]
+ },
+ {
+  "id": "confundir",
+  "es": "confundir",
+  "de": [
+   "verwechseln"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Confundí las fechas.",
+   "Ich verwechselte die Daten."
+  ]
+ },
+ {
+  "id": "consolar",
+  "es": "consolar",
+  "de": [
+   "trösten"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero consolar a mi amigo.",
+   "Ich will meinen Freund trösten."
+  ]
+ },
+ {
+  "id": "contener",
+  "es": "contener",
+  "de": [
+   "enthalten"
+  ],
+  "wt": "V",
+  "forms": [
+   "contengo",
+   "contienes",
+   "contiene",
+   "contenemos",
+   "contienen"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El contrato contiene una cláusula.",
+   "Der Vertrag enthält eine Klausel."
+  ]
+ },
+ {
+  "id": "continuar",
+  "es": "continuar",
+  "de": [
+   "fortfahren"
+  ],
+  "wt": "V",
+  "forms": [
+   "continúo",
+   "continúas",
+   "continúa",
+   "continuamos",
+   "continúan"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Continuamos la reunión.",
+   "Wir setzen das Meeting fort."
+  ]
+ },
+ {
+  "id": "convencer",
+  "es": "convencer",
+  "de": [
+   "überzeugen"
+  ],
+  "wt": "V",
+  "forms": [
+   "convenzo",
+   "convences",
+   "convence",
+   "convencemos",
+   "convencen",
+   "convencerte"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero convencerte.",
+   "Ich will dich überzeugen."
+  ]
+ },
+ {
+  "id": "curar",
+  "es": "curar",
+  "de": [
+   "heilen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tratamiento cura la infección.",
+   "Die Behandlung heilt die Infektion."
+  ]
+ },
+ {
+  "id": "dedicarse_a",
+  "es": "dedicarse a",
+  "de": [
+   "sich widmen"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "me dedico"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me dedico a la enseñanza.",
+   "Ich arbeite im Bildungsbereich."
+  ]
+ },
+ {
+  "id": "describir",
+  "es": "describir",
+  "de": [
+   "beschreiben"
+  ],
+  "wt": "V",
+  "forms": [
+   "descrito"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Describo mi experiencia.",
+   "Ich beschreibe meine Erfahrung."
+  ]
+ },
+ {
+  "id": "destruir",
+  "es": "destruir",
+  "de": [
+   "zerstören"
+  ],
+  "wt": "V",
+  "forms": [
+   "destruyo",
+   "destruyes",
+   "destruye",
+   "destruimos",
+   "destruyen",
+   "destruyó"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El fuego destruyó la casa.",
+   "Das Feuer zerstörte das Haus."
+  ]
+ },
+ {
+  "id": "detener",
+  "es": "detener",
+  "de": [
+   "anhalten"
+  ],
+  "wt": "V",
+  "forms": [
+   "detengo",
+   "detienes",
+   "detiene",
+   "detenemos",
+   "detienen",
+   "detuvo"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La policía detuvo al ladrón.",
+   "Die Polizei hielt den Dieb an."
+  ]
+ },
+ {
+  "id": "dibujar",
+  "es": "dibujar",
+  "de": [
+   "zeichnen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hijo dibuja muy bien.",
+   "Mein Sohn zeichnet sehr gut."
+  ]
+ },
+ {
+  "id": "eliminar",
+  "es": "eliminar",
+  "de": [
+   "beseitigen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay que eliminar la cláusula.",
+   "Man muss die Klausel streichen."
+  ]
+ },
+ {
+  "id": "empeorar",
+  "es": "empeorar",
+  "de": [
+   "schlechter werden"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La situación empeora.",
+   "Die Lage wird schlechter."
+  ]
+ },
+ {
+  "id": "empujar",
+  "es": "empujar",
+  "de": [
+   "schieben"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Empujo la puerta.",
+   "Ich schiebe die Tür."
+  ]
+ },
+ {
+  "id": "enojarse",
+  "es": "enojarse",
+  "de": [
+   "wütend werden"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se enojó con su jefe.",
+   "Er wurde wütend auf seinen Chef."
+  ]
+ },
+ {
+  "id": "equivocarse",
+  "es": "equivocarse",
+  "de": [
+   "sich irren"
+  ],
+  "wt": "V",
+  "forms": [
+   "equivoqué"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me equivoqué de número.",
+   "Ich habe mich in der Nummer geirrt."
+  ]
+ },
+ {
+  "id": "escapar",
+  "es": "escapar",
+  "de": [
+   "fliehen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ladrón escapó.",
+   "Der Dieb floh."
+  ]
+ },
+ {
+  "id": "esconder",
+  "es": "esconder",
+  "de": [
+   "verstecken"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No escondas la verdad.",
+   "Verstecke die Wahrheit nicht."
+  ]
+ },
+ {
+  "id": "exagerar",
+  "es": "exagerar",
+  "de": [
+   "übertreiben"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No exageres.",
+   "Übertreib nicht."
+  ]
+ },
+ {
+  "id": "experimentar",
+  "es": "experimentar",
+  "de": [
+   "erleben"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Experimento un cambio.",
+   "Ich erlebe eine Veränderung."
+  ]
+ },
+ {
+  "id": "explorar",
+  "es": "explorar",
+  "de": [
+   "erkunden"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero explorar la ciudad.",
+   "Ich will die Stadt erkunden."
+  ]
+ },
+ {
+  "id": "expresar",
+  "es": "expresar",
+  "de": [
+   "ausdrücken"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero expresar mi opinión.",
+   "Ich will meine Meinung ausdrücken."
+  ]
+ },
+ {
+  "id": "extranar",
+  "es": "extrañar",
+  "de": [
+   "vermissen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Extraño a mi familia.",
+   "Ich vermisse meine Familie."
+  ]
+ },
+ {
+  "id": "fallar",
+  "es": "fallar",
+  "de": [
+   "versagen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El sistema falló.",
+   "Das System versagte."
+  ]
+ },
+ {
+  "id": "fastidiar",
+  "es": "fastidiar",
+  "de": [
+   "ärgern"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me fastidia el ruido.",
+   "Der Lärm nervt mich."
+  ]
+ },
+ {
+  "id": "fijar",
+  "es": "fijar",
+  "de": [
+   "festlegen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fijamos una fecha.",
+   "Wir legen ein Datum fest."
+  ]
+ },
+ {
+  "id": "financiar",
+  "es": "financiar",
+  "de": [
+   "finanzieren"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero financiar el proyecto.",
+   "Ich will das Projekt finanzieren."
+  ]
+ },
+ {
+  "id": "fracasar",
+  "es": "fracasar",
+  "de": [
+   "scheitern"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El proyecto fracasó.",
+   "Das Projekt scheiterte."
+  ]
+ },
+ {
+  "id": "gozar_de",
+  "es": "gozar de",
+  "de": [
+   "genießen"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "gozo"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Gozo de buena salud.",
+   "Ich erfreue mich guter Gesundheit."
+  ]
+ },
+ {
+  "id": "heredar",
+  "es": "heredar",
+  "de": [
+   "erben"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Heredé un piso.",
+   "Ich erbte eine Wohnung."
+  ]
+ },
+ {
+  "id": "huir",
+  "es": "huir",
+  "de": [
+   "fliehen"
+  ],
+  "wt": "V",
+  "forms": [
+   "huyo",
+   "huyes",
+   "huye",
+   "huimos",
+   "huyen",
+   "huyó"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El conductor huyó.",
+   "Der Fahrer floh."
+  ]
+ },
+ {
+  "id": "identificar",
+  "es": "identificar",
+  "de": [
+   "identifizieren"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Puedo identificar el problema.",
+   "Ich kann das Problem identifizieren."
+  ]
+ },
+ {
+  "id": "improvisar",
+  "es": "improvisar",
+  "de": [
+   "improvisieren"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tuve que improvisar.",
+   "Ich musste improvisieren."
+  ]
+ },
+ {
+  "id": "inspirar",
+  "es": "inspirar",
+  "de": [
+   "inspirieren"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Su trabajo me inspira.",
+   "Seine Arbeit inspiriert mich."
+  ]
+ },
+ {
+  "id": "integrar",
+  "es": "integrar",
+  "de": [
+   "integrieren"
+  ],
+  "wt": "V",
+  "forms": [
+   "integrarme"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero integrarme en el equipo.",
+   "Ich will mich ins Team integrieren."
+  ]
+ },
+ {
+  "id": "interpretar",
+  "es": "interpretar",
+  "de": [
+   "deuten"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No sé cómo interpretar la cláusula.",
+   "Ich weiß nicht, wie ich die Klausel deuten soll."
+  ]
+ },
+ {
+  "id": "interrumpir",
+  "es": "interrumpir",
+  "de": [
+   "unterbrechen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No me interrumpas.",
+   "Unterbrich mich nicht."
+  ]
+ },
+ {
+  "id": "inventar",
+  "es": "inventar",
+  "de": [
+   "erfinden"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No inventes excusas.",
+   "Erfinde keine Ausreden."
+  ]
+ },
+ {
+  "id": "excusa",
+  "es": "la excusa",
+  "de": [
+   "die Ausrede"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No acepto excusas.",
+   "Ich akzeptiere keine Ausreden."
+  ]
+ },
+ {
+  "id": "investigar",
+  "es": "investigar",
+  "de": [
+   "forschen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La policía investiga el caso.",
+   "Die Polizei ermittelt im Fall."
+  ]
+ },
+ {
+  "id": "jurar",
+  "es": "jurar",
+  "de": [
+   "schwören"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te lo juro.",
+   "Ich schwöre es dir."
+  ]
+ },
+ {
+  "id": "lanzar",
+  "es": "lanzar",
+  "de": [
+   "werfen, starten"
+  ],
+  "wt": "V",
+  "forms": [
+   "lancé"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Lanzamos un producto nuevo.",
+   "Wir bringen ein neues Produkt heraus."
+  ]
+ },
+ {
+  "id": "luchar",
+  "es": "luchar",
+  "de": [
+   "kämpfen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Lucho por mis derechos.",
+   "Ich kämpfe für meine Rechte."
+  ]
+ },
+ {
+  "id": "madrugar",
+  "es": "madrugar",
+  "de": [
+   "früh aufstehen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Madrugo todos los días.",
+   "Ich stehe jeden Tag früh auf."
+  ]
+ },
+ {
+  "id": "medir",
+  "es": "medir",
+  "de": [
+   "messen"
+  ],
+  "wt": "V",
+  "vt": "e→i",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Medimos el piso.",
+   "Wir messen die Wohnung."
+  ]
+ },
+ {
+  "id": "memorizar",
+  "es": "memorizar",
+  "de": [
+   "auswendig lernen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Memorizo el vocabulario.",
+   "Ich lerne die Vokabeln auswendig."
+  ]
+ },
+ {
+  "id": "meter",
+  "es": "meter",
+  "de": [
+   "hineinstecken"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Meto la maleta en el maletero.",
+   "Ich stecke den Koffer in den Kofferraum."
+  ]
+ },
+ {
+  "id": "modificar",
+  "es": "modificar",
+  "de": [
+   "ändern"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero modificar el contrato.",
+   "Ich will den Vertrag ändern."
+  ]
+ },
+ {
+  "id": "mover",
+  "es": "mover",
+  "de": [
+   "bewegen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No puedo mover el brazo.",
+   "Ich kann den Arm nicht bewegen."
+  ]
+ },
+ {
+  "id": "navegar",
+  "es": "navegar",
+  "de": [
+   "surfen, segeln"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Navego por internet.",
+   "Ich surfe im Internet."
+  ]
+ },
+ {
+  "id": "obedecer",
+  "es": "obedecer",
+  "de": [
+   "gehorchen"
+  ],
+  "wt": "V",
+  "forms": [
+   "obedezco",
+   "obedeces",
+   "obedece",
+   "obedecemos",
+   "obedecen"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los niños obedecen.",
+   "Die Kinder gehorchen."
+  ]
+ },
+ {
+  "id": "observar",
+  "es": "observar",
+  "de": [
+   "beobachten"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Observo el comportamiento.",
+   "Ich beobachte das Verhalten."
+  ]
+ },
+ {
+  "id": "ocultar",
+  "es": "ocultar",
+  "de": [
+   "verbergen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ocultan la verdad.",
+   "Sie verbergen die Wahrheit."
+  ]
+ },
+ {
+  "id": "odiar",
+  "es": "odiar",
+  "de": [
+   "hassen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Odio esperar.",
+   "Ich hasse es zu warten."
+  ]
+ },
+ {
+  "id": "parar",
+  "es": "parar",
+  "de": [
+   "anhalten"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El coche paró en el semáforo.",
+   "Das Auto hielt an der Ampel."
+  ]
+ },
+ {
+  "id": "pegar",
+  "es": "pegar",
+  "de": [
+   "schlagen, kleben"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No se puede pegar.",
+   "Man darf nicht schlagen."
+  ]
+ },
+ {
+  "id": "pelear",
+  "es": "pelear",
+  "de": [
+   "kämpfen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No quiero pelear.",
+   "Ich will nicht kämpfen."
+  ]
+ },
+ {
+  "id": "percibir",
+  "es": "percibir",
+  "de": [
+   "wahrnehmen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Percibo un cambio.",
+   "Ich nehme eine Änderung wahr."
+  ]
+ },
+ {
+  "id": "perjudicar",
+  "es": "perjudicar",
+  "de": [
+   "schaden"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Eso me perjudica.",
+   "Das schadet mir."
+  ]
+ },
+ {
+  "id": "permanecer",
+  "es": "permanecer",
+  "de": [
+   "bleiben"
+  ],
+  "wt": "V",
+  "forms": [
+   "permanezco",
+   "permaneces",
+   "permanece",
+   "permanecemos",
+   "permanecen"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Permanezco en casa.",
+   "Ich bleibe zuhause."
+  ]
+ },
+ {
+  "id": "perseguir",
+  "es": "perseguir",
+  "de": [
+   "verfolgen"
+  ],
+  "wt": "V",
+  "vt": "e→i",
+  "forms": [
+   "persigo",
+   "persigues",
+   "persigue",
+   "perseguimos",
+   "persiguen"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La policía persigue al ladrón.",
+   "Die Polizei verfolgt den Dieb."
+  ]
+ },
+ {
+  "id": "persuadir",
+  "es": "persuadir",
+  "de": [
+   "überreden"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Persuado a mi jefe.",
+   "Ich überrede meinen Chef."
+  ]
+ },
+ {
+  "id": "pisar",
+  "es": "pisar",
+  "de": [
+   "betreten"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Está prohibido pisar aquí.",
+   "Hier betreten verboten."
+  ]
+ },
+ {
+  "id": "planificar",
+  "es": "planificar",
+  "de": [
+   "planen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Planifico mi trabajo.",
+   "Ich plane meine Arbeit."
+  ]
+ },
+ {
+  "id": "portarse",
+  "es": "portarse",
+  "de": [
+   "sich benehmen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se porta muy bien.",
+   "Er benimmt sich sehr gut."
+  ]
+ },
+ {
+  "id": "premiar",
+  "es": "premiar",
+  "de": [
+   "belohnen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quieren premiar mi esfuerzo.",
+   "Man will meine Anstrengung belohnen."
+  ]
+ },
+ {
+  "id": "presumir",
+  "es": "presumir",
+  "de": [
+   "angeben"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No presumas tanto.",
+   "Gib nicht so an."
+  ]
+ },
+ {
+  "id": "pretender",
+  "es": "pretender",
+  "de": [
+   "beabsichtigen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pretendo aprobar.",
+   "Ich beabsichtige zu bestehen."
+  ]
+ },
+ {
+  "id": "prevenir",
+  "es": "prevenir",
+  "de": [
+   "vorbeugen"
+  ],
+  "wt": "V",
+  "forms": [
+   "prevengo",
+   "previenes",
+   "previene",
+   "prevenimos",
+   "previenen"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es mejor prevenir.",
+   "Vorbeugen ist besser."
+  ]
+ },
+ {
+  "id": "prolongar",
+  "es": "prolongar",
+  "de": [
+   "verlängern"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero prolongar el contrato.",
+   "Ich will den Vertrag verlängern."
+  ]
+ },
+ {
+  "id": "publicar",
+  "es": "publicar",
+  "de": [
+   "veröffentlichen"
+  ],
+  "wt": "V",
+  "forms": [
+   "publiqué"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Publicamos un artículo.",
+   "Wir veröffentlichen einen Artikel."
+  ]
+ },
+ {
+  "id": "recorrer",
+  "es": "recorrer",
+  "de": [
+   "durchlaufen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Recorro la ciudad a pie.",
+   "Ich durchstreife die Stadt zu Fuß."
+  ]
+ },
+ {
+  "id": "recuperar",
+  "es": "recuperar",
+  "de": [
+   "zurückbekommen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero recuperar el dinero.",
+   "Ich will das Geld zurückbekommen."
+  ]
+ },
+ {
+  "id": "reemplazar",
+  "es": "reemplazar",
+  "de": [
+   "ersetzen"
+  ],
+  "wt": "V",
+  "forms": [
+   "reemplacé"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reemplazamos el producto.",
+   "Wir ersetzen das Produkt."
+  ]
+ },
+ {
+  "id": "regresar",
+  "es": "regresar",
+  "de": [
+   "zurückkehren"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Regreso mañana.",
+   "Ich komme morgen zurück."
+  ]
+ },
+ {
+  "id": "renunciar",
+  "es": "renunciar",
+  "de": [
+   "verzichten"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Renuncio al cargo.",
+   "Ich trete vom Amt zurück."
+  ]
+ },
+ {
+  "id": "reunir",
+  "es": "reunir",
+  "de": [
+   "versammeln"
+  ],
+  "wt": "V",
+  "forms": [
+   "reúno",
+   "reúnes",
+   "reúne",
+   "reunimos",
+   "reúnen"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reunimos al equipo.",
+   "Wir versammeln das Team."
+  ]
+ },
+ {
+  "id": "rodear",
+  "es": "rodear",
+  "de": [
+   "umgeben"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los árboles rodean la casa.",
+   "Bäume umgeben das Haus."
+  ]
+ },
+ {
+  "id": "saludar",
+  "es": "saludar",
+  "de": [
+   "grüßen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Saludo a mis colegas.",
+   "Ich grüße meine Kollegen."
+  ]
+ },
+ {
+  "id": "servir",
+  "es": "servir",
+  "de": [
+   "dienen, servieren"
+  ],
+  "wt": "V",
+  "vt": "e→i",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Para qué sirve esto?",
+   "Wofür dient das?"
+  ]
+ },
+ {
+  "id": "simplificar",
+  "es": "simplificar",
+  "de": [
+   "vereinfachen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay que simplificar el trámite.",
+   "Man muss den Vorgang vereinfachen."
+  ]
+ },
+ {
+  "id": "sobrevivir",
+  "es": "sobrevivir",
+  "de": [
+   "überleben"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sobrevivió al accidente.",
+   "Er überlebte den Unfall."
+  ]
+ },
+ {
+  "id": "soltar",
+  "es": "soltar",
+  "de": [
+   "loslassen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No sueltes la mano.",
+   "Lass die Hand nicht los."
+  ]
+ },
+ {
+  "id": "sonar",
+  "es": "soñar",
+  "de": [
+   "träumen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sueño con un trabajo mejor.",
+   "Ich träume von einer besseren Arbeit."
+  ]
+ },
+ {
+  "id": "sospechar",
+  "es": "sospechar",
+  "de": [
+   "vermuten"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sospecho que hay un error.",
+   "Ich vermute, dass es einen Fehler gibt."
+  ]
+ },
+ {
+  "id": "sostener",
+  "es": "sostener",
+  "de": [
+   "halten"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "forms": [
+   "sostengo",
+   "sostienes",
+   "sostiene",
+   "sostenemos",
+   "sostienen"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sostengo mi opinión.",
+   "Ich halte an meiner Meinung fest."
+  ]
+ },
+ {
+  "id": "subrayar",
+  "es": "subrayar",
+  "de": [
+   "unterstreichen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Subrayo las palabras importantes.",
+   "Ich unterstreiche die wichtigen Wörter."
+  ]
+ },
+ {
+  "id": "sufrir",
+  "es": "sufrir",
+  "de": [
+   "leiden"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sufro de migraña.",
+   "Ich leide an Migräne."
+  ]
+ },
+ {
+  "id": "sumar",
+  "es": "sumar",
+  "de": [
+   "addieren"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sumamos los gastos.",
+   "Wir addieren die Ausgaben."
+  ]
+ },
+ {
+  "id": "temer",
+  "es": "temer",
+  "de": [
+   "fürchten"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Temo que sea grave.",
+   "Ich fürchte, dass es schlimm ist."
+  ]
+ },
+ {
+  "id": "transformar",
+  "es": "transformar",
+  "de": [
+   "verwandeln"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Queremos transformar el piso.",
+   "Wir wollen die Wohnung umgestalten."
+  ]
+ },
+ {
+  "id": "trasladar",
+  "es": "trasladar",
+  "de": [
+   "verlegen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me trasladan a Madrid.",
+   "Man versetzt mich nach Madrid."
+  ]
+ },
+ {
+  "id": "triunfar",
+  "es": "triunfar",
+  "de": [
+   "Erfolg haben"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero triunfar.",
+   "Ich will erfolgreich sein."
+  ]
+ },
+ {
+  "id": "vigilar",
+  "es": "vigilar",
+  "de": [
+   "überwachen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vigilo la casa.",
+   "Ich beaufsichtige das Haus."
+  ]
+ },
+ {
+  "id": "volar",
+  "es": "volar",
+  "de": [
+   "fliegen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Volamos a Madrid.",
+   "Wir fliegen nach Madrid."
+  ]
+ },
+ {
+  "id": "amenaza",
+  "es": "la amenaza",
+  "de": [
+   "die Drohung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una amenaza.",
+   "Das ist eine Drohung."
+  ]
+ },
+ {
+  "id": "bienestar",
+  "es": "el bienestar",
+  "de": [
+   "das Wohlbefinden"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El bienestar es importante.",
+   "Wohlbefinden ist wichtig."
+  ]
+ },
+ {
+  "id": "calma",
+  "es": "la calma",
+  "de": [
+   "die Ruhe"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mantengo la calma.",
+   "Ich bleibe ruhig."
+  ]
+ },
+ {
+  "id": "carino",
+  "es": "el cariño",
+  "de": [
+   "die Zuneigung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Le tengo mucho cariño.",
+   "Ich habe ihn sehr gern."
+  ]
+ },
+ {
+  "id": "ciencia",
+  "es": "la ciencia",
+  "de": [
+   "die Wissenschaft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ciencia avanza.",
+   "Die Wissenschaft schreitet voran."
+  ]
+ },
+ {
+  "id": "comienzo",
+  "es": "el comienzo",
+  "de": [
+   "der Beginn"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es el comienzo del curso.",
+   "Es ist der Beginn des Kurses."
+  ]
+ },
+ {
+  "id": "creatividad",
+  "es": "la creatividad",
+  "de": [
+   "die Kreativität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La creatividad es importante.",
+   "Kreativität ist wichtig."
+  ]
+ },
+ {
+  "id": "cultura",
+  "es": "la cultura",
+  "de": [
+   "die Kultur"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cultura es importante.",
+   "Kultur ist wichtig."
+  ]
+ },
+ {
+  "id": "deber_k14",
+  "es": "el deber",
+  "de": [
+   "die Pflicht"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es mi deber.",
+   "Es ist meine Pflicht."
+  ]
+ },
+ {
+  "id": "deseo",
+  "es": "el deseo",
+  "de": [
+   "der Wunsch"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un deseo.",
+   "Ich habe einen Wunsch."
+  ]
+ },
+ {
+  "id": "emocion",
+  "es": "la emoción",
+  "de": [
+   "die Emotion"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las emociones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Siento una emoción fuerte.",
+   "Ich spüre eine starke Emotion."
+  ]
+ },
+ {
+  "id": "entusiasmo",
+  "es": "el entusiasmo",
+  "de": [
+   "die Begeisterung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo mucho entusiasmo.",
+   "Ich bin sehr begeistert."
+  ]
+ },
+ {
+  "id": "esperanza",
+  "es": "la esperanza",
+  "de": [
+   "die Hoffnung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo esperanza.",
+   "Ich habe Hoffnung."
+  ]
+ },
+ {
+  "id": "felicidad",
+  "es": "la felicidad",
+  "de": [
+   "das Glück"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La felicidad es importante.",
+   "Glück ist wichtig."
+  ]
+ },
+ {
+  "id": "fuerza",
+  "es": "la fuerza",
+  "de": [
+   "die Kraft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las fuerzas",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo mucha fuerza.",
+   "Ich habe viel Kraft."
+  ]
+ },
+ {
+  "id": "honestidad",
+  "es": "la honestidad",
+  "de": [
+   "die Ehrlichkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La honestidad es un valor.",
+   "Ehrlichkeit ist ein Wert."
+  ]
+ },
+ {
+  "id": "ilusion",
+  "es": "la ilusión",
+  "de": [
+   "die Vorfreude, Hoffnung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las ilusiones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo mucha ilusión.",
+   "Ich freue mich sehr."
+  ]
+ },
+ {
+  "id": "imaginacion",
+  "es": "la imaginación",
+  "de": [
+   "die Fantasie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las imaginaciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hijo tiene mucha imaginación.",
+   "Mein Sohn hat viel Fantasie."
+  ]
+ },
+ {
+  "id": "injusticia",
+  "es": "la injusticia",
+  "de": [
+   "die Ungerechtigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una injusticia.",
+   "Das ist eine Ungerechtigkeit."
+  ]
+ },
+ {
+  "id": "inquietud",
+  "es": "la inquietud",
+  "de": [
+   "die Unruhe"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Siento inquietud.",
+   "Ich spüre Unruhe."
+  ]
+ },
+ {
+  "id": "justicia",
+  "es": "la justicia",
+  "de": [
+   "die Gerechtigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La justicia es lenta.",
+   "Die Justiz ist langsam."
+  ]
+ },
+ {
+  "id": "libertad",
+  "es": "la libertad",
+  "de": [
+   "die Freiheit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las libertades",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La libertad es importante.",
+   "Freiheit ist wichtig."
+  ]
+ },
+ {
+  "id": "lealtad",
+  "es": "la lealtad",
+  "de": [
+   "die Loyalität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La lealtad es importante.",
+   "Loyalität ist wichtig."
+  ]
+ },
+ {
+  "id": "memoria",
+  "es": "la memoria",
+  "de": [
+   "das Gedächtnis"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo mala memoria.",
+   "Ich habe ein schlechtes Gedächtnis."
+  ]
+ },
+ {
+  "id": "mentalidad",
+  "es": "la mentalidad",
+  "de": [
+   "die Mentalität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene una mentalidad abierta.",
+   "Er hat eine offene Mentalität."
+  ]
+ },
+ {
+  "id": "placer",
+  "es": "el placer",
+  "de": [
+   "das Vergnügen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los placeres",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un placer.",
+   "Es ist ein Vergnügen."
+  ]
+ },
+ {
+  "id": "prejuicio",
+  "es": "el prejuicio",
+  "de": [
+   "das Vorurteil"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo prejuicios.",
+   "Ich habe Vorurteile."
+  ]
+ },
+ {
+  "id": "sentido",
+  "es": "el sentido",
+  "de": [
+   "der Sinn"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Eso no tiene sentido.",
+   "Das hat keinen Sinn."
+  ],
+  "mn": "tener sentido = Sinn machen."
+ },
+ {
+  "id": "sentimiento",
+  "es": "el sentimiento",
+  "de": [
+   "das Gefühl"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un sentimiento fuerte.",
+   "Es ist ein starkes Gefühl."
+  ]
+ },
+ {
+  "id": "voluntad",
+  "es": "la voluntad",
+  "de": [
+   "der Wille"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo voluntad.",
+   "Ich habe Willen."
+  ]
+ },
+ {
+  "id": "ajeno",
+  "es": "ajeno",
+  "de": [
+   "fremd"
+  ],
+  "wt": "Adj",
+  "f": "ajena",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un problema ajeno.",
+   "Es ist ein fremdes Problem."
+  ]
+ },
+ {
+  "id": "amargo",
+  "es": "amargo",
+  "de": [
+   "bitter"
+  ],
+  "wt": "Adj",
+  "f": "amarga",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El café está amargo.",
+   "Der Kaffee ist bitter."
+  ]
+ },
+ {
+  "id": "ansioso",
+  "es": "ansioso",
+  "de": [
+   "ängstlich"
+  ],
+  "wt": "Adj",
+  "f": "ansiosa",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy ansioso.",
+   "Ich bin ängstlich."
+  ]
+ },
+ {
+  "id": "apasionado",
+  "es": "apasionado",
+  "de": [
+   "leidenschaftlich"
+  ],
+  "wt": "Adj",
+  "f": "apasionada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un profesor apasionado.",
+   "Er ist ein leidenschaftlicher Lehrer."
+  ]
+ },
+ {
+  "id": "avergonzado",
+  "es": "avergonzado",
+  "de": [
+   "beschämt"
+  ],
+  "wt": "Adj",
+  "f": "avergonzada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy avergonzado.",
+   "Ich schäme mich."
+  ]
+ },
+ {
+  "id": "cercano",
+  "es": "cercano",
+  "de": [
+   "nah"
+  ],
+  "wt": "Adj",
+  "f": "cercana",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un amigo cercano.",
+   "Er ist ein enger Freund."
+  ]
+ },
+ {
+  "id": "confuso",
+  "es": "confuso",
+  "de": [
+   "verwirrt"
+  ],
+  "wt": "Adj",
+  "f": "confusa",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La respuesta es confusa.",
+   "Die Antwort ist verwirrend."
+  ]
+ },
+ {
+  "id": "consciente",
+  "es": "consciente",
+  "de": [
+   "bewusst"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "conscientes"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy consciente del problema.",
+   "Ich bin mir des Problems bewusst."
+  ]
+ },
+ {
+  "id": "cuidadoso",
+  "es": "cuidadoso",
+  "de": [
+   "sorgfältig"
+  ],
+  "wt": "Adj",
+  "f": "cuidadosa",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy muy cuidadoso.",
+   "Ich bin sehr sorgfältig."
+  ]
+ },
+ {
+  "id": "decepcionado",
+  "es": "decepcionado",
+  "de": [
+   "enttäuscht"
+  ],
+  "wt": "Adj",
+  "f": "decepcionada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy decepcionado.",
+   "Ich bin enttäuscht."
+  ],
+  "ff": "Nicht „getäuscht“ (engl. deceived): decepcionado = enttäuscht."
+ },
+ {
+  "id": "desesperado",
+  "es": "desesperado",
+  "de": [
+   "verzweifelt"
+  ],
+  "wt": "Adj",
+  "f": "desesperada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy desesperado.",
+   "Ich bin verzweifelt."
+  ]
+ },
+ {
+  "id": "dispuesto",
+  "es": "dispuesto",
+  "de": [
+   "bereit"
+  ],
+  "wt": "Adj",
+  "f": "dispuesta",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy dispuesto a negociar.",
+   "Ich bin bereit zu verhandeln."
+  ]
+ },
+ {
+  "id": "emocionado",
+  "es": "emocionado",
+  "de": [
+   "gerührt"
+  ],
+  "wt": "Adj",
+  "f": "emocionada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy muy emocionado.",
+   "Ich bin sehr gerührt."
+  ]
+ },
+ {
+  "id": "equivocado",
+  "es": "equivocado",
+  "de": [
+   "im Irrtum"
+  ],
+  "wt": "Adj",
+  "f": "equivocada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estás equivocado.",
+   "Du irrst dich."
+  ]
+ },
+ {
+  "id": "estricto",
+  "es": "estricto",
+  "de": [
+   "streng"
+  ],
+  "wt": "Adj",
+  "f": "estricta",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El profesor es muy estricto.",
+   "Der Lehrer ist sehr streng."
+  ]
+ },
+ {
+  "id": "exigente",
+  "es": "exigente",
+  "de": [
+   "anspruchsvoll"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "exigentes"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi jefe es muy exigente.",
+   "Mein Chef ist sehr anspruchsvoll."
+  ]
+ },
+ {
+  "id": "fiel",
+  "es": "fiel",
+  "de": [
+   "treu"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "fieles"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi perro es muy fiel.",
+   "Mein Hund ist sehr treu."
+  ]
+ },
+ {
+  "id": "harto",
+  "es": "harto",
+  "de": [
+   "satt, genervt"
+  ],
+  "wt": "Adj",
+  "f": "harta",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy harto del ruido.",
+   "Ich habe den Lärm satt."
+  ]
+ },
+ {
+  "id": "humilde",
+  "es": "humilde",
+  "de": [
+   "bescheiden"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "humildes"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una persona humilde.",
+   "Er ist ein bescheidener Mensch."
+  ]
+ },
+ {
+  "id": "ingenuo",
+  "es": "ingenuo",
+  "de": [
+   "naiv"
+  ],
+  "wt": "Adj",
+  "f": "ingenua",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No seas ingenuo.",
+   "Sei nicht naiv."
+  ]
+ },
+ {
+  "id": "inquieto",
+  "es": "inquieto",
+  "de": [
+   "unruhig"
+  ],
+  "wt": "Adj",
+  "f": "inquieta",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hijo es inquieto.",
+   "Mein Sohn ist unruhig."
+  ]
+ },
+ {
+  "id": "insoportable",
+  "es": "insoportable",
+  "de": [
+   "unerträglich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "insoportables"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ruido es insoportable.",
+   "Der Lärm ist unerträglich."
+  ]
+ },
+ {
+  "id": "intimo",
+  "es": "íntimo",
+  "de": [
+   "vertraut"
+  ],
+  "wt": "Adj",
+  "f": "íntima",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un amigo íntimo.",
+   "Er ist ein enger Freund."
+  ]
+ },
+ {
+  "id": "molesto",
+  "es": "molesto",
+  "de": [
+   "lästig"
+  ],
+  "wt": "Adj",
+  "f": "molesta",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es muy molesto.",
+   "Das ist sehr lästig."
+  ]
+ },
+ {
+  "id": "obstinado",
+  "es": "obstinado",
+  "de": [
+   "stur"
+  ],
+  "wt": "Adj",
+  "f": "obstinada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es muy obstinado.",
+   "Er ist sehr stur."
+  ]
+ },
+ {
+  "id": "profundo",
+  "es": "profundo",
+  "de": [
+   "tief"
+  ],
+  "wt": "Adj",
+  "f": "profunda",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un dolor profundo.",
+   "Ich habe einen tiefen Schmerz."
+  ]
+ },
+ {
+  "id": "sabio",
+  "es": "sabio",
+  "de": [
+   "weise"
+  ],
+  "wt": "Adj",
+  "f": "sabia",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi abuelo es muy sabio.",
+   "Mein Großvater ist sehr weise."
+  ]
+ },
+ {
+  "id": "sereno",
+  "es": "sereno",
+  "de": [
+   "gelassen"
+  ],
+  "wt": "Adj",
+  "f": "serena",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy sereno.",
+   "Ich bin gelassen."
+  ]
+ },
+ {
+  "id": "solitario",
+  "es": "solitario",
+  "de": [
+   "einsam"
+  ],
+  "wt": "Adj",
+  "f": "solitaria",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un hombre solitario.",
+   "Er ist ein einsamer Mann."
+  ]
+ },
+ {
+  "id": "sospechoso",
+  "es": "sospechoso",
+  "de": [
+   "verdächtig"
+  ],
+  "wt": "Adj",
+  "f": "sospechosa",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es muy sospechoso.",
+   "Das ist sehr verdächtig."
+  ]
+ },
+ {
+  "id": "tenso",
+  "es": "tenso",
+  "de": [
+   "angespannt"
+  ],
+  "wt": "Adj",
+  "f": "tensa",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ambiente está tenso.",
+   "Die Stimmung ist angespannt."
+  ]
+ },
+ {
+  "id": "terco",
+  "es": "terco",
+  "de": [
+   "stur"
+  ],
+  "wt": "Adj",
+  "f": "terca",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Eres muy terco.",
+   "Du bist sehr stur."
+  ]
+ },
+ {
+  "id": "torpe",
+  "es": "torpe",
+  "de": [
+   "ungeschickt"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "torpes"
+  ],
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy muy torpe.",
+   "Ich bin sehr ungeschickt."
+  ]
+ }
+]

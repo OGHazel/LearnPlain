@@ -1,0 +1,438 @@
+# ---- Mietvertrag verhandeln (41)
+el arrendador | der Vermieter (formell) | N | 41 | El arrendador firma el contrato. | Der Vermieter unterschreibt den Vertrag. | f=la arrendadora | pl=los arrendadores
+el arrendatario | der Mieter (formell) | N | 41 | El arrendatario paga la renta. | Der Mieter zahlt die Miete. | f=la arrendataria
+el arrendamiento | die Vermietung | N | 41 | El contrato de arrendamiento dura un año. | Der Mietvertrag dauert ein Jahr.
+la cláusula | die Klausel | N | 41 | La cláusula dice que no se permiten mascotas. | Die Klausel besagt, dass Haustiere nicht erlaubt sind.
+la prórroga | die Verlängerung | N | 41 | Pido una prórroga del contrato. | Ich bitte um eine Verlängerung des Vertrags.
+prorrogar | verlängern | V | 41 | Queremos prorrogar el contrato. | Wir wollen den Vertrag verlängern.
+rescindir | kündigen | V | 41 | Puedo rescindir el contrato en mayo. | Ich kann den Vertrag im Mai kündigen.
+la rescisión | die Auflösung | N | 41 | La rescisión es por escrito. | Die Kündigung erfolgt schriftlich.
+el preaviso | die Kündigungsfrist | N | 41 | El preaviso es de un mes. | Die Kündigungsfrist beträgt einen Monat.
+el aval | die Bürgschaft | N | 41 | Necesito un aval del banco. | Ich brauche eine Bankbürgschaft. | pl=los avales
+la subida | die Erhöhung | N | 41 | Hay una subida del alquiler. | Es gibt eine Mieterhöhung.
+actualizar | anpassen, aktualisieren | V | 41 | El precio se actualiza cada año. | Der Preis wird jedes Jahr angepasst.
+la renta | die Miete, das Einkommen | N | 41 | La renta es de seiscientos euros. | Die Miete beträgt sechshundert Euro.
+los suministros | die Versorgungsleistungen | N | 41 | Los suministros no están incluidos. | Die Nebenkosten sind nicht inbegriffen. | g=m | na | id=suministros
+el administrador | der Verwalter | N | 41 | El administrador de la comunidad llama. | Der Hausverwalter ruft an. | f=la administradora | pl=los administradores
+la inmobiliaria | die Immobilienfirma | N | 41 | La inmobiliaria tiene una comisión. | Die Immobilienfirma hat eine Provision.
+el agente inmobiliario | der Immobilienmakler | Ch | 41 | El agente inmobiliario me enseñó el piso. | Der Makler zeigte mir die Wohnung. | id=agente_inmobiliario
+negociar | verhandeln | V | 41 | Quiero negociar el precio. | Ich will den Preis verhandeln.
+la negociación | die Verhandlung | N | 41 | La negociación fue larga. | Die Verhandlung war lang.
+la contraoferta | das Gegenangebot | N | 41 | Hago una contraoferta. | Ich mache ein Gegenangebot.
+regatear | feilschen | V | 41 | En el mercado se puede regatear. | Auf dem Markt kann man feilschen.
+rebajar | senken | V | 41 | ¿Puede rebajar el precio? | Können Sie den Preis senken?
+el margen | der Spielraum | N | 41 | Hay poco margen. | Es gibt wenig Spielraum. | pl=los márgenes
+ceder | nachgeben | V | 41 | No quiero ceder. | Ich will nicht nachgeben.
+el compromiso | die Verpflichtung, der Kompromiss | N | 41 | Es un compromiso importante. | Es ist eine wichtige Verpflichtung.
+comprometerse | sich verpflichten | V | 41 | Me comprometo a pagar a tiempo. | Ich verpflichte mich, pünktlich zu zahlen.
+la obligación | die Pflicht | N | 41 | Tienes la obligación de pagar. | Du bist verpflichtet zu zahlen.
+el incumplimiento | die Nichterfüllung | N | 41 | El incumplimiento es un problema. | Die Nichterfüllung ist ein Problem.
+incumplir | nicht einhalten | V | 41 | Si incumples el contrato, pagas una multa. | Wenn du den Vertrag nicht einhältst, zahlst du eine Strafe.
+el impago | der Zahlungsausfall | N | 41 | El impago es un problema. | Der Zahlungsausfall ist ein Problem.
+el desahucio | die Zwangsräumung | N | 41 | Hay un desahucio en el edificio. | Im Gebäude gibt es eine Zwangsräumung.
+el moroso | der säumige Zahler | N | 41 | El moroso debe tres meses. | Der säumige Zahler schuldet drei Monate. | f=la morosa
+la penalización | die Vertragsstrafe | N | 41 | La penalización es de dos meses. | Die Vertragsstrafe beträgt zwei Monate.
+la demanda | die Klage, Nachfrage | N | 41 | Presento una demanda. | Ich reiche eine Klage ein.
+demandar | verklagen | V | 41 | Voy a demandar al propietario. | Ich werde den Eigentümer verklagen.
+el juez | der Richter | N | 41 | El juez decide el caso. | Der Richter entscheidet den Fall. | f=la jueza | pl=los jueces
+el abogado | der Anwalt | N | 41 | Hablo con un abogado. | Ich spreche mit einem Anwalt. | f=la abogada
+el tribunal | das Gericht | N | 41 | El caso está en el tribunal. | Der Fall ist vor Gericht. | pl=los tribunales
+el juicio | die Verhandlung, das Urteil | N | 41 | El juicio es en mayo. | Die Verhandlung ist im Mai.
+la normativa | die Vorschriften | N | 41 | La normativa cambia. | Die Vorschriften ändern sich.
+el inventario | die Bestandsliste | N | 41 | Hacemos un inventario del piso. | Wir machen eine Bestandsliste der Wohnung.
+el desgaste | die Abnutzung | N | 41 | Es un desgaste normal. | Es ist normale Abnutzung.
+subarrendar | untervermieten | V | 41 | No se puede subarrendar. | Man darf nicht untervermieten.
+la reforma | die Renovierung | N | 41 | La reforma cuesta mucho. | Die Renovierung kostet viel.
+reformar | umbauen | V | 41 | Queremos reformar la cocina. | Wir wollen die Küche umbauen.
+vencer | ablaufen, siegen | V | 41 | El contrato vence en mayo. | Der Vertrag läuft im Mai ab. | fm=venzo,vences,vence,vencemos,vencen
+el vencimiento | der Ablauf | N | 41 | La fecha de vencimiento es mayo. | Das Ablaufdatum ist im Mai.
+la vigencia | die Gültigkeit | N | 41 | La vigencia es de un año. | Die Gültigkeit beträgt ein Jahr.
+el anexo | der Anhang | N | 41 | Mira el anexo del contrato. | Sieh dir den Vertragsanhang an.
+en caso de que | falls | Ch | 41 | En caso de que haya problemas, llámame. | Falls es Probleme gibt, ruf mich an. | id=en_caso_de_que
+siempre que | sofern | Ch | 41 | Voy siempre que tenga tiempo. | Ich komme, sofern ich Zeit habe. | id=siempre_que
+siempre y cuando | vorausgesetzt | Ch | 41 | Acepto, siempre y cuando sea barato. | Ich nehme an, vorausgesetzt es ist günstig. | id=siempre_y_cuando
+a menos que | außer wenn | Ch | 41 | Voy, a menos que llueva. | Ich gehe, außer es regnet. | id=a_menos_que
+salvo que | es sei denn | Ch | 41 | Firmo, salvo que cambien el precio. | Ich unterschreibe, es sei denn, sie ändern den Preis. | id=salvo_que
+con la condición de que | unter der Bedingung | Ch | 41 | Acepto con la condición de que bajen el precio. | Ich akzeptiere unter der Bedingung, dass sie den Preis senken. | id=con_la_condicion_de_que
+suponiendo que | angenommen | Ch | 41 | Suponiendo que tengas razón, ¿qué hacemos? | Angenommen, du hast Recht, was machen wir? | id=suponiendo_que
+como si | als ob | Ch | 41 | Habla como si fuera el dueño. | Er redet, als wäre er der Besitzer. | id=como_si
+aunque (subj) | auch wenn | Ch | 41 | Aunque sea caro, lo quiero. | Auch wenn es teuer ist, will ich es. | id=aunque_subj
+si pudiera | wenn ich könnte | Ch | 41 | Si pudiera, compraría el piso. | Wenn ich könnte, würde ich die Wohnung kaufen. | id=si_pudiera
+si tuviera | wenn ich hätte | Ch | 41 | Si tuviera dinero, compraría una casa. | Wenn ich Geld hätte, würde ich ein Haus kaufen. | id=si_tuviera
+si fuera | wenn ich wäre | Ch | 41 | Si fuera el propietario, bajaría el precio. | Wenn ich der Eigentümer wäre, würde ich den Preis senken. | id=si_fuera
+si hubiera sabido | wenn ich gewusst hätte | Ch | 41 | Si hubiera sabido, no habría firmado. | Wenn ich es gewusst hätte, hätte ich nicht unterschrieben. | id=si_hubiera_sabido
+habría | ich hätte | Ch | 41 | Habría llamado antes. | Ich hätte früher angerufen. | id=habria
+de haberlo sabido | hätte ich es gewusst | Ch | 41 | De haberlo sabido, habría venido. | Hätte ich es gewusst, wäre ich gekommen. | id=de_haberlo_sabido
+de no ser por | wäre nicht ... gewesen | Ch | 41 | De no ser por ti, no habría aprobado. | Ohne dich hätte ich nicht bestanden. | id=de_no_ser_por
+ojalá (pasado) | hätte ich doch | Ch | 41 | Ojalá hubiera venido. | Wäre er doch gekommen. | id=ojala_pasado
+quisiera | ich möchte (höflich) | Ch | 41 | Quisiera hablar con el propietario. | Ich möchte mit dem Eigentümer sprechen. | id=quisiera
+la mascota | das Haustier | N | 41 | No se permiten mascotas. | Haustiere sind nicht erlaubt.
+el piso de alquiler | die Mietwohnung | Ch | 41 | Busco un piso de alquiler. | Ich suche eine Mietwohnung. | id=piso_de_alquiler
+el pago mensual | die Monatszahlung | Ch | 41 | El pago mensual es de seiscientos euros. | Die Monatszahlung beträgt sechshundert Euro. | id=pago_mensual
+el justificante de ingresos | der Einkommensnachweis | Ch | 41 | Necesito un justificante de ingresos. | Ich brauche einen Einkommensnachweis. | id=justificante_ingresos
+los ingresos | die Einkünfte | N | 41 | Mis ingresos son bajos. | Mein Einkommen ist niedrig. | g=m | na | id=ingresos
+la fianza (depósito) | die Kaution | N | 41 | La fianza es de dos meses. | Die Kaution beträgt zwei Monate. | id=fianza_deposito
+devolver la fianza | die Kaution zurückgeben | Ch | 41 | Quiero que me devuelvan la fianza. | Ich will, dass man mir die Kaution zurückgibt. | id=devolver_fianza
+la entrega de llaves | die Schlüsselübergabe | Ch | 41 | La entrega de llaves es el lunes. | Die Schlüsselübergabe ist am Montag. | id=entrega_de_llaves
+el estado de la vivienda | der Zustand der Wohnung | Ch | 41 | El estado de la vivienda es bueno. | Der Zustand der Wohnung ist gut. | id=estado_vivienda
+la cédula de habitabilidad | die Wohnungsbescheinigung | Ch | 41 | Necesito la cédula de habitabilidad. | Ich brauche die Wohnungsbescheinigung. | id=cedula_habitabilidad
+el certificado energético | der Energieausweis | Ch | 41 | El piso tiene certificado energético. | Die Wohnung hat einen Energieausweis. | id=certificado_energetico
+energético | energetisch | Adj | 41 | La eficiencia energética es buena. | Die Energieeffizienz ist gut. | f=energética
+la eficiencia | die Effizienz | N | 41 | La eficiencia es importante. | Effizienz ist wichtig.
+la tasa de basuras | die Müllgebühr | Ch | 41 | La tasa de basuras es anual. | Die Müllgebühr ist jährlich. | id=tasa_de_basuras
+las partes | die Parteien | N | 41 | Las partes firman el contrato. | Die Parteien unterschreiben den Vertrag. | g=f | na | id=partes
+la parte contratante | die Vertragspartei | Ch | 41 | La parte contratante paga. | Die Vertragspartei zahlt. | id=parte_contratante
+estipular | festlegen | V | 41 | El contrato estipula un mes de preaviso. | Der Vertrag legt einen Monat Frist fest.
+conforme | einverstanden, gemäß | Adj | 41 | Estoy conforme con las condiciones. | Ich bin mit den Bedingungen einverstanden. | fm=conformes
+la condición | die Bedingung | N | 41 | Acepto las condiciones. | Ich akzeptiere die Bedingungen. | pl=las condiciones
+el plazo de preaviso | die Kündigungsfrist | Ch | 41 | El plazo de preaviso es de treinta días. | Die Kündigungsfrist beträgt dreißig Tage. | id=plazo_de_preaviso
+# ---- Diagnose und Behandlung (45)
+el diagnóstico | die Diagnose | N | 45 | El diagnóstico es claro. | Die Diagnose ist klar.
+diagnosticar | diagnostizieren | V | 45 | Me diagnosticaron una alergia. | Man diagnostizierte mir eine Allergie.
+la exploración | die Untersuchung | N | 45 | La exploración dura diez minutos. | Die Untersuchung dauert zehn Minuten.
+la ecografía | der Ultraschall | N | 45 | Me hicieron una ecografía. | Man machte einen Ultraschall.
+la resonancia | die Kernspintomografie | N | 45 | Necesito una resonancia. | Ich brauche ein MRT.
+el especialista | der Facharzt | N | 45 | Tengo cita con el especialista. | Ich habe einen Termin beim Facharzt. | f=la especialista
+el cardiólogo | der Kardiologe | N | 45 | El cardiólogo revisa el corazón. | Der Kardiologe prüft das Herz. | f=la cardióloga
+el traumatólogo | der Orthopäde | N | 45 | El traumatólogo mira la rodilla. | Der Orthopäde sieht sich das Knie an. | f=la traumatóloga
+el dermatólogo | der Hautarzt | N | 45 | El dermatólogo revisa la piel. | Der Hautarzt prüft die Haut. | f=la dermatóloga
+el pediatra | der Kinderarzt | N | 45 | Llevo al niño al pediatra. | Ich bringe das Kind zum Kinderarzt. | f=la pediatra
+el médico de cabecera | der Hausarzt | Ch | 45 | Mi médico de cabecera está en el centro de salud. | Mein Hausarzt ist im Gesundheitszentrum. | id=medico_de_cabecera
+el centro de salud | das Gesundheitszentrum | Ch | 45 | El centro de salud está cerca. | Das Gesundheitszentrum ist in der Nähe. | id=centro_de_salud
+la derivación | die Überweisung | N | 45 | Necesito una derivación. | Ich brauche eine Überweisung.
+derivar | überweisen | V | 45 | Me derivó al especialista. | Er überwies mich zum Facharzt.
+la lista de espera | die Warteliste | Ch | 45 | Hay una lista de espera larga. | Es gibt eine lange Warteliste. | id=lista_de_espera
+el pronóstico | die Prognose | N | 45 | El pronóstico es bueno. | Die Prognose ist gut.
+crónico | chronisch | Adj | 45 | Es una enfermedad crónica. | Es ist eine chronische Krankheit. | f=crónica
+agudo | akut | Adj | 45 | Tengo un dolor agudo. | Ich habe einen akuten Schmerz. | f=aguda
+la infección | die Infektion | N | 45 | Tengo una infección en la garganta. | Ich habe eine Halsinfektion.
+infectarse | sich infizieren | V | 45 | La herida se infectó. | Die Wunde infizierte sich.
+el virus | das Virus | N | 45 | Es un virus. | Es ist ein Virus. | pl=los virus
+la bacteria | das Bakterium | N | 45 | Es una bacteria. | Es ist ein Bakterium.
+el antibiótico | das Antibiotikum | N | 45 | Tomo un antibiótico. | Ich nehme ein Antibiotikum.
+el analgésico | das Schmerzmittel | N | 45 | Tomo un analgésico. | Ich nehme ein Schmerzmittel.
+el antiinflamatorio | das Entzündungshemmende | N | 45 | El antiinflamatorio ayuda. | Das Entzündungshemmende hilft.
+la fisioterapia | die Physiotherapie | N | 45 | Hago fisioterapia dos veces por semana. | Ich mache zweimal pro Woche Physiotherapie.
+el fisioterapeuta | der Physiotherapeut | N | 45 | El fisioterapeuta es muy bueno. | Der Physiotherapeut ist sehr gut. | f=la fisioterapeuta
+la rehabilitación | die Reha | N | 45 | La rehabilitación dura tres meses. | Die Reha dauert drei Monate.
+la cirugía | die Chirurgie | N | 45 | La cirugía fue un éxito. | Die Operation war ein Erfolg.
+el cirujano | der Chirurg | N | 45 | El cirujano explica la operación. | Der Chirurg erklärt die Operation. | f=la cirujana
+la anestesia | die Narkose | N | 45 | Me pusieron anestesia. | Man gab mir eine Narkose.
+la intervención | der Eingriff | N | 45 | La intervención es sencilla. | Der Eingriff ist einfach.
+sencillo | einfach | Adj | 45 | La operación es sencilla. | Die Operation ist einfach. | f=sencilla
+la recuperación | die Genesung | N | 45 | La recuperación es lenta. | Die Genesung ist langsam.
+la secuela | die Folge | N | 45 | No hay secuelas. | Es gibt keine Folgeschäden.
+la complicación | die Komplikation | N | 45 | Hubo una complicación. | Es gab eine Komplikation.
+el consentimiento | die Einwilligung | N | 45 | Firmo el consentimiento. | Ich unterschreibe die Einwilligung.
+la presión arterial | der Blutdruck | Ch | 45 | La presión arterial es alta. | Der Blutdruck ist hoch. | id=presion_arterial
+el colesterol | das Cholesterin | N | 45 | Tengo el colesterol alto. | Mein Cholesterin ist hoch.
+la diabetes | der Diabetes | N | 45 | Tengo diabetes. | Ich habe Diabetes.
+el asma | das Asthma | N | 45 | Tengo asma. | Ich habe Asthma. | g=m | mn=el asma (f): betontes a, aber el.
+la migraña | die Migräne | N | 45 | Tengo migraña. | Ich habe Migräne.
+el desgarro | der Muskelriss | N | 45 | Tengo un desgarro en la pierna. | Ich habe einen Muskelfaserriss im Bein.
+la inflamación | die Entzündung | N | 45 | Hay una inflamación en la rodilla. | Es gibt eine Entzündung im Knie.
+inflamado | entzündet, geschwollen | Adj | 45 | La rodilla está inflamada. | Das Knie ist entzündet. | f=inflamada
+la hinchazón | die Schwellung | N | 45 | Hay hinchazón en el pie. | Der Fuß ist geschwollen.
+el moratón | der Bluterguss | N | 45 | Tengo un moratón en la pierna. | Ich habe einen Bluterguss am Bein.
+la cicatriz | die Narbe | N | 45 | La cicatriz es pequeña. | Die Narbe ist klein.
+el trastorno | die Störung | N | 45 | Es un trastorno del sueño. | Es ist eine Schlafstörung.
+la ansiedad | die Angst(störung) | N | 45 | Tengo ansiedad. | Ich habe Angstzustände.
+la depresión | die Depression | N | 45 | La depresión es una enfermedad. | Depression ist eine Krankheit.
+el insomnio | die Schlaflosigkeit | N | 45 | Tengo insomnio. | Ich habe Schlafstörungen.
+el psicólogo | der Psychologe | N | 45 | Hablo con un psicólogo. | Ich spreche mit einem Psychologen. | f=la psicóloga
+la terapia | die Therapie | N | 45 | La terapia me ayuda. | Die Therapie hilft mir.
+el reposo | die Ruhe | N | 45 | Necesito reposo. | Ich brauche Ruhe.
+guardar reposo | Ruhe halten | Ch | 45 | Tiene que guardar reposo. | Sie müssen Ruhe halten. | id=guardar_reposo
+la dieta | die Diät | N | 45 | Sigo una dieta. | Ich halte eine Diät.
+la alimentación | die Ernährung | N | 45 | La alimentación es importante. | Ernährung ist wichtig.
+los hábitos | die Gewohnheiten | N | 45 | Tengo buenos hábitos. | Ich habe gute Gewohnheiten. | g=m | na | id=habitos
+el tabaco | der Tabak | N | 45 | No fumo tabaco. | Ich rauche keinen Tabak.
+el alcohol | der Alkohol | N | 45 | No bebo alcohol. | Ich trinke keinen Alkohol.
+la intolerancia | die Unverträglichkeit | N | 45 | Tengo intolerancia a la lactosa. | Ich habe eine Laktoseintoleranz.
+la lactosa | die Laktose | N | 45 | No tolero la lactosa. | Ich vertrage keine Laktose.
+el gluten | das Gluten | N | 45 | No puedo comer gluten. | Ich darf kein Gluten essen.
+el médico de guardia | der Bereitschaftsarzt | Ch | 45 | Llamo al médico de guardia. | Ich rufe den Bereitschaftsarzt. | id=medico_de_guardia
+la gravedad | die Schwere | N | 45 | No sé la gravedad. | Ich kenne die Schwere nicht.
+vacunar | impfen | V | 45 | Me vacunaron ayer. | Man impfte mich gestern.
+el sistema inmunitario | das Immunsystem | Ch | 45 | El sistema inmunitario es débil. | Das Immunsystem ist schwach. | id=sistema_inmunitario
+el sistema | das System | N | 45 | El sistema funciona bien. | Das System funktioniert gut. | mn=el sistema (m): Wörter auf -ma.
+tolerar | vertragen | V | 45 | No tolero el gluten. | Ich vertrage kein Gluten.
+mejorar la salud | die Gesundheit verbessern | Ch | 45 | Quiero mejorar mi salud. | Ich will meine Gesundheit verbessern. | id=mejorar_la_salud
+la receta médica | das ärztliche Rezept | Ch | 45 | Necesito una receta médica. | Ich brauche ein ärztliches Rezept. | id=receta_medica
+el prospecto | der Beipackzettel | N | 45 | Leo el prospecto. | Ich lese den Beipackzettel.
+la contraindicación | die Gegenanzeige | N | 45 | Hay una contraindicación. | Es gibt eine Gegenanzeige.
+la posología | die Dosierung | N | 45 | La posología es de ocho horas. | Die Dosierung ist alle acht Stunden.
+cada ocho horas | alle acht Stunden | Ch | 45 | Tome una pastilla cada ocho horas. | Nehmen Sie alle acht Stunden eine Tablette. | id=cada_ocho_horas
+en ayunas | nüchtern | Ch | 45 | Tome la pastilla en ayunas. | Nehmen Sie die Tablette nüchtern. | id=en_ayunas
+si hubiera ido antes | wenn ich früher gegangen wäre | Ch | 45 | Si hubiera ido antes, estaría mejor. | Wäre ich früher gegangen, ginge es mir besser. | id=si_hubiera_ido_antes
+# ---- Unfall und Versicherungsfall (51)
+el atestado | das Unfallprotokoll (Polizei) | N | 51 | La policía hace el atestado. | Die Polizei erstellt das Protokoll.
+el responsable | der Verantwortliche | N | 51 | ¿Quién es el responsable? | Wer ist der Verantwortliche? | f=la responsable
+culpable | schuldig | Adj | 51 | Soy culpable del accidente. | Ich bin schuld am Unfall. | fm=culpables
+la colisión | der Zusammenstoß | N | 51 | Hubo una colisión en la autopista. | Auf der Autobahn gab es einen Zusammenstoß.
+chocar | zusammenstoßen | V | 51 | Mi coche chocó con otro. | Mein Auto stieß mit einem anderen zusammen. | fm=choqué
+el choque | der Aufprall | N | 51 | El choque fue muy fuerte. | Der Aufprall war sehr stark.
+atropellar | überfahren | V | 51 | Un coche atropelló a un peatón. | Ein Auto überfuhr einen Fußgänger.
+el peatón | der Fußgänger | N | 51 | El peatón cruzó la calle. | Der Fußgänger überquerte die Straße. | f=la peatona
+la víctima | das Opfer | N | 51 | Hay dos víctimas. | Es gibt zwei Opfer.
+la declaración | die Aussage | N | 51 | Hago una declaración. | Ich mache eine Aussage. | pl=las declaraciones
+el parte amistoso | das Unfallformular | Ch | 51 | Rellenamos el parte amistoso. | Wir füllten das Unfallformular aus. | id=parte_amistoso
+la matrícula (coche) | das Kennzeichen | N | 51 | Apunto la matrícula del coche. | Ich notiere das Kennzeichen des Autos. | id=matricula_coche
+a todo riesgo | Vollkasko | Ch | 51 | Tengo un seguro a todo riesgo. | Ich habe eine Vollkaskoversicherung. | id=a_todo_riesgo
+a terceros | Haftpflicht | Ch | 51 | Tengo seguro a terceros. | Ich habe eine Haftpflichtversicherung. | id=a_terceros
+el tercero | der Dritte | N | 51 | El tercero tiene la culpa. | Der Dritte ist schuld. | f=la tercera
+el perito | der Gutachter | N | 51 | El perito revisa el coche. | Der Gutachter prüft das Auto. | f=la perito
+la peritación | das Gutachten | N | 51 | La peritación tarda una semana. | Das Gutachten dauert eine Woche.
+el coche de sustitución | der Ersatzwagen | Ch | 51 | Me dieron un coche de sustitución. | Man gab mir einen Ersatzwagen. | id=coche_de_sustitucion
+la asistencia en carretera | die Pannenhilfe | Ch | 51 | Llamo a la asistencia en carretera. | Ich rufe die Pannenhilfe. | id=asistencia_en_carretera
+el daño material | der Sachschaden | Ch | 51 | Hay daños materiales. | Es gibt Sachschäden. | id=dano_material
+material | materiell | Adj | 51 | Los daños son materiales. | Die Schäden sind materiell. | fm=materiales
+personal (Schaden) | körperlich | Adj | 51 | No hay un daño personal. | Es gibt keinen Personenschaden. | id=personal_dano | fm=personal
+la cuantía | die Höhe (Betrag) | N | 51 | La cuantía de la indemnización es alta. | Die Höhe der Entschädigung ist hoch.
+el importe | der Betrag | N | 51 | El importe es de mil euros. | Der Betrag beträgt tausend Euro.
+abonar | zahlen, gutschreiben | V | 51 | El seguro abona los gastos. | Die Versicherung zahlt die Kosten.
+la liquidación | die Abrechnung | N | 51 | La liquidación llega por correo. | Die Abrechnung kommt per Post.
+el finiquito | die Abschlusszahlung | N | 51 | Firmo el finiquito. | Ich unterschreibe die Abfindungserklärung.
+el rechazo | die Ablehnung | N | 51 | Recibí el rechazo del seguro. | Ich bekam die Ablehnung der Versicherung.
+la exclusión | der Ausschluss | N | 51 | Hay una exclusión en la póliza. | Es gibt einen Ausschluss in der Police.
+la letra pequeña | das Kleingedruckte | Ch | 51 | Hay que leer la letra pequeña. | Man muss das Kleingedruckte lesen. | id=letra_pequena
+alegar | geltend machen | V | 51 | Alego que no fue mi culpa. | Ich mache geltend, dass es nicht meine Schuld war.
+el recurso | der Widerspruch | N | 51 | Presento un recurso. | Ich lege Widerspruch ein.
+la mediación | die Vermittlung | N | 51 | Pido una mediación. | Ich bitte um eine Schlichtung.
+el mediador | der Schlichter | N | 51 | El mediador habla con las dos partes. | Der Schlichter spricht mit beiden Parteien. | f=la mediadora
+el seguro de hogar | die Hausratversicherung | Ch | 51 | El seguro de hogar cubre el robo. | Die Hausratversicherung deckt den Diebstahl ab. | id=seguro_de_hogar
+el hurto | der Diebstahl (klein) | N | 51 | Hubo un hurto en la tienda. | Es gab einen Ladendiebstahl.
+los bienes | die Güter | N | 51 | Los bienes están asegurados. | Die Güter sind versichert. | g=m | na | id=bienes
+el valor de reposición | der Wiederbeschaffungswert | Ch | 51 | El seguro paga el valor de reposición. | Die Versicherung zahlt den Wiederbeschaffungswert. | id=valor_de_reposicion
+la bonificación | der Schadenfreiheitsrabatt | N | 51 | Tengo una bonificación. | Ich habe einen Rabatt.
+el recargo | der Aufschlag | N | 51 | Hay un recargo del diez por ciento. | Es gibt einen Aufschlag von zehn Prozent.
+la sanción | die Strafe | N | 51 | La sanción es de cien euros. | Die Strafe beträgt hundert Euro. | pl=las sanciones
+sancionar | bestrafen | V | 51 | Me sancionaron por la velocidad. | Man bestrafte mich wegen der Geschwindigkeit.
+la infracción | der Verstoß | N | 51 | Es una infracción grave. | Es ist ein schwerer Verstoß. | pl=las infracciones
+saltarse | missachten | V | 51 | Me salté el semáforo. | Ich fuhr über die Ampel.
+ceder el paso | Vorfahrt gewähren | Ch | 51 | Hay que ceder el paso. | Man muss die Vorfahrt gewähren. | id=ceder_el_paso
+el casco | der Helm | N | 51 | Llevo casco. | Ich trage einen Helm.
+el parachoques | die Stoßstange | N | 51 | El parachoques está roto. | Die Stoßstange ist kaputt. | pl=los parachoques
+el faro | der Scheinwerfer | N | 51 | El faro no funciona. | Der Scheinwerfer funktioniert nicht.
+el retrovisor | der Rückspiegel | N | 51 | El retrovisor está roto. | Der Rückspiegel ist kaputt. | pl=los retrovisores
+el capó | die Motorhaube | N | 51 | El capó está abierto. | Die Motorhaube ist offen.
+el maletero | der Kofferraum | N | 51 | Pongo la maleta en el maletero. | Ich lege den Koffer in den Kofferraum.
+la abolladura | die Delle | N | 51 | Hay una abolladura en la puerta. | In der Tür ist eine Delle.
+el arañazo | der Kratzer | N | 51 | Hay un arañazo en el coche. | Im Auto ist ein Kratzer.
+frenar | bremsen | V | 51 | Frené a tiempo. | Ich bremste rechtzeitig.
+acelerar | beschleunigen | V | 51 | No aceleres tanto. | Beschleunige nicht so stark.
+adelantar (coche) | überholen | V | 51 | Es peligroso adelantar aquí. | Hier überholen ist gefährlich. | id=adelantar_coche
+girar (coche) | abbiegen | V | 51 | Giré a la izquierda. | Ich bog links ab. | id=girar_coche
+dar marcha atrás | rückwärtsfahren | Ch | 51 | Di marcha atrás y choqué. | Ich fuhr rückwärts und stieß an. | id=dar_marcha_atras
+la visibilidad | die Sicht | N | 51 | La visibilidad era mala. | Die Sicht war schlecht.
+la niebla | der Nebel | N | 51 | Había mucha niebla. | Es gab viel Nebel.
+resbalar | rutschen | V | 51 | El coche resbaló en la lluvia. | Das Auto rutschte im Regen.
+el hielo | das Eis (gefroren) | N | 51 | Hay hielo en la carretera. | Auf der Straße ist Eis.
+la nieve | der Schnee | N | 51 | Hay nieve en la montaña. | Auf dem Berg liegt Schnee.
+la distancia de seguridad | der Sicherheitsabstand | Ch | 51 | Respeta la distancia de seguridad. | Halte den Sicherheitsabstand ein. | id=distancia_de_seguridad
+imprudente | unvorsichtig | Adj | 51 | Fue un conductor imprudente. | Er war ein unvorsichtiger Fahrer. | fm=imprudentes
+la imprudencia | die Unvorsichtigkeit | N | 51 | Fue una imprudencia. | Es war eine Unvorsichtigkeit.
+el descuido | die Unachtsamkeit | N | 51 | Fue un descuido. | Es war ein Versehen.
+distraído | abgelenkt | Adj | 51 | Estaba distraído con el móvil. | Ich war mit dem Handy abgelenkt. | f=distraída
+la causa del accidente | die Unfallursache | Ch | 51 | La causa del accidente fue la lluvia. | Die Unfallursache war der Regen. | id=causa_del_accidente
+si hubiera frenado | wenn ich gebremst hätte | Ch | 51 | Si hubiera frenado, no habría chocado. | Wäre ich gebremst, wäre ich nicht gestoßen. | id=si_hubiera_frenado
+tuviera cuidado | vorsichtig wäre | Ch | 51 | Si tuviera cuidado, no chocaría. | Wenn ich vorsichtig wäre, würde ich nicht stoßen. | id=si_tuviera_cuidado
+# ---- Allgemeinwortschatz B2: Verben
+abandonar | verlassen, aufgeben | V | 41 | Abandono el proyecto. | Ich gebe das Projekt auf.
+abordar | angehen | V | 41 | Vamos a abordar el problema. | Wir werden das Problem angehen.
+acceder | Zugang haben | V | 41 | Accedo al archivo con la clave. | Ich greife mit dem Passwort auf die Datei zu.
+aclarar | klären | V | 41 | Quiero aclarar una duda. | Ich will einen Zweifel klären.
+la duda | der Zweifel | N | 41 | Tengo una duda. | Ich habe eine Frage.
+actuar | handeln | V | 51 | Hay que actuar rápido. | Man muss schnell handeln. | fm=actúo,actúas,actúa,actuamos,actúan
+adaptarse | sich anpassen | V | 41 | Me adapto bien a los cambios. | Ich passe mich gut an Änderungen an.
+alcanzar | erreichen | V | 41 | Quiero alcanzar mi objetivo. | Ich will mein Ziel erreichen.
+ampliar | erweitern | V | 41 | Queremos ampliar el contrato. | Wir wollen den Vertrag erweitern. | fm=amplío,amplías,amplía,ampliamos,amplían
+analizar | analysieren | V | 45 | Analizamos los resultados. | Wir analysieren die Ergebnisse.
+anticipar | vorwegnehmen | V | 41 | Quiero anticipar el pago. | Ich will die Zahlung vorziehen.
+argumentar | argumentieren | V | 41 | Argumento mi opinión. | Ich begründe meine Meinung.
+asumir | übernehmen | V | 51 | Asumo la responsabilidad. | Ich übernehme die Verantwortung.
+atraer | anziehen | V | 41 | La ciudad atrae a muchos turistas. | Die Stadt zieht viele Touristen an. | fm=atraigo,atraes,atrae,atraemos,atraen
+atreverse | sich trauen | V | 41 | No me atrevo a decirlo. | Ich traue mich nicht, es zu sagen.
+averiguar | herausfinden | V | 51 | Voy a averiguar la causa. | Ich werde die Ursache herausfinden. | fm=averigüé
+basarse en | sich stützen auf | Ch | 41 | Me baso en el contrato. | Ich stütze mich auf den Vertrag. | id=basarse_en | fm=me baso
+beneficiar | nützen | V | 41 | El cambio beneficia al inquilino. | Die Änderung nützt dem Mieter.
+colaborar | zusammenarbeiten | V | 41 | Colaboramos con la aseguradora. | Wir arbeiten mit der Versicherung zusammen.
+la aseguradora | die Versicherungsgesellschaft | N | 51 | La aseguradora paga el daño. | Die Versicherung zahlt den Schaden.
+combatir | bekämpfen | V | 45 | Hay que combatir la infección. | Man muss die Infektion bekämpfen.
+comportarse | sich verhalten | V | 41 | Se comporta muy bien. | Er verhält sich sehr gut.
+concentrarse | sich konzentrieren | V | 45 | Me cuesta concentrarme. | Es fällt mir schwer, mich zu konzentrieren. | fm=concentrarme
+concluir | schlussfolgern | V | 41 | Concluyo que tienes razón. | Ich schließe, dass du Recht hast. | fm=concluyo,concluyes,concluye,concluimos,concluyen
+consistir en | bestehen aus | Ch | 41 | El trabajo consiste en revisar. | Die Arbeit besteht im Prüfen. | id=consistir_en | fm=consiste
+contribuir | beitragen | V | 41 | Quiero contribuir al proyecto. | Ich will zum Projekt beitragen. | fm=contribuyo,contribuyes,contribuye,contribuimos,contribuyen
+controlar | kontrollieren | V | 45 | Controlo la presión arterial. | Ich kontrolliere den Blutdruck.
+corregir | korrigieren | V | 41 | Tengo que corregir el contrato. | Ich muss den Vertrag korrigieren. | vt=e→i | fm=corrijo,corriges,corrige,corregimos,corrigen
+criticar | kritisieren | V | 41 | No quiero criticar a nadie. | Ich will niemanden kritisieren.
+cuestionar | in Frage stellen | V | 41 | Cuestiono la decisión. | Ich stelle die Entscheidung in Frage.
+debatir | debattieren | V | 41 | Debatimos el tema. | Wir debattieren das Thema.
+defender | verteidigen | V | 41 | Defiendo mis derechos. | Ich verteidige meine Rechte. | vt=e→ie
+definir | definieren | V | 41 | Hay que definir las condiciones. | Man muss die Bedingungen definieren.
+demostrar | beweisen | V | 41 | Puedo demostrar que tengo razón. | Ich kann beweisen, dass ich Recht habe. | vt=o→ue
+desarrollar | entwickeln | V | 41 | Desarrollamos un proyecto nuevo. | Wir entwickeln ein neues Projekt.
+descartar | ausschließen | V | 45 | El médico descarta una infección. | Der Arzt schließt eine Infektion aus.
+destacar | hervorheben | V | 41 | Quiero destacar un punto. | Ich will einen Punkt hervorheben.
+detectar | entdecken | V | 45 | Detectaron un problema. | Man entdeckte ein Problem.
+determinar | bestimmen | V | 45 | Hay que determinar la causa. | Man muss die Ursache bestimmen.
+distinguir | unterscheiden | V | 45 | No puedo distinguir los colores. | Ich kann die Farben nicht unterscheiden. | fm=distingo,distingues,distingue,distinguimos,distinguen
+distribuir | verteilen | V | 41 | Distribuyo el trabajo. | Ich verteile die Arbeit. | fm=distribuyo,distribuyes,distribuye,distribuimos,distribuyen
+emplear | verwenden, beschäftigen | V | 41 | Empleo mucho tiempo. | Ich verwende viel Zeit.
+enfrentarse a | sich stellen | Ch | 45 | Me enfrento al problema. | Ich stelle mich dem Problem. | id=enfrentarse_a | fm=me enfrento
+establecer | festlegen | V | 41 | El contrato establece las condiciones. | Der Vertrag legt die Bedingungen fest. | fm=establezco,estableces,establece,establecemos,establecen
+evaluar | bewerten | V | 51 | El perito evalúa el daño. | Der Gutachter bewertet den Schaden. | fm=evalúo,evalúas,evalúa,evaluamos,evalúan
+exponer | darlegen | V | 41 | Expongo mis argumentos. | Ich lege meine Argumente dar. | fm=expongo,expones,expone,exponemos,exponen
+facilitar | erleichtern | V | 41 | Eso facilita el trabajo. | Das erleichtert die Arbeit.
+fomentar | fördern | V | 41 | Queremos fomentar el reciclaje. | Wir wollen das Recycling fördern.
+garantizar | garantieren | V | 41 | Garantizo que pago a tiempo. | Ich garantiere, dass ich pünktlich zahle.
+gestionar | abwickeln | V | 41 | Gestiono el seguro. | Ich wickle die Versicherung ab.
+implicar | beinhalten | V | 41 | Eso implica un riesgo. | Das bringt ein Risiko mit sich.
+imponer | auferlegen | V | 51 | Me impusieron una multa. | Man erlegte mir eine Strafe auf. | fm=impongo,impones,impone,imponemos,imponen,impusieron
+impedir | verhindern | V | 51 | Eso impide la entrega. | Das verhindert die Lieferung. | vt=e→i
+incorporar | einfügen | V | 41 | Incorporamos una cláusula. | Wir fügen eine Klausel ein.
+ignorar | ignorieren | V | 41 | No ignores el problema. | Ignoriere das Problem nicht.
+insistir | darauf bestehen | V | 41 | Insisto en hablar con el jefe. | Ich bestehe darauf, mit dem Chef zu sprechen.
+intervenir | eingreifen | V | 51 | La policía intervino. | Die Polizei griff ein. | vt=e→ie | fm=intervengo,intervienes,interviene,intervenimos,intervienen,intervino
+justificar | begründen | V | 41 | Tengo que justificar el gasto. | Ich muss die Ausgabe begründen.
+limitar | begrenzen | V | 41 | Hay que limitar los gastos. | Man muss die Ausgaben begrenzen.
+mencionar | erwähnen | V | 41 | El contrato menciona la fianza. | Der Vertrag erwähnt die Kaution.
+optar por | sich entscheiden für | Ch | 41 | Opto por la segunda opción. | Ich entscheide mich für die zweite Möglichkeit. | id=optar_por | fm=opto
+la opción | die Option | N | 41 | Hay dos opciones. | Es gibt zwei Möglichkeiten.
+otorgar | gewähren | V | 51 | El seguro otorga una indemnización. | Die Versicherung gewährt eine Entschädigung.
+participar | teilnehmen | V | 41 | Participo en la reunión. | Ich nehme am Meeting teil.
+plantear | aufwerfen | V | 41 | Quiero plantear una cuestión. | Ich möchte eine Frage aufwerfen.
+poseer | besitzen | V | 41 | Poseo un piso. | Ich besitze eine Wohnung.
+predecir | vorhersagen | V | 45 | No se puede predecir. | Man kann es nicht vorhersagen. | vt=e→i | fm=predigo,predices,predice,predecimos,predicen
+procurar | sich bemühen | V | 41 | Procuro llegar a tiempo. | Ich bemühe mich, pünktlich zu sein.
+promover | fördern | V | 41 | Queremos promover el cambio. | Wir wollen den Wandel fördern. | vt=o→ue
+proporcionar | liefern | V | 41 | La empresa proporciona los muebles. | Die Firma stellt die Möbel.
+reaccionar | reagieren | V | 51 | No supe cómo reaccionar. | Ich wusste nicht, wie ich reagieren sollte.
+realizar | durchführen | V | 41 | Vamos a realizar la reforma. | Wir werden die Renovierung durchführen.
+reflejar | widerspiegeln | V | 41 | El contrato refleja el acuerdo. | Der Vertrag spiegelt die Vereinbarung wider.
+registrar | erfassen | V | 41 | Registro el pago. | Ich erfasse die Zahlung.
+reflexionar | nachdenken | V | 41 | Necesito reflexionar. | Ich muss nachdenken.
+representar | darstellen | V | 41 | Eso representa un riesgo. | Das stellt ein Risiko dar.
+requerir | erfordern | V | 41 | El trámite requiere tiempo. | Der Vorgang erfordert Zeit. | vt=e→ie
+resistir | widerstehen | V | 51 | El coche no resistió el golpe. | Das Auto hielt dem Schlag nicht stand.
+retirar | zurückziehen | V | 41 | Retiro la demanda. | Ich ziehe die Klage zurück.
+revelar | offenbaren | V | 45 | La prueba revela una infección. | Der Test zeigt eine Infektion.
+satisfacer | befriedigen | V | 41 | La respuesta no me satisface. | Die Antwort befriedigt mich nicht. | fm=satisfago,satisfaces,satisface,satisfacemos,satisfacen
+someter | unterwerfen | V | 45 | Me someten a una prueba. | Man unterzieht mich einem Test.
+suministrar | liefern | V | 41 | El proveedor suministra la luz. | Der Anbieter liefert den Strom.
+el proveedor | der Anbieter | N | 41 | El proveedor es de Madrid. | Der Anbieter ist aus Madrid. | f=la proveedora | pl=los proveedores
+superar | überwinden | V | 45 | Quiero superar el miedo. | Ich will die Angst überwinden.
+surgir | entstehen | V | 41 | Surgió un problema. | Es entstand ein Problem. | fm=surjo,surges,surge,surgimos,surgen
+utilizar | verwenden | V | 41 | Utilizo el coche cada día. | Ich benutze das Auto jeden Tag.
+valorar | schätzen, bewerten | V | 41 | Valoro tu ayuda. | Ich schätze deine Hilfe.
+variar | variieren | V | 41 | El precio varía. | Der Preis schwankt. | fm=varío,varías,varía,variamos,varían
+verificar | überprüfen | V | 41 | Verifico los datos. | Ich überprüfe die Daten.
+# ---- Allgemeinwortschatz B2: Nomen
+el aspecto | der Aspekt | N | 41 | Hay otro aspecto. | Es gibt einen anderen Aspekt.
+el ámbito | der Bereich | N | 41 | En el ámbito laboral hay cambios. | Im Arbeitsbereich gibt es Änderungen.
+el criterio | das Kriterium | N | 41 | Tengo otro criterio. | Ich habe ein anderes Kriterium.
+el concepto | der Begriff | N | 41 | Es un concepto difícil. | Es ist ein schwieriger Begriff.
+la característica | das Merkmal | N | 41 | Es una característica importante. | Es ist ein wichtiges Merkmal.
+la circunstancia | der Umstand | N | 51 | Las circunstancias son difíciles. | Die Umstände sind schwierig.
+el contexto | der Kontext | N | 41 | Depende del contexto. | Es hängt vom Kontext ab.
+la consecuencia | die Folge | N | 41 | Es una consecuencia del retraso. | Es ist eine Folge der Verspätung.
+el contenido | der Inhalt | N | 41 | El contenido es importante. | Der Inhalt ist wichtig.
+el control | die Kontrolle | N | 45 | Hay un control cada mes. | Es gibt jeden Monat eine Kontrolle.
+el desarrollo | die Entwicklung | N | 41 | El desarrollo es lento. | Die Entwicklung ist langsam.
+la dificultad | die Schwierigkeit | N | 41 | Hay una dificultad. | Es gibt eine Schwierigkeit. | pl=las dificultades
+la dimensión | die Dimension | N | 41 | La dimensión es grande. | Die Dimension ist groß. | pl=las dimensiones
+la evolución | die Entwicklung | N | 45 | La evolución es buena. | Der Verlauf ist gut.
+la exigencia | die Forderung | N | 41 | Es una exigencia justa. | Es ist eine gerechte Forderung.
+la expectativa | die Erwartung | N | 41 | Tengo muchas expectativas. | Ich habe hohe Erwartungen.
+el factor | der Faktor | N | 41 | El precio es un factor importante. | Der Preis ist ein wichtiger Faktor. | pl=los factores
+la función | die Funktion | N | 41 | Es una función nueva. | Es ist eine neue Funktion. | pl=las funciones
+la gestión | die Abwicklung | N | 41 | La gestión es lenta. | Die Abwicklung ist langsam. | pl=las gestiones
+el impacto | die Auswirkung | N | 41 | El impacto es grande. | Die Auswirkung ist groß.
+la importancia | die Bedeutung | N | 41 | Tiene mucha importancia. | Es hat viel Bedeutung.
+el incremento | die Zunahme | N | 41 | Hay un incremento del precio. | Der Preis steigt.
+el indicio | der Hinweis | N | 51 | Hay indicios de un problema. | Es gibt Hinweise auf ein Problem.
+la intención | die Absicht | N | 41 | Mi intención es buena. | Meine Absicht ist gut. | pl=las intenciones
+la medida | die Maßnahme, das Maß | N | 41 | Tomamos medidas. | Wir ergreifen Maßnahmen.
+el mecanismo | der Mechanismus | N | 41 | El mecanismo es sencillo. | Der Mechanismus ist einfach.
+el método | die Methode | N | 41 | Es un método nuevo. | Es ist eine neue Methode.
+el objeto | der Gegenstand | N | 41 | Hay un objeto en la calle. | Auf der Straße liegt ein Gegenstand.
+la ocasión | die Gelegenheit | N | 41 | Es una buena ocasión. | Es ist eine gute Gelegenheit. | pl=las ocasiones
+la perspectiva | die Perspektive | N | 41 | Tienes otra perspectiva. | Du hast eine andere Perspektive.
+el procedimiento | das Verfahren | N | 41 | El procedimiento es largo. | Das Verfahren ist lang.
+el rasgo | der Zug, das Merkmal | N | 41 | Es un rasgo de su carácter. | Es ist ein Zug seines Charakters.
+el carácter | der Charakter | N | 41 | Tiene un carácter fuerte. | Er hat einen starken Charakter. | pl=los caracteres
+la relevancia | die Relevanz | N | 41 | Tiene mucha relevancia. | Es hat viel Relevanz.
+la tendencia | der Trend | N | 41 | Hay una tendencia nueva. | Es gibt einen neuen Trend.
+el término | der Begriff, Zeitraum | N | 41 | Es un término legal. | Es ist ein juristischer Begriff.
+legal | rechtlich, legal | Adj | 41 | Es un documento legal. | Es ist ein rechtliches Dokument. | fm=legales
+la validez | die Gültigkeit | N | 41 | La validez es de un año. | Die Gültigkeit beträgt ein Jahr.
+la variedad | die Vielfalt | N | 41 | Hay mucha variedad. | Es gibt viel Vielfalt.
+la versión | die Fassung | N | 41 | La versión nueva es mejor. | Die neue Version ist besser. | pl=las versiones
+# ---- Allgemeinwortschatz B2: Adjektive und Adverbien
+adecuado | angemessen | Adj | 41 | Es un precio adecuado. | Es ist ein angemessener Preis. | f=adecuada
+inadecuado | unangemessen | Adj | 41 | Es una respuesta inadecuada. | Es ist eine unangemessene Antwort. | f=inadecuada
+básico | grundlegend | Adj | 41 | Es un servicio básico. | Es ist ein Basisdienst. | f=básica
+complejo | komplex | Adj | 41 | El tema es complejo. | Das Thema ist komplex. | f=compleja
+concreto | konkret | Adj | 41 | Necesito una respuesta concreta. | Ich brauche eine konkrete Antwort. | f=concreta
+considerable | beträchtlich | Adj | 41 | Es una cantidad considerable. | Es ist eine beträchtliche Menge. | fm=considerables
+decisivo | entscheidend | Adj | 41 | Es un factor decisivo. | Es ist ein entscheidender Faktor. | f=decisiva
+eficaz | wirksam | Adj | 45 | El tratamiento es eficaz. | Die Behandlung ist wirksam. | fm=eficaces
+esencial | wesentlich | Adj | 41 | Es un requisito esencial. | Es ist eine wesentliche Voraussetzung. | fm=esenciales
+evidente | offensichtlich | Adj | 41 | Es evidente que tienes razón. | Es ist offensichtlich, dass du Recht hast. | fm=evidentes
+excesivo | übermäßig | Adj | 41 | El precio es excesivo. | Der Preis ist übertrieben. | f=excesiva
+exacto | genau | Adj | 41 | Es el precio exacto. | Es ist der genaue Preis. | f=exacta
+fundamental | grundlegend | Adj | 41 | Es fundamental firmar. | Es ist grundlegend zu unterschreiben. | fm=fundamentales
+inevitable | unvermeidlich | Adj | 51 | El choque era inevitable. | Der Zusammenstoß war unvermeidlich. | fm=inevitables
+injusto | ungerecht | Adj | 41 | Es una decisión injusta. | Es ist eine ungerechte Entscheidung. | f=injusta
+justo | gerecht | Adj | 41 | Es un precio justo. | Es ist ein gerechter Preis. | f=justa
+lógico | logisch | Adj | 41 | Es lógico. | Das ist logisch. | f=lógica
+notable | bemerkenswert | Adj | 41 | Hay una mejora notable. | Es gibt eine bemerkenswerte Verbesserung. | fm=notables
+obvio | offensichtlich | Adj | 41 | Es obvio. | Das ist offensichtlich. | f=obvia
+oportuno | passend | Adj | 41 | Es el momento oportuno. | Es ist der passende Moment. | f=oportuna
+preciso | genau, nötig | Adj | 41 | Es preciso firmar. | Es ist nötig zu unterschreiben. | f=precisa
+previsible | vorhersehbar | Adj | 51 | Era previsible. | Es war vorhersehbar. | fm=previsibles
+relevante | relevant | Adj | 41 | Es un dato relevante. | Es ist eine relevante Angabe. | fm=relevantes
+significativo | bedeutsam | Adj | 41 | Es un cambio significativo. | Es ist eine bedeutsame Änderung. | f=significativa
+variado | abwechslungsreich | Adj | 41 | La oferta es variada. | Das Angebot ist abwechslungsreich. | f=variada
+viable | machbar | Adj | 41 | La propuesta es viable. | Der Vorschlag ist machbar. | fm=viables
+claramente | deutlich | Adv | 41 | Está claramente escrito. | Es steht deutlich geschrieben.
+completamente | völlig | Adv | 41 | Estoy completamente de acuerdo. | Ich bin völlig einverstanden.
+directamente | direkt | Adv | 41 | Hablo directamente con el jefe. | Ich spreche direkt mit dem Chef.
+fácilmente | leicht | Adv | 41 | Se puede hacer fácilmente. | Man kann es leicht machen.
+generalmente | im Allgemeinen | Adv | 41 | Generalmente el contrato dura un año. | Im Allgemeinen dauert der Vertrag ein Jahr.
+inmediatamente | sofort | Adv | 51 | Llamé inmediatamente. | Ich rief sofort an.
+naturalmente | natürlich | Adv | 41 | Naturalmente, puedes venir. | Natürlich kannst du kommen.
+obviamente | offensichtlich | Adv | 41 | Obviamente, no es gratis. | Offensichtlich ist es nicht gratis.
+principalmente | hauptsächlich | Adv | 41 | Trabajo principalmente por la mañana. | Ich arbeite hauptsächlich morgens.
+prácticamente | praktisch | Adv | 41 | Prácticamente no hay diferencia. | Praktisch gibt es keinen Unterschied.
+rápidamente | schnell | Adv | 51 | Actuamos rápidamente. | Wir handelten schnell.
+simplemente | einfach | Adv | 41 | Simplemente quiero saber. | Ich will einfach wissen.
+totalmente | völlig | Adv | 41 | Es totalmente diferente. | Es ist völlig anders.
+efectivamente | tatsächlich | Adv | 41 | Efectivamente, tienes razón. | Tatsächlich, du hast Recht.
+evidentemente | offensichtlich | Adv | 41 | Evidentemente, hay un problema. | Offensichtlich gibt es ein Problem.
+básicamente | im Grunde | Adv | 41 | Básicamente, es lo mismo. | Im Grunde ist es dasselbe.
+incluso | sogar | Adv | 41 | Incluso el portero lo sabe. | Sogar der Hausmeister weiß es.
+no obstante | dennoch | Ch | 41 | No obstante, voy a firmar. | Dennoch werde ich unterschreiben. | id=no_obstante
+ahora bien | nun | Ch | 41 | Ahora bien, hay un problema. | Nun, es gibt ein Problem. | id=ahora_bien
+por tanto | folglich | Ch | 41 | Por tanto, no pago. | Folglich zahle ich nicht. | id=por_tanto
+de hecho | tatsächlich | Ch | 41 | De hecho, no lo sabía. | Tatsächlich wusste ich es nicht. | id=de_hecho
+en efecto | in der Tat | Ch | 41 | En efecto, es así. | In der Tat ist es so. | id=en_efecto
+de este modo | auf diese Weise | Ch | 41 | De este modo ahorramos dinero. | Auf diese Weise sparen wir Geld. | id=de_este_modo
+es más | mehr noch | Ch | 41 | Es más, es gratis. | Mehr noch, es ist gratis. | id=es_mas
+a lo largo de | im Verlauf von | Ch | 41 | A lo largo del año, el precio sube. | Im Lauf des Jahres steigt der Preis. | id=a_lo_largo_de
+a través de | durch | Ch | 41 | Lo hago a través de internet. | Ich mache es über das Internet. | id=a_traves_de
+mediante | mittels | Pr | 41 | Se paga mediante tarjeta. | Man zahlt mittels Karte.
+respecto a | bezüglich | Ch | 41 | Respecto al precio, no hay problema. | Bezüglich des Preises gibt es kein Problem. | id=respecto_a
+acerca de | über | Ch | 41 | Hablamos acerca del contrato. | Wir sprachen über den Vertrag. | id=acerca_de
+en lugar de | anstatt | Ch | 41 | En lugar de pagar, espero. | Statt zu zahlen, warte ich. | id=en_lugar_de
+en vez de | anstatt | Ch | 41 | En vez de llamar, escribo. | Statt anzurufen, schreibe ich. | id=en_vez_de
+a favor de | für | Ch | 41 | Estoy a favor de la propuesta. | Ich bin für den Vorschlag. | id=a_favor_de
+en contra de | gegen | Ch | 41 | Estoy en contra de la subida. | Ich bin gegen die Erhöhung. | id=en_contra_de
+dado que | da | Ch | 41 | Dado que es caro, no lo compro. | Da es teuer ist, kaufe ich es nicht. | id=dado_que
+de modo que | sodass | Ch | 41 | Hay huelga, de modo que no hay trenes. | Es gibt Streik, sodass keine Züge fahren. | id=de_modo_que
+con el fin de | um zu | Ch | 41 | Llamo con el fin de pedir cita. | Ich rufe an, um einen Termin zu machen. | id=con_el_fin_de
+de cara a | im Hinblick auf | Ch | 41 | De cara al verano, reservo ya. | Im Hinblick auf den Sommer buche ich schon. | id=de_cara_a
+tal y como | so wie | Ch | 41 | Tal y como dice el contrato. | So wie es der Vertrag sagt. | id=tal_y_como
+de acuerdo con | gemäß | Ch | 41 | De acuerdo con la ley, tienes derecho. | Gemäß dem Gesetz hast du ein Recht. | id=de_acuerdo_con
+en función de | je nach | Ch | 41 | El precio varía en función del tamaño. | Der Preis variiert je nach Größe. | id=en_funcion_de

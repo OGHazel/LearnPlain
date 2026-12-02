@@ -1,0 +1,156 @@
+# ---- Markt (3)
+el mercado | der Markt | N | 3 | Voy al mercado por la mañana. | Ich gehe morgens auf den Markt. | e=🧺
+el puesto | der Marktstand | N | 3 | El puesto de fruta está allí. | Der Obststand ist dort. | t
+la fruta | das Obst | N | 3 | La fruta está muy fresca. | Das Obst ist sehr frisch. | e=🍎
+la verdura | das Gemüse | N | 3 | Quiero fruta y verdura. | Ich möchte Obst und Gemüse. | e=🥦
+la manzana | der Apfel | N | 3 | Quiero un kilo de manzanas. | Ich möchte ein Kilo Äpfel. | e=🍎
+la pera | die Birne | N | 3 | Las peras están muy buenas. | Die Birnen sind sehr gut. | e=🍐
+el plátano | die Banane | N | 3 | Un kilo de plátanos, por favor. | Ein Kilo Bananen, bitte. | e=🍌 | mn=el plátano = Banane; in Spanien ist die kleine Banane el plátano de Canarias.
+la fresa | die Erdbeere | N | 3 | Las fresas son muy dulces. | Die Erdbeeren sind sehr süß. | e=🍓
+la uva | die Traube | N | 3 | Quiero medio kilo de uvas. | Ich möchte ein halbes Kilo Trauben. | e=🍇
+el limón | die Zitrone | N | 3 | Necesito dos limones. | Ich brauche zwei Zitronen. | pl=los limones | e=🍋
+la patata | die Kartoffel | N | 3 | Las patatas son baratas. | Die Kartoffeln sind billig. | e=🥔 | syn=la papa (Lat.am.)
+la cebolla | die Zwiebel | N | 3 | Quiero una cebolla grande. | Ich möchte eine große Zwiebel. | e=🧅
+la zanahoria | die Karotte | N | 3 | Las zanahorias están frescas. | Die Karotten sind frisch. | e=🥕
+la lechuga | der Salat (Kopfsalat) | N | 3 | Una lechuga, por favor. | Einen Salat, bitte. | e=🥬
+el pimiento | die Paprika | N | 3 | Los pimientos son rojos y verdes. | Die Paprika sind rot und grün. | e=🫑
+el kilo | das Kilo | N | 3,11 | Un kilo de patatas, por favor. | Ein Kilo Kartoffeln, bitte.
+medio kilo | ein halbes Kilo | Ch | 3 | Quiero medio kilo de fresas. | Ich möchte ein halbes Kilo Erdbeeren. | id=medio_kilo
+el gramo | das Gramm | N | 3 | Cien gramos de jamón. | Hundert Gramm Schinken. | t
+la docena | das Dutzend | N | 3 | Una docena de huevos. | Ein Dutzend Eier. | t
+el huevo | das Ei | N | 3 | Quiero seis huevos. | Ich möchte sechs Eier. | e=🥚
+el queso | der Käse | N | 3,11 | Quiero queso y jamón. | Ich möchte Käse und Schinken. | e=🧀
+el jamón | der Schinken | N | 3,11 | El jamón es muy bueno. | Der Schinken ist sehr gut. | pl=los jamones
+el pollo | das Hähnchen | N | 3,11 | Quiero un pollo grande. | Ich möchte ein großes Hähnchen.
+el pescado | der Fisch (Speise) | N | 3,11 | El pescado está muy fresco. | Der Fisch ist sehr frisch. | e=🐟
+la carne | das Fleisch | N | 3,11 | No como carne. | Ich esse kein Fleisch.
+el pan | das Brot | N | 3,11 | Compro pan cada día. | Ich kaufe jeden Tag Brot. | e=🍞 | pl=los panes
+el arroz | der Reis | N | 11 | Como arroz con pollo. | Ich esse Reis mit Hähnchen.
+la pasta | die Nudeln | N | 11 | La pasta es barata. | Die Nudeln sind billig.
+el aceite | das Öl | N | 3,11 | El aceite es muy bueno. | Das Öl ist sehr gut. | mn=el aceite de oliva = Olivenöl, das Grundnahrungsmittel Spaniens.
+la sal | das Salz | N | 11 | Necesito sal. | Ich brauche Salz.
+la bolsa | die Tüte, die Tasche | N | 3,9,11 | ¿Quiere una bolsa? | Möchten Sie eine Tüte? | ff=la bolsa = Tüte/Tasche; die Handtasche heißt el bolso.
+fresco | frisch | Adj | 3 | El pescado está fresco. | Der Fisch ist frisch. | f=fresca
+maduro | reif | Adj | 3 | Las fresas están maduras. | Die Erdbeeren sind reif. | f=madura
+dulce | süß | Adj | 3 | La uva es dulce. | Die Traube ist süß. | fm=dulces
+qué desea | was darf es sein | Ch | 3 | Buenos días, ¿qué desea? | Guten Tag, was darf es sein? | id=que_desea | mn=Auf dem Markt hört man ¿Qué desea? oder ¿Qué te pongo?
+póngame | geben Sie mir bitte | Ch | 3 | Póngame un kilo de manzanas. | Geben Sie mir ein Kilo Äpfel. | mn=Höflicher Imperativ von poner: eine Bestellung auf dem Markt.
+de dónde es | woher ist es | Ch | 3 | ¿De dónde es el queso? | Woher kommt der Käse? | id=de_donde_es
+un poco más | etwas mehr | Ch | 3 | Un poco más de queso, por favor. | Etwas mehr Käse, bitte. | id=un_poco_mas
+el precio | der Preis | N | 3,9,11 | El precio es muy bueno. | Der Preis ist sehr gut. | pl=los precios
+comprar | kaufen | V | 3,9,11 | Compro fruta en el mercado. | Ich kaufe Obst auf dem Markt.
+vender | verkaufen | V | 3,9 | Venden fruta fresca. | Sie verkaufen frisches Obst.
+costar | kosten | V | 3,9 | ¿Cuánto cuestan las fresas? | Wie viel kosten die Erdbeeren? | vt=o→ue
+desear | wünschen | V | 3 | ¿Qué desea? | Was wünschen Sie? 
+probar | probieren | V | 3,9 | ¿Puedo probar el queso? | Kann ich den Käse probieren? | vt=o→ue | mn=probar = kosten/probieren; probarse = anprobieren.
+# ---- Vorlieben (gustar)
+gustar | gefallen, mögen | V | 3,9,11 | Me gusta el queso. | Ich mag Käse. | fm=gusta,gustan | mn=Der Gegenstand ist das Subjekt: me gusta el queso, me gustan las fresas.
+encantar | lieben, sehr gut gefallen | V | 3,9 | Me encantan las uvas. | Ich liebe Trauben. | fm=encanta,encantan
+preferir | bevorzugen | V | 3,9 | Prefiero el pan blanco. | Ich bevorzuge das weiße Brot. | vt=e→ie
+me gusta | ich mag | Ch | 3 | Me gusta mucho esta fruta. | Ich mag dieses Obst sehr. | id=me_gusta
+no me gusta | ich mag nicht | Ch | 3 | No me gusta la cebolla. | Ich mag keine Zwiebeln. | id=no_me_gusta
+también me gusta | mir gefällt auch | Ch | 3 | A mí también me gusta. | Mir auch. | id=a_mi_tambien
+a mí no | mir nicht | Ch | 3 | A mí no me gusta. — A mí tampoco. | Mir gefällt es nicht. — Mir auch nicht. | id=a_mi_no
+el color | die Farbe | N | 9 | ¿Qué color te gusta? | Welche Farbe gefällt dir? | pl=los colores
+marrón | braun | Adj | 9 | El abrigo es marrón. | Der Mantel ist braun. | fm=marrones
+rosa | rosa | Adj | 9 | La camisa es rosa. | Das Hemd ist rosa. | fm=rosas
+morado | lila, violett | Adj | 9 | La falda es morada. | Der Rock ist lila. | f=morada
+# ---- Kleidung (9)
+la ropa | die Kleidung | N | 9 | Compro ropa nueva. | Ich kaufe neue Kleidung. | mn=la ropa ist Singular: la ropa es bonita.
+la tienda | das Geschäft | N | 9 | La tienda está cerca. | Das Geschäft ist in der Nähe.
+la camiseta | das T-Shirt | N | 9 | Quiero una camiseta azul. | Ich möchte ein blaues T-Shirt. | e=👕
+la camisa | das Hemd | N | 9 | La camisa es blanca. | Das Hemd ist weiß.
+el pantalón | die Hose | N | 9 | El pantalón es muy largo. | Die Hose ist sehr lang. | pl=los pantalones | mn=Meist Plural: los pantalones.
+la falda | der Rock | N | 9 | La falda es corta. | Der Rock ist kurz.
+el vestido | das Kleid | N | 9 | El vestido es muy bonito. | Das Kleid ist sehr schön. | e=👗
+la chaqueta | die Jacke | N | 9 | La chaqueta es verde. | Die Jacke ist grün. | mn=la chaqueta ist die Jacke, nicht „Jacket“-Sakko.
+el abrigo | der Mantel | N | 9 | El abrigo es caro. | Der Mantel ist teuer.
+el jersey | der Pullover | N | 9 | Un jersey gris, por favor. | Einen grauen Pullover, bitte. | pl=los jerséis
+las zapatillas | die Turnschuhe | N | 9 | Quiero unas zapatillas negras. | Ich möchte schwarze Turnschuhe. | g=f | na | id=zapatillas | e=👟
+el calcetín | die Socke | N | 9 | Necesito calcetines negros. | Ich brauche schwarze Socken. | pl=los calcetines
+la talla | die Größe (Kleidung) | N | 9 | ¿Qué talla tiene? | Welche Größe haben Sie? | mn=la talla = Kleidergröße; el número = Schuhgröße.
+el probador | die Umkleidekabine | N | 9 | El probador está al lado. | Die Umkleidekabine ist nebenan. | t | pl=los probadores
+la caja | die Kasse, die Kiste | N | 9,11 | La caja está allí. | Die Kasse ist dort.
+el descuento | der Rabatt | N | 9 | Hay un descuento del veinte por ciento. | Es gibt zwanzig Prozent Rabatt.
+las rebajas | der Schlussverkauf | N | 9 | En enero hay rebajas. | Im Januar gibt es Schlussverkauf. | g=f | na | id=rebajas | t
+el por ciento | das Prozent | N | 9 | Un veinte por ciento. | Zwanzig Prozent. | id=por_ciento
+probarse | anprobieren | V | 9 | ¿Puedo probarme el vestido? | Kann ich das Kleid anprobieren? | vt=o→ue | fm=probarme
+me queda bien | es passt mir | Ch | 9 | Esta camisa me queda bien. | Dieses Hemd passt mir. | id=me_queda_bien | mn=quedar bien = passen, stehen.
+me queda grande | es ist mir zu groß | Ch | 9 | El pantalón me queda grande. | Die Hose ist mir zu groß. | id=me_queda_grande
+me queda pequeño | es ist mir zu klein | Ch | 9 | La chaqueta me queda pequeña. | Die Jacke ist mir zu klein. | id=me_queda_pequeno
+elegante | elegant | Adj | 9 | El vestido es muy elegante. | Das Kleid ist sehr elegant. | fm=elegantes
+este | dieser | Pn | 9 | Me gusta este abrigo. | Mir gefällt dieser Mantel. | id=este_pron | f=esta
+ese | der da | Pn | 9 | Prefiero ese jersey. | Ich bevorzuge den Pullover da. | id=ese_pron | f=esa
+cuál | welcher | Pn | 9 | ¿Cuál prefieres? | Welchen bevorzugst du? | id=cual_pron
+el mío | meiner | Pn | 9 | Este abrigo es el mío. | Dieser Mantel ist meiner. | id=el_mio | f=la mía | fm=el mío,la mía,los míos,las mías | mn=Nach ser steht die lange Form: es mío, es tuyo.
+mío | mein (nachgestellt) | Adj | 9 | Esta chaqueta es mía. | Diese Jacke gehört mir. | f=mía | fm=tuyo,tuya,suyo,suya
+pagar con tarjeta | mit Karte zahlen | Ch | 9 | Quiero pagar con tarjeta. | Ich möchte mit Karte zahlen. | id=pagar_con_tarjeta
+la tarjeta | die Karte | N | 9,11 | Pago con tarjeta. | Ich zahle mit Karte. | pl=las tarjetas
+# ---- Supermarkt (11)
+el yogur | der Joghurt | N | 11 | Quiero un yogur de fresa. | Ich möchte einen Erdbeerjoghurt. | pl=los yogures
+la mantequilla | die Butter | N | 11 | Necesito mantequilla y pan. | Ich brauche Butter und Brot.
+el refresco | die Limonade | N | 11 | Compro un refresco. | Ich kaufe eine Limo.
+la lata | die Dose | N | 11 | Una lata de tomate, por favor. | Eine Dose Tomaten, bitte.
+el paquete | die Packung | N | 11 | Un paquete de arroz. | Eine Packung Reis.
+el litro | der Liter | N | 11 | Dos litros de leche. | Zwei Liter Milch.
+la lista de la compra | die Einkaufsliste | Ch | 11 | Tengo la lista de la compra. | Ich habe die Einkaufsliste. | id=lista_compra
+la compra | der Einkauf | N | 11 | Hago la compra en el supermercado. | Ich mache den Einkauf im Supermarkt. | mn=hacer la compra = einkaufen (Lebensmittel).
+el carrito | der Einkaufswagen | N | 11 | Necesito un carrito. | Ich brauche einen Einkaufswagen.
+el pasillo | der Gang | N | 11 | El pan está en el pasillo tres. | Das Brot ist in Gang drei.
+la oferta | das Angebot | N | 11 | Hay una oferta de dos por uno. | Es gibt ein Angebot: zwei für einen.
+el ticket | der Kassenbon | N | 11 | ¿Quiere el ticket? | Möchten Sie den Kassenbon? | pl=los tickets | syn=el recibo
+la cola | die Schlange | N | 11 | Hay mucha cola en la caja. | An der Kasse steht eine lange Schlange. | mn=hacer cola = Schlange stehen. | ff=Nicht nur das Getränk: la cola = Warteschlange (hacer cola = anstehen).
+el producto | das Produkt | N | 11 | Los productos son frescos. | Die Produkte sind frisch.
+congelado | tiefgekühlt | Adj | 11 | El pescado está congelado. | Der Fisch ist tiefgekühlt. | f=congelada
+encontrar | finden | V | 11 | No encuentro la leche. | Ich finde die Milch nicht. | vt=o→ue
+dónde puedo encontrar | wo finde ich | Ch | 11 | ¿Dónde puedo encontrar el aceite? | Wo finde ich das Öl? | id=donde_puedo_encontrar
+gastar | ausgeben | V | 11 | No quiero gastar mucho. | Ich will nicht viel ausgeben.
+# ---- Apotheke (12)
+la medicina | das Medikament | N | 12 | Necesito una medicina para la tos. | Ich brauche ein Mittel gegen Husten.
+la pastilla | die Tablette | N | 12 | Tomo una pastilla por la noche. | Ich nehme abends eine Tablette. | e=💊
+la receta | das Rezept | N | 12 | ¿Tiene receta? | Haben Sie ein Rezept? | mn=la receta = ärztliches Rezept UND Kochrezept.
+la crema | die Creme | N | 12 | Necesito una crema, por favor. | Ich brauche eine Creme, bitte.
+el jarabe | der Hustensaft, Sirup | N | 12 | Quiero un jarabe para la tos. | Ich möchte einen Hustensaft.
+el dolor | der Schmerz | N | 12 | Tengo un dolor muy fuerte. | Ich habe starke Schmerzen. | pl=los dolores
+la fiebre | das Fieber | N | 12 | Tengo fiebre. | Ich habe Fieber.
+la tos | der Husten | N | 12 | Tengo mucha tos. | Ich habe starken Husten.
+el resfriado | die Erkältung | N | 12 | Tengo un resfriado. | Ich habe eine Erkältung.
+la cabeza | der Kopf | N | 12 | Me duele la cabeza. | Mir tut der Kopf weh. | e=🤕
+la garganta | der Hals, die Kehle | N | 12 | Me duele la garganta. | Mir tut der Hals weh.
+el estómago | der Magen | N | 12 | Me duele el estómago. | Mir tut der Magen weh.
+la mano | die Hand | N | 12 | Me duele la mano. | Mir tut die Hand weh. | mn=la mano ist weiblich, obwohl es auf -o endet.
+el pie | der Fuß | N | 12 | Me duele el pie. | Mir tut der Fuß weh. | pl=los pies
+la espalda | der Rücken | N | 12 | Me duele la espalda. | Mir tut der Rücken weh.
+la alergia | die Allergie | N | 12 | Tengo alergia al queso. | Ich habe eine Käseallergie. | t
+la tirita | das Pflaster | N | 12 | Necesito una tirita. | Ich brauche ein Pflaster. | syn=la curita (Lat.am.)
+el farmacéutico | der Apotheker | N | 12 | El farmacéutico habla conmigo. | Der Apotheker spricht mit mir. | f=la farmacéutica
+enfermo | krank | Adj | 12 | Mi hijo está enfermo. | Mein Sohn ist krank. | f=enferma
+fuerte | stark | Adj | 12 | Tengo un dolor fuerte. | Ich habe starke Schmerzen. | fm=fuertes
+doler | wehtun | V | 12 | Me duele la cabeza. | Mir tut der Kopf weh. | vt=o→ue | fm=duele,duelen | mn=Wie gustar: me duele la cabeza, me duelen los pies.
+me duele | mir tut weh | Ch | 12 | Me duele mucho la espalda. | Mir tut der Rücken sehr weh. | id=me_duele
+dolor de cabeza | Kopfschmerzen | Ch | 12 | Tengo dolor de cabeza. | Ich habe Kopfschmerzen. | id=dolor_de_cabeza
+dos veces al día | zweimal täglich | Ch | 12 | Tome una pastilla dos veces al día. | Nehmen Sie zweimal täglich eine Tablette. | id=dos_veces_al_dia
+la vez | das Mal | N | 12 | Una vez al día. | Einmal am Tag. | pl=las veces
+antes de comer | vor dem Essen | Ch | 12 | Tome la medicina antes de comer. | Nehmen Sie das Medikament vor dem Essen. | id=antes_de_comer
+después de comer | nach dem Essen | Ch | 12 | Una pastilla después de comer. | Eine Tablette nach dem Essen. | id=despues_de_comer
+sin receta | ohne Rezept | Ch | 12 | Es una medicina sin receta. | Es ist ein rezeptfreies Medikament. | id=sin_receta
+tomar (medicina) | einnehmen | V | 12 | Tomo una pastilla. | Ich nehme eine Tablette. | id=tomar_medicina
+sentirse | sich fühlen | V | 12 | Me siento mal. | Ich fühle mich schlecht. | vt=e→ie
+mal | schlecht | Adv | 12 | Me siento muy mal. | Ich fühle mich sehr schlecht.
+mejor | besser | Adv | 12 | Hoy me siento mejor. | Heute fühle ich mich besser. | fm=mejores
+# ---- Heute und schon (Perfecto als Chunk)
+todavía | noch | Adv | 3,9,11 | Todavía no tengo hambre. | Ich habe noch keinen Hunger. | mn=todavía no = noch nicht; ya = schon.
+la hambre | der Hunger | N | 11 | Tengo hambre. | Ich habe Hunger. | id=hambre | mn=tener hambre: Hunger haben (el hambre, weil betontes a).
+la sed | der Durst | N | 11 | Tengo sed. | Ich habe Durst. | id=sed
+esta mañana | heute Morgen | Ch | 3,9,11 | Esta mañana voy al mercado. | Heute Morgen gehe ich auf den Markt. | id=esta_manana
+esta tarde | heute Nachmittag | Ch | 9,12 | Esta tarde voy a la farmacia. | Heute Nachmittag gehe ich zur Apotheke. | id=esta_tarde
+esta noche | heute Abend | Ch | 11 | Esta noche cenamos en casa. | Heute Abend essen wir zuhause. | id=esta_noche
+he comprado | ich habe gekauft | Ch | 3,9,11 | Hoy he comprado fruta. | Heute habe ich Obst gekauft. | id=he_comprado | mn=he + -ado/-ido: das Perfecto, vorerst als feste Wendung.
+he desayunado | ich habe gefrühstückt | Ch | 11 | Todavía no he desayunado. | Ich habe noch nicht gefrühstückt. | id=he_desayunado
+he tomado | ich habe genommen | Ch | 12 | Hoy he tomado una pastilla. | Heute habe ich eine Tablette genommen. | id=he_tomado
+ya he comido | ich habe schon gegessen | Ch | 11 | Ya he comido, gracias. | Ich habe schon gegessen, danke. | id=ya_he_comido
+veinticinco | fünfundzwanzig | Num | 3,9 | Son veinticinco euros. | Das macht fünfundzwanzig Euro. | t
+treinta y cinco | fünfunddreißig | Num | 9 | Tengo la talla treinta y cinco. | Ich habe Größe fünfunddreißig. | t | id=treinta_y_cinco
+doscientos | zweihundert | Num | 9 | Cuesta doscientos euros. | Es kostet zweihundert Euro. | f=doscientas
+quinientos | fünfhundert | Num | 9 | El abrigo cuesta quinientos euros. | Der Mantel kostet fünfhundert Euro. | f=quinientas
+mil | tausend | Num | 9 | Son mil euros. | Das macht tausend Euro. | mn=mil hat nie einen Plural: dos mil.

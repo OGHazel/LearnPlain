@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+python-multipart
+numpy
+transformers
+huggingface_hub
+faster-whisper
