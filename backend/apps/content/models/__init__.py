@@ -1,0 +1,13 @@
+"""Model-Schicht des Inhaltsmoduls: nur Tabellen, keine Logik.
+
+Quelle der Wahrheit sind die JSON-Dateien im content-Ordner; diese Tabellen
+befüllt `services.importer` (aufgerufen von `manage.py import_content`).
+"""
+from .audio import AudioClip
+from .cluster import Cluster, ContentImport
+from .game import GameSlot, GameType
+from .puzzle import Puzzle
+from .text import Text
+from .word import Word
+
+__all__ = ["AudioClip", "Cluster", "ContentImport", "GameSlot", "GameType", "Puzzle", "Text", "Word"]

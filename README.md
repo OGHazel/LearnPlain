@@ -8,6 +8,7 @@ Lokale Lernapp (A1–C1) für einen Lerner bzw. eine Handvoll Nutzer auf einem P
 frontend  Next.js     Port 3000, einziger Einstieg. Leitet /api, /audio, /admin an Django,
                       /speech an den Aussprache-Dienst weiter (alles ein Origin).
 backend   Django      Modularer Monolith mit Django Ninja (API) und Django-Admin.
+                      Jedes Modul in models/ schemas/ services/ controllers/ gegliedert.
   apps/accounts       Konten: ein Admin, Lernende nur per Admin/Datenbank, Einladung per SMTP
   apps/content        Inhalte (Import aus content/), Prozess-Cache, Audio-Rendering
   apps/learning       Wiederholungsplan (vereinfachtes SM-2, später gegen FSRS tauschbar)
@@ -23,6 +24,8 @@ voices/               Piper-Stimmen (.onnx), werden nicht eingecheckt
 
 Cache in drei Stufen: Inhalte im Prozessspeicher (ungültig nach jedem Import), Fortschritt
 und Audio-Version in der Postgres-Cache-Tabelle, Audio als fertige Dateien auf der Platte.
+
+Schichten, Regeln und "neues Spiel hinzufügen": siehe [ARCHITECTURE.md](ARCHITECTURE.md).
 
 ## Start
 
@@ -98,10 +101,10 @@ cd ../frontend && npm install && npm run dev          # http://localhost:3000
 python ../speech/pron_server.py --port 8001           # optional, braucht PyTorch
 ```
 
-Tests: `cd backend && pytest` (braucht Postgres; legt eine eigene Testdatenbank an).
+Tests: `cd backend && pytest` (braucht Postgres; legt eine eigene Testdatenbank an),
+Schichtregeln im Frontend: `cd frontend && npm run check:arch`.
 
 ## Stand
 
 Spielbar: Artikel-Swipe, False-Friend-Falle, Satzpuzzle (alle drei Stufen).
-Neue Spiele: Komponente in `frontend/components/games/`, Rundenaufbau in
-`backend/apps/games/rounds.py`, Eintrag in `PLAYABLE` (`backend/apps/content/services.py`).
+Neue Spiele: Anleitung in [ARCHITECTURE.md](ARCHITECTURE.md).
