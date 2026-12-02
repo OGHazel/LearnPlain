@@ -1,0 +1,3281 @@
+[
+ {
+  "id": "contrato",
+  "es": "el contrato",
+  "de": [
+   "der Vertrag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo que firmar el contrato.",
+   "Ich muss den Vertrag unterschreiben."
+  ]
+ },
+ {
+  "id": "propietario",
+  "es": "el propietario",
+  "de": [
+   "der Eigentümer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la propietaria",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El propietario vive en Madrid.",
+   "Der Eigentümer wohnt in Madrid."
+  ]
+ },
+ {
+  "id": "inquilino",
+  "es": "el inquilino",
+  "de": [
+   "der Mieter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la inquilina",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El inquilino paga el alquiler.",
+   "Der Mieter zahlt die Miete."
+  ]
+ },
+ {
+  "id": "agencia",
+  "es": "la agencia",
+  "de": [
+   "die Agentur, der Makler"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hablé con la agencia.",
+   "Ich sprach mit der Agentur."
+  ]
+ },
+ {
+  "id": "anuncio",
+  "es": "el anuncio",
+  "de": [
+   "die Anzeige"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vi el anuncio en el móvil.",
+   "Ich sah die Anzeige auf dem Handy."
+  ]
+ },
+ {
+  "id": "metro_cuadrado",
+  "es": "el metro cuadrado",
+  "de": [
+   "der Quadratmeter"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso tiene sesenta metros cuadrados.",
+   "Die Wohnung hat sechzig Quadratmeter."
+  ]
+ },
+ {
+  "id": "cuadrado",
+  "es": "cuadrado",
+  "de": [
+   "quadratisch"
+  ],
+  "wt": "Adj",
+  "f": "cuadrada",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La habitación es cuadrada.",
+   "Das Zimmer ist quadratisch."
+  ]
+ },
+ {
+  "id": "zona",
+  "es": "la zona",
+  "de": [
+   "die Gegend"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La zona es muy tranquila.",
+   "Die Gegend ist sehr ruhig."
+  ]
+ },
+ {
+  "id": "amueblado",
+  "es": "amueblado",
+  "de": [
+   "möbliert"
+  ],
+  "wt": "Adj",
+  "f": "amueblada",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso está amueblado.",
+   "Die Wohnung ist möbliert."
+  ]
+ },
+ {
+  "id": "mueble",
+  "es": "el mueble",
+  "de": [
+   "das Möbelstück"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los muebles son nuevos.",
+   "Die Möbel sind neu."
+  ]
+ },
+ {
+  "id": "gastos",
+  "es": "los gastos",
+  "de": [
+   "die Nebenkosten, Ausgaben"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los gastos están incluidos.",
+   "Die Nebenkosten sind inbegriffen."
+  ]
+ },
+ {
+  "id": "incluido",
+  "es": "incluido",
+  "de": [
+   "inbegriffen"
+  ],
+  "wt": "Adj",
+  "f": "incluida",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El agua está incluida.",
+   "Das Wasser ist inbegriffen."
+  ]
+ },
+ {
+  "id": "gas",
+  "es": "el gas",
+  "de": [
+   "das Gas"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los gases",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El gas es caro.",
+   "Das Gas ist teuer."
+  ]
+ },
+ {
+  "id": "comunidad",
+  "es": "la comunidad",
+  "de": [
+   "die Hausgemeinschaft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las comunidades",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16,
+   25
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Pagamos la comunidad cada mes.",
+   "Wir zahlen jeden Monat die Hausgebühr."
+  ]
+ },
+ {
+  "id": "garaje",
+  "es": "el garaje",
+  "de": [
+   "die Garage"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El edificio tiene garaje.",
+   "Das Gebäude hat eine Garage."
+  ]
+ },
+ {
+  "id": "trastero",
+  "es": "el trastero",
+  "de": [
+   "der Abstellraum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Tiene un trastero en el sótano.",
+   "Es hat einen Abstellraum im Keller."
+  ]
+ },
+ {
+  "id": "sotano",
+  "es": "el sótano",
+  "de": [
+   "der Keller"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El trastero está en el sótano.",
+   "Der Abstellraum ist im Keller."
+  ]
+ },
+ {
+  "id": "disponible",
+  "es": "disponible",
+  "de": [
+   "verfügbar"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "disponibles"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso está disponible.",
+   "Die Wohnung ist verfügbar."
+  ]
+ },
+ {
+  "id": "soleado",
+  "es": "soleado",
+  "de": [
+   "sonnig"
+  ],
+  "wt": "Adj",
+  "f": "soleada",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El salón es muy soleado.",
+   "Das Wohnzimmer ist sehr sonnig."
+  ]
+ },
+ {
+  "id": "reformado",
+  "es": "reformado",
+  "de": [
+   "renoviert"
+  ],
+  "wt": "Adj",
+  "f": "reformada",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cocina está reformada.",
+   "Die Küche ist renoviert."
+  ]
+ },
+ {
+  "id": "exterior",
+  "es": "exterior",
+  "de": [
+   "nach außen gelegen"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "exteriores"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso es exterior.",
+   "Die Wohnung geht nach außen."
+  ]
+ },
+ {
+  "id": "al_mes",
+  "es": "al mes",
+  "de": [
+   "pro Monat"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Son seiscientos euros al mes.",
+   "Es sind sechshundert Euro im Monat."
+  ]
+ },
+ {
+  "id": "mensualidad",
+  "es": "la mensualidad",
+  "de": [
+   "die Monatsrate"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16,
+   26
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La mensualidad es de cuarenta euros.",
+   "Die Monatsgebühr beträgt vierzig Euro."
+  ]
+ },
+ {
+  "id": "seiscientos",
+  "es": "seiscientos",
+  "de": [
+   "sechshundert"
+  ],
+  "wt": "Num",
+  "f": "seiscientas",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Son seiscientos euros.",
+   "Es sind sechshundert Euro."
+  ]
+ },
+ {
+  "id": "firmar",
+  "es": "firmar",
+  "de": [
+   "unterschreiben"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Firmo el contrato.",
+   "Ich unterschreibe den Vertrag."
+  ]
+ },
+ {
+  "id": "entregar",
+  "es": "entregar",
+  "de": [
+   "übergeben"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me entregó la llave.",
+   "Er übergab mir den Schlüssel."
+  ],
+  "mn": "entregar = aushändigen; regelmäßig."
+ },
+ {
+  "id": "informar",
+  "es": "informar",
+  "de": [
+   "informieren"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me informó del precio.",
+   "Er informierte mich über den Preis."
+  ]
+ },
+ {
+  "id": "ver_el_piso",
+  "es": "ver el piso",
+  "de": [
+   "die Wohnung ansehen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Puedo ver el piso mañana?",
+   "Kann ich die Wohnung morgen ansehen?"
+  ]
+ },
+ {
+  "id": "cuando_disponible",
+  "es": "cuándo está disponible",
+  "de": [
+   "wann ist es frei"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Cuándo está disponible el piso?",
+   "Wann ist die Wohnung frei?"
+  ]
+ },
+ {
+  "id": "mas_que",
+  "es": "más que",
+  "de": [
+   "mehr als"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Este piso es más caro que el otro.",
+   "Diese Wohnung ist teurer als die andere."
+  ]
+ },
+ {
+  "id": "menos_que",
+  "es": "menos que",
+  "de": [
+   "weniger als"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es menos grande que mi casa.",
+   "Sie ist weniger groß als mein Haus."
+  ]
+ },
+ {
+  "id": "tan_como",
+  "es": "tan como",
+  "de": [
+   "so wie"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es tan bonito como el otro.",
+   "Sie ist so schön wie die andere."
+  ]
+ },
+ {
+  "id": "tan",
+  "es": "tan",
+  "de": [
+   "so"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No es tan grande.",
+   "Es ist nicht so groß."
+  ]
+ },
+ {
+  "id": "tanto",
+  "es": "tanto",
+  "de": [
+   "so viel"
+  ],
+  "wt": "Adv",
+  "f": "tanta",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tengo tanto tiempo.",
+   "Ich habe nicht so viel Zeit."
+  ]
+ },
+ {
+  "id": "mejor_adj",
+  "es": "mejor (adj)",
+  "de": [
+   "besser"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "mejores"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Este piso es mejor.",
+   "Diese Wohnung ist besser."
+  ]
+ },
+ {
+  "id": "peor",
+  "es": "peor",
+  "de": [
+   "schlechter"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "peores"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La zona es peor.",
+   "Die Gegend ist schlechter."
+  ]
+ },
+ {
+  "id": "el_mas",
+  "es": "el más",
+  "de": [
+   "der meiste"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es el piso más barato.",
+   "Es ist die billigste Wohnung."
+  ]
+ },
+ {
+  "id": "el_mejor",
+  "es": "el mejor",
+  "de": [
+   "der beste"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es el mejor piso de la zona.",
+   "Es ist die beste Wohnung der Gegend."
+  ]
+ },
+ {
+  "id": "el_peor",
+  "es": "el peor",
+  "de": [
+   "der schlechteste"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es el peor barrio.",
+   "Es ist das schlechteste Viertel."
+  ]
+ },
+ {
+  "id": "mitad",
+  "es": "la mitad",
+  "de": [
+   "die Hälfte"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La mitad del piso es nueva.",
+   "Die Hälfte der Wohnung ist neu."
+  ]
+ },
+ {
+  "id": "doble",
+  "es": "el doble",
+  "de": [
+   "das Doppelte"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cuesta el doble.",
+   "Es kostet das Doppelte."
+  ]
+ },
+ {
+  "id": "mayoria",
+  "es": "la mayoría",
+  "de": [
+   "die Mehrheit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La mayoría de los pisos son caros.",
+   "Die meisten Wohnungen sind teuer."
+  ]
+ },
+ {
+  "id": "varios",
+  "es": "varios",
+  "de": [
+   "mehrere"
+  ],
+  "wt": "Adj",
+  "f": "varias",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay varios pisos libres.",
+   "Es gibt mehrere freie Wohnungen."
+  ]
+ },
+ {
+  "id": "algunos",
+  "es": "algunos",
+  "de": [
+   "einige"
+  ],
+  "wt": "Pron",
+  "f": "algunas",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Algunos pisos son baratos.",
+   "Einige Wohnungen sind günstig."
+  ]
+ },
+ {
+  "id": "ambos",
+  "es": "ambos",
+  "de": [
+   "beide"
+  ],
+  "wt": "Pron",
+  "f": "ambas",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ambos pisos son caros.",
+   "Beide Wohnungen sind teuer."
+  ]
+ },
+ {
+  "id": "unos_adj",
+  "es": "unos",
+  "de": [
+   "etwa, einige"
+  ],
+  "wt": "Adj",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay unos cien pisos.",
+   "Es gibt etwa hundert Wohnungen."
+  ]
+ },
+ {
+  "id": "mas_de",
+  "es": "más de",
+  "de": [
+   "mehr als (Zahl)"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cuesta más de mil euros.",
+   "Es kostet mehr als tausend Euro."
+  ]
+ },
+ {
+  "id": "menos_de",
+  "es": "menos de",
+  "de": [
+   "weniger als (Zahl)"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cuesta menos de seiscientos euros.",
+   "Es kostet weniger als sechshundert Euro."
+  ]
+ },
+ {
+  "id": "ir_a",
+  "es": "ir a",
+  "de": [
+   "gehen zu, werden (Futur)"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy a cenar con Ana.",
+   "Ich werde mit Ana zu Abend essen."
+  ]
+ },
+ {
+  "id": "acabar_de",
+  "es": "acabar de",
+  "de": [
+   "gerade getan haben"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Acabo de llegar.",
+   "Ich bin gerade angekommen."
+  ]
+ },
+ {
+  "id": "acabar",
+  "es": "acabar",
+  "de": [
+   "beenden"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Acabo el trabajo a las seis.",
+   "Ich beende die Arbeit um sechs."
+  ]
+ },
+ {
+  "id": "estar_gerundio",
+  "es": "estar + gerundio",
+  "de": [
+   "gerade tun"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy cocinando.",
+   "Ich bin gerade am Kochen."
+  ]
+ },
+ {
+  "id": "seguir_gerundio",
+  "es": "seguir + gerundio",
+  "de": [
+   "weiterhin tun"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sigo trabajando.",
+   "Ich arbeite weiter."
+  ]
+ },
+ {
+  "id": "ahora_mismo",
+  "es": "ahora mismo",
+  "de": [
+   "gerade jetzt"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ahora mismo estoy en casa.",
+   "Gerade bin ich zuhause."
+  ]
+ },
+ {
+  "id": "ya_adv",
+  "es": "ya",
+  "de": [
+   "schon"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ya estoy aquí.",
+   "Ich bin schon hier."
+  ]
+ },
+ {
+  "id": "todavia_no",
+  "es": "todavía no",
+  "de": [
+   "noch nicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Todavía no estoy listo.",
+   "Ich bin noch nicht fertig."
+  ]
+ },
+ {
+  "id": "invitacion",
+  "es": "la invitación",
+  "de": [
+   "die Einladung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las invitaciones",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Gracias por la invitación.",
+   "Danke für die Einladung."
+  ]
+ },
+ {
+  "id": "regalo",
+  "es": "el regalo",
+  "de": [
+   "das Geschenk"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Traigo un regalo para ti.",
+   "Ich bringe ein Geschenk für dich mit."
+  ],
+  "e": "🎁",
+  "ff": "Nicht „Regal“: el regalo = Geschenk. Das Regal heißt la estantería."
+ },
+ {
+  "id": "invitado",
+  "es": "el invitado",
+  "de": [
+   "der Gast"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la invitada",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay veinte invitados.",
+   "Es gibt zwanzig Gäste."
+  ]
+ },
+ {
+  "id": "cena_fiesta",
+  "es": "la cena (fiesta)",
+  "de": [
+   "das Abendessen (Einladung)"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cena es en mi casa.",
+   "Das Abendessen ist bei mir."
+  ]
+ },
+ {
+  "id": "musica",
+  "es": "la música",
+  "de": [
+   "die Musik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me gusta la música.",
+   "Ich mag Musik."
+  ],
+  "e": "🎵"
+ },
+ {
+  "id": "tema",
+  "es": "el tema",
+  "de": [
+   "das Thema"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tema es interesante.",
+   "Das Thema ist interessant."
+  ],
+  "mn": "el tema ist männlich (Wörter auf -ma)."
+ },
+ {
+  "id": "plan",
+  "es": "el plan",
+  "de": [
+   "der Plan"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo otro plan.",
+   "Ich habe einen anderen Plan."
+  ]
+ },
+ {
+  "id": "confirmar",
+  "es": "confirmar",
+  "de": [
+   "bestätigen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Confirmo mi visita.",
+   "Ich bestätige meinen Besuch."
+  ]
+ },
+ {
+  "id": "aceptar",
+  "es": "aceptar",
+  "de": [
+   "annehmen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Acepto la invitación.",
+   "Ich nehme die Einladung an."
+  ]
+ },
+ {
+  "id": "rechazar",
+  "es": "rechazar",
+  "de": [
+   "ablehnen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No quiero rechazar la invitación.",
+   "Ich will die Einladung nicht ablehnen."
+  ]
+ },
+ {
+  "id": "avisar",
+  "es": "avisar",
+  "de": [
+   "Bescheid sagen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te aviso mañana.",
+   "Ich sage dir morgen Bescheid."
+  ]
+ },
+ {
+  "id": "cancelar",
+  "es": "cancelar",
+  "de": [
+   "absagen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo que cancelar la cena.",
+   "Ich muss das Abendessen absagen."
+  ]
+ },
+ {
+  "id": "celebrar",
+  "es": "celebrar",
+  "de": [
+   "feiern"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Celebramos mi cumpleaños.",
+   "Wir feiern meinen Geburtstag."
+  ]
+ },
+ {
+  "id": "felicitar",
+  "es": "felicitar",
+  "de": [
+   "gratulieren"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te felicito.",
+   "Ich gratuliere dir."
+  ]
+ },
+ {
+  "id": "me_encantaria",
+  "es": "me encantaría",
+  "de": [
+   "sehr gern"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me encantaría ir, pero no puedo.",
+   "Ich würde sehr gern kommen, aber ich kann nicht."
+  ]
+ },
+ {
+  "id": "con_mucho_gusto",
+  "es": "con mucho gusto",
+  "de": [
+   "sehr gern"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy con mucho gusto.",
+   "Ich komme sehr gern."
+  ]
+ },
+ {
+  "id": "por_desgracia",
+  "es": "por desgracia",
+  "de": [
+   "leider"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Por desgracia, no puedo ir.",
+   "Leider kann ich nicht kommen."
+  ]
+ },
+ {
+  "id": "otro_dia",
+  "es": "otro día",
+  "de": [
+   "ein andermal"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quedamos otro día.",
+   "Wir treffen uns ein andermal."
+  ]
+ },
+ {
+  "id": "proxima_vez",
+  "es": "la próxima vez",
+  "de": [
+   "nächstes Mal"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La próxima vez voy.",
+   "Nächstes Mal komme ich."
+  ]
+ },
+ {
+  "id": "felicidades",
+  "es": "felicidades",
+  "de": [
+   "herzlichen Glückwunsch"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¡Felicidades!",
+   "Herzlichen Glückwunsch!"
+  ]
+ },
+ {
+  "id": "feliz_cumpleanos",
+  "es": "feliz cumpleaños",
+  "de": [
+   "alles Gute zum Geburtstag"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¡Feliz cumpleaños, Ana!",
+   "Alles Gute zum Geburtstag, Ana!"
+  ]
+ },
+ {
+  "id": "bienvenido",
+  "es": "bienvenido",
+  "de": [
+   "willkommen"
+  ],
+  "wt": "Adj",
+  "f": "bienvenida",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¡Bienvenido a mi casa!",
+   "Willkommen in meinem Haus!"
+  ]
+ },
+ {
+  "id": "pasa",
+  "es": "pasa",
+  "de": [
+   "komm herein"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pasa, por favor.",
+   "Komm herein, bitte."
+  ]
+ },
+ {
+  "id": "ponte_comodo",
+  "es": "ponte cómodo",
+  "de": [
+   "mach es dir bequem"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pasa y ponte cómodo.",
+   "Komm rein und mach es dir bequem."
+  ]
+ },
+ {
+  "id": "gracias_por",
+  "es": "gracias por",
+  "de": [
+   "danke für"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Gracias por venir.",
+   "Danke fürs Kommen."
+  ]
+ },
+ {
+  "id": "lo_siento_mucho",
+  "es": "lo siento mucho",
+  "de": [
+   "es tut mir sehr leid"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Lo siento mucho, no puedo ir.",
+   "Es tut mir sehr leid, ich kann nicht kommen."
+  ]
+ },
+ {
+  "id": "basura",
+  "es": "la basura",
+  "de": [
+   "der Müll"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Bajo la basura por la noche.",
+   "Ich bringe abends den Müll runter."
+  ]
+ },
+ {
+  "id": "contenedor",
+  "es": "el contenedor",
+  "de": [
+   "die Mülltonne"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los contenedores",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El contenedor está en la calle.",
+   "Die Mülltonne steht auf der Straße."
+  ]
+ },
+ {
+  "id": "reciclaje",
+  "es": "el reciclaje",
+  "de": [
+   "das Recycling"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hacemos reciclaje en casa.",
+   "Wir recyceln zuhause."
+  ]
+ },
+ {
+  "id": "reciclar",
+  "es": "reciclar",
+  "de": [
+   "recyceln"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reciclamos el papel.",
+   "Wir recyceln das Papier."
+  ]
+ },
+ {
+  "id": "papel",
+  "es": "el papel",
+  "de": [
+   "das Papier"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los papeles",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El papel va en el contenedor azul.",
+   "Das Papier kommt in die blaue Tonne."
+  ]
+ },
+ {
+  "id": "cristal",
+  "es": "el cristal",
+  "de": [
+   "das Glas"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los cristales",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cristal va en el contenedor verde.",
+   "Das Glas kommt in die grüne Tonne."
+  ]
+ },
+ {
+  "id": "norma",
+  "es": "la norma",
+  "de": [
+   "die Regel"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay normas en el edificio.",
+   "Es gibt Hausregeln im Gebäude."
+  ]
+ },
+ {
+  "id": "silencio",
+  "es": "el silencio",
+  "de": [
+   "die Stille"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "A las diez hay silencio.",
+   "Um zehn herrscht Ruhe."
+  ]
+ },
+ {
+  "id": "portero",
+  "es": "el portero",
+  "de": [
+   "der Hausmeister, Pförtner"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la portera",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El portero es muy simpático.",
+   "Der Hausmeister ist sehr nett."
+  ]
+ },
+ {
+  "id": "portal",
+  "es": "el portal",
+  "de": [
+   "der Hauseingang"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El portal está abierto.",
+   "Der Hauseingang ist offen."
+  ]
+ },
+ {
+  "id": "buzon",
+  "es": "el buzón",
+  "de": [
+   "der Briefkasten"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los buzones",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una carta en el buzón.",
+   "Im Briefkasten liegt ein Brief."
+  ]
+ },
+ {
+  "id": "carta_brief",
+  "es": "la carta (Brief)",
+  "de": [
+   "der Brief"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Recibí una carta.",
+   "Ich bekam einen Brief."
+  ],
+  "mn": "la carta = Brief UND Speisekarte."
+ },
+ {
+  "id": "timbre",
+  "es": "el timbre",
+  "de": [
+   "die Klingel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llamé al timbre.",
+   "Ich klingelte."
+  ]
+ },
+ {
+  "id": "patio",
+  "es": "el patio",
+  "de": [
+   "der Innenhof"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El patio es muy tranquilo.",
+   "Der Innenhof ist sehr ruhig."
+  ]
+ },
+ {
+  "id": "queja",
+  "es": "la queja",
+  "de": [
+   "die Beschwerde"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una queja por el ruido.",
+   "Es gibt eine Beschwerde wegen des Lärms."
+  ]
+ },
+ {
+  "id": "limpieza",
+  "es": "la limpieza",
+  "de": [
+   "die Reinigung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La limpieza es los lunes.",
+   "Die Reinigung ist montags."
+  ]
+ },
+ {
+  "id": "averia",
+  "es": "la avería",
+  "de": [
+   "der Defekt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hay una avería en el ascensor.",
+   "Der Aufzug hat einen Defekt."
+  ]
+ },
+ {
+  "id": "lavavajillas",
+  "es": "el lavavajillas",
+  "de": [
+   "die Spülmaschine"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los lavavajillas",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El lavavajillas no funciona.",
+   "Die Spülmaschine funktioniert nicht."
+  ]
+ },
+ {
+  "id": "bombilla",
+  "es": "la bombilla",
+  "de": [
+   "die Glühbirne"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito una bombilla nueva.",
+   "Ich brauche eine neue Glühbirne."
+  ]
+ },
+ {
+  "id": "molestar",
+  "es": "molestar",
+  "de": [
+   "stören"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ruido me molesta.",
+   "Der Lärm stört mich."
+  ]
+ },
+ {
+  "id": "respetar",
+  "es": "respetar",
+  "de": [
+   "respektieren"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay que respetar las normas.",
+   "Man muss die Regeln respektieren."
+  ]
+ },
+ {
+  "id": "quejarse",
+  "es": "quejarse",
+  "de": [
+   "sich beschweren"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me quejé al portero.",
+   "Ich beschwerte mich beim Hausmeister."
+  ]
+ },
+ {
+  "id": "tirar",
+  "es": "tirar",
+  "de": [
+   "wegwerfen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiro la basura.",
+   "Ich werfe den Müll weg."
+  ]
+ },
+ {
+  "id": "sacar_basura",
+  "es": "sacar la basura",
+  "de": [
+   "den Müll rausbringen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiro la basura por la noche.",
+   "Ich bringe abends den Müll raus."
+  ]
+ },
+ {
+  "id": "fregar",
+  "es": "fregar",
+  "de": [
+   "spülen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Friego los platos.",
+   "Ich spüle das Geschirr."
+  ]
+ },
+ {
+  "id": "funcionar",
+  "es": "funcionar",
+  "de": [
+   "funktionieren"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ascensor no funciona.",
+   "Der Aufzug funktioniert nicht."
+  ]
+ },
+ {
+  "id": "arreglar",
+  "es": "arreglar",
+  "de": [
+   "reparieren"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero arreglar la lámpara.",
+   "Ich will die Lampe reparieren."
+  ]
+ },
+ {
+  "id": "estropeado",
+  "es": "estropeado",
+  "de": [
+   "kaputt"
+  ],
+  "wt": "Adj",
+  "f": "estropeada",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El lavavajillas está estropeado.",
+   "Die Spülmaschine ist kaputt."
+  ]
+ },
+ {
+  "id": "roto",
+  "es": "roto",
+  "de": [
+   "zerbrochen"
+  ],
+  "wt": "Adj",
+  "f": "rota",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ventana está rota.",
+   "Das Fenster ist kaputt."
+  ]
+ },
+ {
+  "id": "prohibido",
+  "es": "prohibido",
+  "de": [
+   "verboten"
+  ],
+  "wt": "Adj",
+  "f": "prohibida",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Está prohibido fumar.",
+   "Rauchen ist verboten."
+  ]
+ },
+ {
+  "id": "permitido",
+  "es": "permitido",
+  "de": [
+   "erlaubt"
+  ],
+  "wt": "Adj",
+  "f": "permitida",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No está permitido hacer ruido.",
+   "Lärm ist nicht erlaubt."
+  ]
+ },
+ {
+  "id": "esta_prohibido",
+  "es": "está prohibido",
+  "de": [
+   "es ist verboten"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Está prohibido hacer ruido.",
+   "Es ist verboten, Lärm zu machen."
+  ]
+ },
+ {
+  "id": "hacer_ruido",
+  "es": "hacer ruido",
+  "de": [
+   "Lärm machen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago ruido por la noche.",
+   "Ich mache nachts Lärm."
+  ]
+ },
+ {
+  "id": "pedir_perdon",
+  "es": "pedir perdón",
+  "de": [
+   "sich entschuldigen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido perdón por el ruido.",
+   "Ich entschuldige mich für den Lärm."
+  ]
+ },
+ {
+  "id": "tener_cuidado",
+  "es": "tener cuidado",
+  "de": [
+   "aufpassen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ten cuidado con la puerta.",
+   "Pass auf die Tür auf."
+  ]
+ },
+ {
+  "id": "fumar",
+  "es": "fumar",
+  "de": [
+   "rauchen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No fumo en casa.",
+   "Ich rauche nicht zuhause."
+  ]
+ },
+ {
+  "id": "gimnasio",
+  "es": "el gimnasio",
+  "de": [
+   "das Fitnessstudio"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy al gimnasio tres veces por semana.",
+   "Ich gehe dreimal pro Woche ins Fitnessstudio."
+  ],
+  "ff": "Nicht „Gymnasium“: el gimnasio = Fitnessstudio. Das Gymnasium heißt el instituto."
+ },
+ {
+  "id": "cuota",
+  "es": "la cuota",
+  "de": [
+   "der Beitrag"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La cuota es de treinta euros al mes.",
+   "Der Beitrag beträgt dreißig Euro im Monat."
+  ]
+ },
+ {
+  "id": "matricula",
+  "es": "la matrícula",
+  "de": [
+   "die Anmeldegebühr"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La matrícula es gratis.",
+   "Die Anmeldegebühr ist gratis."
+  ]
+ },
+ {
+  "id": "gratis",
+  "es": "gratis",
+  "de": [
+   "kostenlos"
+  ],
+  "wt": "Adj",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La clase de prueba es gratis.",
+   "Die Probestunde ist kostenlos."
+  ],
+  "mn": "gratis ändert sich nie."
+ },
+ {
+  "id": "socio",
+  "es": "el socio",
+  "de": [
+   "das Mitglied"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la socia",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy socio del gimnasio.",
+   "Ich bin Mitglied im Fitnessstudio."
+  ]
+ },
+ {
+  "id": "clase",
+  "es": "la clase",
+  "de": [
+   "die Stunde, der Kurs"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La clase empieza a las siete.",
+   "Der Kurs beginnt um sieben."
+  ]
+ },
+ {
+  "id": "entrenador",
+  "es": "el entrenador",
+  "de": [
+   "der Trainer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la entrenadora",
+  "pl": "los entrenadores",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El entrenador es muy bueno.",
+   "Der Trainer ist sehr gut."
+  ]
+ },
+ {
+  "id": "entrenamiento",
+  "es": "el entrenamiento",
+  "de": [
+   "das Training"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El entrenamiento dura una hora.",
+   "Das Training dauert eine Stunde."
+  ]
+ },
+ {
+  "id": "sala",
+  "es": "la sala",
+  "de": [
+   "der Saal"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La sala de pesas está abierta.",
+   "Der Kraftraum ist offen."
+  ]
+ },
+ {
+  "id": "piscina",
+  "es": "la piscina",
+  "de": [
+   "das Schwimmbad"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La piscina está cerrada.",
+   "Das Schwimmbad ist geschlossen."
+  ]
+ },
+ {
+  "id": "pesas",
+  "es": "las pesas",
+  "de": [
+   "die Gewichte"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago ejercicio con pesas.",
+   "Ich trainiere mit Gewichten."
+  ]
+ },
+ {
+  "id": "cinta_de_correr",
+  "es": "la cinta de correr",
+  "de": [
+   "das Laufband"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Corro en la cinta de correr.",
+   "Ich laufe auf dem Laufband."
+  ]
+ },
+ {
+  "id": "vestuario",
+  "es": "el vestuario",
+  "de": [
+   "die Umkleide"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El vestuario está al lado de la sala.",
+   "Die Umkleide ist neben dem Saal."
+  ]
+ },
+ {
+  "id": "carne_ausweis",
+  "es": "el carné",
+  "de": [
+   "der Ausweis"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los carnés",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito el carné del gimnasio.",
+   "Ich brauche den Fitnessausweis."
+  ]
+ },
+ {
+  "id": "yoga",
+  "es": "el yoga",
+  "de": [
+   "das Yoga"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago yoga por la mañana.",
+   "Ich mache morgens Yoga."
+  ],
+  "e": "🧘"
+ },
+ {
+  "id": "natacion",
+  "es": "la natación",
+  "de": [
+   "das Schwimmen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las nataciones",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La natación es buena para la espalda.",
+   "Schwimmen ist gut für den Rücken."
+  ]
+ },
+ {
+  "id": "forma",
+  "es": "la forma",
+  "de": [
+   "die Form"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy en forma.",
+   "Ich bin fit."
+  ],
+  "mn": "estar en forma = fit sein."
+ },
+ {
+  "id": "musculo",
+  "es": "el músculo",
+  "de": [
+   "der Muskel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duelen los músculos.",
+   "Mir tun die Muskeln weh."
+  ]
+ },
+ {
+  "id": "peso",
+  "es": "el peso",
+  "de": [
+   "das Gewicht"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero bajar de peso.",
+   "Ich möchte abnehmen."
+  ]
+ },
+ {
+  "id": "mensual",
+  "es": "mensual",
+  "de": [
+   "monatlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "mensuales"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cuota es mensual.",
+   "Der Beitrag ist monatlich."
+  ]
+ },
+ {
+  "id": "anual",
+  "es": "anual",
+  "de": [
+   "jährlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "anuales"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El abono es anual.",
+   "Das Abo ist jährlich."
+  ]
+ },
+ {
+  "id": "entrenar",
+  "es": "entrenar",
+  "de": [
+   "trainieren"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Entreno tres días por semana.",
+   "Ich trainiere drei Tage pro Woche."
+  ]
+ },
+ {
+  "id": "apuntarse",
+  "es": "apuntarse",
+  "de": [
+   "sich anmelden"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me apunto al gimnasio.",
+   "Ich melde mich im Fitnessstudio an."
+  ]
+ },
+ {
+  "id": "darse_de_baja",
+  "es": "darse de baja",
+  "de": [
+   "kündigen, sich abmelden"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "baja"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero la baja.",
+   "Ich möchte kündigen."
+  ]
+ },
+ {
+  "id": "estirar",
+  "es": "estirar",
+  "de": [
+   "dehnen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estiro las piernas.",
+   "Ich dehne die Beine."
+  ]
+ },
+ {
+  "id": "sudar",
+  "es": "sudar",
+  "de": [
+   "schwitzen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sudo mucho.",
+   "Ich schwitze viel."
+  ]
+ },
+ {
+  "id": "adelgazar",
+  "es": "adelgazar",
+  "de": [
+   "abnehmen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero adelgazar.",
+   "Ich möchte abnehmen."
+  ]
+ },
+ {
+  "id": "hacer_yoga",
+  "es": "hacer yoga",
+  "de": [
+   "Yoga machen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago yoga los lunes.",
+   "Ich mache montags Yoga."
+  ]
+ },
+ {
+  "id": "tres_veces_por_semana",
+  "es": "tres veces por semana",
+  "de": [
+   "dreimal pro Woche"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Entreno tres veces por semana.",
+   "Ich trainiere dreimal pro Woche."
+  ]
+ },
+ {
+  "id": "por_semana",
+  "es": "por semana",
+  "de": [
+   "pro Woche"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy dos veces por semana.",
+   "Ich gehe zweimal pro Woche."
+  ]
+ },
+ {
+  "id": "terraza_piso",
+  "es": "la terraza (piso)",
+  "de": [
+   "der Balkon, die Dachterrasse"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso tiene una terraza grande.",
+   "Die Wohnung hat eine große Terrasse."
+  ]
+ },
+ {
+  "id": "sotano_garaje",
+  "es": "el sótano (garaje)",
+  "de": [
+   "die Tiefgarage"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El garaje está en el sótano.",
+   "Die Garage ist im Keller."
+  ]
+ },
+ {
+  "id": "vivienda",
+  "es": "la vivienda",
+  "de": [
+   "die Wohnung, das Wohnen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La vivienda es cara en Madrid.",
+   "Wohnen ist in Madrid teuer."
+  ]
+ },
+ {
+  "id": "mudanza",
+  "es": "la mudanza",
+  "de": [
+   "der Umzug"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La mudanza es el sábado.",
+   "Der Umzug ist am Samstag."
+  ]
+ },
+ {
+  "id": "deposito",
+  "es": "el depósito",
+  "de": [
+   "die Kaution"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El depósito son dos meses.",
+   "Die Kaution beträgt zwei Monate."
+  ],
+  "syn": "la fianza"
+ },
+ {
+  "id": "visita_piso",
+  "es": "la visita (piso)",
+  "de": [
+   "die Besichtigung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   16
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La visita es a las cinco.",
+   "Die Besichtigung ist um fünf."
+  ]
+ },
+ {
+  "id": "reserva_cena",
+  "es": "la reserva (cena)",
+  "de": [
+   "die Tischreservierung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hice una reserva para ocho.",
+   "Ich machte eine Reservierung für acht."
+  ]
+ },
+ {
+  "id": "vecino_fiesta",
+  "es": "el vecino (fiesta)",
+  "de": [
+   "der Nachbar"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los vecinos hacen una fiesta.",
+   "Die Nachbarn machen eine Party."
+  ]
+ },
+ {
+  "id": "los_lunes",
+  "es": "el lunes (clase)",
+  "de": [
+   "montags"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los lunes tengo yoga.",
+   "Montags habe ich Yoga."
+  ]
+ },
+ {
+  "id": "ropa_de_deporte",
+  "es": "la ropa de deporte",
+  "de": [
+   "die Sportkleidung"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito ropa de deporte.",
+   "Ich brauche Sportkleidung."
+  ]
+ },
+ {
+  "id": "botella_de_agua",
+  "es": "la botella de agua",
+  "de": [
+   "die Wasserflasche"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llevo una botella de agua.",
+   "Ich habe eine Wasserflasche dabei."
+  ]
+ },
+ {
+  "id": "principiante",
+  "es": "el principiante",
+  "de": [
+   "der Anfänger"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la principiante",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy principiante.",
+   "Ich bin Anfänger."
+  ]
+ },
+ {
+  "id": "avanzado",
+  "es": "avanzado",
+  "de": [
+   "fortgeschritten"
+  ],
+  "wt": "Adj",
+  "f": "avanzada",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La clase es para nivel avanzado.",
+   "Der Kurs ist für Fortgeschrittene."
+  ]
+ },
+ {
+  "id": "prueba",
+  "es": "la prueba",
+  "de": [
+   "die Probe, der Test"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   26
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una clase de prueba.",
+   "Es gibt eine Probestunde."
+  ]
+ },
+ {
+  "id": "los_sabados",
+  "es": "el sábado (planes)",
+  "de": [
+   "samstags"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los sábados salgo con amigos.",
+   "Samstags gehe ich mit Freunden aus."
+  ]
+ },
+ {
+  "id": "chiste",
+  "es": "el chiste",
+  "de": [
+   "der Witz"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi amigo cuenta un chiste.",
+   "Mein Freund erzählt einen Witz."
+  ],
+  "ff": "Nicht „Kiste“: el chiste = Witz. Die Kiste heißt la caja."
+ },
+ {
+  "id": "vela",
+  "es": "la vela",
+  "de": [
+   "die Kerze, das Segel"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   20
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay velas en la mesa.",
+   "Auf dem Tisch stehen Kerzen."
+  ],
+  "ff": "Nicht „Welle“: la vela = Kerze oder Segel. Die Welle heißt la ola."
+ }
+]

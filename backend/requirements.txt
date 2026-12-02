@@ -1,0 +1,9 @@
+Django>=5.1,<6.2
+django-ninja>=1.3
+psycopg[binary]>=3.2
+gunicorn>=23
+pytest>=8
+pytest-django>=4.9
+# Sprachausgabe (CPU) für render_audio
+piper-tts>=1.2
+# Kokoro optional (braucht PyTorch): pip install kokoro soundfile

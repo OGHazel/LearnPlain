@@ -1,0 +1,205 @@
+{
+ "cl": "B2-K13",
+ "items": [
+  {
+   "id": "B2-K13-P01",
+   "scen": 41,
+   "es": "Si el piso tuviera más luz, pagaría un poco más de alquiler.",
+   "de": "Wenn die Wohnung mehr Licht hätte, würde ich etwas mehr Miete zahlen.",
+   "traps": [
+    "tiene",
+    "pagaré"
+   ]
+  },
+  {
+   "id": "B2-K13-P02",
+   "scen": 41,
+   "es": "El dueño quería que firmáramos el contrato antes del lunes.",
+   "de": "Der Eigentümer wollte, dass wir den Vertrag vor Montag unterschreiben.",
+   "traps": [
+    "firmamos",
+    "firmemos"
+   ]
+  },
+  {
+   "id": "B2-K13-P03",
+   "scen": 41,
+   "es": "Si hubiera leído la cláusula, no habría aceptado esas condiciones.",
+   "de": "Hätte ich die Klausel gelesen, hätte ich diese Bedingungen nicht akzeptiert.",
+   "traps": [
+    "había",
+    "he"
+   ]
+  },
+  {
+   "id": "B2-K13-P04",
+   "scen": 41,
+   "es": "Me pidió que le enviara una copia del contrato por correo.",
+   "de": "Er bat mich, ihm eine Kopie des Vertrags per Mail zu schicken.",
+   "traps": [
+    "envío",
+    "enviaba"
+   ]
+  },
+  {
+   "id": "B2-K13-P05",
+   "scen": 41,
+   "es": "Aunque el precio fuera alto, el piso me gustaba mucho.",
+   "de": "Auch wenn der Preis hoch war, gefiel mir die Wohnung sehr.",
+   "traps": [
+    "era",
+    "es"
+   ]
+  },
+  {
+   "id": "B2-K13-P06",
+   "scen": 41,
+   "es": "Buscaba un piso que estuviera cerca del trabajo y fuera barato.",
+   "de": "Ich suchte eine Wohnung, die nah an der Arbeit und günstig wäre.",
+   "traps": [
+    "está",
+    "es"
+   ]
+  },
+  {
+   "id": "B2-K13-P07",
+   "scen": 41,
+   "es": "Como si fuera su casa, el dueño entró sin llamar a la puerta.",
+   "de": "Als wäre es sein Haus, kam der Eigentümer herein, ohne zu klopfen.",
+   "traps": [
+    "era",
+    "es"
+   ]
+  },
+  {
+   "id": "B2-K13-P08",
+   "scen": 45,
+   "es": "El médico me recomendó que tomara el medicamento después de comer.",
+   "de": "Der Arzt empfahl mir, das Medikament nach dem Essen zu nehmen.",
+   "traps": [
+    "tomo",
+    "tome"
+   ]
+  },
+  {
+   "id": "B2-K13-P09",
+   "scen": 45,
+   "es": "Si hubiera ido antes al médico, el tratamiento habría sido más corto.",
+   "de": "Wäre ich früher zum Arzt gegangen, wäre die Behandlung kürzer gewesen.",
+   "traps": [
+    "fui",
+    "iba"
+   ]
+  },
+  {
+   "id": "B2-K13-P10",
+   "scen": 45,
+   "es": "Era necesario que me hicieran más pruebas en el hospital.",
+   "de": "Es war nötig, dass man im Krankenhaus mehr Tests bei mir machte.",
+   "traps": [
+    "hacen",
+    "hagan"
+   ]
+  },
+  {
+   "id": "B2-K13-P11",
+   "scen": 45,
+   "es": "Si tuviera menos estrés, dormiría mucho mejor por la noche.",
+   "de": "Wenn ich weniger Stress hätte, würde ich nachts viel besser schlafen.",
+   "traps": [
+    "tengo",
+    "duermo"
+   ]
+  },
+  {
+   "id": "B2-K13-P12",
+   "scen": 45,
+   "es": "No creía que el dolor fuera tan grave como decían.",
+   "de": "Ich glaubte nicht, dass der Schmerz so schlimm war, wie man sagte.",
+   "traps": [
+    "era",
+    "es"
+   ]
+  },
+  {
+   "id": "B2-K13-P13",
+   "scen": 45,
+   "es": "Me alegré mucho de que la prueba saliera bien.",
+   "de": "Ich freute mich sehr, dass der Test gut ausging.",
+   "traps": [
+    "salió",
+    "salga"
+   ]
+  },
+  {
+   "id": "B2-K13-P14",
+   "scen": 45,
+   "es": "Sería mejor que descansaras unos días antes de volver al trabajo.",
+   "de": "Es wäre besser, wenn du dich ein paar Tage ausruhst, bevor du zur Arbeit zurückgehst.",
+   "traps": [
+    "descansas",
+    "descanses"
+   ]
+  },
+  {
+   "id": "B2-K13-P15",
+   "scen": 51,
+   "es": "Si el otro conductor hubiera frenado, no habríamos tenido el accidente.",
+   "de": "Hätte der andere Fahrer gebremst, hätten wir den Unfall nicht gehabt.",
+   "traps": [
+    "frenó",
+    "había"
+   ]
+  },
+  {
+   "id": "B2-K13-P16",
+   "scen": 51,
+   "es": "El seguro me pidió que contara exactamente lo que pasó.",
+   "de": "Die Versicherung bat mich, genau zu erzählen, was passiert war.",
+   "traps": [
+    "cuento",
+    "cuente"
+   ]
+  },
+  {
+   "id": "B2-K13-P17",
+   "scen": 51,
+   "es": "Ojalá hubiera visto el otro coche antes de cruzar la calle.",
+   "de": "Hätte ich doch das andere Auto gesehen, bevor ich die Straße überquerte.",
+   "traps": [
+    "vi",
+    "veo"
+   ]
+  },
+  {
+   "id": "B2-K13-P18",
+   "scen": 51,
+   "es": "Si tuviéramos un testigo, sería más fácil demostrar la verdad.",
+   "de": "Hätten wir einen Zeugen, wäre es leichter, die Wahrheit zu beweisen.",
+   "traps": [
+    "tenemos",
+    "será"
+   ]
+  },
+  {
+   "id": "B2-K13-P19",
+   "scen": 51,
+   "es": "La policía nos dijo que esperáramos en el coche hasta las diez.",
+   "de": "Die Polizei sagte uns, wir sollten bis zehn im Auto warten.",
+   "traps": [
+    "esperamos",
+    "esperemos"
+   ]
+  },
+  {
+   "id": "B2-K13-P20",
+   "scen": 51,
+   "es": "Si me hubieras llamado, habría venido a ayudarte enseguida.",
+   "de": "Hättest du mich angerufen, wäre ich sofort gekommen, um dir zu helfen.",
+   "traps": [
+    "llamaste",
+    "vengo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+# ---- Wohnungsbesichtigung (16)
+el contrato | der Vertrag | N | 16 | Tengo que firmar el contrato. | Ich muss den Vertrag unterschreiben.
+el propietario | der Eigentümer | N | 16 | El propietario vive en Madrid. | Der Eigentümer wohnt in Madrid. | f=la propietaria
+el inquilino | der Mieter | N | 16 | El inquilino paga el alquiler. | Der Mieter zahlt die Miete. | f=la inquilina
+la agencia | die Agentur, der Makler | N | 16 | Hablé con la agencia. | Ich sprach mit der Agentur.
+el anuncio | die Anzeige | N | 16 | Vi el anuncio en el móvil. | Ich sah die Anzeige auf dem Handy.
+el metro cuadrado | der Quadratmeter | Ch | 16 | El piso tiene sesenta metros cuadrados. | Die Wohnung hat sechzig Quadratmeter. | id=metro_cuadrado
+cuadrado | quadratisch | Adj | 16 | La habitación es cuadrada. | Das Zimmer ist quadratisch. | f=cuadrada
+la zona | die Gegend | N | 16 | La zona es muy tranquila. | Die Gegend ist sehr ruhig.
+amueblado | möbliert | Adj | 16 | El piso está amueblado. | Die Wohnung ist möbliert. | f=amueblada
+el mueble | das Möbelstück | N | 16 | Los muebles son nuevos. | Die Möbel sind neu.
+los gastos | die Nebenkosten, Ausgaben | N | 16 | Los gastos están incluidos. | Die Nebenkosten sind inbegriffen. | g=m | na | id=gastos
+incluido | inbegriffen | Adj | 16 | El agua está incluida. | Das Wasser ist inbegriffen. | f=incluida
+el gas | das Gas | N | 16 | El gas es caro. | Das Gas ist teuer. | pl=los gases
+la comunidad | die Hausgemeinschaft | N | 16,25 | Pagamos la comunidad cada mes. | Wir zahlen jeden Monat die Hausgebühr. | t | pl=las comunidades
+el garaje | die Garage | N | 16 | El edificio tiene garaje. | Das Gebäude hat eine Garage.
+el trastero | der Abstellraum | N | 16 | Tiene un trastero en el sótano. | Es hat einen Abstellraum im Keller. | t
+el sótano | der Keller | N | 16 | El trastero está en el sótano. | Der Abstellraum ist im Keller.
+disponible | verfügbar | Adj | 16 | El piso está disponible. | Die Wohnung ist verfügbar. | fm=disponibles
+soleado | sonnig | Adj | 16 | El salón es muy soleado. | Das Wohnzimmer ist sehr sonnig. | f=soleada
+reformado | renoviert | Adj | 16 | La cocina está reformada. | Die Küche ist renoviert. | f=reformada
+exterior | nach außen gelegen | Adj | 16 | El piso es exterior. | Die Wohnung geht nach außen. | fm=exteriores
+al mes | pro Monat | Ch | 16 | Son seiscientos euros al mes. | Es sind sechshundert Euro im Monat. | id=al_mes
+la mensualidad | die Monatsrate | N | 16,26 | La mensualidad es de cuarenta euros. | Die Monatsgebühr beträgt vierzig Euro. | t
+seiscientos | sechshundert | Num | 16 | Son seiscientos euros. | Es sind sechshundert Euro. | f=seiscientas | t
+firmar | unterschreiben | V | 16 | Firmo el contrato. | Ich unterschreibe den Vertrag.
+entregar | übergeben | V | 16 | Me entregó la llave. | Er übergab mir den Schlüssel. | mn=entregar = aushändigen; regelmäßig.
+informar | informieren | V | 16 | Me informó del precio. | Er informierte mich über den Preis.
+ver el piso | die Wohnung ansehen | Ch | 16 | ¿Puedo ver el piso mañana? | Kann ich die Wohnung morgen ansehen? | id=ver_el_piso
+cuándo está disponible | wann ist es frei | Ch | 16 | ¿Cuándo está disponible el piso? | Wann ist die Wohnung frei? | id=cuando_disponible
+# ---- Vergleiche, Mengen
+más que | mehr als | Ch | 16 | Este piso es más caro que el otro. | Diese Wohnung ist teurer als die andere. | id=mas_que
+menos que | weniger als | Ch | 16 | Es menos grande que mi casa. | Sie ist weniger groß als mein Haus. | id=menos_que
+tan como | so wie | Ch | 16 | Es tan bonito como el otro. | Sie ist so schön wie die andere. | id=tan_como
+tan | so | Adv | 16 | No es tan grande. | Es ist nicht so groß.
+tanto | so viel | Adv | 16 | No tengo tanto tiempo. | Ich habe nicht so viel Zeit. | f=tanta
+mejor (adj) | besser | Adj | 16 | Este piso es mejor. | Diese Wohnung ist besser. | fm=mejores | id=mejor_adj
+peor | schlechter | Adj | 16 | La zona es peor. | Die Gegend ist schlechter. | fm=peores
+el más | der meiste | Ch | 16 | Es el piso más barato. | Es ist die billigste Wohnung. | id=el_mas
+el mejor | der beste | Ch | 16 | Es el mejor piso de la zona. | Es ist die beste Wohnung der Gegend. | id=el_mejor
+el peor | der schlechteste | Ch | 16 | Es el peor barrio. | Es ist das schlechteste Viertel. | id=el_peor
+la mitad | die Hälfte | N | 16 | La mitad del piso es nueva. | Die Hälfte der Wohnung ist neu.
+el doble | das Doppelte | N | 16 | Cuesta el doble. | Es kostet das Doppelte.
+la mayoría | die Mehrheit | N | 16 | La mayoría de los pisos son caros. | Die meisten Wohnungen sind teuer.
+varios | mehrere | Adj | 16 | Hay varios pisos libres. | Es gibt mehrere freie Wohnungen. | f=varias
+algunos | einige | Pn | 16 | Algunos pisos son baratos. | Einige Wohnungen sind günstig. | id=algunos | f=algunas
+ambos | beide | Pn | 16 | Ambos pisos son caros. | Beide Wohnungen sind teuer. | f=ambas
+unos | etwa, einige | Adj | 16 | Hay unos cien pisos. | Es gibt etwa hundert Wohnungen. | id=unos_adj
+más de | mehr als (Zahl) | Ch | 16 | Cuesta más de mil euros. | Es kostet mehr als tausend Euro. | id=mas_de
+menos de | weniger als (Zahl) | Ch | 16 | Cuesta menos de seiscientos euros. | Es kostet weniger als sechshundert Euro. | id=menos_de
+# ---- Perífrasis
+ir a | gehen zu, werden (Futur) | Ch | 20 | Voy a cenar con Ana. | Ich werde mit Ana zu Abend essen. | id=ir_a
+acabar de | gerade getan haben | Ch | 20 | Acabo de llegar. | Ich bin gerade angekommen. | id=acabar_de
+acabar | beenden | V | 20 | Acabo el trabajo a las seis. | Ich beende die Arbeit um sechs.
+estar + gerundio | gerade tun | Ch | 20 | Estoy cocinando. | Ich bin gerade am Kochen. | id=estar_gerundio
+seguir + gerundio | weiterhin tun | Ch | 20 | Sigo trabajando. | Ich arbeite weiter. | id=seguir_gerundio
+ahora mismo | gerade jetzt | Ch | 20 | Ahora mismo estoy en casa. | Gerade bin ich zuhause. | id=ahora_mismo
+ya | schon | Adv | 20 | Ya estoy aquí. | Ich bin schon hier. | id=ya_adv
+todavía no | noch nicht | Ch | 20 | Todavía no estoy listo. | Ich bin noch nicht fertig. | id=todavia_no
+# ---- Einladen und absagen (20)
+la invitación | die Einladung | N | 20 | Gracias por la invitación. | Danke für die Einladung. | pl=las invitaciones
+el regalo | das Geschenk | N | 20 | Traigo un regalo para ti. | Ich bringe ein Geschenk für dich mit. | e=🎁 | ff=Nicht „Regal“: el regalo = Geschenk. Das Regal heißt la estantería.
+el invitado | der Gast | N | 20 | Hay veinte invitados. | Es gibt zwanzig Gäste. | f=la invitada
+la cena (fiesta) | das Abendessen (Einladung) | N | 20 | La cena es en mi casa. | Das Abendessen ist bei mir. | id=cena_fiesta
+la música | die Musik | N | 20 | Me gusta la música. | Ich mag Musik. | e=🎵
+el tema | das Thema | N | 20 | El tema es interesante. | Das Thema ist interessant. | mn=el tema ist männlich (Wörter auf -ma).
+el plan | der Plan | N | 20 | Tengo otro plan. | Ich habe einen anderen Plan.
+confirmar | bestätigen | V | 20 | Confirmo mi visita. | Ich bestätige meinen Besuch.
+aceptar | annehmen | V | 20 | Acepto la invitación. | Ich nehme die Einladung an.
+rechazar | ablehnen | V | 20 | No quiero rechazar la invitación. | Ich will die Einladung nicht ablehnen.
+avisar | Bescheid sagen | V | 20 | Te aviso mañana. | Ich sage dir morgen Bescheid.
+cancelar | absagen | V | 20 | Tengo que cancelar la cena. | Ich muss das Abendessen absagen.
+celebrar | feiern | V | 20 | Celebramos mi cumpleaños. | Wir feiern meinen Geburtstag.
+felicitar | gratulieren | V | 20 | Te felicito. | Ich gratuliere dir.
+me encantaría | sehr gern | Ch | 20 | Me encantaría ir, pero no puedo. | Ich würde sehr gern kommen, aber ich kann nicht. | id=me_encantaria
+con mucho gusto | sehr gern | Ch | 20 | Voy con mucho gusto. | Ich komme sehr gern. | id=con_mucho_gusto
+por desgracia | leider | Ch | 20 | Por desgracia, no puedo ir. | Leider kann ich nicht kommen. | id=por_desgracia
+otro día | ein andermal | Ch | 20 | Quedamos otro día. | Wir treffen uns ein andermal. | id=otro_dia
+la próxima vez | nächstes Mal | Ch | 20 | La próxima vez voy. | Nächstes Mal komme ich. | id=proxima_vez
+felicidades | herzlichen Glückwunsch | Ch | 20 | ¡Felicidades! | Herzlichen Glückwunsch! | id=felicidades
+feliz cumpleaños | alles Gute zum Geburtstag | Ch | 20 | ¡Feliz cumpleaños, Ana! | Alles Gute zum Geburtstag, Ana! | id=feliz_cumpleanos
+bienvenido | willkommen | Adj | 20 | ¡Bienvenido a mi casa! | Willkommen in meinem Haus! | f=bienvenida
+pasa | komm herein | Ch | 20 | Pasa, por favor. | Komm herein, bitte. | id=pasa
+ponte cómodo | mach es dir bequem | Ch | 20 | Pasa y ponte cómodo. | Komm rein und mach es dir bequem. | id=ponte_comodo
+gracias por | danke für | Ch | 20 | Gracias por venir. | Danke fürs Kommen. | id=gracias_por
+lo siento mucho | es tut mir sehr leid | Ch | 20 | Lo siento mucho, no puedo ir. | Es tut mir sehr leid, ich kann nicht kommen. | id=lo_siento_mucho
+# ---- Nachbarn und Hausregeln (25)
+la basura | der Müll | N | 25 | Bajo la basura por la noche. | Ich bringe abends den Müll runter.
+el contenedor | die Mülltonne | N | 25 | El contenedor está en la calle. | Die Mülltonne steht auf der Straße. | pl=los contenedores
+el reciclaje | das Recycling | N | 25 | Hacemos reciclaje en casa. | Wir recyceln zuhause.
+reciclar | recyceln | V | 25 | Reciclamos el papel. | Wir recyceln das Papier.
+el papel | das Papier | N | 25 | El papel va en el contenedor azul. | Das Papier kommt in die blaue Tonne. | pl=los papeles
+el cristal | das Glas | N | 25 | El cristal va en el contenedor verde. | Das Glas kommt in die grüne Tonne. | pl=los cristales
+la norma | die Regel | N | 25 | Hay normas en el edificio. | Es gibt Hausregeln im Gebäude.
+el silencio | die Stille | N | 25 | A las diez hay silencio. | Um zehn herrscht Ruhe.
+el portero | der Hausmeister, Pförtner | N | 25 | El portero es muy simpático. | Der Hausmeister ist sehr nett. | f=la portera
+el portal | der Hauseingang | N | 25 | El portal está abierto. | Der Hauseingang ist offen.
+el buzón | der Briefkasten | N | 25 | Hay una carta en el buzón. | Im Briefkasten liegt ein Brief. | pl=los buzones
+la carta (Brief) | der Brief | N | 25 | Recibí una carta. | Ich bekam einen Brief. | id=carta_brief | mn=la carta = Brief UND Speisekarte.
+el timbre | die Klingel | N | 25 | Llamé al timbre. | Ich klingelte.
+el patio | der Innenhof | N | 25 | El patio es muy tranquilo. | Der Innenhof ist sehr ruhig.
+la queja | die Beschwerde | N | 25 | Hay una queja por el ruido. | Es gibt eine Beschwerde wegen des Lärms.
+la limpieza | die Reinigung | N | 25 | La limpieza es los lunes. | Die Reinigung ist montags.
+la avería | der Defekt | N | 25 | Hay una avería en el ascensor. | Der Aufzug hat einen Defekt. | t
+el lavavajillas | die Spülmaschine | N | 25 | El lavavajillas no funciona. | Die Spülmaschine funktioniert nicht. | pl=los lavavajillas
+la bombilla | die Glühbirne | N | 25 | Necesito una bombilla nueva. | Ich brauche eine neue Glühbirne.
+molestar | stören | V | 25 | El ruido me molesta. | Der Lärm stört mich.
+respetar | respektieren | V | 25 | Hay que respetar las normas. | Man muss die Regeln respektieren.
+quejarse | sich beschweren | V | 25 | Me quejé al portero. | Ich beschwerte mich beim Hausmeister.
+tirar | wegwerfen | V | 25 | Tiro la basura. | Ich werfe den Müll weg.
+sacar la basura | den Müll rausbringen | Ch | 25 | Tiro la basura por la noche. | Ich bringe abends den Müll raus. | id=sacar_basura
+fregar | spülen | V | 25 | Friego los platos. | Ich spüle das Geschirr. | vt=e→ie
+funcionar | funktionieren | V | 25 | El ascensor no funciona. | Der Aufzug funktioniert nicht.
+arreglar | reparieren | V | 25 | Quiero arreglar la lámpara. | Ich will die Lampe reparieren.
+estropeado | kaputt | Adj | 25 | El lavavajillas está estropeado. | Die Spülmaschine ist kaputt. | f=estropeada
+roto | zerbrochen | Adj | 25 | La ventana está rota. | Das Fenster ist kaputt. | f=rota
+prohibido | verboten | Adj | 25 | Está prohibido fumar. | Rauchen ist verboten. | f=prohibida
+permitido | erlaubt | Adj | 25 | No está permitido hacer ruido. | Lärm ist nicht erlaubt. | f=permitida
+está prohibido | es ist verboten | Ch | 25 | Está prohibido hacer ruido. | Es ist verboten, Lärm zu machen. | id=esta_prohibido
+hacer ruido | Lärm machen | Ch | 25 | Hago ruido por la noche. | Ich mache nachts Lärm. | id=hacer_ruido
+pedir perdón | sich entschuldigen | Ch | 25 | Pido perdón por el ruido. | Ich entschuldige mich für den Lärm. | id=pedir_perdon
+tener cuidado | aufpassen | Ch | 25 | Ten cuidado con la puerta. | Pass auf die Tür auf. | id=tener_cuidado
+fumar | rauchen | V | 25 | No fumo en casa. | Ich rauche nicht zuhause.
+# ---- Fitnessstudio (26)
+el gimnasio | das Fitnessstudio | N | 26 | Voy al gimnasio tres veces por semana. | Ich gehe dreimal pro Woche ins Fitnessstudio. | ff=Nicht „Gymnasium“: el gimnasio = Fitnessstudio. Das Gymnasium heißt el instituto.
+la cuota | der Beitrag | N | 26 | La cuota es de treinta euros al mes. | Der Beitrag beträgt dreißig Euro im Monat. | t
+la matrícula | die Anmeldegebühr | N | 26 | La matrícula es gratis. | Die Anmeldegebühr ist gratis. | t
+gratis | kostenlos | Adj | 26 | La clase de prueba es gratis. | Die Probestunde ist kostenlos. | mn=gratis ändert sich nie.
+el socio | das Mitglied | N | 26 | Soy socio del gimnasio. | Ich bin Mitglied im Fitnessstudio. | f=la socia
+la clase | die Stunde, der Kurs | N | 26 | La clase empieza a las siete. | Der Kurs beginnt um sieben.
+el entrenador | der Trainer | N | 26 | El entrenador es muy bueno. | Der Trainer ist sehr gut. | f=la entrenadora | pl=los entrenadores
+el entrenamiento | das Training | N | 26 | El entrenamiento dura una hora. | Das Training dauert eine Stunde.
+la sala | der Saal | N | 26 | La sala de pesas está abierta. | Der Kraftraum ist offen.
+la piscina | das Schwimmbad | N | 26 | La piscina está cerrada. | Das Schwimmbad ist geschlossen.
+las pesas | die Gewichte | N | 26 | Hago ejercicio con pesas. | Ich trainiere mit Gewichten. | g=f | na | id=pesas
+la cinta de correr | das Laufband | Ch | 26 | Corro en la cinta de correr. | Ich laufe auf dem Laufband. | id=cinta_de_correr
+el vestuario | die Umkleide | N | 26 | El vestuario está al lado de la sala. | Die Umkleide ist neben dem Saal.
+el carné | der Ausweis | N | 26 | Necesito el carné del gimnasio. | Ich brauche den Fitnessausweis. | pl=los carnés | id=carne_ausweis
+el yoga | das Yoga | N | 26 | Hago yoga por la mañana. | Ich mache morgens Yoga. | e=🧘
+la natación | das Schwimmen | N | 26 | La natación es buena para la espalda. | Schwimmen ist gut für den Rücken.
+la forma | die Form | N | 26 | Estoy en forma. | Ich bin fit. | mn=estar en forma = fit sein.
+el músculo | der Muskel | N | 26 | Me duelen los músculos. | Mir tun die Muskeln weh.
+el peso | das Gewicht | N | 26 | Quiero bajar de peso. | Ich möchte abnehmen.
+mensual | monatlich | Adj | 26 | La cuota es mensual. | Der Beitrag ist monatlich. | fm=mensuales
+anual | jährlich | Adj | 26 | El abono es anual. | Das Abo ist jährlich. | fm=anuales
+entrenar | trainieren | V | 26 | Entreno tres días por semana. | Ich trainiere drei Tage pro Woche.
+apuntarse | sich anmelden | V | 26 | Me apunto al gimnasio. | Ich melde mich im Fitnessstudio an.
+darse de baja | kündigen, sich abmelden | Ch | 26 | Quiero la baja. | Ich möchte kündigen. | id=darse_de_baja | fm=baja
+estirar | dehnen | V | 26 | Estiro las piernas. | Ich dehne die Beine.
+sudar | schwitzen | V | 26 | Sudo mucho. | Ich schwitze viel.
+adelgazar | abnehmen | V | 26 | Quiero adelgazar. | Ich möchte abnehmen.
+hacer yoga | Yoga machen | Ch | 26 | Hago yoga los lunes. | Ich mache montags Yoga. | id=hacer_yoga
+tres veces por semana | dreimal pro Woche | Ch | 26 | Entreno tres veces por semana. | Ich trainiere dreimal pro Woche. | id=tres_veces_por_semana
+por semana | pro Woche | Ch | 26 | Voy dos veces por semana. | Ich gehe zweimal pro Woche. | id=por_semana
+# ---- Ergänzungen
+la terraza (piso) | der Balkon, die Dachterrasse | N | 16 | El piso tiene una terraza grande. | Die Wohnung hat eine große Terrasse. | id=terraza_piso
+el sótano (garaje) | die Tiefgarage | N | 16 | El garaje está en el sótano. | Die Garage ist im Keller. | id=sotano_garaje
+la vivienda | die Wohnung, das Wohnen | N | 16 | La vivienda es cara en Madrid. | Wohnen ist in Madrid teuer. | t
+la mudanza | der Umzug | N | 16 | La mudanza es el sábado. | Der Umzug ist am Samstag.
+el depósito | die Kaution | N | 16 | El depósito son dos meses. | Die Kaution beträgt zwei Monate. | syn=la fianza
+la visita (piso) | die Besichtigung | N | 16 | La visita es a las cinco. | Die Besichtigung ist um fünf. | id=visita_piso
+la reserva (cena) | die Tischreservierung | N | 20 | Hice una reserva para ocho. | Ich machte eine Reservierung für acht. | id=reserva_cena
+el vecino (fiesta) | der Nachbar | N | 25 | Los vecinos hacen una fiesta. | Die Nachbarn machen eine Party. | id=vecino_fiesta
+el lunes (clase) | montags | Ch | 26 | Los lunes tengo yoga. | Montags habe ich Yoga. | id=los_lunes
+la ropa de deporte | die Sportkleidung | Ch | 26 | Necesito ropa de deporte. | Ich brauche Sportkleidung. | id=ropa_de_deporte
+la botella de agua | die Wasserflasche | Ch | 26 | Llevo una botella de agua. | Ich habe eine Wasserflasche dabei. | id=botella_de_agua
+el principiante | der Anfänger | N | 26 | Soy principiante. | Ich bin Anfänger. | f=la principiante
+avanzado | fortgeschritten | Adj | 26 | La clase es para nivel avanzado. | Der Kurs ist für Fortgeschrittene. | f=avanzada
+la prueba | die Probe, der Test | N | 26 | Hay una clase de prueba. | Es gibt eine Probestunde.
+el sábado (planes) | samstags | Ch | 20 | Los sábados salgo con amigos. | Samstags gehe ich mit Freunden aus. | id=los_sabados
+
+# ---- False Friends
+el chiste | der Witz | N | 20 | Mi amigo cuenta un chiste. | Mein Freund erzählt einen Witz. | ff=Nicht „Kiste“: el chiste = Witz. Die Kiste heißt la caja.
+la vela | die Kerze, das Segel | N | 20 | Hay velas en la mesa. | Auf dem Tisch stehen Kerzen. | ff=Nicht „Welle“: la vela = Kerze oder Segel. Die Welle heißt la ola.

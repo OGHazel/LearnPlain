@@ -1,0 +1,640 @@
+{
+ "version": 1,
+ "variety": "es-ES",
+ "clusters": [
+  {
+   "id": "A1-K1",
+   "level": "A1",
+   "half": "A1.1",
+   "title": "Erste Kontakte",
+   "blocks": [
+    "Artikel, Genus, Plural",
+    "Zahlen, Uhrzeit, Datum"
+   ],
+   "scenarios": [
+    {
+     "n": 1,
+     "title": "Kennenlernen"
+    },
+    {
+     "n": 2,
+     "title": "Im Café bestellen"
+    },
+    {
+     "n": 6,
+     "title": "Verabredung per Chat"
+    }
+   ],
+   "newWords": 180,
+   "pcic": [
+    3,
+    5,
+    8
+   ],
+   "requires": []
+  },
+  {
+   "id": "A1-K2",
+   "level": "A1",
+   "half": "A1.1",
+   "title": "Ankommen und Alltag",
+   "blocks": [
+    "Präsens -ar",
+    "Präsens -er/-ir, Kernverben"
+   ],
+   "scenarios": [
+    {
+     "n": 4,
+     "title": "Check-in in der Ferienwohnung"
+    },
+    {
+     "n": 5,
+     "title": "Nach dem Weg fragen"
+    },
+    {
+     "n": 10,
+     "title": "Mein Tag"
+    }
+   ],
+   "newWords": 150,
+   "pcic": [
+    7,
+    10,
+    14
+   ],
+   "requires": [
+    "A1-K1"
+   ]
+  },
+  {
+   "id": "A1-K3",
+   "level": "A1",
+   "half": "A1.2",
+   "title": "Menschen und Zuhause",
+   "blocks": [
+    "ser / estar / hay",
+    "Fragen, Verneinung, Verbinder"
+   ],
+   "scenarios": [
+    {
+     "n": 7,
+     "title": "Familie und Fotos"
+    },
+    {
+     "n": 8,
+     "title": "Meine Wohnung"
+    }
+   ],
+   "newWords": 140,
+   "pcic": [
+    1,
+    4,
+    10
+   ],
+   "requires": [
+    "A1-K2"
+   ]
+  },
+  {
+   "id": "A1-K4",
+   "level": "A1",
+   "half": "A1.2",
+   "title": "Einkaufen und Vorlieben",
+   "blocks": [
+    "gustar, Possessiva, Demonstrativa",
+    "Heute und schon (Perfecto als Chunk)"
+   ],
+   "scenarios": [
+    {
+     "n": 3,
+     "title": "Auf dem Markt"
+    },
+    {
+     "n": 9,
+     "title": "Kleidung kaufen"
+    },
+    {
+     "n": 11,
+     "title": "Supermarkt"
+    },
+    {
+     "n": 12,
+     "title": "Apotheke"
+    }
+   ],
+   "newWords": 160,
+   "pcic": [
+    1,
+    5,
+    12,
+    13
+   ],
+   "requires": [
+    "A1-K3"
+   ]
+  },
+  {
+   "id": "A2-K5",
+   "level": "A2",
+   "half": "A2.1",
+   "title": "Erlebtes erzählen",
+   "blocks": [
+    "Indefinido",
+    "Perfecto vs. Indefinido"
+   ],
+   "scenarios": [
+    {
+     "n": 14,
+     "title": "Bahn und Bus"
+    },
+    {
+     "n": 19,
+     "title": "Wochenende erzählen"
+    },
+    {
+     "n": 23,
+     "title": "Ausflug und Wetter"
+    }
+   ],
+   "newWords": 170,
+   "pcic": [
+    8,
+    14,
+    20
+   ],
+   "requires": [
+    "A1-K4"
+   ]
+  },
+  {
+   "id": "A2-K6",
+   "level": "A2",
+   "half": "A2.1",
+   "title": "Früher, Essen und Gesundheit",
+   "blocks": [
+    "Imperfecto und Erzählen",
+    "Imperativ bejaht"
+   ],
+   "scenarios": [
+    {
+     "n": 13,
+     "title": "Restaurant und Menú del día"
+    },
+    {
+     "n": 15,
+     "title": "Arzttermin"
+    },
+    {
+     "n": 21,
+     "title": "Zusammen kochen"
+    },
+    {
+     "n": 24,
+     "title": "Kindheit und Lebenslauf"
+    }
+   ],
+   "newWords": 190,
+   "pcic": [
+    3,
+    5,
+    13
+   ],
+   "requires": [
+    "A2-K5"
+   ]
+  },
+  {
+   "id": "A2-K7",
+   "level": "A2",
+   "half": "A2.2",
+   "title": "Wohnen und Freizeit",
+   "blocks": [
+    "Perífrasis",
+    "Vergleiche, Mengen"
+   ],
+   "scenarios": [
+    {
+     "n": 16,
+     "title": "Wohnungsbesichtigung"
+    },
+    {
+     "n": 20,
+     "title": "Einladen und absagen"
+    },
+    {
+     "n": 25,
+     "title": "Nachbarn und Hausregeln"
+    },
+    {
+     "n": 26,
+     "title": "Fitnessstudio anmelden"
+    }
+   ],
+   "newWords": 170,
+   "pcic": [
+    4,
+    8,
+    10
+   ],
+   "requires": [
+    "A2-K6"
+   ]
+  },
+  {
+   "id": "A2-K8",
+   "level": "A2",
+   "half": "A2.2",
+   "title": "Dienstleistungen",
+   "blocks": [
+    "Objektpronomen",
+    "Relativsätze einfach"
+   ],
+   "scenarios": [
+    {
+     "n": 17,
+     "title": "Handyvertrag und SIM"
+    },
+    {
+     "n": 18,
+     "title": "Post und Paket"
+    },
+    {
+     "n": 22,
+     "title": "Friseur"
+    }
+   ],
+   "newWords": 170,
+   "pcic": [
+    11,
+    16
+   ],
+   "requires": [
+    "A2-K7"
+   ]
+  },
+  {
+   "id": "B1-K9",
+   "level": "B1",
+   "half": "B1.1",
+   "title": "Ämter und Wohnung",
+   "blocks": [
+    "Futuro und Condicional"
+   ],
+   "scenarios": [
+    {
+     "n": 27,
+     "title": "Behördengang"
+    },
+    {
+     "n": 28,
+     "title": "Reparatur in der Mietwohnung"
+    },
+    {
+     "n": 39,
+     "title": "Kurs oder Weiterbildung"
+    }
+   ],
+   "newWords": 300,
+   "pcic": [
+    6,
+    10,
+    11,
+    17
+   ],
+   "requires": [
+    "A2-K8"
+   ]
+  },
+  {
+   "id": "B1-K10",
+   "level": "B1",
+   "half": "B1.1",
+   "title": "Wenn etwas schiefgeht",
+   "blocks": [
+    "Pluscuamperfecto"
+   ],
+   "scenarios": [
+    {
+     "n": 32,
+     "title": "Reisepanne"
+    },
+    {
+     "n": 33,
+     "title": "Notaufnahme und Versicherung"
+    },
+    {
+     "n": 34,
+     "title": "Telefonate und Sprachnachrichten"
+    }
+   ],
+   "newWords": 300,
+   "pcic": [
+    11,
+    13,
+    14
+   ],
+   "requires": [
+    "B1-K9"
+   ]
+  },
+  {
+   "id": "B1-K11",
+   "level": "B1",
+   "half": "B1.1",
+   "title": "Arbeit und Meinung",
+   "blocks": [
+    "Subjuntivo I: Wünsche und Einfluss",
+    "Subjuntivo II: Zeit und Meinung"
+   ],
+   "scenarios": [
+    {
+     "n": 30,
+     "title": "Arbeitsalltag"
+    },
+    {
+     "n": 31,
+     "title": "Meeting und Meinung"
+    },
+    {
+     "n": 35,
+     "title": "Freunden Rat geben"
+    }
+   ],
+   "newWords": 300,
+   "pcic": [
+    2,
+    4,
+    7
+   ],
+   "requires": [
+    "B1-K10"
+   ]
+  },
+  {
+   "id": "B1-K12",
+   "level": "B1",
+   "half": "B1.2",
+   "title": "Konsum, Medien, Kultur",
+   "blocks": [
+    "Imperativ verneint",
+    "Pronomen kombiniert",
+    "Indirekte Rede (Gegenwart)",
+    "Textkompetenz B1"
+   ],
+   "scenarios": [
+    {
+     "n": 29,
+     "title": "Rückgabe und Reklamation"
+    },
+    {
+     "n": 36,
+     "title": "Nachrichten verstehen"
+    },
+    {
+     "n": 37,
+     "title": "Feste und Traditionen"
+    },
+    {
+     "n": 38,
+     "title": "Umwelt im Alltag"
+    },
+    {
+     "n": 40,
+     "title": "Für Besuch vermitteln"
+    }
+   ],
+   "newWords": 300,
+   "pcic": [
+    5,
+    9,
+    12,
+    18,
+    19,
+    20
+   ],
+   "requires": [
+    "B1-K11"
+   ]
+  },
+  {
+   "id": "B2-K13",
+   "level": "B2",
+   "half": "B2.1",
+   "title": "Verträge, Gesundheit, Schadensfälle",
+   "blocks": [
+    "Imperfecto de subjuntivo",
+    "Perfecto/Pluscuamperf. de subjuntivo",
+    "Bedingungssätze komplett"
+   ],
+   "scenarios": [
+    {
+     "n": 41,
+     "title": "Mietvertrag verhandeln"
+    },
+    {
+     "n": 45,
+     "title": "Diagnose und Behandlung"
+    },
+    {
+     "n": 51,
+     "title": "Unfall und Versicherungsfall"
+    }
+   ],
+   "newWords": 500,
+   "pcic": [
+    10,
+    13,
+    14,
+    15
+   ],
+   "requires": [
+    "B1-K12"
+   ]
+  },
+  {
+   "id": "B2-K14",
+   "level": "B2",
+   "half": "B2.2",
+   "title": "Beruf, Bildung, Rechte",
+   "blocks": [
+    "Indirekte Rede (Vergangenheit)",
+    "Konnektoren und Register"
+   ],
+   "scenarios": [
+    {
+     "n": 42,
+     "title": "Konflikt im Team"
+    },
+    {
+     "n": 43,
+     "title": "Bewerbung"
+    },
+    {
+     "n": 44,
+     "title": "Schule und Elternabend"
+    },
+    {
+     "n": 48,
+     "title": "Verbraucherrechte"
+    }
+   ],
+   "newWords": 500,
+   "pcic": [
+    6,
+    7,
+    12,
+    17
+   ],
+   "requires": [
+    "B2-K13"
+   ]
+  },
+  {
+   "id": "B2-K15",
+   "level": "B2",
+   "half": "B2.2",
+   "title": "Gesellschaft, Medien, Technik",
+   "blocks": [
+    "Futuro perfecto, Condicional compuesto",
+    "Passiv und unpersönliches se"
+   ],
+   "scenarios": [
+    {
+     "n": 46,
+     "title": "Bürgerversammlung"
+    },
+    {
+     "n": 47,
+     "title": "Film, Serie, Buch"
+    },
+    {
+     "n": 49,
+     "title": "Technik-Support"
+    },
+    {
+     "n": 50,
+     "title": "Umgangssprache unter Freunden"
+    },
+    {
+     "n": 52,
+     "title": "Zwischen zwei Seiten vermitteln"
+    }
+   ],
+   "newWords": 500,
+   "pcic": [
+    4,
+    9,
+    16,
+    17,
+    18
+   ],
+   "requires": [
+    "B2-K14"
+   ]
+  },
+  {
+   "id": "C1-K16",
+   "level": "C1",
+   "half": "C1.1",
+   "title": "Wirken im Beruf",
+   "blocks": [
+    "Subjuntivo-Feinheiten",
+    "Diskurs und Kohäsion"
+   ],
+   "scenarios": [
+    {
+     "n": 53,
+     "title": "Gehalt und Vertrag verhandeln"
+    },
+    {
+     "n": 54,
+     "title": "Präsentation halten"
+    },
+    {
+     "n": 61,
+     "title": "Sitzung protokollieren"
+    },
+    {
+     "n": 62,
+     "title": "Ehrenamt organisieren"
+    }
+   ],
+   "newWords": 700,
+   "pcic": [
+    6,
+    7,
+    15,
+    17
+   ],
+   "requires": [
+    "B2-K15"
+   ]
+  },
+  {
+   "id": "C1-K17",
+   "level": "C1",
+   "half": "C1.2",
+   "title": "Fachwelt und Institutionen",
+   "blocks": [
+    "Nominalstil und Fachsprache",
+    "Aspekt und Modalität vertieft"
+   ],
+   "scenarios": [
+    {
+     "n": 55,
+     "title": "Behörden- und Anwaltspost"
+    },
+    {
+     "n": 57,
+     "title": "Wissenschaft erklären"
+    },
+    {
+     "n": 58,
+     "title": "Steuern und Finanzen"
+    }
+   ],
+   "newWords": 700,
+   "pcic": [
+    15,
+    16,
+    17
+   ],
+   "requires": [
+    "C1-K16"
+   ]
+  },
+  {
+   "id": "C1-K18",
+   "level": "C1",
+   "half": "C1.2",
+   "title": "Kultur und Vielfalt",
+   "blocks": [
+    "Idiomatik und Umgangssprache",
+    "Varietäten"
+   ],
+   "scenarios": [
+    {
+     "n": 56,
+     "title": "Wertedebatte"
+    },
+    {
+     "n": 59,
+     "title": "Lateinamerika hören"
+    },
+    {
+     "n": 60,
+     "title": "Literatur und Kreatives"
+    }
+   ],
+   "newWords": 700,
+   "pcic": [
+    9,
+    18,
+    19
+   ],
+   "requires": [
+    "C1-K17"
+   ]
+  }
+ ]
+}

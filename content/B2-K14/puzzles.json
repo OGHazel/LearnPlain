@@ -1,0 +1,205 @@
+{
+ "cl": "B2-K14",
+ "items": [
+  {
+   "id": "B2-K14-P01",
+   "scen": 42,
+   "es": "Mi compañero dijo que no había recibido el correo de la jefa.",
+   "de": "Mein Kollege sagte, er habe die Mail der Chefin nicht bekommen.",
+   "traps": [
+    "ha",
+    "recibió"
+   ]
+  },
+  {
+   "id": "B2-K14-P02",
+   "scen": 42,
+   "es": "Me preguntó si podía terminar el informe antes del viernes.",
+   "de": "Er fragte mich, ob ich den Bericht vor Freitag fertig machen könne.",
+   "traps": [
+    "puedo",
+    "pueda"
+   ]
+  },
+  {
+   "id": "B2-K14-P03",
+   "scen": 42,
+   "es": "La jefa nos pidió que habláramos del conflicto con calma.",
+   "de": "Die Chefin bat uns, ruhig über den Konflikt zu sprechen.",
+   "traps": [
+    "hablamos",
+    "hablemos"
+   ]
+  },
+  {
+   "id": "B2-K14-P04",
+   "scen": 42,
+   "es": "Sin embargo, nadie quería reconocer el error delante del equipo.",
+   "de": "Trotzdem wollte niemand den Fehler vor dem Team zugeben.",
+   "traps": [
+    "aunque",
+    "porque"
+   ]
+  },
+  {
+   "id": "B2-K14-P05",
+   "scen": 42,
+   "es": "Aunque hubo tensión, al final encontramos una solución.",
+   "de": "Obwohl es Spannung gab, fanden wir am Ende eine Lösung.",
+   "traps": [
+    "porque",
+    "sin"
+   ]
+  },
+  {
+   "id": "B2-K14-P06",
+   "scen": 42,
+   "es": "Mi colega me contó que se sentía cansado por la carga de trabajo.",
+   "de": "Meine Kollegin erzählte mir, sie fühle sich wegen der Arbeitsbelastung müde.",
+   "traps": [
+    "siente",
+    "sienta"
+   ]
+  },
+  {
+   "id": "B2-K14-P07",
+   "scen": 43,
+   "es": "En la entrevista me preguntaron por qué quería cambiar de trabajo.",
+   "de": "Im Gespräch fragte man mich, warum ich die Arbeit wechseln wolle.",
+   "traps": [
+    "quiero",
+    "quiera"
+   ]
+  },
+  {
+   "id": "B2-K14-P08",
+   "scen": 43,
+   "es": "El reclutador me aseguró que me llamarían la semana siguiente.",
+   "de": "Der Personalvermittler versicherte mir, man werde mich in der folgenden Woche anrufen.",
+   "traps": [
+    "llamarán",
+    "llaman"
+   ]
+  },
+  {
+   "id": "B2-K14-P09",
+   "scen": 43,
+   "es": "Además de la experiencia, tengo un buen nivel de idioma.",
+   "de": "Neben der Erfahrung habe ich ein gutes Sprachniveau.",
+   "traps": [
+    "aunque",
+    "sin"
+   ]
+  },
+  {
+   "id": "B2-K14-P10",
+   "scen": 43,
+   "es": "Me dijeron que el periodo de prueba era de seis meses.",
+   "de": "Man sagte mir, die Probezeit betrage sechs Monate.",
+   "traps": [
+    "es",
+    "sea"
+   ]
+  },
+  {
+   "id": "B2-K14-P11",
+   "scen": 43,
+   "es": "Le contesté que estaba dispuesto a trabajar bajo presión.",
+   "de": "Ich antwortete ihm, ich sei bereit, unter Druck zu arbeiten.",
+   "traps": [
+    "estoy",
+    "esté"
+   ]
+  },
+  {
+   "id": "B2-K14-P12",
+   "scen": 44,
+   "es": "La tutora explicó que mi hijo se distraía mucho en clase.",
+   "de": "Die Klassenlehrerin erklärte, mein Sohn sei im Unterricht oft abgelenkt.",
+   "traps": [
+    "distrae",
+    "está"
+   ]
+  },
+  {
+   "id": "B2-K14-P13",
+   "scen": 44,
+   "es": "Los padres preguntaron si habría más actividades extraescolares el próximo curso.",
+   "de": "Die Eltern fragten, ob es im nächsten Schuljahr mehr Nachmittagsangebote gebe.",
+   "traps": [
+    "hay",
+    "había"
+   ]
+  },
+  {
+   "id": "B2-K14-P14",
+   "scen": 44,
+   "es": "El director comentó que la asistencia era obligatoria para todos.",
+   "de": "Der Direktor bemerkte, die Anwesenheit sei für alle Pflicht.",
+   "traps": [
+    "es",
+    "sea"
+   ]
+  },
+  {
+   "id": "B2-K14-P15",
+   "scen": 44,
+   "es": "Mi hija no pasó de curso, así que necesita refuerzo en verano.",
+   "de": "Meine Tochter wurde nicht versetzt, also braucht sie im Sommer Förderung.",
+   "traps": [
+    "aunque",
+    "porque"
+   ]
+  },
+  {
+   "id": "B2-K14-P16",
+   "scen": 44,
+   "es": "La maestra quería saber si leíamos en casa con los niños.",
+   "de": "Die Lehrerin wollte wissen, ob wir zu Hause mit den Kindern lesen.",
+   "traps": [
+    "leemos",
+    "leamos"
+   ]
+  },
+  {
+   "id": "B2-K14-P17",
+   "scen": 48,
+   "es": "La tienda me dijo que no podía devolver el dinero sin la factura.",
+   "de": "Der Laden sagte mir, er könne das Geld ohne Rechnung nicht zurückgeben.",
+   "traps": [
+    "puede",
+    "pueda"
+   ]
+  },
+  {
+   "id": "B2-K14-P18",
+   "scen": 48,
+   "es": "Le expliqué que el producto tenía un defecto desde el primer día.",
+   "de": "Ich erklärte ihm, das Produkt habe seit dem ersten Tag einen Mangel.",
+   "traps": [
+    "tiene",
+    "tenga"
+   ]
+  },
+  {
+   "id": "B2-K14-P19",
+   "scen": 48,
+   "es": "El vendedor me prometió que cambiarían el producto antes del lunes.",
+   "de": "Der Verkäufer versprach mir, man werde das Produkt vor Montag tauschen.",
+   "traps": [
+    "cambiarán",
+    "cambian"
+   ]
+  },
+  {
+   "id": "B2-K14-P20",
+   "scen": 48,
+   "es": "Presenté una queja formal porque la oferta era engañosa.",
+   "de": "Ich reichte eine formelle Beschwerde ein, weil das Angebot irreführend war.",
+   "traps": [
+    "aunque",
+    "sin"
+   ]
+  }
+ ]
+}

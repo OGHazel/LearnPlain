@@ -1,0 +1,163 @@
+{
+ "cl": "A1-K1",
+ "names": ["Lucía", "Jonas", "Ana", "Pablo", "Valencia", "Hamburgo", "Berlín", "Mercat", "García", "López", "Weber", "Ruzafa"],
+ "texts": [
+  {
+   "id": "A1-K1-S1-lesen", "scen": 1, "kind": "read", "genre": "Anmeldeformular", "title": "Ficha de inscripción",
+   "es": "Escuela de idiomas Mercat – Ficha de inscripción\nNombre: Lucía\nApellidos: García López\nEdad: 29 años\nNacionalidad: española\nCiudad: Valencia\nProfesión: profesora de inglés\nTeléfono: 612 45 78 90\nSobre mí: Hola, me llamo Lucía. Soy de Valencia y vivo en Ruzafa. Soy profesora de inglés. Hablo español, inglés y un poco de alemán. Quiero estudiar alemán los martes y los jueves por la tarde.",
+   "de": "Sprachschule Mercat – Anmeldeformular. Vorname: Lucía. Nachnamen: García López. Alter: 29 Jahre. Nationalität: Spanierin. Stadt: Valencia. Beruf: Englischlehrerin. Telefon: 612 45 78 90. Über mich: Hallo, ich heiße Lucía. Ich bin aus Valencia und wohne in Ruzafa. Ich bin Englischlehrerin. Ich spreche Spanisch, Englisch und ein bisschen Deutsch. Ich möchte dienstags und donnerstags nachmittags Deutsch lernen.",
+   "gloss": {"escuela de idiomas": "Sprachschule", "ficha de inscripción": "Anmeldeformular", "apellidos": "Nachnamen", "nacionalidad": "Nationalität", "profesión": "Beruf", "sobre mí": "über mich"},
+   "questions": [
+    {"q": "¿Cuántos años tiene Lucía?", "qde": "Wie alt ist Lucía?", "o": ["19", "29", "39"], "a": 1},
+    {"q": "¿Qué es Lucía?", "qde": "Was ist Lucía von Beruf?", "o": ["Camarera", "Médica", "Profesora"], "a": 2},
+    {"q": "¿Qué quiere estudiar Lucía?", "qde": "Was möchte Lucía lernen?", "o": ["Alemán", "Inglés", "Español"], "a": 0}
+   ]
+  },
+  {
+   "id": "A1-K1-S1-hoeren", "scen": 1, "kind": "listen", "genre": "Dialog an der Rezeption", "title": "En la escuela de idiomas",
+   "voices": {"Lucía": "f1", "Jonas": "m1"},
+   "lines": [
+    {"who": "Lucía", "es": "Hola, buenas tardes. ¿Cómo te llamas?", "de": "Hallo, guten Tag. Wie heißt du?"},
+    {"who": "Jonas", "es": "Hola. Me llamo Jonas, Jonas Weber.", "de": "Hallo. Ich heiße Jonas, Jonas Weber."},
+    {"who": "Lucía", "es": "Encantada, Jonas. Yo soy Lucía. ¿De dónde eres?", "de": "Freut mich, Jonas. Ich bin Lucía. Woher kommst du?"},
+    {"who": "Jonas", "es": "Soy alemán, de Hamburgo. Pero vivo en Valencia.", "de": "Ich bin Deutscher, aus Hamburg. Aber ich wohne in Valencia."},
+    {"who": "Lucía", "es": "¿Y a qué te dedicas?", "de": "Und was machst du beruflich?"},
+    {"who": "Jonas", "es": "Soy ingeniero. Trabajo en Valencia.", "de": "Ich bin Ingenieur. Ich arbeite in Valencia."},
+    {"who": "Lucía", "es": "Muy bien. ¿Cuál es tu número de teléfono?", "de": "Sehr gut. Wie ist deine Telefonnummer?"},
+    {"who": "Jonas", "es": "Es el seis, uno, dos, treinta y cuatro, cincuenta y seis, setenta y ocho.", "de": "Die 6-1-2, 34, 56, 78."}
+   ],
+   "questions": [
+    {"q": "¿De dónde es Jonas?", "qde": "Woher kommt Jonas?", "o": ["De Berlín", "De Hamburgo", "De Valencia"], "a": 1},
+    {"q": "¿Qué es Jonas?", "qde": "Was ist Jonas von Beruf?", "o": ["Ingeniero", "Profesor", "Estudiante"], "a": 0},
+    {"q": "¿Cuál es el teléfono de Jonas?", "qde": "Welche Telefonnummer hat Jonas?", "o": ["612 34 56 78", "621 43 65 87", "612 24 46 68"], "a": 0}
+   ]
+  },
+  {
+   "id": "A1-K1-S1-rolle", "scen": 1, "kind": "role", "genre": "Kennenlernen auf einer Feier", "title": "En una fiesta",
+   "voices": {"Ana": "f2"},
+   "lines": [
+    {"who": "Ana", "es": "Hola, ¿qué tal? Soy Ana.", "de": "Hallo, wie geht's? Ich bin Ana."},
+    {"you": true, "q": "Grüße zurück und sag, wie du heißt.", "model": "Hola, Ana. Me llamo Jonas.", "accept": ["hola", "(me llamo|soy)"]},
+    {"who": "Ana", "es": "Encantada. ¿De dónde eres?", "de": "Freut mich. Woher kommst du?"},
+    {"you": true, "q": "Sag, dass du aus Deutschland kommst.", "model": "Soy de Alemania.", "accept": ["(soy|vengo).*(alemania|alemana?)"]},
+    {"who": "Ana", "es": "¿Y a qué te dedicas?", "de": "Und was machst du beruflich?"},
+    {"you": true, "q": "Nenne deinen Beruf.", "model": "Soy ingeniero.", "accept": ["(soy|trabajo)"]},
+    {"who": "Ana", "es": "¡Qué bien! ¿Y hablas español?", "de": "Wie schön! Und sprichst du Spanisch?"},
+    {"you": true, "q": "Sag, dass du ein bisschen Spanisch sprichst.", "model": "Sí, hablo un poco de español.", "accept": ["hablo", "un poco"]}
+   ]
+  },
+  {
+   "id": "A1-K1-S1-papagei", "scen": 1, "kind": "parrot",
+   "lines": [
+    {"es": "Hola, me llamo Jonas.", "de": "Hallo, ich heiße Jonas."},
+    {"es": "Soy de Alemania, pero vivo en España.", "de": "Ich bin aus Deutschland, aber ich wohne in Spanien."},
+    {"es": "Tengo treinta y dos años.", "de": "Ich bin zweiunddreißig Jahre alt."},
+    {"es": "Hablo un poco de español.", "de": "Ich spreche ein bisschen Spanisch."},
+    {"es": "Encantado, mucho gusto.", "de": "Freut mich, sehr erfreut."}
+   ]
+  },
+  {
+   "id": "A1-K1-S2-lesen", "scen": 2, "kind": "read", "genre": "Getränkekarte", "title": "Café Mercat – Carta",
+   "es": "Café Mercat – Carta\nCafé solo: 1,20 €\nCortado: 1,40 €\nCafé con leche: 1,50 €\nTé: 1,50 €\nAgua: 1,00 € · Agua con gas: 1,20 €\nZumo de naranja: 2,80 €\nCaña: 2,00 € · Vino tinto o blanco: 2,50 €\nTostada con tomate: 2,20 €\nCruasán: 1,60 €\nBocadillo de tortilla: 3,50 €\nCafé para llevar: + 0,20 €. ¡Puedes pagar con tarjeta!",
+   "de": "Café Mercat – Karte. Espresso 1,20 €; Cortado 1,40 €; Milchkaffee 1,50 €; Tee 1,50 €; Wasser 1,00 €, mit Kohlensäure 1,20 €; Orangensaft 2,80 €; kleines Bier 2,00 €; Rot- oder Weißwein 2,50 €; Toast mit Tomate 2,20 €; Croissant 1,60 €; Tortilla-Brötchen 3,50 €. Kaffee zum Mitnehmen: + 0,20 €. Du kannst mit Karte zahlen!",
+   "questions": [
+    {"q": "¿Cuánto cuesta un cortado?", "qde": "Wie viel kostet ein Cortado?", "o": ["1,20 €", "1,40 €", "1,50 €"], "a": 1},
+    {"q": "¿Qué cuesta 2,80 €?", "qde": "Was kostet 2,80 €?", "o": ["El zumo de naranja", "La caña", "El bocadillo"], "a": 0},
+    {"q": "Un café con leche para llevar cuesta …", "qde": "Ein Milchkaffee zum Mitnehmen kostet …", "o": ["1,50 €", "1,70 €", "1,20 €"], "a": 1}
+   ]
+  },
+  {
+   "id": "A1-K1-S2-hoeren", "scen": 2, "kind": "listen", "genre": "Bestellung an der Theke", "title": "En el Café Mercat",
+   "voices": {"Camarero": "m2", "Ana": "f2", "Jonas": "m1"},
+   "lines": [
+    {"who": "Camarero", "es": "Buenos días. ¿Qué les pongo?", "de": "Guten Morgen. Was darf es sein?"},
+    {"who": "Ana", "es": "Para mí, un café con leche y una tostada con tomate.", "de": "Für mich einen Milchkaffee und einen Toast mit Tomate."},
+    {"who": "Jonas", "es": "Y para mí, un cortado, por favor.", "de": "Und für mich einen Cortado, bitte."},
+    {"who": "Camarero", "es": "¿Algo más?", "de": "Sonst noch etwas?"},
+    {"who": "Jonas", "es": "Sí, un agua sin gas, por favor.", "de": "Ja, ein stilles Wasser, bitte."},
+    {"who": "Camarero", "es": "Muy bien. Aquí tienen.", "de": "Sehr gut. Bitte schön."},
+    {"who": "Ana", "es": "¿Cuánto es?", "de": "Wie viel macht das?"},
+    {"who": "Camarero", "es": "Son seis euros y diez céntimos.", "de": "Das macht sechs Euro zehn."},
+    {"who": "Ana", "es": "¿Puedo pagar con tarjeta?", "de": "Kann ich mit Karte zahlen?"},
+    {"who": "Camarero", "es": "Sí, claro.", "de": "Ja, natürlich."}
+   ],
+   "gloss": {"les pongo": "darf ich Ihnen (Plural) bringen", "tienen": "Sie haben (Plural): aquí tienen = bitte schön", "sin gas": "ohne Kohlensäure", "claro": "klar, natürlich"},
+   "questions": [
+    {"q": "¿Qué toma Jonas?", "qde": "Was nimmt Jonas?", "o": ["Un café con leche", "Un cortado y un agua", "Una caña"], "a": 1},
+    {"q": "¿Cuánto es?", "qde": "Wie viel kostet alles?", "o": ["6,10 €", "6,50 €", "7,10 €"], "a": 0},
+    {"q": "¿Cómo paga Ana?", "qde": "Wie zahlt Ana?", "o": ["En efectivo", "Con tarjeta", "No paga"], "a": 1}
+   ]
+  },
+  {
+   "id": "A1-K1-S2-rolle", "scen": 2, "kind": "role", "genre": "Bestellen", "title": "Tu desayuno",
+   "voices": {"Camarero": "m2"},
+   "lines": [
+    {"who": "Camarero", "es": "Buenos días, ¿qué le pongo?", "de": "Guten Morgen, was darf es sein?"},
+    {"you": true, "q": "Bestelle einen Milchkaffee und ein Croissant.", "model": "Un café con leche y un cruasán, por favor.", "accept": ["caf[eé] con leche", "crua?s[aá]n"]},
+    {"who": "Camarero", "es": "¿Algo más?", "de": "Sonst noch etwas?"},
+    {"you": true, "q": "Sag, dass das alles ist, danke.", "model": "No, nada más, gracias.", "accept": ["nada m[aá]s"]},
+    {"who": "Camarero", "es": "Aquí tiene.", "de": "Bitte schön."},
+    {"you": true, "q": "Frag, wie viel es kostet.", "model": "¿Cuánto es?", "accept": ["cu[aá]nto"]},
+    {"who": "Camarero", "es": "Son tres euros y diez céntimos.", "de": "Das macht drei Euro zehn."},
+    {"you": true, "q": "Frag, ob du mit Karte zahlen kannst.", "model": "¿Puedo pagar con tarjeta?", "accept": ["tarjeta"]}
+   ]
+  },
+  {
+   "id": "A1-K1-S2-papagei", "scen": 2, "kind": "parrot",
+   "lines": [
+    {"es": "¿Me pone un café con leche, por favor?", "de": "Ich hätte gern einen Milchkaffee, bitte."},
+    {"es": "Para mí, una caña.", "de": "Für mich ein kleines Bier."},
+    {"es": "La cuenta, por favor.", "de": "Die Rechnung, bitte."},
+    {"es": "¿Puedo pagar con tarjeta?", "de": "Kann ich mit Karte zahlen?"},
+    {"es": "Un zumo de naranja y una tostada con tomate.", "de": "Einen Orangensaft und einen Toast mit Tomate."}
+   ]
+  },
+  {
+   "id": "A1-K1-S6-lesen", "scen": 6, "kind": "read", "genre": "Chatnachrichten", "title": "Chat con Ana",
+   "es": "Ana: ¡Hola, Jonas! ¿Qué tal?\nJonas: Hola, Ana. Muy bien, ¿y tú?\nAna: Bien. ¿Quedamos el sábado?\nJonas: El sábado no puedo, lo siento. ¿El domingo?\nAna: Vale. ¿A qué hora te va bien?\nJonas: A las once de la mañana.\nAna: Perfecto. ¿Dónde quedamos?\nJonas: En el Café Mercat, en la terraza.\nAna: ¡Vale! Hasta el domingo.",
+   "de": "Ana: Hallo Jonas! Wie geht's? Jonas: Hallo Ana. Sehr gut, und dir? Ana: Gut. Treffen wir uns am Samstag? Jonas: Am Samstag kann ich nicht, tut mir leid. Am Sonntag? Ana: Okay. Um wie viel Uhr passt es dir? Jonas: Um elf Uhr morgens. Ana: Perfekt. Wo treffen wir uns? Jonas: Im Café Mercat, auf der Terrasse. Ana: Okay! Bis Sonntag.",
+   "questions": [
+    {"q": "¿Qué día quedan?", "qde": "An welchem Tag treffen sie sich?", "o": ["El sábado", "El domingo", "El lunes"], "a": 1},
+    {"q": "¿A qué hora?", "qde": "Um wie viel Uhr?", "o": ["A las 11:00", "A las 13:00", "A las 23:00"], "a": 0},
+    {"q": "¿Dónde quedan?", "qde": "Wo treffen sie sich?", "o": ["En el café de Pablo", "En la terraza del Café Mercat", "En la ciudad"], "a": 1}
+   ]
+  },
+  {
+   "id": "A1-K1-S6-hoeren", "scen": 6, "kind": "listen", "genre": "Sprachnachricht", "title": "Un mensaje de Pablo",
+   "voices": {"Pablo": "m2"},
+   "lines": [
+    {"who": "Pablo", "es": "Hola, Jonas, soy Pablo. ¿Qué tal? Oye, ¿quedamos mañana por la tarde? Hoy no puedo, pero mañana sí. ¿Te va bien a las siete y media? Quedamos en la terraza del Café Mercat. Mi teléfono es el seis, cuarenta y cinco, doce, treinta. ¡Hasta mañana!", "de": "Hallo Jonas, hier ist Pablo. Wie geht's? Hör mal, treffen wir uns morgen Nachmittag? Heute kann ich nicht, aber morgen schon. Passt dir halb acht? Wir treffen uns auf der Terrasse vom Café Mercat. Meine Nummer ist 6-45-12-30. Bis morgen!"}
+   ],
+   "gloss": {"oye": "hör mal"},
+   "questions": [
+    {"q": "¿Cuándo quiere quedar Pablo?", "qde": "Wann will sich Pablo treffen?", "o": ["Hoy", "Mañana por la tarde", "El domingo por la mañana"], "a": 1},
+    {"q": "¿A qué hora?", "qde": "Um wie viel Uhr?", "o": ["7:30", "6:30", "7:15"], "a": 0},
+    {"q": "¿Cuál es el teléfono de Pablo?", "qde": "Welche Nummer hat Pablo?", "o": ["6 45 12 30", "6 54 21 13", "6 45 20 30"], "a": 0}
+   ]
+  },
+  {
+   "id": "A1-K1-S6-rolle", "scen": 6, "kind": "role", "genre": "Verabredung", "title": "¿Quedamos?",
+   "voices": {"Ana": "f2"},
+   "lines": [
+    {"who": "Ana", "es": "¿Quedamos el viernes?", "de": "Treffen wir uns am Freitag?"},
+    {"you": true, "q": "Sag, dass du am Freitag nicht kannst, und schlag Samstag vor.", "model": "Lo siento, el viernes no puedo. ¿El sábado?", "accept": ["no puedo", "s[aá]bado"]},
+    {"who": "Ana", "es": "Vale. ¿A qué hora?", "de": "Okay. Um wie viel Uhr?"},
+    {"you": true, "q": "Schlag halb sechs am Nachmittag vor.", "model": "A las cinco y media de la tarde.", "accept": ["cinco y media"]},
+    {"who": "Ana", "es": "Perfecto. ¿Dónde quedamos?", "de": "Perfekt. Wo treffen wir uns?"},
+    {"you": true, "q": "Schlag die Terrasse vom Café Mercat vor.", "model": "En la terraza del Café Mercat.", "accept": ["terraza"]},
+    {"who": "Ana", "es": "¡Genial! Nos vemos el sábado.", "de": "Super! Wir sehen uns am Samstag."}
+   ],
+   "gloss": {"genial": "super"}
+  },
+  {
+   "id": "A1-K1-S6-papagei", "scen": 6, "kind": "parrot",
+   "lines": [
+    {"es": "¿Quedamos el sábado por la tarde?", "de": "Treffen wir uns am Samstagnachmittag?"},
+    {"es": "¿Te va bien a las siete y media?", "de": "Passt dir halb acht?"},
+    {"es": "Lo siento, hoy no puedo.", "de": "Tut mir leid, heute kann ich nicht."},
+    {"es": "¿Qué hora es? Son las diez y cuarto.", "de": "Wie spät ist es? Viertel nach zehn."},
+    {"es": "Vale, nos vemos mañana.", "de": "Okay, wir sehen uns morgen."}
+   ]
+  }
+ ]
+}

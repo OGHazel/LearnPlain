@@ -1,0 +1,3303 @@
+[
+ {
+  "id": "tarifa",
+  "es": "la tarifa",
+  "de": [
+   "der Tarif"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La tarifa cuesta veinte euros al mes.",
+   "Der Tarif kostet zwanzig Euro im Monat."
+  ]
+ },
+ {
+  "id": "tarjeta_sim",
+  "es": "la tarjeta SIM",
+  "de": [
+   "die SIM-Karte"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito una tarjeta SIM nueva.",
+   "Ich brauche eine neue SIM-Karte."
+  ],
+  "mn": "SIM sprichst du „sim“."
+ },
+ {
+  "id": "datos",
+  "es": "los datos",
+  "de": [
+   "die Daten, das Datenvolumen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La tarifa tiene muchos datos.",
+   "Der Tarif hat viel Datenvolumen."
+  ]
+ },
+ {
+  "id": "giga",
+  "es": "el giga",
+  "de": [
+   "das Gigabyte"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los gigas",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Tengo veinte gigas al mes.",
+   "Ich habe zwanzig Gigabyte im Monat."
+  ]
+ },
+ {
+  "id": "saldo",
+  "es": "el saldo",
+  "de": [
+   "das Guthaben"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tengo saldo.",
+   "Ich habe kein Guthaben."
+  ]
+ },
+ {
+  "id": "recarga",
+  "es": "la recarga",
+  "de": [
+   "das Aufladen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero hacer una recarga.",
+   "Ich möchte aufladen."
+  ]
+ },
+ {
+  "id": "recargar",
+  "es": "recargar",
+  "de": [
+   "aufladen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Recargo el móvil con diez euros.",
+   "Ich lade das Handy mit zehn Euro auf."
+  ]
+ },
+ {
+  "id": "llamada",
+  "es": "la llamada",
+  "de": [
+   "der Anruf"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo una llamada de mi madre.",
+   "Ich habe einen Anruf von meiner Mutter."
+  ]
+ },
+ {
+  "id": "cobertura",
+  "es": "la cobertura",
+  "de": [
+   "der Empfang"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Aquí no hay cobertura.",
+   "Hier gibt es keinen Empfang."
+  ]
+ },
+ {
+  "id": "senal",
+  "es": "la señal",
+  "de": [
+   "das Signal"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las señales",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No hay señal en el sótano.",
+   "Im Keller gibt es kein Signal."
+  ]
+ },
+ {
+  "id": "factura",
+  "es": "la factura",
+  "de": [
+   "die Rechnung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La factura llega por correo.",
+   "Die Rechnung kommt per Post."
+  ],
+  "mn": "la factura = Rechnung (Dienstleistung); la cuenta = Rechnung im Restaurant."
+ },
+ {
+  "id": "compania",
+  "es": "la compañía",
+  "de": [
+   "die Firma, der Anbieter"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cambio de compañía.",
+   "Ich wechsle den Anbieter."
+  ],
+  "ff": "la compañía = Firma/Gesellschaft; auch Begleitung."
+ },
+ {
+  "id": "permanencia",
+  "es": "la permanencia",
+  "de": [
+   "die Mindestlaufzeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La tarifa no tiene permanencia.",
+   "Der Tarif hat keine Mindestlaufzeit."
+  ]
+ },
+ {
+  "id": "sin_permanencia",
+  "es": "sin permanencia",
+  "de": [
+   "ohne Mindestlaufzeit"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Busco una tarifa sin permanencia.",
+   "Ich suche einen Tarif ohne Mindestlaufzeit."
+  ]
+ },
+ {
+  "id": "portabilidad",
+  "es": "la portabilidad",
+  "de": [
+   "die Rufnummernmitnahme"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Quiero la portabilidad de mi número.",
+   "Ich möchte meine Nummer mitnehmen."
+  ]
+ },
+ {
+  "id": "cargador",
+  "es": "el cargador",
+  "de": [
+   "das Ladegerät"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tengo el cargador.",
+   "Ich habe das Ladegerät nicht."
+  ]
+ },
+ {
+  "id": "bateria",
+  "es": "la batería",
+  "de": [
+   "der Akku"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La batería está baja.",
+   "Der Akku ist schwach."
+  ]
+ },
+ {
+  "id": "pantalla",
+  "es": "la pantalla",
+  "de": [
+   "der Bildschirm"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La pantalla está rota.",
+   "Der Bildschirm ist kaputt."
+  ]
+ },
+ {
+  "id": "cable",
+  "es": "el cable",
+  "de": [
+   "das Kabel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito un cable.",
+   "Ich brauche ein Kabel."
+  ]
+ },
+ {
+  "id": "aplicacion",
+  "es": "la aplicación",
+  "de": [
+   "die App"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las aplicaciones",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Descargo una aplicación.",
+   "Ich lade eine App herunter."
+  ],
+  "syn": "la app"
+ },
+ {
+  "id": "conexion",
+  "es": "la conexión",
+  "de": [
+   "die Verbindung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las conexiones",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La conexión es muy lenta.",
+   "Die Verbindung ist sehr langsam."
+  ]
+ },
+ {
+  "id": "internet",
+  "es": "internet",
+  "de": [
+   "das Internet"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No hay internet en casa.",
+   "Es gibt kein Internet zuhause."
+  ]
+ },
+ {
+  "id": "fibra",
+  "es": "la fibra",
+  "de": [
+   "das Glasfaser-Internet"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso tiene fibra.",
+   "Die Wohnung hat Glasfaser."
+  ]
+ },
+ {
+  "id": "router",
+  "es": "el router",
+  "de": [
+   "der Router"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los routers",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El router está en el salón.",
+   "Der Router steht im Wohnzimmer."
+  ]
+ },
+ {
+  "id": "red",
+  "es": "la red",
+  "de": [
+   "das Netz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las redes",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La red no funciona.",
+   "Das Netz funktioniert nicht."
+  ],
+  "ff": "Nicht „Rede“: la red = Netz. Die Rede heißt el discurso."
+ },
+ {
+  "id": "lento",
+  "es": "lento",
+  "de": [
+   "langsam"
+  ],
+  "wt": "Adj",
+  "f": "lenta",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El internet es muy lento.",
+   "Das Internet ist sehr langsam."
+  ]
+ },
+ {
+  "id": "ilimitado",
+  "es": "ilimitado",
+  "de": [
+   "unbegrenzt"
+  ],
+  "wt": "Adj",
+  "f": "ilimitada",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La tarifa tiene llamadas ilimitadas.",
+   "Der Tarif hat unbegrenzte Anrufe."
+  ]
+ },
+ {
+  "id": "contratar",
+  "es": "contratar",
+  "de": [
+   "abschließen, buchen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero contratar una tarifa.",
+   "Ich möchte einen Tarif abschließen."
+  ]
+ },
+ {
+  "id": "activar",
+  "es": "activar",
+  "de": [
+   "aktivieren"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Activo la tarjeta SIM.",
+   "Ich aktiviere die SIM-Karte."
+  ]
+ },
+ {
+  "id": "descargar",
+  "es": "descargar",
+  "de": [
+   "herunterladen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Descargo la aplicación.",
+   "Ich lade die App herunter."
+  ]
+ },
+ {
+  "id": "instalar",
+  "es": "instalar",
+  "de": [
+   "installieren"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Instalo la aplicación.",
+   "Ich installiere die App."
+  ]
+ },
+ {
+  "id": "conectar",
+  "es": "conectar",
+  "de": [
+   "verbinden"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Conecto el móvil al wifi.",
+   "Ich verbinde das Handy mit dem WLAN."
+  ]
+ },
+ {
+  "id": "apagar",
+  "es": "apagar",
+  "de": [
+   "ausschalten"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Apago el móvil.",
+   "Ich schalte das Handy aus."
+  ]
+ },
+ {
+  "id": "encender",
+  "es": "encender",
+  "de": [
+   "einschalten"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Enciendo el router.",
+   "Ich schalte den Router ein."
+  ]
+ },
+ {
+  "id": "cargar",
+  "es": "cargar",
+  "de": [
+   "laden"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cargo el móvil por la noche.",
+   "Ich lade das Handy nachts."
+  ]
+ },
+ {
+  "id": "comprobar",
+  "es": "comprobar",
+  "de": [
+   "prüfen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compruebo el saldo.",
+   "Ich prüfe das Guthaben."
+  ]
+ },
+ {
+  "id": "solicitar",
+  "es": "solicitar",
+  "de": [
+   "beantragen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Solicito una tarjeta nueva.",
+   "Ich beantrage eine neue Karte."
+  ]
+ },
+ {
+  "id": "dar_de_baja",
+  "es": "dar de baja",
+  "de": [
+   "kündigen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero dar de baja el contrato.",
+   "Ich möchte den Vertrag kündigen."
+  ]
+ },
+ {
+  "id": "cambiar_de_compania",
+  "es": "cambiar de compañía",
+  "de": [
+   "den Anbieter wechseln"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero cambiar de compañía.",
+   "Ich möchte den Anbieter wechseln."
+  ]
+ },
+ {
+  "id": "sobre",
+  "es": "el sobre",
+  "de": [
+   "der Umschlag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito un sobre.",
+   "Ich brauche einen Umschlag."
+  ]
+ },
+ {
+  "id": "sello",
+  "es": "el sello",
+  "de": [
+   "die Briefmarke"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero un sello para Alemania.",
+   "Ich möchte eine Briefmarke für Deutschland."
+  ]
+ },
+ {
+  "id": "correos",
+  "es": "correos",
+  "de": [
+   "die Post"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy a correos.",
+   "Ich gehe zur Post."
+  ],
+  "mn": "Correos (mit großem C) ist die spanische Post."
+ },
+ {
+  "id": "oficina_de_correos",
+  "es": "la oficina de correos",
+  "de": [
+   "das Postamt"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La oficina de correos está cerca.",
+   "Das Postamt ist in der Nähe."
+  ]
+ },
+ {
+  "id": "cartero",
+  "es": "el cartero",
+  "de": [
+   "der Briefträger"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la cartera",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cartero llega por la mañana.",
+   "Der Briefträger kommt morgens."
+  ],
+  "ff": "la cartera ist auch die Geldbörse."
+ },
+ {
+  "id": "remitente",
+  "es": "el remitente",
+  "de": [
+   "der Absender"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la remitente",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El remitente es mi madre.",
+   "Der Absender ist meine Mutter."
+  ]
+ },
+ {
+  "id": "destinatario",
+  "es": "el destinatario",
+  "de": [
+   "der Empfänger"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la destinataria",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El destinatario soy yo.",
+   "Der Empfänger bin ich."
+  ]
+ },
+ {
+  "id": "codigo_postal",
+  "es": "el código postal",
+  "de": [
+   "die Postleitzahl"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Cuál es el código postal?",
+   "Wie ist die Postleitzahl?"
+  ]
+ },
+ {
+  "id": "envio",
+  "es": "el envío",
+  "de": [
+   "die Sendung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los envíos",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El envío tarda tres días.",
+   "Die Sendung braucht drei Tage."
+  ]
+ },
+ {
+  "id": "entrega",
+  "es": "la entrega",
+  "de": [
+   "die Zustellung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La entrega es mañana.",
+   "Die Zustellung ist morgen."
+  ]
+ },
+ {
+  "id": "seguimiento",
+  "es": "el seguimiento",
+  "de": [
+   "die Sendungsverfolgung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Tengo el número de seguimiento.",
+   "Ich habe die Sendungsnummer."
+  ]
+ },
+ {
+  "id": "aviso",
+  "es": "el aviso",
+  "de": [
+   "die Benachrichtigung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Recibí un aviso de correos.",
+   "Ich bekam eine Benachrichtigung von der Post."
+  ]
+ },
+ {
+  "id": "certificado",
+  "es": "el certificado",
+  "de": [
+   "das Einschreiben"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es un envío certificado.",
+   "Es ist eine Einschreiben-Sendung."
+  ]
+ },
+ {
+  "id": "extranjero",
+  "es": "el extranjero",
+  "de": [
+   "das Ausland"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Envío un paquete al extranjero.",
+   "Ich schicke ein Paket ins Ausland."
+  ],
+  "mn": "en el extranjero = im Ausland."
+ },
+ {
+  "id": "devolucion",
+  "es": "la devolución",
+  "de": [
+   "die Rücksendung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las devoluciones",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero hacer una devolución.",
+   "Ich möchte etwas zurückschicken."
+  ]
+ },
+ {
+  "id": "embalaje",
+  "es": "el embalaje",
+  "de": [
+   "die Verpackung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El embalaje es muy grande.",
+   "Die Verpackung ist sehr groß."
+  ]
+ },
+ {
+  "id": "enviar",
+  "es": "enviar",
+  "de": [
+   "schicken"
+  ],
+  "wt": "V",
+  "forms": [
+   "envío",
+   "envías",
+   "envía",
+   "enviamos",
+   "enviáis",
+   "envían"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero enviar este paquete.",
+   "Ich möchte dieses Paket schicken."
+  ]
+ },
+ {
+  "id": "mandar",
+  "es": "mandar",
+  "de": [
+   "senden"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mando una carta a mi madre.",
+   "Ich schicke meiner Mutter einen Brief."
+  ]
+ },
+ {
+  "id": "recoger",
+  "es": "recoger",
+  "de": [
+   "abholen"
+  ],
+  "wt": "V",
+  "forms": [
+   "recojo",
+   "recoges",
+   "recoge",
+   "recogemos",
+   "recogéis",
+   "recogen"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy a recoger el paquete.",
+   "Ich hole das Paket ab."
+  ]
+ },
+ {
+  "id": "devolver",
+  "es": "devolver",
+  "de": [
+   "zurückgeben"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero devolver el abrigo.",
+   "Ich möchte den Mantel zurückgeben."
+  ]
+ },
+ {
+  "id": "embalar",
+  "es": "embalar",
+  "de": [
+   "verpacken"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Embalo la caja.",
+   "Ich verpacke den Karton."
+  ]
+ },
+ {
+  "id": "pesar",
+  "es": "pesar",
+  "de": [
+   "wiegen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El paquete pesa dos kilos.",
+   "Das Paket wiegt zwei Kilo."
+  ]
+ },
+ {
+  "id": "fragil",
+  "es": "frágil",
+  "de": [
+   "zerbrechlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "frágiles"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El paquete es frágil.",
+   "Das Paket ist zerbrechlich."
+  ]
+ },
+ {
+  "id": "urgente",
+  "es": "urgente",
+  "de": [
+   "eilig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "urgentes"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un envío urgente.",
+   "Es ist eine eilige Sendung."
+  ]
+ },
+ {
+  "id": "nacional",
+  "es": "nacional",
+  "de": [
+   "inländisch"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "nacionales"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El envío es nacional.",
+   "Die Sendung ist inländisch."
+  ]
+ },
+ {
+  "id": "internacional",
+  "es": "internacional",
+  "de": [
+   "international"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "internacionales"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un envío internacional.",
+   "Es ist eine internationale Sendung."
+  ]
+ },
+ {
+  "id": "a_domicilio",
+  "es": "a domicilio",
+  "de": [
+   "nach Hause"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La entrega es a domicilio.",
+   "Die Zustellung erfolgt nach Hause."
+  ]
+ },
+ {
+  "id": "estar_ausente",
+  "es": "estar ausente",
+  "de": [
+   "nicht da sein"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estaba ausente cuando llegó el cartero.",
+   "Ich war nicht da, als der Briefträger kam."
+  ]
+ },
+ {
+  "id": "ausente",
+  "es": "ausente",
+  "de": [
+   "abwesend"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "ausentes"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy ausente.",
+   "Ich bin nicht da."
+  ]
+ },
+ {
+  "id": "peluqueria",
+  "es": "la peluquería",
+  "de": [
+   "der Friseursalon"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La peluquería está cerca.",
+   "Der Friseursalon ist in der Nähe."
+  ]
+ },
+ {
+  "id": "peluquero",
+  "es": "el peluquero",
+  "de": [
+   "der Friseur"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la peluquera",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El peluquero es muy simpático.",
+   "Der Friseur ist sehr nett."
+  ]
+ },
+ {
+  "id": "corte",
+  "es": "el corte",
+  "de": [
+   "der Haarschnitt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los cortes",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero un corte nuevo.",
+   "Ich möchte einen neuen Haarschnitt."
+  ]
+ },
+ {
+  "id": "flequillo",
+  "es": "el flequillo",
+  "de": [
+   "der Pony"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero cortar el flequillo.",
+   "Ich möchte den Pony schneiden."
+  ]
+ },
+ {
+  "id": "puntas",
+  "es": "las puntas",
+  "de": [
+   "die Spitzen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Solo las puntas, por favor.",
+   "Nur die Spitzen, bitte."
+  ]
+ },
+ {
+  "id": "tinte",
+  "es": "el tinte",
+  "de": [
+   "die Haarfarbe"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero un tinte rubio.",
+   "Ich möchte eine blonde Haarfarbe."
+  ]
+ },
+ {
+  "id": "champu",
+  "es": "el champú",
+  "de": [
+   "das Shampoo"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los champús",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso un champú suave.",
+   "Ich benutze ein mildes Shampoo."
+  ]
+ },
+ {
+  "id": "barba",
+  "es": "la barba",
+  "de": [
+   "der Bart"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero cortar la barba.",
+   "Ich möchte den Bart schneiden."
+  ]
+ },
+ {
+  "id": "secador",
+  "es": "el secador",
+  "de": [
+   "der Föhn"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso el secador.",
+   "Ich benutze den Föhn."
+  ]
+ },
+ {
+  "id": "peine",
+  "es": "el peine",
+  "de": [
+   "der Kamm"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito un peine.",
+   "Ich brauche einen Kamm."
+  ]
+ },
+ {
+  "id": "cabeza_pelo",
+  "es": "la cabeza (pelo)",
+  "de": [
+   "der Kopf"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me lavo la cabeza.",
+   "Ich wasche mir die Haare."
+  ]
+ },
+ {
+  "id": "canas",
+  "es": "las canas",
+  "de": [
+   "die grauen Haare"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo canas.",
+   "Ich habe graue Haare."
+  ]
+ },
+ {
+  "id": "lado",
+  "es": "el lado",
+  "de": [
+   "die Seite"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los lados",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Más corto en los lados.",
+   "An den Seiten kürzer."
+  ]
+ },
+ {
+  "id": "liso",
+  "es": "liso",
+  "de": [
+   "glatt"
+  ],
+  "wt": "Adj",
+  "f": "lisa",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo el pelo liso.",
+   "Ich habe glattes Haar."
+  ]
+ },
+ {
+  "id": "rizado",
+  "es": "rizado",
+  "de": [
+   "lockig"
+  ],
+  "wt": "Adj",
+  "f": "rizada",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hermana tiene el pelo rizado.",
+   "Meine Schwester hat lockiges Haar."
+  ]
+ },
+ {
+  "id": "castano",
+  "es": "castaño",
+  "de": [
+   "braun (Haar)"
+  ],
+  "wt": "Adj",
+  "f": "castaña",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo el pelo castaño.",
+   "Ich habe braunes Haar."
+  ]
+ },
+ {
+  "id": "calvo",
+  "es": "calvo",
+  "de": [
+   "kahl"
+  ],
+  "wt": "Adj",
+  "f": "calva",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi padre es calvo.",
+   "Mein Vater ist kahl."
+  ]
+ },
+ {
+  "id": "seco",
+  "es": "seco",
+  "de": [
+   "trocken"
+  ],
+  "wt": "Adj",
+  "f": "seca",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo el pelo seco.",
+   "Ich habe trockenes Haar."
+  ]
+ },
+ {
+  "id": "mojado",
+  "es": "mojado",
+  "de": [
+   "nass"
+  ],
+  "wt": "Adj",
+  "f": "mojada",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pelo está mojado.",
+   "Das Haar ist nass."
+  ]
+ },
+ {
+  "id": "suave",
+  "es": "suave",
+  "de": [
+   "weich, mild"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "suaves"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El champú es suave.",
+   "Das Shampoo ist mild."
+  ]
+ },
+ {
+  "id": "secar",
+  "es": "secar",
+  "de": [
+   "trocknen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Seco el pelo.",
+   "Ich trockne das Haar."
+  ]
+ },
+ {
+  "id": "peinar",
+  "es": "peinar",
+  "de": [
+   "kämmen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me peino por la mañana.",
+   "Ich kämme mich morgens."
+  ]
+ },
+ {
+  "id": "tenir",
+  "es": "teñir",
+  "de": [
+   "färben"
+  ],
+  "wt": "V",
+  "vt": "e→i",
+  "forms": [
+   "tiño",
+   "tiñes",
+   "tiñe",
+   "teñimos",
+   "teñís",
+   "tiñen"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero teñir el pelo.",
+   "Ich möchte die Haare färben."
+  ]
+ },
+ {
+  "id": "afeitar",
+  "es": "afeitar",
+  "de": [
+   "rasieren"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me afeito cada día.",
+   "Ich rasiere mich jeden Tag."
+  ]
+ },
+ {
+  "id": "cortarse_el_pelo",
+  "es": "cortarse el pelo",
+  "de": [
+   "sich die Haare schneiden lassen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me corto el pelo cada mes.",
+   "Ich lasse mir jeden Monat die Haare schneiden."
+  ]
+ },
+ {
+  "id": "un_poco_mas_corto",
+  "es": "un poco más corto",
+  "de": [
+   "ein bisschen kürzer"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Un poco más corto, por favor.",
+   "Ein bisschen kürzer, bitte."
+  ]
+ },
+ {
+  "id": "como_en_la_foto",
+  "es": "como en la foto",
+  "de": [
+   "wie auf dem Foto"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero el corte como en la foto.",
+   "Ich möchte den Schnitt wie auf dem Foto."
+  ]
+ },
+ {
+  "id": "igual_que_antes",
+  "es": "igual que antes",
+  "de": [
+   "wie vorher"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Igual que antes, por favor.",
+   "Wie vorher, bitte."
+  ]
+ },
+ {
+  "id": "arriba",
+  "es": "arriba",
+  "de": [
+   "oben"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Arriba más largo.",
+   "Oben länger."
+  ]
+ },
+ {
+  "id": "abajo",
+  "es": "abajo",
+  "de": [
+   "unten"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Abajo más corto.",
+   "Unten kürzer."
+  ]
+ },
+ {
+  "id": "atras",
+  "es": "atrás",
+  "de": [
+   "hinten"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Atrás más corto.",
+   "Hinten kürzer."
+  ]
+ },
+ {
+  "id": "delante",
+  "es": "delante",
+  "de": [
+   "vorn"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Delante más largo.",
+   "Vorn länger."
+  ]
+ },
+ {
+  "id": "ensenar",
+  "es": "enseñar",
+  "de": [
+   "zeigen, lehren"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17,
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te enseño el móvil.",
+   "Ich zeige dir das Handy."
+  ]
+ },
+ {
+  "id": "explicar",
+  "es": "explicar",
+  "de": [
+   "erklären"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17,
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te explico la tarifa.",
+   "Ich erkläre dir den Tarif."
+  ]
+ },
+ {
+  "id": "contestar",
+  "es": "contestar",
+  "de": [
+   "antworten"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Le contesto por mensaje.",
+   "Ich antworte ihm per Nachricht."
+  ]
+ },
+ {
+  "id": "responder",
+  "es": "responder",
+  "de": [
+   "antworten"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Respondo a la llamada.",
+   "Ich beantworte den Anruf."
+  ]
+ },
+ {
+  "id": "prestar",
+  "es": "prestar",
+  "de": [
+   "leihen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te presto mi cargador.",
+   "Ich leihe dir mein Ladegerät."
+  ]
+ },
+ {
+  "id": "regalar",
+  "es": "regalar",
+  "de": [
+   "schenken"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Le regalo un libro.",
+   "Ich schenke ihm ein Buch."
+  ]
+ },
+ {
+  "id": "ayudar_a",
+  "es": "ayudar a",
+  "de": [
+   "helfen bei"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te ayudo a instalar la aplicación.",
+   "Ich helfe dir, die App zu installieren."
+  ]
+ },
+ {
+  "id": "lo_que",
+  "es": "lo que",
+  "de": [
+   "was"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No entiendo lo que dice.",
+   "Ich verstehe nicht, was er sagt."
+  ]
+ },
+ {
+  "id": "donde_rel",
+  "es": "donde",
+  "de": [
+   "wo"
+  ],
+  "wt": "Konj",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es la oficina donde trabajo.",
+   "Es ist das Büro, in dem ich arbeite."
+  ]
+ },
+ {
+  "id": "quien_rel",
+  "es": "quien",
+  "de": [
+   "wer, der"
+  ],
+  "wt": "Pron",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ana es la chica con quien trabajo.",
+   "Ana ist das Mädchen, mit dem ich arbeite."
+  ]
+ },
+ {
+  "id": "el_que",
+  "es": "el que",
+  "de": [
+   "derjenige, der"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El que llama es mi amigo.",
+   "Der, der anruft, ist mein Freund."
+  ]
+ },
+ {
+  "id": "lo_pron",
+  "es": "lo",
+  "de": [
+   "ihn, es"
+  ],
+  "wt": "Pron",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿El móvil? Lo tengo aquí.",
+   "Das Handy? Ich habe es hier."
+  ]
+ },
+ {
+  "id": "le_pron",
+  "es": "le",
+  "de": [
+   "ihm, ihr"
+  ],
+  "wt": "Pron",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Le mando un mensaje.",
+   "Ich schicke ihm eine Nachricht."
+  ]
+ },
+ {
+  "id": "se_lo",
+  "es": "se lo",
+  "de": [
+   "ihm/ihr es"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se lo doy mañana.",
+   "Ich gebe es ihm morgen."
+  ],
+  "mn": "le lo → se lo (nie le lo)."
+ },
+ {
+  "id": "me_lo",
+  "es": "me lo",
+  "de": [
+   "mir es"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me lo envía hoy.",
+   "Er schickt es mir heute."
+  ]
+ },
+ {
+  "id": "te_lo",
+  "es": "te lo",
+  "de": [
+   "dir es"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te lo explico ahora.",
+   "Ich erkläre es dir jetzt."
+  ]
+ },
+ {
+  "id": "dimelo",
+  "es": "dímelo",
+  "de": [
+   "sag es mir"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dímelo, por favor.",
+   "Sag es mir, bitte."
+  ]
+ },
+ {
+  "id": "damelo",
+  "es": "dámelo",
+  "de": [
+   "gib es mir"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dámelo, por favor.",
+   "Gib es mir, bitte."
+  ]
+ },
+ {
+  "id": "portatil",
+  "es": "el portátil",
+  "de": [
+   "der Laptop"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El portátil está en la mesa.",
+   "Der Laptop liegt auf dem Tisch."
+  ]
+ },
+ {
+  "id": "tableta",
+  "es": "la tableta",
+  "de": [
+   "das Tablet"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo en la tableta.",
+   "Ich lese auf dem Tablet."
+  ]
+ },
+ {
+  "id": "teclado",
+  "es": "el teclado",
+  "de": [
+   "die Tastatur"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El teclado no funciona.",
+   "Die Tastatur funktioniert nicht."
+  ]
+ },
+ {
+  "id": "archivo",
+  "es": "el archivo",
+  "de": [
+   "die Datei"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Envío el archivo por correo.",
+   "Ich schicke die Datei per E-Mail."
+  ]
+ },
+ {
+  "id": "correo",
+  "es": "el correo",
+  "de": [
+   "die E-Mail, die Post"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17,
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te mando un correo.",
+   "Ich schicke dir eine E-Mail."
+  ],
+  "mn": "el correo = Post und E-Mail (el correo electrónico)."
+ },
+ {
+  "id": "enlace",
+  "es": "el enlace",
+  "de": [
+   "der Link"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te mando el enlace.",
+   "Ich schicke dir den Link."
+  ]
+ },
+ {
+  "id": "usuario",
+  "es": "el usuario",
+  "de": [
+   "der Nutzer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la usuaria",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi usuario es Jonas.",
+   "Mein Benutzername ist Jonas."
+  ]
+ },
+ {
+  "id": "pagina_web",
+  "es": "la página web",
+  "de": [
+   "die Webseite"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La página web es muy lenta.",
+   "Die Webseite ist sehr langsam."
+  ]
+ },
+ {
+  "id": "videollamada",
+  "es": "la videollamada",
+  "de": [
+   "der Videoanruf"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hacemos una videollamada.",
+   "Wir machen einen Videoanruf."
+  ]
+ },
+ {
+  "id": "mensaje_de_voz",
+  "es": "el mensaje de voz",
+  "de": [
+   "die Sprachnachricht"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te mando un mensaje de voz.",
+   "Ich schicke dir eine Sprachnachricht."
+  ]
+ },
+ {
+  "id": "imprimir",
+  "es": "imprimir",
+  "de": [
+   "drucken"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Imprimo el billete.",
+   "Ich drucke die Fahrkarte aus."
+  ]
+ },
+ {
+  "id": "impresora",
+  "es": "la impresora",
+  "de": [
+   "der Drucker"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La impresora no funciona.",
+   "Der Drucker funktioniert nicht."
+  ]
+ },
+ {
+  "id": "guardar",
+  "es": "guardar",
+  "de": [
+   "speichern, aufbewahren"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Guardo la foto en el móvil.",
+   "Ich speichere das Foto auf dem Handy."
+  ]
+ },
+ {
+  "id": "borrar",
+  "es": "borrar",
+  "de": [
+   "löschen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Borro el mensaje.",
+   "Ich lösche die Nachricht."
+  ]
+ },
+ {
+  "id": "grabar",
+  "es": "grabar",
+  "de": [
+   "aufnehmen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Grabo un mensaje de voz.",
+   "Ich nehme eine Sprachnachricht auf."
+  ]
+ },
+ {
+  "id": "turno",
+  "es": "el turno",
+  "de": [
+   "die Reihe, die Schicht"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es mi turno.",
+   "Ich bin dran."
+  ]
+ },
+ {
+  "id": "atender",
+  "es": "atender",
+  "de": [
+   "bedienen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La señora me atiende.",
+   "Die Dame bedient mich."
+  ]
+ },
+ {
+  "id": "horario_de_atencion",
+  "es": "el horario de atención",
+  "de": [
+   "die Öffnungszeiten (Amt)"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El horario de atención es de nueve a dos.",
+   "Die Öffnungszeiten sind von neun bis zwei."
+  ]
+ },
+ {
+  "id": "apartado_correos",
+  "es": "el apartado de correos",
+  "de": [
+   "das Postfach"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un apartado de correos.",
+   "Ich habe ein Postfach."
+  ]
+ },
+ {
+  "id": "carta_certificada",
+  "es": "la carta certificada",
+  "de": [
+   "das Einschreiben"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Envío una carta certificada.",
+   "Ich schicke ein Einschreiben."
+  ]
+ },
+ {
+  "id": "tijeras",
+  "es": "las tijeras",
+  "de": [
+   "die Schere"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Corto el papel con las tijeras.",
+   "Ich schneide das Papier mit der Schere."
+  ]
+ },
+ {
+  "id": "cepillo",
+  "es": "el cepillo",
+  "de": [
+   "die Bürste"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso un cepillo suave.",
+   "Ich benutze eine weiche Bürste."
+  ]
+ },
+ {
+  "id": "jabon",
+  "es": "el jabón",
+  "de": [
+   "die Seife"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los jabones",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito jabón.",
+   "Ich brauche Seife."
+  ]
+ },
+ {
+  "id": "maquillaje",
+  "es": "el maquillaje",
+  "de": [
+   "das Make-up"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso poco maquillaje.",
+   "Ich benutze wenig Make-up."
+  ]
+ },
+ {
+  "id": "perfume",
+  "es": "el perfume",
+  "de": [
+   "das Parfüm"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El perfume es caro.",
+   "Das Parfüm ist teuer."
+  ]
+ },
+ {
+  "id": "peinado",
+  "es": "el peinado",
+  "de": [
+   "die Frisur"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me gusta tu peinado.",
+   "Mir gefällt deine Frisur."
+  ]
+ },
+ {
+  "id": "pelirrojo",
+  "es": "pelirrojo",
+  "de": [
+   "rothaarig"
+  ],
+  "wt": "Adj",
+  "f": "pelirroja",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hermana es pelirroja.",
+   "Meine Schwester ist rothaarig."
+  ]
+ },
+ {
+  "id": "claro_adv",
+  "es": "claro",
+  "de": [
+   "klar"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17,
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Puedes llamar a Ana? — Claro.",
+   "Kannst du Ana anrufen? — Klar."
+  ]
+ },
+ {
+  "id": "por_supuesto",
+  "es": "por supuesto",
+  "de": [
+   "selbstverständlich"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17,
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Puedo pagar con tarjeta? — Por supuesto.",
+   "Kann ich mit Karte zahlen? — Selbstverständlich."
+  ]
+ },
+ {
+  "id": "de_acuerdo",
+  "es": "de acuerdo",
+  "de": [
+   "einverstanden"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "De acuerdo, lo hacemos así.",
+   "Einverstanden, wir machen es so."
+  ]
+ },
+ {
+  "id": "por_cierto",
+  "es": "por cierto",
+  "de": [
+   "übrigens"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Por cierto, ¿tienes mi llave?",
+   "Übrigens, hast du meinen Schlüssel?"
+  ]
+ },
+ {
+  "id": "es_que",
+  "es": "es que",
+  "de": [
+   "es ist nämlich so"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es que no tengo saldo.",
+   "Es ist nämlich so, ich habe kein Guthaben."
+  ]
+ },
+ {
+  "id": "oye",
+  "es": "oye",
+  "de": [
+   "hör mal"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Oye, ¿tienes un cargador?",
+   "Hör mal, hast du ein Ladegerät?"
+  ]
+ },
+ {
+  "id": "oiga",
+  "es": "oiga",
+  "de": [
+   "hören Sie"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Oiga, perdone, ¿tiene sellos?",
+   "Hören Sie, Entschuldigung, haben Sie Briefmarken?"
+  ]
+ },
+ {
+  "id": "mira",
+  "es": "mira",
+  "de": [
+   "schau"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mira, es muy fácil.",
+   "Schau, es ist ganz einfach."
+  ]
+ },
+ {
+  "id": "venga",
+  "es": "venga",
+  "de": [
+   "los, na gut"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Venga, vamos a casa.",
+   "Komm, gehen wir nach Hause."
+  ]
+ },
+ {
+  "id": "bueno_interj",
+  "es": "bueno (interj)",
+  "de": [
+   "also, na ja"
+  ],
+  "wt": "Interj",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Bueno, no sé.",
+   "Na ja, ich weiß nicht."
+  ]
+ },
+ {
+  "id": "quiza",
+  "es": "quizá",
+  "de": [
+   "vielleicht"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quizá sí, quizá no.",
+   "Vielleicht ja, vielleicht nein."
+  ]
+ },
+ {
+  "id": "tal_vez",
+  "es": "tal vez",
+  "de": [
+   "vielleicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tal vez mañana.",
+   "Vielleicht morgen."
+  ]
+ },
+ {
+  "id": "seguro_adj",
+  "es": "seguro (adj)",
+  "de": [
+   "sicher"
+  ],
+  "wt": "Adj",
+  "f": "segura",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Estás seguro? — Sí, seguro.",
+   "Bist du sicher? — Ja, sicher."
+  ]
+ },
+ {
+  "id": "tienda_de_moviles",
+  "es": "la tienda de móviles",
+  "de": [
+   "der Handyshop"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La tienda de móviles está cerca.",
+   "Der Handyshop ist in der Nähe."
+  ]
+ },
+ {
+  "id": "contrato_de_movil",
+  "es": "el contrato de móvil",
+  "de": [
+   "der Handyvertrag"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un contrato de móvil.",
+   "Ich habe einen Handyvertrag."
+  ]
+ },
+ {
+  "id": "paquete_correos",
+  "es": "el paquete (correos)",
+  "de": [
+   "das Paket"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Recibí un paquete.",
+   "Ich bekam ein Paket."
+  ]
+ },
+ {
+  "id": "peso_paquete",
+  "es": "el peso del paquete",
+  "de": [
+   "das Paketgewicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El peso del paquete es dos kilos.",
+   "Das Paketgewicht beträgt zwei Kilo."
+  ]
+ },
+ {
+  "id": "cita_peluqueria",
+  "es": "la cita en la peluquería",
+  "de": [
+   "der Friseurtermin"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   22
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo cita en la peluquería.",
+   "Ich habe einen Friseurtermin."
+  ]
+ },
+ {
+  "id": "senor",
+  "es": "el señor",
+  "de": [
+   "der Herr"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la señora",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   18
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El señor espera en la cola.",
+   "Der Herr wartet in der Schlange."
+  ],
+  "mn": "señor/señora: höfliche Anrede, auch Herr/Frau."
+ },
+ {
+  "id": "pila",
+  "es": "la pila",
+  "de": [
+   "die Batterie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K8",
+  "scen": [
+   17
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito pilas nuevas.",
+   "Ich brauche neue Batterien."
+  ],
+  "ff": "Nicht „Pille“: la pila = Batterie. Die Pille heißt la pastilla."
+ }
+]

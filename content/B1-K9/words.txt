@@ -1,0 +1,296 @@
+# ---- Behördengang (27)
+el ayuntamiento | das Rathaus | N | 27 | El ayuntamiento está en la plaza. | Das Rathaus ist am Platz.
+la administración | die Verwaltung | N | 27 | La administración abre a las nueve. | Die Verwaltung öffnet um neun.
+el trámite | der Behördengang, Vorgang | N | 27 | El trámite tarda una semana. | Der Vorgang dauert eine Woche.
+el formulario | das Formular | N | 27 | Tengo que rellenar el formulario. | Ich muss das Formular ausfüllen.
+la solicitud | der Antrag | N | 27 | Presento la solicitud mañana. | Ich reiche den Antrag morgen ein.
+el empadronamiento | die Anmeldung beim Einwohnermeldeamt | N | 27 | Necesito el empadronamiento. | Ich brauche die Meldebescheinigung. | t | mn=el padrón = Melderegister; Pflicht beim Umzug.
+el padrón | das Melderegister | N | 27 | Estoy en el padrón de Valencia. | Ich bin in Valencia gemeldet. | t
+el DNI | der Personalausweis (ES) | N | 27 | Necesito mi DNI. | Ich brauche meinen Ausweis. | t
+el NIE | die Ausländeridentifikationsnummer | N | 27 | Necesito el NIE para el contrato. | Ich brauche die NIE für den Vertrag. | t | mn=NIE = número de identidad de extranjero.
+la cita previa | der Termin (vorab) | Ch | 27 | Pido cita previa por internet. | Ich vereinbare online einen Termin. | id=cita_previa
+el funcionario | der Beamte | N | 27 | El funcionario me atiende. | Der Beamte bedient mich. | f=la funcionaria
+la tasa | die Gebühr | N | 27 | La tasa cuesta diez euros. | Die Gebühr kostet zehn Euro.
+el impuesto | die Steuer | N | 27 | Pago los impuestos cada año. | Ich zahle jedes Jahr Steuern.
+el justificante | der Nachweis | N | 27 | Necesito un justificante de pago. | Ich brauche einen Zahlungsnachweis.
+la copia | die Kopie | N | 27 | Traigo una copia del pasaporte. | Ich bringe eine Kopie des Reisepasses mit.
+el original | das Original | N | 27 | Necesito el original. | Ich brauche das Original. | pl=los originales
+la fotocopia | die Fotokopie | N | 27 | Hago una fotocopia del contrato. | Ich mache eine Fotokopie des Vertrags.
+el plazo | die Frist | N | 27 | El plazo termina el viernes. | Die Frist endet am Freitag.
+la fecha límite | die Abgabefrist | Ch | 27 | La fecha límite es mañana. | Die Frist ist morgen. | id=fecha_limite
+la resolución | der Bescheid | N | 27 | La resolución llega por correo. | Der Bescheid kommt per Post. | pl=las resoluciones | t
+el permiso | die Erlaubnis | N | 27 | Necesito un permiso. | Ich brauche eine Erlaubnis.
+la residencia | die Aufenthaltsgenehmigung, der Wohnsitz | N | 27 | Solicito la residencia. | Ich beantrage die Aufenthaltsgenehmigung.
+el visado | das Visum | N | 27 | No necesito visado. | Ich brauche kein Visum.
+la comisaría | die Polizeiwache | N | 27 | La comisaría está cerca. | Die Polizeiwache ist in der Nähe.
+la denuncia | die Anzeige | N | 27 | Pongo una denuncia. | Ich erstatte Anzeige.
+el registro | das Register, die Anmeldung | N | 27 | El registro está abierto. | Die Anmeldung ist offen.
+la firma | die Unterschrift | N | 27 | Falta tu firma. | Deine Unterschrift fehlt. | ff=Nicht „Firma“: la firma = Unterschrift. Die Firma heißt la empresa.
+el expediente | die Akte | N | 27 | El expediente está en la oficina. | Die Akte ist im Büro.
+la reclamación | die Beschwerde, der Einspruch | N | 27 | Hago una reclamación. | Ich lege Beschwerde ein. | pl=las reclamaciones
+la notificación | die Benachrichtigung | N | 27 | Recibí la notificación. | Ich bekam die Benachrichtigung. | pl=las notificaciones
+la respuesta | die Antwort | N | 27 | La respuesta tarda un mes. | Die Antwort dauert einen Monat.
+la espera | das Warten | N | 27 | La espera es larga. | Das Warten ist lang.
+la antelación | der Vorlauf | N | 27 | Pido cita con antelación. | Ich frage den Termin rechtzeitig an. | mn=con antelación = rechtzeitig.
+el requisito | die Voraussetzung | N | 27 | Hay tres requisitos. | Es gibt drei Voraussetzungen.
+la sede electrónica | das Online-Amt | Ch | 27 | Hago el trámite en la sede electrónica. | Ich erledige es im Online-Amt. | id=sede_electronica
+la clave | das Passwort, der Schlüssel | N | 27 | No recuerdo la clave. | Ich erinnere mich nicht an das Passwort.
+el código | der Code | N | 27 | Tengo el código en el móvil. | Ich habe den Code auf dem Handy.
+la foto de carné | das Passfoto | Ch | 27 | Necesito una foto de carné. | Ich brauche ein Passfoto. | id=foto_de_carne
+inscribirse | sich anmelden | V | 27,39 | Me inscribo en el registro. | Ich melde mich im Register an.
+empadronarse | sich anmelden (Wohnsitz) | V | 27 | Quiero empadronarme en Valencia. | Ich möchte mich in Valencia anmelden. | fm=empadronarme | t
+tramitar | bearbeiten | V | 27 | Van a tramitar la solicitud. | Man wird den Antrag bearbeiten.
+rellenar | ausfüllen | V | 27 | Relleno el formulario. | Ich fülle das Formular aus.
+presentar | einreichen, vorstellen | V | 27 | Presento los documentos. | Ich reiche die Unterlagen ein.
+aportar | beibringen | V | 27 | Tengo que aportar un justificante. | Ich muss einen Nachweis beibringen.
+adjuntar | anhängen | V | 27 | Adjunto una copia. | Ich hänge eine Kopie an.
+sellar | stempeln | V | 27 | Hay que sellar el documento. | Das Dokument muss gestempelt werden.
+renovar | verlängern, erneuern | V | 27 | Quiero renovar el pasaporte. | Ich möchte den Pass erneuern. | vt=o→ue
+caducar | ablaufen | V | 27 | El pasaporte caduca en mayo. | Der Pass läuft im Mai ab.
+cumplir | erfüllen | V | 27 | Cumplo todos los requisitos. | Ich erfülle alle Voraussetzungen.
+reclamar | reklamieren | V | 27 | Voy a reclamar. | Ich werde reklamieren.
+recurrir | Einspruch einlegen | V | 27 | Podría recurrir la resolución. | Ich könnte Einspruch einlegen.
+notificar | mitteilen | V | 27 | Me notificarán la respuesta. | Man wird mir die Antwort mitteilen.
+vigente | gültig | Adj | 27 | El carné está vigente. | Der Ausweis ist gültig. | fm=vigentes
+válido | gültig | Adj | 27 | El billete es válido un mes. | Die Fahrkarte gilt einen Monat. | f=válida
+caducado | abgelaufen | Adj | 27 | El pasaporte está caducado. | Der Pass ist abgelaufen. | f=caducada
+obligatorio | verpflichtend | Adj | 27 | La cita previa es obligatoria. | Der Termin ist Pflicht. | f=obligatoria
+gratuito | kostenlos | Adj | 27 | El trámite es gratuito. | Der Vorgang ist kostenlos. | f=gratuita
+oficial | amtlich | Adj | 27 | Es un documento oficial. | Es ist ein amtliches Dokument. | fm=oficiales
+estar atendido | bedient werden | Ch | 27 | ¿Ya está atendido? | Werden Sie schon bedient? | id=estar_atendido
+a partir de | ab | Ch | 27 | A partir de mañana abre a las nueve. | Ab morgen öffnet es um neun. | id=a_partir_de
+dentro de (Zeit) | in (zeitlich) | Ch | 27 | Dentro de una semana tendré la respuesta. | In einer Woche habe ich die Antwort. | id=dentro_de_tiempo
+pasado mañana | übermorgen | Ch | 27 | Pasado mañana tengo cita. | Übermorgen habe ich einen Termin. | id=pasado_manana
+la semana que viene | nächste Woche | Ch | 27 | La semana que viene voy al ayuntamiento. | Nächste Woche gehe ich zum Rathaus. | id=semana_que_viene
+el mes que viene | nächsten Monat | Ch | 27 | El mes que viene renuevo el pasaporte. | Nächsten Monat erneuere ich den Pass. | id=mes_que_viene
+en el futuro | in Zukunft | Ch | 27 | En el futuro hará el trámite en línea. | In Zukunft wird er es online erledigen. | id=en_el_futuro
+el futuro | die Zukunft | N | 27 | El futuro es importante. | Die Zukunft ist wichtig.
+seguramente | wahrscheinlich | Adv | 27 | Seguramente llegará mañana. | Es kommt wahrscheinlich morgen. 
+probablemente | vermutlich | Adv | 27 | Probablemente tardará un mes. | Es dauert vermutlich einen Monat.
+posiblemente | möglicherweise | Adv | 27 | Posiblemente tardará mucho. | Möglicherweise dauert es lange.
+de momento | im Moment | Ch | 27 | De momento no tengo respuesta. | Im Moment habe ich keine Antwort. | id=de_momento
+por ahora | vorerst | Ch | 27 | Por ahora está bien. | Vorerst ist es gut. | id=por_ahora
+supongo que | ich nehme an, dass | Ch | 27 | Supongo que tardará. | Ich nehme an, dass es dauert. | id=supongo_que
+suponer | annehmen | V | 27 | Supongo que llegará tarde. | Ich nehme an, dass er spät kommt. | fm=supongo,supones,supone,suponemos,suponen
+prometer | versprechen | V | 27 | Te prometo que llegaré a tiempo. | Ich verspreche dir, dass ich rechtzeitig komme.
+depender | abhängen | V | 27 | Depende del funcionario. | Es hängt vom Beamten ab.
+depende | es kommt darauf an | Ch | 27 | ¿Cuánto tarda? — Depende. | Wie lange dauert es? — Es kommt darauf an. | id=depende
+# ---- Reparatur in der Mietwohnung (28)
+el grifo | der Wasserhahn | N | 28 | El grifo gotea. | Der Wasserhahn tropft.
+la fuga | das Leck | N | 28 | Hay una fuga de agua. | Es gibt ein Wasserleck.
+la gotera | die undichte Stelle | N | 28 | Hay una gotera en el techo. | In der Decke gibt es eine undichte Stelle.
+la humedad | die Feuchtigkeit | N | 28 | Hay humedad en la pared. | An der Wand ist Feuchtigkeit.
+el moho | der Schimmel | N | 28 | Hay moho en el baño. | Im Bad ist Schimmel.
+la tubería | das Rohr | N | 28 | La tubería está rota. | Das Rohr ist kaputt.
+el fontanero | der Klempner | N | 28 | Llamo al fontanero. | Ich rufe den Klempner an. | f=la fontanera
+el electricista | der Elektriker | N | 28 | El electricista viene mañana. | Der Elektriker kommt morgen. | f=la electricista
+el técnico | der Techniker | N | 28 | El técnico revisa la caldera. | Der Techniker prüft den Kessel. | f=la técnica
+el presupuesto | der Kostenvoranschlag | N | 28 | Pido un presupuesto. | Ich frage einen Kostenvoranschlag an.
+la reparación | die Reparatur | N | 28 | La reparación cuesta cien euros. | Die Reparatur kostet hundert Euro. | pl=las reparaciones
+el desperfecto | der Schaden | N | 28 | Hay un desperfecto en la pared. | Es gibt einen Schaden an der Wand.
+el enchufe | die Steckdose | N | 28 | El enchufe no funciona. | Die Steckdose funktioniert nicht.
+el interruptor | der Schalter | N | 28 | El interruptor está roto. | Der Schalter ist kaputt. | pl=los interruptores
+la persiana | der Rollladen | N | 28 | La persiana no sube. | Der Rollladen geht nicht hoch.
+la cerradura | das Schloss | N | 28 | La cerradura está rota. | Das Schloss ist kaputt.
+la caldera | der Heizkessel | N | 28 | La caldera no funciona. | Der Heizkessel funktioniert nicht.
+el radiador | der Heizkörper | N | 28 | El radiador está frío. | Der Heizkörper ist kalt. | pl=los radiadores
+el calentador | der Boiler | N | 28 | El calentador está estropeado. | Der Boiler ist kaputt.
+el inodoro | die Toilette (Becken) | N | 28 | El inodoro está atascado. | Die Toilette ist verstopft.
+el lavabo | das Waschbecken | N | 28 | El lavabo está sucio. | Das Waschbecken ist schmutzig.
+el desagüe | der Abfluss | N | 28 | El desagüe está atascado. | Der Abfluss ist verstopft.
+atascado | verstopft | Adj | 28 | La ducha está atascada. | Die Dusche ist verstopft. | f=atascada
+el atasco | die Verstopfung, der Stau | N | 28 | Hay un atasco en la tubería. | Das Rohr ist verstopft.
+el olor | der Geruch | N | 28 | Hay mal olor en el baño. | Im Bad riecht es schlecht. | pl=los olores
+la mancha | der Fleck | N | 28 | Hay una mancha en el techo. | An der Decke ist ein Fleck.
+la pintura | die Farbe, das Gemälde | N | 28 | La pintura de la pared está vieja. | Die Wandfarbe ist alt.
+el techo | die Decke | N | 28 | El techo tiene una mancha. | Die Decke hat einen Fleck.
+la grieta | der Riss | N | 28 | Hay una grieta en la pared. | In der Wand ist ein Riss.
+el agujero | das Loch | N | 28 | Hay un agujero en el suelo. | Im Boden ist ein Loch.
+el daño | der Schaden | N | 28 | El daño es pequeño. | Der Schaden ist klein.
+el mantenimiento | die Wartung | N | 28 | El mantenimiento es del propietario. | Die Wartung ist Sache des Eigentümers.
+la garantía | die Garantie | N | 28 | La caldera tiene garantía. | Der Kessel hat Garantie.
+la responsabilidad | die Verantwortung | N | 28 | Es responsabilidad del propietario. | Es ist Verantwortung des Eigentümers. | pl=las responsabilidades
+el casero | der Vermieter | N | 28 | Llamo al casero. | Ich rufe den Vermieter an. | f=la casera
+el apagón | der Stromausfall | N | 28 | Hubo un apagón anoche. | Letzte Nacht gab es einen Stromausfall.
+la corriente | der Strom, die Strömung | N | 28 | No hay corriente. | Es gibt keinen Strom.
+dañado | beschädigt | Adj | 28 | La pared está dañada. | Die Wand ist beschädigt. | f=dañada
+reparar | reparieren | V | 28 | El técnico va a reparar la caldera. | Der Techniker wird den Kessel reparieren.
+sustituir | ersetzen | V | 28 | Hay que sustituir el grifo. | Man muss den Wasserhahn ersetzen. | fm=sustituyo,sustituyes,sustituye,sustituimos,sustituyen
+revisar | prüfen | V | 28 | Voy a revisar la tubería. | Ich werde das Rohr prüfen.
+gotear | tropfen | V | 28 | El grifo gotea. | Der Wasserhahn tropft.
+oler | riechen | V | 28 | Huele mal. | Es riecht schlecht. | vt=o→ue | fm=huelo,hueles,huele,olemos,huelen
+pintar | streichen, malen | V | 28 | Voy a pintar la pared. | Ich werde die Wand streichen.
+romperse | kaputtgehen | V | 28 | Se rompió la persiana. | Der Rollladen ging kaputt.
+estropearse | kaputtgehen | V | 28 | Se ha estropeado la caldera. | Der Kessel ist kaputtgegangen.
+atascarse | verstopfen | V | 28 | Se atascó el desagüe. | Der Abfluss verstopfte.
+hacerse cargo | sich kümmern | Ch | 28 | El casero se hará cargo. | Der Vermieter wird sich kümmern. | id=hacerse_cargo
+cuanto antes | so bald wie möglich | Ch | 28 | Venga cuanto antes, por favor. | Kommen Sie bitte so bald wie möglich. | id=cuanto_antes
+lo antes posible | so schnell wie möglich | Ch | 28 | Necesito el técnico lo antes posible. | Ich brauche den Techniker so schnell wie möglich. | id=lo_antes_posible
+desde que | seit (Zeitpunkt) | Ch | 28 | Desde que llegué, no funciona. | Seit ich ankam, funktioniert es nicht. | id=desde_que
+hace una semana que | seit einer Woche | Ch | 28 | Hace una semana que no hay agua caliente. | Seit einer Woche gibt es kein warmes Wasser. | id=hace_que
+agua caliente | warmes Wasser | Ch | 28 | No hay agua caliente. | Es gibt kein warmes Wasser. | id=agua_caliente
+pasar a ver | vorbeikommen | Ch | 28 | ¿Puede pasar mañana? | Können Sie morgen vorbeikommen? | id=pasar_a_ver
+# ---- Kurs und Weiterbildung (39)
+la matrícula (curso) | die Einschreibung | N | 39 | La matrícula está abierta. | Die Einschreibung ist offen. | id=matricula_curso
+matricularse | sich einschreiben | V | 39 | Quiero matricularme en el curso. | Ich möchte mich für den Kurs einschreiben. | fm=matricularme
+la inscripción | die Anmeldung | N | 39 | La inscripción termina el viernes. | Die Anmeldung endet am Freitag. | pl=las inscripciones
+el diploma | das Diplom | N | 39 | Recibí el diploma. | Ich bekam das Diplom.
+la academia | die Sprachschule, Akademie | N | 39 | Estudio en una academia. | Ich lerne in einer Sprachschule. | ff=la academia ist meist eine private Sprach- oder Nachhilfeschule, keine Akademie.
+la escuela de idiomas | die Sprachschule | Ch | 39 | La escuela de idiomas es grande. | Die Sprachschule ist groß. | id=escuela_de_idiomas
+el grupo | die Gruppe | N | 39 | Mi grupo tiene diez alumnos. | Meine Gruppe hat zehn Schüler.
+el alumno | der Schüler | N | 39 | Los alumnos son muy simpáticos. | Die Schüler sind sehr nett. | f=la alumna
+la duración | die Dauer | N | 39 | La duración del curso es tres meses. | Die Dauer des Kurses beträgt drei Monate.
+el máster | der Master | N | 39 | Quiero hacer un máster. | Ich möchte einen Master machen. | pl=los másteres
+la historia | die Geschichte | N | 39 | Me gusta la historia. | Ich mag Geschichte.
+la asignatura | das Fach | N | 39 | Mi asignatura es la historia. | Mein Fach ist Geschichte.
+el examen | die Prüfung | N | 39 | El examen es el lunes. | Die Prüfung ist am Montag. | pl=los exámenes
+la nota | die Note | N | 39 | Saqué una nota muy buena. | Ich bekam eine sehr gute Note.
+el temario | der Lehrplan | N | 39 | El temario es muy largo. | Der Lehrplan ist sehr lang. | t
+los apuntes | die Mitschrift | N | 39 | Tengo los apuntes en el móvil. | Ich habe die Mitschrift auf dem Handy. | g=m | na | id=apuntes
+la tarea | die Aufgabe | N | 39 | La tarea es fácil. | Die Aufgabe ist leicht.
+los deberes | die Hausaufgaben | N | 39 | Hago los deberes por la tarde. | Ich mache nachmittags die Hausaufgaben. | g=m | na | id=deberes
+el aula | der Klassenraum | N | 39 | El aula es muy grande. | Der Klassenraum ist sehr groß. | g=f | pl=las aulas | mn=el aula (f): betontes a.
+la biblioteca | die Bibliothek | N | 39 | Estudio en la biblioteca. | Ich lerne in der Bibliothek. | ff=la biblioteca = Bibliothek; la librería = Buchhandlung.
+la plataforma | die Plattform | N | 39 | La plataforma es muy fácil. | Die Plattform ist sehr einfach.
+el aprendizaje | das Lernen | N | 39 | El aprendizaje es lento. | Das Lernen ist langsam.
+la conversación | das Gespräch | N | 39 | Practico la conversación. | Ich übe das Gespräch. | pl=las conversaciones
+la gramática | die Grammatik | N | 39 | La gramática es difícil. | Die Grammatik ist schwierig.
+el vocabulario | der Wortschatz | N | 39 | Aprendo vocabulario nuevo. | Ich lerne neuen Wortschatz.
+la pronunciación | die Aussprache | N | 39 | Mi pronunciación mejora. | Meine Aussprache wird besser. | pl=las pronunciaciones
+la comprensión | das Verstehen | N | 39 | La comprensión oral es difícil. | Das Hörverstehen ist schwierig.
+la expresión | der Ausdruck | N | 39 | La expresión escrita es difícil. | Das Schreiben ist schwierig. | pl=las expresiones
+el objetivo | das Ziel | N | 39 | Mi objetivo es hablar bien. | Mein Ziel ist, gut zu sprechen.
+la meta | das Ziel | N | 39 | Mi meta es hablar bien. | Mein Ziel ist, gut zu sprechen.
+el interés | das Interesse | N | 39 | Tengo interés por la historia. | Ich interessiere mich für Geschichte. | pl=los intereses
+el esfuerzo | die Anstrengung | N | 39 | Hace falta mucho esfuerzo. | Es braucht viel Anstrengung.
+la constancia | die Ausdauer | N | 39 | La constancia es importante. | Ausdauer ist wichtig.
+aprobar | bestehen | V | 39 | Quiero aprobar el examen. | Ich möchte die Prüfung bestehen. | vt=o→ue
+suspender | durchfallen | V | 39 | No quiero suspender. | Ich will nicht durchfallen.
+repasar | wiederholen | V | 39 | Repaso el vocabulario. | Ich wiederhole die Vokabeln.
+practicar | üben | V | 39 | Practico español cada día. | Ich übe jeden Tag Spanisch.
+esforzarse | sich anstrengen | V | 39 | Me esfuerzo mucho. | Ich strenge mich sehr an. | vt=o→ue
+presencial | in Präsenz | Adj | 39 | El curso es presencial. | Der Kurs ist Präsenz. | fm=presenciales
+a distancia | im Fernstudium | Ch | 39 | Estudio a distancia. | Ich studiere im Fernstudium. | id=a_distancia
+en línea | online | Ch | 39 | El curso es en línea. | Der Kurs ist online. | id=en_linea
+intensivo | intensiv | Adj | 39 | Es un curso intensivo. | Es ist ein Intensivkurs. | f=intensiva
+oral | mündlich | Adj | 39 | El examen oral es mañana. | Die mündliche Prüfung ist morgen. | fm=orales
+escrito | schriftlich | Adj | 39 | El examen escrito es difícil. | Die schriftliche Prüfung ist schwierig. | f=escrita
+principiante (adj) | Anfänger- | Adj | 39 | Es un curso para principiantes. | Es ist ein Anfängerkurs. | fm=principiantes | id=principiante_adj
+me gustaría | ich möchte (gern) | Ch | 39 | Me gustaría hacer un curso. | Ich würde gern einen Kurs machen. | id=me_gustaria
+podría | ich könnte | Ch | 39 | ¿Podría repetir, por favor? | Könnten Sie das bitte wiederholen? | id=podria
+querría | ich möchte | Ch | 39 | Querría un café, por favor. | Ich möchte einen Kaffee, bitte. | id=querria
+sería | wäre | Ch | 39 | Sería mejor por la tarde. | Es wäre besser nachmittags. | id=seria
+tendría | hätte | Ch | 39 | Tendría que repasar más. | Ich müsste mehr wiederholen. | id=tendria
+la información | die Information | N | 39 | Necesito más información. | Ich brauche mehr Informationen.
+informarse | sich informieren | V | 39 | Me informo en la academia. | Ich informiere mich in der Akademie.
+hace falta | man braucht | Ch | 39 | Hace falta repasar. | Man muss wiederholen. | id=hace_falta
+valer la pena | sich lohnen | Ch | 39 | Vale la pena estudiar. | Es lohnt sich zu lernen. | id=valer_la_pena
+# ---- Allgemeinwortschatz B1 (zu 27/28/39)
+lograr | erreichen, schaffen | V | 27 | Logré renovar el pasaporte. | Ich schaffte es, den Pass zu erneuern.
+ocurrir | passieren | V | 28 | ¿Qué ocurrió ayer? | Was passierte gestern?
+suceder | geschehen | V | 28 | Eso sucedió el lunes. | Das geschah am Montag.
+mantener | halten, aufrechterhalten | V | 28 | Mantengo la casa limpia. | Ich halte das Haus sauber. | vt=e→ie | fm=mantengo,mantienes,mantiene,mantenemos,mantienen
+obtener | erhalten | V | 27 | Obtengo el permiso mañana. | Ich bekomme die Erlaubnis morgen. | fm=obtengo,obtienes,obtiene,obtenemos,obtienen
+permitir | erlauben | V | 27 | No permiten fumar. | Man erlaubt kein Rauchen.
+prohibir | verbieten | V | 27 | Prohíben hacer ruido. | Man verbietet Lärm. | fm=prohíbo,prohíbes,prohíbe,prohíben
+obligar | zwingen | V | 27 | Me obligan a pagar. | Man zwingt mich zu zahlen.
+evitar | vermeiden | V | 28 | Quiero evitar problemas. | Ich will Probleme vermeiden.
+aprovechar | nutzen | V | 39 | Aprovecho el tiempo. | Ich nutze die Zeit.
+resolver | lösen | V | 28 | Quiero resolver el problema. | Ich will das Problem lösen. | vt=o→ue
+solucionar | lösen | V | 28 | El técnico soluciona la avería. | Der Techniker behebt den Defekt.
+encargarse de | sich kümmern um | Ch | 28 | Me encargo de la reparación. | Ich kümmere mich um die Reparatur. | id=encargarse_de | fm=encargo
+tratar de | versuchen | Ch | 27 | Trato de llegar a tiempo. | Ich versuche, rechtzeitig zu kommen. | id=tratar_de | fm=trato
+crear | schaffen | V | 39 | Creo un archivo nuevo. | Ich erstelle eine neue Datei.
+construir | bauen | V | 28 | Van a construir un edificio nuevo. | Man wird ein neues Gebäude bauen. | fm=construyo,construyes,construye,construimos,construyen
+aumentar | steigen, erhöhen | V | 27 | El precio aumenta. | Der Preis steigt.
+disminuir | sinken | V | 27 | El número disminuye. | Die Zahl sinkt. | fm=disminuyo,disminuyes,disminuye,disminuimos,disminuyen
+convertirse en | werden zu | Ch | 39 | Quiero convertirme en ingeniero. | Ich will Ingenieur werden. | id=convertirse_en | fm=convertirme
+resultar | sich herausstellen | V | 28 | Resultó muy caro. | Es stellte sich als sehr teuer heraus.
+considerar | betrachten | V | 27 | Considero que es importante. | Ich halte es für wichtig.
+opinar | meinen | V | 39 | ¿Qué opinas? | Was meinst du?
+imaginar | sich vorstellen | V | 39 | Imagino que sí. | Ich nehme an, ja.
+dudar | zweifeln | V | 27 | Dudo mucho. | Ich zweifle sehr.
+confiar | vertrauen | V | 28 | Confío en el técnico. | Ich vertraue dem Techniker. | fm=confío,confías,confía,confiamos,confían
+negar | verneinen | V | 27 | Niego el problema. | Ich bestreite das Problem. | vt=e→ie
+admitir | zugeben | V | 28 | Admito el problema. | Ich gebe das Problem zu.
+reconocer | erkennen, anerkennen | V | 28 | Reconozco el problema. | Ich erkenne das Problem. | fm=reconozco,reconoces,reconoce,reconocemos,reconocen
+descubrir | entdecken | V | 28 | Descubrí una fuga. | Ich entdeckte ein Leck. | fm=descubierto
+darse cuenta | merken | Ch | 28 | Me di cuenta del problema. | Ich bemerkte das Problem. | id=darse_cuenta
+notar | bemerken | V | 28 | Noto mucha humedad. | Ich merke viel Feuchtigkeit.
+elegir | wählen | V | 39 | Quiero elegir un curso. | Ich will einen Kurs wählen. | vt=e→i
+decidir | entscheiden | V | 39 | Decido ir al curso. | Ich entscheide, zum Kurs zu gehen.
+comparar | vergleichen | V | 39 | Comparo los precios. | Ich vergleiche die Preise.
+contactar | kontaktieren | V | 27 | Contacto con la agencia. | Ich kontaktiere die Agentur.
+escuchar | zuhören | V | 39 | Escucho la conversación. | Ich höre das Gespräch.
+el asunto | die Angelegenheit | N | 27 | Es un asunto importante. | Es ist eine wichtige Angelegenheit.
+la cuestión | die Frage, Sache | N | 27 | Es una cuestión de tiempo. | Es ist eine Frage der Zeit.
+la situación | die Situation | N | 27 | La situación es difícil. | Die Situation ist schwierig. | pl=las situaciones
+la razón | der Grund, die Vernunft | N | 28 | Tienes razón. | Du hast Recht. | pl=las razones | mn=tener razón = Recht haben.
+el motivo | der Grund | N | 27 | ¿Cuál es el motivo? | Was ist der Grund?
+la causa | die Ursache | N | 28 | No sé la causa. | Ich kenne die Ursache nicht.
+el resultado | das Ergebnis | N | 39 | El resultado es bueno. | Das Ergebnis ist gut.
+la solución | die Lösung | N | 28 | Tengo una solución. | Ich habe eine Lösung. | pl=las soluciones
+la posibilidad | die Möglichkeit | N | 27 | Hay otra posibilidad. | Es gibt eine andere Möglichkeit.
+la oportunidad | die Gelegenheit | N | 39 | Es una buena oportunidad. | Es ist eine gute Gelegenheit.
+el riesgo | das Risiko | N | 28 | Hay riesgo de humedad. | Es besteht Feuchtigkeitsrisiko.
+la ventaja | der Vorteil | N | 39 | Una ventaja es el precio. | Ein Vorteil ist der Preis.
+la desventaja | der Nachteil | N | 39 | Una desventaja es la distancia. | Ein Nachteil ist die Entfernung.
+la diferencia | der Unterschied | N | 39 | Hay mucha diferencia. | Es gibt einen großen Unterschied.
+el cambio | die Änderung, der Wechsel | N | 27 | Hay un cambio de horario. | Es gibt eine Zeitänderung.
+el proceso | der Prozess | N | 27 | El proceso es lento. | Der Prozess ist langsam.
+el servicio | der Service, die Dienstleistung | N | 28 | El servicio es muy bueno. | Der Service ist sehr gut.
+el uso | die Nutzung | N | 28 | El uso del ascensor es gratuito. | Die Nutzung des Aufzugs ist kostenlos.
+el tipo | die Art | N | 39 | ¿Qué tipo de curso es? | Was für ein Kurs ist es?
+la manera | die Art und Weise | N | 28 | De esta manera es más fácil. | So ist es einfacher.
+el caso | der Fall | N | 27 | En este caso es gratis. | In diesem Fall ist es gratis. | mn=en caso de = im Fall von.
+el hecho | die Tatsache | N | 27 | Es un hecho. | Das ist eine Tatsache.
+la parte | der Teil | N | 28 | Una parte está rota. | Ein Teil ist kaputt.
+el miembro | das Mitglied | N | 39 | Soy miembro del grupo. | Ich bin Mitglied der Gruppe. | f=la miembro
+el espacio | der Raum, Platz | N | 28 | No hay espacio. | Es gibt keinen Platz.
+el tamaño | die Größe | N | 28 | El tamaño es pequeño. | Die Größe ist klein.
+la cantidad | die Menge | N | 28 | Una cantidad grande de agua. | Eine große Menge Wasser. | pl=las cantidades
+el total | die Gesamtsumme | N | 27 | El total son cien euros. | Insgesamt sind es hundert Euro.
+posible | möglich | Adj | 27 | Es posible pedir cita. | Es ist möglich, einen Termin zu machen. | fm=posibles
+imposible | unmöglich | Adj | 27 | Es imposible llegar a tiempo. | Es ist unmöglich, rechtzeitig zu kommen. | fm=imposibles
+necesario | nötig | Adj | 27 | Es necesario firmar. | Es ist nötig zu unterschreiben. | f=necesaria
+útil | nützlich | Adj | 39 | El curso es muy útil. | Der Kurs ist sehr nützlich. | fm=útiles
+peligroso | gefährlich | Adj | 28 | La caldera es peligrosa. | Der Kessel ist gefährlich. | f=peligrosa
+raro | seltsam | Adj | 28 | Es muy raro. | Das ist sehr seltsam. | f=rara
+extraño | fremd, seltsam | Adj | 28 | Huele de manera extraña. | Es riecht seltsam. | f=extraña
+normal | normal | Adj | 27 | Es normal esperar. | Es ist normal zu warten. | fm=normales
+especial | besonders | Adj | 39 | Es un curso especial. | Es ist ein besonderer Kurs. | fm=especiales
+general | allgemein | Adj | 27 | La información es general. | Die Information ist allgemein. | fm=generales
+principal | Haupt- | Adj | 27 | La puerta principal está abierta. | Die Haupttür ist offen. | fm=principales
+real | wirklich | Adj | 27 | El problema es real. | Das Problem ist real. | fm=reales
+verdadero | wahr | Adj | 27 | La respuesta es verdadera. | Die Antwort ist wahr. | f=verdadera
+falso | falsch | Adj | 27 | El documento es falso. | Das Dokument ist gefälscht. | f=falsa
+correcto | richtig | Adj | 39 | La respuesta es correcta. | Die Antwort ist richtig. | f=correcta
+incorrecto | falsch | Adj | 39 | La respuesta es incorrecta. | Die Antwort ist falsch. | f=incorrecta
+vacío | leer | Adj | 28 | El piso está vacío. | Die Wohnung ist leer. | f=vacía
+pesado | schwer, lästig | Adj | 28 | La caja es muy pesada. | Die Kiste ist sehr schwer. | f=pesada
+sin embargo | jedoch | Ch | 27 | Es caro; sin embargo, es bueno. | Es ist teuer, aber gut. | id=sin_embargo
+por lo tanto | deshalb | Ch | 27 | Hay retraso; por lo tanto, espero. | Es gibt Verspätung, deshalb warte ich. | id=por_lo_tanto
+es decir | das heißt | Ch | 27 | Es gratis, es decir, no pago. | Es ist gratis, das heißt, ich zahle nicht. | id=es_decir
+por ejemplo | zum Beispiel | Ch | 27 | Por ejemplo, el DNI. | Zum Beispiel der Ausweis. | id=por_ejemplo
+en cambio | dagegen | Ch | 39 | Yo, en cambio, prefiero la tarde. | Ich dagegen bevorzuge den Nachmittag. | id=en_cambio
+aunque | obwohl | Kj | 28 | Aunque es caro, lo compro. | Obwohl es teuer ist, kaufe ich es.
+a pesar de | trotz | Ch | 28 | A pesar del ruido, duermo bien. | Trotz des Lärms schlafe ich gut. | id=a_pesar_de
+gracias a | dank | Ch | 39 | Gracias a ti, aprobé. | Dank dir habe ich bestanden. | id=gracias_a
+según | laut, gemäß | Pr | 27 | Según el contrato, pago cien euros. | Laut Vertrag zahle ich hundert Euro.
+en cuanto a | was ... betrifft | Ch | 27 | En cuanto al precio, es bueno. | Was den Preis betrifft, ist er gut. | id=en_cuanto_a
+por un lado | einerseits | Ch | 39 | Por un lado es caro. | Einerseits ist es teuer. | id=por_un_lado
+por otro lado | andererseits | Ch | 39 | Por otro lado, es muy bueno. | Andererseits ist es sehr gut. | id=por_otro_lado
+en primer lugar | erstens | Ch | 27 | En primer lugar, necesito el DNI. | Erstens brauche ich den Ausweis. | id=en_primer_lugar
+por último | zuletzt | Ch | 27 | Por último, firmo el formulario. | Zuletzt unterschreibe ich das Formular. | id=por_ultimo
+así que | also, deshalb | Ch | 27 | Es tarde, así que me voy. | Es ist spät, also gehe ich. | id=asi_que
+de todas formas | auf jeden Fall | Ch | 28 | De todas formas, llamo al casero. | Auf jeden Fall rufe ich den Vermieter an. | id=de_todas_formas
+en realidad | in Wirklichkeit | Ch | 28 | En realidad, no es grave. | In Wirklichkeit ist es nicht schlimm. | id=en_realidad
+realmente | wirklich | Adv | 28 | Es realmente caro. | Es ist wirklich teuer.
+sobre todo | vor allem | Ch | 39 | Sobre todo me gusta la gramática. | Vor allem mag ich die Grammatik. | id=sobre_todo
+al menos | zumindest | Ch | 27 | Al menos es gratis. | Zumindest ist es gratis. | id=al_menos
+como mínimo | mindestens | Ch | 27 | Hay que esperar como mínimo una hora. | Man muss mindestens eine Stunde warten. | id=como_minimo
+como máximo | höchstens | Ch | 27 | Tarda una semana como máximo. | Es dauert höchstens eine Woche. | id=como_maximo
+exactamente | genau | Adv | 28 | Exactamente eso necesito. | Genau das brauche ich.
+especialmente | besonders | Adv | 39 | Especialmente me gusta la pronunciación. | Besonders mag ich die Aussprache.
+la verdad | die Wahrheit | N | 27 | Dime la verdad. | Sag mir die Wahrheit. | mn=de verdad = wirklich.
+la culpa | die Schuld | N | 28 | No es mi culpa. | Es ist nicht meine Schuld.

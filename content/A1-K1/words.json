@@ -1,0 +1,4145 @@
+[
+ {
+  "id": "hola",
+  "es": "hola",
+  "de": [
+   "hallo"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Hola, ¿qué tal?",
+   "Hallo, wie geht's?"
+  ],
+  "e": "👋"
+ },
+ {
+  "id": "buenos_dias",
+  "es": "buenos días",
+  "de": [
+   "guten Morgen / guten Tag"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Buenos días, un café, por favor.",
+   "Guten Morgen, einen Kaffee, bitte."
+  ],
+  "e": "🌅",
+  "mn": "Bis zum Mittagessen (ca. 14 Uhr) sagt man buenos días."
+ },
+ {
+  "id": "buenas_tardes",
+  "es": "buenas tardes",
+  "de": [
+   "guten Tag (nachmittags)"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Buenas tardes, ¿qué le pongo?",
+   "Guten Tag, was darf es sein?"
+  ],
+  "e": "☀️",
+  "mn": "Ab dem Mittagessen bis zum Abend: buenas tardes."
+ },
+ {
+  "id": "buenas_noches",
+  "es": "buenas noches",
+  "de": [
+   "guten Abend / gute Nacht"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Buenas noches, hasta mañana.",
+   "Gute Nacht, bis morgen."
+  ],
+  "e": "🌙"
+ },
+ {
+  "id": "adios",
+  "es": "adiós",
+  "de": [
+   "tschüss / auf Wiedersehen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Adiós, hasta luego.",
+   "Tschüss, bis später."
+  ],
+  "e": "👋"
+ },
+ {
+  "id": "hasta_luego",
+  "es": "hasta luego",
+  "de": [
+   "bis später"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Gracias, hasta luego.",
+   "Danke, bis später."
+  ]
+ },
+ {
+  "id": "hasta_manana",
+  "es": "hasta mañana",
+  "de": [
+   "bis morgen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Vale, hasta mañana.",
+   "Okay, bis morgen."
+  ]
+ },
+ {
+  "id": "por_favor",
+  "es": "por favor",
+  "de": [
+   "bitte"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Un agua, por favor.",
+   "Ein Wasser, bitte."
+  ],
+  "e": "🙏"
+ },
+ {
+  "id": "gracias",
+  "es": "gracias",
+  "de": [
+   "danke"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Muchas gracias.",
+   "Vielen Dank."
+  ],
+  "e": "🙏"
+ },
+ {
+  "id": "muchas_gracias",
+  "es": "muchas gracias",
+  "de": [
+   "vielen Dank"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Aquí tiene. — Muchas gracias.",
+   "Bitte schön. — Vielen Dank."
+  ]
+ },
+ {
+  "id": "de_nada",
+  "es": "de nada",
+  "de": [
+   "gern geschehen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Gracias. — De nada.",
+   "Danke. — Gern geschehen."
+  ]
+ },
+ {
+  "id": "perdon",
+  "es": "perdón",
+  "de": [
+   "Entschuldigung"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Perdón, ¿cómo te llamas?",
+   "Entschuldigung, wie heißt du?"
+  ]
+ },
+ {
+  "id": "lo_siento",
+  "es": "lo siento",
+  "de": [
+   "es tut mir leid"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   2
+  ],
+  "ex": [
+   "Lo siento, el sábado no puedo.",
+   "Tut mir leid, am Samstag kann ich nicht."
+  ]
+ },
+ {
+  "id": "que_tal",
+  "es": "qué tal",
+  "de": [
+   "wie geht's?"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   2
+  ],
+  "ex": [
+   "Hola, Ana, ¿qué tal?",
+   "Hallo Ana, wie geht's?"
+  ]
+ },
+ {
+  "id": "bien",
+  "es": "bien",
+  "de": [
+   "gut"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   2
+  ],
+  "ex": [
+   "¿Qué tal? — Bien, gracias.",
+   "Wie geht's? — Gut, danke."
+  ]
+ },
+ {
+  "id": "muy_bien",
+  "es": "muy bien",
+  "de": [
+   "sehr gut"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   2
+  ],
+  "ex": [
+   "¿Qué tal? — Muy bien.",
+   "Wie geht's? — Sehr gut."
+  ]
+ },
+ {
+  "id": "encantado",
+  "es": "encantado",
+  "de": [
+   "freut mich"
+  ],
+  "wt": "Chunk",
+  "f": "encantada",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Me llamo Jonas. — Encantada.",
+   "Ich heiße Jonas. — Freut mich."
+  ],
+  "mn": "Ein Mann sagt encantado, eine Frau encantada."
+ },
+ {
+  "id": "mucho_gusto",
+  "es": "mucho gusto",
+  "de": [
+   "sehr erfreut"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Soy Lucía. — Mucho gusto.",
+   "Ich bin Lucía. — Sehr erfreut."
+  ]
+ },
+ {
+  "id": "si",
+  "es": "sí",
+  "de": [
+   "ja"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   2
+  ],
+  "ex": [
+   "¿Eres de Alemania? — Sí.",
+   "Bist du aus Deutschland? — Ja."
+  ],
+  "mn": "Mit Akzent heißt es ja; si ohne Akzent heißt wenn."
+ },
+ {
+  "id": "vale",
+  "es": "vale",
+  "de": [
+   "okay / in Ordnung"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   2
+  ],
+  "ex": [
+   "¿A las cinco? — Vale.",
+   "Um fünf? — Okay."
+  ],
+  "e": "👍",
+  "mn": "Typisch Spanien; in Lateinamerika eher bueno oder dale."
+ },
+ {
+  "id": "me_llamo",
+  "es": "me llamo",
+  "de": [
+   "ich heiße"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Me llamo Jonas.",
+   "Ich heiße Jonas."
+  ]
+ },
+ {
+  "id": "como_te_llamas",
+  "es": "cómo te llamas",
+  "de": [
+   "wie heißt du?"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Hola, ¿cómo te llamas?",
+   "Hallo, wie heißt du?"
+  ]
+ },
+ {
+  "id": "ser",
+  "es": "ser",
+  "de": [
+   "sein"
+  ],
+  "wt": "V",
+  "vt": "irr",
+  "forms": [
+   "soy",
+   "eres",
+   "es",
+   "somos",
+   "sois",
+   "son"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Soy de Alemania.",
+   "Ich bin aus Deutschland."
+  ],
+  "mn": "Wer bist du, woher kommst du, was machst du: dafür steht ser."
+ },
+ {
+  "id": "de_donde_eres",
+  "es": "de dónde eres",
+  "de": [
+   "woher kommst du?"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "¿De dónde eres? — Soy de Hamburgo.",
+   "Woher kommst du? — Ich bin aus Hamburg."
+  ]
+ },
+ {
+  "id": "tener",
+  "es": "tener",
+  "de": [
+   "haben"
+  ],
+  "wt": "V",
+  "vt": "irr",
+  "forms": [
+   "tengo",
+   "tienes",
+   "tiene",
+   "tenemos",
+   "tenéis",
+   "tienen"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Tengo treinta años.",
+   "Ich bin dreißig Jahre alt."
+  ],
+  "mn": "Alter mit tener: Tengo 30 años – ich HABE 30 Jahre."
+ },
+ {
+  "id": "cuantos_anos_tienes",
+  "es": "cuántos años tienes",
+  "de": [
+   "wie alt bist du?"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "¿Cuántos años tienes? — Tengo treinta.",
+   "Wie alt bist du? — Dreißig."
+  ]
+ },
+ {
+  "id": "vivir",
+  "es": "vivir",
+  "de": [
+   "wohnen, leben"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3,
+   10
+  ],
+  "ex": [
+   "Vivo en Valencia.",
+   "Ich wohne in Valencia."
+  ]
+ },
+ {
+  "id": "trabajar",
+  "es": "trabajar",
+  "de": [
+   "arbeiten"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   7
+  ],
+  "ex": [
+   "Trabajo en un café.",
+   "Ich arbeite in einem Café."
+  ]
+ },
+ {
+  "id": "hablar",
+  "es": "hablar",
+  "de": [
+   "sprechen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Hablo alemán y un poco de español.",
+   "Ich spreche Deutsch und ein bisschen Spanisch."
+  ]
+ },
+ {
+  "id": "estudiar",
+  "es": "estudiar",
+  "de": [
+   "lernen, studieren"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   6
+  ],
+  "ex": [
+   "Estudio español.",
+   "Ich lerne Spanisch."
+  ]
+ },
+ {
+  "id": "a_que_te_dedicas",
+  "es": "a qué te dedicas",
+  "de": [
+   "was machst du beruflich?"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   7
+  ],
+  "ex": [
+   "¿A qué te dedicas? — Soy ingeniero.",
+   "Was machst du beruflich? — Ich bin Ingenieur."
+  ]
+ },
+ {
+  "id": "un_poco",
+  "es": "un poco",
+  "de": [
+   "ein bisschen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Hablo un poco de español.",
+   "Ich spreche ein bisschen Spanisch."
+  ]
+ },
+ {
+  "id": "nombre",
+  "es": "el nombre",
+  "de": [
+   "der Vorname, der Name"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Mi nombre es Lucía.",
+   "Mein Name ist Lucía."
+  ]
+ },
+ {
+  "id": "apellido",
+  "es": "el apellido",
+  "de": [
+   "der Nachname"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Mi apellido es García.",
+   "Mein Nachname ist García."
+  ],
+  "mn": "In Spanien hat man zwei apellidos: den des Vaters und den der Mutter."
+ },
+ {
+  "id": "direccion",
+  "es": "la dirección",
+  "de": [
+   "die Adresse"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las direcciones",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "¿Cuál es tu dirección?",
+   "Wie ist deine Adresse?"
+  ],
+  "ff": "Nicht nur „Richtung“: im Formular meist die Adresse."
+ },
+ {
+  "id": "telefono",
+  "es": "el teléfono",
+  "de": [
+   "das Telefon, die Telefonnummer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3,
+   9
+  ],
+  "ex": [
+   "Mi teléfono es el 612 45 78 90.",
+   "Meine Telefonnummer ist 612 45 78 90."
+  ],
+  "e": "📱"
+ },
+ {
+  "id": "numero",
+  "es": "el número",
+  "de": [
+   "die Nummer, die Zahl"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "¿Cuál es tu número de teléfono?",
+   "Wie ist deine Telefonnummer?"
+  ]
+ },
+ {
+  "id": "correo_electronico",
+  "es": "el correo electrónico",
+  "de": [
+   "die E-Mail(-Adresse)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3,
+   9
+  ],
+  "ex": [
+   "¿Cuál es tu correo electrónico?",
+   "Wie ist deine E-Mail-Adresse?"
+  ],
+  "e": "📧",
+  "syn": "el email"
+ },
+ {
+  "id": "edad",
+  "es": "la edad",
+  "de": [
+   "das Alter"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Edad: 29 años.",
+   "Alter: 29 Jahre."
+  ]
+ },
+ {
+  "id": "pais",
+  "es": "el país",
+  "de": [
+   "das Land"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los países",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   20
+  ],
+  "ex": [
+   "¿De qué país eres?",
+   "Aus welchem Land kommst du?"
+  ]
+ },
+ {
+  "id": "ciudad",
+  "es": "la ciudad",
+  "de": [
+   "die Stadt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las ciudades",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   20
+  ],
+  "ex": [
+   "Vivo en una ciudad de España.",
+   "Ich wohne in einer Stadt in Spanien."
+  ],
+  "e": "🏙️"
+ },
+ {
+  "id": "alemania",
+  "es": "Alemania",
+  "de": [
+   "Deutschland"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "topic",
+  "pcic": [
+   20
+  ],
+  "ex": [
+   "Soy de Alemania.",
+   "Ich bin aus Deutschland."
+  ],
+  "e": "🇩🇪"
+ },
+ {
+  "id": "espana",
+  "es": "España",
+  "de": [
+   "Spanien"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "topic",
+  "pcic": [
+   20
+  ],
+  "ex": [
+   "Vivo en España.",
+   "Ich lebe in Spanien."
+  ],
+  "e": "🇪🇸"
+ },
+ {
+  "id": "aleman",
+  "es": "alemán",
+  "de": [
+   "deutsch / Deutscher"
+  ],
+  "wt": "Adj",
+  "f": "alemana",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "topic",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Soy alemán, de Berlín.",
+   "Ich bin Deutscher, aus Berlin."
+  ],
+  "mn": "Nationalitäten schreibt man klein: alemán, española."
+ },
+ {
+  "id": "espanol",
+  "es": "español",
+  "de": [
+   "spanisch / Spanier"
+  ],
+  "wt": "Adj",
+  "f": "española",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "topic",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Lucía es española.",
+   "Lucía ist Spanierin."
+  ]
+ },
+ {
+  "id": "aleman_idioma",
+  "es": "el alemán",
+  "de": [
+   "Deutsch (Sprache)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "topic",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Hablo alemán.",
+   "Ich spreche Deutsch."
+  ]
+ },
+ {
+  "id": "espanol_idioma",
+  "es": "el español",
+  "de": [
+   "Spanisch (Sprache)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "topic",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Estudio español.",
+   "Ich lerne Spanisch."
+  ]
+ },
+ {
+  "id": "ingles",
+  "es": "el inglés",
+  "de": [
+   "Englisch (Sprache)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "topic",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "¿Hablas inglés?",
+   "Sprichst du Englisch?"
+  ]
+ },
+ {
+  "id": "profesor",
+  "es": "el profesor",
+  "de": [
+   "der Lehrer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la profesora",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "topic",
+  "pcic": [
+   7
+  ],
+  "ex": [
+   "Soy profesora de inglés.",
+   "Ich bin Englischlehrerin."
+  ],
+  "ff": "Nicht nur Professor: an jeder Schule heißt der Lehrer profesor."
+ },
+ {
+  "id": "medico",
+  "es": "el médico",
+  "de": [
+   "der Arzt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la médica",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "topic",
+  "pcic": [
+   7,
+   13
+  ],
+  "ex": [
+   "Ana es médica.",
+   "Ana ist Ärztin."
+  ],
+  "e": "🩺"
+ },
+ {
+  "id": "estudiante",
+  "es": "el estudiante",
+  "de": [
+   "der Student"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la estudiante",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "topic",
+  "pcic": [
+   6
+  ],
+  "ex": [
+   "Soy estudiante.",
+   "Ich bin Student."
+  ],
+  "mn": "el estudiante / la estudiante – gleiche Form, nur der Artikel wechselt."
+ },
+ {
+  "id": "camarero",
+  "es": "el camarero",
+  "de": [
+   "der Kellner"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la camarera",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   7
+  ],
+  "ex": [
+   "El camarero trabaja en el Café Mercat.",
+   "Der Kellner arbeitet im Café Mercat."
+  ],
+  "e": "🧑‍🍳"
+ },
+ {
+  "id": "ingeniero",
+  "es": "el ingeniero",
+  "de": [
+   "der Ingenieur"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la ingeniera",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "topic",
+  "pcic": [
+   7
+  ],
+  "ex": [
+   "Soy ingeniero.",
+   "Ich bin Ingenieur."
+  ]
+ },
+ {
+  "id": "trabajo",
+  "es": "el trabajo",
+  "de": [
+   "die Arbeit"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   7
+  ],
+  "ex": [
+   "Hoy no tengo trabajo.",
+   "Heute habe ich keine Arbeit."
+  ]
+ },
+ {
+  "id": "cafe",
+  "es": "el café",
+  "de": [
+   "der Kaffee, das Café"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un café, por favor.",
+   "Einen Kaffee, bitte."
+  ],
+  "e": "☕"
+ },
+ {
+  "id": "cafe_solo",
+  "es": "el café solo",
+  "de": [
+   "der Espresso"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los cafés solos",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un café solo, por favor.",
+   "Einen Espresso, bitte."
+  ],
+  "e": "☕"
+ },
+ {
+  "id": "cafe_con_leche",
+  "es": "el café con leche",
+  "de": [
+   "der Milchkaffee"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los cafés con leche",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Para mí, un café con leche.",
+   "Für mich einen Milchkaffee."
+  ],
+  "e": "☕"
+ },
+ {
+  "id": "cortado",
+  "es": "el cortado",
+  "de": [
+   "der Kaffee mit wenig Milch"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un cortado y un té, por favor.",
+   "Einen Cortado und einen Tee, bitte."
+  ]
+ },
+ {
+  "id": "te",
+  "es": "el té",
+  "de": [
+   "der Tee"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los tés",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un té con leche, por favor.",
+   "Einen Tee mit Milch, bitte."
+  ],
+  "e": "🍵",
+  "mn": "té mit Akzent ist der Tee; te ohne Akzent heißt dich/dir."
+ },
+ {
+  "id": "agua",
+  "es": "el agua",
+  "de": [
+   "das Wasser"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un agua, por favor.",
+   "Ein Wasser, bitte."
+  ],
+  "e": "💧",
+  "mn": "Weiblich, aber el agua – wegen des betonten a am Anfang. Plural: las aguas."
+ },
+ {
+  "id": "con_gas",
+  "es": "con gas",
+  "de": [
+   "mit Kohlensäure"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "¿El agua con gas o sin gas?",
+   "Das Wasser mit oder ohne Kohlensäure?"
+  ]
+ },
+ {
+  "id": "zumo",
+  "es": "el zumo",
+  "de": [
+   "der Saft"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un zumo de naranja, por favor.",
+   "Einen Orangensaft, bitte."
+  ],
+  "e": "🧃",
+  "mn": "In Lateinamerika sagt man jugo.",
+  "syn": "el jugo"
+ },
+ {
+  "id": "naranja",
+  "es": "la naranja",
+  "de": [
+   "die Orange"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un zumo de naranja.",
+   "Ein Orangensaft."
+  ],
+  "e": "🍊"
+ },
+ {
+  "id": "cerveza",
+  "es": "la cerveza",
+  "de": [
+   "das Bier"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Una cerveza, por favor.",
+   "Ein Bier, bitte."
+  ],
+  "e": "🍺"
+ },
+ {
+  "id": "cana",
+  "es": "la caña",
+  "de": [
+   "das kleine Bier vom Fass"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Dos cañas, por favor.",
+   "Zwei kleine Bier, bitte."
+  ],
+  "e": "🍺"
+ },
+ {
+  "id": "vino",
+  "es": "el vino",
+  "de": [
+   "der Wein"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un vino tinto, por favor.",
+   "Einen Rotwein, bitte."
+  ],
+  "e": "🍷"
+ },
+ {
+  "id": "tinto",
+  "es": "tinto",
+  "de": [
+   "rot (Wein)"
+  ],
+  "wt": "Adj",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "¿Vino tinto o blanco?",
+   "Rotwein oder Weißwein?"
+  ],
+  "mn": "Beim Wein heißt rot tinto, nicht rojo."
+ },
+ {
+  "id": "blanco",
+  "es": "blanco",
+  "de": [
+   "weiß"
+  ],
+  "wt": "Adj",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   1,
+   5
+  ],
+  "ex": [
+   "Un vino blanco, por favor.",
+   "Einen Weißwein, bitte."
+  ]
+ },
+ {
+  "id": "leche",
+  "es": "la leche",
+  "de": [
+   "die Milch"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un té con leche.",
+   "Ein Tee mit Milch."
+  ],
+  "e": "🥛",
+  "mn": "Die Milch ist auch im Spanischen weiblich: la leche."
+ },
+ {
+  "id": "azucar",
+  "es": "el azúcar",
+  "de": [
+   "der Zucker"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "¿Con azúcar? — No, gracias.",
+   "Mit Zucker? — Nein, danke."
+  ]
+ },
+ {
+  "id": "vaso",
+  "es": "el vaso",
+  "de": [
+   "das Glas (zum Trinken)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un vaso de agua, por favor.",
+   "Ein Glas Wasser, bitte."
+  ],
+  "e": "🥛",
+  "ff": "Nicht die Vase! Die Vase heißt el jarrón."
+ },
+ {
+  "id": "taza",
+  "es": "la taza",
+  "de": [
+   "die Tasse"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Una taza de té.",
+   "Eine Tasse Tee."
+  ],
+  "e": "☕"
+ },
+ {
+  "id": "botella",
+  "es": "la botella",
+  "de": [
+   "die Flasche"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Una botella de agua.",
+   "Eine Flasche Wasser."
+  ],
+  "e": "🍾"
+ },
+ {
+  "id": "bocadillo",
+  "es": "el bocadillo",
+  "de": [
+   "das belegte Brötchen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un bocadillo de tortilla, por favor.",
+   "Ein Brötchen mit Tortilla, bitte."
+  ],
+  "e": "🥖"
+ },
+ {
+  "id": "tostada",
+  "es": "la tostada",
+  "de": [
+   "der Toast (mit Belag)"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Una tostada con tomate.",
+   "Ein Toast mit Tomate."
+  ],
+  "e": "🍞"
+ },
+ {
+  "id": "tomate",
+  "es": "el tomate",
+  "de": [
+   "die Tomate"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Una tostada con tomate.",
+   "Ein Toast mit Tomate."
+  ],
+  "e": "🍅",
+  "mn": "Die Tomate ist männlich: el tomate."
+ },
+ {
+  "id": "tortilla",
+  "es": "la tortilla",
+  "de": [
+   "das Kartoffelomelett"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un bocadillo de tortilla, por favor.",
+   "Ein Tortilla-Brötchen, bitte."
+  ],
+  "e": "🍳",
+  "ff": "In Mexiko ist tortilla ein Maisfladen."
+ },
+ {
+  "id": "cruasan",
+  "es": "el cruasán",
+  "de": [
+   "das Croissant"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los cruasanes",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un café y un cruasán.",
+   "Einen Kaffee und ein Croissant."
+  ],
+  "e": "🥐"
+ },
+ {
+  "id": "caliente",
+  "es": "caliente",
+  "de": [
+   "heiß, warm"
+  ],
+  "wt": "Adj",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   1,
+   5
+  ],
+  "ex": [
+   "Un té muy caliente, por favor.",
+   "Einen sehr heißen Tee, bitte."
+  ]
+ },
+ {
+  "id": "frio",
+  "es": "frío",
+  "de": [
+   "kalt"
+  ],
+  "wt": "Adj",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   1,
+   5
+  ],
+  "ex": [
+   "Una cerveza fría, por favor.",
+   "Ein kaltes Bier, bitte."
+  ]
+ },
+ {
+  "id": "me_pone",
+  "es": "me pone",
+  "de": [
+   "ich hätte gern (bestellen)"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "¿Me pone un café con leche?",
+   "Ich hätte gern einen Milchkaffee."
+  ],
+  "mn": "Wörtlich: Stellen Sie mir hin …? Typisch an der Theke in Spanien."
+ },
+ {
+  "id": "que_le_pongo",
+  "es": "qué le pongo",
+  "de": [
+   "was darf es sein?"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Buenos días, ¿qué le pongo?",
+   "Guten Morgen, was darf es sein?"
+  ]
+ },
+ {
+  "id": "para_mi",
+  "es": "para mí",
+  "de": [
+   "für mich"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Para mí, una caña.",
+   "Für mich ein kleines Bier."
+  ]
+ },
+ {
+  "id": "algo_mas",
+  "es": "algo más",
+  "de": [
+   "sonst noch etwas?"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   12
+  ],
+  "ex": [
+   "¿Algo más? — No, nada más.",
+   "Sonst noch etwas? — Nein, nichts weiter."
+  ]
+ },
+ {
+  "id": "nada_mas",
+  "es": "nada más",
+  "de": [
+   "nichts weiter, das war's"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   12
+  ],
+  "ex": [
+   "Nada más, gracias.",
+   "Das war's, danke."
+  ]
+ },
+ {
+  "id": "cuenta",
+  "es": "la cuenta",
+  "de": [
+   "die Rechnung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   5,
+   12
+  ],
+  "ex": [
+   "La cuenta, por favor.",
+   "Die Rechnung, bitte."
+  ],
+  "e": "🧾"
+ },
+ {
+  "id": "cuanto_es",
+  "es": "cuánto es",
+  "de": [
+   "wie viel macht das?"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   12
+  ],
+  "ex": [
+   "¿Cuánto es? — Tres euros.",
+   "Wie viel macht das? — Drei Euro."
+  ]
+ },
+ {
+  "id": "cuanto_cuesta",
+  "es": "cuánto cuesta",
+  "de": [
+   "wie viel kostet …?"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   12
+  ],
+  "ex": [
+   "¿Cuánto cuesta un cortado?",
+   "Wie viel kostet ein Cortado?"
+  ]
+ },
+ {
+  "id": "aqui_tiene",
+  "es": "aquí tiene",
+  "de": [
+   "bitte schön (beim Geben)"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   12
+  ],
+  "ex": [
+   "Aquí tiene su café.",
+   "Hier ist Ihr Kaffee."
+  ]
+ },
+ {
+  "id": "para_llevar",
+  "es": "para llevar",
+  "de": [
+   "zum Mitnehmen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "Un café para llevar, por favor.",
+   "Einen Kaffee zum Mitnehmen, bitte."
+  ]
+ },
+ {
+  "id": "con_tarjeta",
+  "es": "con tarjeta",
+  "de": [
+   "mit Karte"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   12,
+   15
+  ],
+  "ex": [
+   "¿Puedo pagar con tarjeta?",
+   "Kann ich mit Karte zahlen?"
+  ],
+  "e": "💳"
+ },
+ {
+  "id": "en_efectivo",
+  "es": "en efectivo",
+  "de": [
+   "bar"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   12,
+   15
+  ],
+  "ex": [
+   "Pago en efectivo.",
+   "Ich zahle bar."
+  ],
+  "e": "💶"
+ },
+ {
+  "id": "pagar",
+  "es": "pagar",
+  "de": [
+   "bezahlen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   12
+  ],
+  "ex": [
+   "¿Puedo pagar con tarjeta?",
+   "Kann ich mit Karte zahlen?"
+  ]
+ },
+ {
+  "id": "tomar",
+  "es": "tomar",
+  "de": [
+   "nehmen, trinken"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "¿Qué quieres tomar?",
+   "Was möchtest du trinken?"
+  ],
+  "mn": "Im Café heißt tomar meist trinken oder essen."
+ },
+ {
+  "id": "querer",
+  "es": "querer",
+  "de": [
+   "wollen, möchten"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   2
+  ],
+  "ex": [
+   "Quiero un café.",
+   "Ich möchte einen Kaffee."
+  ]
+ },
+ {
+  "id": "poder",
+  "es": "poder",
+  "de": [
+   "können"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   2
+  ],
+  "ex": [
+   "¿Puedo pagar con tarjeta?",
+   "Kann ich mit Karte zahlen?"
+  ]
+ },
+ {
+  "id": "euro",
+  "es": "el euro",
+  "de": [
+   "der Euro"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   15
+  ],
+  "ex": [
+   "Son tres euros.",
+   "Das sind drei Euro."
+  ],
+  "e": "💶"
+ },
+ {
+  "id": "centimo",
+  "es": "el céntimo",
+  "de": [
+   "der Cent"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "topic",
+  "pcic": [
+   15
+  ],
+  "ex": [
+   "Un euro y cincuenta céntimos.",
+   "Ein Euro fünfzig."
+  ]
+ },
+ {
+  "id": "mesa",
+  "es": "la mesa",
+  "de": [
+   "der Tisch"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   10,
+   5
+  ],
+  "ex": [
+   "Una mesa para dos, por favor.",
+   "Einen Tisch für zwei, bitte."
+  ],
+  "e": "🍽️",
+  "mn": "Der Tisch ist im Spanischen weiblich: la mesa."
+ },
+ {
+  "id": "carta",
+  "es": "la carta",
+  "de": [
+   "die Speisekarte, der Brief"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2
+  ],
+  "kind": "core",
+  "pcic": [
+   5
+  ],
+  "ex": [
+   "La carta, por favor.",
+   "Die Karte, bitte."
+  ],
+  "e": "📋",
+  "ff": "Im Restaurant ist la carta die Speisekarte; die Fahrkarte ist el billete."
+ },
+ {
+  "id": "terraza",
+  "es": "la terraza",
+  "de": [
+   "die Terrasse (draußen sitzen)"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   2,
+   6
+  ],
+  "kind": "topic",
+  "pcic": [
+   5,
+   8
+  ],
+  "ex": [
+   "Una mesa en la terraza, por favor.",
+   "Einen Tisch auf der Terrasse, bitte."
+  ]
+ },
+ {
+  "id": "num_cero",
+  "es": "cero",
+  "de": [
+   "null"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número cero.",
+   "Nummer null."
+  ]
+ },
+ {
+  "id": "num_uno",
+  "es": "uno",
+  "de": [
+   "eins"
+  ],
+  "wt": "Num",
+  "forms": [
+   "un",
+   "una"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Un café y una tostada.",
+   "Ein Kaffee und ein Toast."
+  ],
+  "mn": "Vor männlichen Nomen un, vor weiblichen una: un café, una caña."
+ },
+ {
+  "id": "num_dos",
+  "es": "dos",
+  "de": [
+   "zwei"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Dos cañas, por favor.",
+   "Zwei kleine Bier, bitte."
+  ]
+ },
+ {
+  "id": "num_tres",
+  "es": "tres",
+  "de": [
+   "drei"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número tres.",
+   "Nummer drei."
+  ]
+ },
+ {
+  "id": "num_cuatro",
+  "es": "cuatro",
+  "de": [
+   "vier"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número cuatro.",
+   "Nummer vier."
+  ]
+ },
+ {
+  "id": "num_cinco",
+  "es": "cinco",
+  "de": [
+   "fünf"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número cinco.",
+   "Nummer fünf."
+  ]
+ },
+ {
+  "id": "num_seis",
+  "es": "seis",
+  "de": [
+   "sechs"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número seis.",
+   "Nummer sechs."
+  ]
+ },
+ {
+  "id": "num_siete",
+  "es": "siete",
+  "de": [
+   "sieben"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número siete.",
+   "Nummer sieben."
+  ]
+ },
+ {
+  "id": "num_ocho",
+  "es": "ocho",
+  "de": [
+   "acht"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número ocho.",
+   "Nummer acht."
+  ]
+ },
+ {
+  "id": "num_nueve",
+  "es": "nueve",
+  "de": [
+   "neun"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número nueve.",
+   "Nummer neun."
+  ]
+ },
+ {
+  "id": "num_diez",
+  "es": "diez",
+  "de": [
+   "zehn"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número diez.",
+   "Nummer zehn."
+  ]
+ },
+ {
+  "id": "num_once",
+  "es": "once",
+  "de": [
+   "elf"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número once.",
+   "Nummer elf."
+  ]
+ },
+ {
+  "id": "num_doce",
+  "es": "doce",
+  "de": [
+   "zwölf"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número doce.",
+   "Nummer zwölf."
+  ]
+ },
+ {
+  "id": "num_trece",
+  "es": "trece",
+  "de": [
+   "dreizehn"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número trece.",
+   "Nummer dreizehn."
+  ]
+ },
+ {
+  "id": "num_catorce",
+  "es": "catorce",
+  "de": [
+   "vierzehn"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número catorce.",
+   "Nummer vierzehn."
+  ]
+ },
+ {
+  "id": "num_quince",
+  "es": "quince",
+  "de": [
+   "fünfzehn"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número quince.",
+   "Nummer fünfzehn."
+  ]
+ },
+ {
+  "id": "num_dieciseis",
+  "es": "dieciséis",
+  "de": [
+   "sechzehn"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Tengo dieciséis años.",
+   "Ich bin sechzehn."
+  ],
+  "mn": "16–19 als ein Wort: dieci + seis. 16 trägt einen Akzent."
+ },
+ {
+  "id": "num_diecisiete",
+  "es": "diecisiete",
+  "de": [
+   "siebzehn"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número diecisiete.",
+   "Nummer siebzehn."
+  ]
+ },
+ {
+  "id": "num_dieciocho",
+  "es": "dieciocho",
+  "de": [
+   "achtzehn"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número dieciocho.",
+   "Nummer achtzehn."
+  ]
+ },
+ {
+  "id": "num_diecinueve",
+  "es": "diecinueve",
+  "de": [
+   "neunzehn"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número diecinueve.",
+   "Nummer neunzehn."
+  ]
+ },
+ {
+  "id": "num_veinte",
+  "es": "veinte",
+  "de": [
+   "zwanzig"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número veinte.",
+   "Nummer zwanzig."
+  ]
+ },
+ {
+  "id": "num_veintiuno",
+  "es": "veintiuno",
+  "de": [
+   "einundzwanzig"
+  ],
+  "wt": "Num",
+  "forms": [
+   "veintiún",
+   "veintiuna"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Tengo veintiún años.",
+   "Ich bin einundzwanzig."
+  ],
+  "mn": "21–29 als ein Wort: veinti + uno. Vor Nomen: veintiún años."
+ },
+ {
+  "id": "num_treinta",
+  "es": "treinta",
+  "de": [
+   "dreißig"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Treinta y dos euros.",
+   "Zweiunddreißig Euro."
+  ],
+  "mn": "Ab 31 mit y getrennt: treinta y uno."
+ },
+ {
+  "id": "num_cuarenta",
+  "es": "cuarenta",
+  "de": [
+   "vierzig"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número cuarenta.",
+   "Nummer vierzig."
+  ]
+ },
+ {
+  "id": "num_cincuenta",
+  "es": "cincuenta",
+  "de": [
+   "fünfzig"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número cincuenta.",
+   "Nummer fünfzig."
+  ]
+ },
+ {
+  "id": "num_sesenta",
+  "es": "sesenta",
+  "de": [
+   "sechzig"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número sesenta.",
+   "Nummer sechzig."
+  ]
+ },
+ {
+  "id": "num_setenta",
+  "es": "setenta",
+  "de": [
+   "siebzig"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número setenta.",
+   "Nummer siebzig."
+  ]
+ },
+ {
+  "id": "num_ochenta",
+  "es": "ochenta",
+  "de": [
+   "achtzig"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número ochenta.",
+   "Nummer achtzig."
+  ]
+ },
+ {
+  "id": "num_noventa",
+  "es": "noventa",
+  "de": [
+   "neunzig"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Número noventa.",
+   "Nummer neunzig."
+  ]
+ },
+ {
+  "id": "num_cien",
+  "es": "cien",
+  "de": [
+   "hundert"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   2,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   3
+  ],
+  "ex": [
+   "Cien euros.",
+   "Hundert Euro."
+  ],
+  "mn": "Genau 100 = cien; 101 = ciento uno."
+ },
+ {
+  "id": "hora",
+  "es": "la hora",
+  "de": [
+   "die Stunde, die Uhrzeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "¿A qué hora quedamos?",
+   "Um wie viel Uhr treffen wir uns?"
+  ],
+  "e": "🕐"
+ },
+ {
+  "id": "que_hora_es",
+  "es": "qué hora es",
+  "de": [
+   "wie spät ist es?"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "¿Qué hora es? — Son las cinco.",
+   "Wie spät ist es? — Fünf Uhr."
+  ]
+ },
+ {
+  "id": "es_la_una",
+  "es": "es la una",
+  "de": [
+   "es ist ein Uhr"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Es la una y media.",
+   "Es ist halb zwei."
+  ],
+  "mn": "Nur bei 1 Uhr: es la una. Sonst: son las dos, son las tres …"
+ },
+ {
+  "id": "son_las",
+  "es": "son las",
+  "de": [
+   "es ist … Uhr"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Son las siete y cuarto.",
+   "Es ist Viertel nach sieben."
+  ]
+ },
+ {
+  "id": "a_las",
+  "es": "a las",
+  "de": [
+   "um … Uhr"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Quedamos a las ocho.",
+   "Wir treffen uns um acht."
+  ]
+ },
+ {
+  "id": "y_media",
+  "es": "y media",
+  "de": [
+   "halb (+30 Min.)"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "A las siete y media.",
+   "Um halb acht."
+  ],
+  "mn": "Spanisch zählt von der vollen Stunde: siete y media = 7:30 = halb ACHT."
+ },
+ {
+  "id": "y_cuarto",
+  "es": "y cuarto",
+  "de": [
+   "Viertel nach"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "A las cinco y cuarto.",
+   "Um Viertel nach fünf."
+  ]
+ },
+ {
+  "id": "menos_cuarto",
+  "es": "menos cuarto",
+  "de": [
+   "Viertel vor"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "A las nueve menos cuarto.",
+   "Um Viertel vor neun."
+  ]
+ },
+ {
+  "id": "de_la_manana",
+  "es": "de la mañana",
+  "de": [
+   "morgens (bei Uhrzeiten)"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "A las diez de la mañana.",
+   "Um zehn Uhr morgens."
+  ]
+ },
+ {
+  "id": "de_la_tarde",
+  "es": "de la tarde",
+  "de": [
+   "nachmittags, abends"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "A las seis de la tarde.",
+   "Um sechs Uhr abends."
+  ],
+  "mn": "In Spanien geht la tarde bis etwa 21 Uhr."
+ },
+ {
+  "id": "de_la_noche",
+  "es": "de la noche",
+  "de": [
+   "abends, nachts"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "A las diez de la noche.",
+   "Um zehn Uhr abends."
+  ]
+ },
+ {
+  "id": "dia",
+  "es": "el día",
+  "de": [
+   "der Tag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "¿Qué día quedamos?",
+   "An welchem Tag treffen wir uns?"
+  ],
+  "mn": "Männlich, obwohl auf -a: el día."
+ },
+ {
+  "id": "semana",
+  "es": "la semana",
+  "de": [
+   "die Woche"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Esta semana no puedo.",
+   "Diese Woche kann ich nicht."
+  ]
+ },
+ {
+  "id": "fin_de_semana",
+  "es": "el fin de semana",
+  "de": [
+   "das Wochenende"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los fines de semana",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "¿Quedamos el fin de semana?",
+   "Treffen wir uns am Wochenende?"
+  ]
+ },
+ {
+  "id": "hoy",
+  "es": "hoy",
+  "de": [
+   "heute"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Hoy no puedo.",
+   "Heute kann ich nicht."
+  ]
+ },
+ {
+  "id": "manana_adv",
+  "es": "mañana",
+  "de": [
+   "morgen"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "¿Quedamos mañana?",
+   "Treffen wir uns morgen?"
+  ],
+  "mn": "mañana = morgen; la mañana = der Morgen."
+ },
+ {
+  "id": "manana_n",
+  "es": "la mañana",
+  "de": [
+   "der Morgen, der Vormittag"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Trabajo por la mañana.",
+   "Ich arbeite vormittags."
+  ]
+ },
+ {
+  "id": "tarde",
+  "es": "la tarde",
+  "de": [
+   "der Nachmittag, der frühe Abend"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "¿Quedamos por la tarde?",
+   "Treffen wir uns am Nachmittag?"
+  ]
+ },
+ {
+  "id": "noche",
+  "es": "la noche",
+  "de": [
+   "die Nacht, der Abend"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "El sábado por la noche.",
+   "Am Samstagabend."
+  ],
+  "e": "🌙"
+ },
+ {
+  "id": "lunes",
+  "es": "el lunes",
+  "de": [
+   "Montag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los lunes",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "¿Quedamos el lunes?",
+   "Treffen wir uns am Montag?"
+  ],
+  "mn": "Wochentage klein und mit el: el lunes = am Montag."
+ },
+ {
+  "id": "martes",
+  "es": "el martes",
+  "de": [
+   "Dienstag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los martes",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "¿Quedamos el martes?",
+   "Treffen wir uns am Dienstag?"
+  ]
+ },
+ {
+  "id": "miercoles",
+  "es": "el miércoles",
+  "de": [
+   "Mittwoch"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los miércoles",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "¿Quedamos el miércoles?",
+   "Treffen wir uns am Mittwoch?"
+  ]
+ },
+ {
+  "id": "jueves",
+  "es": "el jueves",
+  "de": [
+   "Donnerstag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los jueves",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "¿Quedamos el jueves?",
+   "Treffen wir uns am Donnerstag?"
+  ]
+ },
+ {
+  "id": "viernes",
+  "es": "el viernes",
+  "de": [
+   "Freitag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los viernes",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "¿Quedamos el viernes?",
+   "Treffen wir uns am Freitag?"
+  ]
+ },
+ {
+  "id": "sabado",
+  "es": "el sábado",
+  "de": [
+   "Samstag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los sábados",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "¿Quedamos el sábado?",
+   "Treffen wir uns am Samstag?"
+  ]
+ },
+ {
+  "id": "domingo",
+  "es": "el domingo",
+  "de": [
+   "Sonntag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los domingos",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "¿Quedamos el domingo?",
+   "Treffen wir uns am Sonntag?"
+  ]
+ },
+ {
+  "id": "enero",
+  "es": "enero",
+  "de": [
+   "Januar"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Mi cumpleaños es en enero.",
+   "Mein Geburtstag ist im Januar."
+  ],
+  "mn": "Monate schreibt man klein und meist ohne Artikel: en enero."
+ },
+ {
+  "id": "febrero",
+  "es": "febrero",
+  "de": [
+   "Februar"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Mi cumpleaños es en febrero.",
+   "Mein Geburtstag ist im Februar."
+  ]
+ },
+ {
+  "id": "marzo",
+  "es": "marzo",
+  "de": [
+   "März"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Mi cumpleaños es en marzo.",
+   "Mein Geburtstag ist im März."
+  ]
+ },
+ {
+  "id": "abril",
+  "es": "abril",
+  "de": [
+   "April"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Mi cumpleaños es en abril.",
+   "Mein Geburtstag ist im April."
+  ]
+ },
+ {
+  "id": "mayo",
+  "es": "mayo",
+  "de": [
+   "Mai"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Mi cumpleaños es en mayo.",
+   "Mein Geburtstag ist im Mai."
+  ]
+ },
+ {
+  "id": "junio",
+  "es": "junio",
+  "de": [
+   "Juni"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Mi cumpleaños es en junio.",
+   "Mein Geburtstag ist im Juni."
+  ]
+ },
+ {
+  "id": "julio",
+  "es": "julio",
+  "de": [
+   "Juli"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Mi cumpleaños es en julio.",
+   "Mein Geburtstag ist im Juli."
+  ]
+ },
+ {
+  "id": "agosto",
+  "es": "agosto",
+  "de": [
+   "August"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Mi cumpleaños es en agosto.",
+   "Mein Geburtstag ist im August."
+  ]
+ },
+ {
+  "id": "septiembre",
+  "es": "septiembre",
+  "de": [
+   "September"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Mi cumpleaños es en septiembre.",
+   "Mein Geburtstag ist im September."
+  ]
+ },
+ {
+  "id": "octubre",
+  "es": "octubre",
+  "de": [
+   "Oktober"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Mi cumpleaños es en octubre.",
+   "Mein Geburtstag ist im Oktober."
+  ]
+ },
+ {
+  "id": "noviembre",
+  "es": "noviembre",
+  "de": [
+   "November"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Mi cumpleaños es en noviembre.",
+   "Mein Geburtstag ist im November."
+  ]
+ },
+ {
+  "id": "diciembre",
+  "es": "diciembre",
+  "de": [
+   "Dezember"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Mi cumpleaños es en diciembre.",
+   "Mein Geburtstag ist im Dezember."
+  ]
+ },
+ {
+  "id": "mes",
+  "es": "el mes",
+  "de": [
+   "der Monat"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los meses",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "El mes de agosto.",
+   "Der Monat August."
+  ]
+ },
+ {
+  "id": "ano",
+  "es": "el año",
+  "de": [
+   "das Jahr"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Tengo treinta años.",
+   "Ich bin dreißig Jahre alt."
+  ],
+  "mn": "año mit ñ! Ohne Tilde wird es ein ganz anderes Wort."
+ },
+ {
+  "id": "cumpleanos",
+  "es": "el cumpleaños",
+  "de": [
+   "der Geburtstag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los cumpleaños",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   4,
+   8
+  ],
+  "ex": [
+   "¿Cuándo es tu cumpleaños?",
+   "Wann hast du Geburtstag?"
+  ],
+  "e": "🎂"
+ },
+ {
+  "id": "fecha",
+  "es": "la fecha",
+  "de": [
+   "das Datum"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "core",
+  "pcic": [
+   8
+  ],
+  "ex": [
+   "Fecha: 3 de mayo.",
+   "Datum: 3. Mai."
+  ]
+ },
+ {
+  "id": "quedar",
+  "es": "quedar",
+  "de": [
+   "sich verabreden, sich treffen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   4,
+   8
+  ],
+  "ex": [
+   "¿Quedamos el sábado?",
+   "Treffen wir uns am Samstag?"
+  ],
+  "mn": "Quedamos = treffen wir uns? Die wichtigste Frage für Verabredungen."
+ },
+ {
+  "id": "donde_quedamos",
+  "es": "dónde quedamos",
+  "de": [
+   "wo treffen wir uns?"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "¿Dónde quedamos? — En el Café Mercat.",
+   "Wo treffen wir uns? — Im Café Mercat."
+  ]
+ },
+ {
+  "id": "te_va_bien",
+  "es": "te va bien",
+  "de": [
+   "passt dir das?"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "¿Te va bien a las seis?",
+   "Passt dir sechs Uhr?"
+  ]
+ },
+ {
+  "id": "no_puedo",
+  "es": "no puedo",
+  "de": [
+   "ich kann nicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Lo siento, hoy no puedo.",
+   "Tut mir leid, heute kann ich nicht."
+  ]
+ },
+ {
+  "id": "perfecto",
+  "es": "perfecto",
+  "de": [
+   "perfekt, super"
+  ],
+  "wt": "Adj",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   2
+  ],
+  "ex": [
+   "¿A las ocho? — Perfecto.",
+   "Um acht? — Perfekt."
+  ]
+ },
+ {
+  "id": "nos_vemos",
+  "es": "nos vemos",
+  "de": [
+   "wir sehen uns"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Vale, nos vemos mañana.",
+   "Okay, wir sehen uns morgen."
+  ]
+ },
+ {
+  "id": "mensaje",
+  "es": "el mensaje",
+  "de": [
+   "die Nachricht"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   9
+  ],
+  "ex": [
+   "Tengo un mensaje de Ana.",
+   "Ich habe eine Nachricht von Ana."
+  ],
+  "e": "💬"
+ },
+ {
+  "id": "amigo",
+  "es": "el amigo",
+  "de": [
+   "der Freund (Freundschaft)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la amiga",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1,
+   6
+  ],
+  "kind": "core",
+  "pcic": [
+   4
+  ],
+  "ex": [
+   "Ana es mi amiga.",
+   "Ana ist meine Freundin."
+  ],
+  "mn": "amigo = guter Bekannter/Freund; für den Partner sagt man novio/novia."
+ }
+]

@@ -1,0 +1,20 @@
+41 | Si el piso tuviera más luz, pagaría un poco más de alquiler. | Wenn die Wohnung mehr Licht hätte, würde ich etwas mehr Miete zahlen. | tiene,pagaré
+41 | El dueño quería que firmáramos el contrato antes del lunes. | Der Eigentümer wollte, dass wir den Vertrag vor Montag unterschreiben. | firmamos,firmemos
+41 | Si hubiera leído la cláusula, no habría aceptado esas condiciones. | Hätte ich die Klausel gelesen, hätte ich diese Bedingungen nicht akzeptiert. | había,he
+41 | Me pidió que le enviara una copia del contrato por correo. | Er bat mich, ihm eine Kopie des Vertrags per Mail zu schicken. | envío,enviaba
+41 | Aunque el precio fuera alto, el piso me gustaba mucho. | Auch wenn der Preis hoch war, gefiel mir die Wohnung sehr. | era,es
+41 | Buscaba un piso que estuviera cerca del trabajo y fuera barato. | Ich suchte eine Wohnung, die nah an der Arbeit und günstig wäre. | está,es
+41 | Como si fuera su casa, el dueño entró sin llamar a la puerta. | Als wäre es sein Haus, kam der Eigentümer herein, ohne zu klopfen. | era,es
+45 | El médico me recomendó que tomara el medicamento después de comer. | Der Arzt empfahl mir, das Medikament nach dem Essen zu nehmen. | tomo,tome
+45 | Si hubiera ido antes al médico, el tratamiento habría sido más corto. | Wäre ich früher zum Arzt gegangen, wäre die Behandlung kürzer gewesen. | fui,iba
+45 | Era necesario que me hicieran más pruebas en el hospital. | Es war nötig, dass man im Krankenhaus mehr Tests bei mir machte. | hacen,hagan
+45 | Si tuviera menos estrés, dormiría mucho mejor por la noche. | Wenn ich weniger Stress hätte, würde ich nachts viel besser schlafen. | tengo,duermo
+45 | No creía que el dolor fuera tan grave como decían. | Ich glaubte nicht, dass der Schmerz so schlimm war, wie man sagte. | era,es
+45 | Me alegré mucho de que la prueba saliera bien. | Ich freute mich sehr, dass der Test gut ausging. | salió,salga
+45 | Sería mejor que descansaras unos días antes de volver al trabajo. | Es wäre besser, wenn du dich ein paar Tage ausruhst, bevor du zur Arbeit zurückgehst. | descansas,descanses
+51 | Si el otro conductor hubiera frenado, no habríamos tenido el accidente. | Hätte der andere Fahrer gebremst, hätten wir den Unfall nicht gehabt. | frenó,había
+51 | El seguro me pidió que contara exactamente lo que pasó. | Die Versicherung bat mich, genau zu erzählen, was passiert war. | cuento,cuente
+51 | Ojalá hubiera visto el otro coche antes de cruzar la calle. | Hätte ich doch das andere Auto gesehen, bevor ich die Straße überquerte. | vi,veo
+51 | Si tuviéramos un testigo, sería más fácil demostrar la verdad. | Hätten wir einen Zeugen, wäre es leichter, die Wahrheit zu beweisen. | tenemos,será
+51 | La policía nos dijo que esperáramos en el coche hasta las diez. | Die Polizei sagte uns, wir sollten bis zehn im Auto warten. | esperamos,esperemos
+51 | Si me hubieras llamado, habría venido a ayudarte enseguida. | Hättest du mich angerufen, wäre ich sofort gekommen, um dir zu helfen. | llamaste,vengo

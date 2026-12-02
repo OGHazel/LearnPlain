@@ -1,0 +1,3099 @@
+[
+ {
+  "id": "mercado",
+  "es": "el mercado",
+  "de": [
+   "der Markt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy al mercado por la mañana.",
+   "Ich gehe morgens auf den Markt."
+  ],
+  "e": "🧺"
+ },
+ {
+  "id": "puesto",
+  "es": "el puesto",
+  "de": [
+   "der Marktstand"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El puesto de fruta está allí.",
+   "Der Obststand ist dort."
+  ]
+ },
+ {
+  "id": "fruta",
+  "es": "la fruta",
+  "de": [
+   "das Obst"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La fruta está muy fresca.",
+   "Das Obst ist sehr frisch."
+  ],
+  "e": "🍎"
+ },
+ {
+  "id": "verdura",
+  "es": "la verdura",
+  "de": [
+   "das Gemüse"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero fruta y verdura.",
+   "Ich möchte Obst und Gemüse."
+  ],
+  "e": "🥦"
+ },
+ {
+  "id": "manzana",
+  "es": "la manzana",
+  "de": [
+   "der Apfel"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero un kilo de manzanas.",
+   "Ich möchte ein Kilo Äpfel."
+  ],
+  "e": "🍎"
+ },
+ {
+  "id": "pera",
+  "es": "la pera",
+  "de": [
+   "die Birne"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Las peras están muy buenas.",
+   "Die Birnen sind sehr gut."
+  ],
+  "e": "🍐"
+ },
+ {
+  "id": "platano",
+  "es": "el plátano",
+  "de": [
+   "die Banane"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Un kilo de plátanos, por favor.",
+   "Ein Kilo Bananen, bitte."
+  ],
+  "e": "🍌",
+  "mn": "el plátano = Banane; in Spanien ist die kleine Banane el plátano de Canarias."
+ },
+ {
+  "id": "fresa",
+  "es": "la fresa",
+  "de": [
+   "die Erdbeere"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Las fresas son muy dulces.",
+   "Die Erdbeeren sind sehr süß."
+  ],
+  "e": "🍓"
+ },
+ {
+  "id": "uva",
+  "es": "la uva",
+  "de": [
+   "die Traube"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero medio kilo de uvas.",
+   "Ich möchte ein halbes Kilo Trauben."
+  ],
+  "e": "🍇"
+ },
+ {
+  "id": "limon",
+  "es": "el limón",
+  "de": [
+   "die Zitrone"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los limones",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito dos limones.",
+   "Ich brauche zwei Zitronen."
+  ],
+  "e": "🍋"
+ },
+ {
+  "id": "patata",
+  "es": "la patata",
+  "de": [
+   "die Kartoffel"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Las patatas son baratas.",
+   "Die Kartoffeln sind billig."
+  ],
+  "e": "🥔",
+  "syn": "la papa (Lat.am.)"
+ },
+ {
+  "id": "cebolla",
+  "es": "la cebolla",
+  "de": [
+   "die Zwiebel"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero una cebolla grande.",
+   "Ich möchte eine große Zwiebel."
+  ],
+  "e": "🧅"
+ },
+ {
+  "id": "zanahoria",
+  "es": "la zanahoria",
+  "de": [
+   "die Karotte"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Las zanahorias están frescas.",
+   "Die Karotten sind frisch."
+  ],
+  "e": "🥕"
+ },
+ {
+  "id": "lechuga",
+  "es": "la lechuga",
+  "de": [
+   "der Salat (Kopfsalat)"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Una lechuga, por favor.",
+   "Einen Salat, bitte."
+  ],
+  "e": "🥬"
+ },
+ {
+  "id": "pimiento",
+  "es": "el pimiento",
+  "de": [
+   "die Paprika"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los pimientos son rojos y verdes.",
+   "Die Paprika sind rot und grün."
+  ],
+  "e": "🫑"
+ },
+ {
+  "id": "kilo",
+  "es": "el kilo",
+  "de": [
+   "das Kilo"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Un kilo de patatas, por favor.",
+   "Ein Kilo Kartoffeln, bitte."
+  ]
+ },
+ {
+  "id": "medio_kilo",
+  "es": "medio kilo",
+  "de": [
+   "ein halbes Kilo"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero medio kilo de fresas.",
+   "Ich möchte ein halbes Kilo Erdbeeren."
+  ]
+ },
+ {
+  "id": "gramo",
+  "es": "el gramo",
+  "de": [
+   "das Gramm"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Cien gramos de jamón.",
+   "Hundert Gramm Schinken."
+  ]
+ },
+ {
+  "id": "docena",
+  "es": "la docena",
+  "de": [
+   "das Dutzend"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Una docena de huevos.",
+   "Ein Dutzend Eier."
+  ]
+ },
+ {
+  "id": "huevo",
+  "es": "el huevo",
+  "de": [
+   "das Ei"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero seis huevos.",
+   "Ich möchte sechs Eier."
+  ],
+  "e": "🥚"
+ },
+ {
+  "id": "queso",
+  "es": "el queso",
+  "de": [
+   "der Käse"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero queso y jamón.",
+   "Ich möchte Käse und Schinken."
+  ],
+  "e": "🧀"
+ },
+ {
+  "id": "jamon",
+  "es": "el jamón",
+  "de": [
+   "der Schinken"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los jamones",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El jamón es muy bueno.",
+   "Der Schinken ist sehr gut."
+  ]
+ },
+ {
+  "id": "pollo",
+  "es": "el pollo",
+  "de": [
+   "das Hähnchen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero un pollo grande.",
+   "Ich möchte ein großes Hähnchen."
+  ]
+ },
+ {
+  "id": "pescado",
+  "es": "el pescado",
+  "de": [
+   "der Fisch (Speise)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pescado está muy fresco.",
+   "Der Fisch ist sehr frisch."
+  ],
+  "e": "🐟"
+ },
+ {
+  "id": "carne",
+  "es": "la carne",
+  "de": [
+   "das Fleisch"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No como carne.",
+   "Ich esse kein Fleisch."
+  ]
+ },
+ {
+  "id": "pan",
+  "es": "el pan",
+  "de": [
+   "das Brot"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los panes",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compro pan cada día.",
+   "Ich kaufe jeden Tag Brot."
+  ],
+  "e": "🍞"
+ },
+ {
+  "id": "arroz",
+  "es": "el arroz",
+  "de": [
+   "der Reis"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los arroces",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Como arroz con pollo.",
+   "Ich esse Reis mit Hähnchen."
+  ]
+ },
+ {
+  "id": "pasta",
+  "es": "la pasta",
+  "de": [
+   "die Nudeln"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La pasta es barata.",
+   "Die Nudeln sind billig."
+  ]
+ },
+ {
+  "id": "aceite",
+  "es": "el aceite",
+  "de": [
+   "das Öl"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El aceite es muy bueno.",
+   "Das Öl ist sehr gut."
+  ],
+  "mn": "el aceite de oliva = Olivenöl, das Grundnahrungsmittel Spaniens."
+ },
+ {
+  "id": "sal",
+  "es": "la sal",
+  "de": [
+   "das Salz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito sal.",
+   "Ich brauche Salz."
+  ]
+ },
+ {
+  "id": "bolsa",
+  "es": "la bolsa",
+  "de": [
+   "die Tüte, die Tasche"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   9,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Quiere una bolsa?",
+   "Möchten Sie eine Tüte?"
+  ],
+  "ff": "la bolsa = Tüte/Tasche; die Handtasche heißt el bolso."
+ },
+ {
+  "id": "fresco",
+  "es": "fresco",
+  "de": [
+   "frisch"
+  ],
+  "wt": "Adj",
+  "f": "fresca",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pescado está fresco.",
+   "Der Fisch ist frisch."
+  ]
+ },
+ {
+  "id": "maduro",
+  "es": "maduro",
+  "de": [
+   "reif"
+  ],
+  "wt": "Adj",
+  "f": "madura",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Las fresas están maduras.",
+   "Die Erdbeeren sind reif."
+  ]
+ },
+ {
+  "id": "dulce",
+  "es": "dulce",
+  "de": [
+   "süß"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "dulces"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La uva es dulce.",
+   "Die Traube ist süß."
+  ]
+ },
+ {
+  "id": "que_desea",
+  "es": "qué desea",
+  "de": [
+   "was darf es sein"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Buenos días, ¿qué desea?",
+   "Guten Tag, was darf es sein?"
+  ],
+  "mn": "Auf dem Markt hört man ¿Qué desea? oder ¿Qué te pongo?"
+ },
+ {
+  "id": "pongame",
+  "es": "póngame",
+  "de": [
+   "geben Sie mir bitte"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Póngame un kilo de manzanas.",
+   "Geben Sie mir ein Kilo Äpfel."
+  ],
+  "mn": "Höflicher Imperativ von poner: eine Bestellung auf dem Markt."
+ },
+ {
+  "id": "de_donde_es",
+  "es": "de dónde es",
+  "de": [
+   "woher ist es"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿De dónde es el queso?",
+   "Woher kommt der Käse?"
+  ]
+ },
+ {
+  "id": "un_poco_mas",
+  "es": "un poco más",
+  "de": [
+   "etwas mehr"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Un poco más de queso, por favor.",
+   "Etwas mehr Käse, bitte."
+  ]
+ },
+ {
+  "id": "precio",
+  "es": "el precio",
+  "de": [
+   "der Preis"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los precios",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   9,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El precio es muy bueno.",
+   "Der Preis ist sehr gut."
+  ]
+ },
+ {
+  "id": "comprar",
+  "es": "comprar",
+  "de": [
+   "kaufen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   9,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compro fruta en el mercado.",
+   "Ich kaufe Obst auf dem Markt."
+  ]
+ },
+ {
+  "id": "vender",
+  "es": "vender",
+  "de": [
+   "verkaufen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Venden fruta fresca.",
+   "Sie verkaufen frisches Obst."
+  ]
+ },
+ {
+  "id": "costar",
+  "es": "costar",
+  "de": [
+   "kosten"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Cuánto cuestan las fresas?",
+   "Wie viel kosten die Erdbeeren?"
+  ]
+ },
+ {
+  "id": "desear",
+  "es": "desear",
+  "de": [
+   "wünschen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Qué desea?",
+   "Was wünschen Sie?"
+  ]
+ },
+ {
+  "id": "probar",
+  "es": "probar",
+  "de": [
+   "probieren"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Puedo probar el queso?",
+   "Kann ich den Käse probieren?"
+  ],
+  "mn": "probar = kosten/probieren; probarse = anprobieren."
+ },
+ {
+  "id": "gustar",
+  "es": "gustar",
+  "de": [
+   "gefallen, mögen"
+  ],
+  "wt": "V",
+  "forms": [
+   "gusta",
+   "gustan"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   9,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me gusta el queso.",
+   "Ich mag Käse."
+  ],
+  "mn": "Der Gegenstand ist das Subjekt: me gusta el queso, me gustan las fresas."
+ },
+ {
+  "id": "encantar",
+  "es": "encantar",
+  "de": [
+   "lieben, sehr gut gefallen"
+  ],
+  "wt": "V",
+  "forms": [
+   "encanta",
+   "encantan"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me encantan las uvas.",
+   "Ich liebe Trauben."
+  ]
+ },
+ {
+  "id": "preferir",
+  "es": "preferir",
+  "de": [
+   "bevorzugen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Prefiero el pan blanco.",
+   "Ich bevorzuge das weiße Brot."
+  ]
+ },
+ {
+  "id": "me_gusta",
+  "es": "me gusta",
+  "de": [
+   "ich mag"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me gusta mucho esta fruta.",
+   "Ich mag dieses Obst sehr."
+  ]
+ },
+ {
+  "id": "no_me_gusta",
+  "es": "no me gusta",
+  "de": [
+   "ich mag nicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No me gusta la cebolla.",
+   "Ich mag keine Zwiebeln."
+  ]
+ },
+ {
+  "id": "a_mi_tambien",
+  "es": "también me gusta",
+  "de": [
+   "mir gefällt auch"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "A mí también me gusta.",
+   "Mir auch."
+  ]
+ },
+ {
+  "id": "a_mi_no",
+  "es": "a mí no",
+  "de": [
+   "mir nicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "A mí no me gusta. — A mí tampoco.",
+   "Mir gefällt es nicht. — Mir auch nicht."
+  ]
+ },
+ {
+  "id": "color",
+  "es": "el color",
+  "de": [
+   "die Farbe"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los colores",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Qué color te gusta?",
+   "Welche Farbe gefällt dir?"
+  ]
+ },
+ {
+  "id": "marron",
+  "es": "marrón",
+  "de": [
+   "braun"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "marrones"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El abrigo es marrón.",
+   "Der Mantel ist braun."
+  ]
+ },
+ {
+  "id": "rosa",
+  "es": "rosa",
+  "de": [
+   "rosa"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "rosas"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La camisa es rosa.",
+   "Das Hemd ist rosa."
+  ]
+ },
+ {
+  "id": "morado",
+  "es": "morado",
+  "de": [
+   "lila, violett"
+  ],
+  "wt": "Adj",
+  "f": "morada",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La falda es morada.",
+   "Der Rock ist lila."
+  ]
+ },
+ {
+  "id": "ropa",
+  "es": "la ropa",
+  "de": [
+   "die Kleidung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compro ropa nueva.",
+   "Ich kaufe neue Kleidung."
+  ],
+  "mn": "la ropa ist Singular: la ropa es bonita."
+ },
+ {
+  "id": "tienda",
+  "es": "la tienda",
+  "de": [
+   "das Geschäft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La tienda está cerca.",
+   "Das Geschäft ist in der Nähe."
+  ]
+ },
+ {
+  "id": "camiseta",
+  "es": "la camiseta",
+  "de": [
+   "das T-Shirt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero una camiseta azul.",
+   "Ich möchte ein blaues T-Shirt."
+  ],
+  "e": "👕"
+ },
+ {
+  "id": "camisa",
+  "es": "la camisa",
+  "de": [
+   "das Hemd"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La camisa es blanca.",
+   "Das Hemd ist weiß."
+  ]
+ },
+ {
+  "id": "pantalon",
+  "es": "el pantalón",
+  "de": [
+   "die Hose"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los pantalones",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pantalón es muy largo.",
+   "Die Hose ist sehr lang."
+  ],
+  "mn": "Meist Plural: los pantalones."
+ },
+ {
+  "id": "falda",
+  "es": "la falda",
+  "de": [
+   "der Rock"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La falda es corta.",
+   "Der Rock ist kurz."
+  ]
+ },
+ {
+  "id": "vestido",
+  "es": "el vestido",
+  "de": [
+   "das Kleid"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El vestido es muy bonito.",
+   "Das Kleid ist sehr schön."
+  ],
+  "e": "👗"
+ },
+ {
+  "id": "chaqueta",
+  "es": "la chaqueta",
+  "de": [
+   "die Jacke"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La chaqueta es verde.",
+   "Die Jacke ist grün."
+  ],
+  "mn": "la chaqueta ist die Jacke, nicht „Jacket“-Sakko."
+ },
+ {
+  "id": "abrigo",
+  "es": "el abrigo",
+  "de": [
+   "der Mantel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El abrigo es caro.",
+   "Der Mantel ist teuer."
+  ]
+ },
+ {
+  "id": "jersey",
+  "es": "el jersey",
+  "de": [
+   "der Pullover"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los jerséis",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Un jersey gris, por favor.",
+   "Einen grauen Pullover, bitte."
+  ]
+ },
+ {
+  "id": "zapatillas",
+  "es": "las zapatillas",
+  "de": [
+   "die Turnschuhe"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero unas zapatillas negras.",
+   "Ich möchte schwarze Turnschuhe."
+  ],
+  "e": "👟"
+ },
+ {
+  "id": "calcetin",
+  "es": "el calcetín",
+  "de": [
+   "die Socke"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los calcetines",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito calcetines negros.",
+   "Ich brauche schwarze Socken."
+  ]
+ },
+ {
+  "id": "talla",
+  "es": "la talla",
+  "de": [
+   "die Größe (Kleidung)"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Qué talla tiene?",
+   "Welche Größe haben Sie?"
+  ],
+  "mn": "la talla = Kleidergröße; el número = Schuhgröße."
+ },
+ {
+  "id": "probador",
+  "es": "el probador",
+  "de": [
+   "die Umkleidekabine"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los probadores",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El probador está al lado.",
+   "Die Umkleidekabine ist nebenan."
+  ]
+ },
+ {
+  "id": "caja",
+  "es": "la caja",
+  "de": [
+   "die Kasse, die Kiste"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La caja está allí.",
+   "Die Kasse ist dort."
+  ]
+ },
+ {
+  "id": "descuento",
+  "es": "el descuento",
+  "de": [
+   "der Rabatt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un descuento del veinte por ciento.",
+   "Es gibt zwanzig Prozent Rabatt."
+  ]
+ },
+ {
+  "id": "rebajas",
+  "es": "las rebajas",
+  "de": [
+   "der Schlussverkauf"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "En enero hay rebajas.",
+   "Im Januar gibt es Schlussverkauf."
+  ]
+ },
+ {
+  "id": "por_ciento",
+  "es": "el por ciento",
+  "de": [
+   "das Prozent"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Un veinte por ciento.",
+   "Zwanzig Prozent."
+  ]
+ },
+ {
+  "id": "probarse",
+  "es": "probarse",
+  "de": [
+   "anprobieren"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "forms": [
+   "probarme"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Puedo probarme el vestido?",
+   "Kann ich das Kleid anprobieren?"
+  ]
+ },
+ {
+  "id": "me_queda_bien",
+  "es": "me queda bien",
+  "de": [
+   "es passt mir"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Esta camisa me queda bien.",
+   "Dieses Hemd passt mir."
+  ],
+  "mn": "quedar bien = passen, stehen."
+ },
+ {
+  "id": "me_queda_grande",
+  "es": "me queda grande",
+  "de": [
+   "es ist mir zu groß"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pantalón me queda grande.",
+   "Die Hose ist mir zu groß."
+  ]
+ },
+ {
+  "id": "me_queda_pequeno",
+  "es": "me queda pequeño",
+  "de": [
+   "es ist mir zu klein"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La chaqueta me queda pequeña.",
+   "Die Jacke ist mir zu klein."
+  ]
+ },
+ {
+  "id": "elegante",
+  "es": "elegante",
+  "de": [
+   "elegant"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "elegantes"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El vestido es muy elegante.",
+   "Das Kleid ist sehr elegant."
+  ]
+ },
+ {
+  "id": "este_pron",
+  "es": "este",
+  "de": [
+   "dieser"
+  ],
+  "wt": "Pron",
+  "f": "esta",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me gusta este abrigo.",
+   "Mir gefällt dieser Mantel."
+  ]
+ },
+ {
+  "id": "ese_pron",
+  "es": "ese",
+  "de": [
+   "der da"
+  ],
+  "wt": "Pron",
+  "f": "esa",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Prefiero ese jersey.",
+   "Ich bevorzuge den Pullover da."
+  ]
+ },
+ {
+  "id": "cual_pron",
+  "es": "cuál",
+  "de": [
+   "welcher"
+  ],
+  "wt": "Pron",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Cuál prefieres?",
+   "Welchen bevorzugst du?"
+  ]
+ },
+ {
+  "id": "el_mio",
+  "es": "el mío",
+  "de": [
+   "meiner"
+  ],
+  "wt": "Pron",
+  "f": "la mía",
+  "forms": [
+   "el mío",
+   "la mía",
+   "los míos",
+   "las mías"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Este abrigo es el mío.",
+   "Dieser Mantel ist meiner."
+  ],
+  "mn": "Nach ser steht die lange Form: es mío, es tuyo."
+ },
+ {
+  "id": "mio",
+  "es": "mío",
+  "de": [
+   "mein (nachgestellt)"
+  ],
+  "wt": "Adj",
+  "f": "mía",
+  "forms": [
+   "tuyo",
+   "tuya",
+   "suyo",
+   "suya"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Esta chaqueta es mía.",
+   "Diese Jacke gehört mir."
+  ]
+ },
+ {
+  "id": "pagar_con_tarjeta",
+  "es": "pagar con tarjeta",
+  "de": [
+   "mit Karte zahlen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero pagar con tarjeta.",
+   "Ich möchte mit Karte zahlen."
+  ]
+ },
+ {
+  "id": "tarjeta",
+  "es": "la tarjeta",
+  "de": [
+   "die Karte"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las tarjetas",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pago con tarjeta.",
+   "Ich zahle mit Karte."
+  ]
+ },
+ {
+  "id": "yogur",
+  "es": "el yogur",
+  "de": [
+   "der Joghurt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los yogures",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero un yogur de fresa.",
+   "Ich möchte einen Erdbeerjoghurt."
+  ]
+ },
+ {
+  "id": "mantequilla",
+  "es": "la mantequilla",
+  "de": [
+   "die Butter"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito mantequilla y pan.",
+   "Ich brauche Butter und Brot."
+  ]
+ },
+ {
+  "id": "refresco",
+  "es": "el refresco",
+  "de": [
+   "die Limonade"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compro un refresco.",
+   "Ich kaufe eine Limo."
+  ]
+ },
+ {
+  "id": "lata",
+  "es": "la lata",
+  "de": [
+   "die Dose"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Una lata de tomate, por favor.",
+   "Eine Dose Tomaten, bitte."
+  ]
+ },
+ {
+  "id": "paquete",
+  "es": "el paquete",
+  "de": [
+   "die Packung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Un paquete de arroz.",
+   "Eine Packung Reis."
+  ]
+ },
+ {
+  "id": "litro",
+  "es": "el litro",
+  "de": [
+   "der Liter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dos litros de leche.",
+   "Zwei Liter Milch."
+  ]
+ },
+ {
+  "id": "lista_compra",
+  "es": "la lista de la compra",
+  "de": [
+   "die Einkaufsliste"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo la lista de la compra.",
+   "Ich habe die Einkaufsliste."
+  ]
+ },
+ {
+  "id": "compra",
+  "es": "la compra",
+  "de": [
+   "der Einkauf"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago la compra en el supermercado.",
+   "Ich mache den Einkauf im Supermarkt."
+  ],
+  "mn": "hacer la compra = einkaufen (Lebensmittel)."
+ },
+ {
+  "id": "carrito",
+  "es": "el carrito",
+  "de": [
+   "der Einkaufswagen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito un carrito.",
+   "Ich brauche einen Einkaufswagen."
+  ]
+ },
+ {
+  "id": "pasillo",
+  "es": "el pasillo",
+  "de": [
+   "der Gang"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pan está en el pasillo tres.",
+   "Das Brot ist in Gang drei."
+  ]
+ },
+ {
+  "id": "oferta",
+  "es": "la oferta",
+  "de": [
+   "das Angebot"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una oferta de dos por uno.",
+   "Es gibt ein Angebot: zwei für einen."
+  ]
+ },
+ {
+  "id": "ticket",
+  "es": "el ticket",
+  "de": [
+   "der Kassenbon"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los tickets",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Quiere el ticket?",
+   "Möchten Sie den Kassenbon?"
+  ],
+  "syn": "el recibo"
+ },
+ {
+  "id": "cola",
+  "es": "la cola",
+  "de": [
+   "die Schlange"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay mucha cola en la caja.",
+   "An der Kasse steht eine lange Schlange."
+  ],
+  "mn": "hacer cola = Schlange stehen.",
+  "ff": "Nicht nur das Getränk: la cola = Warteschlange (hacer cola = anstehen)."
+ },
+ {
+  "id": "producto",
+  "es": "el producto",
+  "de": [
+   "das Produkt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los productos son frescos.",
+   "Die Produkte sind frisch."
+  ]
+ },
+ {
+  "id": "congelado",
+  "es": "congelado",
+  "de": [
+   "tiefgekühlt"
+  ],
+  "wt": "Adj",
+  "f": "congelada",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pescado está congelado.",
+   "Der Fisch ist tiefgekühlt."
+  ]
+ },
+ {
+  "id": "encontrar",
+  "es": "encontrar",
+  "de": [
+   "finden"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No encuentro la leche.",
+   "Ich finde die Milch nicht."
+  ]
+ },
+ {
+  "id": "donde_puedo_encontrar",
+  "es": "dónde puedo encontrar",
+  "de": [
+   "wo finde ich"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Dónde puedo encontrar el aceite?",
+   "Wo finde ich das Öl?"
+  ]
+ },
+ {
+  "id": "gastar",
+  "es": "gastar",
+  "de": [
+   "ausgeben"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No quiero gastar mucho.",
+   "Ich will nicht viel ausgeben."
+  ]
+ },
+ {
+  "id": "medicina",
+  "es": "la medicina",
+  "de": [
+   "das Medikament"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito una medicina para la tos.",
+   "Ich brauche ein Mittel gegen Husten."
+  ]
+ },
+ {
+  "id": "pastilla",
+  "es": "la pastilla",
+  "de": [
+   "die Tablette"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tomo una pastilla por la noche.",
+   "Ich nehme abends eine Tablette."
+  ],
+  "e": "💊"
+ },
+ {
+  "id": "receta",
+  "es": "la receta",
+  "de": [
+   "das Rezept"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Tiene receta?",
+   "Haben Sie ein Rezept?"
+  ],
+  "mn": "la receta = ärztliches Rezept UND Kochrezept."
+ },
+ {
+  "id": "crema",
+  "es": "la crema",
+  "de": [
+   "die Creme"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito una crema, por favor.",
+   "Ich brauche eine Creme, bitte."
+  ]
+ },
+ {
+  "id": "jarabe",
+  "es": "el jarabe",
+  "de": [
+   "der Hustensaft, Sirup"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero un jarabe para la tos.",
+   "Ich möchte einen Hustensaft."
+  ]
+ },
+ {
+  "id": "dolor",
+  "es": "el dolor",
+  "de": [
+   "der Schmerz"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los dolores",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un dolor muy fuerte.",
+   "Ich habe starke Schmerzen."
+  ]
+ },
+ {
+  "id": "fiebre",
+  "es": "la fiebre",
+  "de": [
+   "das Fieber"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo fiebre.",
+   "Ich habe Fieber."
+  ]
+ },
+ {
+  "id": "tos",
+  "es": "la tos",
+  "de": [
+   "der Husten"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo mucha tos.",
+   "Ich habe starken Husten."
+  ]
+ },
+ {
+  "id": "resfriado",
+  "es": "el resfriado",
+  "de": [
+   "die Erkältung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un resfriado.",
+   "Ich habe eine Erkältung."
+  ]
+ },
+ {
+  "id": "cabeza",
+  "es": "la cabeza",
+  "de": [
+   "der Kopf"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele la cabeza.",
+   "Mir tut der Kopf weh."
+  ],
+  "e": "🤕"
+ },
+ {
+  "id": "garganta",
+  "es": "la garganta",
+  "de": [
+   "der Hals, die Kehle"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele la garganta.",
+   "Mir tut der Hals weh."
+  ]
+ },
+ {
+  "id": "estomago",
+  "es": "el estómago",
+  "de": [
+   "der Magen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele el estómago.",
+   "Mir tut der Magen weh."
+  ]
+ },
+ {
+  "id": "mano",
+  "es": "la mano",
+  "de": [
+   "die Hand"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele la mano.",
+   "Mir tut die Hand weh."
+  ],
+  "mn": "la mano ist weiblich, obwohl es auf -o endet."
+ },
+ {
+  "id": "pie",
+  "es": "el pie",
+  "de": [
+   "der Fuß"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los pies",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele el pie.",
+   "Mir tut der Fuß weh."
+  ]
+ },
+ {
+  "id": "espalda",
+  "es": "la espalda",
+  "de": [
+   "der Rücken"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele la espalda.",
+   "Mir tut der Rücken weh."
+  ]
+ },
+ {
+  "id": "alergia",
+  "es": "la alergia",
+  "de": [
+   "die Allergie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Tengo alergia al queso.",
+   "Ich habe eine Käseallergie."
+  ]
+ },
+ {
+  "id": "tirita",
+  "es": "la tirita",
+  "de": [
+   "das Pflaster"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito una tirita.",
+   "Ich brauche ein Pflaster."
+  ],
+  "syn": "la curita (Lat.am.)"
+ },
+ {
+  "id": "farmaceutico",
+  "es": "el farmacéutico",
+  "de": [
+   "der Apotheker"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la farmacéutica",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El farmacéutico habla conmigo.",
+   "Der Apotheker spricht mit mir."
+  ]
+ },
+ {
+  "id": "enfermo",
+  "es": "enfermo",
+  "de": [
+   "krank"
+  ],
+  "wt": "Adj",
+  "f": "enferma",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hijo está enfermo.",
+   "Mein Sohn ist krank."
+  ]
+ },
+ {
+  "id": "fuerte",
+  "es": "fuerte",
+  "de": [
+   "stark"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "fuertes"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un dolor fuerte.",
+   "Ich habe starke Schmerzen."
+  ]
+ },
+ {
+  "id": "doler",
+  "es": "doler",
+  "de": [
+   "wehtun"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "forms": [
+   "duele",
+   "duelen"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele la cabeza.",
+   "Mir tut der Kopf weh."
+  ],
+  "mn": "Wie gustar: me duele la cabeza, me duelen los pies."
+ },
+ {
+  "id": "me_duele",
+  "es": "me duele",
+  "de": [
+   "mir tut weh"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me duele mucho la espalda.",
+   "Mir tut der Rücken sehr weh."
+  ]
+ },
+ {
+  "id": "dolor_de_cabeza",
+  "es": "dolor de cabeza",
+  "de": [
+   "Kopfschmerzen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo dolor de cabeza.",
+   "Ich habe Kopfschmerzen."
+  ]
+ },
+ {
+  "id": "dos_veces_al_dia",
+  "es": "dos veces al día",
+  "de": [
+   "zweimal täglich"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tome una pastilla dos veces al día.",
+   "Nehmen Sie zweimal täglich eine Tablette."
+  ]
+ },
+ {
+  "id": "vez",
+  "es": "la vez",
+  "de": [
+   "das Mal"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las veces",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Una vez al día.",
+   "Einmal am Tag."
+  ]
+ },
+ {
+  "id": "antes_de_comer",
+  "es": "antes de comer",
+  "de": [
+   "vor dem Essen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tome la medicina antes de comer.",
+   "Nehmen Sie das Medikament vor dem Essen."
+  ]
+ },
+ {
+  "id": "despues_de_comer",
+  "es": "después de comer",
+  "de": [
+   "nach dem Essen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Una pastilla después de comer.",
+   "Eine Tablette nach dem Essen."
+  ]
+ },
+ {
+  "id": "sin_receta",
+  "es": "sin receta",
+  "de": [
+   "ohne Rezept"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una medicina sin receta.",
+   "Es ist ein rezeptfreies Medikament."
+  ]
+ },
+ {
+  "id": "tomar_medicina",
+  "es": "tomar (medicina)",
+  "de": [
+   "einnehmen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tomo una pastilla.",
+   "Ich nehme eine Tablette."
+  ]
+ },
+ {
+  "id": "sentirse",
+  "es": "sentirse",
+  "de": [
+   "sich fühlen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me siento mal.",
+   "Ich fühle mich schlecht."
+  ]
+ },
+ {
+  "id": "mal",
+  "es": "mal",
+  "de": [
+   "schlecht"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me siento muy mal.",
+   "Ich fühle mich sehr schlecht."
+  ]
+ },
+ {
+  "id": "mejor",
+  "es": "mejor",
+  "de": [
+   "besser"
+  ],
+  "wt": "Adv",
+  "forms": [
+   "mejores"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hoy me siento mejor.",
+   "Heute fühle ich mich besser."
+  ]
+ },
+ {
+  "id": "todavia",
+  "es": "todavía",
+  "de": [
+   "noch"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   9,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Todavía no tengo hambre.",
+   "Ich habe noch keinen Hunger."
+  ],
+  "mn": "todavía no = noch nicht; ya = schon."
+ },
+ {
+  "id": "hambre",
+  "es": "la hambre",
+  "de": [
+   "der Hunger"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo hambre.",
+   "Ich habe Hunger."
+  ],
+  "mn": "tener hambre: Hunger haben (el hambre, weil betontes a)."
+ },
+ {
+  "id": "sed",
+  "es": "la sed",
+  "de": [
+   "der Durst"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo sed.",
+   "Ich habe Durst."
+  ]
+ },
+ {
+  "id": "esta_manana",
+  "es": "esta mañana",
+  "de": [
+   "heute Morgen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   9,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Esta mañana voy al mercado.",
+   "Heute Morgen gehe ich auf den Markt."
+  ]
+ },
+ {
+  "id": "esta_tarde",
+  "es": "esta tarde",
+  "de": [
+   "heute Nachmittag"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9,
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Esta tarde voy a la farmacia.",
+   "Heute Nachmittag gehe ich zur Apotheke."
+  ]
+ },
+ {
+  "id": "esta_noche",
+  "es": "esta noche",
+  "de": [
+   "heute Abend"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Esta noche cenamos en casa.",
+   "Heute Abend essen wir zuhause."
+  ]
+ },
+ {
+  "id": "he_comprado",
+  "es": "he comprado",
+  "de": [
+   "ich habe gekauft"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   9,
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hoy he comprado fruta.",
+   "Heute habe ich Obst gekauft."
+  ],
+  "mn": "he + -ado/-ido: das Perfecto, vorerst als feste Wendung."
+ },
+ {
+  "id": "he_desayunado",
+  "es": "he desayunado",
+  "de": [
+   "ich habe gefrühstückt"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Todavía no he desayunado.",
+   "Ich habe noch nicht gefrühstückt."
+  ]
+ },
+ {
+  "id": "he_tomado",
+  "es": "he tomado",
+  "de": [
+   "ich habe genommen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   12
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hoy he tomado una pastilla.",
+   "Heute habe ich eine Tablette genommen."
+  ]
+ },
+ {
+  "id": "ya_he_comido",
+  "es": "ya he comido",
+  "de": [
+   "ich habe schon gegessen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ya he comido, gracias.",
+   "Ich habe schon gegessen, danke."
+  ]
+ },
+ {
+  "id": "veinticinco",
+  "es": "veinticinco",
+  "de": [
+   "fünfundzwanzig"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   3,
+   9
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Son veinticinco euros.",
+   "Das macht fünfundzwanzig Euro."
+  ]
+ },
+ {
+  "id": "treinta_y_cinco",
+  "es": "treinta y cinco",
+  "de": [
+   "fünfunddreißig"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Tengo la talla treinta y cinco.",
+   "Ich habe Größe fünfunddreißig."
+  ]
+ },
+ {
+  "id": "doscientos",
+  "es": "doscientos",
+  "de": [
+   "zweihundert"
+  ],
+  "wt": "Num",
+  "f": "doscientas",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cuesta doscientos euros.",
+   "Es kostet zweihundert Euro."
+  ]
+ },
+ {
+  "id": "quinientos",
+  "es": "quinientos",
+  "de": [
+   "fünfhundert"
+  ],
+  "wt": "Num",
+  "f": "quinientas",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El abrigo cuesta quinientos euros.",
+   "Der Mantel kostet fünfhundert Euro."
+  ]
+ },
+ {
+  "id": "mil",
+  "es": "mil",
+  "de": [
+   "tausend"
+  ],
+  "wt": "Num",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   9
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Son mil euros.",
+   "Das macht tausend Euro."
+  ],
+  "mn": "mil hat nie einen Plural: dos mil."
+ }
+]

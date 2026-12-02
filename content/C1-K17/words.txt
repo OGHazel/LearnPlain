@@ -1,0 +1,734 @@
+# ---- Behörden- und Anwaltspost (55)
+la notificación | die Zustellung | N | 55 | Recibo una notificación. | Ich erhalte eine Zustellung. | pl=las notificaciones
+el requerimiento oficial | die amtliche Aufforderung | Ch | 55 | Llega un requerimiento oficial. | Es kommt eine amtliche Aufforderung. | id=requerimiento_oficial
+la resolución | der Bescheid | N | 55 | La resolución es negativa. | Der Bescheid ist negativ. | pl=las resoluciones | id=resolucion_bescheid
+el escrito | das Schreiben | N | 55 | Presento un escrito. | Ich reiche ein Schreiben ein.
+el oficio | das amtliche Schreiben | N | 55 | Llega un oficio. | Es kommt ein amtliches Schreiben.
+la instancia (solicitud) | der Antrag | N | 55 | Presento una instancia. | Ich reiche einen Antrag ein. | id=instancia_solicitud
+el solicitante | der Antragsteller | N | 55 | El solicitante firma. | Der Antragsteller unterschreibt. | f=la solicitante
+la solicitud | der Antrag | N | 55 | La solicitud está en trámite. | Der Antrag ist in Bearbeitung. | pl=las solicitudes
+el interesado | der Betroffene | N | 55 | El interesado recibe la carta. | Der Betroffene erhält den Brief. | f=la interesada
+el destinatario | der Empfänger | N | 55 | El destinatario firma. | Der Empfänger unterschreibt. | f=la destinataria
+el remitente | der Absender | N | 55 | El remitente es el juzgado. | Der Absender ist das Gericht. | f=la remitente
+el acuse de recibo | die Empfangsbestätigung | Ch | 55 | Pido acuse de recibo. | Ich bitte um Empfangsbestätigung. | id=acuse_de_recibo
+el certificado | die Bescheinigung | N | 55 | Pido un certificado. | Ich beantrage eine Bescheinigung.
+el certificado de empadronamiento | die Meldebescheinigung | Ch | 55 | Necesito un certificado de empadronamiento. | Ich brauche eine Meldebescheinigung. | id=certificado_empadronamiento
+el padrón | das Melderegister | N | 55 | Estoy en el padrón. | Ich bin im Melderegister.
+empadronarse | sich anmelden | V | 55 | Me empadrono en el barrio. | Ich melde mich im Viertel an.
+la residencia | der Wohnsitz | N | 55 | Tengo residencia en Madrid. | Ich habe Wohnsitz in Madrid.
+el domicilio | der Wohnsitz | N | 55 | Mi domicilio es en Madrid. | Mein Wohnsitz ist in Madrid.
+el domicilio fiscal | der Steuerwohnsitz | Ch | 55 | Mi domicilio fiscal es en Madrid. | Mein Steuerwohnsitz ist in Madrid. | id=domicilio_fiscal
+fiscal | steuerlich | Adj | 55 | Es un trámite fiscal. | Es ist ein Steuervorgang. | fm=fiscales
+la extranjería | das Ausländeramt | N | 55 | Voy a extranjería. | Ich gehe zum Ausländeramt.
+el permiso de residencia | die Aufenthaltserlaubnis | Ch | 55 | Pido un permiso de residencia. | Ich beantrage eine Aufenthaltserlaubnis. | id=permiso_de_residencia
+el permiso de trabajo | die Arbeitserlaubnis | Ch | 55 | Necesito un permiso de trabajo. | Ich brauche eine Arbeitserlaubnis. | id=permiso_de_trabajo
+la nacionalidad | die Staatsangehörigkeit | N | 55 | Pido la nacionalidad. | Ich beantrage die Staatsbürgerschaft.
+el pasaporte | der Reisepass | N | 55 | El pasaporte está caducado. | Der Pass ist abgelaufen.
+caducado | abgelaufen | Adj | 55 | El documento está caducado. | Das Dokument ist abgelaufen. | f=caducada
+el documento de identidad | der Personalausweis | Ch | 55 | Presento el documento de identidad. | Ich zeige den Personalausweis. | id=documento_de_identidad
+el justificante | der Beleg | N | 55 | Guardo el justificante. | Ich bewahre den Beleg auf.
+la fotocopia | die Kopie | N | 55 | Adjunto una fotocopia. | Ich füge eine Kopie bei.
+la copia compulsada | die beglaubigte Kopie | Ch | 55 | Pido una copia compulsada. | Ich beantrage eine beglaubigte Kopie. | id=copia_compulsada
+compulsar | beglaubigen | V | 55 | Tengo que compulsar el documento. | Ich muss das Dokument beglaubigen lassen.
+legalizar | beglaubigen | V | 55 | Legalizo la firma. | Ich beglaubige die Unterschrift. | fm=legalicé
+la apostilla | die Apostille | N | 55 | Necesito la apostilla. | Ich brauche die Apostille.
+la traducción jurada | die beglaubigte Übersetzung | Ch | 55 | Necesito una traducción jurada. | Ich brauche eine beglaubigte Übersetzung. | id=traduccion_jurada
+la cita previa | der Termin | Ch | 55 | Pido cita previa. | Ich beantrage einen Termin. | id=cita_previa
+la ventanilla | der Schalter | N | 55 | La ventanilla está cerrada. | Der Schalter ist geschlossen.
+la sede electrónica | das Onlineportal | Ch | 55 | Entro en la sede electrónica. | Ich gehe auf das Onlineportal. | id=sede_electronica
+la sede | der Sitz | N | 55 | La sede está en Madrid. | Der Sitz ist in Madrid.
+el registro | das Register | N | 55 | Voy al registro. | Ich gehe zum Register.
+registrar | eintragen | V | 55 | Registro el documento. | Ich registriere das Dokument.
+el número de registro | die Registriernummer | Ch | 55 | Tengo el número de registro. | Ich habe die Registriernummer. | id=numero_de_registro
+el plazo de alegaciones | die Einspruchsfrist | Ch | 55 | El plazo de alegaciones termina hoy. | Die Einspruchsfrist endet heute. | id=plazo_de_alegaciones
+la alegación | die Stellungnahme | N | 55 | Presento una alegación. | Ich reiche eine Stellungnahme ein. | pl=las alegaciones
+el recurso de alzada | der Widerspruch | Ch | 55 | Presento un recurso de alzada. | Ich lege Widerspruch ein. | id=recurso_de_alzada
+la subsanación | die Nachbesserung | N | 55 | Hay un plazo de subsanación. | Es gibt eine Nachbesserungsfrist.
+la denegación | die Ablehnung | N | 55 | Recibo la denegación. | Ich erhalte die Ablehnung.
+la concesión | die Bewilligung | N | 55 | Recibo la concesión. | Ich erhalte die Bewilligung. | id=concesion_bewilligung
+conceder | bewilligen | V | 55 | Me conceden el permiso. | Man bewilligt mir die Genehmigung.
+el expediente administrativo | die Verwaltungsakte | Ch | 55 | Reviso el expediente administrativo. | Ich prüfe die Verwaltungsakte. | id=expediente_administrativo
+la administración | die Verwaltung | N | 55 | La administración responde. | Die Verwaltung antwortet. | pl=las administraciones
+la tasa | die Gebühr | N | 55 | Pago la tasa. | Ich zahle die Gebühr.
+el impreso | das Formular | N | 55 | Relleno el impreso. | Ich fülle das Formular aus.
+el modelo (formulario) | das Formular | N | 55 | Uso el modelo oficial. | Ich benutze das offizielle Formular. | id=modelo_formulario
+oficial | amtlich | Adj | 55 | Es un documento oficial. | Es ist ein amtliches Dokument. | fm=oficiales
+la comparecencia | das Erscheinen | N | 55 | La comparecencia es obligatoria. | Das Erscheinen ist Pflicht.
+la citación | die Vorladung | N | 55 | Recibo una citación. | Ich erhalte eine Vorladung. | pl=las citaciones
+citar a | vorladen | Ch | 55 | Me citan a declarar. | Man lädt mich zur Aussage vor. | id=citar_a | fm=me citan
+la declaración | die Aussage | N | 55 | Presto declaración. | Ich mache eine Aussage. | pl=las declaraciones
+la denuncia | die Anzeige | N | 55 | Presento una denuncia. | Ich erstatte Anzeige.
+el denunciante | der Anzeigeerstatter | N | 55 | El denunciante declara. | Der Anzeigeerstatter sagt aus. | f=la denunciante
+la demanda (judicial) | die Klage | N | 55 | Presento una demanda. | Ich reiche eine Klage ein. | id=demanda_judicial | pl=las demandas
+demandar | verklagen | V | 55 | Quiero demandar a la empresa. | Ich will die Firma verklagen.
+el demandante | der Kläger | N | 55 | El demandante pide una indemnización. | Der Kläger fordert Entschädigung. | f=la demandante
+el demandado | der Beklagte | N | 55 | El demandado niega los hechos. | Der Beklagte bestreitet die Tatsachen. | f=la demandada
+la querella | die Strafanzeige | N | 55 | Presento una querella. | Ich stelle Strafanzeige.
+el acusado | der Angeklagte | N | 55 | El acusado declara. | Der Angeklagte sagt aus. | f=la acusada
+la fiscalía | die Staatsanwaltschaft | N | 55 | La fiscalía investiga. | Die Staatsanwaltschaft ermittelt.
+el fiscal | der Staatsanwalt | N | 55 | El fiscal pide una pena. | Der Staatsanwalt fordert eine Strafe. | f=la fiscal
+la pena | die Strafe | N | 55 | La pena es de dos años. | Die Strafe beträgt zwei Jahre.
+la multa | die Geldstrafe | N | 55 | Recibo una multa. | Ich bekomme eine Geldstrafe.
+multar | bestrafen | V | 55 | Me multaron. | Man gab mir ein Bußgeld.
+la condena | die Verurteilung | N | 55 | La condena es de un año. | Die Verurteilung beträgt ein Jahr.
+la absolución | der Freispruch | N | 55 | Hay absolución. | Es gibt einen Freispruch.
+absolver | freisprechen | V | 55 | Absuelven al acusado. | Man spricht den Angeklagten frei. | vt=o→ue | fm=absuelvo,absuelves,absuelve,absolvemos,absuelven
+la culpa | die Schuld | N | 55 | No es mi culpa. | Es ist nicht meine Schuld.
+culpable | schuldig | Adj | 55 | Es culpable. | Er ist schuldig. | fm=culpables
+inocente | unschuldig | Adj | 55 | Soy inocente. | Ich bin unschuldig. | fm=inocentes
+la inocencia | die Unschuld | N | 55 | Defiendo mi inocencia. | Ich verteidige meine Unschuld.
+la presunción de inocencia | die Unschuldsvermutung | Ch | 55 | Existe la presunción de inocencia. | Es gibt die Unschuldsvermutung. | id=presuncion_de_inocencia
+la defensa | die Verteidigung | N | 55 | La defensa pide una prueba. | Die Verteidigung fordert einen Beweis.
+la acusación (jurídica) | die Anklage | N | 55 | La acusación es grave. | Die Anklage ist ernst. | id=acusacion_juridica
+el recurso de apelación | die Berufung | Ch | 55 | Presento un recurso de apelación. | Ich lege Berufung ein. | id=recurso_de_apelacion
+la apelación | die Berufung | N | 55 | La apelación es en un mes. | Die Berufung ist in einem Monat. | pl=las apelaciones
+el fallo | das Urteil | N | 55 | El fallo es favorable. | Das Urteil ist günstig. | id=fallo_juicio
+favorable | günstig | Adj | 55 | La resolución es favorable. | Der Bescheid ist günstig. | fm=favorables
+desfavorable | ungünstig | Adj | 55 | La resolución es desfavorable. | Der Bescheid ist ungünstig. | fm=desfavorables
+la vista | die Verhandlung | N | 55 | La vista es el lunes. | Die Verhandlung ist am Montag. | id=vista_judicial
+la audiencia | die Anhörung | N | 55 | La audiencia es pública. | Die Anhörung ist öffentlich.
+el procurador | der Prozessvertreter | N | 55 | El procurador presenta el escrito. | Der Prozessvertreter reicht das Schreiben ein. | f=la procuradora
+la asistencia jurídica | die Rechtshilfe | Ch | 55 | Pido asistencia jurídica. | Ich beantrage Rechtshilfe. | id=asistencia_juridica
+los honorarios | das Honorar | N | 55 | Los honorarios son altos. | Das Honorar ist hoch. | g=m | na | id=honorarios
+la minuta | die Honorarnote | N | 55 | Recibo la minuta. | Ich erhalte die Honorarnote.
+el poder notarial | die Vollmacht | Ch | 55 | Firmo un poder notarial. | Ich unterschreibe eine Vollmacht. | id=poder_notarial
+el poder | die Vollmacht | N | 55 | Doy un poder. | Ich erteile eine Vollmacht. | id=poder_vollmacht
+la herencia | das Erbe | N | 55 | La herencia es grande. | Das Erbe ist groß.
+el testamento | das Testament | N | 55 | Hago un testamento. | Ich mache ein Testament.
+el heredero | der Erbe | N | 55 | El heredero firma. | Der Erbe unterschreibt. | f=la heredera
+la sucesión | die Erbfolge | N | 55 | La sucesión es compleja. | Die Erbfolge ist komplex. | pl=las sucesiones
+el divorcio | die Scheidung | N | 55 | El divorcio es amistoso. | Die Scheidung ist einvernehmlich.
+la custodia | das Sorgerecht | N | 55 | Pido la custodia. | Ich beantrage das Sorgerecht.
+la pensión alimenticia | der Unterhalt | Ch | 55 | Pago la pensión alimenticia. | Ich zahle Unterhalt. | id=pension_alimenticia
+la pensión | die Rente | N | 55 | Cobro la pensión. | Ich beziehe die Rente.
+el régimen económico | der Güterstand | Ch | 55 | Hay un régimen económico. | Es gibt einen Güterstand. | id=regimen_economico
+el matrimonio | die Ehe | N | 55 | El matrimonio es civil. | Die Ehe ist zivil.
+civil | zivil | Adj | 55 | Es un matrimonio civil. | Es ist eine zivile Ehe. | fm=civiles
+el registro civil | das Standesamt | Ch | 55 | Voy al registro civil. | Ich gehe zum Standesamt. | id=registro_civil
+la partida de nacimiento | die Geburtsurkunde | Ch | 55 | Necesito la partida de nacimiento. | Ich brauche die Geburtsurkunde. | id=partida_de_nacimiento
+el libro de familia | das Stammbuch | Ch | 55 | Traigo el libro de familia. | Ich bringe das Stammbuch mit. | id=libro_de_familia
+el antecedente | die Vorgeschichte | N | 55 | No tengo antecedentes. | Ich habe keine Vorstrafen. | id=antecedente
+los antecedentes penales | die Vorstrafen | Ch | 55 | No tengo antecedentes penales. | Ich habe keine Vorstrafen. | id=antecedentes_penales
+penal | Straf- | Adj | 55 | Es un asunto penal. | Es ist eine Strafsache. | fm=penales
+el derecho civil | das Zivilrecht | Ch | 55 | Estudio derecho civil. | Ich studiere Zivilrecht. | id=derecho_civil
+el derecho laboral | das Arbeitsrecht | Ch | 55 | Estudio derecho laboral. | Ich studiere Arbeitsrecht. | id=derecho_laboral
+el derecho mercantil | das Handelsrecht | Ch | 55 | Estudio derecho mercantil. | Ich studiere Handelsrecht. | id=derecho_mercantil
+mercantil | handelsrechtlich | Adj | 55 | Es una sociedad mercantil. | Es ist eine Handelsgesellschaft. | fm=mercantiles
+la sociedad limitada | die GmbH | Ch | 55 | Fundo una sociedad limitada. | Ich gründe eine GmbH. | id=sociedad_limitada
+la sociedad anónima | die AG | Ch | 55 | Es una sociedad anónima. | Es ist eine AG. | id=sociedad_anonima
+el capital social | das Stammkapital | Ch | 55 | El capital social es bajo. | Das Stammkapital ist niedrig. | id=capital_social
+el estatuto | die Satzung | N | 55 | El estatuto regula la sociedad. | Die Satzung regelt die Gesellschaft.
+el administrador | der Geschäftsführer | N | 55 | El administrador firma. | Der Geschäftsführer unterschreibt. | f=la administradora
+el accionista | der Aktionär | N | 55 | El accionista vota. | Der Aktionär stimmt ab. | f=la accionista
+la acción | die Aktie | N | 55 | Compro acciones. | Ich kaufe Aktien. | pl=las acciones | id=accion_bolsa
+la quiebra | der Konkurs | N | 55 | La empresa está en quiebra. | Die Firma ist pleite.
+el concurso de acreedores | das Insolvenzverfahren | Ch | 55 | Hay un concurso de acreedores. | Es gibt ein Insolvenzverfahren. | id=concurso_de_acreedores
+el acreedor | der Gläubiger | N | 55 | El acreedor reclama. | Der Gläubiger fordert. | f=la acreedora
+el deudor | der Schuldner | N | 55 | El deudor paga. | Der Schuldner zahlt. | f=la deudora
+la deuda | die Schuld | N | 55 | La deuda es alta. | Die Schuld ist hoch. | id=deuda
+endeudarse | sich verschulden | V | 55 | Me endeudo. | Ich verschulde mich.
+el embargo | die Pfändung | N | 55 | Hay un embargo. | Es gibt eine Pfändung.
+embargar | pfänden | V | 55 | Me embargan el sueldo. | Man pfändet mein Gehalt.
+la hipoteca | die Hypothek | N | 55 | La hipoteca es alta. | Die Hypothek ist hoch.
+el desahucio | die Zwangsräumung | N | 55 | Hay un desahucio. | Es gibt eine Zwangsräumung.
+el aval | die Bürgschaft | N | 55 | Pido un aval. | Ich bitte um eine Bürgschaft.
+el avalista | der Bürge | N | 55 | El avalista firma. | Der Bürge unterschreibt. | f=la avalista
+la fianza | die Kaution | N | 55 | Pago la fianza. | Ich zahle die Kaution. | id=fianza_alquiler
+el arrendamiento | die Pacht | N | 55 | Firmo el arrendamiento. | Ich unterschreibe den Mietvertrag.
+el arrendador | der Vermieter | N | 55 | El arrendador firma. | Der Vermieter unterschreibt. | f=la arrendadora
+el arrendatario | der Mieter | N | 55 | El arrendatario paga. | Der Mieter zahlt. | f=la arrendataria
+la propiedad | das Eigentum | N | 55 | Es propiedad privada. | Es ist Privateigentum.
+el propietario | der Eigentümer | N | 55 | El propietario vende. | Der Eigentümer verkauft. | f=la propietaria
+el título de propiedad | der Eigentumstitel | Ch | 55 | Tengo el título de propiedad. | Ich habe den Eigentumstitel. | id=titulo_de_propiedad
+la escritura pública | die notarielle Urkunde | Ch | 55 | Firmo la escritura pública. | Ich unterschreibe die notarielle Urkunde. | id=escritura_publica
+el catastro | das Grundbuchamt | N | 55 | Miro el catastro. | Ich schaue ins Kataster.
+el registro de la propiedad | das Grundbuch | Ch | 55 | Miro el registro de la propiedad. | Ich schaue ins Grundbuch. | id=registro_de_la_propiedad
+la licencia | die Lizenz | N | 55 | Pido una licencia. | Ich beantrage eine Genehmigung.
+la licencia de obra | die Baugenehmigung | Ch | 55 | Pido una licencia de obra. | Ich beantrage eine Baugenehmigung. | id=licencia_de_obra
+la inspección técnica | die technische Prüfung | Ch | 55 | Hay una inspección técnica. | Es gibt eine technische Prüfung. | id=inspeccion_tecnica
+# ---- Wissenschaft erklären (57)
+la investigación | die Forschung | N | 57 | La investigación avanza. | Die Forschung schreitet voran. | pl=las investigaciones
+el investigador | der Forscher | N | 57 | El investigador publica un estudio. | Der Forscher veröffentlicht eine Studie. | f=la investigadora
+el científico | der Wissenschaftler | N | 57 | El científico explica el resultado. | Der Wissenschaftler erklärt das Ergebnis. | f=la científica
+científico | wissenschaftlich | Adj | 57 | Es un estudio científico. | Es ist eine wissenschaftliche Studie. | f=científica | id=cientifico_adj
+el estudio | die Studie | N | 57 | El estudio es nuevo. | Die Studie ist neu. | id=estudio_cientifico
+el experimento | das Experiment | N | 57 | El experimento funciona. | Das Experiment funktioniert.
+la metodología | die Methodik | N | 57 | La metodología es rigurosa. | Die Methodik ist streng.
+el método científico | die wissenschaftliche Methode | Ch | 57 | Uso el método científico. | Ich benutze die wissenschaftliche Methode. | id=metodo_cientifico
+la variable independiente | die unabhängige Variable | Ch | 57 | Cambio la variable independiente. | Ich ändere die unabhängige Variable. | id=variable_independiente
+la correlación | die Korrelation | N | 57 | Hay una correlación. | Es gibt eine Korrelation. | pl=las correlaciones
+la causalidad | die Kausalität | N | 57 | No hay causalidad. | Es gibt keine Kausalität.
+la relación causal | der Kausalzusammenhang | Ch | 57 | Hay una relación causal. | Es gibt einen Kausalzusammenhang. | id=relacion_causal
+causal | ursächlich | Adj | 57 | La relación es causal. | Die Beziehung ist kausal. | fm=causales
+el grupo de control | die Kontrollgruppe | Ch | 57 | Hay un grupo de control. | Es gibt eine Kontrollgruppe. | id=grupo_de_control
+la significación | die Signifikanz | N | 57 | Hay significación estadística. | Es gibt statistische Signifikanz.
+significativo | signifikant | Adj | 57 | El resultado es significativo. | Das Ergebnis ist signifikant. | f=significativa
+estadístico | statistisch | Adj | 57 | Es un análisis estadístico. | Es ist eine statistische Analyse. | f=estadística
+el análisis | die Analyse | N | 57 | El análisis es riguroso. | Die Analyse ist streng. | pl=los análisis
+analizar | analysieren | V | 57 | Analizo los datos. | Ich analysiere die Daten. | fm=analicé
+el hallazgo | der Befund | N | 57 | Es un hallazgo importante. | Es ist ein wichtiger Befund.
+el descubrimiento | die Entdeckung | N | 57 | Es un descubrimiento. | Es ist eine Entdeckung.
+descubrir | entdecken | V | 57 | Descubren una vacuna. | Man entdeckt einen Impfstoff. | fm=descubierto
+la vacuna | der Impfstoff | N | 57 | La vacuna funciona. | Der Impfstoff wirkt.
+vacunar | impfen | V | 57 | Me vacunan hoy. | Man impft mich heute.
+el virus (científico) | der Erreger | N | 57 | Es un virus nuevo. | Es ist ein neuer Virus. | id=virus_cientifico
+la bacteria | das Bakterium | N | 57 | Es una bacteria. | Es ist ein Bakterium.
+la célula | die Zelle | N | 57 | La célula es pequeña. | Die Zelle ist klein.
+el gen | das Gen | N | 57 | Es un gen raro. | Es ist ein seltenes Gen.
+el ADN | die DNA | N | 57 | El ADN es una molécula. | Die DNA ist ein Molekül.
+la molécula | das Molekül | N | 57 | La molécula es pequeña. | Das Molekül ist klein.
+el átomo | das Atom | N | 57 | El átomo es pequeño. | Das Atom ist klein.
+la partícula | das Teilchen | N | 57 | La partícula es pequeña. | Das Teilchen ist klein.
+la energía | die Energie | N | 57 | La energía es limpia. | Die Energie ist sauber.
+renovable | erneuerbar | Adj | 57 | Es una energía renovable. | Es ist eine erneuerbare Energie. | fm=renovables
+la energía solar | die Solarenergie | Ch | 57 | La energía solar crece. | Die Solarenergie wächst. | id=energia_solar
+la energía eólica | die Windenergie | Ch | 57 | La energía eólica crece. | Die Windenergie wächst. | id=energia_eolica
+el combustible | der Brennstoff | N | 57 | El combustible es caro. | Der Brennstoff ist teuer.
+el combustible fósil | der fossile Brennstoff | Ch | 57 | El combustible fósil contamina. | Fossile Brennstoffe verschmutzen. | id=combustible_fosil
+fósil | fossil | Adj | 57 | Es un combustible fósil. | Es ist ein fossiler Brennstoff. | fm=fósiles
+el cambio climático | der Klimawandel | Ch | 57 | El cambio climático es real. | Der Klimawandel ist real. | id=cambio_climatico
+climático | klimatisch | Adj | 57 | Es una crisis climática. | Es ist eine Klimakrise. | f=climática
+el calentamiento global | die globale Erwärmung | Ch | 57 | El calentamiento global preocupa. | Die globale Erwärmung macht Sorgen. | id=calentamiento_global
+global | global | Adj | 57 | Es un problema global. | Es ist ein globales Problem. | fm=globales
+el efecto invernadero | der Treibhauseffekt | Ch | 57 | El efecto invernadero aumenta. | Der Treibhauseffekt nimmt zu. | id=efecto_invernadero
+las emisiones | die Emissionen | N | 57 | Reducimos las emisiones. | Wir reduzieren die Emissionen. | g=f | na | id=emisiones
+la atmósfera | die Atmosphäre | N | 57 | La atmósfera se calienta. | Die Atmosphäre erwärmt sich. | id=atmosfera
+el ecosistema | das Ökosystem | N | 57 | El ecosistema es frágil. | Das Ökosystem ist fragil.
+frágil | zerbrechlich | Adj | 57 | El equilibrio es frágil. | Das Gleichgewicht ist fragil. | fm=frágiles
+la biodiversidad | die Biodiversität | N | 57 | La biodiversidad disminuye. | Die Biodiversität sinkt.
+la especie | die Art | N | 57 | Es una especie rara. | Es ist eine seltene Art.
+la extinción | das Aussterben | N | 57 | Hay riesgo de extinción. | Es besteht Gefahr des Aussterbens.
+extinguirse | aussterben | V | 57 | La especie se extingue. | Die Art stirbt aus. | fm=se extingue,extinguirse
+la sequía | die Dürre | N | 57 | Hay una sequía. | Es gibt eine Dürre.
+la inundación | die Überschwemmung | N | 57 | Hay una inundación. | Es gibt eine Überschwemmung. | pl=las inundaciones
+el terremoto | das Erdbeben | N | 57 | Hubo un terremoto. | Es gab ein Erdbeben.
+el volcán | der Vulkan | N | 57 | El volcán es activo. | Der Vulkan ist aktiv.
+la erupción | der Ausbruch | N | 57 | Hay una erupción. | Es gibt einen Ausbruch. | pl=las erupciones
+el glaciar | der Gletscher | N | 57 | El glaciar se derrite. | Der Gletscher schmilzt.
+derretirse | schmelzen | V | 57 | El hielo se derrite. | Das Eis schmilzt. | vt=e→i
+el hielo | das Eis | N | 57 | El hielo se derrite. | Das Eis schmilzt.
+el nivel del mar | der Meeresspiegel | Ch | 57 | El nivel del mar sube. | Der Meeresspiegel steigt. | id=nivel_del_mar
+el planeta | der Planet | N | 57 | El planeta se calienta. | Der Planet erwärmt sich.
+el universo | das Universum | N | 57 | El universo es grande. | Das Universum ist groß.
+la galaxia | die Galaxie | N | 57 | La galaxia es grande. | Die Galaxie ist groß.
+el telescopio | das Teleskop | N | 57 | El telescopio es potente. | Das Teleskop ist leistungsstark.
+potente | leistungsstark | Adj | 57 | Es una máquina potente. | Es ist eine leistungsstarke Maschine. | fm=potentes
+la órbita | die Umlaufbahn | N | 57 | El planeta tiene una órbita. | Der Planet hat eine Umlaufbahn.
+la gravedad | die Schwerkraft | N | 57 | La gravedad atrae. | Die Schwerkraft zieht an.
+la velocidad | die Geschwindigkeit | N | 57 | La velocidad es alta. | Die Geschwindigkeit ist hoch.
+la masa | die Masse | N | 57 | La masa es grande. | Die Masse ist groß.
+la materia | die Materie | N | 57 | La materia es energía. | Materie ist Energie.
+el elemento | das Element | N | 57 | Es un elemento químico. | Es ist ein chemisches Element.
+químico | chemisch | Adj | 57 | Es una reacción química. | Es ist eine chemische Reaktion. | f=química
+la reacción | die Reaktion | N | 57 | La reacción es rápida. | Die Reaktion ist schnell. | pl=las reacciones
+la química | die Chemie | N | 57 | Estudio química. | Ich studiere Chemie. | id=quimica_ciencia
+la física | die Physik | N | 57 | Estudio física. | Ich studiere Physik. | id=fisica_ciencia
+la biología | die Biologie | N | 57 | Estudio biología. | Ich studiere Biologie.
+la medicina | die Medizin | N | 57 | La medicina avanza. | Die Medizin schreitet voran.
+la neurociencia | die Neurowissenschaft | N | 57 | La neurociencia avanza. | Die Neurowissenschaft schreitet voran.
+el cerebro | das Gehirn | N | 57 | El cerebro es complejo. | Das Gehirn ist komplex.
+la neurona | die Nervenzelle | N | 57 | La neurona transmite señales. | Die Nervenzelle überträgt Signale.
+el sistema nervioso | das Nervensystem | Ch | 57 | El sistema nervioso es complejo. | Das Nervensystem ist komplex. | id=sistema_nervioso
+el sistema inmunitario | das Immunsystem | Ch | 57 | El sistema inmunitario protege. | Das Immunsystem schützt. | id=sistema_inmunitario
+la inmunidad | die Immunität | N | 57 | Hay inmunidad. | Es gibt Immunität.
+el síntoma | das Symptom | N | 57 | Es un síntoma raro. | Es ist ein seltenes Symptom.
+el diagnóstico | die Diagnose | N | 57 | El diagnóstico es claro. | Die Diagnose ist klar. | id=diagnostico_cientifico
+el tratamiento | die Behandlung | N | 57 | El tratamiento funciona. | Die Behandlung wirkt. | id=tratamiento_cientifico
+la causa (científica) | die Ursache | N | 57 | La causa es desconocida. | Die Ursache ist unbekannt. | id=causa_cientifica
+desconocido | unbekannt | Adj | 57 | La causa es desconocida. | Die Ursache ist unbekannt. | f=desconocida
+el efecto secundario | die Nebenwirkung | Ch | 57 | Hay un efecto secundario. | Es gibt eine Nebenwirkung. | id=efecto_secundario
+la dosis | die Dosis | N | 57 | La dosis es alta. | Die Dosis ist hoch. | pl=las dosis
+el ensayo clínico | die klinische Studie | Ch | 57 | Hay un ensayo clínico. | Es gibt eine klinische Studie. | id=ensayo_clinico
+clínico | klinisch | Adj | 57 | Es un estudio clínico. | Es ist eine klinische Studie. | f=clínica
+la revista científica | die Fachzeitschrift | Ch | 57 | Publico en una revista científica. | Ich veröffentliche in einer Fachzeitschrift. | id=revista_cientifica
+la revisión por pares | das Peer-Review | Ch | 57 | Hay revisión por pares. | Es gibt ein Peer-Review. | id=revision_por_pares
+la cita (académica) | das Zitat | N | 57 | Incluyo una cita. | Ich füge ein Zitat ein. | id=cita_academica
+la bibliografía | die Literaturliste | N | 57 | Hago la bibliografía. | Ich mache das Literaturverzeichnis.
+el resumen (artículo) | die Zusammenfassung | N | 57 | Leo el resumen. | Ich lese die Zusammenfassung. | id=resumen_articulo
+el artículo científico | der wissenschaftliche Artikel | Ch | 57 | Leo un artículo científico. | Ich lese einen wissenschaftlichen Artikel. | id=articulo_cientifico
+la tesis doctoral | die Dissertation | Ch | 57 | Escribo una tesis doctoral. | Ich schreibe eine Dissertation. | id=tesis_doctoral
+el doctorando | der Doktorand | N | 57 | El doctorando presenta su tesis. | Der Doktorand legt seine Arbeit vor. | f=la doctoranda
+el catedrático | der Professor | N | 57 | El catedrático dirige la tesis. | Der Professor betreut die Arbeit. | f=la catedrática
+el tribunal de tesis | der Prüfungsausschuss | Ch | 57 | Hay un tribunal de tesis. | Es gibt einen Prüfungsausschuss. | id=tribunal_de_tesis
+la beca | das Stipendium | N | 57 | Tengo una beca. | Ich habe ein Stipendium.
+la universidad | die Universität | N | 57 | Estudio en la universidad. | Ich studiere an der Universität.
+la facultad | die Fakultät | N | 57 | La facultad es grande. | Die Fakultät ist groß.
+el departamento | die Abteilung | N | 57 | Trabajo en el departamento. | Ich arbeite in der Abteilung.
+el laboratorio | das Labor | N | 57 | El laboratorio es nuevo. | Das Labor ist neu.
+el equipo de investigación | das Forschungsteam | Ch | 57 | El equipo de investigación publica. | Das Forschungsteam veröffentlicht. | id=equipo_de_investigacion
+la muestra (laboratorio) | die Probe | N | 57 | La muestra es pequeña. | Die Probe ist klein. | id=muestra_laboratorio
+medir | messen | V | 57 | Medimos la temperatura. | Wir messen die Temperatur. | id=medir_cientifico
+la medición | die Messung | N | 57 | La medición es exacta. | Die Messung ist genau. | pl=las mediciones
+exacto | genau | Adj | 57 | El resultado es exacto. | Das Ergebnis ist genau. | f=exacta
+el margen de error | die Fehlerspanne | Ch | 57 | Hay un margen de error. | Es gibt eine Fehlerspanne. | id=margen_de_error
+la desviación | die Abweichung | N | 57 | Hay una desviación. | Es gibt eine Abweichung. | pl=las desviaciones
+reproducir | reproduzieren | V | 57 | Reproducimos el experimento. | Wir reproduzieren das Experiment. | fm=reproduzco,reproduces,reproduce,reproducimos,reproducen,reprodujo
+replicar (experimento) | wiederholen | V | 57 | Quiero replicar el experimento. | Ich will das Experiment wiederholen. | id=replicar_experimento
+confirmar la hipótesis | die Hypothese bestätigen | Ch | 57 | Los datos confirman la hipótesis. | Die Daten bestätigen die Hypothese. | id=confirmar_hipotesis
+refutar | widerlegen | V | 57 | Los datos refutan la hipótesis. | Die Daten widerlegen die Hypothese.
+la evidencia | der Beleg | N | 57 | Hay evidencia clara. | Es gibt klare Belege.
+la evidencia científica | der wissenschaftliche Beleg | Ch | 57 | Hay evidencia científica. | Es gibt wissenschaftliche Belege. | id=evidencia_cientifica
+el consenso científico | der wissenschaftliche Konsens | Ch | 57 | Hay consenso científico. | Es gibt wissenschaftlichen Konsens. | id=consenso_cientifico
+el paradigma | das Paradigma | N | 57 | Cambia el paradigma. | Das Paradigma ändert sich.
+la innovación | die Innovation | N | 57 | La innovación es clave. | Innovation ist entscheidend. | pl=las innovaciones
+innovador | innovativ | Adj | 57 | Es un proyecto innovador. | Es ist ein innovatives Projekt. | f=innovadora
+el avance | der Fortschritt | N | 57 | Es un avance. | Es ist ein Fortschritt.
+el desarrollo sostenible | die nachhaltige Entwicklung | Ch | 57 | El desarrollo sostenible es clave. | Nachhaltige Entwicklung ist entscheidend. | id=desarrollo_sostenible
+sostenible | nachhaltig | Adj | 57 | Es una energía sostenible. | Es ist eine nachhaltige Energie. | fm=sostenibles
+la sostenibilidad | die Nachhaltigkeit | N | 57 | La sostenibilidad es importante. | Nachhaltigkeit ist wichtig.
+los recursos naturales | die natürlichen Ressourcen | Ch | 57 | Los recursos naturales se agotan. | Die natürlichen Ressourcen gehen zur Neige. | id=recursos_naturales
+natural | natürlich | Adj | 57 | Es un recurso natural. | Es ist eine natürliche Ressource. | fm=naturales
+el agua potable | das Trinkwasser | Ch | 57 | Falta agua potable. | Es fehlt Trinkwasser. | id=agua_potable
+potable | trinkbar | Adj | 57 | El agua es potable. | Das Wasser ist trinkbar. | fm=potables
+la escasez | die Knappheit | N | 57 | Hay escasez de agua. | Es herrscht Wasserknappheit.
+escaso | knapp | Adj | 57 | El agua es escasa. | Das Wasser ist knapp. | f=escasa
+el desperdicio | die Verschwendung | N | 57 | Hay desperdicio. | Es gibt Verschwendung.
+desperdiciar | verschwenden | V | 57 | No hay que desperdiciar agua. | Man darf kein Wasser verschwenden.
+la huella ecológica | der ökologische Fußabdruck | Ch | 57 | Reduzco mi huella ecológica. | Ich reduziere meinen ökologischen Fußabdruck. | id=huella_ecologica
+ecológico | ökologisch | Adj | 57 | Es un producto ecológico. | Es ist ein Ökoprodukt. | f=ecológica
+la agricultura | die Landwirtschaft | N | 57 | La agricultura consume agua. | Die Landwirtschaft verbraucht Wasser.
+el cultivo | der Anbau | N | 57 | El cultivo es ecológico. | Der Anbau ist ökologisch.
+cultivar | anbauen | V | 57 | Cultivamos tomates. | Wir bauen Tomaten an.
+la cosecha | die Ernte | N | 57 | La cosecha es buena. | Die Ernte ist gut.
+la plaga | die Plage | N | 57 | Hay una plaga. | Es gibt eine Plage.
+la fertilidad | die Fruchtbarkeit | N | 57 | La fertilidad del suelo es alta. | Die Fruchtbarkeit des Bodens ist hoch.
+el suelo | der Boden | N | 57 | El suelo es fértil. | Der Boden ist fruchtbar. | id=suelo_tierra
+fértil | fruchtbar | Adj | 57 | El suelo es fértil. | Der Boden ist fruchtbar. | fm=fértiles
+el pesticida | das Pestizid | N | 57 | El pesticida contamina. | Das Pestizid verschmutzt.
+el fertilizante | der Dünger | N | 57 | Uso fertilizante. | Ich benutze Dünger.
+transgénico | gentechnisch verändert | Adj | 57 | Es un alimento transgénico. | Es ist ein gentechnisch verändertes Lebensmittel. | f=transgénica
+la manipulación genética | die Genmanipulation | Ch | 57 | Hay manipulación genética. | Es gibt Genmanipulation. | id=manipulacion_genetica
+la ética | die Ethik | N | 57 | La ética es importante. | Ethik ist wichtig.
+ético | ethisch | Adj | 57 | Es una cuestión ética. | Es ist eine ethische Frage. | f=ética
+el dilema ético | das ethische Dilemma | Ch | 57 | Es un dilema ético. | Es ist ein ethisches Dilemma. | id=dilema_etico
+la clonación | das Klonen | N | 57 | La clonación es polémica. | Klonen ist umstritten.
+la inteligencia | die Intelligenz | N | 57 | La inteligencia es compleja. | Intelligenz ist komplex.
+el aprendizaje automático | das maschinelle Lernen | Ch | 57 | El aprendizaje automático avanza. | Maschinelles Lernen schreitet voran. | id=aprendizaje_automatico
+automático (máquina) | automatisch | Adj | 57 | Es un sistema automático. | Es ist ein automatisches System. | id=automatico_maquina | f=automática
+el robot | der Roboter | N | 57 | El robot trabaja. | Der Roboter arbeitet.
+la robótica | die Robotik | N | 57 | La robótica avanza. | Die Robotik schreitet voran.
+la nanotecnología | die Nanotechnologie | N | 57 | La nanotecnología es nueva. | Die Nanotechnologie ist neu.
+# ---- Steuern und Finanzen (58)
+el impuesto | die Steuer | N | 58 | El impuesto es alto. | Die Steuer ist hoch.
+los impuestos | die Steuern | N | 58 | Pago impuestos. | Ich zahle Steuern. | g=m | na | id=impuestos_pl
+la Hacienda | das Finanzamt | N | 58 | Voy a Hacienda. | Ich gehe zum Finanzamt. | t
+la Agencia Tributaria | die Steuerbehörde | Ch | 58 | La Agencia Tributaria envía una carta. | Die Steuerbehörde schickt einen Brief. | id=agencia_tributaria
+tributario | steuerlich | Adj | 58 | Es un trámite tributario. | Es ist ein Steuervorgang. | f=tributaria
+el tributo | die Abgabe | N | 58 | Es un tributo nuevo. | Es ist eine neue Abgabe.
+la declaración de la renta | die Steuererklärung | Ch | 58 | Hago la declaración de la renta. | Ich mache die Steuererklärung. | id=declaracion_de_la_renta
+la renta | das Einkommen | N | 58 | La renta es alta. | Das Einkommen ist hoch.
+el IRPF | die Einkommensteuer | N | 58 | El IRPF es progresivo. | Die Einkommensteuer ist progressiv. | t
+progresivo | progressiv | Adj | 58 | El impuesto es progresivo. | Die Steuer ist progressiv. | f=progresiva
+el tipo impositivo | der Steuersatz | Ch | 58 | El tipo impositivo sube. | Der Steuersatz steigt. | id=tipo_impositivo
+el tramo | die Stufe | N | 58 | Estoy en el tramo más alto. | Ich bin in der höchsten Stufe.
+la base imponible | die Bemessungsgrundlage | Ch | 58 | La base imponible es alta. | Die Bemessungsgrundlage ist hoch. | id=base_imponible
+la deducción | der Abzug | N | 58 | Hay una deducción. | Es gibt einen Abzug. | pl=las deducciones
+deducir | abziehen | V | 58 | Puedo deducir los gastos. | Ich kann die Ausgaben abziehen. | fm=deduzco,deduces,deduce,deducimos,deducen,dedujo
+desgravar | absetzen | V | 58 | Puedo desgravar el seguro. | Ich kann die Versicherung absetzen.
+la desgravación | die Absetzbarkeit | N | 58 | Hay desgravación. | Es gibt Absetzbarkeit. | pl=las desgravaciones
+el gasto deducible | die abzugsfähige Ausgabe | Ch | 58 | Es un gasto deducible. | Es ist eine abzugsfähige Ausgabe. | id=gasto_deducible
+deducible | abzugsfähig | Adj | 58 | El gasto es deducible. | Die Ausgabe ist absetzbar. | fm=deducibles
+la bonificación fiscal | die Steuervergünstigung | Ch | 58 | Hay una bonificación fiscal. | Es gibt eine Steuervergünstigung. | id=bonificacion_fiscal
+la exención fiscal | die Steuerbefreiung | Ch | 58 | Hay una exención fiscal. | Es gibt eine Steuerbefreiung. | id=exencion_fiscal
+la evasión fiscal | die Steuerhinterziehung | Ch | 58 | La evasión fiscal es un delito. | Steuerhinterziehung ist eine Straftat. | id=evasion_fiscal
+el delito | die Straftat | N | 58 | Es un delito. | Es ist eine Straftat.
+el fraude fiscal | der Steuerbetrug | Ch | 58 | El fraude fiscal es grave. | Steuerbetrug ist ernst. | id=fraude_fiscal
+el paraíso fiscal | die Steueroase | Ch | 58 | Es un paraíso fiscal. | Es ist eine Steueroase. | id=paraiso_fiscal
+la elusión | die Umgehung | N | 58 | Es elusión fiscal. | Es ist Steuervermeidung.
+la presión fiscal | die Steuerlast | Ch | 58 | La presión fiscal es alta. | Die Steuerlast ist hoch. | id=presion_fiscal
+la recaudación fiscal | das Steueraufkommen | Ch | 58 | La recaudación fiscal sube. | Das Steueraufkommen steigt. | id=recaudacion_fiscal
+la reforma fiscal | die Steuerreform | Ch | 58 | Hay una reforma fiscal. | Es gibt eine Steuerreform. | id=reforma_fiscal
+la reforma | die Reform | N | 58 | La reforma es necesaria. | Die Reform ist nötig.
+el plazo de presentación fiscal | die Abgabefrist | Ch | 58 | El plazo termina en junio. | Die Frist endet im Juni. | id=plazo_fiscal
+el borrador | der Entwurf | N | 58 | Reviso el borrador. | Ich prüfe den Entwurf.
+la devolución | die Rückerstattung | N | 58 | Espero una devolución. | Ich erwarte eine Rückerstattung.
+devolver | zurückgeben | V | 58 | Hacienda me devuelve dinero. | Das Finanzamt erstattet mir Geld. | vt=o→ue | fm=devuelvo,devuelves,devuelve,devolvemos,devuelven,devuelto
+el ingreso a cuenta | die Vorauszahlung | Ch | 58 | Hago un ingreso a cuenta. | Ich leiste eine Vorauszahlung. | id=ingreso_a_cuenta
+el recargo | der Zuschlag | N | 58 | Hay un recargo. | Es gibt einen Zuschlag.
+la multa fiscal | das Steuerbußgeld | Ch | 58 | Hay una multa fiscal. | Es gibt ein Steuerbußgeld. | id=multa_fiscal
+el IVA soportado | die Vorsteuer | Ch | 58 | Deduzco el IVA soportado. | Ich ziehe die Vorsteuer ab. | id=iva_soportado
+la factura | die Rechnung | N | 58 | Pago la factura. | Ich bezahle die Rechnung. | id=factura_fiscal
+facturar | in Rechnung stellen | V | 58 | Facturo los servicios. | Ich stelle die Leistungen in Rechnung.
+el autónomo (trabajador) | der Selbstständige | N | 58 | Soy autónomo. | Ich bin selbstständig. | id=autonomo_trabajador | f=la autónoma
+la cuota de autónomo | der Selbstständigenbeitrag | Ch | 58 | Pago la cuota de autónomo. | Ich zahle den Selbstständigenbeitrag. | id=cuota_de_autonomo
+el trabajador por cuenta propia | der Selbstständige | Ch | 58 | Soy trabajador por cuenta propia. | Ich bin selbstständig. | id=trabajador_cuenta_propia
+la cuenta ajena | die Anstellung | Ch | 58 | Trabajo por cuenta ajena. | Ich bin angestellt. | id=por_cuenta_ajena
+el gestor | der Steuerberater | N | 58 | Mi gestor hace los impuestos. | Mein Berater macht die Steuern. | f=la gestora
+la asesoría | die Beratung | N | 58 | Voy a la asesoría. | Ich gehe zur Beratung.
+el asesor | der Berater | N | 58 | El asesor explica. | Der Berater erklärt. | f=la asesora
+asesorar | beraten | V | 58 | Me asesora un gestor. | Ein Berater berät mich.
+la contabilidad | die Buchhaltung | N | 58 | La contabilidad es difícil. | Die Buchhaltung ist schwierig.
+el contable | der Buchhalter | N | 58 | El contable revisa las cuentas. | Der Buchhalter prüft die Konten. | f=la contable
+la auditoría | die Prüfung | N | 58 | Hay una auditoría. | Es gibt eine Prüfung.
+el auditor | der Prüfer | N | 58 | El auditor revisa las cuentas. | Der Prüfer prüft die Konten. | f=la auditora
+el activo | das Aktivum | N | 58 | El activo es alto. | Das Vermögen ist hoch.
+el pasivo | das Passivum | N | 58 | El pasivo es alto. | Die Verbindlichkeit ist hoch.
+el patrimonio | das Vermögen | N | 58 | El patrimonio es grande. | Das Vermögen ist groß.
+la riqueza | der Reichtum | N | 58 | La riqueza se reparte mal. | Der Reichtum ist schlecht verteilt.
+el ahorro | die Ersparnis | N | 58 | Tengo ahorros. | Ich habe Ersparnisse.
+los ahorros | die Ersparnisse | N | 58 | Tengo ahorros. | Ich habe Ersparnisse. | g=m | na | id=ahorros
+ahorrar | sparen | V | 58 | Quiero ahorrar. | Ich will sparen.
+la inversión (bolsa) | die Geldanlage | N | 58 | Es una buena inversión. | Es ist eine gute Anlage. | id=inversion_bolsa
+el inversor | der Anleger | N | 58 | El inversor compra acciones. | Der Anleger kauft Aktien. | f=la inversora
+el fondo de inversión | der Investmentfonds | Ch | 58 | Invierto en un fondo de inversión. | Ich investiere in einen Fonds. | id=fondo_de_inversion
+la bolsa | die Börse | N | 58 | La bolsa baja. | Die Börse fällt. | id=bolsa_valores
+el mercado financiero | der Finanzmarkt | Ch | 58 | El mercado financiero es volátil. | Der Finanzmarkt ist volatil. | id=mercado_financiero
+financiero | finanziell | Adj | 58 | Es un problema financiero. | Es ist ein finanzielles Problem. | f=financiera
+volátil | volatil | Adj | 58 | El mercado es volátil. | Der Markt ist volatil. | fm=volátiles
+la rentabilidad (inversión) | die Rendite | N | 58 | La rentabilidad es baja. | Die Rendite ist niedrig. | id=rentabilidad_inversion
+el interés | der Zins | N | 58 | El interés es bajo. | Der Zins ist niedrig. | id=interes_dinero
+el tipo de interés | der Zinssatz | Ch | 58 | El tipo de interés sube. | Der Zinssatz steigt. | id=tipo_de_interes
+el interés compuesto | der Zinseszins | Ch | 58 | El interés compuesto crece. | Der Zinseszins wächst. | id=interes_compuesto
+compuesto | zusammengesetzt | Adj | 58 | Es un interés compuesto. | Es ist ein Zinseszins. | f=compuesta
+el préstamo | das Darlehen | N | 58 | Pido un préstamo. | Ich beantrage ein Darlehen.
+el crédito | der Kredit | N | 58 | El crédito es caro. | Der Kredit ist teuer. | pl=los créditos
+la cuota (préstamo) | die Rate | N | 58 | Pago una cuota mensual. | Ich zahle eine Monatsrate. | id=cuota_prestamo
+el plazo del préstamo | die Laufzeit | Ch | 58 | El plazo es de diez años. | Die Laufzeit beträgt zehn Jahre. | id=plazo_del_prestamo
+la amortización | die Tilgung | N | 58 | La amortización es mensual. | Die Tilgung ist monatlich.
+amortizar | tilgen | V | 58 | Quiero amortizar la deuda. | Ich will die Schuld tilgen.
+el capital | das Kapital | N | 58 | El capital es de mil euros. | Das Kapital beträgt tausend Euro.
+la liquidez | die Liquidität | N | 58 | Falta liquidez. | Es fehlt Liquidität.
+líquido | flüssig | Adj | 58 | Es dinero líquido. | Es ist Bargeld. | f=líquida
+la solvencia | die Zahlungsfähigkeit | N | 58 | La solvencia es buena. | Die Zahlungsfähigkeit ist gut.
+solvente | zahlungsfähig | Adj | 58 | La empresa es solvente. | Die Firma ist zahlungsfähig. | fm=solventes
+la morosidad | der Zahlungsverzug | N | 58 | Hay morosidad. | Es gibt Zahlungsverzug.
+el moroso | der säumige Zahler | N | 58 | El moroso no paga. | Der säumige Zahler zahlt nicht. | f=la morosa
+la banca | das Bankwesen | N | 58 | La banca es fuerte. | Das Bankwesen ist stark.
+el banco central | die Zentralbank | Ch | 58 | El banco central decide. | Die Zentralbank entscheidet. | id=banco_central
+la entidad financiera | das Finanzinstitut | Ch | 58 | Es una entidad financiera. | Es ist ein Finanzinstitut. | id=entidad_financiera
+la comisión bancaria | die Bankgebühr | Ch | 58 | Pago una comisión bancaria. | Ich zahle eine Bankgebühr. | id=comision_bancaria
+la comisión (porcentaje) | die Provision | N | 58 | La comisión es alta. | Die Provision ist hoch. | id=comision_porcentaje
+la domiciliación | der Dauerauftrag | N | 58 | Hay una domiciliación. | Es gibt eine Lastschrift.
+domiciliar | per Lastschrift zahlen | V | 58 | Domicilio el recibo. | Ich lasse die Rechnung abbuchen.
+el recibo | die Quittung | N | 58 | El recibo llega mañana. | Die Rechnung kommt morgen.
+el extracto | der Auszug | N | 58 | Reviso el extracto. | Ich prüfe den Auszug.
+el saldo | der Kontostand | N | 58 | El saldo es positivo. | Der Kontostand ist positiv.
+el descubierto | die Überziehung | N | 58 | Estoy en descubierto. | Ich bin überzogen.
+la transferencia | die Überweisung | N | 58 | Hago una transferencia. | Ich mache eine Überweisung.
+la tarjeta de crédito | die Kreditkarte | Ch | 58 | Pago con tarjeta de crédito. | Ich zahle mit Kreditkarte. | id=tarjeta_de_credito
+la cuenta corriente | das Girokonto | Ch | 58 | Tengo una cuenta corriente. | Ich habe ein Girokonto. | id=cuenta_corriente
+la cuenta de ahorro | das Sparkonto | Ch | 58 | Tengo una cuenta de ahorro. | Ich habe ein Sparkonto. | id=cuenta_de_ahorro
+el titular de la cuenta | der Kontoinhaber | Ch | 58 | Soy el titular de la cuenta. | Ich bin der Kontoinhaber. | id=titular_de_la_cuenta
+el IBAN | die IBAN | N | 58 | Doy el IBAN. | Ich gebe die IBAN an. | g=m | t
+la divisa | die Währung | N | 58 | La divisa es el euro. | Die Währung ist der Euro.
+el tipo de cambio | der Wechselkurs | Ch | 58 | El tipo de cambio sube. | Der Wechselkurs steigt. | id=tipo_de_cambio
+cambiar divisas | Währung wechseln | Ch | 58 | Cambio divisas. | Ich wechsle Währung. | id=cambiar_divisas
+la inflación | die Inflation | N | 58 | La inflación es alta. | Die Inflation ist hoch.
+la deflación | die Deflation | N | 58 | Hay deflación. | Es gibt Deflation.
+el poder adquisitivo | die Kaufkraft | Ch | 58 | El poder adquisitivo baja. | Die Kaufkraft sinkt. | id=poder_adquisitivo
+adquisitivo | Kauf- | Adj | 58 | Es poder adquisitivo. | Es ist Kaufkraft. | f=adquisitiva
+el coste de la vida | die Lebenshaltungskosten | Ch | 58 | El coste de la vida sube. | Die Lebenshaltungskosten steigen. | id=coste_de_la_vida
+el PIB | das BIP | N | 58 | El PIB crece. | Das BIP wächst. | t
+la economía | die Wirtschaft | N | 58 | La economía crece. | Die Wirtschaft wächst.
+la recesión | die Rezession | N | 58 | Hay recesión. | Es gibt eine Rezession. | pl=las recesiones
+el desempleo | die Arbeitslosigkeit | N | 58 | El desempleo baja. | Die Arbeitslosigkeit sinkt.
+la tasa de paro | die Arbeitslosenquote | Ch | 58 | La tasa de paro es alta. | Die Arbeitslosenquote ist hoch. | id=tasa_de_paro
+el paro | die Arbeitslosigkeit | N | 58 | Estoy en el paro. | Ich bin arbeitslos.
+el subsidio | die Beihilfe | N | 58 | Cobro un subsidio. | Ich beziehe eine Beihilfe.
+el subsidio de desempleo | das Arbeitslosengeld | Ch | 58 | Cobro el subsidio de desempleo. | Ich beziehe Arbeitslosengeld. | id=subsidio_de_desempleo
+la prestación | die Leistung | N | 58 | Cobro una prestación. | Ich beziehe eine Leistung. | pl=las prestaciones
+el estado del bienestar | der Sozialstaat | Ch | 58 | El estado del bienestar protege. | Der Sozialstaat schützt. | id=estado_del_bienestar
+la deuda pública | die Staatsschuld | Ch | 58 | La deuda pública crece. | Die Staatsschuld wächst. | id=deuda_publica
+el déficit público | das Staatsdefizit | Ch | 58 | El déficit público baja. | Das Staatsdefizit sinkt. | id=deficit_publico
+el gasto público | die Staatsausgaben | Ch | 58 | El gasto público sube. | Die Staatsausgaben steigen. | id=gasto_publico
+los presupuestos | der Haushalt | N | 58 | Aprueban los presupuestos. | Man verabschiedet den Haushalt. | g=m | na | id=presupuestos_pl
+la austeridad | die Sparsamkeit | N | 58 | Hay austeridad. | Es gibt Sparkurs.
+la globalización | die Globalisierung | N | 58 | La globalización crece. | Die Globalisierung wächst.
+la exportación | der Export | N | 58 | La exportación crece. | Der Export wächst. | pl=las exportaciones
+la importación | der Import | N | 58 | La importación baja. | Der Import sinkt. | pl=las importaciones
+exportar | exportieren | V | 58 | Exportamos vino. | Wir exportieren Wein.
+importar | importieren | V | 58 | Importamos aceite. | Wir importieren Öl.
+el arancel | der Zoll | N | 58 | El arancel es alto. | Der Zoll ist hoch.
+la aduana | der Zoll | N | 58 | La aduana revisa el paquete. | Der Zoll prüft das Paket.
+el comercio exterior | der Außenhandel | Ch | 58 | El comercio exterior crece. | Der Außenhandel wächst. | id=comercio_exterior
+el sector servicios | der Dienstleistungssektor | Ch | 58 | El sector servicios crece. | Der Dienstleistungssektor wächst. | id=sector_servicios
+la industria | die Industrie | N | 58 | La industria crece. | Die Industrie wächst.
+el turismo | der Tourismus | N | 58 | El turismo crece. | Der Tourismus wächst.
+la empresa emergente | das Start-up | Ch | 58 | Es una empresa emergente. | Es ist ein Start-up. | id=empresa_emergente
+emergente | aufstrebend | Adj | 58 | Es un mercado emergente. | Es ist ein aufstrebender Markt. | fm=emergentes
+el emprendedor | der Unternehmer | N | 58 | El emprendedor busca fondos. | Der Gründer sucht Geld. | f=la emprendedora
+emprender (negocio) | gründen | V | 58 | Quiero emprender un negocio. | Ich will ein Geschäft gründen. | id=emprender_negocio
+el negocio | das Geschäft | N | 58 | El negocio va bien. | Das Geschäft läuft gut.
+la pyme | der Mittelstandsbetrieb | N | 58 | La pyme crece. | Das Unternehmen wächst. | t
+la plantilla fija | die Stammbelegschaft | Ch | 58 | Tenemos plantilla fija. | Wir haben Stammbelegschaft. | id=plantilla_fija
+la cadena de suministro | die Lieferkette | Ch | 58 | La cadena de suministro falla. | Die Lieferkette versagt. | id=cadena_de_suministro
+el suministro | die Lieferung | N | 58 | El suministro es lento. | Die Lieferung ist langsam.
+el proveedor | der Lieferant | N | 58 | El proveedor entrega. | Der Lieferant liefert. | f=la proveedora
+la cuota de mercado (finanzas) | der Marktanteil | N | 58 | Tenemos buena cuota. | Wir haben guten Anteil. | id=cuota_finanzas
+la ganancia | der Gewinn | N | 58 | La ganancia es alta. | Der Gewinn ist hoch.
+el lucro | der Gewinn | N | 58 | Busca el lucro. | Er sucht Profit.
+el coste | die Kosten | N | 58 | El coste es alto. | Die Kosten sind hoch. | id=coste_empresa
+el coste fijo | die Fixkosten | Ch | 58 | El coste fijo es alto. | Die Fixkosten sind hoch. | id=coste_fijo
+el coste variable | die variablen Kosten | Ch | 58 | El coste variable baja. | Die variablen Kosten sinken. | id=coste_variable
+fijo | fest | Adj | 58 | Es un coste fijo. | Es ist ein fester Kostenpunkt. | f=fija
+el margen de beneficio | die Gewinnspanne | Ch | 58 | El margen de beneficio es bajo. | Die Gewinnspanne ist niedrig. | id=margen_de_beneficio
+el punto de equilibrio | der Break-even | Ch | 58 | Llegamos al punto de equilibrio. | Wir erreichen den Break-even. | id=punto_de_equilibrio
+la rentabilidad económica | die Wirtschaftlichkeit | Ch | 58 | La rentabilidad económica es alta. | Die Wirtschaftlichkeit ist hoch. | id=rentabilidad_economica
+la amortización contable | die Abschreibung | Ch | 58 | Hay una amortización contable. | Es gibt eine Abschreibung. | id=amortizacion_contable
+el ejercicio fiscal | das Steuerjahr | Ch | 58 | El ejercicio fiscal termina en diciembre. | Das Steuerjahr endet im Dezember. | id=ejercicio_fiscal
+el período | der Zeitraum | N | 58 | El período es de un año. | Der Zeitraum beträgt ein Jahr.
+vencer | fällig werden | V | 58 | El plazo vence mañana. | Die Frist läuft morgen ab. | fm=venzo,vences,vence,vencemos,vencen
+el vencimiento | die Fälligkeit | N | 58 | El vencimiento es mañana. | Die Fälligkeit ist morgen.
+vencido | fällig | Adj | 58 | El plazo está vencido. | Die Frist ist abgelaufen. | f=vencida
+liquidar | begleichen | V | 58 | Liquido la deuda. | Ich begleiche die Schuld.
+abonar | zahlen | V | 58 | Abono la factura. | Ich zahle die Rechnung.
+el abono | die Zahlung | N | 58 | Hago un abono. | Ich mache eine Zahlung.
+adeudar | schulden | V | 58 | Adeudo mil euros. | Ich schulde tausend Euro.
+el adeudo | die Belastung | N | 58 | Hay un adeudo. | Es gibt eine Belastung.
+el reembolso | die Rückzahlung | N | 58 | Pido un reembolso. | Ich beantrage eine Rückzahlung.
+reembolsar | zurückzahlen | V | 58 | Me reembolsan el dinero. | Man zahlt mir das Geld zurück.
+el cobro (dinero) | die Einziehung | N | 58 | El cobro es mañana. | Die Einziehung ist morgen. | id=cobro_dinero
+la tarifa plana | die Pauschale | Ch | 58 | Pago una tarifa plana. | Ich zahle eine Pauschale. | id=tarifa_plana
+la cuantía total | der Gesamtbetrag | Ch | 58 | La cuantía total es alta. | Der Gesamtbetrag ist hoch. | id=cuantia_total
+el importe | der Betrag | N | 58 | El importe es de cien euros. | Der Betrag beträgt hundert Euro.
+el desglose | die Aufschlüsselung | N | 58 | Pido el desglose. | Ich bitte um die Aufschlüsselung.
+desglosar | aufschlüsseln | V | 58 | Desgloso los gastos. | Ich schlüssle die Ausgaben auf.
+# ---- Allgemeinwortschatz C1 (Verben)
+abogar por | eintreten für | Ch | 55 | Abogo por una reforma. | Ich trete für eine Reform ein. | id=abogar_por | fm=abogo
+abolir | abschaffen | V | 55 | Quieren abolir la ley. | Man will das Gesetz abschaffen.
+aceptar | akzeptieren | V | 55 | Acepto la resolución. | Ich akzeptiere den Bescheid. | id=aceptar_bescheid
+acogerse a | sich berufen auf | Ch | 55 | Me acojo a la ley. | Ich berufe mich auf das Gesetz. | id=acogerse_a | fm=me acojo
+acumular | ansammeln | V | 58 | Acumulo deudas. | Ich häufe Schulden an.
+adherir | haften | V | 55 | Adjunto el documento. | Ich füge das Dokument bei. | id=adherir_adjuntar | fm=adjunto
+adquirir | erwerben | V | 58 | Adquiero una vivienda. | Ich erwerbe eine Wohnung. | vt=e→ie | fm=adquiero,adquieres,adquiere,adquirimos,adquieren
+afectar | betreffen | V | 55 | La ley afecta a todos. | Das Gesetz betrifft alle.
+afrontar gastos | Kosten tragen | Ch | 58 | Afronto los gastos. | Ich trage die Kosten. | id=afrontar_gastos | fm=afronto
+agilizar | beschleunigen | V | 55 | Quieren agilizar el trámite. | Man will den Vorgang beschleunigen. | fm=agilicé
+ajustar | anpassen | V | 58 | Ajusto el presupuesto. | Ich passe das Budget an.
+alegar (excusa) | geltend machen | V | 55 | Alego un error. | Ich mache einen Fehler geltend. | id=alegar_excusa
+amortiguar | abfedern | V | 58 | Quieren amortiguar el efecto. | Man will die Wirkung abfedern.
+anular | annullieren | V | 55 | Anulo la cita. | Ich storniere den Termin.
+aplicar | anwenden | V | 55 | Aplico la ley. | Ich wende das Gesetz an. | fm=apliqué
+apoderarse | sich bemächtigen | V | 55 | Se apoderan del dinero. | Sie bemächtigen sich des Geldes.
+aportar | beisteuern | V | 55 | Aporto pruebas. | Ich bringe Beweise bei.
+apropiarse | sich aneignen | V | 55 | Se apropia del dinero. | Er eignet sich das Geld an.
+arrojar | ergeben | V | 58 | El balance arroja un déficit. | Die Bilanz weist ein Defizit aus.
+asignar | zuteilen | V | 58 | Asignan fondos. | Man teilt Gelder zu. | id=asignar_fondos
+atenerse a | sich halten an | Ch | 55 | Me atengo a la ley. | Ich halte mich an das Gesetz. | id=atenerse_a | fm=me atengo
+autofinanciar | selbst finanzieren | V | 58 | Nos autofinanciamos. | Wir finanzieren uns selbst.
+bonificar | vergüten | V | 58 | Me bonifican el gasto. | Man erstattet mir die Ausgabe. | fm=bonifiqué
+bloquear | sperren | V | 58 | Bloquean la cuenta. | Man sperrt das Konto.
+cancelar | stornieren | V | 58 | Cancelo la deuda. | Ich tilge die Schuld.
+cotejar | abgleichen | V | 55 | Coteja los documentos. | Er gleicht die Dokumente ab.
+cuantificar | beziffern | V | 58 | No puedo cuantificar el daño. | Ich kann den Schaden nicht beziffern. | fm=cuantifiqué
+declinar | ablehnen | V | 55 | Declino la oferta. | Ich lehne das Angebot ab.
+depender de | abhängen von | Ch | 58 | Depende del precio. | Es hängt vom Preis ab. | id=depender_de | fm=depende
+depositar | hinterlegen | V | 58 | Deposito dinero. | Ich hinterlege Geld.
+derogar | aufheben | V | 55 | Derogan la ley. | Man hebt das Gesetz auf.
+desembolsar | ausgeben | V | 58 | Desembolso mil euros. | Ich zahle tausend Euro aus.
+desestimar (petición) | zurückweisen | V | 55 | Desestiman mi petición. | Man weist meinen Antrag zurück. | id=desestimar_peticion
+desglosar (gastos) | aufteilen | V | 58 | Desglosan los gastos. | Man schlüsselt die Kosten auf. | id=desglosar_gastos
+desvincular | lösen | V | 55 | Me desvinculo del contrato. | Ich löse mich vom Vertrag.
+devengar | anfallen | V | 58 | Devenga intereses. | Es fallen Zinsen an.
+dilatar | hinauszögern | V | 55 | Dilatan el proceso. | Man zieht den Prozess in die Länge.
+dirimir | beilegen | V | 55 | El juez dirime el conflicto. | Der Richter legt den Streit bei.
+discernir | unterscheiden | V | 55 | Hay que discernir los casos. | Man muss die Fälle unterscheiden. | vt=e→ie
+disponer | verfügen | V | 55 | La ley dispone un plazo. | Das Gesetz sieht eine Frist vor. | fm=dispongo,dispones,dispone,disponemos,disponen,dispuso,dispuesto
+disuadir | abraten | V | 55 | Quiero disuadirte. | Ich will dir abraten. | fm=disuadirte,disuado,disuades
+eximir | befreien | V | 58 | Me eximen del pago. | Man befreit mich von der Zahlung.
+enajenar | veräußern | V | 55 | Enajenan una propiedad. | Man veräußert ein Grundstück.
+encuadrar | einordnen | V | 55 | Encuadro el caso. | Ich ordne den Fall ein.
+enmarcar | einrahmen | V | 55 | Enmarcamos el proyecto. | Wir ordnen das Projekt ein. | fm=enmarqué
+ejercer | ausüben | V | 55 | Ejerzo mis derechos. | Ich übe meine Rechte aus. | fm=ejerzo
+ejecutar | vollstrecken | V | 55 | Ejecutan la sentencia. | Man vollstreckt das Urteil.
+esgrimir | ins Feld führen | V | 55 | Esgrime un argumento. | Er führt ein Argument ins Feld.
+excluir | ausschließen | V | 55 | Excluyen a un candidato. | Man schließt einen Kandidaten aus. | fm=excluyo,excluyes,excluye,excluimos,excluyen,excluyó
+exigir (cumplimiento) | einfordern | V | 55 | Exijo el cumplimiento. | Ich fordere die Einhaltung. | id=exigir_cumplimiento | fm=exijo
+fiscalizar | überwachen | V | 55 | Fiscalizan las cuentas. | Man prüft die Konten.
+formalizar | formalisieren | V | 55 | Formalizo el contrato. | Ich schließe den Vertrag ab. | fm=formalicé
+fraccionar | stückeln | V | 58 | Fraccionamos el pago. | Wir stückeln die Zahlung.
+fusionar | fusionieren | V | 58 | Las empresas quieren fusionarse. | Die Firmen wollen fusionieren. | fm=fusionarse,fusionan,fusionamos
+gravitar | lasten | V | 58 | La deuda gravita sobre ellos. | Die Schuld lastet auf ihnen.
+hacer efectivo | wirksam machen | Ch | 55 | Hago efectivo el pago. | Ich leiste die Zahlung. | id=hacer_efectivo
+homologar | anerkennen | V | 55 | Homologan el título. | Man erkennt den Abschluss an.
+incautar | beschlagnahmen | V | 55 | Incautan el material. | Man beschlagnahmt das Material.
+incidir en | beeinflussen | Ch | 58 | Eso incide en el precio. | Das wirkt sich auf den Preis aus. | id=incidir_en | fm=incide
+incoar | einleiten | V | 55 | Incoan un expediente. | Man leitet ein Verfahren ein.
+inhabilitar | disqualifizieren | V | 55 | Lo inhabilitan para el cargo. | Man disqualifiziert ihn für das Amt.
+instruir | anleiten | V | 55 | Instruyen un caso. | Man führt ein Verfahren. | fm=instruyo,instruyes,instruye,instruimos,instruyen
+interceder | sich verwenden | V | 55 | Intercedo por ti. | Ich setze mich für dich ein.
+invalidar | ungültig machen | V | 55 | Invalidan el contrato. | Man erklärt den Vertrag für ungültig.
+invocar | sich berufen | V | 55 | Invoco la ley. | Ich berufe mich auf das Gesetz. | fm=invoqué
+irrogar | zufügen | V | 55 | Irroga un daño. | Es fügt Schaden zu.
+legitimar | legitimieren | V | 55 | Legitima la decisión. | Es legitimiert die Entscheidung.
+liberar | befreien | V | 58 | Liberan los fondos. | Man gibt die Gelder frei.
+litigar | prozessieren | V | 55 | Litigamos con la empresa. | Wir prozessieren mit der Firma. | fm=litigué
+mediar (juicio) | vermitteln | V | 55 | El juez media. | Der Richter vermittelt. | id=mediar_juicio
+minorar | verringern | V | 58 | Minoran los gastos. | Man verringert die Ausgaben.
+moderar | mäßigen | V | 58 | Moderamos el gasto. | Wir mäßigen die Ausgaben.
+motivar | begründen | V | 55 | Motivan la resolución. | Man begründet den Bescheid.
+obstaculizar | behindern | V | 55 | Obstaculizan el trámite. | Man behindert den Vorgang. | fm=obstaculicé
+ostentar | innehaben | V | 55 | Ostenta un cargo. | Er hat ein Amt inne.
+penalizar | bestrafen | V | 55 | Penalizan el retraso. | Man bestraft die Verspätung. | fm=penalicé
+percibir (dinero) | beziehen | V | 58 | Percibo una pensión. | Ich beziehe eine Rente. | id=percibir_dinero
+perpetrar | begehen | V | 55 | Perpetran un delito. | Man begeht eine Straftat.
+perseguir (delito) | verfolgen | V | 55 | Persiguen el delito. | Man verfolgt die Straftat. | id=perseguir_delito | vt=e→i
+pignorar | verpfänden | V | 58 | Pignoran un bien. | Man verpfändet einen Wert.
+ponderar (valor) | abwägen | V | 58 | Ponderamos el riesgo. | Wir wägen das Risiko ab. | id=ponderar_valor
+presupuestar | veranschlagen | V | 58 | Presupuestamos los gastos. | Wir veranschlagen die Ausgaben.
+prescindir de | verzichten auf | Ch | 58 | Prescindimos de los gastos. | Wir verzichten auf die Ausgaben. | id=prescindir_de | fm=prescindimos
+prestar servicios | Dienste leisten | Ch | 55 | Presto servicios a la empresa. | Ich leiste der Firma Dienste. | id=prestar_servicios | fm=presto servicios
+proveer | versorgen | V | 58 | Proveemos de fondos. | Wir versorgen mit Mitteln. | fm=proveo,provees,provee,proveemos,proveen,proveyó,provisto
+quebrar | pleitegehen | V | 58 | La empresa quiebra. | Die Firma geht pleite. | vt=e→ie
+ratificar | bekräftigen | V | 55 | Ratifico el acuerdo. | Ich bestätige die Vereinbarung.
+recaer | fallen auf | V | 55 | La culpa recae en él. | Die Schuld fällt auf ihn.
+reclamar (derecho) | fordern | V | 55 | Reclamo una indemnización. | Ich fordere eine Entschädigung. | id=reclamar_derecho2
+recurrir a | zurückgreifen | Ch | 58 | Recurro a un préstamo. | Ich greife auf ein Darlehen zurück. | id=recurrir_a | fm=recurro
+redactar | verfassen | V | 55 | Redacto el escrito. | Ich verfasse das Schreiben.
+refrendar | gegenzeichnen | V | 55 | Refrendan el acuerdo. | Man bestätigt die Vereinbarung.
+regularizar | bereinigen | V | 55 | Regularizo mi situación. | Ich bereinige meine Lage. | fm=regularicé
+rehusar | ablehnen | V | 55 | Rehusamos la oferta. | Wir lehnen das Angebot ab.
+remunerado | bezahlt | Adj | 58 | Es un trabajo remunerado. | Es ist eine bezahlte Arbeit. | f=remunerada
+renegociar | neu verhandeln | V | 58 | Renegociamos la deuda. | Wir verhandeln die Schuld neu.
+reparar el daño | den Schaden beheben | Ch | 55 | Reparo el daño. | Ich behebe den Schaden. | id=reparar_el_dano | fm=reparo
+repercutir | sich auswirken | V | 58 | Eso repercute en el precio. | Das wirkt sich auf den Preis aus.
+reponer | ersetzen | V | 58 | Reponen el dinero. | Man ersetzt das Geld. | fm=repongo,repones,repone,reponemos,reponen,repuso,repuesto
+resarcir | entschädigen | V | 55 | Me resarcen del daño. | Man entschädigt mich für den Schaden.
+retrasar el pago | die Zahlung verzögern | Ch | 58 | Retraso el pago. | Ich verzögere die Zahlung. | id=retrasar_el_pago | fm=retraso
+retener | einbehalten | V | 58 | Retienen una parte. | Man behält einen Teil ein. | vt=e→ie | fm=retengo,retienes,retiene,retenemos,retienen
+revertir | rückgängig machen | V | 58 | Revierten la decisión. | Man macht die Entscheidung rückgängig. | vt=e→ie
+revocar | widerrufen | V | 55 | Revocan el permiso. | Man widerruft die Genehmigung. | fm=revoqué
+sancionar (conducta) | ahnden | V | 55 | Sancionan la falta. | Man ahndet den Verstoß. | id=sancionar_conducta
+sobreseer | einstellen | V | 55 | Sobreseen el caso. | Man stellt den Fall ein.
+subvencionar | subventionieren | V | 58 | Subvencionan el proyecto. | Man subventioniert das Projekt.
+sufragar gastos | Kosten tragen | Ch | 58 | Sufrago los gastos. | Ich trage die Kosten. | id=sufragar_gastos | fm=sufrago
+tasar | schätzen | V | 58 | Tasan el piso. | Man schätzt die Wohnung.
+tipificar | einordnen | V | 55 | Tipifican el delito. | Man ordnet die Straftat ein. | fm=tipifiqué
+tributar | Steuern zahlen | V | 58 | Tributo en España. | Ich zahle Steuern in Spanien.
+vulnerar | verletzen | V | 55 | Vulneran un derecho. | Man verletzt ein Recht.
+zanjar | beilegen | V | 55 | Zanjamos la cuestión. | Wir legen die Frage bei.
+# ---- Allgemeinwortschatz C1 (Nomen)
+el abuso de poder | der Machtmissbrauch | Ch | 55 | Es un abuso de poder. | Es ist Machtmissbrauch. | id=abuso_de_poder
+la ambigüedad | die Mehrdeutigkeit | N | 55 | Hay ambigüedad. | Es gibt Mehrdeutigkeit.
+la atenuante | der Milderungsgrund | N | 55 | Hay una atenuante. | Es gibt einen Milderungsgrund.
+la agravante | der Erschwerungsgrund | N | 55 | Hay una agravante. | Es gibt einen Erschwerungsgrund.
+el aval bancario | die Bankbürgschaft | Ch | 58 | Tengo un aval bancario. | Ich habe eine Bankbürgschaft. | id=aval_bancario
+el cauce | der Weg | N | 55 | Sigo el cauce legal. | Ich gehe den Rechtsweg.
+la causa judicial | der Gerichtsfall | Ch | 55 | Hay una causa judicial. | Es gibt einen Gerichtsfall. | id=causa_judicial
+la cautela | die Vorsicht | N | 55 | Actúo con cautela. | Ich handle mit Vorsicht.
+la competencia desleal | der unlautere Wettbewerb | Ch | 58 | Hay competencia desleal. | Es gibt unlauteren Wettbewerb. | id=competencia_desleal
+desleal | unlauter | Adj | 58 | Es un acto desleal. | Es ist ein unlauterer Akt. | fm=desleales
+el consentimiento | die Zustimmung | N | 55 | Doy mi consentimiento. | Ich gebe meine Zustimmung.
+consentir | zustimmen | V | 55 | No consiento el cambio. | Ich stimme der Änderung nicht zu. | vt=e→ie
+la cuantía de la multa | die Höhe der Strafe | Ch | 55 | La cuantía de la multa es alta. | Die Höhe der Strafe ist hoch. | id=cuantia_de_la_multa
+el daño | der Schaden | N | 55 | El daño es grande. | Der Schaden ist groß.
+los daños y perjuicios | Schaden und Nachteil | Ch | 55 | Pido daños y perjuicios. | Ich fordere Schadenersatz. | id=danos_y_perjuicios
+el perjuicio | der Nachteil | N | 55 | Es un perjuicio grave. | Es ist ein schwerer Nachteil.
+la defensa jurídica | die Rechtsverteidigung | Ch | 55 | Pido defensa jurídica. | Ich bitte um Rechtsverteidigung. | id=defensa_juridica
+el derecho de defensa | das Recht auf Verteidigung | Ch | 55 | Tengo derecho de defensa. | Ich habe das Recht auf Verteidigung. | id=derecho_de_defensa
+el desacato | die Missachtung | N | 55 | Es un desacato. | Es ist eine Missachtung.
+la diligencia | die Sorgfalt | N | 55 | Actúo con diligencia. | Ich handle mit Sorgfalt.
+la excepción | die Ausnahme | N | 55 | Es una excepción. | Es ist eine Ausnahme. | pl=las excepciones
+la eximente | der Befreiungsgrund | N | 55 | Hay una eximente. | Es gibt einen Befreiungsgrund.
+el hecho probado | die erwiesene Tatsache | Ch | 55 | Es un hecho probado. | Es ist eine erwiesene Tatsache. | id=hecho_probado
+la ilegalidad | die Rechtswidrigkeit | N | 55 | Hay ilegalidad. | Es gibt Rechtswidrigkeit.
+la impunidad | die Straflosigkeit | N | 55 | Hay impunidad. | Es gibt Straflosigkeit.
+la indefensión | die Schutzlosigkeit | N | 55 | Hay indefensión. | Es gibt Rechtlosigkeit.
+la jurisprudencia | die Rechtsprechung | N | 55 | La jurisprudencia es clara. | Die Rechtsprechung ist klar.
+la legalidad | die Legalität | N | 55 | La legalidad es clara. | Die Legalität ist klar.
+la legislación | die Gesetzgebung | N | 55 | La legislación cambia. | Die Gesetzgebung ändert sich.
+la licitación | die Ausschreibung | N | 55 | Hay una licitación. | Es gibt eine Ausschreibung.
+el litigio | der Rechtsstreit | N | 55 | Hay un litigio. | Es gibt einen Rechtsstreit.
+la obligación | die Pflicht | N | 55 | Es una obligación legal. | Es ist eine gesetzliche Pflicht. | pl=las obligaciones
+el ordenamiento | die Rechtsordnung | N | 55 | El ordenamiento es claro. | Die Rechtsordnung ist klar.
+el plazo perentorio | die Ausschlussfrist | Ch | 55 | El plazo es perentorio. | Die Frist ist zwingend. | id=plazo_perentorio
+el precepto | die Vorschrift | N | 55 | Es un precepto legal. | Es ist eine gesetzliche Vorschrift.
+la reclamación | die Beschwerde | N | 55 | Presento una reclamación. | Ich reiche eine Beschwerde ein. | pl=las reclamaciones
+el recurso extraordinario | das außerordentliche Rechtsmittel | Ch | 55 | Es un recurso extraordinario. | Es ist ein außerordentliches Rechtsmittel. | id=recurso_extraordinario
+la responsabilidad penal | die Strafbarkeit | Ch | 55 | Hay responsabilidad penal. | Es gibt Strafbarkeit. | id=responsabilidad_penal
+el vacío legal | die Gesetzeslücke | Ch | 55 | Hay un vacío legal. | Es gibt eine Gesetzeslücke. | id=vacio_legal
+la vulneración | der Verstoß | N | 55 | Hay una vulneración de derechos. | Es gibt eine Rechtsverletzung. | pl=las vulneraciones
+# ---- Auffüllung C1
+el abanico | die Bandbreite | N | 57 | Hay un abanico de opciones. | Es gibt eine Bandbreite an Optionen.
+la aportación científica | der wissenschaftliche Beitrag | Ch | 57 | Es una aportación científica. | Es ist ein wissenschaftlicher Beitrag. | id=aportacion_cientifica
+el argumento de peso | das gewichtige Argument | Ch | 57 | Es un argumento de peso. | Es ist ein gewichtiges Argument. | id=argumento_de_peso
+el peso | das Gewicht | N | 57 | El peso es grande. | Das Gewicht ist groß.
+el atajo | die Abkürzung | N | 57 | No hay atajos. | Es gibt keine Abkürzungen.
+el auge | der Aufschwung | N | 58 | Hay un auge económico. | Es gibt einen Wirtschaftsboom.
+la brecha | die Lücke | N | 58 | Hay una brecha. | Es gibt eine Lücke.
+el cálculo | die Berechnung | N | 58 | El cálculo es fácil. | Die Berechnung ist einfach.
+calcular | berechnen | V | 58 | Calculo los gastos. | Ich berechne die Ausgaben. | fm=calculé
+el cauce legal | der Rechtsweg | Ch | 55 | Sigo el cauce legal. | Ich gehe den Rechtsweg. | id=cauce_legal
+la clave | der Schlüssel | N | 57 | Es la clave. | Es ist der Schlüssel.
+el cociente | der Quotient | N | 57 | El cociente es dos. | Der Quotient ist zwei.
+la conjetura | die Vermutung | N | 57 | Es una conjetura. | Es ist eine Vermutung.
+el corolario | das Korollar | N | 57 | Es un corolario. | Es ist ein Korollar.
+la cuota de pantalla | der Marktanteil (Medien) | Ch | 58 | Tiene buena cuota de pantalla. | Er hat guten Marktanteil. | id=cuota_de_pantalla
+el déficit comercial | das Handelsdefizit | Ch | 58 | Hay un déficit comercial. | Es gibt ein Handelsdefizit. | id=deficit_comercial
+el deterioro | die Verschlechterung | N | 58 | Hay un deterioro. | Es gibt eine Verschlechterung.
+el dictamen | das Gutachten | N | 55 | El dictamen es favorable. | Das Gutachten ist günstig.
+la diligencia debida | die Sorgfaltspflicht | Ch | 55 | Hay diligencia debida. | Es gibt Sorgfaltspflicht. | id=diligencia_debida
+la dotación | die Ausstattung | N | 58 | La dotación es baja. | Die Ausstattung ist niedrig. | pl=las dotaciones
+el efecto dominó | der Dominoeffekt | Ch | 58 | Hay un efecto dominó. | Es gibt einen Dominoeffekt. | id=efecto_domino
+el embrión | der Embryo | N | 57 | Es un embrión. | Es ist ein Embryo.
+la envergadura | die Tragweite | N | 57 | Es un proyecto de envergadura. | Es ist ein Projekt großen Ausmaßes.
+la escala | die Skala | N | 57 | La escala es larga. | Die Skala ist lang.
+la fórmula | die Formel | N | 57 | La fórmula es fácil. | Die Formel ist einfach.
+la hoja de ruta | die Roadmap | Ch | 58 | Hay una hoja de ruta. | Es gibt eine Roadmap. | id=hoja_de_ruta
+la hipoteca inversa | die Umkehrhypothek | Ch | 55 | Pido una hipoteca inversa. | Ich beantrage eine Umkehrhypothek. | id=hipoteca_inversa
+la incertidumbre | die Unsicherheit | N | 58 | Hay incertidumbre. | Es gibt Unsicherheit.
+el intercambio | der Austausch | N | 57 | El intercambio es útil. | Der Austausch ist nützlich.
+el logro | die Leistung | N | 57 | Es un logro. | Es ist eine Leistung.
+la lógica | die Logik | N | 57 | La lógica es clara. | Die Logik ist klar.
+el marco | der Rahmen | N | 55 | El marco legal es claro. | Der Rechtsrahmen ist klar.
+el marco legal | der Rechtsrahmen | Ch | 55 | El marco legal es claro. | Der Rechtsrahmen ist klar. | id=marco_legal
+el margen de maniobra | der Handlungsspielraum | Ch | 58 | Hay poco margen de maniobra. | Es gibt wenig Handlungsspielraum. | id=margen_de_maniobra
+la medida cautelar | die einstweilige Maßnahme | Ch | 55 | Hay una medida cautelar. | Es gibt eine einstweilige Maßnahme. | id=medida_cautelar
+el modelo económico | das Wirtschaftsmodell | Ch | 58 | Es un modelo económico nuevo. | Es ist ein neues Wirtschaftsmodell. | id=modelo_economico
+la paradoja | das Paradoxon | N | 57 | Es una paradoja. | Es ist ein Paradoxon.
+el patrón | das Muster | N | 57 | Hay un patrón. | Es gibt ein Muster. | id=patron_muestra
+el pilar | die Säule | N | 58 | Es un pilar. | Es ist eine Säule.
+el plazo medio | die mittlere Frist | Ch | 58 | El plazo medio es largo. | Die mittlere Frist ist lang. | id=plazo_medio
+la plusvalía | der Wertzuwachs | N | 58 | Hay plusvalía. | Es gibt Wertzuwachs.
+la previsión | die Prognose | N | 58 | La previsión es positiva. | Die Prognose ist positiv. | pl=las previsiones
+el pronóstico | die Prognose | N | 57 | El pronóstico es bueno. | Die Prognose ist gut.
+la quiebra técnica | die technische Insolvenz | Ch | 58 | Hay una quiebra técnica. | Es gibt eine technische Insolvenz. | id=quiebra_tecnica
+el reparto de beneficios | die Gewinnverteilung | Ch | 58 | Hay un reparto de beneficios. | Es gibt eine Gewinnverteilung. | id=reparto_de_beneficios
+el repunte | der Anstieg | N | 58 | Hay un repunte. | Es gibt einen Anstieg.
+el resultado neto | das Nettoergebnis | Ch | 58 | El resultado neto es positivo. | Das Nettoergebnis ist positiv. | id=resultado_neto
+la rigurosidad | die Genauigkeit | N | 57 | Hay rigurosidad. | Es gibt Genauigkeit.
+el saneamiento | die Sanierung | N | 58 | Hay saneamiento. | Es gibt Sanierung.
+el sesgo | die Verzerrung | N | 57 | Hay un sesgo. | Es gibt eine Verzerrung.
+el superávit comercial | der Handelsüberschuss | Ch | 58 | Hay un superávit comercial. | Es gibt einen Handelsüberschuss. | id=superavit_comercial
+la supervisión | die Aufsicht | N | 55 | La supervisión es estricta. | Die Aufsicht ist streng.
+el vaivén | das Auf und Ab | N | 58 | Hay un vaivén. | Es gibt ein Auf und Ab.
+el vencimiento del plazo | der Fristablauf | Ch | 55 | Hay vencimiento del plazo. | Es gibt einen Fristablauf. | id=vencimiento_del_plazo
+la vía administrativa | der Verwaltungsweg | Ch | 55 | Voy por la vía administrativa. | Ich gehe den Verwaltungsweg. | id=via_administrativa
+la validez | die Gültigkeit | N | 55 | La validez es de un año. | Die Gültigkeit beträgt ein Jahr.
+afectado | betroffen | Adj | 55 | Estoy afectado. | Ich bin betroffen. | f=afectada
+alarmante | alarmierend | Adj | 57 | La cifra es alarmante. | Die Zahl ist alarmierend. | fm=alarmantes
+aleatorio | zufällig | Adj | 57 | Es una muestra aleatoria. | Es ist eine Zufallsstichprobe. | f=aleatoria
+beneficioso | vorteilhaft | Adj | 58 | Es beneficioso. | Es ist vorteilhaft. | f=beneficiosa
+caro | teuer | Adj | 58 | El préstamo es caro. | Das Darlehen ist teuer. | f=cara
+coyuntural | konjunkturell | Adj | 58 | Es un problema coyuntural. | Es ist ein konjunkturelles Problem. | fm=coyunturales
+deficitario | defizitär | Adj | 58 | El negocio es deficitario. | Das Geschäft ist defizitär. | f=deficitaria
+estructural | strukturell | Adj | 58 | Es un problema estructural. | Es ist ein strukturelles Problem. | fm=estructurales
+ficticio | fiktiv | Adj | 58 | Es una cifra ficticia. | Es ist eine fiktive Zahl. | f=ficticia
+holgado | großzügig | Adj | 58 | El margen es holgado. | Der Spielraum ist großzügig. | f=holgada
+impagado | unbezahlt | Adj | 58 | El recibo está impagado. | Die Rechnung ist unbezahlt. | f=impagada
+imponible | steuerpflichtig | Adj | 58 | Es un ingreso imponible. | Es ist ein steuerpflichtiges Einkommen. | fm=imponibles
+incuestionable | unbestreitbar | Adj | 57 | Es un hecho incuestionable. | Es ist eine unbestreitbare Tatsache. | fm=incuestionables
+inequívoco | eindeutig | Adj | 57 | Es un resultado inequívoco. | Es ist ein eindeutiges Ergebnis. | f=inequívoca
+infundado | unbegründet | Adj | 55 | El reproche es infundado. | Der Vorwurf ist unbegründet. | f=infundada
+ingente | gewaltig | Adj | 58 | Es una cantidad ingente. | Es ist eine gewaltige Menge. | fm=ingentes
+la cantidad | die Menge | N | 58 | La cantidad es grande. | Die Menge ist groß. | pl=las cantidades
+insolvente | zahlungsunfähig | Adj | 58 | La empresa es insolvente. | Die Firma ist zahlungsunfähig. | fm=insolventes
+lucrativo | gewinnbringend | Adj | 58 | Es un negocio lucrativo. | Es ist ein lukratives Geschäft. | f=lucrativa
+mensurable | messbar | Adj | 57 | El efecto es mensurable. | Die Wirkung ist messbar. | fm=mensurables
+nocivo | schädlich | Adj | 57 | El efecto es nocivo. | Die Wirkung ist schädlich. | f=nociva
+ostensible | offenkundig | Adj | 57 | Es un cambio ostensible. | Es ist eine offenkundige Änderung. | fm=ostensibles
+penoso | mühsam | Adj | 55 | Es un trámite penoso. | Es ist ein mühsamer Vorgang. | f=penosa
+perjudicial | schädlich | Adj | 57 | Es perjudicial. | Es ist schädlich. | fm=perjudiciales
+pertinente (dato) | einschlägig | Adj | 55 | Es un dato pertinente. | Es ist eine einschlägige Angabe. | id=pertinente_dato | fm=pertinentes
+procedente | zulässig | Adj | 55 | El recurso es procedente. | Der Widerspruch ist zulässig. | fm=procedentes
+improcedente | unzulässig | Adj | 55 | El recurso es improcedente. | Der Widerspruch ist unzulässig. | fm=improcedentes
+punible | strafbar | Adj | 55 | Es un acto punible. | Es ist ein strafbarer Akt. | fm=punibles
+reglamentario | vorschriftsmäßig | Adj | 55 | Es un trámite reglamentario. | Es ist ein vorgeschriebener Vorgang. | f=reglamentaria
+sistemático | systematisch | Adj | 57 | Es un análisis sistemático. | Es ist eine systematische Analyse. | f=sistemática
+sucinto | knapp | Adj | 55 | Es un informe sucinto. | Es ist ein knapper Bericht. | f=sucinta
+tangible | greifbar | Adj | 57 | Es un resultado tangible. | Es ist ein greifbares Ergebnis. | fm=tangibles
+tributable | steuerpflichtig | Adj | 58 | Es un ingreso tributable. | Es ist ein steuerpflichtiges Einkommen. | fm=tributables
+verosímil | glaubhaft | Adj | 55 | La versión es verosímil. | Die Version ist glaubhaft. | fm=verosímiles
+
+# ---- False Friends
+el bufete | die Anwaltskanzlei | N | 55 | Trabajo en un bufete. | Ich arbeite in einer Kanzlei. | ff=Nicht „Büfett“: el bufete = Anwaltskanzlei. Das Büfett heißt el bufé.

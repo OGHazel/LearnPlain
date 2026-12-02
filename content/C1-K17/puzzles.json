@@ -1,0 +1,205 @@
+{
+ "cl": "C1-K17",
+ "items": [
+  {
+   "id": "C1-K17-P01",
+   "scen": 55,
+   "es": "Le comunicamos que el plazo de presentación de alegaciones termina el próximo lunes.",
+   "de": "Wir teilen Ihnen mit, dass die Einspruchsfrist am kommenden Montag endet.",
+   "traps": [
+    "terminará",
+    "termine"
+   ]
+  },
+  {
+   "id": "C1-K17-P02",
+   "scen": 55,
+   "es": "Mediante la presente resolución se deniega la solicitud de permiso de residencia.",
+   "de": "Mit vorliegendem Bescheid wird der Antrag auf Aufenthaltserlaubnis abgelehnt.",
+   "traps": [
+    "deniegan",
+    "denegó"
+   ]
+  },
+  {
+   "id": "C1-K17-P03",
+   "scen": 55,
+   "es": "En caso de no subsanar el error, se denegará la solicitud sin más trámite.",
+   "de": "Wird der Fehler nicht behoben, wird der Antrag ohne weiteres Verfahren abgelehnt.",
+   "traps": [
+    "denegó",
+    "deniega"
+   ]
+  },
+  {
+   "id": "C1-K17-P04",
+   "scen": 55,
+   "es": "La presentación de la demanda debe realizarse en un plazo de veinte días.",
+   "de": "Die Klage muss innerhalb von zwanzig Tagen eingereicht werden.",
+   "traps": [
+    "debía",
+    "deba"
+   ]
+  },
+  {
+   "id": "C1-K17-P05",
+   "scen": 55,
+   "es": "El abogado nos recomendó la firma de un poder notarial antes del viaje.",
+   "de": "Der Anwalt empfahl uns, vor der Reise eine Vollmacht zu unterschreiben.",
+   "traps": [
+    "recomienda",
+    "recomiende"
+   ]
+  },
+  {
+   "id": "C1-K17-P06",
+   "scen": 55,
+   "es": "El incumplimiento de esta obligación puede dar lugar a una multa importante.",
+   "de": "Ein Verstoß gegen diese Pflicht kann zu einer hohen Geldstrafe führen.",
+   "traps": [
+    "pueden",
+    "pudo"
+   ]
+  },
+  {
+   "id": "C1-K17-P07",
+   "scen": 57,
+   "es": "Los resultados del estudio confirman una relación causal entre los dos factores.",
+   "de": "Die Ergebnisse der Studie bestätigen einen Kausalzusammenhang zwischen den beiden Faktoren.",
+   "traps": [
+    "confirmen",
+    "confirmó"
+   ]
+  },
+  {
+   "id": "C1-K17-P08",
+   "scen": 57,
+   "es": "Reducir las emisiones es fundamental para el desarrollo sostenible del planeta.",
+   "de": "Die Senkung der Emissionen ist grundlegend für die nachhaltige Entwicklung des Planeten.",
+   "traps": [
+    "sea",
+    "era"
+   ]
+  },
+  {
+   "id": "C1-K17-P09",
+   "scen": 57,
+   "es": "El análisis de los datos muestra un aumento significativo de la temperatura media.",
+   "de": "Die Datenanalyse zeigt einen signifikanten Anstieg der Durchschnittstemperatur.",
+   "traps": [
+    "muestre",
+    "mostró"
+   ]
+  },
+  {
+   "id": "C1-K17-P10",
+   "scen": 57,
+   "es": "Según los investigadores, la vacuna podría estar lista antes del verano.",
+   "de": "Laut den Forschern könnte der Impfstoff vor dem Sommer fertig sein.",
+   "traps": [
+    "puede",
+    "pudo"
+   ]
+  },
+  {
+   "id": "C1-K17-P11",
+   "scen": 57,
+   "es": "La falta de agua potable afecta a muchas personas en todo el planeta.",
+   "de": "Der Mangel an Trinkwasser betrifft viele Menschen auf dem ganzen Planeten.",
+   "traps": [
+    "afectan",
+    "afecte"
+   ]
+  },
+  {
+   "id": "C1-K17-P12",
+   "scen": 57,
+   "es": "No se ha demostrado una correlación entre las dos variables del estudio.",
+   "de": "Eine Korrelation zwischen den beiden Variablen der Studie wurde nicht nachgewiesen.",
+   "traps": [
+    "demostró",
+    "demuestre"
+   ]
+  },
+  {
+   "id": "C1-K17-P13",
+   "scen": 58,
+   "es": "La declaración de la renta debe presentarse antes del treinta de junio.",
+   "de": "Die Steuererklärung muss vor dem dreißigsten Juni abgegeben werden.",
+   "traps": [
+    "debía",
+    "deba"
+   ]
+  },
+  {
+   "id": "C1-K17-P14",
+   "scen": 58,
+   "es": "Los gastos de la asesoría son deducibles en la declaración de la renta.",
+   "de": "Die Beratungskosten sind in der Steuererklärung absetzbar.",
+   "traps": [
+    "sean",
+    "eran"
+   ]
+  },
+  {
+   "id": "C1-K17-P15",
+   "scen": 58,
+   "es": "El aumento del tipo de interés afecta directamente a las cuotas de la hipoteca.",
+   "de": "Der Anstieg des Zinssatzes wirkt sich direkt auf die Hypothekenraten aus.",
+   "traps": [
+    "afectan",
+    "afecte"
+   ]
+  },
+  {
+   "id": "C1-K17-P16",
+   "scen": 58,
+   "es": "La inflación reduce el poder adquisitivo de las familias con menos ingresos.",
+   "de": "Die Inflation senkt die Kaufkraft der Familien mit geringerem Einkommen.",
+   "traps": [
+    "reducen",
+    "reducía"
+   ]
+  },
+  {
+   "id": "C1-K17-P17",
+   "scen": 58,
+   "es": "En caso de retraso en el pago, se aplicará un recargo del veinte por ciento.",
+   "de": "Bei Zahlungsverzug wird ein Zuschlag von zwanzig Prozent erhoben.",
+   "traps": [
+    "aplica",
+    "aplicó"
+   ]
+  },
+  {
+   "id": "C1-K17-P18",
+   "scen": 58,
+   "es": "La empresa tributa en España pero tiene su domicilio fiscal en otro país.",
+   "de": "Die Firma zahlt in Spanien Steuern, hat aber ihren Steuersitz in einem anderen Land.",
+   "traps": [
+    "tributan",
+    "tribute"
+   ]
+  },
+  {
+   "id": "C1-K17-P19",
+   "scen": 58,
+   "es": "La evasión fiscal supone un problema grave para el estado del bienestar.",
+   "de": "Steuerhinterziehung ist ein ernstes Problem für den Sozialstaat.",
+   "traps": [
+    "suponen",
+    "suponía"
+   ]
+  },
+  {
+   "id": "C1-K17-P20",
+   "scen": 55,
+   "es": "Después de la revisión del expediente, el juzgado citó a las dos partes.",
+   "de": "Nach Prüfung der Akte lud das Gericht beide Parteien vor.",
+   "traps": [
+    "cita",
+    "cite"
+   ]
+  }
+ ]
+}

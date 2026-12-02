@@ -1,0 +1,205 @@
+{
+ "cl": "C1-K18",
+ "items": [
+  {
+   "id": "C1-K18-P01",
+   "scen": 56,
+   "es": "La libertad de expresión no justifica el racismo ni la violencia contra nadie.",
+   "de": "Meinungsfreiheit rechtfertigt weder Rassismus noch Gewalt gegen irgendwen.",
+   "traps": [
+    "justifican",
+    "justificó"
+   ]
+  },
+  {
+   "id": "C1-K18-P02",
+   "scen": 56,
+   "es": "Por mucho que discrepemos, debemos respetar la dignidad de cada ser humano.",
+   "de": "So sehr wir auch anderer Meinung sind, müssen wir die Würde jedes Menschen achten.",
+   "traps": [
+    "discrepamos",
+    "discrepábamos"
+   ]
+  },
+  {
+   "id": "C1-K18-P03",
+   "scen": 56,
+   "es": "El debate sobre la eutanasia sigue siendo muy polémico en nuestra sociedad.",
+   "de": "Die Debatte über Sterbehilfe ist in unserer Gesellschaft weiterhin sehr umstritten.",
+   "traps": [
+    "siga",
+    "siguió"
+   ]
+  },
+  {
+   "id": "C1-K18-P04",
+   "scen": 56,
+   "es": "No se trata de imponer valores, sino de fomentar el diálogo entre todos.",
+   "de": "Es geht nicht darum, Werte aufzuzwingen, sondern den Dialog zwischen allen zu fördern.",
+   "traps": [
+    "impone",
+    "imponía"
+   ]
+  },
+  {
+   "id": "C1-K18-P05",
+   "scen": 56,
+   "es": "Aunque el tema sea delicado, hay que hablar de él con respeto.",
+   "de": "Auch wenn das Thema heikel ist, muss man respektvoll darüber sprechen.",
+   "traps": [
+    "es",
+    "fue"
+   ]
+  },
+  {
+   "id": "C1-K18-P06",
+   "scen": 56,
+   "es": "Hay que tener en cuenta el contexto histórico antes de juzgar a nadie.",
+   "de": "Man muss den historischen Kontext berücksichtigen, bevor man über jemanden urteilt.",
+   "traps": [
+    "tiene",
+    "tenga"
+   ]
+  },
+  {
+   "id": "C1-K18-P07",
+   "scen": 59,
+   "es": "En Argentina se usa el vos en lugar del tú en casi todo el país.",
+   "de": "In Argentinien benutzt man fast im ganzen Land vos statt tú.",
+   "traps": [
+    "usan",
+    "usó"
+   ]
+  },
+  {
+   "id": "C1-K18-P08",
+   "scen": 59,
+   "es": "El locutor hablaba tan rápido que me costaba entender las noticias de la radio.",
+   "de": "Der Sprecher redete so schnell, dass ich die Radionachrichten kaum verstand.",
+   "traps": [
+    "habla",
+    "hable"
+   ]
+  },
+  {
+   "id": "C1-K18-P09",
+   "scen": 59,
+   "es": "En casi toda Latinoamérica se usa ustedes en lugar de vosotros.",
+   "de": "In fast ganz Lateinamerika benutzt man ustedes statt vosotros.",
+   "traps": [
+    "usan",
+    "usaba"
+   ]
+  },
+  {
+   "id": "C1-K18-P10",
+   "scen": 59,
+   "es": "Mi amiga colombiana me explicó varios modismos que yo no entendía.",
+   "de": "Meine kolumbianische Freundin erklärte mir einige Redewendungen, die ich nicht verstand.",
+   "traps": [
+    "entiendo",
+    "entienda"
+   ]
+  },
+  {
+   "id": "C1-K18-P11",
+   "scen": 59,
+   "es": "Las remesas de los emigrantes son muy importantes para la economía del país.",
+   "de": "Die Rücküberweisungen der Auswanderer sind sehr wichtig für die Wirtschaft des Landes.",
+   "traps": [
+    "sean",
+    "eran"
+   ]
+  },
+  {
+   "id": "C1-K18-P12",
+   "scen": 59,
+   "es": "Ese locutor se traga las palabras cuando habla muy rápido en la radio.",
+   "de": "Dieser Sprecher verschluckt Wörter, wenn er im Radio sehr schnell spricht.",
+   "traps": [
+    "hablan",
+    "hablaba"
+   ]
+  },
+  {
+   "id": "C1-K18-P13",
+   "scen": 60,
+   "es": "Para muchos lectores, el realismo mágico mezcla la realidad con el mito.",
+   "de": "Für viele Leser vermischt der magische Realismus die Wirklichkeit mit dem Mythos.",
+   "traps": [
+    "mezclan",
+    "mezcle"
+   ]
+  },
+  {
+   "id": "C1-K18-P14",
+   "scen": 60,
+   "es": "Si hubiera tenido más tiempo, habría terminado la novela este mismo verano.",
+   "de": "Hätte ich mehr Zeit gehabt, hätte ich den Roman noch diesen Sommer beendet.",
+   "traps": [
+    "tuve",
+    "termino"
+   ]
+  },
+  {
+   "id": "C1-K18-P15",
+   "scen": 60,
+   "es": "La autora escribió sus memorias poco antes de su muerte en el exilio.",
+   "de": "Die Autorin schrieb ihre Memoiren kurz vor ihrem Tod im Exil.",
+   "traps": [
+    "escribe",
+    "escriba"
+   ]
+  },
+  {
+   "id": "C1-K18-P16",
+   "scen": 60,
+   "es": "Me cuesta mucho encontrar mi propia voz cuando escribo poesía.",
+   "de": "Es fällt mir schwer, meine eigene Stimme zu finden, wenn ich Gedichte schreibe.",
+   "traps": [
+    "cuestan",
+    "costó"
+   ]
+  },
+  {
+   "id": "C1-K18-P17",
+   "scen": 60,
+   "es": "El estribillo es tan pegadizo que no me lo puedo quitar de la cabeza.",
+   "de": "Der Refrain ist so eingängig, dass ich ihn nicht aus dem Kopf bekomme.",
+   "traps": [
+    "era",
+    "sea"
+   ]
+  },
+  {
+   "id": "C1-K18-P18",
+   "scen": 60,
+   "es": "El poeta usa la metáfora del mar para hablar de la soledad.",
+   "de": "Der Dichter benutzt die Metapher des Meeres, um über die Einsamkeit zu sprechen.",
+   "traps": [
+    "usan",
+    "usara"
+   ]
+  },
+  {
+   "id": "C1-K18-P19",
+   "scen": 60,
+   "es": "Fue un homenaje al escritor en el aniversario de su muerte.",
+   "de": "Es war eine Hommage an den Schriftsteller am Jahrestag seines Todes.",
+   "traps": [
+    "es",
+    "era"
+   ]
+  },
+  {
+   "id": "C1-K18-P20",
+   "scen": 56,
+   "es": "Quien defiende la memoria histórica quiere reconocer a todas las víctimas.",
+   "de": "Wer das historische Gedächtnis verteidigt, will alle Opfer anerkennen.",
+   "traps": [
+    "defienda",
+    "defendía"
+   ]
+  }
+ ]
+}

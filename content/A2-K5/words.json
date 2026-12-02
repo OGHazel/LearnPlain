@@ -1,0 +1,3362 @@
+[
+ {
+  "id": "tren",
+  "es": "el tren",
+  "de": [
+   "der Zug"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tren sale a las nueve.",
+   "Der Zug fährt um neun ab."
+  ],
+  "e": "🚆"
+ },
+ {
+  "id": "billete",
+  "es": "el billete",
+  "de": [
+   "die Fahrkarte"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compré un billete de ida y vuelta.",
+   "Ich kaufte ein Hin- und Rückfahrticket."
+  ],
+  "syn": "el boleto (Lat.am.)"
+ },
+ {
+  "id": "viaje",
+  "es": "el viaje",
+  "de": [
+   "die Reise"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14,
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El viaje dura tres horas.",
+   "Die Reise dauert drei Stunden."
+  ]
+ },
+ {
+  "id": "ida",
+  "es": "la ida",
+  "de": [
+   "die Hinfahrt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Un billete de ida, por favor.",
+   "Eine einfache Fahrkarte, bitte."
+  ]
+ },
+ {
+  "id": "vuelta",
+  "es": "la vuelta",
+  "de": [
+   "die Rückfahrt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La vuelta es el domingo.",
+   "Die Rückfahrt ist am Sonntag."
+  ]
+ },
+ {
+  "id": "ida_y_vuelta",
+  "es": "ida y vuelta",
+  "de": [
+   "hin und zurück"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero un billete de ida y vuelta.",
+   "Ich möchte eine Fahrkarte hin und zurück."
+  ]
+ },
+ {
+  "id": "anden",
+  "es": "el andén",
+  "de": [
+   "der Bahnsteig"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los andenes",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿De qué andén sale el tren?",
+   "Von welchem Bahnsteig fährt der Zug?"
+  ]
+ },
+ {
+  "id": "via",
+  "es": "la vía",
+  "de": [
+   "das Gleis"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tren sale de la vía tres.",
+   "Der Zug fährt von Gleis drei ab."
+  ]
+ },
+ {
+  "id": "horario",
+  "es": "el horario",
+  "de": [
+   "der Fahrplan"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Miro el horario del tren.",
+   "Ich sehe auf den Fahrplan."
+  ]
+ },
+ {
+  "id": "retraso",
+  "es": "el retraso",
+  "de": [
+   "die Verspätung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tren llega con retraso.",
+   "Der Zug kommt mit Verspätung an."
+  ]
+ },
+ {
+  "id": "asiento",
+  "es": "el asiento",
+  "de": [
+   "der Sitzplatz"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi asiento es el doce.",
+   "Mein Platz ist die zwölf."
+  ]
+ },
+ {
+  "id": "ventanilla",
+  "es": "la ventanilla",
+  "de": [
+   "der Schalter, das Zugfenster"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compro el billete en la ventanilla.",
+   "Ich kaufe die Fahrkarte am Schalter."
+  ]
+ },
+ {
+  "id": "taquilla",
+  "es": "la taquilla",
+  "de": [
+   "der Fahrkartenschalter"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La taquilla está cerrada.",
+   "Der Fahrkartenschalter ist geschlossen."
+  ]
+ },
+ {
+  "id": "maquina",
+  "es": "la máquina",
+  "de": [
+   "der Automat"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compro el billete en la máquina.",
+   "Ich kaufe die Fahrkarte am Automaten."
+  ]
+ },
+ {
+  "id": "pasajero",
+  "es": "el pasajero",
+  "de": [
+   "der Fahrgast"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la pasajera",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los pasajeros esperan en el andén.",
+   "Die Fahrgäste warten auf dem Bahnsteig."
+  ]
+ },
+ {
+  "id": "revisor",
+  "es": "el revisor",
+  "de": [
+   "der Schaffner"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El revisor pide el billete.",
+   "Der Schaffner verlangt die Fahrkarte."
+  ]
+ },
+ {
+  "id": "conductor",
+  "es": "el conductor",
+  "de": [
+   "der Fahrer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la conductora",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El conductor es muy simpático.",
+   "Der Fahrer ist sehr nett."
+  ]
+ },
+ {
+  "id": "transbordo",
+  "es": "el transbordo",
+  "de": [
+   "das Umsteigen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hay un transbordo en Madrid.",
+   "Es gibt einen Umstieg in Madrid."
+  ]
+ },
+ {
+  "id": "linea",
+  "es": "la línea",
+  "de": [
+   "die Linie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La línea tres va al centro.",
+   "Die Linie drei fährt ins Zentrum."
+  ]
+ },
+ {
+  "id": "abono",
+  "es": "el abono",
+  "de": [
+   "die Zeitkarte"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Tengo un abono para el metro.",
+   "Ich habe eine Zeitkarte für die U-Bahn."
+  ]
+ },
+ {
+  "id": "destino",
+  "es": "el destino",
+  "de": [
+   "das Ziel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi destino es Valencia.",
+   "Mein Ziel ist Valencia."
+  ]
+ },
+ {
+  "id": "taxi",
+  "es": "el taxi",
+  "de": [
+   "das Taxi"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cogí un taxi al aeropuerto.",
+   "Ich nahm ein Taxi zum Flughafen."
+  ],
+  "e": "🚕"
+ },
+ {
+  "id": "tranvia",
+  "es": "el tranvía",
+  "de": [
+   "die Straßenbahn"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tranvía va al centro.",
+   "Die Straßenbahn fährt ins Zentrum."
+  ],
+  "e": "🚊"
+ },
+ {
+  "id": "bici",
+  "es": "la bici",
+  "de": [
+   "das Fahrrad"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14,
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy en bici al trabajo.",
+   "Ich fahre mit dem Rad zur Arbeit."
+  ],
+  "e": "🚲",
+  "syn": "la bicicleta"
+ },
+ {
+  "id": "directo",
+  "es": "directo",
+  "de": [
+   "direkt"
+  ],
+  "wt": "Adj",
+  "f": "directa",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un tren directo.",
+   "Es ist ein Direktzug."
+  ]
+ },
+ {
+  "id": "puntual",
+  "es": "puntual",
+  "de": [
+   "pünktlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "puntuales"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tren siempre es puntual.",
+   "Der Zug ist immer pünktlich."
+  ]
+ },
+ {
+  "id": "lleno",
+  "es": "lleno",
+  "de": [
+   "voll"
+  ],
+  "wt": "Adj",
+  "f": "llena",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El autobús está lleno.",
+   "Der Bus ist voll."
+  ]
+ },
+ {
+  "id": "completo",
+  "es": "completo",
+  "de": [
+   "ausgebucht, vollständig"
+  ],
+  "wt": "Adj",
+  "f": "completa",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tren está completo.",
+   "Der Zug ist ausgebucht."
+  ]
+ },
+ {
+  "id": "reservar",
+  "es": "reservar",
+  "de": [
+   "reservieren"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reservé un asiento.",
+   "Ich reservierte einen Platz."
+  ]
+ },
+ {
+  "id": "cambiar",
+  "es": "cambiar",
+  "de": [
+   "wechseln, ändern"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cambié de tren en Madrid.",
+   "Ich wechselte in Madrid den Zug."
+  ]
+ },
+ {
+  "id": "perder",
+  "es": "perder",
+  "de": [
+   "verlieren, verpassen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Perdí el tren.",
+   "Ich verpasste den Zug."
+  ]
+ },
+ {
+  "id": "tardar",
+  "es": "tardar",
+  "de": [
+   "brauchen (Zeit)"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tren tarda dos horas.",
+   "Der Zug braucht zwei Stunden."
+  ]
+ },
+ {
+  "id": "durar",
+  "es": "durar",
+  "de": [
+   "dauern"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El viaje dura una hora.",
+   "Die Reise dauert eine Stunde."
+  ]
+ },
+ {
+  "id": "viajar",
+  "es": "viajar",
+  "de": [
+   "reisen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14,
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Viajé a Madrid en tren.",
+   "Ich reiste mit dem Zug nach Madrid."
+  ]
+ },
+ {
+  "id": "validar",
+  "es": "validar",
+  "de": [
+   "entwerten"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Tengo que validar el billete.",
+   "Ich muss die Fahrkarte entwerten."
+  ]
+ },
+ {
+  "id": "bajarse",
+  "es": "bajarse",
+  "de": [
+   "aussteigen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me bajé en la estación.",
+   "Ich stieg am Bahnhof aus."
+  ]
+ },
+ {
+  "id": "subirse",
+  "es": "subirse",
+  "de": [
+   "einsteigen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me subí al tren.",
+   "Ich stieg in den Zug ein."
+  ]
+ },
+ {
+  "id": "de_que_anden",
+  "es": "de qué andén sale",
+  "de": [
+   "von welchem Gleis fährt"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿De qué andén sale el tren?",
+   "Von welchem Bahnsteig fährt der Zug?"
+  ]
+ },
+ {
+  "id": "hay_retraso",
+  "es": "hay retraso",
+  "de": [
+   "es gibt Verspätung"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hoy hay retraso.",
+   "Heute gibt es Verspätung."
+  ]
+ },
+ {
+  "id": "con_retraso",
+  "es": "con retraso",
+  "de": [
+   "mit Verspätung"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llegamos con retraso.",
+   "Wir kamen mit Verspätung an."
+  ]
+ },
+ {
+  "id": "primera_clase",
+  "es": "la primera clase",
+  "de": [
+   "die erste Klasse"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Viajé en primera clase.",
+   "Ich reiste in der ersten Klasse."
+  ]
+ },
+ {
+  "id": "ayer",
+  "es": "ayer",
+  "de": [
+   "gestern"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ayer fui al cine.",
+   "Gestern ging ich ins Kino."
+  ]
+ },
+ {
+  "id": "anoche",
+  "es": "anoche",
+  "de": [
+   "gestern Abend"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Anoche cené con Ana.",
+   "Gestern Abend aß ich mit Ana."
+  ]
+ },
+ {
+  "id": "anteayer",
+  "es": "anteayer",
+  "de": [
+   "vorgestern"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Anteayer trabajé mucho.",
+   "Vorgestern arbeitete ich viel."
+  ],
+  "syn": "antes de ayer"
+ },
+ {
+  "id": "semana_pasada",
+  "es": "la semana pasada",
+  "de": [
+   "letzte Woche"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La semana pasada viajé a Madrid.",
+   "Letzte Woche reiste ich nach Madrid."
+  ]
+ },
+ {
+  "id": "ano_pasado",
+  "es": "el año pasado",
+  "de": [
+   "letztes Jahr"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El año pasado estudié español.",
+   "Letztes Jahr lernte ich Spanisch."
+  ]
+ },
+ {
+  "id": "pasado",
+  "es": "pasado",
+  "de": [
+   "vergangen"
+  ],
+  "wt": "Adj",
+  "f": "pasada",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El sábado pasado fui a la playa.",
+   "Letzten Samstag ging ich zum Strand."
+  ]
+ },
+ {
+  "id": "hace_tiempo",
+  "es": "hace",
+  "de": [
+   "vor (zeitlich)"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hace dos días llegué a Valencia.",
+   "Vor zwei Tagen kam ich in Valencia an."
+  ],
+  "mn": "hace + Zeitraum = vor …: hace dos días."
+ },
+ {
+  "id": "al_final",
+  "es": "al final",
+  "de": [
+   "am Ende"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Al final no fui.",
+   "Am Ende ging ich nicht."
+  ]
+ },
+ {
+  "id": "de_repente",
+  "es": "de repente",
+  "de": [
+   "plötzlich"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "De repente llovió.",
+   "Plötzlich regnete es."
+  ]
+ },
+ {
+  "id": "por_fin",
+  "es": "por fin",
+  "de": [
+   "endlich"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Por fin llegó el tren.",
+   "Endlich kam der Zug."
+  ]
+ },
+ {
+  "id": "primero_adv",
+  "es": "primero",
+  "de": [
+   "zuerst"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Primero comimos y luego dimos un paseo.",
+   "Zuerst aßen wir, dann machten wir einen Spaziergang."
+  ]
+ },
+ {
+  "id": "pelicula",
+  "es": "la película",
+  "de": [
+   "der Film"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vimos una película muy buena.",
+   "Wir sahen einen sehr guten Film."
+  ],
+  "e": "🎬"
+ },
+ {
+  "id": "cine",
+  "es": "el cine",
+  "de": [
+   "das Kino"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fui al cine con mis amigos.",
+   "Ich ging mit Freunden ins Kino."
+  ]
+ },
+ {
+  "id": "concierto",
+  "es": "el concierto",
+  "de": [
+   "das Konzert"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fuimos a un concierto.",
+   "Wir gingen zu einem Konzert."
+  ]
+ },
+ {
+  "id": "fiesta",
+  "es": "la fiesta",
+  "de": [
+   "die Party, das Fest"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ayer hubo una fiesta.",
+   "Gestern gab es eine Party."
+  ],
+  "e": "🎉",
+  "mn": "hubo = es gab (einmalig); hay = es gibt."
+ },
+ {
+  "id": "discoteca",
+  "es": "la discoteca",
+  "de": [
+   "die Disko"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Bailamos en la discoteca.",
+   "Wir tanzten in der Disko."
+  ]
+ },
+ {
+  "id": "bar",
+  "es": "el bar",
+  "de": [
+   "die Bar, die Kneipe"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tomamos algo en un bar.",
+   "Wir tranken etwas in einer Bar."
+  ],
+  "mn": "Ein bar in Spanien ist Café und Kneipe zugleich."
+ },
+ {
+  "id": "restaurante",
+  "es": "el restaurante",
+  "de": [
+   "das Restaurant"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cenamos en un restaurante.",
+   "Wir aßen in einem Restaurant zu Abend."
+  ]
+ },
+ {
+  "id": "paseo",
+  "es": "el paseo",
+  "de": [
+   "der Spaziergang"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dimos un paseo por el parque.",
+   "Wir machten einen Spaziergang durch den Park."
+  ],
+  "mn": "dar un paseo = einen Spaziergang machen."
+ },
+ {
+  "id": "playa",
+  "es": "la playa",
+  "de": [
+   "der Strand"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19,
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fuimos a la playa.",
+   "Wir gingen zum Strand."
+  ],
+  "e": "🏖️"
+ },
+ {
+  "id": "mar",
+  "es": "el mar",
+  "de": [
+   "das Meer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19,
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El mar estaba tranquilo.",
+   "Das Meer war ruhig."
+  ],
+  "mn": "el mar (m); poetisch auch la mar."
+ },
+ {
+  "id": "deporte",
+  "es": "el deporte",
+  "de": [
+   "der Sport"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago deporte los domingos.",
+   "Ich mache sonntags Sport."
+  ]
+ },
+ {
+  "id": "futbol",
+  "es": "el fútbol",
+  "de": [
+   "der Fußball"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Jugué al fútbol con mis amigos.",
+   "Ich spielte Fußball mit meinen Freunden."
+  ],
+  "e": "⚽"
+ },
+ {
+  "id": "partido",
+  "es": "el partido",
+  "de": [
+   "das Spiel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vimos el partido en un bar.",
+   "Wir sahen das Spiel in einer Bar."
+  ]
+ },
+ {
+  "id": "visita",
+  "es": "la visita",
+  "de": [
+   "der Besuch"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tuve una visita de mis padres.",
+   "Ich hatte Besuch von meinen Eltern."
+  ]
+ },
+ {
+  "id": "bailar",
+  "es": "bailar",
+  "de": [
+   "tanzen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Bailé toda la noche.",
+   "Ich tanzte die ganze Nacht."
+  ]
+ },
+ {
+  "id": "visitar",
+  "es": "visitar",
+  "de": [
+   "besuchen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19,
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Visité el museo.",
+   "Ich besuchte das Museum."
+  ]
+ },
+ {
+  "id": "pasar",
+  "es": "pasar",
+  "de": [
+   "verbringen, vorbeikommen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pasé el fin de semana en casa.",
+   "Ich verbrachte das Wochenende zuhause."
+  ],
+  "mn": "pasar = Zeit verbringen / passieren / vorbeigehen."
+ },
+ {
+  "id": "conocer",
+  "es": "conocer",
+  "de": [
+   "kennenlernen, kennen"
+  ],
+  "wt": "V",
+  "forms": [
+   "conozco",
+   "conoces",
+   "conoce",
+   "conocemos",
+   "conocéis",
+   "conocen"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Conocí a una chica simpática.",
+   "Ich lernte ein nettes Mädchen kennen."
+  ],
+  "mn": "conocer = Personen/Orte kennen; saber = Fakten wissen."
+ },
+ {
+  "id": "nadar",
+  "es": "nadar",
+  "de": [
+   "schwimmen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19,
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Nadé en el mar.",
+   "Ich schwamm im Meer."
+  ]
+ },
+ {
+  "id": "jugar",
+  "es": "jugar",
+  "de": [
+   "spielen"
+  ],
+  "wt": "V",
+  "vt": "u→ue",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Jugamos al fútbol.",
+   "Wir spielten Fußball."
+  ],
+  "mn": "jugar a + Spiel/Sport: jugar al fútbol."
+ },
+ {
+  "id": "correr",
+  "es": "correr",
+  "de": [
+   "rennen, joggen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Corrí por el parque.",
+   "Ich joggte durch den Park."
+  ]
+ },
+ {
+  "id": "ganar",
+  "es": "ganar",
+  "de": [
+   "gewinnen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi equipo ganó.",
+   "Meine Mannschaft gewann."
+  ]
+ },
+ {
+  "id": "equipo",
+  "es": "el equipo",
+  "de": [
+   "die Mannschaft, das Team"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi equipo ganó el partido.",
+   "Meine Mannschaft gewann das Spiel."
+  ]
+ },
+ {
+  "id": "divertirse",
+  "es": "divertirse",
+  "de": [
+   "Spaß haben"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me divertí mucho.",
+   "Ich hatte viel Spaß."
+  ]
+ },
+ {
+  "id": "pasarlo_bien",
+  "es": "pasarlo bien",
+  "de": [
+   "eine gute Zeit haben"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Lo pasé muy bien.",
+   "Ich hatte eine sehr gute Zeit."
+  ]
+ },
+ {
+  "id": "encontrarse_con",
+  "es": "encontrarse con",
+  "de": [
+   "sich treffen mit"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me encontré con Pablo.",
+   "Ich traf Pablo."
+  ]
+ },
+ {
+  "id": "quedarse_en_casa",
+  "es": "quedarse en casa",
+  "de": [
+   "zuhause bleiben"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me quedé en casa.",
+   "Ich blieb zuhause."
+  ]
+ },
+ {
+  "id": "dar_un_paseo",
+  "es": "dar un paseo",
+  "de": [
+   "spazieren gehen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dimos un paseo por la playa.",
+   "Wir gingen am Strand spazieren."
+  ]
+ },
+ {
+  "id": "hacer_deporte",
+  "es": "hacer deporte",
+  "de": [
+   "Sport treiben"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hice deporte por la mañana.",
+   "Ich trieb morgens Sport."
+  ]
+ },
+ {
+  "id": "ir_de_compras",
+  "es": "ir de compras",
+  "de": [
+   "einkaufen gehen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fui de compras con mi madre.",
+   "Ich ging mit meiner Mutter einkaufen."
+  ]
+ },
+ {
+  "id": "vacaciones",
+  "es": "las vacaciones",
+  "de": [
+   "der Urlaub"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19,
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pasé las vacaciones en la playa.",
+   "Ich verbrachte den Urlaub am Strand."
+  ],
+  "e": "🏝️"
+ },
+ {
+  "id": "primavera",
+  "es": "la primavera",
+  "de": [
+   "der Frühling"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En primavera hace buen tiempo.",
+   "Im Frühling ist das Wetter gut."
+  ],
+  "e": "🌸"
+ },
+ {
+  "id": "verano",
+  "es": "el verano",
+  "de": [
+   "der Sommer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En verano hace mucho calor.",
+   "Im Sommer ist es sehr heiß."
+  ],
+  "e": "☀️"
+ },
+ {
+  "id": "otono",
+  "es": "el otoño",
+  "de": [
+   "der Herbst"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En otoño llueve mucho.",
+   "Im Herbst regnet es viel."
+  ],
+  "e": "🍂"
+ },
+ {
+  "id": "invierno",
+  "es": "el invierno",
+  "de": [
+   "der Winter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En invierno hace frío.",
+   "Im Winter ist es kalt."
+  ],
+  "e": "❄️"
+ },
+ {
+  "id": "sol",
+  "es": "el sol",
+  "de": [
+   "die Sonne"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay mucho sol.",
+   "Die Sonne scheint stark."
+  ]
+ },
+ {
+  "id": "lluvia",
+  "es": "la lluvia",
+  "de": [
+   "der Regen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La lluvia empezó por la tarde.",
+   "Der Regen begann am Nachmittag."
+  ]
+ },
+ {
+  "id": "viento",
+  "es": "el viento",
+  "de": [
+   "der Wind"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay mucho viento.",
+   "Es ist sehr windig."
+  ]
+ },
+ {
+  "id": "nube",
+  "es": "la nube",
+  "de": [
+   "die Wolke"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay muchas nubes.",
+   "Es gibt viele Wolken."
+  ]
+ },
+ {
+  "id": "tormenta",
+  "es": "la tormenta",
+  "de": [
+   "das Gewitter"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Por la noche hubo tormenta.",
+   "In der Nacht gab es ein Gewitter."
+  ]
+ },
+ {
+  "id": "temperatura",
+  "es": "la temperatura",
+  "de": [
+   "die Temperatur"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La temperatura es de treinta grados.",
+   "Die Temperatur beträgt dreißig Grad."
+  ]
+ },
+ {
+  "id": "grado",
+  "es": "el grado",
+  "de": [
+   "das Grad"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hace veinte grados.",
+   "Es sind zwanzig Grad."
+  ]
+ },
+ {
+  "id": "prevision",
+  "es": "la previsión",
+  "de": [
+   "die Vorhersage"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las previsiones",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La previsión es buena.",
+   "Die Vorhersage ist gut."
+  ]
+ },
+ {
+  "id": "cielo",
+  "es": "el cielo",
+  "de": [
+   "der Himmel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cielo está azul.",
+   "Der Himmel ist blau."
+  ]
+ },
+ {
+  "id": "paraguas",
+  "es": "el paraguas",
+  "de": [
+   "der Regenschirm"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los paraguas",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llevo un paraguas.",
+   "Ich habe einen Regenschirm dabei."
+  ]
+ },
+ {
+  "id": "gafas_de_sol",
+  "es": "las gafas de sol",
+  "de": [
+   "die Sonnenbrille"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito las gafas de sol.",
+   "Ich brauche die Sonnenbrille."
+  ]
+ },
+ {
+  "id": "hace_sol",
+  "es": "hace sol",
+  "de": [
+   "die Sonne scheint"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hoy hace sol.",
+   "Heute scheint die Sonne."
+  ]
+ },
+ {
+  "id": "hace_calor",
+  "es": "hace calor",
+  "de": [
+   "es ist heiß"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En verano hace mucho calor.",
+   "Im Sommer ist es sehr heiß."
+  ]
+ },
+ {
+  "id": "hace_frio",
+  "es": "hace frío",
+  "de": [
+   "es ist kalt"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En invierno hace frío.",
+   "Im Winter ist es kalt."
+  ]
+ },
+ {
+  "id": "hace_viento",
+  "es": "hace viento",
+  "de": [
+   "es ist windig"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hoy hace mucho viento.",
+   "Heute ist es sehr windig."
+  ]
+ },
+ {
+  "id": "hace_buen_tiempo",
+  "es": "hace buen tiempo",
+  "de": [
+   "das Wetter ist schön"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hoy hace buen tiempo.",
+   "Heute ist schönes Wetter."
+  ]
+ },
+ {
+  "id": "hace_mal_tiempo",
+  "es": "hace mal tiempo",
+  "de": [
+   "das Wetter ist schlecht"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ayer hizo mal tiempo.",
+   "Gestern war schlechtes Wetter."
+  ]
+ },
+ {
+  "id": "llover",
+  "es": "llover",
+  "de": [
+   "regnen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "forms": [
+   "llueve",
+   "llovió",
+   "llovía",
+   "llover"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ayer llovió mucho.",
+   "Gestern regnete es viel."
+  ]
+ },
+ {
+  "id": "nevar",
+  "es": "nevar",
+  "de": [
+   "schneien"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "forms": [
+   "nieva",
+   "nevó"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En invierno nieva.",
+   "Im Winter schneit es."
+  ]
+ },
+ {
+  "id": "esta_nublado",
+  "es": "está nublado",
+  "de": [
+   "es ist bewölkt"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hoy está nublado.",
+   "Heute ist es bewölkt."
+  ]
+ },
+ {
+  "id": "excursion",
+  "es": "la excursión",
+  "de": [
+   "der Ausflug"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las excursiones",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hicimos una excursión a la montaña.",
+   "Wir machten einen Ausflug in die Berge."
+  ]
+ },
+ {
+  "id": "montana",
+  "es": "la montaña",
+  "de": [
+   "der Berg"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La montaña es muy alta.",
+   "Der Berg ist sehr hoch."
+  ]
+ },
+ {
+  "id": "rio",
+  "es": "el río",
+  "de": [
+   "der Fluss"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Caminamos por el río.",
+   "Wir gingen am Fluss entlang."
+  ]
+ },
+ {
+  "id": "lago",
+  "es": "el lago",
+  "de": [
+   "der See"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Nadamos en el lago.",
+   "Wir schwammen im See."
+  ]
+ },
+ {
+  "id": "bosque",
+  "es": "el bosque",
+  "de": [
+   "der Wald"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Caminamos por el bosque.",
+   "Wir gingen durch den Wald."
+  ]
+ },
+ {
+  "id": "isla",
+  "es": "la isla",
+  "de": [
+   "die Insel"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Visité una isla pequeña.",
+   "Ich besuchte eine kleine Insel."
+  ]
+ },
+ {
+  "id": "pueblo",
+  "es": "el pueblo",
+  "de": [
+   "das Dorf"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pueblo es muy bonito.",
+   "Das Dorf ist sehr schön."
+  ]
+ },
+ {
+  "id": "campo",
+  "es": "el campo",
+  "de": [
+   "das Land, das Feld"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mis abuelos viven en el campo.",
+   "Meine Großeltern leben auf dem Land."
+  ]
+ },
+ {
+  "id": "naturaleza",
+  "es": "la naturaleza",
+  "de": [
+   "die Natur"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me gusta la naturaleza.",
+   "Ich mag die Natur."
+  ]
+ },
+ {
+  "id": "ruta",
+  "es": "la ruta",
+  "de": [
+   "die Route"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ruta es muy larga.",
+   "Die Route ist sehr lang."
+  ]
+ },
+ {
+  "id": "camino",
+  "es": "el camino",
+  "de": [
+   "der Weg"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El camino es difícil.",
+   "Der Weg ist schwierig."
+  ]
+ },
+ {
+  "id": "sendero",
+  "es": "el sendero",
+  "de": [
+   "der Wanderpfad"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El sendero está cerrado.",
+   "Der Wanderpfad ist gesperrt."
+  ]
+ },
+ {
+  "id": "mochila",
+  "es": "la mochila",
+  "de": [
+   "der Rucksack"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llevé una mochila pequeña.",
+   "Ich trug einen kleinen Rucksack."
+  ]
+ },
+ {
+  "id": "bolsa_de_agua",
+  "es": "la bolsa de agua",
+  "de": [
+   "die Trinkflasche"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llevo mucha agua.",
+   "Ich habe viel Wasser dabei."
+  ]
+ },
+ {
+  "id": "cima",
+  "es": "la cima",
+  "de": [
+   "der Gipfel"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Llegamos a la cima a las doce.",
+   "Wir erreichten den Gipfel um zwölf."
+  ]
+ },
+ {
+  "id": "subir_montana",
+  "es": "subir (montaña)",
+  "de": [
+   "besteigen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Subimos la montaña.",
+   "Wir bestiegen den Berg."
+  ]
+ },
+ {
+  "id": "sacar_fotos",
+  "es": "sacar fotos",
+  "de": [
+   "Fotos machen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Saqué muchas fotos.",
+   "Ich machte viele Fotos."
+  ]
+ },
+ {
+  "id": "mojarse",
+  "es": "mojarse",
+  "de": [
+   "nass werden"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me mojé en la lluvia.",
+   "Ich wurde im Regen nass."
+  ]
+ },
+ {
+  "id": "cansarse",
+  "es": "cansarse",
+  "de": [
+   "müde werden"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me cansé mucho.",
+   "Ich wurde sehr müde."
+  ]
+ },
+ {
+  "id": "perderse",
+  "es": "perderse",
+  "de": [
+   "sich verirren"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Nos perdimos en el bosque.",
+   "Wir verirrten uns im Wald."
+  ]
+ },
+ {
+  "id": "empezar_a",
+  "es": "empezar a",
+  "de": [
+   "anfangen zu"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Empezó a llover.",
+   "Es fing an zu regnen."
+  ]
+ },
+ {
+  "id": "volver_a",
+  "es": "volver a",
+  "de": [
+   "wieder tun"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Volvimos a casa tarde.",
+   "Wir kamen spät nach Hause."
+  ]
+ },
+ {
+  "id": "tener_que",
+  "es": "tener que",
+  "de": [
+   "müssen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo que coger el tren.",
+   "Ich muss den Zug nehmen."
+  ],
+  "mn": "tener que + Infinitiv = müssen."
+ },
+ {
+  "id": "hay_que",
+  "es": "hay que",
+  "de": [
+   "man muss"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay que validar el billete.",
+   "Man muss die Fahrkarte entwerten."
+  ]
+ },
+ {
+  "id": "tener_prisa",
+  "es": "tener prisa",
+  "de": [
+   "es eilig haben"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo prisa.",
+   "Ich habe es eilig."
+  ]
+ },
+ {
+  "id": "prisa",
+  "es": "la prisa",
+  "de": [
+   "die Eile"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tengo prisa.",
+   "Ich habe keine Eile."
+  ]
+ },
+ {
+  "id": "durante",
+  "es": "durante",
+  "de": [
+   "während"
+  ],
+  "wt": "Präp",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19,
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Durante el viaje dormí.",
+   "Während der Reise schlief ich."
+  ]
+ },
+ {
+  "id": "mientras",
+  "es": "mientras",
+  "de": [
+   "während (Konj)"
+  ],
+  "wt": "Konj",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mientras esperaba, leí un libro.",
+   "Während ich wartete, las ich ein Buch."
+  ],
+  "mn": "Imperfecto kommt später; hier als Wort merken."
+ },
+ {
+  "id": "antes_de",
+  "es": "antes de",
+  "de": [
+   "vor (zeitlich)"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Antes de comer fui al banco.",
+   "Vor dem Essen ging ich zur Bank."
+  ]
+ },
+ {
+  "id": "despues_de",
+  "es": "después de",
+  "de": [
+   "nach (zeitlich)"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Después de cenar fuimos al cine.",
+   "Nach dem Abendessen gingen wir ins Kino."
+  ]
+ },
+ {
+  "id": "pedir",
+  "es": "pedir",
+  "de": [
+   "bitten, bestellen"
+  ],
+  "wt": "V",
+  "vt": "e→i",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14,
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pedí un café con leche.",
+   "Ich bestellte einen Milchkaffee."
+  ],
+  "mn": "pedir = bitten/bestellen; preguntar = fragen."
+ },
+ {
+  "id": "ayudar",
+  "es": "ayudar",
+  "de": [
+   "helfen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14,
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi amigo me ayudó.",
+   "Mein Freund half mir."
+  ]
+ },
+ {
+  "id": "contar",
+  "es": "contar",
+  "de": [
+   "erzählen, zählen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me contó su viaje.",
+   "Er erzählte mir von seiner Reise."
+  ]
+ },
+ {
+  "id": "pensar",
+  "es": "pensar",
+  "de": [
+   "denken"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pensé en mi familia.",
+   "Ich dachte an meine Familie."
+  ]
+ },
+ {
+  "id": "creer",
+  "es": "creer",
+  "de": [
+   "glauben"
+  ],
+  "wt": "V",
+  "forms": [
+   "creo",
+   "crees",
+   "cree",
+   "creemos",
+   "creéis",
+   "creen",
+   "creyó",
+   "creyeron"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Creo que sí.",
+   "Ich glaube schon."
+  ]
+ },
+ {
+  "id": "recibir",
+  "es": "recibir",
+  "de": [
+   "bekommen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14,
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Recibí un mensaje de Ana.",
+   "Ich bekam eine Nachricht von Ana."
+  ]
+ },
+ {
+  "id": "recordar",
+  "es": "recordar",
+  "de": [
+   "sich erinnern"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Recuerdo el viaje.",
+   "Ich erinnere mich an die Reise."
+  ]
+ },
+ {
+  "id": "olvidar",
+  "es": "olvidar",
+  "de": [
+   "vergessen"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Olvidé la maleta en el tren.",
+   "Ich vergaß den Koffer im Zug."
+  ]
+ },
+ {
+  "id": "traer",
+  "es": "traer",
+  "de": [
+   "mitbringen"
+  ],
+  "wt": "V",
+  "forms": [
+   "traigo",
+   "traes",
+   "trae",
+   "traemos",
+   "traéis",
+   "traen",
+   "traje",
+   "trajiste",
+   "trajo",
+   "trajimos",
+   "trajisteis",
+   "trajeron"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Traje una botella de vino.",
+   "Ich brachte eine Flasche Wein mit."
+  ]
+ },
+ {
+  "id": "rato",
+  "es": "el rato",
+  "de": [
+   "die Weile"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Esperé un rato.",
+   "Ich wartete eine Weile."
+  ],
+  "ff": "Nicht „Rat“: el rato = eine Weile (un rato = ein Weilchen)."
+ },
+ {
+  "id": "final",
+  "es": "el final",
+  "de": [
+   "das Ende"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los finales",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Al final del viaje estaba cansado.",
+   "Am Ende der Reise war ich müde."
+  ]
+ },
+ {
+  "id": "principio",
+  "es": "el principio",
+  "de": [
+   "der Anfang"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Al principio fue difícil.",
+   "Am Anfang war es schwierig."
+  ]
+ },
+ {
+  "id": "sitio",
+  "es": "el sitio",
+  "de": [
+   "der Ort, der Platz"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14,
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un sitio muy bonito.",
+   "Es ist ein sehr schöner Ort."
+  ]
+ },
+ {
+  "id": "lugar",
+  "es": "el lugar",
+  "de": [
+   "der Ort"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los lugares",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un lugar tranquilo.",
+   "Es ist ein ruhiger Ort."
+  ]
+ },
+ {
+  "id": "cosa",
+  "es": "la cosa",
+  "de": [
+   "die Sache"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compré muchas cosas.",
+   "Ich kaufte viele Sachen."
+  ]
+ },
+ {
+  "id": "idea",
+  "es": "la idea",
+  "de": [
+   "die Idee"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fue una buena idea.",
+   "Es war eine gute Idee."
+  ]
+ },
+ {
+  "id": "problema",
+  "es": "el problema",
+  "de": [
+   "das Problem"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hubo un problema con el tren.",
+   "Es gab ein Problem mit dem Zug."
+  ],
+  "mn": "el problema ist männlich (Wörter auf -ma)."
+ },
+ {
+  "id": "ultimo",
+  "es": "último",
+  "de": [
+   "letzter"
+  ],
+  "wt": "Adj",
+  "f": "última",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14,
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El último tren sale a las once.",
+   "Der letzte Zug fährt um elf."
+  ]
+ },
+ {
+  "id": "proximo",
+  "es": "próximo",
+  "de": [
+   "nächster"
+  ],
+  "wt": "Adj",
+  "f": "próxima",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14,
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El próximo tren sale a las diez.",
+   "Der nächste Zug fährt um zehn."
+  ]
+ },
+ {
+  "id": "estupendo",
+  "es": "estupendo",
+  "de": [
+   "großartig"
+  ],
+  "wt": "Adj",
+  "f": "estupenda",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La excursión fue estupenda.",
+   "Der Ausflug war großartig."
+  ]
+ },
+ {
+  "id": "genial",
+  "es": "genial",
+  "de": [
+   "genial, toll"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "geniales"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La fiesta fue genial.",
+   "Die Party war toll."
+  ]
+ },
+ {
+  "id": "horrible",
+  "es": "horrible",
+  "de": [
+   "schrecklich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "horribles"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14,
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tiempo fue horrible.",
+   "Das Wetter war schrecklich."
+  ]
+ },
+ {
+  "id": "aburrido",
+  "es": "aburrido",
+  "de": [
+   "langweilig"
+  ],
+  "wt": "Adj",
+  "f": "aburrida",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La película fue aburrida.",
+   "Der Film war langweilig."
+  ]
+ },
+ {
+  "id": "increible",
+  "es": "increíble",
+  "de": [
+   "unglaublich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "increíbles"
+  ],
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19,
+   23
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La vista fue increíble.",
+   "Die Aussicht war unglaublich."
+  ]
+ },
+ {
+  "id": "casi",
+  "es": "casi",
+  "de": [
+   "fast"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14,
+   19
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Casi pierdo el tren.",
+   "Fast hätte ich den Zug verpasst."
+  ]
+ },
+ {
+  "id": "pronto",
+  "es": "pronto",
+  "de": [
+   "bald, früh"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llegamos pronto.",
+   "Wir kamen früh an."
+  ]
+ },
+ {
+  "id": "enseguida",
+  "es": "enseguida",
+  "de": [
+   "sofort"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Salgo enseguida.",
+   "Ich gehe sofort los."
+  ]
+ },
+ {
+  "id": "justo_adv",
+  "es": "justo",
+  "de": [
+   "genau, gerade"
+  ],
+  "wt": "Adv",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llegué justo a tiempo.",
+   "Ich kam gerade rechtzeitig an."
+  ]
+ },
+ {
+  "id": "a_tiempo",
+  "es": "a tiempo",
+  "de": [
+   "rechtzeitig"
+  ],
+  "wt": "Chunk",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llegué a tiempo.",
+   "Ich kam rechtzeitig an."
+  ]
+ }
+]

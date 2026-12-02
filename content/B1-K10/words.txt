@@ -1,0 +1,253 @@
+# ---- Reisepanne (32)
+el vuelo | der Flug | N | 32 | El vuelo sale a las ocho. | Der Flug geht um acht.
+el avión | das Flugzeug | N | 32 | El avión llega tarde. | Das Flugzeug kommt spät. | pl=los aviones | e=✈️
+la aerolínea | die Fluggesellschaft | N | 32 | La aerolínea cancela el vuelo. | Die Fluggesellschaft streicht den Flug.
+la puerta de embarque | das Gate | Ch | 32 | La puerta de embarque es la doce. | Das Gate ist die zwölf. | id=puerta_de_embarque
+el embarque | das Boarding | N | 32 | El embarque empieza a las siete. | Das Boarding beginnt um sieben.
+la tarjeta de embarque | die Bordkarte | Ch | 32 | Tengo la tarjeta de embarque en el móvil. | Ich habe die Bordkarte auf dem Handy. | id=tarjeta_de_embarque
+el control de seguridad | die Sicherheitskontrolle | Ch | 32 | El control de seguridad es lento. | Die Sicherheitskontrolle ist langsam. | id=control_de_seguridad
+la seguridad | die Sicherheit | N | 32 | La seguridad es muy importante. | Sicherheit ist sehr wichtig.
+la aduana | der Zoll | N | 32 | Paso por la aduana. | Ich gehe durch den Zoll.
+la facturación | der Check-in (Gepäck) | N | 32 | La facturación abre a las cinco. | Der Check-in öffnet um fünf.
+facturar | aufgeben (Gepäck) | V | 32 | Quiero facturar la maleta. | Ich möchte den Koffer aufgeben.
+la escala | der Zwischenstopp | N | 32 | El vuelo tiene una escala en Madrid. | Der Flug hat einen Zwischenstopp in Madrid.
+la cancelación | die Stornierung | N | 32 | Hay una cancelación del vuelo. | Der Flug wurde gestrichen. | pl=las cancelaciones
+el reembolso | die Erstattung | N | 32 | Quiero un reembolso. | Ich möchte eine Erstattung.
+reembolsar | erstatten | V | 32 | Me van a reembolsar el billete. | Man wird mir die Fahrkarte erstatten.
+la indemnización | die Entschädigung | N | 32 | Pido una indemnización. | Ich verlange eine Entschädigung. | pl=las indemnizaciones
+la huelga | der Streik | N | 32 | Hay una huelga de trenes. | Es gibt einen Bahnstreik.
+extraviar | verlieren (Gepäck) | V | 32 | Extraviaron mi maleta. | Man hat meinen Koffer verloren. | fm=extravío,extravías,extravía,extraviaron
+el objeto perdido | der Fundgegenstand | Ch | 32 | Hay un objeto perdido. | Es gibt einen Fundgegenstand. | id=objeto_perdido
+perdido | verloren | Adj | 32 | La maleta está perdida. | Der Koffer ist verloren. | f=perdida
+el despegue | der Start | N | 32 | El despegue es a las ocho. | Der Start ist um acht.
+el aterrizaje | die Landung | N | 32 | El aterrizaje fue muy suave. | Die Landung war sehr sanft.
+aterrizar | landen | V | 32 | El avión aterrizó a las diez. | Das Flugzeug landete um zehn.
+despegar | starten | V | 32 | El avión despegó con retraso. | Das Flugzeug startete verspätet.
+el cinturón | der Gürtel, Sicherheitsgurt | N | 32 | El cinturón es negro. | Der Gürtel ist schwarz. | pl=los cinturones
+la recogida de equipajes | die Gepäckausgabe | Ch | 32 | La recogida de equipajes está abajo. | Die Gepäckausgabe ist unten. | id=recogida_equipajes
+alquilar un coche | ein Auto mieten | Ch | 32 | Quiero alquilar un coche. | Ich möchte ein Auto mieten. | id=alquilar_coche
+la gasolina | das Benzin | N | 32 | Necesito gasolina. | Ich brauche Benzin.
+la gasolinera | die Tankstelle | N | 32 | La gasolinera está cerca. | Die Tankstelle ist in der Nähe.
+repostar | tanken | V | 32 | Tengo que repostar. | Ich muss tanken.
+el neumático | der Reifen | N | 32 | El neumático está pinchado. | Der Reifen ist platt.
+pinchar | platt gehen | V | 32 | Pinchó una rueda. | Ein Reifen ging platt.
+la rueda | das Rad | N | 32 | La rueda está rota. | Das Rad ist kaputt.
+la grúa | der Abschleppwagen | N | 32 | Llamé a la grúa. | Ich rief den Abschleppwagen.
+el taller | die Werkstatt | N | 32 | El coche está en el taller. | Das Auto ist in der Werkstatt.
+el mecánico | der Mechaniker | N | 32 | El mecánico revisa el motor. | Der Mechaniker prüft den Motor. | f=la mecánica
+el motor | der Motor | N | 32 | El motor no arranca. | Der Motor springt nicht an. | pl=los motores
+el freno | die Bremse | N | 32 | El freno no funciona. | Die Bremse funktioniert nicht.
+arrancar | anspringen, starten | V | 32 | El coche no arranca. | Das Auto springt nicht an.
+la carretera | die Landstraße | N | 32 | La carretera está cerrada. | Die Straße ist gesperrt.
+la autopista | die Autobahn | N | 32 | Voy por la autopista. | Ich fahre auf der Autobahn.
+el peaje | die Maut | N | 32 | El peaje es caro. | Die Maut ist teuer.
+el carné de conducir | der Führerschein | Ch | 32 | Tengo el carné de conducir. | Ich habe den Führerschein. | id=carne_de_conducir
+conducir | fahren (Auto) | V | 32 | Conduzco desde hace diez años. | Ich fahre seit zehn Jahren Auto. | fm=conduzco,conduces,conduce,conducimos,conducen
+el tráfico | der Verkehr | N | 32 | Hay mucho tráfico. | Es gibt viel Verkehr.
+la multa | der Strafzettel | N | 32 | Me pusieron una multa. | Man gab mir einen Strafzettel.
+aparcar | parken | V | 32 | No puedo aparcar aquí. | Ich kann hier nicht parken. | mn=aparcar (ES) = estacionar (Lat.am.)
+el desvío | die Umleitung | N | 32 | Hay un desvío por la obra. | Es gibt eine Umleitung wegen der Baustelle.
+la obra | die Baustelle, das Werk | N | 32 | Hay obras en la calle. | Auf der Straße sind Bauarbeiten.
+ya había salido | war schon abgefahren | Ch | 32 | El tren ya había salido. | Der Zug war schon abgefahren. | id=ya_habia_salido | mn=ya había + Partizip = Vorvergangenheit.
+cuando llegué | als ich ankam | Ch | 32 | Cuando llegué, el vuelo ya había salido. | Als ich ankam, war der Flug schon weg. | id=cuando_llegue
+todavía no había | war noch nicht | Ch | 32 | Todavía no había llegado. | Er war noch nicht angekommen. | id=todavia_no_habia
+hasta entonces | bis dahin | Ch | 32 | Hasta entonces no había problemas. | Bis dahin gab es keine Probleme. | id=hasta_entonces
+aquel día | an jenem Tag | Ch | 32 | Aquel día perdí el vuelo. | An jenem Tag verpasste ich den Flug. | id=aquel_dia
+en ese momento | in diesem Moment | Ch | 32 | En ese momento llegó el taxi. | In diesem Moment kam das Taxi. | id=en_ese_momento
+la turbulencia | die Turbulenz | N | 32 | Hubo turbulencias. | Es gab Turbulenzen.
+el pasillo (avión) | der Gang | N | 32 | Prefiero el pasillo. | Ich bevorzuge den Gang. | id=pasillo_avion
+# ---- Notaufnahme und Versicherung (33)
+urgencias | die Notaufnahme | N | 33 | Fui a urgencias. | Ich ging in die Notaufnahme. | g=f | na | id=urgencias_sala
+la ambulancia | der Krankenwagen | N | 33 | Llamaron a una ambulancia. | Man rief einen Krankenwagen.
+el accidente | der Unfall | N | 33 | Tuve un accidente. | Ich hatte einen Unfall.
+la caída | der Sturz | N | 33 | Fue una caída fuerte. | Es war ein schwerer Sturz.
+caerse | hinfallen | V | 33 | Me caí en la calle. | Ich fiel auf der Straße hin. | fm=me caigo,me caí,cayó,cayeron,caído
+la fractura | der Bruch | N | 33 | Tiene una fractura en el brazo. | Er hat einen Armbruch.
+el esguince | die Verstauchung | N | 33 | Tengo un esguince en el pie. | Ich habe eine Verstauchung am Fuß. | t
+el golpe | der Schlag, Stoß | N | 33 | Me di un golpe en la cabeza. | Ich stieß mir den Kopf.
+sangrar | bluten | V | 33 | La herida sangra. | Die Wunde blutet.
+la inyección | die Spritze | N | 33 | Me pusieron una inyección. | Man gab mir eine Spritze. | pl=las inyecciones
+la vacuna | die Impfung | N | 33 | Tengo todas las vacunas. | Ich habe alle Impfungen.
+el enfermero | der Pfleger | N | 33 | La enfermera es muy amable. | Die Krankenschwester ist sehr freundlich. | f=la enfermera
+amable | freundlich | Adj | 33 | El médico es muy amable. | Der Arzt ist sehr freundlich. | fm=amables
+la operación | die Operation | N | 33 | La operación fue bien. | Die Operation verlief gut. | pl=las operaciones
+operar | operieren | V | 33 | Lo operaron ayer. | Man operierte ihn gestern.
+el ingreso | die Aufnahme | N | 33 | El ingreso fue por la noche. | Die Aufnahme war nachts.
+ingresar | einliefern, einzahlen | V | 33 | Lo ingresaron en el hospital. | Man lieferte ihn ins Krankenhaus ein.
+dar de alta | entlassen | Ch | 33 | Me dieron de alta hoy. | Man entließ mich heute. | id=dar_de_alta
+la baja | die Krankschreibung | N | 33 | Tengo la baja por enfermedad. | Ich bin krankgeschrieben. | mn=estar de baja = krankgeschrieben sein.
+la enfermedad | die Krankheit | N | 33 | La enfermedad es leve. | Die Krankheit ist leicht. | pl=las enfermedades
+el informe médico | der Arztbericht | Ch | 33 | Necesito el informe médico. | Ich brauche den Arztbericht. | id=informe_medico
+el informe | der Bericht | N | 33 | El informe llega mañana. | Der Bericht kommt morgen. | pl=los informes
+la póliza | die Police | N | 33 | La póliza cubre el viaje. | Die Police deckt die Reise ab. | t
+el seguro de viaje | die Reiseversicherung | Ch | 33 | Tengo seguro de viaje. | Ich habe eine Reiseversicherung. | id=seguro_de_viaje
+la franquicia | der Selbstbehalt | N | 33 | La franquicia es de cien euros. | Der Selbstbehalt beträgt hundert Euro. | t
+la prima | die Prämie | N | 33 | La prima es muy cara. | Die Prämie ist sehr teuer. | t
+el siniestro | der Versicherungsfall | N | 33 | Hay un siniestro. | Es gibt einen Versicherungsfall. | t
+cubrir | abdecken | V | 33 | El seguro cubre los gastos. | Die Versicherung deckt die Kosten ab. | fm=cubro,cubres,cubre,cubrimos,cubren,cubierto
+asegurar | versichern | V | 33 | Quiero asegurar el coche. | Ich möchte das Auto versichern.
+asegurado | versichert | Adj | 33 | Estoy asegurado. | Ich bin versichert. | f=asegurada
+el titular | der Inhaber | N | 33 | Soy el titular de la póliza. | Ich bin der Policeninhaber. | f=la titular
+el testigo | der Zeuge | N | 33 | Hay un testigo. | Es gibt einen Zeugen. | f=la testigo
+la lesión | die Verletzung | N | 33 | Tiene una lesión en la pierna. | Er hat eine Beinverletzung. | pl=las lesiones
+herido | verletzt | Adj | 33 | Hay dos heridos. | Es gibt zwei Verletzte. | f=herida
+leve | leicht | Adj | 33 | La lesión es leve. | Die Verletzung ist leicht. | fm=leves
+inconsciente | bewusstlos | Adj | 33 | Estaba inconsciente. | Er war bewusstlos. | fm=inconscientes
+alérgico | allergisch | Adj | 33 | Soy alérgico al pescado. | Ich bin allergisch gegen Fisch. | f=alérgica
+el medicamento | das Medikament | N | 33 | Tomo un medicamento. | Ich nehme ein Medikament.
+la dosis | die Dosis | N | 33 | La dosis es de una pastilla. | Die Dosis ist eine Tablette. | pl=las dosis
+el tratamiento | die Behandlung | N | 33 | El tratamiento dura una semana. | Die Behandlung dauert eine Woche.
+los efectos secundarios | die Nebenwirkungen | N | 33 | Tiene efectos secundarios. | Es hat Nebenwirkungen. | g=m | na | id=efectos_secundarios
+el efecto | die Wirkung | N | 33 | El efecto es rápido. | Die Wirkung ist schnell.
+la pomada | die Salbe | N | 33 | Me puse una pomada. | Ich trug eine Salbe auf.
+la venda | der Verband | N | 33 | Me pusieron una venda. | Man legte mir einen Verband an.
+las muletas | die Krücken | N | 33 | Camino con muletas. | Ich gehe an Krücken. | g=f | na | id=muletas
+la escayola | der Gips | N | 33 | Llevo una escayola. | Ich trage einen Gips.
+la tensión | der Blutdruck | N | 33 | La tensión es normal. | Der Blutdruck ist normal.
+el pulso | der Puls | N | 33 | El pulso es normal. | Der Puls ist normal.
+el análisis | die Untersuchung | N | 33 | Hicieron un análisis de sangre. | Man machte eine Blutuntersuchung. | pl=los análisis
+el parte | die Meldung, das Protokoll | N | 33 | Relleno el parte del accidente. | Ich fülle das Unfallprotokoll aus. | id=parte_meldung
+el seguro del coche | die Autoversicherung | Ch | 33 | El seguro del coche cubre el daño. | Die Autoversicherung deckt den Schaden. | id=seguro_del_coche
+la compañía de seguros | die Versicherungsgesellschaft | Ch | 33 | Llamo a la compañía de seguros. | Ich rufe die Versicherung an. | id=compania_de_seguros
+la tarjeta sanitaria | die Gesundheitskarte | Ch | 33 | Tengo la tarjeta sanitaria. | Ich habe die Gesundheitskarte. | id=tarjeta_sanitaria
+el mareo | der Schwindel | N | 33 | Tengo un mareo. | Mir ist schwindlig.
+las náuseas | die Übelkeit | N | 33 | Tengo náuseas. | Mir ist übel. | g=f | na | id=nauseas
+vomitar | sich übergeben | V | 33 | Vomité por la noche. | Ich übergab mich nachts.
+la herida grave | die schwere Verletzung | Ch | 33 | No es una herida grave. | Es ist keine schwere Verletzung. | id=herida_grave
+había caído | war gestürzt | Ch | 33 | Se había caído en la calle. | Er war auf der Straße gestürzt. | id=habia_caido
+nunca había | hatte noch nie | Ch | 33 | Nunca había tenido un accidente. | Ich hatte noch nie einen Unfall. | id=nunca_habia
+ya había llamado | hatte schon angerufen | Ch | 33 | Ya había llamado a la ambulancia. | Er hatte schon den Krankenwagen gerufen. | id=ya_habia_llamado
+# ---- Telefonate und Sprachnachrichten (34)
+descolgar | abheben | V | 34 | No descolgó el teléfono. | Er hob das Telefon nicht ab.
+colgar | auflegen | V | 34 | Colgó sin decir nada. | Er legte auf, ohne etwas zu sagen. | vt=o→ue
+dejar un mensaje | eine Nachricht hinterlassen | Ch | 34 | ¿Puedo dejar un mensaje? | Kann ich eine Nachricht hinterlassen? | id=dejar_un_mensaje
+el buzón de voz | die Mailbox | Ch | 34 | Dejé un mensaje en el buzón de voz. | Ich hinterließ eine Nachricht auf der Mailbox. | id=buzon_de_voz
+la llamada perdida | der verpasste Anruf | Ch | 34 | Tengo tres llamadas perdidas. | Ich habe drei verpasste Anrufe. | id=llamada_perdida
+devolver la llamada | zurückrufen | Ch | 34 | Te devuelvo la llamada. | Ich rufe dich zurück. | id=devolver_la_llamada
+volver a llamar | nochmal anrufen | Ch | 34 | Vuelvo a llamar más tarde. | Ich rufe später nochmal an. | id=volver_a_llamar
+diga | hallo (am Telefon) | Ch | 34 | ¿Diga? | Hallo? | id=diga
+dígame | bitte sagen Sie | Ch | 34 | Dígame, por favor. | Sagen Sie, bitte. | id=digame
+de parte de quién | wer spricht da | Ch | 34 | ¿De parte de quién? | Wer ist am Apparat? | id=de_parte_de_quien
+quién llama | wer ruft an | Ch | 34 | ¿Quién llama? | Wer ruft an? | id=quien_llama
+un momento | einen Moment | Ch | 34 | Un momento, por favor. | Einen Moment, bitte. | id=un_momento
+no se oye | man hört nichts | Ch | 34 | No se oye bien. | Man hört schlecht. | id=no_se_oye
+se corta | die Verbindung bricht ab | Ch | 34 | Se corta la llamada. | Die Verbindung bricht ab. | id=se_corta
+la voz | die Stimme | N | 34 | Tienes la voz cansada. | Du klingst müde. | pl=las voces
+más alto | lauter | Ch | 34 | Habla más alto, por favor. | Sprich bitte lauter. | id=mas_alto
+deletrear | buchstabieren | V | 34 | ¿Puede deletrear su apellido? | Können Sie Ihren Nachnamen buchstabieren?
+apuntar | notieren | V | 34 | Apunto su número. | Ich notiere Ihre Nummer.
+anotar | aufschreiben | V | 34 | Voy a anotar la dirección. | Ich schreibe die Adresse auf.
+el recado | die Nachricht, Besorgung | N | 34 | ¿Quiere dejar un recado? | Möchten Sie etwas ausrichten?
+transmitir | ausrichten | V | 34 | Le transmito el recado. | Ich richte ihm die Nachricht aus.
+pasar (llamada) | durchstellen | V | 34 | Le paso con mi jefe. | Ich verbinde Sie mit meinem Chef. | id=pasar_llamada
+la extensión | die Durchwahl | N | 34 | Llame a la extensión tres. | Rufen Sie die Durchwahl drei an. | pl=las extensiones
+la centralita | die Zentrale | N | 34 | La centralita está ocupada. | Die Zentrale ist besetzt.
+aplazar | verschieben | V | 34 | Quiero aplazar la cita. | Ich möchte den Termin verschieben.
+adelantar | vorverlegen | V | 34 | ¿Podemos adelantar la reunión? | Können wir das Meeting vorverlegen?
+posponer | verschieben | V | 34 | Tengo que posponer la cita. | Ich muss den Termin verschieben. | fm=pospongo,pospones,pospone,posponemos,posponen
+la disponibilidad | die Verfügbarkeit | N | 34 | ¿Qué disponibilidad tienes? | Wann hast du Zeit?
+a primera hora | gleich morgens | Ch | 34 | Te llamo a primera hora. | Ich rufe dich gleich morgens an. | id=a_primera_hora
+a última hora | in letzter Minute | Ch | 34 | Cancelaron a última hora. | Sie sagten in letzter Minute ab. | id=a_ultima_hora
+a mediodía | mittags | Ch | 34 | Quedamos a mediodía. | Wir treffen uns mittags. | id=a_mediodia
+el mediodía | der Mittag | N | 34 | Llego al mediodía. | Ich komme mittags.
+sobre las | gegen (Uhrzeit) | Ch | 34 | Llego sobre las seis. | Ich komme gegen sechs. | id=sobre_las
+más o menos | ungefähr | Ch | 34 | Son más o menos las diez. | Es ist ungefähr zehn.
+retrasarse | sich verspäten | V | 34 | Me retraso diez minutos. | Ich verspäte mich zehn Minuten.
+llegar tarde | zu spät kommen | Ch | 34 | Siento llegar tarde. | Entschuldige, dass ich zu spät komme. | id=llegar_tarde
+el recado de voz | die Sprachnotiz | Ch | 34 | Te mando un recado de voz. | Ich schicke dir eine Sprachnotiz. | id=recado_de_voz
+# ---- Reisen, Geld, Verlust (32)
+el director | der Direktor, Leiter | N | 34 | El director no está. | Der Direktor ist nicht da. | f=la directora
+el viajero | der Reisende | N | 32 | Los viajeros esperan en la puerta. | Die Reisenden warten am Gate. | f=la viajera
+el turista | der Tourist | N | 32 | Hay muchos turistas en Valencia. | In Valencia gibt es viele Touristen. | f=la turista
+el turismo | der Tourismus | N | 32 | El turismo es muy importante. | Der Tourismus ist sehr wichtig.
+la habitación doble | das Doppelzimmer | Ch | 32 | Quiero una habitación doble. | Ich möchte ein Doppelzimmer. | id=habitacion_doble
+la habitación individual | das Einzelzimmer | Ch | 32 | Reservé una habitación individual. | Ich reservierte ein Einzelzimmer. | id=habitacion_individual
+la recepción | die Rezeption | N | 32 | La recepción está abierta. | Die Rezeption ist besetzt.
+el recepcionista | der Rezeptionist | N | 32 | El recepcionista habla alemán. | Der Rezeptionist spricht Deutsch. | f=la recepcionista
+la agencia de viajes | das Reisebüro | Ch | 32 | Reservé en una agencia de viajes. | Ich buchte im Reisebüro. | id=agencia_de_viajes
+el folleto | der Prospekt | N | 32 | Tengo un folleto del hotel. | Ich habe einen Prospekt vom Hotel.
+el camping | der Campingplatz | N | 32 | Dormimos en un camping. | Wir schliefen auf einem Campingplatz. | pl=los campings
+la tienda de campaña | das Zelt | Ch | 32 | Tenemos una tienda de campaña. | Wir haben ein Zelt. | id=tienda_de_campana
+el albergue | die Herberge | N | 32 | Dormí en un albergue. | Ich schlief in einer Herberge.
+el guía | der Reiseführer (Person) | N | 32 | El guía habla español. | Der Reiseführer spricht Spanisch. | f=la guía
+la entrada | der Eintritt, die Eintrittskarte | N | 32 | La entrada cuesta diez euros. | Der Eintritt kostet zehn Euro.
+la postal | die Postkarte | N | 32 | Mando una postal a mi madre. | Ich schicke meiner Mutter eine Postkarte.
+el cajero automático | der Geldautomat | Ch | 32 | El cajero automático no funciona. | Der Geldautomat funktioniert nicht. | id=cajero_automatico
+sacar dinero | Geld abheben | Ch | 32 | Quiero sacar dinero. | Ich möchte Geld abheben. | id=sacar_dinero
+el dinero | das Geld | N | 32 | No tengo dinero. | Ich habe kein Geld.
+el efectivo | das Bargeld | N | 32 | Pago en efectivo. | Ich zahle bar.
+la comisión | die Gebühr, Provision | N | 32 | El cajero tiene comisión. | Der Automat hat eine Gebühr. | pl=las comisiones
+la moneda | die Münze, Währung | N | 32 | No tengo monedas. | Ich habe keine Münzen.
+la cartera | die Geldbörse | N | 32 | Perdí la cartera. | Ich verlor die Geldbörse.
+el bolso | die Handtasche | N | 32 | Mi bolso está en el taxi. | Meine Handtasche ist im Taxi.
+el robo | der Diebstahl | N | 32 | Hubo un robo en el hotel. | Im Hotel gab es einen Diebstahl.
+robar | stehlen | V | 32 | Me robaron el móvil. | Man stahl mein Handy.
+el ladrón | der Dieb | N | 32 | El ladrón es joven. | Der Dieb ist jung. | f=la ladrona | pl=los ladrones
+la policía | die Polizei | N | 32 | Llamé a la policía. | Ich rief die Polizei. | mn=la policía = Polizei; el policía = Polizist.
+denunciar | anzeigen | V | 32 | Quiero denunciar el robo. | Ich möchte den Diebstahl anzeigen.
+la embajada | die Botschaft | N | 32 | La embajada está en Madrid. | Die Botschaft ist in Madrid.
+el trayecto | die Strecke | N | 32 | El trayecto dura dos horas. | Die Fahrt dauert zwei Stunden.
+la distancia | die Entfernung | N | 32 | La distancia es de cien kilómetros. | Die Entfernung beträgt hundert Kilometer.
+el kilómetro | der Kilometer | N | 32 | Son cien kilómetros. | Es sind hundert Kilometer.
+la velocidad | die Geschwindigkeit | N | 32 | La velocidad es de cien. | Die Geschwindigkeit beträgt hundert.
+el límite | die Grenze | N | 32 | El límite de velocidad es de ochenta. | Das Tempolimit beträgt achtzig.
+el cruce | die Kreuzung | N | 32 | Gira en el cruce. | Biege an der Kreuzung ab. | pl=los cruces
+la rotonda | der Kreisverkehr | N | 32 | En la rotonda, la segunda salida. | Im Kreisverkehr die zweite Ausfahrt.
+# ---- Körper und Gefühle (33)
+el cuerpo | der Körper | N | 33 | Me duele todo el cuerpo. | Mir tut der ganze Körper weh.
+la cara | das Gesicht | N | 33 | Tiene la cara roja. | Er hat ein rotes Gesicht.
+la frente | die Stirn | N | 33 | Tengo fiebre en la frente. | Meine Stirn ist heiß.
+el dedo | der Finger | N | 33 | Me duele un dedo. | Mir tut ein Finger weh.
+la rodilla | das Knie | N | 33 | Me duele la rodilla. | Mir tut das Knie weh.
+el tobillo | der Knöchel | N | 33 | Me duele el tobillo. | Mir tut der Knöchel weh.
+el hombro | die Schulter | N | 33 | Me duele el hombro. | Mir tut die Schulter weh.
+la muñeca | das Handgelenk | N | 33 | Me duele la muñeca. | Mir tut das Handgelenk weh.
+el sueño | der Schlaf, Traum | N | 33 | Tengo mucho sueño. | Ich bin sehr müde. | mn=tener sueño = müde sein.
+el humor | die Laune | N | 33 | Estoy de buen humor. | Ich habe gute Laune.
+el miedo | die Angst | N | 33 | Tengo miedo. | Ich habe Angst.
+la alegría | die Freude | N | 33 | Qué alegría. | Wie schön.
+la tristeza | die Traurigkeit | N | 33 | Siento mucha tristeza. | Ich bin sehr traurig.
+la sorpresa | die Überraschung | N | 33 | Qué sorpresa. | Was für eine Überraschung.
+la vergüenza | die Scham | N | 33 | Me da vergüenza. | Es ist mir peinlich.
+el susto | der Schreck | N | 33 | Qué susto. | Was für ein Schreck.
+nervioso | nervös | Adj | 33 | Estoy muy nervioso. | Ich bin sehr nervös. | f=nerviosa
+preocupado | besorgt | Adj | 33 | Mi madre está preocupada. | Meine Mutter ist besorgt. | f=preocupada
+asustado | erschrocken | Adj | 33 | Estoy asustado. | Ich bin erschrocken. | f=asustada
+enfadado | verärgert | Adj | 33 | Mi jefe está enfadado. | Mein Chef ist verärgert. | f=enfadada
+triste | traurig | Adj | 33 | Estoy muy triste. | Ich bin sehr traurig. | fm=tristes
+alegre | fröhlich | Adj | 33 | Mi hermana es muy alegre. | Meine Schwester ist sehr fröhlich. | fm=alegres
+sorprendido | überrascht | Adj | 33 | Estoy sorprendido. | Ich bin überrascht. | f=sorprendida
+orgulloso | stolz | Adj | 33 | Estoy orgulloso de ti. | Ich bin stolz auf dich. | f=orgullosa
+asustarse | erschrecken | V | 33 | Me asusté mucho. | Ich erschrak sehr.
+enfadarse | sich ärgern | V | 33 | Me enfadé con mi hermano. | Ich ärgerte mich über meinen Bruder.
+alegrarse | sich freuen | V | 33 | Me alegro mucho. | Ich freue mich sehr.
+relajarse | sich entspannen | V | 33 | Quiero relajarme. | Ich will mich entspannen. | fm=relajarme
+calmarse | sich beruhigen | V | 33 | Cálmate, por favor. | Beruhige dich, bitte. | fm=cálmate
+sentir | fühlen, bedauern | V | 33 | Lo siento mucho. | Es tut mir sehr leid. | vt=e→ie
+la rabia | die Wut | N | 33 | Siento rabia. | Ich spüre Wut.
+# ---- Verben und Wendungen B1 (34)
+acompañar | begleiten | V | 34 | Te acompaño al aeropuerto. | Ich begleite dich zum Flughafen.
+sugerir | vorschlagen | V | 34 | Te sugiero llamar mañana. | Ich schlage vor, morgen anzurufen. | vt=e→ie
+proponer | vorschlagen | V | 34 | Propongo quedar el lunes. | Ich schlage vor, uns Montag zu treffen. | fm=propongo,propones,propone,proponemos,proponen
+agradecer | danken | V | 34 | Te agradezco la ayuda. | Ich danke dir für die Hilfe. | fm=agradezco,agradeces,agradece,agradecemos,agradecen
+disculparse | sich entschuldigen | V | 34 | Me disculpo por el retraso. | Ich entschuldige mich für die Verspätung.
+lamentar | bedauern | V | 34 | Lamento el retraso. | Ich bedauere die Verspätung.
+acordar | vereinbaren | V | 34 | Acordamos una cita. | Wir vereinbarten einen Termin. | vt=o→ue
+quedar en | vereinbaren, verabreden | Ch | 34 | Quedamos en llamar mañana. | Wir verabredeten, morgen anzurufen. | id=quedar_en
+ponerse de acuerdo | sich einigen | Ch | 34 | Nos pusimos de acuerdo. | Wir einigten uns. | id=ponerse_de_acuerdo
+organizar | organisieren | V | 32 | Organizo el viaje. | Ich organisiere die Reise.
+preparar | vorbereiten | V | 32 | Preparo la maleta. | Ich packe den Koffer.
+planear | planen | V | 32 | Planeamos un viaje. | Wir planen eine Reise.
+arrepentirse | bereuen | V | 34 | Me arrepiento mucho. | Ich bereue es sehr. | vt=e→ie
+darse prisa | sich beeilen | Ch | 32 | Tengo prisa, por favor. | Ich habe es eilig, bitte. | id=darse_prisa | fm=date
+dejar de | aufhören zu | Ch | 33 | He dejado de fumar. | Ich habe aufgehört zu rauchen. | id=dejar_de
+ponerse a | anfangen zu | Ch | 33 | Se puso a llover. | Es begann zu regnen. | id=ponerse_a
+echar de menos | vermissen | Ch | 34 | Te echo de menos. | Ich vermisse dich. | id=echar_de_menos
+tener ganas de | Lust haben auf | Ch | 34 | Tengo ganas de viajar. | Ich habe Lust zu reisen. | id=tener_ganas_de
+la gana | die Lust | N | 34 | No tengo ganas. | Ich habe keine Lust. | pl=las ganas
+dar igual | egal sein | Ch | 34 | Me da igual. | Es ist mir egal. | id=dar_igual
+caer bien | sympathisch sein | Ch | 34 | Me cae bien tu hermano. | Dein Bruder ist mir sympathisch. | id=caer_bien
+caer mal | unsympathisch sein | Ch | 34 | Me cae mal el jefe. | Der Chef ist mir unsympathisch. | id=caer_mal
+tener razón | Recht haben | Ch | 34 | Tienes razón. | Du hast Recht. | id=tener_razon
+tener éxito | Erfolg haben | Ch | 34 | Tuvo mucho éxito. | Er hatte viel Erfolg. | id=tener_exito
+el éxito | der Erfolg | N | 34 | El viaje fue un éxito. | Die Reise war ein Erfolg. | ff=Nicht „Exit“ oder „Exitus“: el éxito = Erfolg. Der Ausgang heißt la salida.

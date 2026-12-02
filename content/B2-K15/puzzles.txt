@@ -1,0 +1,20 @@
+46 | El nuevo parque fue aprobado por el ayuntamiento la semana pasada. | Der neue Park wurde letzte Woche vom Rathaus genehmigt. | es,será
+46 | Se espera que la obra termine antes del verano. | Man erwartet, dass die Baustelle vor dem Sommer fertig wird. | termina,terminó
+46 | Para el lunes, el alcalde ya habrá respondido a nuestra propuesta. | Bis Montag wird der Bürgermeister auf unseren Vorschlag geantwortet haben. | ha,había
+46 | En la asamblea de ayer se votó la propuesta de los vecinos. | In der Versammlung gestern wurde über den Vorschlag der Anwohner abgestimmt. | votaron,voto
+46 | Sin la subvención, el proyecto no se habría realizado nunca. | Ohne die Förderung wäre das Projekt nie umgesetzt worden. | ha,había
+47 | La película se rodó en Madrid hace dos años. | Der Film wurde vor zwei Jahren in Madrid gedreht. | ruedan,rodaron
+47 | Se dice que la segunda temporada es mucho mejor que la primera. | Man sagt, die zweite Staffel sei viel besser als die erste. | dicen,dijo
+47 | A estas horas, la serie ya habrá terminado en la tele. | Um diese Zeit wird die Serie im Fernsehen schon zu Ende sein. | ha,había
+47 | Yo habría elegido otro final para esta novela. | Ich hätte für diesen Roman ein anderes Ende gewählt. | he,había
+49 | Se necesita una contraseña nueva para iniciar sesión en el sistema. | Man braucht ein neues Passwort, um sich im System anzumelden. | necesitan,es
+49 | El problema técnico será resuelto mañana por la mañana. | Das technische Problem wird morgen früh gelöst. | fue,es
+49 | Si hubieras reiniciado el router, la conexión habría funcionado. | Hättest du den Router neu gestartet, hätte die Verbindung funktioniert. | reinicias,funciona
+49 | Para las cinco ya habrán instalado la última actualización del sistema. | Bis fünf werden sie das letzte System-Update installiert haben. | han,habían
+50 | Tío, me lo pasé genial el finde con los colegas. | Mann, ich hatte am Wochenende mit den Kumpels richtig Spaß. | la,le
+50 | No pasa nada, quedamos otro día para ver la peli. | Kein Problem, wir treffen uns an einem anderen Tag, um den Film zu sehen. | quedo,quedan
+50 | Mi colega metió la pata, pero al final todo salió bien. | Mein Kumpel ist ins Fettnäpfchen getreten, aber am Ende ging alles gut. | mete,sale
+52 | Entiendo tu punto de vista, pero también hay que escuchar a Pablo. | Ich verstehe deinen Standpunkt, aber man muss auch Pablo zuhören. | entiendes,tiene
+52 | Llegamos a un compromiso que fue aceptado por las dos partes. | Wir kamen zu einem Kompromiss, der von beiden Parteien akzeptiert wurde. | es,son
+52 | Habría sido mejor hablar antes de tomar una decisión. | Es wäre besser gewesen, vor der Entscheidung zu reden. | ha,había
+52 | Se busca una solución intermedia para que nadie salga perdiendo. | Man sucht eine Zwischenlösung, damit niemand verliert. | sale,salió

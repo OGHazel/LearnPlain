@@ -1,0 +1,10 @@
+.env
+audio/*
+!audio/.gitkeep
+__pycache__/
+*.pyc
+node_modules/
+.next/
+backend/staticfiles/
+voices/*
+!voices/.gitkeep

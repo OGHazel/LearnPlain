@@ -1,0 +1,255 @@
+# ---- Arbeitsalltag (30)
+el empleo | die Beschäftigung, Stelle | N | 30 | Busco empleo. | Ich suche Arbeit.
+el empleado | der Angestellte | N | 30 | Soy empleado de una empresa. | Ich bin Angestellter einer Firma. | f=la empleada
+el empresario | der Unternehmer | N | 30 | Mi padre es empresario. | Mein Vater ist Unternehmer. | f=la empresaria
+el colega | der Kollege | N | 30 | Mi colega me ayuda. | Mein Kollege hilft mir. | f=la colega
+el equipo de trabajo | das Team | Ch | 30 | Trabajo en un equipo grande. | Ich arbeite in einem großen Team. | id=equipo_de_trabajo
+el departamento | die Abteilung | N | 30 | Trabajo en el departamento de ventas. | Ich arbeite in der Verkaufsabteilung.
+las ventas | der Vertrieb | N | 30 | Las ventas suben. | Die Verkäufe steigen. | g=f | na | id=ventas
+la tarea (trabajo) | die Aufgabe | N | 30 | Tengo mucha tarea hoy. | Ich habe heute viel zu tun. | id=tarea_trabajo
+el proyecto | das Projekt | N | 30 | El proyecto termina en mayo. | Das Projekt endet im Mai.
+el plazo de entrega | die Lieferfrist | Ch | 30 | El plazo de entrega es corto. | Die Frist ist kurz. | id=plazo_de_entrega
+la agenda | der Terminkalender | N | 30 | Miro la agenda. | Ich sehe in den Kalender.
+el calendario | der Kalender | N | 30 | El calendario de trabajo es largo. | Der Arbeitskalender ist lang.
+la jornada laboral | die Arbeitszeit | Ch | 30 | La jornada laboral es de ocho horas. | Die Arbeitszeit beträgt acht Stunden. | id=jornada_laboral
+el horario flexible | flexible Arbeitszeit | Ch | 30 | Tengo horario flexible. | Ich habe flexible Arbeitszeiten. | id=horario_flexible
+flexible | flexibel | Adj | 30 | El horario es flexible. | Die Arbeitszeit ist flexibel. | fm=flexibles
+el teletrabajo | das Homeoffice | N | 30 | Hago teletrabajo dos días. | Ich arbeite zwei Tage im Homeoffice.
+la hora extra | die Überstunde | N | 30 | Hice horas extra. | Ich machte Überstunden. | pl=las horas extra
+el descanso | die Pause | N | 30 | Hacemos un descanso a las once. | Wir machen um elf Pause.
+las vacaciones (trabajo) | der Urlaub (Anspruch) | N | 30 | Tengo veinte días de vacaciones. | Ich habe zwanzig Urlaubstage. | g=f | na | id=vacaciones_trabajo
+el sueldo | das Gehalt | N | 30 | El sueldo es bueno. | Das Gehalt ist gut.
+el salario | der Lohn | N | 30 | El salario es mensual. | Der Lohn ist monatlich.
+la nómina | die Gehaltsabrechnung | N | 30 | Recibo la nómina cada mes. | Ich bekomme jeden Monat die Gehaltsabrechnung. | t
+el contrato (trabajo) | der Arbeitsvertrag | N | 30 | Mi contrato es indefinido. | Mein Vertrag ist unbefristet. | id=contrato_trabajo
+indefinido | unbefristet | Adj | 30 | El contrato es indefinido. | Der Vertrag ist unbefristet. | f=indefinida | t
+temporal | befristet | Adj | 30 | Tengo un contrato temporal. | Ich habe einen befristeten Vertrag. | fm=temporales
+la jubilación | der Ruhestand | N | 30 | Mi padre está en la jubilación. | Mein Vater ist im Ruhestand.
+el paro | die Arbeitslosigkeit | N | 30 | Estoy en el paro. | Ich bin arbeitslos.
+el currículum vitae | der Lebenslauf | Ch | 30 | Envío mi currículum vitae. | Ich schicke meinen Lebenslauf. | id=curriculum_vitae
+la entrevista | das Vorstellungsgespräch | N | 30 | Tengo una entrevista mañana. | Ich habe morgen ein Vorstellungsgespräch.
+la oferta de empleo | das Stellenangebot | Ch | 30 | Vi una oferta de empleo. | Ich sah ein Stellenangebot. | id=oferta_de_empleo
+contratar (persona) | einstellen | V | 30 | Me contrataron en abril. | Man stellte mich im April ein. | id=contratar_persona
+despedir | kündigen (Arbeitgeber) | V | 30 | Despidieron a mi colega. | Man entließ meinen Kollegen. | vt=e→i | fm=despidieron,despidió | fm=despidieron,despidió
+dimitir | kündigen (selbst) | V | 30 | Quiero dimitir. | Ich will kündigen.
+ascender | befördern | V | 30 | Me ascendieron el año pasado. | Man beförderte mich letztes Jahr. | vt=e→ie
+dirigir | leiten | V | 30 | Dirijo un equipo de cinco personas. | Ich leite ein Team von fünf Personen. | fm=dirijo,diriges,dirige,dirigimos,dirigen
+organizarse | sich organisieren | V | 30 | Me organizo bien. | Ich organisiere mich gut.
+cumplir con | einhalten | Ch | 30 | Cumplo con los plazos. | Ich halte die Fristen ein. | id=cumplir_con
+entregar a tiempo | rechtzeitig abgeben | Ch | 30 | Entrego el informe a tiempo. | Ich gebe den Bericht rechtzeitig ab. | id=entregar_a_tiempo
+tener prisa por | es eilig haben | Ch | 30 | Tengo prisa por terminar. | Ich habe es eilig, fertig zu werden. | id=tener_prisa_por
+estar de vacaciones | im Urlaub sein | Ch | 30 | Mi jefe está de vacaciones. | Mein Chef ist im Urlaub. | id=estar_de_vacaciones
+estar de baja | krankgeschrieben sein | Ch | 30 | Mi colega está de baja. | Mein Kollege ist krankgeschrieben. | id=estar_de_baja
+estar en paro | arbeitslos sein | Ch | 30 | Estoy en paro desde mayo. | Ich bin seit Mai arbeitslos. | id=estar_en_paro
+la ventaja del trabajo | der Vorteil der Arbeit | Ch | 30 | Una ventaja es el horario. | Ein Vorteil ist die Arbeitszeit. | id=ventaja_trabajo
+# ---- Meeting und Meinung (31)
+la reunión (trabajo) | die Sitzung | N | 31 | La reunión empieza a las diez. | Die Sitzung beginnt um zehn. | id=reunion_trabajo
+el orden del día | die Tagesordnung | Ch | 31 | El orden del día tiene cinco puntos. | Die Tagesordnung hat fünf Punkte. | id=orden_del_dia
+el punto | der Punkt | N | 31 | Primer punto: el presupuesto. | Erster Punkt: das Budget.
+la propuesta | der Vorschlag | N | 31 | Tengo una propuesta. | Ich habe einen Vorschlag.
+la opinión | die Meinung | N | 31 | Mi opinión es diferente. | Meine Meinung ist anders. | pl=las opiniones
+el argumento | das Argument | N | 31 | Es un buen argumento. | Es ist ein gutes Argument.
+la decisión | die Entscheidung | N | 31 | La decisión es difícil. | Die Entscheidung ist schwierig. | pl=las decisiones
+el acuerdo | die Einigung | N | 31 | Llegamos a un acuerdo. | Wir erzielten eine Einigung. | mn=estar de acuerdo = einverstanden sein.
+el desacuerdo | die Uneinigkeit | N | 31 | Hay desacuerdo en el equipo. | Im Team herrscht Uneinigkeit.
+el conflicto | der Konflikt | N | 31 | Hay un conflicto en el equipo. | Es gibt einen Konflikt im Team.
+el presupuesto (empresa) | das Budget | N | 31 | El presupuesto es pequeño. | Das Budget ist klein. | id=presupuesto_empresa
+el objetivo (empresa) | das Unternehmensziel | N | 31 | Nuestro objetivo es crecer. | Unser Ziel ist zu wachsen. | id=objetivo_empresa
+la estrategia | die Strategie | N | 31 | Necesitamos una estrategia nueva. | Wir brauchen eine neue Strategie.
+la prioridad | die Priorität | N | 31 | La prioridad es el cliente. | Die Priorität ist der Kunde. | pl=las prioridades
+la ventaja competitiva | der Wettbewerbsvorteil | Ch | 31 | Es una ventaja para la empresa. | Es ist ein Vorteil für die Firma. | id=ventaja_empresa
+el mercado (economía) | der Markt (Wirtschaft) | N | 31 | El mercado cambia rápido. | Der Markt ändert sich schnell. | id=mercado_economia
+el beneficio | der Gewinn, Nutzen | N | 31 | La empresa tiene beneficios. | Die Firma macht Gewinne.
+la pérdida | der Verlust | N | 31 | Hay pérdidas este año. | Dieses Jahr gibt es Verluste. | pl=las pérdidas
+el gasto | die Ausgabe | N | 31 | Hay que reducir gastos. | Man muss Ausgaben senken.
+reducir | senken | V | 31 | Queremos reducir los gastos. | Wir wollen die Ausgaben senken. | fm=reduzco,reduces,reduce,reducimos,reducen
+mejorar (trabajo) | verbessern | V | 31 | Queremos mejorar el servicio. | Wir wollen den Service verbessern. | id=mejorar_trabajo
+proponer (reunión) | vorschlagen | V | 31 | Propongo cambiar el horario. | Ich schlage vor, den Zeitplan zu ändern. | id=proponer_reunion | fm=propongo
+apoyar | unterstützen | V | 31 | Apoyo tu propuesta. | Ich unterstütze deinen Vorschlag.
+estar de acuerdo | einverstanden sein | Ch | 31 | Estoy de acuerdo contigo. | Ich bin mit dir einverstanden. | id=estar_de_acuerdo
+no estar de acuerdo | nicht einverstanden sein | Ch | 31 | No estoy de acuerdo. | Ich bin nicht einverstanden. | id=no_estar_de_acuerdo
+en mi opinión | meiner Meinung nach | Ch | 31 | En mi opinión, es caro. | Meiner Meinung nach ist es teuer. | id=en_mi_opinion
+a mi parecer | meines Erachtens | Ch | 31 | A mi parecer, es mejor esperar. | Meines Erachtens ist es besser zu warten. | id=a_mi_parecer
+creo que | ich glaube, dass | Ch | 31 | Creo que tienes razón. | Ich glaube, du hast Recht. | id=creo_que
+me parece que | mir scheint | Ch | 31 | Me parece que es buena idea. | Mir scheint, es ist eine gute Idee. | id=me_parece_que
+no creo que | ich glaube nicht, dass | Ch | 31 | No creo que sea posible. | Ich glaube nicht, dass es möglich ist. | id=no_creo_que
+dudo que | ich bezweifle, dass | Ch | 31 | Dudo que tengamos tiempo. | Ich bezweifle, dass wir Zeit haben. | id=dudo_que
+es importante que | es ist wichtig, dass | Ch | 31 | Es importante que llegues a tiempo. | Es ist wichtig, dass du rechtzeitig kommst. | id=es_importante_que
+es necesario que | es ist nötig, dass | Ch | 31 | Es necesario que firmes aquí. | Es ist nötig, dass du hier unterschreibst. | id=es_necesario_que
+quiero que | ich will, dass | Ch | 31 | Quiero que me ayudes. | Ich will, dass du mir hilfst. | id=quiero_que
+espero que | ich hoffe, dass | Ch | 31 | Espero que vengas mañana. | Ich hoffe, dass du morgen kommst. | id=espero_que
+ojalá | hoffentlich | Int | 31 | Ojalá tengamos suerte. | Hoffentlich haben wir Glück. | id=ojala
+la suerte | das Glück | N | 31 | Buena suerte. | Viel Glück.
+es posible que | es ist möglich, dass | Ch | 31 | Es posible que llegue tarde. | Es ist möglich, dass er zu spät kommt. | id=es_posible_que
+para que | damit | Ch | 31 | Te llamo para que lo sepas. | Ich rufe dich an, damit du es weißt. | id=para_que
+cuando (subj) | wenn (Zukunft) | Ch | 31 | Cuando llegues, llámame. | Wenn du ankommst, ruf mich an. | id=cuando_subj
+en cuanto | sobald | Ch | 31 | En cuanto llegue, te llamo. | Sobald er ankommt, rufe ich dich an. | id=en_cuanto
+hasta que | bis | Ch | 31 | Espero hasta que vengas. | Ich warte, bis du kommst. | id=hasta_que
+antes de que | bevor | Ch | 31 | Llámame antes de que salgas. | Ruf mich an, bevor du gehst. | id=antes_de_que
+a no ser que | es sei denn | Ch | 31 | Voy, a no ser que llueva. | Ich gehe, es sei denn, es regnet. | id=a_no_ser_que
+con tal de que | vorausgesetzt | Ch | 31 | Voy con tal de que vengas. | Ich gehe, vorausgesetzt, du kommst. | id=con_tal_de_que
+# ---- Freunden Rat geben (35)
+el consejo | der Rat | N | 35 | Te doy un consejo. | Ich gebe dir einen Rat. | mn=un consejo = ein Rat (Einzahl).
+aconsejar | raten | V | 35 | Te aconsejo descansar. | Ich rate dir, dich auszuruhen.
+recomendar (consejo) | empfehlen | V | 35 | Te recomiendo hablar con él. | Ich empfehle dir, mit ihm zu sprechen. | id=recomendar_consejo | fm=recomiendo
+el problema personal | das persönliche Problem | Ch | 35 | Tengo un problema personal. | Ich habe ein persönliches Problem. | id=problema_personal
+personal | persönlich | Adj | 35 | Es una cuestión personal. | Es ist eine persönliche Frage. | fm=personales
+la relación | die Beziehung | N | 35 | Tengo buena relación con mi hermano. | Ich habe eine gute Beziehung zu meinem Bruder. | pl=las relaciones
+la confianza | das Vertrauen | N | 35 | La confianza es importante. | Vertrauen ist wichtig.
+la amistad | die Freundschaft | N | 35 | La amistad es muy importante. | Freundschaft ist sehr wichtig.
+la pareja (relación) | die Partnerschaft | N | 35 | Mi pareja y yo somos felices. | Mein Partner und ich sind glücklich. | id=pareja_relacion
+la discusión | der Streit | N | 35 | Tuvimos una discusión. | Wir hatten einen Streit. | pl=las discusiones | ff=la discusión ist oft ein Streit, nicht nur eine sachliche Diskussion.
+discutir | streiten | V | 35 | Discutimos mucho. | Wir streiten viel.
+pelearse | sich streiten | V | 35 | Me peleé con mi amigo. | Ich habe mich mit meinem Freund gestritten.
+perdonar | verzeihen | V | 35 | Te perdono. | Ich verzeihe dir.
+hacer las paces | sich versöhnen | Ch | 35 | Hicimos las paces. | Wir haben uns versöhnt. | id=hacer_las_paces
+llevarse mal | sich schlecht verstehen | Ch | 35 | Me llevo mal con mi vecino. | Ich verstehe mich schlecht mit meinem Nachbarn. | id=llevarse_mal
+soportar | ertragen | V | 35 | No soporto el ruido. | Ich ertrage den Lärm nicht.
+aguantar | aushalten | V | 35 | No aguanto más. | Ich halte es nicht mehr aus.
+fiarse | vertrauen | V | 35 | No me fío de él. | Ich traue ihm nicht. | fm=me fío,fío
+la sinceridad | die Aufrichtigkeit | N | 35 | Me gusta la sinceridad. | Ich mag Aufrichtigkeit.
+sincero | aufrichtig | Adj | 35 | Sé sincero conmigo. | Sei ehrlich zu mir. | f=sincera
+honesto | ehrlich | Adj | 35 | Es una persona honesta. | Er ist ein ehrlicher Mensch. | f=honesta
+mentir | lügen | V | 35 | No me mientas. | Lüg mich nicht an. | vt=e→ie
+la mentira | die Lüge | N | 35 | Es una mentira. | Es ist eine Lüge.
+celoso | eifersüchtig | Adj | 35 | Mi hermano es celoso. | Mein Bruder ist eifersüchtig. | f=celosa
+egoísta | egoistisch | Adj | 35 | Mi primo es muy egoísta. | Mein Cousin ist sehr egoistisch. | fm=egoístas
+generoso | großzügig | Adj | 35 | Mi tío es muy generoso. | Mein Onkel ist sehr großzügig. | f=generosa
+paciente (adj) | geduldig | Adj | 35 | Sé paciente. | Sei geduldig. | fm=pacientes | id=paciente_adj
+la paciencia | die Geduld | N | 35 | Hace falta paciencia. | Man braucht Geduld.
+la ayuda | die Hilfe | N | 35 | Necesito ayuda. | Ich brauche Hilfe. | mn=la ayuda (f): el ayuda ist falsch.
+el apoyo | die Unterstützung | N | 35 | Gracias por tu apoyo. | Danke für deine Unterstützung.
+pedir ayuda | um Hilfe bitten | Ch | 35 | Pido ayuda a mi amigo. | Ich bitte meinen Freund um Hilfe. | id=pedir_ayuda
+hablar con | sprechen mit | Ch | 35 | Habla con ella. | Sprich mit ihr. | id=hablar_con
+si yo fuera tú | wenn ich du wäre | Ch | 35 | Si yo fuera tú, hablaría con él. | An deiner Stelle würde ich mit ihm sprechen. | id=si_yo_fuera_tu
+yo que tú | an deiner Stelle | Ch | 35 | Yo que tú, descansaría. | An deiner Stelle würde ich mich ausruhen. | id=yo_que_tu
+tendrías que | du müsstest | Ch | 35 | Tendrías que hablar con él. | Du müsstest mit ihm sprechen. | id=tendrias_que
+deberías | du solltest | Ch | 35 | Deberías descansar. | Du solltest dich ausruhen. | id=deberias
+por qué no | warum nicht | Ch | 35 | ¿Por qué no hablas con ella? | Warum sprichst du nicht mit ihr? | id=por_que_no
+a lo mejor | vielleicht | Ch | 35 | A lo mejor está cansado. | Vielleicht ist er müde. | id=a_lo_mejor
+puede ser | kann sein | Ch | 35 | Puede ser. | Kann sein. | id=puede_ser
+tal vez (subj) | vielleicht | Ch | 35 | Tal vez venga mañana. | Vielleicht kommt er morgen. | id=tal_vez_subj
+no te preocupes | mach dir keine Sorgen | Ch | 35 | No te preocupes, todo irá bien. | Mach dir keine Sorgen, es wird alles gut. | id=no_te_preocupes
+ánimo | Kopf hoch | Ch | 35 | ¡Ánimo! | Kopf hoch! | id=animo
+cuenta conmigo | du kannst auf mich zählen | Ch | 35 | Cuenta conmigo. | Du kannst auf mich zählen. | id=cuenta_conmigo
+# ---- Wirtschaft und Gesellschaft (30/31)
+el cargo | die Position | N | 30 | Tengo un cargo importante. | Ich habe eine wichtige Position.
+el sector | die Branche | N | 30 | Trabajo en el sector del turismo. | Ich arbeite in der Tourismusbranche. | pl=los sectores
+la industria | die Industrie | N | 30 | La industria es importante aquí. | Die Industrie ist hier wichtig.
+la fábrica | die Fabrik | N | 30 | Mi padre trabaja en una fábrica. | Mein Vater arbeitet in einer Fabrik.
+el comercio | der Handel, das Geschäft | N | 30 | El comercio abre a las diez. | Das Geschäft öffnet um zehn.
+el negocio | das Geschäft, Unternehmen | N | 30 | Tengo un negocio pequeño. | Ich habe ein kleines Geschäft.
+la inversión | die Investition | N | 31 | La inversión es grande. | Die Investition ist groß. | pl=las inversiones
+invertir | investieren | V | 31 | Quiero invertir dinero. | Ich will Geld investieren. | vt=e→ie
+ahorrar | sparen | V | 31 | Ahorro dinero cada mes. | Ich spare jeden Monat Geld.
+el ahorro | die Ersparnis | N | 31 | Tengo ahorros. | Ich habe Erspartes.
+la deuda | die Schuld (Geld) | N | 31 | Tengo una deuda con el banco. | Ich habe Schulden bei der Bank.
+el préstamo | der Kredit | N | 31 | Pido un préstamo al banco. | Ich beantrage einen Kredit bei der Bank.
+la hipoteca | die Hypothek | N | 31 | La hipoteca es cara. | Die Hypothek ist teuer.
+la economía | die Wirtschaft | N | 31 | La economía mejora. | Die Wirtschaft verbessert sich.
+la crisis | die Krise | N | 31 | Hay una crisis económica. | Es gibt eine Wirtschaftskrise. | pl=las crisis
+económico | wirtschaftlich | Adj | 31 | La situación económica es difícil. | Die wirtschaftliche Lage ist schwierig. | f=económica
+el coste | die Kosten | N | 31 | El coste es alto. | Die Kosten sind hoch. | pl=los costes
+el valor | der Wert | N | 31 | El valor es alto. | Der Wert ist hoch. | pl=los valores
+la cifra | die Zahl, Ziffer | N | 31 | Las cifras son buenas. | Die Zahlen sind gut.
+el porcentaje | der Prozentsatz | N | 31 | El porcentaje es alto. | Der Prozentsatz ist hoch.
+el dato | die Angabe, das Datum | N | 31 | Necesito más datos. | Ich brauche mehr Daten. | id=dato
+el estudio | die Studie | N | 31 | El estudio dice que sí. | Die Studie sagt ja.
+la encuesta | die Umfrage | N | 31 | Hacemos una encuesta. | Wir machen eine Umfrage.
+la noticia | die Nachricht (News) | N | 35 | Tengo una buena noticia. | Ich habe eine gute Nachricht.
+el periódico | die Zeitung | N | 35 | Leo el periódico cada día. | Ich lese jeden Tag die Zeitung.
+el artículo | der Artikel | N | 35 | Leí un artículo interesante. | Ich las einen interessanten Artikel.
+actual | aktuell | Adj | 31 | La situación actual es difícil. | Die aktuelle Lage ist schwierig. | fm=actuales | ff=actual heißt aktuell, nicht „tatsächlich“ (das ist real).
+reciente | kürzlich | Adj | 31 | Es una noticia reciente. | Es ist eine aktuelle Nachricht. | fm=recientes
+anterior | vorherig | Adj | 31 | La reunión anterior fue larga. | Das vorherige Meeting war lang. | fm=anteriores
+siguiente | folgend | Adj | 31 | El punto siguiente es el presupuesto. | Der nächste Punkt ist das Budget. | fm=siguientes
+propio | eigen | Adj | 31 | Tengo mi propio negocio. | Ich habe mein eigenes Geschäft. | f=propia
+entero | ganz | Adj | 31 | Trabajo el día entero. | Ich arbeite den ganzen Tag. | f=entera
+medio | halb, mittel | Adj | 31 | A media mañana. | Am Vormittag. | f=media
+máximo | höchst | Adj | 31 | La velocidad máxima es de cien. | Die Höchstgeschwindigkeit ist hundert. | f=máxima
+mínimo | mindest | Adj | 31 | El salario mínimo es bajo. | Der Mindestlohn ist niedrig. | f=mínima
+cierto | gewiss | Adj | 31 | Es cierto. | Das stimmt. | f=cierta
+común | gemeinsam | Adj | 31 | Tenemos un objetivo común. | Wir haben ein gemeinsames Ziel. | fm=comunes
+habitual | üblich | Adj | 31 | Es lo habitual. | Das ist üblich. | fm=habituales
+frecuente | häufig | Adj | 31 | Es un problema frecuente. | Es ist ein häufiges Problem. | fm=frecuentes
+único | einzig | Adj | 31 | Es la única solución. | Es ist die einzige Lösung. | f=única
+distinto | verschieden | Adj | 31 | Tengo una opinión distinta. | Ich habe eine andere Meinung. | f=distinta
+similar | ähnlich | Adj | 31 | Es similar al otro. | Es ist ähnlich wie das andere. | fm=similares
+parecido | ähnlich | Adj | 31 | Mi opinión es parecida. | Meine Meinung ist ähnlich. | f=parecida
+tener en cuenta | berücksichtigen | Ch | 31 | Hay que tener en cuenta el precio. | Man muss den Preis berücksichtigen. | id=tener_en_cuenta
+tener lugar | stattfinden | Ch | 31 | La reunión tiene lugar el lunes. | Das Meeting findet am Montag statt. | id=tener_lugar
+llevar a cabo | durchführen | Ch | 31 | Vamos a llevar a cabo el proyecto. | Wir werden das Projekt durchführen. | id=llevar_a_cabo
+contar con | rechnen mit | Ch | 31 | Cuento con tu ayuda. | Ich rechne mit deiner Hilfe. | id=contar_con | fm=cuento
+formar parte | dazugehören | Ch | 31 | Formo parte del equipo. | Ich gehöre zum Team. | id=formar_parte | fm=formo
+referirse a | sich beziehen auf | Ch | 31 | Me refiero al presupuesto. | Ich meine das Budget. | id=referirse_a | fm=me refiero
+tratarse de | es geht um | Ch | 31 | Se trata de un problema. | Es handelt sich um ein Problem. | id=tratarse_de | fm=se trata
+influir | beeinflussen | V | 31 | El precio influye en la decisión. | Der Preis beeinflusst die Entscheidung. | fm=influyo,influyes,influye,influimos,influyen
+afectar | betreffen | V | 31 | El cambio afecta al equipo. | Die Änderung betrifft das Team.
+provocar | auslösen | V | 31 | La crisis provoca problemas. | Die Krise löst Probleme aus.
+causar | verursachen | V | 31 | El ruido causa estrés. | Lärm verursacht Stress.
+producir | produzieren | V | 31 | La fábrica produce coches. | Die Fabrik produziert Autos. | fm=produzco,produces,produce,producimos,producen
+generar | erzeugen | V | 31 | El proyecto genera empleo. | Das Projekt schafft Arbeitsplätze.
+aparecer | erscheinen | V | 31 | El problema aparece otra vez. | Das Problem taucht wieder auf. | fm=aparezco,apareces,aparece,aparecemos,aparecen
+desaparecer | verschwinden | V | 31 | La mancha desaparece. | Der Fleck verschwindet. | fm=desaparezco,desapareces,desaparece,desaparecemos,desaparecen
+existir | existieren | V | 31 | No existe otra solución. | Es gibt keine andere Lösung.
+faltar | fehlen | V | 31 | Falta una firma. | Eine Unterschrift fehlt.
+sobrar | übrig sein | V | 31 | Sobra tiempo. | Es bleibt Zeit übrig.
+importar | wichtig sein | V | 31 | No me importa. | Es ist mir egal. | mn=me importa = es ist mir wichtig; no me importa = es macht mir nichts aus.
+interesar | interessieren | V | 31 | Me interesa el proyecto. | Das Projekt interessiert mich. | fm=interesa,interesan
+sorprender | überraschen | V | 31 | Me sorprende la noticia. | Die Nachricht überrascht mich.
+preocupar | beunruhigen | V | 31 | Me preocupa el precio. | Der Preis macht mir Sorgen.
+convenir | passen, ratsam sein | V | 31 | Me conviene el horario. | Der Zeitplan passt mir. | fm=conviene,convienen
+merecer | verdienen | V | 31 | Mereces un descanso. | Du verdienst eine Pause. | fm=merezco,mereces,merece,merecemos,merecen
+pertenecer | gehören | V | 31 | Pertenezco al equipo. | Ich gehöre zum Team. | fm=pertenezco,perteneces,pertenece,pertenecemos,pertenecen
+corresponder | zustehen | V | 31 | Me corresponde un descanso. | Mir steht eine Pause zu.
+tocar | berühren, an der Reihe sein | V | 31 | Ahora te toca a ti. | Jetzt bist du dran.
+relacionar | verbinden | V | 31 | Relaciono las dos ideas. | Ich verbinde die zwei Ideen.
+aceptar (propuesta) | annehmen | V | 31 | Acepto tu propuesta. | Ich nehme deinen Vorschlag an. | id=aceptar_propuesta
+rechazar (propuesta) | ablehnen | V | 31 | Rechazo la propuesta. | Ich lehne den Vorschlag ab. | id=rechazar_propuesta
+discrepar | anderer Meinung sein | V | 31 | Discrepo contigo. | Ich bin anderer Meinung als du.
+coincidir | übereinstimmen | V | 31 | Coincido contigo. | Ich stimme mit dir überein.
+la queja (trabajo) | die Beschwerde | N | 31 | Hay una queja del cliente. | Es gibt eine Beschwerde des Kunden. | id=queja_trabajo
+el cliente (reunión) | der Kunde | N | 31 | El cliente quiere un descuento. | Der Kunde will einen Rabatt. | id=cliente_reunion
+el director de ventas | der Vertriebsleiter | Ch | 31 | El director de ventas habla ahora. | Der Vertriebsleiter spricht jetzt. | id=director_de_ventas
+la presentación | die Präsentation | N | 31 | La presentación es mañana. | Die Präsentation ist morgen. | pl=las presentaciones
+el informe (trabajo) | der Bericht | N | 31 | Termino el informe hoy. | Ich beende den Bericht heute. | id=informe_trabajo
+el resumen | die Zusammenfassung | N | 31 | Escribo un resumen. | Ich schreibe eine Zusammenfassung. | pl=los resúmenes
+resumir | zusammenfassen | V | 31 | Voy a resumir la reunión. | Ich werde das Meeting zusammenfassen.
+la conclusión | die Schlussfolgerung | N | 31 | La conclusión es importante. | Die Schlussfolgerung ist wichtig. | pl=las conclusiones
+la sugerencia | der Vorschlag | N | 31 | Tengo una sugerencia. | Ich habe einen Vorschlag.
+la mejora | die Verbesserung | N | 31 | Hay una mejora. | Es gibt eine Verbesserung.
+el cambio de horario | die Zeitänderung | Ch | 31 | Hay un cambio de horario. | Es gibt eine Zeitänderung. | id=cambio_de_horario
+el equipo (deporte) | die Mannschaft | N | 31 | Mi equipo es el Valencia. | Meine Mannschaft ist Valencia. | id=equipo_deporte
+# ---- Persönlichkeit, Liebe, Beziehungen (35)
+tímido | schüchtern | Adj | 35 | Mi hermano es muy tímido. | Mein Bruder ist sehr schüchtern. | f=tímida
+educado | höflich | Adj | 35 | Es un chico muy educado. | Er ist ein sehr höflicher Junge. | f=educada
+maleducado | unhöflich | Adj | 35 | El cliente es maleducado. | Der Kunde ist unhöflich. | f=maleducada
+gracioso | witzig | Adj | 35 | Mi primo es muy gracioso. | Mein Cousin ist sehr witzig. | f=graciosa
+serio | ernst | Adj | 35 | Mi jefe es muy serio. | Mein Chef ist sehr ernst. | f=seria
+responsable | verantwortungsvoll | Adj | 35 | Es una persona responsable. | Er ist ein verantwortungsvoller Mensch. | fm=responsables
+inteligente | klug | Adj | 35 | Mi hija es muy inteligente. | Meine Tochter ist sehr klug. | fm=inteligentes
+curioso | neugierig | Adj | 35 | Soy muy curioso. | Ich bin sehr neugierig. | f=curiosa
+creativo | kreativ | Adj | 35 | Mi hermana es creativa. | Meine Schwester ist kreativ. | f=creativa
+ambicioso | ehrgeizig | Adj | 35 | Es una persona ambiciosa. | Er ist ein ehrgeiziger Mensch. | f=ambiciosa
+perezoso | faul | Adj | 35 | Mi gato es perezoso. | Meine Katze ist faul. | f=perezosa
+organizado | organisiert | Adj | 35 | Soy una persona organizada. | Ich bin ein organisierter Mensch. | f=organizada
+optimista | optimistisch | Adj | 35 | Soy muy optimista. | Ich bin sehr optimistisch. | fm=optimistas
+pesimista | pessimistisch | Adj | 35 | Mi padre es pesimista. | Mein Vater ist pessimistisch. | fm=pesimistas
+sensible | sensibel | Adj | 35 | Mi hermano es muy sensible. | Mein Bruder ist sehr sensibel. | fm=sensibles | ff=sensible heißt empfindsam, nicht „vernünftig“ (das ist sensato).
+sensato | vernünftig | Adj | 35 | Es una decisión sensata. | Es ist eine vernünftige Entscheidung. | f=sensata
+débil | schwach | Adj | 35 | Me siento débil. | Ich fühle mich schwach. | fm=débiles
+el amor | die Liebe | N | 35 | El amor es importante. | Liebe ist wichtig. | mn=el amor (m).
+enamorarse | sich verlieben | V | 35 | Me enamoré de ella. | Ich verliebte mich in sie.
+enamorado | verliebt | Adj | 35 | Estoy enamorado. | Ich bin verliebt. | f=enamorada
+querer a | lieben | Ch | 35 | Quiero a mi familia. | Ich liebe meine Familie. | id=querer_a
+salir con | ausgehen mit | Ch | 35 | Salgo con una chica. | Ich gehe mit einem Mädchen aus. | id=salir_con
+separarse | sich trennen | V | 35 | Se separaron el año pasado. | Sie trennten sich letztes Jahr.
+divorciarse | sich scheiden lassen | V | 35 | Mis padres se divorciaron. | Meine Eltern ließen sich scheiden.
+la boda | die Hochzeit | N | 35 | La boda es en junio. | Die Hochzeit ist im Juni.
+el matrimonio | die Ehe, das Ehepaar | N | 35 | Es un matrimonio feliz. | Es ist ein glückliches Ehepaar.
+el beso | der Kuss | N | 35 | Un beso a tu madre. | Einen Kuss an deine Mutter.
+el abrazo | die Umarmung | N | 35 | Un abrazo fuerte. | Eine feste Umarmung.
+abrazar | umarmen | V | 35 | Quiero abrazarte. | Ich möchte dich umarmen. | fm=abrazarte,abrazo
+la soledad | die Einsamkeit | N | 35 | Siento soledad. | Ich fühle mich einsam.
+la vida social | das gesellschaftliche Leben | Ch | 35 | Tengo mucha vida social. | Ich habe ein reges Sozialleben. | id=vida_social
+confiar en | vertrauen auf | Ch | 35 | Confío en ti. | Ich vertraue dir. | id=confiar_en | fm=confío

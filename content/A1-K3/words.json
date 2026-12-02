@@ -1,0 +1,2831 @@
+[
+ {
+  "id": "familia",
+  "es": "la familia",
+  "de": [
+   "die Familie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi familia vive en Alemania.",
+   "Meine Familie lebt in Deutschland."
+  ],
+  "e": "👨‍👩‍👧"
+ },
+ {
+  "id": "padre",
+  "es": "el padre",
+  "de": [
+   "der Vater"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi padre trabaja en un banco.",
+   "Mein Vater arbeitet in einer Bank."
+  ]
+ },
+ {
+  "id": "madre",
+  "es": "la madre",
+  "de": [
+   "die Mutter"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi madre es profesora.",
+   "Meine Mutter ist Lehrerin."
+  ]
+ },
+ {
+  "id": "padres",
+  "es": "los padres",
+  "de": [
+   "die Eltern"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mis padres viven en Hamburgo.",
+   "Meine Eltern leben in Hamburg."
+  ],
+  "mn": "los padres = Eltern; los papás ist die gesprochene Form."
+ },
+ {
+  "id": "hermano",
+  "es": "el hermano",
+  "de": [
+   "der Bruder"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la hermana",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hermano estudia en Madrid.",
+   "Mein Bruder studiert in Madrid."
+  ],
+  "mn": "los hermanos = Geschwister (auch gemischt)."
+ },
+ {
+  "id": "hijo",
+  "es": "el hijo",
+  "de": [
+   "der Sohn"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la hija",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un hijo.",
+   "Ich habe einen Sohn."
+  ]
+ },
+ {
+  "id": "abuelo",
+  "es": "el abuelo",
+  "de": [
+   "der Großvater"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la abuela",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi abuelo vive en casa de mis padres.",
+   "Mein Großvater lebt im Haus meiner Eltern."
+  ]
+ },
+ {
+  "id": "tio",
+  "es": "el tío",
+  "de": [
+   "der Onkel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la tía",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi tío trabaja en Madrid.",
+   "Mein Onkel arbeitet in Madrid."
+  ],
+  "mn": "tío/tía ist umgangssprachlich auch „Typ/Frau“."
+ },
+ {
+  "id": "primo",
+  "es": "el primo",
+  "de": [
+   "der Cousin"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la prima",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi primo tiene veinte años.",
+   "Mein Cousin ist zwanzig Jahre alt."
+  ]
+ },
+ {
+  "id": "marido",
+  "es": "el marido",
+  "de": [
+   "der Ehemann"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi marido es alemán.",
+   "Mein Mann ist Deutscher."
+  ],
+  "syn": "el esposo"
+ },
+ {
+  "id": "mujer",
+  "es": "la mujer",
+  "de": [
+   "die Frau, die Ehefrau"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las mujeres",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi mujer es española.",
+   "Meine Frau ist Spanierin."
+  ]
+ },
+ {
+  "id": "novio",
+  "es": "el novio",
+  "de": [
+   "der Freund (Partner)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la novia",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ana tiene novio.",
+   "Ana hat einen Freund."
+  ],
+  "mn": "novio/novia = fester Partner, nicht nur Freund."
+ },
+ {
+  "id": "nino",
+  "es": "el niño",
+  "de": [
+   "das Kind (Junge)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la niña",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El niño tiene seis años.",
+   "Der Junge ist sechs Jahre alt."
+  ]
+ },
+ {
+  "id": "chico",
+  "es": "el chico",
+  "de": [
+   "der Junge, der junge Mann"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la chica",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El chico es mi primo.",
+   "Der junge Mann ist mein Cousin."
+  ]
+ },
+ {
+  "id": "hombre",
+  "es": "el hombre",
+  "de": [
+   "der Mann"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El hombre habla con Ana.",
+   "Der Mann spricht mit Ana."
+  ]
+ },
+ {
+  "id": "persona",
+  "es": "la persona",
+  "de": [
+   "die Person"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Somos cuatro personas.",
+   "Wir sind vier Personen."
+  ],
+  "mn": "la persona ist immer weiblich, auch für Männer."
+ },
+ {
+  "id": "gente",
+  "es": "la gente",
+  "de": [
+   "die Leute"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La gente es muy simpática.",
+   "Die Leute sind sehr nett."
+  ],
+  "mn": "Singular: la gente es (nicht „son“)."
+ },
+ {
+  "id": "foto",
+  "es": "la foto",
+  "de": [
+   "das Foto"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mira la foto de mi familia.",
+   "Sieh dir das Foto meiner Familie an."
+  ],
+  "e": "📷",
+  "mn": "la foto ist weiblich (von la fotografía)."
+ },
+ {
+  "id": "perro",
+  "es": "el perro",
+  "de": [
+   "der Hund"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi perro se llama Max.",
+   "Mein Hund heißt Max."
+  ],
+  "e": "🐕"
+ },
+ {
+  "id": "gato",
+  "es": "el gato",
+  "de": [
+   "die Katze, der Kater"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi gato duerme mucho.",
+   "Meine Katze schläft viel."
+  ],
+  "e": "🐈"
+ },
+ {
+  "id": "joven",
+  "es": "joven",
+  "de": [
+   "jung"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "jóvenes"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi madre es joven.",
+   "Meine Mutter ist jung."
+  ]
+ },
+ {
+  "id": "mayor",
+  "es": "mayor",
+  "de": [
+   "älter, alt"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "mayores"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hermano mayor tiene treinta años.",
+   "Mein älterer Bruder ist dreißig."
+  ]
+ },
+ {
+  "id": "alto",
+  "es": "alto",
+  "de": [
+   "groß (Person), hoch"
+  ],
+  "wt": "Adj",
+  "f": "alta",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi padre es muy alto.",
+   "Mein Vater ist sehr groß."
+  ]
+ },
+ {
+  "id": "bajo",
+  "es": "bajo",
+  "de": [
+   "klein (Person)"
+  ],
+  "wt": "Adj",
+  "f": "baja",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi madre es baja.",
+   "Meine Mutter ist klein."
+  ]
+ },
+ {
+  "id": "guapo",
+  "es": "guapo",
+  "de": [
+   "gutaussehend, hübsch"
+  ],
+  "wt": "Adj",
+  "f": "guapa",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tu hermana es muy guapa.",
+   "Deine Schwester ist sehr hübsch."
+  ]
+ },
+ {
+  "id": "simpatico",
+  "es": "simpático",
+  "de": [
+   "nett, sympathisch"
+  ],
+  "wt": "Adj",
+  "f": "simpática",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tu primo es muy simpático.",
+   "Dein Cousin ist sehr nett."
+  ],
+  "ff": "Nicht „sympathisch“ im Sinn von Mitgefühl: simpático = nett, angenehm."
+ },
+ {
+  "id": "divertido",
+  "es": "divertido",
+  "de": [
+   "lustig"
+  ],
+  "wt": "Adj",
+  "f": "divertida",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi tía es muy divertida.",
+   "Meine Tante ist sehr lustig."
+  ]
+ },
+ {
+  "id": "tranquilo",
+  "es": "tranquilo",
+  "de": [
+   "ruhig"
+  ],
+  "wt": "Adj",
+  "f": "tranquila",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7,
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi padre es tranquilo.",
+   "Mein Vater ist ruhig."
+  ]
+ },
+ {
+  "id": "trabajador",
+  "es": "trabajador",
+  "de": [
+   "fleißig"
+  ],
+  "wt": "Adj",
+  "f": "trabajadora",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hermana es muy trabajadora.",
+   "Meine Schwester ist sehr fleißig."
+  ]
+ },
+ {
+  "id": "casado",
+  "es": "casado",
+  "de": [
+   "verheiratet"
+  ],
+  "wt": "Adj",
+  "f": "casada",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hermano está casado.",
+   "Mein Bruder ist verheiratet."
+  ]
+ },
+ {
+  "id": "soltero",
+  "es": "soltero",
+  "de": [
+   "ledig"
+  ],
+  "wt": "Adj",
+  "f": "soltera",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi primo es soltero.",
+   "Mein Cousin ist ledig."
+  ]
+ },
+ {
+  "id": "rubio",
+  "es": "rubio",
+  "de": [
+   "blond"
+  ],
+  "wt": "Adj",
+  "f": "rubia",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hermana es rubia.",
+   "Meine Schwester ist blond."
+  ]
+ },
+ {
+  "id": "moreno",
+  "es": "moreno",
+  "de": [
+   "dunkelhaarig, braun"
+  ],
+  "wt": "Adj",
+  "f": "morena",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi padre es moreno.",
+   "Mein Vater ist dunkelhaarig."
+  ]
+ },
+ {
+  "id": "delgado",
+  "es": "delgado",
+  "de": [
+   "schlank"
+  ],
+  "wt": "Adj",
+  "f": "delgada",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hermano es alto y delgado.",
+   "Mein Bruder ist groß und schlank."
+  ]
+ },
+ {
+  "id": "cansado",
+  "es": "cansado",
+  "de": [
+   "müde"
+  ],
+  "wt": "Adj",
+  "f": "cansada",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi padre está cansado.",
+   "Mein Vater ist müde."
+  ]
+ },
+ {
+  "id": "contento",
+  "es": "contento",
+  "de": [
+   "zufrieden, froh"
+  ],
+  "wt": "Adj",
+  "f": "contenta",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy muy contento.",
+   "Ich bin sehr froh."
+  ]
+ },
+ {
+  "id": "feliz",
+  "es": "feliz",
+  "de": [
+   "glücklich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "felices"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi madre está muy feliz.",
+   "Meine Mutter ist sehr glücklich."
+  ]
+ },
+ {
+  "id": "pelo",
+  "es": "el pelo",
+  "de": [
+   "die Haare"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hermana tiene el pelo rubio.",
+   "Meine Schwester hat blonde Haare."
+  ],
+  "mn": "el pelo = Haar, Singular."
+ },
+ {
+  "id": "ojos",
+  "es": "los ojos",
+  "de": [
+   "die Augen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene los ojos azules.",
+   "Er hat blaue Augen."
+  ]
+ },
+ {
+  "id": "rojo",
+  "es": "rojo",
+  "de": [
+   "rot"
+  ],
+  "wt": "Adj",
+  "f": "roja",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7,
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La casa es roja.",
+   "Das Haus ist rot."
+  ]
+ },
+ {
+  "id": "verde",
+  "es": "verde",
+  "de": [
+   "grün"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "verdes"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7,
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La puerta es verde.",
+   "Die Tür ist grün."
+  ]
+ },
+ {
+  "id": "amarillo",
+  "es": "amarillo",
+  "de": [
+   "gelb"
+  ],
+  "wt": "Adj",
+  "f": "amarilla",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7,
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El sofá es amarillo.",
+   "Das Sofa ist gelb."
+  ]
+ },
+ {
+  "id": "negro",
+  "es": "negro",
+  "de": [
+   "schwarz"
+  ],
+  "wt": "Adj",
+  "f": "negra",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7,
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El gato es negro.",
+   "Der Kater ist schwarz."
+  ]
+ },
+ {
+  "id": "gris",
+  "es": "gris",
+  "de": [
+   "grau"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "grises"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7,
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El perro es gris.",
+   "Der Hund ist grau."
+  ]
+ },
+ {
+  "id": "llevarse_bien",
+  "es": "llevarse bien",
+  "de": [
+   "sich gut verstehen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me llevo bien con mi hermano.",
+   "Ich verstehe mich gut mit meinem Bruder."
+  ]
+ },
+ {
+  "id": "parecerse",
+  "es": "parecerse",
+  "de": [
+   "ähneln"
+  ],
+  "wt": "V",
+  "forms": [
+   "parezco",
+   "pareces",
+   "parece",
+   "parecemos",
+   "parecéis",
+   "parecen"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me parezco a mi padre.",
+   "Ich ähnele meinem Vater."
+  ]
+ },
+ {
+  "id": "vivir_con",
+  "es": "vivir con",
+  "de": [
+   "wohnen mit"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vivo con mi mujer.",
+   "Ich wohne mit meiner Frau."
+  ]
+ },
+ {
+  "id": "con_quien",
+  "es": "con quién",
+  "de": [
+   "mit wem"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Con quién vives?",
+   "Mit wem wohnst du?"
+  ]
+ },
+ {
+  "id": "quien_es",
+  "es": "quién es",
+  "de": [
+   "wer ist das"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Quién es esa chica?",
+   "Wer ist dieses Mädchen?"
+  ]
+ },
+ {
+  "id": "como_es",
+  "es": "cómo es",
+  "de": [
+   "wie ist er/sie/es"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7,
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Cómo es tu hermano?",
+   "Wie ist dein Bruder?"
+  ]
+ },
+ {
+  "id": "habitacion",
+  "es": "la habitación",
+  "de": [
+   "das Zimmer"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las habitaciones",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi habitación es muy pequeña.",
+   "Mein Zimmer ist sehr klein."
+  ],
+  "mn": "la habitación = Zimmer, oft das Schlafzimmer."
+ },
+ {
+  "id": "dormitorio",
+  "es": "el dormitorio",
+  "de": [
+   "das Schlafzimmer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El dormitorio tiene una cama grande.",
+   "Das Schlafzimmer hat ein großes Bett."
+  ]
+ },
+ {
+  "id": "salon",
+  "es": "el salón",
+  "de": [
+   "das Wohnzimmer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los salones",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El salón es muy luminoso.",
+   "Das Wohnzimmer ist sehr hell."
+  ]
+ },
+ {
+  "id": "cocina",
+  "es": "la cocina (cocina)",
+  "de": [
+   "die Küche"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cocina tiene una mesa.",
+   "Die Küche hat einen Tisch."
+  ]
+ },
+ {
+  "id": "balcon",
+  "es": "el balcón",
+  "de": [
+   "der Balkon"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los balcones",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El balcón es pequeño.",
+   "Der Balkon ist klein."
+  ]
+ },
+ {
+  "id": "jardin",
+  "es": "el jardín",
+  "de": [
+   "der Garten"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los jardines",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La casa tiene jardín.",
+   "Das Haus hat einen Garten."
+  ]
+ },
+ {
+  "id": "sofa",
+  "es": "el sofá",
+  "de": [
+   "das Sofa"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El sofá es nuevo.",
+   "Das Sofa ist neu."
+  ],
+  "e": "🛋️"
+ },
+ {
+  "id": "silla",
+  "es": "la silla",
+  "de": [
+   "der Stuhl"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay cuatro sillas.",
+   "Es gibt vier Stühle."
+  ]
+ },
+ {
+  "id": "armario",
+  "es": "el armario",
+  "de": [
+   "der Schrank"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El armario es muy grande.",
+   "Der Schrank ist sehr groß."
+  ]
+ },
+ {
+  "id": "lampara",
+  "es": "la lámpara",
+  "de": [
+   "die Lampe"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La lámpara está encima de la mesa.",
+   "Die Lampe ist über dem Tisch."
+  ]
+ },
+ {
+  "id": "ventana",
+  "es": "la ventana",
+  "de": [
+   "das Fenster"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ventana es muy grande.",
+   "Das Fenster ist sehr groß."
+  ]
+ },
+ {
+  "id": "pared",
+  "es": "la pared",
+  "de": [
+   "die Wand"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las paredes",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La pared es blanca.",
+   "Die Wand ist weiß."
+  ]
+ },
+ {
+  "id": "suelo",
+  "es": "el suelo",
+  "de": [
+   "der Boden"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El suelo es de madera.",
+   "Der Boden ist aus Holz."
+  ]
+ },
+ {
+  "id": "madera",
+  "es": "la madera",
+  "de": [
+   "das Holz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La mesa es de madera.",
+   "Der Tisch ist aus Holz."
+  ]
+ },
+ {
+  "id": "frigorifico",
+  "es": "el frigorífico",
+  "de": [
+   "der Kühlschrank"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El frigorífico es nuevo.",
+   "Der Kühlschrank ist neu."
+  ],
+  "syn": "la nevera"
+ },
+ {
+  "id": "lavadora",
+  "es": "la lavadora",
+  "de": [
+   "die Waschmaschine"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una lavadora en el baño.",
+   "Es gibt eine Waschmaschine im Bad."
+  ]
+ },
+ {
+  "id": "ducha",
+  "es": "la ducha",
+  "de": [
+   "die Dusche"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El baño tiene ducha.",
+   "Das Bad hat eine Dusche."
+  ]
+ },
+ {
+  "id": "espejo",
+  "es": "el espejo",
+  "de": [
+   "der Spiegel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un espejo en el baño.",
+   "Im Bad gibt es einen Spiegel."
+  ]
+ },
+ {
+  "id": "television",
+  "es": "la televisión",
+  "de": [
+   "der Fernseher, das Fernsehen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las televisiones",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La televisión está en el salón.",
+   "Der Fernseher ist im Wohnzimmer."
+  ],
+  "syn": "la tele"
+ },
+ {
+  "id": "alquiler",
+  "es": "el alquiler",
+  "de": [
+   "die Miete"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los alquileres",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El alquiler es muy caro.",
+   "Die Miete ist sehr teuer."
+  ]
+ },
+ {
+  "id": "vecino",
+  "es": "el vecino",
+  "de": [
+   "der Nachbar"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la vecina",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi vecino es muy simpático.",
+   "Mein Nachbar ist sehr nett."
+  ]
+ },
+ {
+  "id": "edificio",
+  "es": "el edificio",
+  "de": [
+   "das Gebäude"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El edificio es antiguo.",
+   "Das Gebäude ist alt."
+  ],
+  "ff": "el edificio = Gebäude, nicht „Edifice“."
+ },
+ {
+  "id": "barrio",
+  "es": "el barrio",
+  "de": [
+   "das Viertel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi barrio es muy tranquilo.",
+   "Mein Viertel ist sehr ruhig."
+  ]
+ },
+ {
+  "id": "vista",
+  "es": "la vista",
+  "de": [
+   "die Aussicht"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso tiene muy buena vista.",
+   "Die Wohnung hat eine sehr gute Aussicht."
+  ]
+ },
+ {
+  "id": "luz",
+  "es": "la luz",
+  "de": [
+   "das Licht"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las luces",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La habitación tiene mucha luz.",
+   "Das Zimmer hat viel Licht."
+  ]
+ },
+ {
+  "id": "luminoso",
+  "es": "luminoso",
+  "de": [
+   "hell"
+  ],
+  "wt": "Adj",
+  "f": "luminosa",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El salón es muy luminoso.",
+   "Das Wohnzimmer ist sehr hell."
+  ]
+ },
+ {
+  "id": "amplio",
+  "es": "amplio",
+  "de": [
+   "geräumig"
+  ],
+  "wt": "Adj",
+  "f": "amplia",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso es amplio.",
+   "Die Wohnung ist geräumig."
+  ]
+ },
+ {
+  "id": "antiguo",
+  "es": "antiguo",
+  "de": [
+   "alt (Gebäude, Möbel)"
+  ],
+  "wt": "Adj",
+  "f": "antigua",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El edificio es antiguo.",
+   "Das Gebäude ist alt."
+  ],
+  "mn": "antiguo = historisch alt; viejo = abgenutzt, alt."
+ },
+ {
+  "id": "viejo",
+  "es": "viejo",
+  "de": [
+   "alt"
+  ],
+  "wt": "Adj",
+  "f": "vieja",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El sofá es viejo.",
+   "Das Sofa ist alt."
+  ]
+ },
+ {
+  "id": "moderno",
+  "es": "moderno",
+  "de": [
+   "modern"
+  ],
+  "wt": "Adj",
+  "f": "moderna",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cocina es moderna.",
+   "Die Küche ist modern."
+  ]
+ },
+ {
+  "id": "comodo",
+  "es": "cómodo",
+  "de": [
+   "bequem"
+  ],
+  "wt": "Adj",
+  "f": "cómoda",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El sofá es muy cómodo.",
+   "Das Sofa ist sehr bequem."
+  ]
+ },
+ {
+  "id": "ruidoso",
+  "es": "ruidoso",
+  "de": [
+   "laut"
+  ],
+  "wt": "Adj",
+  "f": "ruidosa",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La calle es ruidosa.",
+   "Die Straße ist laut."
+  ]
+ },
+ {
+  "id": "barato",
+  "es": "barato",
+  "de": [
+   "billig"
+  ],
+  "wt": "Adj",
+  "f": "barata",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso es barato.",
+   "Die Wohnung ist günstig."
+  ]
+ },
+ {
+  "id": "caro",
+  "es": "caro",
+  "de": [
+   "teuer"
+  ],
+  "wt": "Adj",
+  "f": "cara",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El alquiler es caro.",
+   "Die Miete ist teuer."
+  ]
+ },
+ {
+  "id": "largo",
+  "es": "largo",
+  "de": [
+   "lang"
+  ],
+  "wt": "Adj",
+  "f": "larga",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La calle es larga.",
+   "Die Straße ist lang."
+  ],
+  "ff": "Nicht „groß“ (engl. large): largo = lang. Groß heißt grande."
+ },
+ {
+  "id": "corto",
+  "es": "corto",
+  "de": [
+   "kurz"
+  ],
+  "wt": "Adj",
+  "f": "corta",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La mesa es corta.",
+   "Der Tisch ist kurz."
+  ]
+ },
+ {
+  "id": "alquilar",
+  "es": "alquilar",
+  "de": [
+   "mieten, vermieten"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Alquilo un piso en el centro.",
+   "Ich miete eine Wohnung im Zentrum."
+  ]
+ },
+ {
+  "id": "compartir",
+  "es": "compartir",
+  "de": [
+   "teilen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Comparto el piso con Ana.",
+   "Ich teile die Wohnung mit Ana."
+  ]
+ },
+ {
+  "id": "cocinar",
+  "es": "cocinar",
+  "de": [
+   "kochen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cocino en casa.",
+   "Ich koche zuhause."
+  ]
+ },
+ {
+  "id": "limpiar",
+  "es": "limpiar",
+  "de": [
+   "putzen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Limpio la cocina.",
+   "Ich putze die Küche."
+  ]
+ },
+ {
+  "id": "encima_de",
+  "es": "encima de",
+  "de": [
+   "auf, über"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La lámpara está encima de la mesa.",
+   "Die Lampe ist über dem Tisch."
+  ]
+ },
+ {
+  "id": "debajo_de",
+  "es": "debajo de",
+  "de": [
+   "unter"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El gato está debajo de la mesa.",
+   "Die Katze ist unter dem Tisch."
+  ]
+ },
+ {
+  "id": "dentro_de",
+  "es": "dentro de",
+  "de": [
+   "in, innerhalb"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los zapatos están dentro del armario.",
+   "Die Schuhe sind im Schrank."
+  ]
+ },
+ {
+  "id": "fuera_de",
+  "es": "fuera de",
+  "de": [
+   "außerhalb"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El perro está fuera de la casa.",
+   "Der Hund ist außerhalb des Hauses."
+  ]
+ },
+ {
+  "id": "a_la_derecha_de",
+  "es": "a la derecha de",
+  "de": [
+   "rechts von"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El sofá está a la derecha de la ventana.",
+   "Das Sofa ist rechts vom Fenster."
+  ]
+ },
+ {
+  "id": "a_la_izquierda_de",
+  "es": "a la izquierda de",
+  "de": [
+   "links von"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La mesa está a la izquierda del sofá.",
+   "Der Tisch ist links vom Sofa."
+  ]
+ },
+ {
+  "id": "zapato",
+  "es": "el zapato",
+  "de": [
+   "der Schuh"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los zapatos están en el armario.",
+   "Die Schuhe sind im Schrank."
+  ],
+  "e": "👞"
+ },
+ {
+  "id": "por_que",
+  "es": "por qué",
+  "de": [
+   "warum"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7,
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Por qué vives en Madrid?",
+   "Warum wohnst du in Madrid?"
+  ],
+  "mn": "por qué (Frage) getrennt, porque (weil) zusammen."
+ },
+ {
+  "id": "cuanto_tiempo",
+  "es": "cuánto tiempo",
+  "de": [
+   "wie lange"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Cuánto tiempo vives aquí?",
+   "Wie lange wohnst du hier?"
+  ]
+ },
+ {
+  "id": "algo",
+  "es": "algo",
+  "de": [
+   "etwas"
+  ],
+  "wt": "Pron",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Quieres algo?",
+   "Willst du etwas?"
+  ]
+ },
+ {
+  "id": "nada",
+  "es": "nada",
+  "de": [
+   "nichts"
+  ],
+  "wt": "Pron",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tengo nada.",
+   "Ich habe nichts."
+  ],
+  "mn": "No … nada: doppelte Verneinung ist im Spanischen richtig."
+ },
+ {
+  "id": "nadie",
+  "es": "nadie",
+  "de": [
+   "niemand"
+  ],
+  "wt": "Pron",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Aquí no vive nadie.",
+   "Hier wohnt niemand."
+  ],
+  "mn": "No … nadie."
+ },
+ {
+  "id": "alguien",
+  "es": "alguien",
+  "de": [
+   "jemand"
+  ],
+  "wt": "Pron",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Hay alguien en casa?",
+   "Ist jemand zuhause?"
+  ]
+ },
+ {
+  "id": "ninguno",
+  "es": "ninguno",
+  "de": [
+   "kein(er)"
+  ],
+  "wt": "Pron",
+  "f": "ninguna",
+  "forms": [
+   "ningún"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No hay ninguna silla.",
+   "Es gibt keinen Stuhl."
+  ],
+  "mn": "Vor männlichem Nomen: ningún."
+ },
+ {
+  "id": "ademas",
+  "es": "además",
+  "de": [
+   "außerdem"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es barato y además es bonito.",
+   "Es ist günstig und außerdem schön."
+  ]
+ },
+ {
+  "id": "entonces",
+  "es": "entonces",
+  "de": [
+   "dann, also"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es caro, entonces no quiero el piso.",
+   "Es ist teuer, also will ich die Wohnung nicht."
+  ]
+ },
+ {
+  "id": "por_eso",
+  "es": "por eso",
+  "de": [
+   "deshalb"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es ruidoso, por eso no duermo.",
+   "Es ist laut, deshalb schlafe ich nicht."
+  ]
+ },
+ {
+  "id": "pues",
+  "es": "pues",
+  "de": [
+   "also, nun"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pues, no sé.",
+   "Nun, ich weiß nicht."
+  ]
+ },
+ {
+  "id": "ni",
+  "es": "ni",
+  "de": [
+   "weder, noch, nicht einmal"
+  ],
+  "wt": "Konj",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tengo ni sofá ni sillas.",
+   "Ich habe weder Sofa noch Stühle."
+  ]
+ },
+ {
+  "id": "asi",
+  "es": "así",
+  "de": [
+   "so"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es así.",
+   "Es ist so."
+  ]
+ },
+ {
+  "id": "mismo",
+  "es": "mismo",
+  "de": [
+   "selbst, gleich"
+  ],
+  "wt": "Adj",
+  "f": "misma",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vivimos en el mismo piso.",
+   "Wir wohnen in derselben Wohnung."
+  ]
+ },
+ {
+  "id": "cada",
+  "es": "cada",
+  "de": [
+   "jede(r)"
+  ],
+  "wt": "Adj",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cada habitación tiene una ventana.",
+   "Jedes Zimmer hat ein Fenster."
+  ],
+  "mn": "cada ändert sich nie: cada día, cada casa."
+ },
+ {
+  "id": "solo",
+  "es": "solo",
+  "de": [
+   "nur, allein"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vivo solo.",
+   "Ich wohne allein."
+  ],
+  "mn": "solo ohne Akzent ist heute üblich."
+ },
+ {
+  "id": "companero_de_piso",
+  "es": "el compañero de piso",
+  "de": [
+   "der Mitbewohner"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la compañera de piso",
+  "pl": "los compañeros de piso",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi compañero de piso es de Madrid.",
+   "Mein Mitbewohner ist aus Madrid."
+  ]
+ },
+ {
+  "id": "companero",
+  "es": "el compañero",
+  "de": [
+   "der Kollege, Mitschüler"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la compañera",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi compañero trabaja en la oficina.",
+   "Mein Kollege arbeitet im Büro."
+  ]
+ },
+ {
+  "id": "pareja",
+  "es": "la pareja",
+  "de": [
+   "der Partner, die Partnerin, das Paar"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi pareja es muy simpática.",
+   "Mein Partner ist sehr nett."
+  ],
+  "mn": "la pareja ist immer weiblich, auch für einen Mann."
+ },
+ {
+  "id": "bebe",
+  "es": "el bebé",
+  "de": [
+   "das Baby"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El bebé duerme.",
+   "Das Baby schläft."
+  ],
+  "e": "👶"
+ },
+ {
+  "id": "nieto",
+  "es": "el nieto",
+  "de": [
+   "der Enkel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la nieta",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi abuela tiene tres nietos.",
+   "Meine Oma hat drei Enkel."
+  ]
+ },
+ {
+  "id": "sobrino",
+  "es": "el sobrino",
+  "de": [
+   "der Neffe"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la sobrina",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   7
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi sobrino tiene cinco años.",
+   "Mein Neffe ist fünf Jahre alt."
+  ]
+ },
+ {
+  "id": "cuarto",
+  "es": "el cuarto",
+  "de": [
+   "das Zimmer, der Raum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cuarto de baño es pequeño.",
+   "Das Badezimmer ist klein."
+  ],
+  "syn": "la habitación"
+ },
+ {
+  "id": "libro",
+  "es": "el libro",
+  "de": [
+   "das Buch"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un libro encima de la mesa.",
+   "Ein Buch liegt auf dem Tisch."
+  ],
+  "e": "📖",
+  "ff": "el libro = Buch; die Bibliothek heißt la biblioteca, nicht „Librería“ (das ist die Buchhandlung)."
+ },
+ {
+  "id": "estanteria",
+  "es": "la estantería",
+  "de": [
+   "das Regal"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los libros están en la estantería.",
+   "Die Bücher stehen im Regal."
+  ]
+ },
+ {
+  "id": "cuadro",
+  "es": "el cuadro",
+  "de": [
+   "das Bild"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cuadro está en la pared.",
+   "Das Bild hängt an der Wand."
+  ]
+ },
+ {
+  "id": "cortina",
+  "es": "la cortina",
+  "de": [
+   "der Vorhang"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cortina es azul.",
+   "Der Vorhang ist blau."
+  ]
+ },
+ {
+  "id": "horno",
+  "es": "el horno",
+  "de": [
+   "der Ofen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cocina tiene horno.",
+   "Die Küche hat einen Ofen."
+  ]
+ },
+ {
+  "id": "ruido",
+  "es": "el ruido",
+  "de": [
+   "der Lärm"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay mucho ruido en la calle.",
+   "Auf der Straße ist viel Lärm."
+  ]
+ },
+ {
+  "id": "abierto",
+  "es": "abierto",
+  "de": [
+   "offen"
+  ],
+  "wt": "Adj",
+  "f": "abierta",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ventana está abierta.",
+   "Das Fenster ist offen."
+  ]
+ },
+ {
+  "id": "cerrado",
+  "es": "cerrado",
+  "de": [
+   "geschlossen"
+  ],
+  "wt": "Adj",
+  "f": "cerrada",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La puerta está cerrada.",
+   "Die Tür ist geschlossen."
+  ]
+ },
+ {
+  "id": "libre",
+  "es": "libre",
+  "de": [
+   "frei"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "libres"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La habitación está libre.",
+   "Das Zimmer ist frei."
+  ]
+ },
+ {
+  "id": "ocupado",
+  "es": "ocupado",
+  "de": [
+   "besetzt, beschäftigt"
+  ],
+  "wt": "Adj",
+  "f": "ocupada",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El baño está ocupado.",
+   "Das Bad ist besetzt."
+  ]
+ },
+ {
+  "id": "facil",
+  "es": "fácil",
+  "de": [
+   "einfach, leicht"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "fáciles"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El español no es fácil.",
+   "Spanisch ist nicht einfach."
+  ]
+ },
+ {
+  "id": "dificil",
+  "es": "difícil",
+  "de": [
+   "schwierig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "difíciles"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es difícil hablar rápido.",
+   "Es ist schwierig, schnell zu sprechen."
+  ]
+ },
+ {
+  "id": "importante",
+  "es": "importante",
+  "de": [
+   "wichtig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "importantes"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La familia es muy importante.",
+   "Die Familie ist sehr wichtig."
+  ]
+ },
+ {
+  "id": "interesante",
+  "es": "interesante",
+  "de": [
+   "interessant"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "interesantes"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El barrio es muy interesante.",
+   "Das Viertel ist sehr interessant."
+  ]
+ },
+ {
+  "id": "diferente",
+  "es": "diferente",
+  "de": [
+   "verschieden"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "diferentes"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi hermano es diferente.",
+   "Mein Bruder ist anders."
+  ]
+ },
+ {
+  "id": "igual",
+  "es": "igual",
+  "de": [
+   "gleich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "iguales"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los pisos son iguales.",
+   "Die Wohnungen sind gleich."
+  ]
+ },
+ {
+  "id": "bastante",
+  "es": "bastante",
+  "de": [
+   "ziemlich, genug"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso es bastante caro.",
+   "Die Wohnung ist ziemlich teuer."
+  ]
+ },
+ {
+  "id": "demasiado",
+  "es": "demasiado",
+  "de": [
+   "zu, zu viel"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K3",
+  "scen": [
+   8
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso es demasiado pequeño.",
+   "Die Wohnung ist zu klein."
+  ]
+ }
+]

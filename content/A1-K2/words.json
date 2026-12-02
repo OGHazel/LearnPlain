@@ -1,0 +1,3225 @@
+[
+ {
+  "id": "llave",
+  "es": "la llave",
+  "de": [
+   "der Schlüssel"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Aquí tiene la llave.",
+   "Hier ist der Schlüssel."
+  ],
+  "e": "🔑"
+ },
+ {
+  "id": "piso",
+  "es": "el piso",
+  "de": [
+   "die Wohnung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4,
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi piso tiene dos baños.",
+   "Meine Wohnung hat zwei Bäder."
+  ],
+  "e": "🏢",
+  "mn": "In Spanien ist el piso die Wohnung, nicht das Stockwerk."
+ },
+ {
+  "id": "apartamento",
+  "es": "el apartamento",
+  "de": [
+   "das Apartment"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El apartamento es muy grande.",
+   "Das Apartment ist sehr groß."
+  ]
+ },
+ {
+  "id": "grande",
+  "es": "grande",
+  "de": [
+   "groß"
+  ],
+  "wt": "Adj",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cama es grande.",
+   "Das Bett ist groß."
+  ]
+ },
+ {
+  "id": "pequeno",
+  "es": "pequeño",
+  "de": [
+   "klein"
+  ],
+  "wt": "Adj",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4,
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El baño es pequeño.",
+   "Das Bad ist klein."
+  ]
+ },
+ {
+  "id": "reserva",
+  "es": "la reserva",
+  "de": [
+   "die Reservierung, die Buchung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Tengo una reserva a nombre de Jonas.",
+   "Ich habe eine Reservierung auf den Namen Jonas."
+  ],
+  "ff": "Nicht „Reserve“: la reserva heißt Buchung."
+ },
+ {
+  "id": "pasaporte",
+  "es": "el pasaporte",
+  "de": [
+   "der Reisepass"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Necesito su pasaporte, por favor.",
+   "Ich brauche Ihren Reisepass, bitte."
+  ]
+ },
+ {
+  "id": "documento",
+  "es": "el documento",
+  "de": [
+   "das Dokument, der Ausweis"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero ver su documento.",
+   "Ich möchte Ihren Ausweis sehen."
+  ]
+ },
+ {
+  "id": "bano",
+  "es": "el baño",
+  "de": [
+   "das Bad, die Toilette"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El baño es pequeño.",
+   "Das Bad ist klein."
+  ],
+  "mn": "baño heißt auch die Toilette: ¿Dónde está el baño? ist die wichtigste Frage unterwegs."
+ },
+ {
+  "id": "cama",
+  "es": "la cama",
+  "de": [
+   "das Bett"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cama es muy grande.",
+   "Das Bett ist sehr groß."
+  ],
+  "e": "🛏️"
+ },
+ {
+  "id": "toalla",
+  "es": "la toalla",
+  "de": [
+   "das Handtuch"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito una toalla, por favor.",
+   "Ich brauche ein Handtuch, bitte."
+  ]
+ },
+ {
+  "id": "wifi",
+  "es": "el wifi",
+  "de": [
+   "das WLAN"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "¿Hay wifi en el piso?",
+   "Gibt es WLAN in der Wohnung?"
+  ],
+  "mn": "Sprich: „uifi“, nicht „weifei“."
+ },
+ {
+  "id": "contrasena",
+  "es": "la contraseña",
+  "de": [
+   "das Passwort"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "¿Cuál es la contraseña del wifi?",
+   "Wie ist das WLAN-Passwort?"
+  ],
+  "mn": "Auch das ñ nicht vergessen: contraseña."
+ },
+ {
+  "id": "ascensor",
+  "es": "el ascensor",
+  "de": [
+   "der Aufzug"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ascensor es pequeño.",
+   "Der Aufzug ist klein."
+  ]
+ },
+ {
+  "id": "escalera",
+  "es": "la escalera",
+  "de": [
+   "die Treppe"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las escaleras",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tomo la escalera.",
+   "Ich nehme die Treppe."
+  ]
+ },
+ {
+  "id": "planta",
+  "es": "la planta",
+  "de": [
+   "das Stockwerk"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso está en la tercera planta.",
+   "Die Wohnung liegt im dritten Stock."
+  ]
+ },
+ {
+  "id": "primero",
+  "es": "primero",
+  "de": [
+   "erste(r)"
+  ],
+  "wt": "Adj",
+  "f": "primera",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Vivo en la primera planta.",
+   "Ich wohne im ersten Stock."
+  ]
+ },
+ {
+  "id": "segundo",
+  "es": "segundo",
+  "de": [
+   "zweite(r)"
+  ],
+  "wt": "Adj",
+  "f": "segunda",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Mi piso es el segundo.",
+   "Meine Wohnung ist die zweite."
+  ]
+ },
+ {
+  "id": "tercero",
+  "es": "tercero",
+  "de": [
+   "dritte(r)"
+  ],
+  "wt": "Adj",
+  "f": "tercera",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es la tercera calle.",
+   "Es ist die dritte Straße."
+  ],
+  "mn": "Vor männlichen Nomen wird es zu tercer: el tercer piso."
+ },
+ {
+  "id": "aire_acondicionado",
+  "es": "el aire acondicionado",
+  "de": [
+   "die Klimaanlage"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El piso tiene aire acondicionado.",
+   "Die Wohnung hat eine Klimaanlage."
+  ],
+  "e": "❄️"
+ },
+ {
+  "id": "calefaccion",
+  "es": "la calefacción",
+  "de": [
+   "die Heizung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La calefacción es muy buena.",
+   "Die Heizung ist sehr gut."
+  ]
+ },
+ {
+  "id": "llegada",
+  "es": "la llegada",
+  "de": [
+   "die Ankunft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las llegadas",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La llegada es a las cuatro.",
+   "Die Ankunft ist um vier."
+  ]
+ },
+ {
+  "id": "salida",
+  "es": "la salida",
+  "de": [
+   "der Ausgang, die Abreise"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las salidas",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4,
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La salida es el domingo.",
+   "Die Abreise ist am Sonntag."
+  ]
+ },
+ {
+  "id": "equipaje",
+  "es": "el equipaje",
+  "de": [
+   "das Gepäck"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo mucho equipaje.",
+   "Ich habe viel Gepäck."
+  ],
+  "mn": "Nur Singular: el equipaje, nie „die Equipajes“."
+ },
+ {
+  "id": "maleta",
+  "es": "la maleta",
+  "de": [
+   "der Koffer"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi maleta es muy grande.",
+   "Mein Koffer ist sehr groß."
+  ],
+  "e": "🧳"
+ },
+ {
+  "id": "huesped",
+  "es": "el huésped",
+  "de": [
+   "der Gast"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los huéspedes",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Soy el huésped del piso.",
+   "Ich bin der Gast der Wohnung."
+  ]
+ },
+ {
+  "id": "dueno",
+  "es": "el dueño",
+  "de": [
+   "der Besitzer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la dueña",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El dueño habla alemán.",
+   "Der Besitzer spricht Deutsch."
+  ]
+ },
+ {
+  "id": "anfitrion",
+  "es": "el anfitrión",
+  "de": [
+   "der Gastgeber"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la anfitriona",
+  "pl": "los anfitriones",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Soy tu anfitrión.",
+   "Ich bin dein Gastgeber."
+  ]
+ },
+ {
+  "id": "aparcamiento",
+  "es": "el aparcamiento",
+  "de": [
+   "der Parkplatz"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "¿Hay aparcamiento aquí?",
+   "Gibt es hier einen Parkplatz?"
+  ]
+ },
+ {
+  "id": "coche",
+  "es": "el coche",
+  "de": [
+   "das Auto"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4,
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un coche pequeño.",
+   "Ich habe ein kleines Auto."
+  ],
+  "e": "🚗",
+  "syn": "el carro (Lat.am.)"
+ },
+ {
+  "id": "fianza",
+  "es": "la fianza",
+  "de": [
+   "die Kaution"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La fianza son cien euros.",
+   "Die Kaution beträgt hundert Euro."
+  ]
+ },
+ {
+  "id": "llegar",
+  "es": "llegar",
+  "de": [
+   "ankommen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4,
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llego a las cuatro.",
+   "Ich komme um vier an."
+  ],
+  "mn": "Mit a: llegar a Valencia."
+ },
+ {
+  "id": "abrir",
+  "es": "abrir",
+  "de": [
+   "öffnen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Abro la puerta con la llave.",
+   "Ich öffne die Tür mit dem Schlüssel."
+  ]
+ },
+ {
+  "id": "cerrar",
+  "es": "cerrar",
+  "de": [
+   "schließen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cierro la puerta.",
+   "Ich schließe die Tür."
+  ]
+ },
+ {
+  "id": "puerta",
+  "es": "la puerta",
+  "de": [
+   "die Tür"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La puerta es azul.",
+   "Die Tür ist blau."
+  ]
+ },
+ {
+  "id": "necesitar",
+  "es": "necesitar",
+  "de": [
+   "brauchen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Necesito una toalla.",
+   "Ich brauche ein Handtuch."
+  ]
+ },
+ {
+  "id": "dar",
+  "es": "dar",
+  "de": [
+   "geben"
+  ],
+  "wt": "V",
+  "forms": [
+   "doy",
+   "das",
+   "da",
+   "damos",
+   "dais",
+   "dan"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Me das la llave?",
+   "Gibst du mir den Schlüssel?"
+  ],
+  "mn": "Nur die 1. Person ist unregelmäßig: doy."
+ },
+ {
+  "id": "mostrar",
+  "es": "mostrar",
+  "de": [
+   "zeigen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te muestro el piso.",
+   "Ich zeige dir die Wohnung."
+  ]
+ },
+ {
+  "id": "entrar",
+  "es": "entrar",
+  "de": [
+   "eintreten, hineingehen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Entro en el piso.",
+   "Ich gehe in die Wohnung."
+  ]
+ },
+ {
+  "id": "dejar",
+  "es": "dejar",
+  "de": [
+   "lassen, hinlegen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dejo la maleta aquí.",
+   "Ich lasse den Koffer hier."
+  ]
+ },
+ {
+  "id": "esperar",
+  "es": "esperar",
+  "de": [
+   "warten"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4,
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Espero aquí.",
+   "Ich warte hier."
+  ]
+ },
+ {
+  "id": "subir",
+  "es": "subir",
+  "de": [
+   "hinaufgehen, einsteigen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Subo en el ascensor.",
+   "Ich fahre mit dem Aufzug nach oben."
+  ]
+ },
+ {
+  "id": "bajar",
+  "es": "bajar",
+  "de": [
+   "hinuntergehen, aussteigen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Bajo por la escalera.",
+   "Ich gehe die Treppe hinunter."
+  ]
+ },
+ {
+  "id": "quedarse",
+  "es": "quedarse",
+  "de": [
+   "bleiben (übernachten)"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me quedo tres noches.",
+   "Ich bleibe drei Nächte."
+  ],
+  "mn": "Reflexiv: me quedo = ich bleibe."
+ },
+ {
+  "id": "noches_estancia",
+  "es": "la noche",
+  "de": [
+   "die Nacht (Übernachtung)"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Una noche, dos noches.",
+   "Eine Nacht, zwei Nächte."
+  ]
+ },
+ {
+  "id": "check_in",
+  "es": "el check-in",
+  "de": [
+   "der Check-in"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "¿A qué hora es el check-in?",
+   "Um wie viel Uhr ist der Check-in?"
+  ]
+ },
+ {
+  "id": "bonito",
+  "es": "bonito",
+  "de": [
+   "schön, hübsch"
+  ],
+  "wt": "Adj",
+  "f": "bonita",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4,
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso es muy bonito.",
+   "Die Wohnung ist sehr schön."
+  ]
+ },
+ {
+  "id": "limpio",
+  "es": "limpio",
+  "de": [
+   "sauber"
+  ],
+  "wt": "Adj",
+  "f": "limpia",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El baño está limpio.",
+   "Das Bad ist sauber."
+  ]
+ },
+ {
+  "id": "nuevo",
+  "es": "nuevo",
+  "de": [
+   "neu"
+  ],
+  "wt": "Adj",
+  "f": "nueva",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El coche es nuevo.",
+   "Das Auto ist neu."
+  ]
+ },
+ {
+  "id": "bueno",
+  "es": "bueno",
+  "de": [
+   "gut"
+  ],
+  "wt": "Adj",
+  "f": "buena",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4,
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El wifi es muy bueno.",
+   "Das WLAN ist sehr gut."
+  ],
+  "mn": "Vor männlichen Nomen: buen día, buen viaje."
+ },
+ {
+  "id": "malo",
+  "es": "malo",
+  "de": [
+   "schlecht"
+  ],
+  "wt": "Adj",
+  "f": "mala",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El aire acondicionado es malo.",
+   "Die Klimaanlage ist schlecht."
+  ]
+ },
+ {
+  "id": "azul",
+  "es": "azul",
+  "de": [
+   "blau"
+  ],
+  "wt": "Adj",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La puerta es azul.",
+   "Die Tür ist blau."
+  ]
+ },
+ {
+  "id": "calle",
+  "es": "la calle",
+  "de": [
+   "die Straße"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La calle es muy bonita.",
+   "Die Straße ist sehr schön."
+  ],
+  "e": "🛣️"
+ },
+ {
+  "id": "plaza",
+  "es": "la plaza",
+  "de": [
+   "der Platz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy a la plaza.",
+   "Ich gehe zum Platz."
+  ]
+ },
+ {
+  "id": "esquina",
+  "es": "la esquina",
+  "de": [
+   "die Ecke"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Giro en la esquina.",
+   "Ich biege an der Ecke ab."
+  ]
+ },
+ {
+  "id": "semaforo",
+  "es": "el semáforo",
+  "de": [
+   "die Ampel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Giro en el semáforo.",
+   "Ich biege an der Ampel ab."
+  ],
+  "e": "🚦"
+ },
+ {
+  "id": "puente",
+  "es": "el puente",
+  "de": [
+   "die Brücke"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cruzo el puente.",
+   "Ich überquere die Brücke."
+  ]
+ },
+ {
+  "id": "parque",
+  "es": "el parque",
+  "de": [
+   "der Park"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El parque es muy bonito.",
+   "Der Park ist sehr schön."
+  ],
+  "e": "🌳"
+ },
+ {
+  "id": "estacion",
+  "es": "la estación",
+  "de": [
+   "der Bahnhof, die Station"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las estaciones",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La estación está cerca.",
+   "Der Bahnhof ist in der Nähe."
+  ]
+ },
+ {
+  "id": "metro",
+  "es": "el metro",
+  "de": [
+   "die U-Bahn"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tomo el metro.",
+   "Ich nehme die U-Bahn."
+  ],
+  "e": "🚇"
+ },
+ {
+  "id": "autobus",
+  "es": "el autobús",
+  "de": [
+   "der Bus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los autobuses",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tomo el autobús.",
+   "Ich nehme den Bus."
+  ],
+  "e": "🚌",
+  "mn": "Betonung auf -bús, ohne Akzent im Plural: autobuses."
+ },
+ {
+  "id": "parada",
+  "es": "la parada",
+  "de": [
+   "die Haltestelle"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La parada está aquí.",
+   "Die Haltestelle ist hier."
+  ]
+ },
+ {
+  "id": "banco",
+  "es": "el banco",
+  "de": [
+   "die Bank"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El banco está al lado.",
+   "Die Bank ist nebenan."
+  ],
+  "ff": "el banco ist die Bank (Geld). Die Parkbank heißt auch el banco."
+ },
+ {
+  "id": "farmacia",
+  "es": "la farmacia",
+  "de": [
+   "die Apotheke"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La farmacia está cerca.",
+   "Die Apotheke ist in der Nähe."
+  ],
+  "e": "💊"
+ },
+ {
+  "id": "supermercado",
+  "es": "el supermercado",
+  "de": [
+   "der Supermarkt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El supermercado está lejos.",
+   "Der Supermarkt ist weit."
+  ]
+ },
+ {
+  "id": "museo",
+  "es": "el museo",
+  "de": [
+   "das Museum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El museo es muy grande.",
+   "Das Museum ist sehr groß."
+  ]
+ },
+ {
+  "id": "hotel",
+  "es": "el hotel",
+  "de": [
+   "das Hotel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El hotel está cerca.",
+   "Das Hotel ist in der Nähe."
+  ]
+ },
+ {
+  "id": "aeropuerto",
+  "es": "el aeropuerto",
+  "de": [
+   "der Flughafen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy al aeropuerto.",
+   "Ich fahre zum Flughafen."
+  ],
+  "e": "✈️"
+ },
+ {
+  "id": "centro",
+  "es": "el centro",
+  "de": [
+   "das Zentrum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vivo en el centro.",
+   "Ich wohne im Zentrum."
+  ]
+ },
+ {
+  "id": "mapa",
+  "es": "el mapa",
+  "de": [
+   "die Karte (Landkarte)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un mapa en el móvil.",
+   "Ich habe eine Karte auf dem Handy."
+  ],
+  "mn": "el mapa ist männlich, obwohl es auf -a endet."
+ },
+ {
+  "id": "movil",
+  "es": "el móvil",
+  "de": [
+   "das Handy"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi móvil está aquí.",
+   "Mein Handy ist hier."
+  ],
+  "e": "📱",
+  "syn": "el celular (Lat.am.)"
+ },
+ {
+  "id": "derecha",
+  "es": "la derecha",
+  "de": [
+   "die rechte Seite"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Giro a la derecha.",
+   "Ich biege rechts ab."
+  ]
+ },
+ {
+  "id": "izquierda",
+  "es": "la izquierda",
+  "de": [
+   "die linke Seite"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Giro a la izquierda.",
+   "Ich biege links ab."
+  ]
+ },
+ {
+  "id": "recto",
+  "es": "recto",
+  "de": [
+   "geradeaus"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sigo recto.",
+   "Ich gehe geradeaus."
+  ],
+  "mn": "todo recto = immer geradeaus."
+ },
+ {
+  "id": "cerca",
+  "es": "cerca",
+  "de": [
+   "nah"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El hotel está cerca.",
+   "Das Hotel ist nah."
+  ]
+ },
+ {
+  "id": "lejos",
+  "es": "lejos",
+  "de": [
+   "weit"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El museo está lejos.",
+   "Das Museum ist weit."
+  ]
+ },
+ {
+  "id": "al_lado_de",
+  "es": "al lado de",
+  "de": [
+   "neben"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El banco está al lado de la farmacia.",
+   "Die Bank ist neben der Apotheke."
+  ]
+ },
+ {
+  "id": "enfrente_de",
+  "es": "enfrente de",
+  "de": [
+   "gegenüber von"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy enfrente del banco.",
+   "Ich bin gegenüber der Bank."
+  ]
+ },
+ {
+  "id": "detras_de",
+  "es": "detrás de",
+  "de": [
+   "hinter"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El parque está detrás del hotel.",
+   "Der Park ist hinter dem Hotel."
+  ]
+ },
+ {
+  "id": "delante_de",
+  "es": "delante de",
+  "de": [
+   "vor"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Espero delante del museo.",
+   "Ich warte vor dem Museum."
+  ]
+ },
+ {
+  "id": "girar",
+  "es": "girar",
+  "de": [
+   "abbiegen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Giro a la derecha.",
+   "Ich biege rechts ab."
+  ]
+ },
+ {
+  "id": "seguir",
+  "es": "seguir",
+  "de": [
+   "weitergehen, folgen"
+  ],
+  "wt": "V",
+  "vt": "e→i",
+  "forms": [
+   "sigo",
+   "sigues",
+   "sigue",
+   "siga",
+   "seguimos",
+   "seguís",
+   "siguen"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sigo recto.",
+   "Ich gehe geradeaus weiter."
+  ]
+ },
+ {
+  "id": "cruzar",
+  "es": "cruzar",
+  "de": [
+   "überqueren"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cruzo la calle.",
+   "Ich überquere die Straße."
+  ]
+ },
+ {
+  "id": "coger",
+  "es": "coger",
+  "de": [
+   "nehmen (Bus, Zug)"
+  ],
+  "wt": "V",
+  "forms": [
+   "cojo",
+   "coges",
+   "coge",
+   "cogemos",
+   "cogéis",
+   "cogen"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cojo el autobús.",
+   "Ich nehme den Bus."
+  ],
+  "mn": "In Lateinamerika vulgär! Dort: tomar. In Spanien ganz normal."
+ },
+ {
+  "id": "andar",
+  "es": "andar",
+  "de": [
+   "gehen, laufen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ando por la calle.",
+   "Ich laufe die Straße entlang."
+  ]
+ },
+ {
+  "id": "caminar",
+  "es": "caminar",
+  "de": [
+   "gehen, wandern"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Camino por el parque.",
+   "Ich gehe durch den Park."
+  ]
+ },
+ {
+  "id": "a_pie",
+  "es": "a pie",
+  "de": [
+   "zu Fuß"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy a pie al centro.",
+   "Ich gehe zu Fuß ins Zentrum."
+  ]
+ },
+ {
+  "id": "minuto",
+  "es": "el minuto",
+  "de": [
+   "die Minute"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Son diez minutos a pie.",
+   "Es sind zehn Minuten zu Fuß."
+  ]
+ },
+ {
+  "id": "metro_unidad",
+  "es": "el metro (unidad)",
+  "de": [
+   "der Meter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los metros",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Son cien metros.",
+   "Es sind hundert Meter."
+  ]
+ },
+ {
+  "id": "donde_esta",
+  "es": "dónde está",
+  "de": [
+   "wo ist"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Dónde está la farmacia?",
+   "Wo ist die Apotheke?"
+  ]
+ },
+ {
+  "id": "como_llego_a",
+  "es": "cómo llego a",
+  "de": [
+   "wie komme ich zu"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Cómo llego a la plaza?",
+   "Wie komme ich zum Platz?"
+  ]
+ },
+ {
+  "id": "esta_lejos",
+  "es": "está lejos",
+  "de": [
+   "ist es weit"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Está lejos el museo?",
+   "Ist das Museum weit?"
+  ]
+ },
+ {
+  "id": "perdone",
+  "es": "perdone",
+  "de": [
+   "Entschuldigen Sie"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Perdone, ¿dónde está el banco?",
+   "Entschuldigen Sie, wo ist die Bank?"
+  ],
+  "mn": "perdona (tú) / perdone (usted): bei Fremden immer usted."
+ },
+ {
+  "id": "todo_recto",
+  "es": "todo recto",
+  "de": [
+   "geradeaus"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Siga todo recto.",
+   "Gehen Sie geradeaus."
+  ]
+ },
+ {
+  "id": "ahora",
+  "es": "ahora",
+  "de": [
+   "jetzt"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5,
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ahora voy al hotel.",
+   "Jetzt gehe ich zum Hotel."
+  ]
+ },
+ {
+  "id": "estar",
+  "es": "estar",
+  "de": [
+   "sein (Ort, Zustand)"
+  ],
+  "wt": "V",
+  "forms": [
+   "estoy",
+   "estás",
+   "está",
+   "estamos",
+   "estáis",
+   "están"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4,
+   5,
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy en casa.",
+   "Ich bin zuhause."
+  ],
+  "mn": "Wo etwas ist: estar. Mehr dazu im nächsten Cluster."
+ },
+ {
+  "id": "ir",
+  "es": "ir",
+  "de": [
+   "gehen, fahren"
+  ],
+  "wt": "V",
+  "forms": [
+   "voy",
+   "vas",
+   "va",
+   "vamos",
+   "vais",
+   "van"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5,
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy al centro.",
+   "Ich gehe ins Zentrum."
+  ],
+  "mn": "ir a + Ort: voy a Valencia; a + el = al."
+ },
+ {
+  "id": "venir",
+  "es": "venir",
+  "de": [
+   "kommen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "forms": [
+   "vengo",
+   "vienes",
+   "viene",
+   "venimos",
+   "venís",
+   "vienen"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vengo del trabajo.",
+   "Ich komme von der Arbeit."
+  ]
+ },
+ {
+  "id": "hacer",
+  "es": "hacer",
+  "de": [
+   "machen, tun"
+  ],
+  "wt": "V",
+  "forms": [
+   "hago",
+   "haces",
+   "hace",
+   "hacemos",
+   "hacéis",
+   "hacen"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Qué haces hoy?",
+   "Was machst du heute?"
+  ]
+ },
+ {
+  "id": "salir",
+  "es": "salir",
+  "de": [
+   "hinausgehen, ausgehen"
+  ],
+  "wt": "V",
+  "forms": [
+   "salgo",
+   "sales",
+   "sale",
+   "salimos",
+   "salís",
+   "salen"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Salgo a las ocho.",
+   "Ich gehe um acht los."
+  ]
+ },
+ {
+  "id": "ver",
+  "es": "ver",
+  "de": [
+   "sehen"
+  ],
+  "wt": "V",
+  "forms": [
+   "veo",
+   "ves",
+   "ve",
+   "vemos",
+   "veis",
+   "ven"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5,
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Veo el parque.",
+   "Ich sehe den Park."
+  ]
+ },
+ {
+  "id": "saber",
+  "es": "saber",
+  "de": [
+   "wissen"
+  ],
+  "wt": "V",
+  "forms": [
+   "sé",
+   "sabes",
+   "sabe",
+   "sabemos",
+   "sabéis",
+   "saben"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No sé dónde está.",
+   "Ich weiß nicht, wo es ist."
+  ],
+  "mn": "no sé = ich weiß nicht; sé mit Akzent, se ohne."
+ },
+ {
+  "id": "decir",
+  "es": "decir",
+  "de": [
+   "sagen"
+  ],
+  "wt": "V",
+  "vt": "e→i",
+  "forms": [
+   "digo",
+   "dices",
+   "dice",
+   "decimos",
+   "decís",
+   "dicen"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi amigo dice que sí.",
+   "Mein Freund sagt ja."
+  ]
+ },
+ {
+  "id": "poner",
+  "es": "poner",
+  "de": [
+   "stellen, legen"
+  ],
+  "wt": "V",
+  "forms": [
+   "pongo",
+   "pones",
+   "pone",
+   "ponemos",
+   "ponéis",
+   "ponen"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pongo la maleta en la cama.",
+   "Ich lege den Koffer aufs Bett."
+  ]
+ },
+ {
+  "id": "buscar",
+  "es": "buscar",
+  "de": [
+   "suchen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Busco la farmacia.",
+   "Ich suche die Apotheke."
+  ]
+ },
+ {
+  "id": "mirar",
+  "es": "mirar",
+  "de": [
+   "ansehen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Miro el mapa.",
+   "Ich sehe auf die Karte."
+  ],
+  "mn": "mirar = absichtlich ansehen, ver = sehen."
+ },
+ {
+  "id": "preguntar",
+  "es": "preguntar",
+  "de": [
+   "fragen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pregunto en el hotel.",
+   "Ich frage im Hotel."
+  ]
+ },
+ {
+  "id": "llevar",
+  "es": "llevar",
+  "de": [
+   "tragen, bringen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4,
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llevo una maleta grande.",
+   "Ich trage einen großen Koffer."
+  ]
+ },
+ {
+  "id": "usar",
+  "es": "usar",
+  "de": [
+   "benutzen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso el mapa del móvil.",
+   "Ich benutze die Karte auf dem Handy."
+  ]
+ },
+ {
+  "id": "entender",
+  "es": "entender",
+  "de": [
+   "verstehen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No entiendo.",
+   "Ich verstehe nicht."
+  ]
+ },
+ {
+  "id": "repetir",
+  "es": "repetir",
+  "de": [
+   "wiederholen"
+  ],
+  "wt": "V",
+  "vt": "e→i",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Puedes repetir, por favor?",
+   "Kannst du das bitte wiederholen?"
+  ]
+ },
+ {
+  "id": "hablar_despacio",
+  "es": "hablar más despacio",
+  "de": [
+   "langsamer sprechen"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Puede hablar más despacio?",
+   "Können Sie langsamer sprechen?"
+  ]
+ },
+ {
+  "id": "despacio",
+  "es": "despacio",
+  "de": [
+   "langsam"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   5
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Habla despacio, por favor.",
+   "Sprich langsam, bitte."
+  ]
+ },
+ {
+  "id": "despertarse",
+  "es": "despertarse",
+  "de": [
+   "aufwachen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me despierto a las siete.",
+   "Ich wache um sieben auf."
+  ]
+ },
+ {
+  "id": "levantarse",
+  "es": "levantarse",
+  "de": [
+   "aufstehen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me levanto a las ocho.",
+   "Ich stehe um acht auf."
+  ],
+  "mn": "me levanto: das Reflexivpronomen (me, te, se …) kommt vor das Verb."
+ },
+ {
+  "id": "ducharse",
+  "es": "ducharse",
+  "de": [
+   "duschen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me ducho por la mañana.",
+   "Ich dusche morgens."
+  ]
+ },
+ {
+  "id": "vestirse",
+  "es": "vestirse",
+  "de": [
+   "sich anziehen"
+  ],
+  "wt": "V",
+  "vt": "e→i",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me visto rápido.",
+   "Ich ziehe mich schnell an."
+  ]
+ },
+ {
+  "id": "desayunar",
+  "es": "desayunar",
+  "de": [
+   "frühstücken"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Desayuno en un café.",
+   "Ich frühstücke in einem Café."
+  ]
+ },
+ {
+  "id": "comer",
+  "es": "comer",
+  "de": [
+   "essen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Como a las dos.",
+   "Ich esse um zwei."
+  ]
+ },
+ {
+  "id": "cenar",
+  "es": "cenar",
+  "de": [
+   "zu Abend essen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ceno a las nueve.",
+   "Ich esse um neun zu Abend."
+  ]
+ },
+ {
+  "id": "beber",
+  "es": "beber",
+  "de": [
+   "trinken"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Bebo agua.",
+   "Ich trinke Wasser."
+  ]
+ },
+ {
+  "id": "volver",
+  "es": "volver",
+  "de": [
+   "zurückkommen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vuelvo a casa a las seis.",
+   "Ich komme um sechs nach Hause zurück."
+  ]
+ },
+ {
+  "id": "empezar",
+  "es": "empezar",
+  "de": [
+   "anfangen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Empiezo a trabajar a las nueve.",
+   "Ich fange um neun an zu arbeiten."
+  ]
+ },
+ {
+  "id": "terminar",
+  "es": "terminar",
+  "de": [
+   "beenden, aufhören"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Termino a las cinco.",
+   "Ich höre um fünf auf."
+  ]
+ },
+ {
+  "id": "dormir",
+  "es": "dormir",
+  "de": [
+   "schlafen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Duermo siete horas.",
+   "Ich schlafe sieben Stunden."
+  ]
+ },
+ {
+  "id": "acostarse",
+  "es": "acostarse",
+  "de": [
+   "ins Bett gehen"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me acuesto a las once.",
+   "Ich gehe um elf ins Bett."
+  ]
+ },
+ {
+  "id": "descansar",
+  "es": "descansar",
+  "de": [
+   "sich ausruhen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Descanso un poco.",
+   "Ich ruhe mich ein bisschen aus."
+  ]
+ },
+ {
+  "id": "leer",
+  "es": "leer",
+  "de": [
+   "lesen"
+  ],
+  "wt": "V",
+  "forms": [
+   "leo",
+   "lees",
+   "lee",
+   "leemos",
+   "leéis",
+   "leen"
+  ],
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo el mensaje.",
+   "Ich lese die Nachricht."
+  ]
+ },
+ {
+  "id": "escribir",
+  "es": "escribir",
+  "de": [
+   "schreiben"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Escribo un mensaje a Ana.",
+   "Ich schreibe Ana eine Nachricht."
+  ]
+ },
+ {
+  "id": "llamar",
+  "es": "llamar",
+  "de": [
+   "anrufen"
+  ],
+  "wt": "V",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llamo a mi amigo.",
+   "Ich rufe meinen Freund an."
+  ],
+  "mn": "llamar a + Person: llamo a Ana."
+ },
+ {
+  "id": "casa",
+  "es": "la casa",
+  "de": [
+   "das Haus, zuhause"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy en casa.",
+   "Ich bin zuhause."
+  ],
+  "mn": "en casa = zuhause; a casa = nach Hause."
+ },
+ {
+  "id": "desayuno",
+  "es": "el desayuno",
+  "de": [
+   "das Frühstück"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El desayuno es a las ocho.",
+   "Das Frühstück ist um acht."
+  ]
+ },
+ {
+  "id": "comida",
+  "es": "la comida",
+  "de": [
+   "das Essen, das Mittagessen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La comida es a las dos.",
+   "Das Mittagessen ist um zwei."
+  ]
+ },
+ {
+  "id": "cena",
+  "es": "la cena",
+  "de": [
+   "das Abendessen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cena es a las nueve.",
+   "Das Abendessen ist um neun."
+  ]
+ },
+ {
+  "id": "siesta",
+  "es": "la siesta",
+  "de": [
+   "der Mittagsschlaf"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Después de comer, una siesta.",
+   "Nach dem Essen ein Mittagsschläfchen."
+  ],
+  "e": "😴"
+ },
+ {
+  "id": "oficina",
+  "es": "la oficina",
+  "de": [
+   "das Büro"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy en la oficina.",
+   "Ich bin im Büro."
+  ]
+ },
+ {
+  "id": "ordenador",
+  "es": "el ordenador",
+  "de": [
+   "der Computer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Trabajo con el ordenador.",
+   "Ich arbeite mit dem Computer."
+  ],
+  "syn": "la computadora (Lat.am.)"
+ },
+ {
+  "id": "reunion",
+  "es": "la reunión",
+  "de": [
+   "das Meeting"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las reuniones",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo una reunión a las diez.",
+   "Ich habe um zehn ein Meeting."
+  ]
+ },
+ {
+  "id": "supermercado_tarde",
+  "es": "el supermercado (tarde)",
+  "de": [
+   "der Supermarkt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy al supermercado.",
+   "Ich gehe zum Supermarkt."
+  ]
+ },
+ {
+  "id": "momento",
+  "es": "el momento",
+  "de": [
+   "der Moment"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Un momento, por favor.",
+   "Einen Moment, bitte."
+  ]
+ },
+ {
+  "id": "tiempo",
+  "es": "el tiempo",
+  "de": [
+   "die Zeit, das Wetter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tengo tiempo.",
+   "Ich habe keine Zeit."
+  ],
+  "mn": "el tiempo = Zeit UND Wetter."
+ },
+ {
+  "id": "hora_rutina",
+  "es": "la hora (rutina)",
+  "de": [
+   "die Stunde"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las horas",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Duermo siete horas.",
+   "Ich schlafe sieben Stunden."
+  ]
+ },
+ {
+  "id": "siempre",
+  "es": "siempre",
+  "de": [
+   "immer"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Siempre desayuno en casa.",
+   "Ich frühstücke immer zuhause."
+  ]
+ },
+ {
+  "id": "normalmente",
+  "es": "normalmente",
+  "de": [
+   "normalerweise"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Normalmente trabajo en casa.",
+   "Normalerweise arbeite ich zuhause."
+  ]
+ },
+ {
+  "id": "a_veces",
+  "es": "a veces",
+  "de": [
+   "manchmal"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "A veces como en la oficina.",
+   "Manchmal esse ich im Büro."
+  ]
+ },
+ {
+  "id": "nunca",
+  "es": "nunca",
+  "de": [
+   "nie"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Nunca bebo cerveza.",
+   "Ich trinke nie Bier."
+  ],
+  "mn": "Nach dem Verb: no bebo nunca (doppelte Verneinung ist richtig)."
+ },
+ {
+  "id": "temprano",
+  "es": "temprano",
+  "de": [
+   "früh"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me levanto temprano.",
+   "Ich stehe früh auf."
+  ]
+ },
+ {
+  "id": "tarde_adv",
+  "es": "tarde (adv)",
+  "de": [
+   "spät"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me acuesto tarde.",
+   "Ich gehe spät ins Bett."
+  ]
+ },
+ {
+  "id": "despues",
+  "es": "después",
+  "de": [
+   "danach"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Después voy a casa.",
+   "Danach gehe ich nach Hause."
+  ]
+ },
+ {
+  "id": "antes",
+  "es": "antes",
+  "de": [
+   "vorher"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Antes desayuno.",
+   "Vorher frühstücke ich."
+  ]
+ },
+ {
+  "id": "luego",
+  "es": "luego",
+  "de": [
+   "dann, später"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Luego voy al trabajo.",
+   "Dann gehe ich zur Arbeit."
+  ]
+ },
+ {
+  "id": "rapido",
+  "es": "rápido",
+  "de": [
+   "schnell"
+  ],
+  "wt": "Adv",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Como rápido.",
+   "Ich esse schnell."
+  ]
+ },
+ {
+  "id": "cada_dia",
+  "es": "cada día",
+  "de": [
+   "jeden Tag"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Trabajo cada día.",
+   "Ich arbeite jeden Tag."
+  ]
+ },
+ {
+  "id": "por_la_manana",
+  "es": "por la mañana",
+  "de": [
+   "morgens"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Trabajo por la mañana.",
+   "Ich arbeite morgens."
+  ]
+ },
+ {
+  "id": "por_la_tarde",
+  "es": "por la tarde",
+  "de": [
+   "nachmittags"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Descanso por la tarde.",
+   "Ich ruhe mich nachmittags aus."
+  ]
+ },
+ {
+  "id": "por_la_noche",
+  "es": "por la noche",
+  "de": [
+   "abends, nachts"
+  ],
+  "wt": "Chunk",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   10
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ceno por la noche.",
+   "Ich esse abends zu Abend."
+  ]
+ }
+]

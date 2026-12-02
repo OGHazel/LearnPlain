@@ -1,0 +1,169 @@
+# ---- Bahn und Bus (14)
+el tren | der Zug | N | 14 | El tren sale a las nueve. | Der Zug fährt um neun ab. | e=🚆
+el billete | die Fahrkarte | N | 14 | Compré un billete de ida y vuelta. | Ich kaufte ein Hin- und Rückfahrticket. | syn=el boleto (Lat.am.)
+el viaje | die Reise | N | 14,23 | El viaje dura tres horas. | Die Reise dauert drei Stunden.
+la ida | die Hinfahrt | N | 14 | Un billete de ida, por favor. | Eine einfache Fahrkarte, bitte.
+la vuelta | die Rückfahrt | N | 14 | La vuelta es el domingo. | Die Rückfahrt ist am Sonntag.
+ida y vuelta | hin und zurück | Ch | 14 | Quiero un billete de ida y vuelta. | Ich möchte eine Fahrkarte hin und zurück. | id=ida_y_vuelta
+el andén | der Bahnsteig | N | 14 | ¿De qué andén sale el tren? | Von welchem Bahnsteig fährt der Zug? | pl=los andenes
+la vía | das Gleis | N | 14 | El tren sale de la vía tres. | Der Zug fährt von Gleis drei ab.
+el horario | der Fahrplan | N | 14 | Miro el horario del tren. | Ich sehe auf den Fahrplan.
+el retraso | die Verspätung | N | 14 | El tren llega con retraso. | Der Zug kommt mit Verspätung an.
+el asiento | der Sitzplatz | N | 14 | Mi asiento es el doce. | Mein Platz ist die zwölf.
+la ventanilla | der Schalter, das Zugfenster | N | 14 | Compro el billete en la ventanilla. | Ich kaufe die Fahrkarte am Schalter.
+la taquilla | der Fahrkartenschalter | N | 14 | La taquilla está cerrada. | Der Fahrkartenschalter ist geschlossen. | t
+la máquina | der Automat | N | 14 | Compro el billete en la máquina. | Ich kaufe die Fahrkarte am Automaten.
+el pasajero | der Fahrgast | N | 14 | Los pasajeros esperan en el andén. | Die Fahrgäste warten auf dem Bahnsteig. | f=la pasajera
+el revisor | der Schaffner | N | 14 | El revisor pide el billete. | Der Schaffner verlangt die Fahrkarte. | t
+el conductor | der Fahrer | N | 14 | El conductor es muy simpático. | Der Fahrer ist sehr nett. | f=la conductora
+el transbordo | das Umsteigen | N | 14 | Hay un transbordo en Madrid. | Es gibt einen Umstieg in Madrid. | t
+la línea | die Linie | N | 14 | La línea tres va al centro. | Die Linie drei fährt ins Zentrum.
+el abono | die Zeitkarte | N | 14 | Tengo un abono para el metro. | Ich habe eine Zeitkarte für die U-Bahn. | t
+el destino | das Ziel | N | 14 | Mi destino es Valencia. | Mein Ziel ist Valencia.
+el taxi | das Taxi | N | 14 | Cogí un taxi al aeropuerto. | Ich nahm ein Taxi zum Flughafen. | e=🚕
+el tranvía | die Straßenbahn | N | 14 | El tranvía va al centro. | Die Straßenbahn fährt ins Zentrum. | e=🚊
+la bici | das Fahrrad | N | 14,19 | Voy en bici al trabajo. | Ich fahre mit dem Rad zur Arbeit. | e=🚲 | syn=la bicicleta
+directo | direkt | Adj | 14 | Es un tren directo. | Es ist ein Direktzug. | f=directa
+puntual | pünktlich | Adj | 14 | El tren siempre es puntual. | Der Zug ist immer pünktlich. | fm=puntuales
+lleno | voll | Adj | 14 | El autobús está lleno. | Der Bus ist voll. | f=llena
+completo | ausgebucht, vollständig | Adj | 14 | El tren está completo. | Der Zug ist ausgebucht. | f=completa
+reservar | reservieren | V | 14 | Reservé un asiento. | Ich reservierte einen Platz.
+cambiar | wechseln, ändern | V | 14 | Cambié de tren en Madrid. | Ich wechselte in Madrid den Zug.
+perder | verlieren, verpassen | V | 14 | Perdí el tren. | Ich verpasste den Zug. | vt=e→ie
+tardar | brauchen (Zeit) | V | 14 | El tren tarda dos horas. | Der Zug braucht zwei Stunden.
+durar | dauern | V | 14 | El viaje dura una hora. | Die Reise dauert eine Stunde.
+viajar | reisen | V | 14,23 | Viajé a Madrid en tren. | Ich reiste mit dem Zug nach Madrid.
+validar | entwerten | V | 14 | Tengo que validar el billete. | Ich muss die Fahrkarte entwerten. | t
+bajarse | aussteigen | V | 14 | Me bajé en la estación. | Ich stieg am Bahnhof aus.
+subirse | einsteigen | V | 14 | Me subí al tren. | Ich stieg in den Zug ein.
+de qué andén sale | von welchem Gleis fährt | Ch | 14 | ¿De qué andén sale el tren? | Von welchem Bahnsteig fährt der Zug? | id=de_que_anden
+hay retraso | es gibt Verspätung | Ch | 14 | Hoy hay retraso. | Heute gibt es Verspätung. | id=hay_retraso
+con retraso | mit Verspätung | Ch | 14 | Llegamos con retraso. | Wir kamen mit Verspätung an. | id=con_retraso
+la primera clase | die erste Klasse | Ch | 14 | Viajé en primera clase. | Ich reiste in der ersten Klasse. | id=primera_clase
+# ---- Wochenende (19)
+ayer | gestern | Adv | 19 | Ayer fui al cine. | Gestern ging ich ins Kino.
+anoche | gestern Abend | Adv | 19 | Anoche cené con Ana. | Gestern Abend aß ich mit Ana. 
+anteayer | vorgestern | Adv | 19 | Anteayer trabajé mucho. | Vorgestern arbeitete ich viel. | syn=antes de ayer
+la semana pasada | letzte Woche | Ch | 19 | La semana pasada viajé a Madrid. | Letzte Woche reiste ich nach Madrid. | id=semana_pasada
+el año pasado | letztes Jahr | Ch | 19 | El año pasado estudié español. | Letztes Jahr lernte ich Spanisch. | id=ano_pasado
+pasado | vergangen | Adj | 19 | El sábado pasado fui a la playa. | Letzten Samstag ging ich zum Strand. | f=pasada
+hace | vor (zeitlich) | Ch | 19 | Hace dos días llegué a Valencia. | Vor zwei Tagen kam ich in Valencia an. | id=hace_tiempo | mn=hace + Zeitraum = vor …: hace dos días.
+al final | am Ende | Ch | 19 | Al final no fui. | Am Ende ging ich nicht. | id=al_final
+de repente | plötzlich | Ch | 19 | De repente llovió. | Plötzlich regnete es. | id=de_repente
+por fin | endlich | Ch | 19 | Por fin llegó el tren. | Endlich kam der Zug. | id=por_fin
+primero | zuerst | Adv | 19 | Primero comimos y luego dimos un paseo. | Zuerst aßen wir, dann machten wir einen Spaziergang. | id=primero_adv
+la película | der Film | N | 19 | Vimos una película muy buena. | Wir sahen einen sehr guten Film. | e=🎬
+el cine | das Kino | N | 19 | Fui al cine con mis amigos. | Ich ging mit Freunden ins Kino.
+el concierto | das Konzert | N | 19 | Fuimos a un concierto. | Wir gingen zu einem Konzert.
+la fiesta | die Party, das Fest | N | 19 | Ayer hubo una fiesta. | Gestern gab es eine Party. | e=🎉 | mn=hubo = es gab (einmalig); hay = es gibt.
+la discoteca | die Disko | N | 19 | Bailamos en la discoteca. | Wir tanzten in der Disko.
+el bar | die Bar, die Kneipe | N | 19 | Tomamos algo en un bar. | Wir tranken etwas in einer Bar. | mn=Ein bar in Spanien ist Café und Kneipe zugleich.
+el restaurante | das Restaurant | N | 19 | Cenamos en un restaurante. | Wir aßen in einem Restaurant zu Abend.
+el paseo | der Spaziergang | N | 19 | Dimos un paseo por el parque. | Wir machten einen Spaziergang durch den Park. | mn=dar un paseo = einen Spaziergang machen.
+la playa | der Strand | N | 19,23 | Fuimos a la playa. | Wir gingen zum Strand. | e=🏖️
+el mar | das Meer | N | 19,23 | El mar estaba tranquilo. | Das Meer war ruhig. | mn=el mar (m); poetisch auch la mar.
+el deporte | der Sport | N | 19 | Hago deporte los domingos. | Ich mache sonntags Sport.
+el fútbol | der Fußball | N | 19 | Jugué al fútbol con mis amigos. | Ich spielte Fußball mit meinen Freunden. | e=⚽
+el partido | das Spiel | N | 19 | Vimos el partido en un bar. | Wir sahen das Spiel in einer Bar.
+la visita | der Besuch | N | 19 | Tuve una visita de mis padres. | Ich hatte Besuch von meinen Eltern.
+bailar | tanzen | V | 19 | Bailé toda la noche. | Ich tanzte die ganze Nacht.
+visitar | besuchen | V | 19,23 | Visité el museo. | Ich besuchte das Museum.
+pasar | verbringen, vorbeikommen | V | 19 | Pasé el fin de semana en casa. | Ich verbrachte das Wochenende zuhause. | mn=pasar = Zeit verbringen / passieren / vorbeigehen.
+conocer | kennenlernen, kennen | V | 19 | Conocí a una chica simpática. | Ich lernte ein nettes Mädchen kennen. | fm=conozco,conoces,conoce,conocemos,conocéis,conocen | mn=conocer = Personen/Orte kennen; saber = Fakten wissen.
+nadar | schwimmen | V | 19,23 | Nadé en el mar. | Ich schwamm im Meer.
+jugar | spielen | V | 19 | Jugamos al fútbol. | Wir spielten Fußball. | vt=u→ue | mn=jugar a + Spiel/Sport: jugar al fútbol.
+correr | rennen, joggen | V | 19 | Corrí por el parque. | Ich joggte durch den Park.
+ganar | gewinnen | V | 19 | Mi equipo ganó. | Meine Mannschaft gewann.
+el equipo | die Mannschaft, das Team | N | 19 | Mi equipo ganó el partido. | Meine Mannschaft gewann das Spiel.
+divertirse | Spaß haben | V | 19 | Me divertí mucho. | Ich hatte viel Spaß. | vt=e→ie
+pasarlo bien | eine gute Zeit haben | Ch | 19 | Lo pasé muy bien. | Ich hatte eine sehr gute Zeit. | id=pasarlo_bien
+encontrarse con | sich treffen mit | Ch | 19 | Me encontré con Pablo. | Ich traf Pablo. | id=encontrarse_con
+quedarse en casa | zuhause bleiben | Ch | 19 | Me quedé en casa. | Ich blieb zuhause. | id=quedarse_en_casa
+dar un paseo | spazieren gehen | Ch | 19 | Dimos un paseo por la playa. | Wir gingen am Strand spazieren. | id=dar_un_paseo
+hacer deporte | Sport treiben | Ch | 19 | Hice deporte por la mañana. | Ich trieb morgens Sport. | id=hacer_deporte
+ir de compras | einkaufen gehen | Ch | 19 | Fui de compras con mi madre. | Ich ging mit meiner Mutter einkaufen. | id=ir_de_compras
+las vacaciones | der Urlaub | N | 19,23 | Pasé las vacaciones en la playa. | Ich verbrachte den Urlaub am Strand. | g=f | na | id=vacaciones | e=🏝️
+# ---- Ausflug und Wetter (23)
+la primavera | der Frühling | N | 23 | En primavera hace buen tiempo. | Im Frühling ist das Wetter gut. | e=🌸
+el verano | der Sommer | N | 23 | En verano hace mucho calor. | Im Sommer ist es sehr heiß. | e=☀️
+el otoño | der Herbst | N | 23 | En otoño llueve mucho. | Im Herbst regnet es viel. | e=🍂
+el invierno | der Winter | N | 23 | En invierno hace frío. | Im Winter ist es kalt. | e=❄️
+el sol | die Sonne | N | 23 | Hay mucho sol. | Die Sonne scheint stark.
+la lluvia | der Regen | N | 23 | La lluvia empezó por la tarde. | Der Regen begann am Nachmittag.
+el viento | der Wind | N | 23 | Hay mucho viento. | Es ist sehr windig.
+la nube | die Wolke | N | 23 | Hay muchas nubes. | Es gibt viele Wolken.
+la tormenta | das Gewitter | N | 23 | Por la noche hubo tormenta. | In der Nacht gab es ein Gewitter.
+la temperatura | die Temperatur | N | 23 | La temperatura es de treinta grados. | Die Temperatur beträgt dreißig Grad.
+el grado | das Grad | N | 23 | Hace veinte grados. | Es sind zwanzig Grad.
+la previsión | die Vorhersage | N | 23 | La previsión es buena. | Die Vorhersage ist gut. | pl=las previsiones
+el cielo | der Himmel | N | 23 | El cielo está azul. | Der Himmel ist blau.
+el paraguas | der Regenschirm | N | 23 | Llevo un paraguas. | Ich habe einen Regenschirm dabei. | pl=los paraguas
+las gafas de sol | die Sonnenbrille | N | 23 | Necesito las gafas de sol. | Ich brauche die Sonnenbrille. | g=f | na | id=gafas_de_sol
+hace sol | die Sonne scheint | Ch | 23 | Hoy hace sol. | Heute scheint die Sonne. | id=hace_sol
+hace calor | es ist heiß | Ch | 23 | En verano hace mucho calor. | Im Sommer ist es sehr heiß. | id=hace_calor
+hace frío | es ist kalt | Ch | 23 | En invierno hace frío. | Im Winter ist es kalt. | id=hace_frio
+hace viento | es ist windig | Ch | 23 | Hoy hace mucho viento. | Heute ist es sehr windig. | id=hace_viento
+hace buen tiempo | das Wetter ist schön | Ch | 23 | Hoy hace buen tiempo. | Heute ist schönes Wetter. | id=hace_buen_tiempo
+hace mal tiempo | das Wetter ist schlecht | Ch | 23 | Ayer hizo mal tiempo. | Gestern war schlechtes Wetter. | id=hace_mal_tiempo
+llover | regnen | V | 23 | Ayer llovió mucho. | Gestern regnete es viel. | vt=o→ue | fm=llueve,llovió,llovía,llover
+nevar | schneien | V | 23 | En invierno nieva. | Im Winter schneit es. | vt=e→ie | fm=nieva,nevó
+está nublado | es ist bewölkt | Ch | 23 | Hoy está nublado. | Heute ist es bewölkt. | id=esta_nublado
+la excursión | der Ausflug | N | 23 | Hicimos una excursión a la montaña. | Wir machten einen Ausflug in die Berge. | pl=las excursiones
+la montaña | der Berg | N | 23 | La montaña es muy alta. | Der Berg ist sehr hoch.
+el río | der Fluss | N | 23 | Caminamos por el río. | Wir gingen am Fluss entlang.
+el lago | der See | N | 23 | Nadamos en el lago. | Wir schwammen im See.
+el bosque | der Wald | N | 23 | Caminamos por el bosque. | Wir gingen durch den Wald.
+la isla | die Insel | N | 23 | Visité una isla pequeña. | Ich besuchte eine kleine Insel.
+el pueblo | das Dorf | N | 23 | El pueblo es muy bonito. | Das Dorf ist sehr schön.
+el campo | das Land, das Feld | N | 23 | Mis abuelos viven en el campo. | Meine Großeltern leben auf dem Land.
+la naturaleza | die Natur | N | 23 | Me gusta la naturaleza. | Ich mag die Natur.
+la ruta | die Route | N | 23 | La ruta es muy larga. | Die Route ist sehr lang.
+el camino | der Weg | N | 23 | El camino es difícil. | Der Weg ist schwierig.
+el sendero | der Wanderpfad | N | 23 | El sendero está cerrado. | Der Wanderpfad ist gesperrt. | t
+la mochila | der Rucksack | N | 23 | Llevé una mochila pequeña. | Ich trug einen kleinen Rucksack.
+la bolsa de agua | die Trinkflasche | Ch | 23 | Llevo mucha agua. | Ich habe viel Wasser dabei. | id=bolsa_de_agua
+la cima | der Gipfel | N | 23 | Llegamos a la cima a las doce. | Wir erreichten den Gipfel um zwölf. | t
+subir (montaña) | besteigen | V | 23 | Subimos la montaña. | Wir bestiegen den Berg. | id=subir_montana
+sacar fotos | Fotos machen | Ch | 23 | Saqué muchas fotos. | Ich machte viele Fotos. | id=sacar_fotos
+mojarse | nass werden | V | 23 | Me mojé en la lluvia. | Ich wurde im Regen nass.
+cansarse | müde werden | V | 23 | Me cansé mucho. | Ich wurde sehr müde.
+perderse | sich verirren | V | 23 | Nos perdimos en el bosque. | Wir verirrten uns im Wald. | vt=e→ie
+empezar a | anfangen zu | Ch | 23 | Empezó a llover. | Es fing an zu regnen. | id=empezar_a
+volver a | wieder tun | Ch | 23 | Volvimos a casa tarde. | Wir kamen spät nach Hause. | id=volver_a
+tener que | müssen | Ch | 14 | Tengo que coger el tren. | Ich muss den Zug nehmen. | id=tener_que | mn=tener que + Infinitiv = müssen.
+hay que | man muss | Ch | 14 | Hay que validar el billete. | Man muss die Fahrkarte entwerten. | id=hay_que
+tener prisa | es eilig haben | Ch | 14 | Tengo prisa. | Ich habe es eilig. | id=tener_prisa
+la prisa | die Eile | N | 14 | No tengo prisa. | Ich habe keine Eile. | id=prisa
+durante | während | Pr | 19,23 | Durante el viaje dormí. | Während der Reise schlief ich. 
+mientras | während (Konj) | Kj | 19 | Mientras esperaba, leí un libro. | Während ich wartete, las ich ein Buch. | mn=Imperfecto kommt später; hier als Wort merken.
+antes de | vor (zeitlich) | Ch | 19 | Antes de comer fui al banco. | Vor dem Essen ging ich zur Bank. | id=antes_de
+después de | nach (zeitlich) | Ch | 19 | Después de cenar fuimos al cine. | Nach dem Abendessen gingen wir ins Kino. | id=despues_de
+pedir | bitten, bestellen | V | 14,19 | Pedí un café con leche. | Ich bestellte einen Milchkaffee. | vt=e→i | mn=pedir = bitten/bestellen; preguntar = fragen.
+ayudar | helfen | V | 14,23 | Mi amigo me ayudó. | Mein Freund half mir.
+contar | erzählen, zählen | V | 19 | Me contó su viaje. | Er erzählte mir von seiner Reise. | vt=o→ue
+pensar | denken | V | 19 | Pensé en mi familia. | Ich dachte an meine Familie. | vt=e→ie
+creer | glauben | V | 19 | Creo que sí. | Ich glaube schon. | fm=creo,crees,cree,creemos,creéis,creen,creyó,creyeron
+recibir | bekommen | V | 14,19 | Recibí un mensaje de Ana. | Ich bekam eine Nachricht von Ana.
+recordar | sich erinnern | V | 19 | Recuerdo el viaje. | Ich erinnere mich an die Reise. | vt=o→ue
+olvidar | vergessen | V | 14 | Olvidé la maleta en el tren. | Ich vergaß den Koffer im Zug.
+traer | mitbringen | V | 19 | Traje una botella de vino. | Ich brachte eine Flasche Wein mit. | fm=traigo,traes,trae,traemos,traéis,traen,traje,trajiste,trajo,trajimos,trajisteis,trajeron
+el rato | die Weile | N | 19 | Esperé un rato. | Ich wartete eine Weile. | ff=Nicht „Rat“: el rato = eine Weile (un rato = ein Weilchen).
+el final | das Ende | N | 19 | Al final del viaje estaba cansado. | Am Ende der Reise war ich müde. | pl=los finales
+el principio | der Anfang | N | 19 | Al principio fue difícil. | Am Anfang war es schwierig.
+el sitio | der Ort, der Platz | N | 14,19 | Es un sitio muy bonito. | Es ist ein sehr schöner Ort.
+el lugar | der Ort | N | 23 | Es un lugar tranquilo. | Es ist ein ruhiger Ort. | pl=los lugares
+la cosa | die Sache | N | 19 | Compré muchas cosas. | Ich kaufte viele Sachen.
+la idea | die Idee | N | 19 | Fue una buena idea. | Es war eine gute Idee.
+el problema | das Problem | N | 14 | Hubo un problema con el tren. | Es gab ein Problem mit dem Zug. | mn=el problema ist männlich (Wörter auf -ma).
+último | letzter | Adj | 14,19 | El último tren sale a las once. | Der letzte Zug fährt um elf. | f=última
+próximo | nächster | Adj | 14,19 | El próximo tren sale a las diez. | Der nächste Zug fährt um zehn. | f=próxima
+estupendo | großartig | Adj | 19 | La excursión fue estupenda. | Der Ausflug war großartig. | f=estupenda
+genial | genial, toll | Adj | 19 | La fiesta fue genial. | Die Party war toll. | fm=geniales
+horrible | schrecklich | Adj | 14,19 | El tiempo fue horrible. | Das Wetter war schrecklich. | fm=horribles
+aburrido | langweilig | Adj | 19 | La película fue aburrida. | Der Film war langweilig. | f=aburrida
+increíble | unglaublich | Adj | 19,23 | La vista fue increíble. | Die Aussicht war unglaublich. | fm=increíbles
+casi | fast | Adv | 14,19 | Casi pierdo el tren. | Fast hätte ich den Zug verpasst.
+pronto | bald, früh | Adv | 14 | Llegamos pronto. | Wir kamen früh an.
+enseguida | sofort | Adv | 14 | Salgo enseguida. | Ich gehe sofort los.
+justo | genau, gerade | Adv | 14 | Llegué justo a tiempo. | Ich kam gerade rechtzeitig an. | id=justo_adv
+a tiempo | rechtzeitig | Ch | 14 | Llegué a tiempo. | Ich kam rechtzeitig an. | id=a_tiempo

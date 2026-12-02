@@ -1,0 +1,1427 @@
+{
+ "version": 1,
+ "tiers": {
+  "1": "Einstieg: nur neue Wörter des Clusters, kein Zeitdruck",
+  "2": "Mix: 70 % neu, 30 % Wiederholung aus früheren Clustern",
+  "3": "Boss: Zeitdruck, Fallen, alles bisher Bekannte"
+ },
+ "games": [
+  {
+   "id": "artikel_swipe",
+   "name": "Artikel-Swipe",
+   "skill": "Genus",
+   "input": "swipe",
+   "auto": true,
+   "source": "Nomen mit el/la",
+   "levels": [
+    "A1",
+    "A2",
+    "B1"
+   ],
+   "params": {
+    "A1": {
+     "sec": 4,
+     "items": 20
+    },
+    "A2": {
+     "sec": 3,
+     "items": 25
+    },
+    "B1": {
+     "sec": 2,
+     "items": 30
+    }
+   },
+   "boss": "nur Fallen-Nomen: -a mit el, -o mit la, -ma, el+betontes a (el agua)"
+  },
+  {
+   "id": "ff_falle",
+   "name": "False-Friend-Falle",
+   "skill": "Bedeutung",
+   "input": "tap",
+   "auto": true,
+   "source": "Wörter mit ff + Schein-Paare",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "params": {
+    "A1": {
+     "sec": 6,
+     "items": 12
+    },
+    "A2": {
+     "sec": 5,
+     "items": 12
+    },
+    "B1": {
+     "sec": 4,
+     "items": 12
+    },
+    "B2": {
+     "sec": 3,
+     "items": 12
+    }
+   }
+  },
+  {
+   "id": "ton_memory",
+   "name": "Memory mit Ton",
+   "skill": "Hören+Wortschatz",
+   "input": "tap",
+   "auto": true,
+   "source": "Nomen/Adjektive/Verben mit Emoji oder deutscher Bedeutung",
+   "levels": [
+    "A1",
+    "A2"
+   ],
+   "params": {
+    "A1": {
+     "pairs": 6,
+     "show": "emoji"
+    },
+    "A2": {
+     "pairs": 8,
+     "show": "deutsch"
+    }
+   }
+  },
+  {
+   "id": "satzpuzzle",
+   "name": "Satzpuzzle",
+   "skill": "Satzbau+Grammatik",
+   "input": "drag",
+   "auto": true,
+   "source": "Beispielsätze (ex) und Textsätze",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "params": {
+    "A1": {
+     "words": [
+      3,
+      6
+     ],
+     "traps": 0
+    },
+    "A2": {
+     "words": [
+      4,
+      8
+     ],
+     "traps": 1
+    },
+    "B1": {
+     "words": [
+      6,
+      10
+     ],
+     "traps": 1
+    },
+    "B2": {
+     "words": [
+      8,
+      14
+     ],
+     "traps": 2
+    },
+    "C1": {
+     "words": [
+      10,
+      18
+     ],
+     "traps": 2
+    }
+   },
+   "boss": "Fallen-Kacheln aus dem Grammatikblock des Clusters (traps)"
+  },
+  {
+   "id": "konj_slot",
+   "name": "Konjugations-Slotmaschine",
+   "skill": "Verbformen",
+   "input": "tiles",
+   "auto": true,
+   "source": "Verben + freigeschaltete Zeiten",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2"
+   ],
+   "params": {
+    "A1": {
+     "tiles": "ganze Form",
+     "choices": 3
+    },
+    "A2": {
+     "tiles": "Stamm+Endung",
+     "choices": 4
+    },
+    "B1": {
+     "tiles": "Silben",
+     "choices": 5
+    },
+    "B2": {
+     "tiles": "Silben",
+     "choices": 6,
+     "sec": 8
+    }
+   }
+  },
+  {
+   "id": "chunk_domino",
+   "name": "Chunk-Domino",
+   "skill": "Wendungen",
+   "input": "drag",
+   "auto": true,
+   "source": "Chunks mit mind. 2 Wörtern",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "params": {
+    "A1": {
+     "stones": 5
+    },
+    "A2": {
+     "stones": 6
+    },
+    "B1": {
+     "stones": 8
+    },
+    "B2": {
+     "stones": 10
+    },
+    "C1": {
+     "stones": 12
+    }
+   }
+  },
+  {
+   "id": "minimalpaar",
+   "name": "Minimalpaar-Duell",
+   "skill": "Hören+Aussprache",
+   "input": "tap+speak",
+   "auto": true,
+   "source": "Minimalpaarliste (minimal_pairs unten)",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "C1"
+   ],
+   "params": {
+    "A1": {
+     "round2": "hören"
+    },
+    "A2": {
+     "round2": "sprechen"
+    },
+    "B1": {
+     "round2": "sprechen",
+     "tts_speed": 1.1
+    },
+    "C1": {
+     "round2": "Varietät erkennen (seseo, yeísmo)"
+    }
+   }
+  },
+  {
+   "id": "diktat_jagd",
+   "name": "Diktat-Jagd",
+   "skill": "Hören",
+   "input": "tap",
+   "auto": true,
+   "source": "Beispielsätze und Textsätze (Piper)",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "params": {
+    "A1": {
+     "tts_speed": 0.8,
+     "cloud_extra": 2
+    },
+    "A2": {
+     "tts_speed": 0.9,
+     "cloud_extra": 3
+    },
+    "B1": {
+     "tts_speed": 1.0,
+     "cloud_extra": 4
+    },
+    "B2": {
+     "tts_speed": 1.1,
+     "cloud_extra": 6
+    },
+    "C1": {
+     "tts_speed": 1.2,
+     "cloud_extra": 8
+    }
+   }
+  },
+  {
+   "id": "dialog_abzweig",
+   "name": "Dialog-Abzweig",
+   "skill": "Kommunikation",
+   "input": "tap/speak",
+   "auto": false,
+   "source": "Dialogbäume je Szenario (dialogs/<n>.json, noch zu schreiben)",
+   "levels": [
+    "A1",
+    "A2",
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "params": {
+    "A1": {
+     "nodes": 4,
+     "answer": "wählen"
+    },
+    "A2": {
+     "nodes": 6,
+     "answer": "wählen"
+    },
+    "B1": {
+     "nodes": 8,
+     "answer": "wählen oder sprechen"
+    },
+    "B2": {
+     "nodes": 10,
+     "answer": "sprechen",
+     "mood": true
+    },
+    "C1": {
+     "nodes": 12,
+     "answer": "sprechen",
+     "mood": true,
+     "register": true
+    }
+   }
+  },
+  {
+   "id": "register_waage",
+   "name": "Register-Waage",
+   "skill": "Register",
+   "input": "drag",
+   "auto": false,
+   "source": "Wörter/Chunks mit reg = coll|neutral|formal",
+   "levels": [
+    "B2",
+    "C1"
+   ],
+   "params": {
+    "B2": {
+     "bins": 2,
+     "items": 12
+    },
+    "C1": {
+     "bins": 3,
+     "items": 15
+    }
+   }
+  },
+  {
+   "id": "subj_ampel",
+   "name": "Subjuntivo-Ampel",
+   "skill": "Modus",
+   "input": "tap",
+   "auto": false,
+   "source": "Auslöser-Liste (triggers unten) + Verben",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "params": {
+    "B1": {
+     "sec": 6,
+     "items": 15
+    },
+    "B2": {
+     "sec": 4,
+     "items": 20,
+     "tenses": [
+      "pres",
+      "impf"
+     ]
+    },
+    "C1": {
+     "sec": 3,
+     "items": 20,
+     "tenses": [
+      "pres",
+      "impf",
+      "perf",
+      "plusc"
+     ]
+    }
+   }
+  },
+  {
+   "id": "stille_post",
+   "name": "Stille Post",
+   "skill": "Indirekte Rede",
+   "input": "tiles/speak",
+   "auto": false,
+   "source": "Direkte Sätze mit Musterlösung (reported.json, noch zu schreiben)",
+   "levels": [
+    "B1",
+    "B2",
+    "C1"
+   ],
+   "params": {
+    "B1": {
+     "shift": "ohne Zeitverschiebung"
+    },
+    "B2": {
+     "shift": "mit Zeitverschiebung"
+    },
+    "C1": {
+     "shift": "frei, gesprochen"
+    }
+   }
+  }
+ ],
+ "tenses_from": {
+  "A1-K2": [
+   "pres"
+  ],
+  "A2-K5": [
+   "indef",
+   "perf"
+  ],
+  "A2-K6": [
+   "impf",
+   "imp"
+  ],
+  "A2-K7": [
+   "ger"
+  ],
+  "B1-K9": [
+   "fut",
+   "cond"
+  ],
+  "B1-K10": [
+   "plusc"
+  ],
+  "B1-K11": [
+   "subj"
+  ],
+  "B1-K12": [
+   "imp_neg"
+  ],
+  "B2-K13": [
+   "subj_impf"
+  ]
+ },
+ "plan": {
+  "A1-K1": [
+   {
+    "game": "artikel_swipe",
+    "focus": "el/la, Plural",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "ton_memory",
+    "focus": "Café, Zahlen",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "chunk_domino",
+    "focus": "Begrüßung, Bestellen",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "minimalpaar",
+    "focus": "r/rr, c/z (pero/perro)",
+    "tiers": [
+     1,
+     2
+    ]
+   },
+   {
+    "game": "diktat_jagd",
+    "focus": "Zahlen, Uhrzeit",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Kennenlernen, Café",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     1,
+     2
+    ]
+   }
+  ],
+  "A1-K2": [
+   {
+    "game": "konj_slot",
+    "focus": "Präsens -ar/-er/-ir",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "satzpuzzle",
+    "focus": "Satzbau mit Verb",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "artikel_swipe",
+    "focus": "Wohnung, Weg",
+    "tiers": [
+     2,
+     3
+    ]
+   },
+   {
+    "game": "diktat_jagd",
+    "focus": "Wegbeschreibung",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Check-in, Weg fragen",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     4,
+     5
+    ]
+   }
+  ],
+  "A1-K3": [
+   {
+    "game": "satzpuzzle",
+    "focus": "ser/estar/hay",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "traps": [
+     "es",
+     "está",
+     "hay"
+    ]
+   },
+   {
+    "game": "ton_memory",
+    "focus": "Familie, Wohnung",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "ff_falle",
+    "focus": "erste False Friends",
+    "tiers": [
+     2,
+     3
+    ]
+   },
+   {
+    "game": "minimalpaar",
+    "focus": "b/v, ll/y",
+    "tiers": [
+     1,
+     2
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Familie, Wohnung",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     7,
+     8
+    ]
+   }
+  ],
+  "A1-K4": [
+   {
+    "game": "satzpuzzle",
+    "focus": "gustar, Possessiva",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "traps": [
+     "gusta",
+     "gustan",
+     "me",
+     "mi"
+    ]
+   },
+   {
+    "game": "chunk_domino",
+    "focus": "Einkaufen",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "artikel_swipe",
+    "focus": "Boss A1",
+    "tiers": [
+     3
+    ]
+   },
+   {
+    "game": "diktat_jagd",
+    "focus": "Preise, Mengen",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Markt, Kleidung, Apotheke",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     3,
+     9,
+     11,
+     12
+    ]
+   }
+  ],
+  "A2-K5": [
+   {
+    "game": "konj_slot",
+    "focus": "Indefinido",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "satzpuzzle",
+    "focus": "Perfecto vs. Indefinido",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "traps": [
+     "he",
+     "fui",
+     "hoy",
+     "ayer"
+    ]
+   },
+   {
+    "game": "diktat_jagd",
+    "focus": "Bahnansagen",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Bahn, Wochenende",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     14,
+     19,
+     23
+    ]
+   }
+  ],
+  "A2-K6": [
+   {
+    "game": "konj_slot",
+    "focus": "Imperfecto, Imperativ",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "satzpuzzle",
+    "focus": "Imperfecto vs. Indefinido",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "traps": [
+     "era",
+     "fue",
+     "había",
+     "hubo"
+    ]
+   },
+   {
+    "game": "ton_memory",
+    "focus": "Essen, Kochen",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Restaurant, Arzt",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     13,
+     15,
+     21,
+     24
+    ]
+   }
+  ],
+  "A2-K7": [
+   {
+    "game": "satzpuzzle",
+    "focus": "Vergleiche, Perífrasis",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "traps": [
+     "más",
+     "menos",
+     "que",
+     "de"
+    ]
+   },
+   {
+    "game": "chunk_domino",
+    "focus": "Einladen und absagen",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "minimalpaar",
+    "focus": "Boss A2",
+    "tiers": [
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Besichtigung, Einladung",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     16,
+     20,
+     25,
+     26
+    ]
+   }
+  ],
+  "A2-K8": [
+   {
+    "game": "satzpuzzle",
+    "focus": "Objektpronomen, que",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "traps": [
+     "lo",
+     "la",
+     "le",
+     "que"
+    ]
+   },
+   {
+    "game": "ff_falle",
+    "focus": "Mix A1–A2",
+    "tiers": [
+     2,
+     3
+    ]
+   },
+   {
+    "game": "diktat_jagd",
+    "focus": "Telefon, Paket",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Handyvertrag, Post, Friseur",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     17,
+     18,
+     22
+    ]
+   }
+  ],
+  "B1-K9": [
+   {
+    "game": "konj_slot",
+    "focus": "Futuro, Condicional",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "satzpuzzle",
+    "focus": "Höflichkeit mit Condicional",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "chunk_domino",
+    "focus": "Behördensprache",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Behörde, Reparatur",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     27,
+     28,
+     39
+    ]
+   }
+  ],
+  "B1-K10": [
+   {
+    "game": "konj_slot",
+    "focus": "Pluscuamperfecto",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "diktat_jagd",
+    "focus": "Sprachnachrichten",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "satzpuzzle",
+    "focus": "Zeitenfolge Vergangenheit",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Panne, Notaufnahme",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     32,
+     33,
+     34
+    ]
+   }
+  ],
+  "B1-K11": [
+   {
+    "game": "subj_ampel",
+    "focus": "Wünsche, Einfluss, Meinung",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "konj_slot",
+    "focus": "Subjuntivo Präsens",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "chunk_domino",
+    "focus": "Meinung äußern",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Meeting, Rat geben",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     30,
+     31,
+     35
+    ]
+   }
+  ],
+  "B1-K12": [
+   {
+    "game": "stille_post",
+    "focus": "Indirekte Rede Gegenwart",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "satzpuzzle",
+    "focus": "Pronomen kombiniert",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "traps": [
+     "se",
+     "lo",
+     "le"
+    ]
+   },
+   {
+    "game": "ff_falle",
+    "focus": "Boss A1–B1",
+    "tiers": [
+     3
+    ]
+   },
+   {
+    "game": "diktat_jagd",
+    "focus": "Nachrichten",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Reklamation, Vermitteln",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     29,
+     40
+    ]
+   }
+  ],
+  "B2-K13": [
+   {
+    "game": "subj_ampel",
+    "focus": "Imperfecto de subjuntivo, si-Sätze",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "konj_slot",
+    "focus": "Imperfecto de subjuntivo",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "satzpuzzle",
+    "focus": "Bedingungssätze",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "traps": [
+     "si",
+     "fuera",
+     "sería",
+     "hubiera"
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Mietvertrag, Diagnose, Unfall",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     41,
+     45,
+     51
+    ]
+   }
+  ],
+  "B2-K14": [
+   {
+    "game": "stille_post",
+    "focus": "Indirekte Rede Vergangenheit",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "satzpuzzle",
+    "focus": "Indirekte Rede, Konnektoren",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "register_waage",
+    "focus": "neutral vs. formell",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "chunk_domino",
+    "focus": "Konnektoren",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Teamkonflikt, Bewerbung, Verbraucher",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     42,
+     43,
+     44,
+     48
+    ]
+   }
+  ],
+  "B2-K15": [
+   {
+    "game": "register_waage",
+    "focus": "Umgangssprache vs. neutral",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "satzpuzzle",
+    "focus": "Passiv, se impersonal",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "traps": [
+     "se",
+     "fue",
+     "es"
+    ]
+   },
+   {
+    "game": "diktat_jagd",
+    "focus": "Film, Technik-Support",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Freunde, Vermitteln, Bürgerversammlung",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     46,
+     49,
+     50,
+     52
+    ]
+   }
+  ],
+  "C1-K16": [
+   {
+    "game": "subj_ampel",
+    "focus": "Feinheiten, alle Zeiten",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "satzpuzzle",
+    "focus": "Subjuntivo, Sitzungssprache",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "chunk_domino",
+    "focus": "Diskursmarker, Präsentation",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "register_waage",
+    "focus": "drei Register",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Gehalt verhandeln, Sitzung",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     53,
+     54,
+     61,
+     62
+    ]
+   }
+  ],
+  "C1-K17": [
+   {
+    "game": "satzpuzzle",
+    "focus": "Nominalstil, lange Sätze",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "register_waage",
+    "focus": "Amtssprache",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "diktat_jagd",
+    "focus": "Fachvortrag",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Behördenpost, Wissenschaft, Steuern",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     55,
+     57,
+     58
+    ]
+   }
+  ],
+  "C1-K18": [
+   {
+    "game": "minimalpaar",
+    "focus": "Varietäten (seseo, yeísmo)",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "satzpuzzle",
+    "focus": "Wertedebatte, Literatur",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "chunk_domino",
+    "focus": "Idiomatik",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "stille_post",
+    "focus": "Boss C1",
+    "tiers": [
+     3
+    ]
+   },
+   {
+    "game": "diktat_jagd",
+    "focus": "Lateinamerika hören",
+    "tiers": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "game": "dialog_abzweig",
+    "focus": "Wertedebatte, Literatur",
+    "tiers": [
+     1,
+     2,
+     3
+    ],
+    "scen": [
+     56,
+     59,
+     60
+    ]
+   }
+  ]
+ },
+ "minimal_pairs": [
+  [
+   "pero",
+   "perro"
+  ],
+  [
+   "caro",
+   "carro"
+  ],
+  [
+   "coro",
+   "corro"
+  ],
+  [
+   "casa",
+   "caza"
+  ],
+  [
+   "cien",
+   "sien"
+  ],
+  [
+   "pollo",
+   "poyo"
+  ],
+  [
+   "llama",
+   "yama"
+  ],
+  [
+   "papa",
+   "papá"
+  ],
+  [
+   "hablo",
+   "habló"
+  ],
+  [
+   "esta",
+   "está"
+  ],
+  [
+   "vaso",
+   "bajo"
+  ],
+  [
+   "mesa",
+   "misa"
+  ],
+  [
+   "peso",
+   "piso"
+  ],
+  [
+   "cama",
+   "calma"
+  ],
+  [
+   "pasa",
+   "pesa"
+  ],
+  [
+   "seta",
+   "zeta"
+  ]
+ ],
+ "triggers": {
+  "subj": [
+   "quiero que",
+   "espero que",
+   "ojalá",
+   "es importante que",
+   "no creo que",
+   "cuando (Zukunft)",
+   "para que",
+   "antes de que",
+   "dudo que",
+   "me alegra que"
+  ],
+  "ind": [
+   "creo que",
+   "pienso que",
+   "es verdad que",
+   "está claro que",
+   "cuando (Gewohnheit)",
+   "porque",
+   "sé que",
+   "me parece que"
+  ]
+ }
+}

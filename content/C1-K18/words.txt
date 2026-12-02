@@ -1,0 +1,662 @@
+# ---- Wertedebatte (56)
+el valor (moral) | der Wert | N | 56 | La honestidad es un valor. | Ehrlichkeit ist ein Wert. | id=valor_moral
+la moral | die Moral | N | 56 | La moral cambia. | Die Moral ändert sich.
+moral | moralisch | Adj | 56 | Es una cuestión moral. | Es ist eine moralische Frage. | fm=morales | id=moral_adj
+la conciencia | das Gewissen | N | 56 | Tengo la conciencia tranquila. | Ich habe ein ruhiges Gewissen.
+el principio ético | das ethische Prinzip | Ch | 56 | Es un principio ético. | Es ist ein ethisches Prinzip. | id=principio_etico
+la dignidad | die Würde | N | 56 | La dignidad es importante. | Würde ist wichtig.
+digno | würdig | Adj | 56 | Es una vida digna. | Es ist ein würdiges Leben. | f=digna
+la libertad de expresión | die Meinungsfreiheit | Ch | 56 | La libertad de expresión es un derecho. | Meinungsfreiheit ist ein Recht. | id=libertad_de_expresion
+la libertad de prensa | die Pressefreiheit | Ch | 56 | La libertad de prensa es importante. | Pressefreiheit ist wichtig. | id=libertad_de_prensa
+la censura | die Zensur | N | 56 | La censura es injusta. | Zensur ist ungerecht.
+censurar | zensieren | V | 56 | Quieren censurar el libro. | Man will das Buch zensieren.
+los derechos humanos | die Menschenrechte | Ch | 56 | Defiendo los derechos humanos. | Ich verteidige die Menschenrechte. | id=derechos_humanos
+humano | menschlich | Adj | 56 | Es un derecho humano. | Es ist ein Menschenrecht. | f=humana
+el ser humano | der Mensch | Ch | 56 | Todo ser humano tiene dignidad. | Jeder Mensch hat Würde. | id=ser_humano
+la humanidad | die Menschheit | N | 56 | La humanidad avanza. | Die Menschheit schreitet voran.
+la tolerancia religiosa | die religiöse Toleranz | Ch | 56 | La tolerancia religiosa es importante. | Religiöse Toleranz ist wichtig. | id=tolerancia_religiosa
+la religión | die Religion | N | 56 | La religión es personal. | Religion ist persönlich.
+religioso | religiös | Adj | 56 | Es una persona religiosa. | Er ist ein religiöser Mensch. | f=religiosa
+la fe | der Glaube | N | 56 | Tiene mucha fe. | Er hat viel Glauben. | pl=las fes
+creer | glauben | V | 56 | Creo en la justicia. | Ich glaube an die Gerechtigkeit. | fm=creyó,creyeron,creído
+el creyente | der Gläubige | N | 56 | Es un creyente. | Er ist ein Gläubiger. | f=la creyente
+ateo | atheistisch | Adj | 56 | Soy ateo. | Ich bin Atheist. | f=atea
+laico | laizistisch | Adj | 56 | El estado es laico. | Der Staat ist laizistisch. | f=laica
+la laicidad | die Laizität | N | 56 | La laicidad es un principio. | Laizität ist ein Prinzip.
+la separación | die Trennung | N | 56 | Hay separación entre estado e iglesia. | Es gibt Trennung zwischen Staat und Kirche.
+la iglesia | die Kirche | N | 56 | La iglesia es antigua. | Die Kirche ist alt.
+el estado | der Staat | N | 56 | El estado protege. | Der Staat schützt. | id=estado_pais
+el feminismo | der Feminismus | N | 56 | El feminismo avanza. | Der Feminismus schreitet voran.
+feminista | feministisch | Adj | 56 | Es un movimiento feminista. | Es ist eine feministische Bewegung. | fm=feministas
+el machismo | der Machismo | N | 56 | El machismo es un problema. | Machismo ist ein Problem.
+la violencia de género | die geschlechtsspezifische Gewalt | Ch | 56 | La violencia de género es grave. | Geschlechtsspezifische Gewalt ist ernst. | id=violencia_de_genero
+la violencia | die Gewalt | N | 56 | La violencia es inaceptable. | Gewalt ist inakzeptabel.
+inaceptable | inakzeptabel | Adj | 56 | Es inaceptable. | Es ist inakzeptabel. | fm=inaceptables
+violento | gewalttätig | Adj | 56 | Es un hombre violento. | Er ist ein gewalttätiger Mann. | f=violenta
+el maltrato | die Misshandlung | N | 56 | Hay maltrato. | Es gibt Misshandlung.
+maltratar | misshandeln | V | 56 | No se puede maltratar. | Man darf nicht misshandeln.
+la igualdad de género | die Gleichstellung | Ch | 56 | La igualdad de género es un derecho. | Gleichstellung ist ein Recht. | id=igualdad_de_genero
+el género (social) | das Geschlecht | N | 56 | El género es un tema debatido. | Das Geschlecht ist ein debattiertes Thema. | id=genero_social
+la orientación sexual | die sexuelle Orientierung | Ch | 56 | La orientación sexual es personal. | Die sexuelle Orientierung ist persönlich. | id=orientacion_sexual
+la diversidad | die Vielfalt | N | 56 | La diversidad es riqueza. | Vielfalt ist Reichtum.
+diverso | vielfältig | Adj | 56 | Es una sociedad diversa. | Es ist eine vielfältige Gesellschaft. | f=diversa
+la inclusión | die Inklusion | N | 56 | La inclusión es importante. | Inklusion ist wichtig.
+inclusivo | inklusiv | Adj | 56 | Es un colegio inclusivo. | Es ist eine inklusive Schule. | f=inclusiva
+la discapacidad | die Behinderung | N | 56 | Hay personas con discapacidad. | Es gibt Menschen mit Behinderung.
+el racismo | der Rassismus | N | 56 | El racismo es inaceptable. | Rassismus ist inakzeptabel.
+racista | rassistisch | Adj | 56 | Es un comentario racista. | Es ist ein rassistischer Kommentar. | fm=racistas
+la xenofobia | die Fremdenfeindlichkeit | N | 56 | La xenofobia crece. | Fremdenfeindlichkeit wächst.
+el estereotipo | das Klischee | N | 56 | Es un estereotipo. | Es ist ein Klischee.
+el prejuicio racial | das rassistische Vorurteil | Ch | 56 | Hay un prejuicio racial. | Es gibt ein rassistisches Vorurteil. | id=prejuicio_racial
+el extremismo | der Extremismus | N | 56 | El extremismo preocupa. | Extremismus macht Sorgen.
+extremista | extremistisch | Adj | 56 | Es un grupo extremista. | Es ist eine extremistische Gruppe. | fm=extremistas
+la polarización | die Polarisierung | N | 56 | Hay polarización. | Es gibt Polarisierung.
+la ideología | die Ideologie | N | 56 | La ideología es clara. | Die Ideologie ist klar.
+conservador | konservativ | Adj | 56 | Es muy conservador. | Er ist sehr konservativ. | f=conservadora
+progresista | fortschrittlich | Adj | 56 | Es una postura progresista. | Es ist eine progressive Haltung. | fm=progresistas
+liberal | liberal | Adj | 56 | Es un partido liberal. | Es ist eine liberale Partei. | fm=liberales
+la izquierda | die Linke | N | 56 | La izquierda propone un cambio. | Die Linke schlägt eine Änderung vor. | id=izquierda_politica
+la derecha | die Rechte | N | 56 | La derecha critica el plan. | Die Rechte kritisiert den Plan. | id=derecha_politica
+el centro | die Mitte | N | 56 | El centro decide. | Die Mitte entscheidet. | id=centro_politico
+la postura política | die politische Haltung | Ch | 56 | Mi postura política es clara. | Meine politische Haltung ist klar. | id=postura_politica
+la autoridad moral | die moralische Autorität | Ch | 56 | Tiene autoridad moral. | Er hat moralische Autorität. | id=autoridad_moral
+la responsabilidad social | die gesellschaftliche Verantwortung | Ch | 56 | Hay una responsabilidad social. | Es gibt gesellschaftliche Verantwortung. | id=responsabilidad_social
+la ciudadanía | die Bürgerschaft | N | 56 | La ciudadanía opina. | Die Bürgerschaft äußert sich.
+la soberanía | die Souveränität | N | 56 | La soberanía es importante. | Souveränität ist wichtig.
+la identidad | die Identität | N | 56 | Es una cuestión de identidad. | Es ist eine Identitätsfrage.
+la identidad cultural | die kulturelle Identität | Ch | 56 | La identidad cultural es importante. | Die kulturelle Identität ist wichtig. | id=identidad_cultural
+el patriotismo | der Patriotismus | N | 56 | El patriotismo es un tema delicado. | Patriotismus ist ein heikles Thema.
+el nacionalismo | der Nationalismus | N | 56 | El nacionalismo crece. | Der Nationalismus wächst.
+el orgullo nacional | der Nationalstolz | Ch | 56 | Hay orgullo nacional. | Es gibt Nationalstolz. | id=orgullo_nacional
+la memoria histórica | das historische Gedächtnis | Ch | 56 | La memoria histórica es importante. | Das historische Gedächtnis ist wichtig. | id=memoria_historica
+histórico | historisch | Adj | 56 | Es un hecho histórico. | Es ist eine historische Tatsache. | f=histórica
+la dictadura | die Diktatur | N | 56 | La dictadura terminó. | Die Diktatur endete.
+la transición democrática | der demokratische Übergang | Ch | 56 | La transición democrática fue larga. | Der demokratische Übergang war lang. | id=transicion_democratica
+la guerra civil | der Bürgerkrieg | Ch | 56 | La guerra civil fue dura. | Der Bürgerkrieg war hart. | id=guerra_civil
+la guerra | der Krieg | N | 56 | La guerra es terrible. | Der Krieg ist schrecklich.
+terrible | schrecklich | Adj | 56 | Es una guerra terrible. | Es ist ein schrecklicher Krieg. | fm=terribles
+la víctima | das Opfer | N | 56 | Hay muchas víctimas. | Es gibt viele Opfer.
+el reconocimiento de las víctimas | die Anerkennung der Opfer | Ch | 56 | Pedimos reconocimiento de las víctimas. | Wir fordern die Anerkennung der Opfer. | id=reconocimiento_victimas
+la reparación (moral) | die Wiedergutmachung | N | 56 | Pedimos reparación. | Wir fordern Wiedergutmachung. | id=reparacion_moral
+la verdad | die Wahrheit | N | 56 | Queremos la verdad. | Wir wollen die Wahrheit.
+la memoria colectiva | das kollektive Gedächtnis | Ch | 56 | La memoria colectiva es importante. | Das kollektive Gedächtnis ist wichtig. | id=memoria_colectiva
+el olvido | das Vergessen | N | 56 | El olvido es un riesgo. | Vergessen ist ein Risiko.
+olvidar | vergessen | V | 56 | No hay que olvidar. | Man darf nicht vergessen. | id=olvidar_historia
+el perdón (histórico) | die Vergebung | N | 56 | El perdón es difícil. | Vergebung ist schwierig. | id=perdon_historico
+la reconciliación nacional | die nationale Versöhnung | Ch | 56 | Hay reconciliación nacional. | Es gibt nationale Versöhnung. | id=reconciliacion_nacional
+el dilema moral | das moralische Dilemma | Ch | 56 | Es un dilema moral. | Es ist ein moralisches Dilemma. | id=dilema_moral
+la eutanasia | die Sterbehilfe | N | 56 | La eutanasia es polémica. | Sterbehilfe ist umstritten.
+el aborto | der Schwangerschaftsabbruch | N | 56 | El aborto es un tema delicado. | Der Schwangerschaftsabbruch ist ein heikles Thema.
+la pena de muerte | die Todesstrafe | Ch | 56 | Estoy en contra de la pena de muerte. | Ich bin gegen die Todesstrafe. | id=pena_de_muerte
+el matrimonio igualitario | die Ehe für alle | Ch | 56 | Hay matrimonio igualitario. | Es gibt die Ehe für alle. | id=matrimonio_igualitario
+la adopción | die Adoption | N | 56 | La adopción es un proceso largo. | Die Adoption ist ein langer Prozess.
+la gestación subrogada | die Leihmutterschaft | Ch | 56 | La gestación subrogada es polémica. | Leihmutterschaft ist umstritten. | id=gestacion_subrogada
+la bioética | die Bioethik | N | 56 | La bioética es un campo nuevo. | Bioethik ist ein neues Feld.
+el consumo | der Konsum | N | 56 | El consumo crece. | Der Konsum wächst.
+el consumismo | der Konsumismus | N | 56 | El consumismo es un problema. | Konsumismus ist ein Problem.
+el materialismo | der Materialismus | N | 56 | El materialismo crece. | Der Materialismus wächst.
+la solidaridad social | der gesellschaftliche Zusammenhalt | Ch | 56 | Hace falta solidaridad social. | Es braucht gesellschaftlichen Zusammenhalt. | id=solidaridad_social
+el individualismo | der Individualismus | N | 56 | El individualismo crece. | Der Individualismus wächst.
+el bien común | das Gemeinwohl | Ch | 56 | Buscamos el bien común. | Wir suchen das Gemeinwohl. | id=bien_comun
+el interés general | das Allgemeininteresse | Ch | 56 | Defiendo el interés general. | Ich verteidige das Allgemeininteresse. | id=interes_general
+el contrato social | der Gesellschaftsvertrag | Ch | 56 | Hay un contrato social. | Es gibt einen Gesellschaftsvertrag. | id=contrato_social
+el estado de derecho | der Rechtsstaat | Ch | 56 | Defendemos el estado de derecho. | Wir verteidigen den Rechtsstaat. | id=estado_de_derecho
+la separación de poderes | die Gewaltenteilung | Ch | 56 | Hay separación de poderes. | Es gibt Gewaltenteilung. | id=separacion_de_poderes
+el poder | die Macht | N | 56 | El poder corrompe. | Macht korrumpiert. | id=poder_politico
+corromper | korrumpieren | V | 56 | El poder corrompe. | Macht korrumpiert.
+el abuso | der Machtmissbrauch | N | 56 | Hay abuso. | Es gibt Missbrauch. | id=abuso_politico
+la desobediencia civil | der zivile Ungehorsam | Ch | 56 | Defiendo la desobediencia civil. | Ich verteidige zivilen Ungehorsam. | id=desobediencia_civil
+la protesta | der Protest | N | 56 | La protesta es pacífica. | Der Protest ist friedlich.
+pacífico | friedlich | Adj | 56 | La protesta es pacífica. | Der Protest ist friedlich. | f=pacífica
+protestar | protestieren | V | 56 | Protestamos contra la ley. | Wir protestieren gegen das Gesetz.
+reivindicativo | fordernd | Adj | 56 | Es un movimiento reivindicativo. | Es ist eine fordernde Bewegung. | f=reivindicativa
+el activismo | der Aktivismus | N | 56 | El activismo crece. | Aktivismus wächst.
+el activista | der Aktivist | N | 56 | El activista habla. | Der Aktivist spricht. | f=la activista
+el compromiso social | das soziale Engagement | Ch | 56 | Tiene compromiso social. | Er hat soziales Engagement. | id=compromiso_social
+la cooperación internacional | die internationale Zusammenarbeit | Ch | 56 | La cooperación internacional es clave. | Internationale Zusammenarbeit ist entscheidend. | id=cooperacion_internacional
+la paz mundial | der Weltfrieden | Ch | 56 | Queremos la paz mundial. | Wir wollen Weltfrieden. | id=paz_mundial
+mundial | weltweit | Adj | 56 | Es un problema mundial. | Es ist ein weltweites Problem. | fm=mundiales
+la diplomacia | die Diplomatie | N | 56 | La diplomacia es clave. | Diplomatie ist entscheidend.
+el conflicto armado | der bewaffnete Konflikt | Ch | 56 | Hay un conflicto armado. | Es gibt einen bewaffneten Konflikt. | id=conflicto_armado
+armado | bewaffnet | Adj | 56 | Es un grupo armado. | Es ist eine bewaffnete Gruppe. | f=armada
+el armamento | die Bewaffnung | N | 56 | El armamento es caro. | Die Bewaffnung ist teuer.
+el desarme | die Abrüstung | N | 56 | Pedimos el desarme. | Wir fordern Abrüstung.
+el terrorismo | der Terrorismus | N | 56 | El terrorismo es una amenaza. | Terrorismus ist eine Bedrohung.
+la seguridad internacional | die internationale Sicherheit | Ch | 56 | La seguridad internacional preocupa. | Internationale Sicherheit macht Sorgen. | id=seguridad_internacional
+el derecho internacional | das Völkerrecht | Ch | 56 | Defiendo el derecho internacional. | Ich verteidige das Völkerrecht. | id=derecho_internacional
+la unión | die Union | N | 56 | La unión es importante. | Die Union ist wichtig. | pl=las uniones
+la Unión Europea | die Europäische Union | Ch | 56 | La Unión Europea decide. | Die Europäische Union entscheidet. | id=union_europea
+europeo | europäisch | Adj | 56 | Es una ley europea. | Es ist ein europäisches Gesetz. | f=europea
+la integración europea | die europäische Integration | Ch | 56 | La integración europea avanza. | Die europäische Integration schreitet voran. | id=integracion_europea
+el multilateralismo | der Multilateralismus | N | 56 | El multilateralismo es importante. | Multilateralismus ist wichtig.
+la ONU | die UNO | N | 56 | La ONU decide. | Die UNO entscheidet. | t
+el movimiento | die Bewegung | N | 56 | Es un movimiento social. | Es ist eine soziale Bewegung.
+el comentario | der Kommentar | N | 56 | Es un comentario difícil. | Es ist ein schwieriger Kommentar.
+# ---- Lateinamerika hören (59)
+Latinoamérica | Lateinamerika | N | 59 | Viajo a Latinoamérica. | Ich reise nach Lateinamerika. | na | g=f | t
+latinoamericano | lateinamerikanisch | Adj | 59 | Es un autor latinoamericano. | Es ist ein lateinamerikanischer Autor. | f=latinoamericana
+hispanoamericano | hispanoamerikanisch | Adj | 59 | Es un país hispanoamericano. | Es ist ein hispanoamerikanisches Land. | f=hispanoamericana
+hispanohablante | spanischsprachig | Adj | 59 | Es un país hispanohablante. | Es ist ein spanischsprachiges Land. | fm=hispanohablantes
+el hispanohablante | der Spanischsprecher | N | 59 | Los hispanohablantes son muchos. | Es gibt viele Spanischsprecher. | f=la hispanohablante
+el español de América | das amerikanische Spanisch | Ch | 59 | Escucho el español de América. | Ich höre amerikanisches Spanisch. | id=espanol_de_america
+el acento | der Akzent | N | 59 | Tiene un acento mexicano. | Er hat einen mexikanischen Akzent.
+mexicano | mexikanisch | Adj | 59 | Es comida mexicana. | Es ist mexikanisches Essen. | f=mexicana
+argentino | argentinisch | Adj | 59 | Es un acento argentino. | Es ist ein argentinischer Akzent. | f=argentina
+colombiano | kolumbianisch | Adj | 59 | Es un café colombiano. | Es ist ein kolumbianischer Kaffee. | f=colombiana
+chileno | chilenisch | Adj | 59 | Es un vino chileno. | Es ist ein chilenischer Wein. | f=chilena
+peruano | peruanisch | Adj | 59 | Es comida peruana. | Es ist peruanisches Essen. | f=peruana
+cubano | kubanisch | Adj | 59 | Es música cubana. | Es ist kubanische Musik. | f=cubana
+venezolano | venezolanisch | Adj | 59 | Es un amigo venezolano. | Es ist ein venezolanischer Freund. | f=venezolana
+uruguayo | uruguayisch | Adj | 59 | Es un amigo uruguayo. | Es ist ein uruguayischer Freund. | f=uruguaya
+ecuatoriano | ecuadorianisch | Adj | 59 | Es un amigo ecuatoriano. | Es ist ein ecuadorianischer Freund. | f=ecuatoriana
+boliviano | bolivianisch | Adj | 59 | Es un amigo boliviano. | Es ist ein bolivianischer Freund. | f=boliviana
+paraguayo | paraguayisch | Adj | 59 | Es un amigo paraguayo. | Es ist ein paraguayischer Freund. | f=paraguaya
+dominicano | dominikanisch | Adj | 59 | Es música dominicana. | Es ist dominikanische Musik. | f=dominicana
+centroamericano | zentralamerikanisch | Adj | 59 | Es un país centroamericano. | Es ist ein zentralamerikanisches Land. | f=centroamericana
+caribeño | karibisch | Adj | 59 | Es música caribeña. | Es ist karibische Musik. | f=caribeña
+andino | andin | Adj | 59 | Es un pueblo andino. | Es ist ein andines Dorf. | f=andina
+los Andes | die Anden | N | 59 | Viajo a los Andes. | Ich reise in die Anden. | g=m | na | t
+la selva | der Dschungel | N | 59 | La selva es grande. | Der Dschungel ist groß.
+la Amazonia | das Amazonasgebiet | N | 59 | La Amazonia es grande. | Das Amazonasgebiet ist groß. | t
+la pampa | die Pampa | N | 59 | La pampa es plana. | Die Pampa ist flach. | t
+el altiplano | das Hochland | N | 59 | El altiplano es alto. | Das Hochland ist hoch.
+la cordillera | das Gebirge | N | 59 | La cordillera es larga. | Das Gebirge ist lang.
+el desierto | die Wüste | N | 59 | El desierto es seco. | Die Wüste ist trocken.
+la costa | die Küste | N | 59 | La costa es bonita. | Die Küste ist schön.
+el caribe | die Karibik | N | 59 | El Caribe es bonito. | Die Karibik ist schön. | t
+la isla | die Insel | N | 59 | La isla es pequeña. | Die Insel ist klein.
+el vos | das voseo | N | 59 | En Argentina se usa el vos. | In Argentinien benutzt man vos. | t
+el voseo | das Voseo | N | 59 | El voseo es común. | Das Voseo ist üblich.
+vosotros | ihr (Spanien) | Pn | 59 | Vosotros sois de Madrid. | Ihr seid aus Madrid. | id=vosotros_pron
+ustedes | ihr (Amerika) | Pn | 59 | Ustedes son de Madrid. | Ihr seid aus Madrid. | id=ustedes_america
+el seseo | das Seseo | N | 59 | El seseo es común en América. | Das Seseo ist in Amerika üblich. | t
+el yeísmo | das Yeísmo | N | 59 | El yeísmo es común. | Das Yeísmo ist üblich. | t
+la variante | die Variante | N | 59 | Es una variante regional. | Es ist eine regionale Variante.
+regional | regional | Adj | 59 | Es un acento regional. | Es ist ein regionaler Akzent. | fm=regionales
+el dialecto | der Dialekt | N | 59 | Es un dialecto antiguo. | Es ist ein alter Dialekt.
+el regionalismo | der Regionalismus | N | 59 | Es un regionalismo. | Es ist ein Regionalismus.
+el americanismo | der Amerikanismus | N | 59 | Es un americanismo. | Es ist ein Amerikanismus.
+el anglicismo | der Anglizismus | N | 59 | Es un anglicismo. | Es ist ein Anglizismus.
+el préstamo lingüístico | das Lehnwort | Ch | 59 | Es un préstamo lingüístico. | Es ist ein Lehnwort. | id=prestamo_linguistico
+lingüístico | sprachlich | Adj | 59 | Es una variante lingüística. | Es ist eine sprachliche Variante. | f=lingüística
+el idioma | die Sprache | N | 59 | El idioma es bonito. | Die Sprache ist schön.
+la lengua materna | die Muttersprache | Ch | 59 | Mi lengua materna es el alemán. | Meine Muttersprache ist Deutsch. | id=lengua_materna
+la lengua indígena | die indigene Sprache | Ch | 59 | Hablo una lengua indígena. | Ich spreche eine indigene Sprache. | id=lengua_indigena
+indígena | indigen | Adj | 59 | Es un pueblo indígena. | Es ist ein indigenes Volk. | fm=indígenas
+el pueblo originario | das Urvolk | Ch | 59 | Es un pueblo originario. | Es ist ein Urvolk. | id=pueblo_originario
+el quechua | das Quechua | N | 59 | Hablo quechua. | Ich spreche Quechua. | t
+el guaraní | das Guaraní | N | 59 | Hablo guaraní. | Ich spreche Guaraní. | t
+el náhuatl | das Nahuatl | N | 59 | Hablo náhuatl. | Ich spreche Nahuatl. | t
+la cultura precolombina | die präkolumbische Kultur | Ch | 59 | Estudio la cultura precolombina. | Ich studiere die präkolumbische Kultur. | id=cultura_precolombina
+precolombino | präkolumbisch | Adj | 59 | Es una cultura precolombina. | Es ist eine präkolumbische Kultur. | f=precolombina
+la conquista | die Eroberung | N | 59 | La conquista fue dura. | Die Eroberung war hart.
+la colonia | die Kolonie | N | 59 | Era una colonia. | Es war eine Kolonie.
+colonial | kolonial | Adj | 59 | Es una ciudad colonial. | Es ist eine Kolonialstadt. | fm=coloniales
+el colonialismo | der Kolonialismus | N | 59 | El colonialismo es historia. | Kolonialismus ist Geschichte.
+la independencia | die Unabhängigkeit | N | 59 | La independencia fue importante. | Die Unabhängigkeit war wichtig.
+independiente | unabhängig | Adj | 59 | Es un país independiente. | Es ist ein unabhängiges Land. | fm=independientes
+el libertador | der Befreier | N | 59 | El libertador es un héroe. | Der Befreier ist ein Held. | f=la libertadora
+el héroe | der Held | N | 59 | Es un héroe nacional. | Er ist ein Nationalheld. | f=la heroína
+la revolución | die Revolution | N | 59 | La revolución cambió el país. | Die Revolution veränderte das Land. | pl=las revoluciones
+el golpe de estado | der Staatsstreich | Ch | 59 | Hubo un golpe de estado. | Es gab einen Staatsstreich. | id=golpe_de_estado
+el exilio | das Exil | N | 59 | Vivió en el exilio. | Er lebte im Exil.
+el exiliado | der Exilant | N | 59 | El exiliado vuelve. | Der Exilant kehrt zurück. | f=la exiliada
+la desaparición | das Verschwinden | N | 59 | Hay desapariciones. | Es gibt Verschwundene. | pl=las desapariciones
+el desaparecido | der Verschwundene | N | 59 | Buscan a los desaparecidos. | Man sucht die Verschwundenen. | f=la desaparecida
+la comisión de la verdad | die Wahrheitskommission | Ch | 59 | Hay una comisión de la verdad. | Es gibt eine Wahrheitskommission. | id=comision_de_la_verdad
+la reforma agraria | die Agrarreform | Ch | 59 | Hubo una reforma agraria. | Es gab eine Agrarreform. | id=reforma_agraria
+el latifundio | der Großgrundbesitz | N | 59 | El latifundio es un problema. | Großgrundbesitz ist ein Problem.
+el campesino | der Landwirt | N | 59 | El campesino trabaja la tierra. | Der Bauer bearbeitet das Land. | f=la campesina
+la tierra | das Land | N | 59 | La tierra es fértil. | Das Land ist fruchtbar. | id=tierra_campo
+el mestizaje | die Vermischung | N | 59 | El mestizaje es histórico. | Die Vermischung ist historisch.
+el mestizo | der Mestize | N | 59 | Es mestizo. | Er ist Mestize. | f=la mestiza
+el criollo | der Kreole | N | 59 | El criollo es de Madrid. | Der Kreole ist aus Madrid. | f=la criolla
+el afrodescendiente | der Afrodescendent | N | 59 | Es afrodescendiente. | Er ist Afrodescendent. | f=la afrodescendiente
+la diáspora | die Diaspora | N | 59 | Hay una diáspora grande. | Es gibt eine große Diaspora.
+la emigración | die Auswanderung | N | 59 | La emigración es alta. | Die Auswanderung ist hoch.
+emigrar | auswandern | V | 59 | Muchos emigran. | Viele wandern aus.
+el emigrante | der Auswanderer | N | 59 | El emigrante envía dinero. | Der Auswanderer schickt Geld. | f=la emigrante
+las remesas | die Rücküberweisungen | N | 59 | Las remesas son importantes. | Rücküberweisungen sind wichtig. | g=f | na | id=remesas
+el ritmo musical | der Rhythmus | Ch | 59 | El ritmo es contagioso. | Der Rhythmus ist ansteckend. | id=ritmo_musical
+contagioso | ansteckend | Adj | 59 | La música es contagiosa. | Die Musik ist ansteckend. | f=contagiosa
+la salsa | der Salsa | N | 59 | Bailo salsa. | Ich tanze Salsa.
+el tango | der Tango | N | 59 | El tango es argentino. | Der Tango ist argentinisch.
+la cumbia | die Cumbia | N | 59 | Escucho cumbia. | Ich höre Cumbia. | t
+el reguetón | der Reggaeton | N | 59 | El reguetón es popular. | Reggaeton ist beliebt.
+la bachata | die Bachata | N | 59 | Escucho bachata. | Ich höre Bachata. | t
+el bolero | der Bolero | N | 59 | El bolero es romántico. | Der Bolero ist romantisch.
+romántico | romantisch | Adj | 59 | La música es romántica. | Die Musik ist romantisch. | f=romántica
+el mariachi | der Mariachi | N | 59 | El mariachi canta. | Der Mariachi singt. | t
+el charango | die Charango | N | 59 | El charango es andino. | Die Charango ist andin. | t
+la quena | die Quena | N | 59 | La quena es andina. | Die Quena ist andin. | t
+el folclore | die Folklore | N | 59 | El folclore es rico. | Die Folklore ist reich.
+folclórico | folkloristisch | Adj | 59 | Es una danza folclórica. | Es ist ein Volkstanz. | f=folclórica
+la danza | der Tanz | N | 59 | La danza es antigua. | Der Tanz ist alt.
+la fiesta patronal | das Patronatsfest | Ch | 59 | Hay una fiesta patronal. | Es gibt ein Patronatsfest. | id=fiesta_patronal
+el carnaval | der Karneval | N | 59 | El carnaval es en febrero. | Der Karneval ist im Februar.
+el Día de Muertos | der Tag der Toten | Ch | 59 | El Día de Muertos es en noviembre. | Der Tag der Toten ist im November. | id=dia_de_muertos | t
+la ofrenda | die Opfergabe | N | 59 | Hay una ofrenda. | Es gibt eine Opfergabe.
+la tradición | die Tradition | N | 59 | La tradición es antigua. | Die Tradition ist alt. | pl=las tradiciones
+la costumbre | der Brauch | N | 59 | Es una costumbre. | Es ist ein Brauch.
+el ritual | das Ritual | N | 59 | Es un ritual antiguo. | Es ist ein altes Ritual.
+la artesanía | das Kunsthandwerk | N | 59 | La artesanía es bonita. | Das Kunsthandwerk ist schön.
+el artesano | der Kunsthandwerker | N | 59 | El artesano vende. | Der Kunsthandwerker verkauft. | f=la artesana
+la gastronomía | die Gastronomie | N | 59 | La gastronomía es famosa. | Die Gastronomie ist berühmt.
+el maíz | der Mais | N | 59 | El maíz es básico. | Mais ist grundlegend.
+la tortilla (maíz) | die Tortilla | N | 59 | Como una tortilla. | Ich esse eine Tortilla. | id=tortilla_maiz
+el aguacate | die Avocado | N | 59 | El aguacate es sano. | Die Avocado ist gesund.
+el chile | die Chili | N | 59 | El chile es picante. | Die Chili ist scharf.
+picante | scharf | Adj | 59 | La salsa es picante. | Die Soße ist scharf. | fm=picantes
+el cacao | der Kakao | N | 59 | El cacao es de América. | Kakao kommt aus Amerika.
+la yuca | die Maniok | N | 59 | La yuca es básica. | Maniok ist grundlegend.
+el mate | der Mate | N | 59 | Tomo mate. | Ich trinke Mate.
+el ceviche | der Ceviche | N | 59 | El ceviche es peruano. | Ceviche ist peruanisch.
+la empanada | die Empanada | N | 59 | Como una empanada. | Ich esse eine Empanada.
+el asado | das Grillen | N | 59 | El asado es argentino. | Das Asado ist argentinisch.
+el maguey | die Agave | N | 59 | El maguey es una planta. | Die Agave ist eine Pflanze. | t
+el tequila | der Tequila | N | 59 | El tequila es mexicano. | Tequila ist mexikanisch.
+el ron | der Rum | N | 59 | El ron es caribeño. | Rum ist karibisch.
+la telenovela | die Telenovela | N | 59 | La telenovela es famosa. | Die Telenovela ist berühmt.
+el locutor | der Sprecher | N | 59 | El locutor habla rápido. | Der Sprecher spricht schnell. | f=la locutora
+la emisora | der Sender | N | 59 | La emisora es popular. | Der Sender ist beliebt.
+la radio | das Radio | N | 59 | Escucho la radio. | Ich höre Radio. | id=radio_medio
+el pódcast | der Podcast | N | 59 | Escucho un pódcast. | Ich höre einen Podcast.
+el noticiero | die Nachrichtensendung | N | 59 | Veo el noticiero. | Ich sehe die Nachrichten.
+el corresponsal | der Korrespondent | N | 59 | El corresponsal informa. | Der Korrespondent berichtet. | f=la corresponsal
+el reportero | der Reporter | N | 59 | El reportero está allí. | Der Reporter ist dort. | f=la reportera
+la conexión en directo | die Live-Schaltung | Ch | 59 | Hay una conexión en directo. | Es gibt eine Live-Schaltung. | id=conexion_en_directo
+en directo | live | Ch | 59 | Lo vemos en directo. | Wir sehen es live. | id=en_directo
+hablar rápido | schnell sprechen | Ch | 59 | Habla rápido. | Er spricht schnell. | id=hablar_rapido
+tragarse las palabras | Wörter verschlucken | Ch | 59 | Se traga las palabras. | Er verschluckt Wörter. | id=tragarse_las_palabras | fm=se traga
+la jerga | der Slang | N | 59 | La jerga es difícil. | Der Slang ist schwierig.
+el modismo | die Redewendung | N | 59 | Es un modismo. | Es ist eine Redewendung.
+la expresión idiomática | die idiomatische Wendung | Ch | 59 | Es una expresión idiomática. | Es ist eine idiomatische Wendung. | id=expresion_idiomatica
+idiomático | idiomatisch | Adj | 59 | Es una frase idiomática. | Es ist ein idiomatischer Satz. | f=idiomática
+el refrán | das Sprichwort | N | 59 | Es un refrán. | Es ist ein Sprichwort.
+el dicho | der Spruch | N | 59 | Es un dicho popular. | Es ist ein Volksspruch.
+popular | volkstümlich | Adj | 59 | Es una expresión popular. | Es ist eine volkstümliche Wendung. | fm=populares
+coloquial | umgangssprachlich | Adj | 59 | Es una palabra coloquial. | Es ist ein umgangssprachliches Wort. | fm=coloquiales
+vulgar | vulgär | Adj | 59 | Es una palabra vulgar. | Es ist ein vulgäres Wort. | fm=vulgares
+la entonación regional | die regionale Satzmelodie | Ch | 59 | La entonación regional es clara. | Die regionale Satzmelodie ist deutlich. | id=entonacion_regional
+la dicción | die Aussprache | N | 59 | Tiene buena dicción. | Er hat eine gute Aussprache.
+vocalizar | artikulieren | V | 59 | Vocaliza bien. | Er artikuliert gut.
+el timbre | das Timbre | N | 59 | Tiene un timbre grave. | Er hat ein tiefes Timbre.
+grave (voz) | tief | Adj | 59 | Tiene una voz grave. | Er hat eine tiefe Stimme. | id=grave_voz | fm=graves
+agudo | hoch | Adj | 59 | Tiene una voz aguda. | Er hat eine hohe Stimme. | f=aguda
+# ---- Literatur und Kreatives (60)
+la literatura | die Literatur | N | 60 | La literatura es mi pasión. | Literatur ist meine Leidenschaft.
+literario | literarisch | Adj | 60 | Es una obra literaria. | Es ist ein literarisches Werk. | f=literaria
+la obra literaria | das literarische Werk | Ch | 60 | Es una obra literaria. | Es ist ein literarisches Werk. | id=obra_literaria
+el canon | der Kanon | N | 60 | Es una obra del canon. | Es ist ein Werk des Kanons.
+el clásico | der Klassiker | N | 60 | Es un clásico. | Es ist ein Klassiker.
+clásico | klassisch | Adj | 60 | Es una obra clásica. | Es ist ein klassisches Werk. | f=clásica | id=clasico_adj
+contemporáneo | zeitgenössisch | Adj | 60 | Es un autor contemporáneo. | Es ist ein zeitgenössischer Autor. | f=contemporánea
+la corriente | die Strömung | N | 60 | Es una corriente literaria. | Es ist eine literarische Strömung.
+el realismo mágico | der magische Realismus | Ch | 60 | El realismo mágico es latinoamericano. | Der magische Realismus ist lateinamerikanisch. | id=realismo_magico
+el realismo | der Realismus | N | 60 | El realismo es una corriente. | Der Realismus ist eine Strömung.
+el modernismo | der Modernismus | N | 60 | El modernismo es una corriente. | Der Modernismus ist eine Strömung.
+el romanticismo | die Romantik | N | 60 | El romanticismo es una corriente. | Die Romantik ist eine Strömung.
+el barroco | der Barock | N | 60 | El barroco es una época. | Der Barock ist eine Epoche.
+la vanguardia | die Avantgarde | N | 60 | La vanguardia es nueva. | Die Avantgarde ist neu.
+el siglo de oro | das Goldene Zeitalter | Ch | 60 | El Siglo de Oro es una época. | Das Goldene Zeitalter ist eine Epoche. | id=siglo_de_oro | t
+la época | die Epoche | N | 60 | Es una época difícil. | Es ist eine schwierige Epoche.
+el género literario | die Literaturgattung | Ch | 60 | La novela es un género literario. | Der Roman ist eine Literaturgattung. | id=genero_literario
+la narrativa | die Erzählkunst | N | 60 | La narrativa es mi género. | Die Erzählkunst ist mein Genre.
+la lírica | die Lyrik | N | 60 | La lírica es bonita. | Lyrik ist schön.
+lírico | lyrisch | Adj | 60 | Es un tono lírico. | Es ist ein lyrischer Ton. | f=lírica
+la prosa | die Prosa | N | 60 | La prosa es clara. | Die Prosa ist klar.
+el soneto | das Sonett | N | 60 | Escribo un soneto. | Ich schreibe ein Sonett.
+la estrofa | die Strophe | N | 60 | La estrofa es larga. | Die Strophe ist lang.
+la rima | der Reim | N | 60 | La rima es perfecta. | Der Reim ist perfekt.
+rimar | reimen | V | 60 | Estas palabras riman. | Diese Wörter reimen sich.
+la métrica | die Metrik | N | 60 | Estudio la métrica. | Ich studiere die Metrik.
+el poeta | der Dichter | N | 60 | El poeta escribe. | Der Dichter schreibt. | f=la poetisa
+el dramaturgo | der Dramatiker | N | 60 | El dramaturgo escribe. | Der Dramatiker schreibt. | f=la dramaturga
+el novelista | der Romanautor | N | 60 | El novelista escribe. | Der Romanautor schreibt. | f=la novelista
+el ensayista | der Essayist | N | 60 | El ensayista escribe. | Der Essayist schreibt. | f=la ensayista
+el premio | der Preis | N | 60 | Gana un premio. | Er gewinnt einen Preis.
+el Premio Nobel | der Nobelpreis | Ch | 60 | Gana el Premio Nobel. | Er gewinnt den Nobelpreis. | id=premio_nobel | t
+galardonado | ausgezeichnet | Adj | 60 | Es un autor galardonado. | Es ist ein ausgezeichneter Autor. | f=galardonada
+la trayectoria literaria | die literarische Laufbahn | Ch | 60 | Su trayectoria literaria es larga. | Seine literarische Laufbahn ist lang. | id=trayectoria_literaria
+la obra maestra | das Meisterwerk | Ch | 60 | Es una obra maestra. | Es ist ein Meisterwerk. | id=obra_maestra
+la obra completa | das Gesamtwerk | Ch | 60 | Leo su obra completa. | Ich lese sein Gesamtwerk. | id=obra_completa
+la primera persona | die erste Person | Ch | 60 | Está en primera persona. | Es ist in der ersten Person. | id=primera_persona
+el punto de vista narrativo | die Erzählperspektive | Ch | 60 | Cambia el punto de vista narrativo. | Die Erzählperspektive wechselt. | id=punto_de_vista_narrativo
+narrativo | erzählerisch | Adj | 60 | Es una técnica narrativa. | Es ist eine Erzähltechnik. | f=narrativa
+la técnica | die Technik | N | 60 | La técnica es nueva. | Die Technik ist neu.
+el monólogo | der Monolog | N | 60 | Es un monólogo largo. | Es ist ein langer Monolog.
+el diálogo (obra) | der Dialog | N | 60 | El diálogo es rápido. | Der Dialog ist schnell. | id=dialogo_obra
+la descripción (obra) | die Beschreibung | N | 60 | La descripción es larga. | Die Beschreibung ist lang. | id=descripcion_obra
+el ambiente (relato) | die Stimmung | N | 60 | El ambiente es triste. | Die Stimmung ist traurig. | id=ambiente_relato
+el símbolo | das Symbol | N | 60 | Es un símbolo. | Es ist ein Symbol.
+simbólico | symbolisch | Adj | 60 | Es un gesto simbólico. | Es ist eine symbolische Geste. | f=simbólica
+el simbolismo | der Symbolismus | N | 60 | El simbolismo es rico. | Der Symbolismus ist reich.
+la alegoría | die Allegorie | N | 60 | Es una alegoría. | Es ist eine Allegorie.
+la sátira | die Satire | N | 60 | Es una sátira. | Es ist eine Satire.
+la parodia | die Parodie | N | 60 | Es una parodia. | Es ist eine Parodie.
+el sarcasmo | der Sarkasmus | N | 60 | Hay sarcasmo. | Es gibt Sarkasmus.
+la ironía (literaria) | die Ironie | N | 60 | La ironía es fina. | Die Ironie ist fein. | id=ironia_literaria
+fino | fein | Adj | 60 | El humor es fino. | Der Humor ist fein. | f=fina
+la tragedia | die Tragödie | N | 60 | Es una tragedia. | Es ist eine Tragödie.
+trágico | tragisch | Adj | 60 | Es un final trágico. | Es ist ein tragisches Ende. | f=trágica
+lo cómico | das Komische | Ch | 60 | Lo cómico es difícil. | Das Komische ist schwierig. | id=lo_comico
+cómico | komisch | Adj | 60 | Es una escena cómica. | Es ist eine komische Szene. | f=cómica
+el conflicto dramático | der dramatische Konflikt | Ch | 60 | Hay un conflicto dramático. | Es gibt einen dramatischen Konflikt. | id=conflicto_dramatico
+dramático | dramatisch | Adj | 60 | Es una escena dramática. | Es ist eine dramatische Szene. | f=dramática
+el clímax | der Höhepunkt | N | 60 | Es el clímax. | Es ist der Höhepunkt.
+el nudo | der Knoten | N | 60 | Es el nudo de la trama. | Es ist der Knoten der Handlung.
+la escritura | das Schreiben | N | 60 | La escritura es mi pasión. | Schreiben ist meine Leidenschaft. | id=escritura_arte
+escribir | schreiben | V | 60 | Escribo un cuento. | Ich schreibe eine Geschichte. | fm=escrito
+el taller literario | der Schreibworkshop | Ch | 60 | Voy a un taller literario. | Ich gehe zu einem Schreibworkshop. | id=taller_literario
+el borrador (texto) | der Entwurf | N | 60 | Escribo un borrador. | Ich schreibe einen Entwurf. | id=borrador_texto
+la versión final | die Endfassung | Ch | 60 | Es la versión final. | Es ist die Endfassung. | id=version_final
+corregir | korrigieren | V | 60 | Corrijo el texto. | Ich korrigiere den Text. | vt=e→i | fm=corrijo,corriges,corrige,corregimos,corrigen,corrigió
+el corrector | der Lektor | N | 60 | El corrector revisa el texto. | Der Lektor prüft den Text. | f=la correctora
+revisar | überarbeiten | V | 60 | Reviso el texto. | Ich überarbeite den Text.
+la reescritura | das Umschreiben | N | 60 | La reescritura es larga. | Das Umschreiben ist lang.
+pulir | feilen | V | 60 | Pulo el texto. | Ich feile am Text.
+el estilo propio | der eigene Stil | Ch | 60 | Tiene un estilo propio. | Er hat einen eigenen Stil. | id=estilo_propio
+la voz propia | die eigene Stimme | Ch | 60 | Busco una voz propia. | Ich suche eine eigene Stimme. | id=voz_propia
+la inspiración | die Inspiration | N | 60 | Me falta inspiración. | Mir fehlt Inspiration.
+la musa | die Muse | N | 60 | Busco una musa. | Ich suche eine Muse.
+el bloqueo | die Blockade | N | 60 | Tengo un bloqueo. | Ich habe eine Blockade.
+la imaginación (creativa) | die Vorstellungskraft | N | 60 | Tengo mucha imaginación. | Ich habe viel Fantasie. | id=imaginacion_creativa
+imaginar | sich vorstellen | V | 60 | Imagino un mundo nuevo. | Ich stelle mir eine neue Welt vor.
+inventar (historia) | erfinden | V | 60 | Invento una historia. | Ich erfinde eine Geschichte. | id=inventar_historia
+la historia | die Geschichte | N | 60 | La historia es triste. | Die Geschichte ist traurig. | id=historia_relato
+la anécdota | die Anekdote | N | 60 | Cuento una anécdota. | Ich erzähle eine Anekdote.
+la fábula | die Fabel | N | 60 | Es una fábula. | Es ist eine Fabel.
+la leyenda | die Legende | N | 60 | Es una leyenda. | Es ist eine Legende. | id=leyenda_relato
+el mito | der Mythos | N | 60 | Es un mito. | Es ist ein Mythos.
+la mitología | die Mythologie | N | 60 | Estudio mitología. | Ich studiere Mythologie.
+el folclore oral | die mündliche Tradition | Ch | 60 | El folclore oral es rico. | Die mündliche Tradition ist reich. | id=folclore_oral
+la tradición oral | die mündliche Überlieferung | Ch | 60 | La tradición oral es antigua. | Die mündliche Überlieferung ist alt. | id=tradicion_oral
+oral | mündlich | Adj | 60 | Es una tradición oral. | Es ist eine mündliche Tradition. | fm=orales
+el arte | die Kunst | N | 60 | El arte es libre. | Die Kunst ist frei. | f=las artes
+el artista | der Künstler | N | 60 | El artista pinta. | Der Künstler malt. | f=la artista
+la pintura | die Malerei | N | 60 | La pintura es antigua. | Die Malerei ist alt.
+pintar | malen | V | 60 | Pinto un cuadro. | Ich male ein Bild.
+el cuadro | das Gemälde | N | 60 | El cuadro es grande. | Das Bild ist groß.
+el pintor | der Maler | N | 60 | El pintor es famoso. | Der Maler ist berühmt. | f=la pintora
+el retrato | das Porträt | N | 60 | Es un retrato. | Es ist ein Porträt.
+el paisaje | die Landschaft | N | 60 | El paisaje es bonito. | Die Landschaft ist schön.
+el mural | das Wandgemälde | N | 60 | Es un mural. | Es ist ein Wandgemälde.
+la escultura | die Skulptur | N | 60 | La escultura es grande. | Die Skulptur ist groß.
+el escultor | der Bildhauer | N | 60 | El escultor trabaja. | Der Bildhauer arbeitet. | f=la escultora
+la fotografía | die Fotografie | N | 60 | La fotografía es un arte. | Fotografie ist eine Kunst.
+el fotógrafo | der Fotograf | N | 60 | El fotógrafo trabaja. | Der Fotograf arbeitet. | f=la fotógrafa
+la exposición (arte) | die Ausstellung | N | 60 | La exposición es en el museo. | Die Ausstellung ist im Museum. | id=exposicion_arte
+el museo | das Museum | N | 60 | El museo es grande. | Das Museum ist groß.
+la galería | die Galerie | N | 60 | La galería es nueva. | Die Galerie ist neu.
+el comisario | der Kurator | N | 60 | El comisario organiza la exposición. | Der Kurator organisiert die Ausstellung. | f=la comisaria
+la colección | die Sammlung | N | 60 | La colección es grande. | Die Sammlung ist groß.
+la obra de arte | das Kunstwerk | Ch | 60 | Es una obra de arte. | Es ist ein Kunstwerk. | id=obra_de_arte
+el patrimonio cultural | das Kulturerbe | Ch | 60 | Es patrimonio cultural. | Es ist Kulturerbe. | id=patrimonio_cultural
+la arquitectura | die Architektur | N | 60 | La arquitectura es moderna. | Die Architektur ist modern.
+el arquitecto | der Architekt | N | 60 | El arquitecto diseña. | Der Architekt entwirft. | f=la arquitecta
+el diseño | das Design | N | 60 | El diseño es nuevo. | Das Design ist neu.
+diseñar | entwerfen | V | 60 | Diseño un cartel. | Ich entwerfe ein Plakat.
+el diseñador | der Designer | N | 60 | El diseñador trabaja. | Der Designer arbeitet. | f=la diseñadora
+la música clásica | die klassische Musik | Ch | 60 | Escucho música clásica. | Ich höre klassische Musik. | id=musica_clasica
+el compositor | der Komponist | N | 60 | El compositor escribe. | Der Komponist schreibt. | f=la compositora
+componer | komponieren | V | 60 | Compongo una canción. | Ich komponiere ein Lied. | fm=compongo,compones,compone,componemos,componen,compuso,compuesto
+la composición | die Komposition | N | 60 | La composición es nueva. | Die Komposition ist neu. | pl=las composiciones
+el arreglo | das Arrangement | N | 60 | El arreglo es bueno. | Das Arrangement ist gut.
+la partitura | die Partitur | N | 60 | La partitura es difícil. | Die Partitur ist schwierig.
+el concierto | das Konzert | N | 60 | El concierto es mañana. | Das Konzert ist morgen.
+la orquesta | das Orchester | N | 60 | La orquesta toca. | Das Orchester spielt.
+el director de orquesta | der Dirigent | Ch | 60 | El director de orquesta dirige. | Der Dirigent dirigiert. | id=director_de_orquesta
+el solista | der Solist | N | 60 | El solista toca. | Der Solist spielt. | f=la solista
+el coro | der Chor | N | 60 | El coro canta. | Der Chor singt.
+el cantante | der Sänger | N | 60 | El cantante es famoso. | Der Sänger ist berühmt. | f=la cantante
+el cantautor | der Liedermacher | N | 60 | El cantautor canta. | Der Liedermacher singt. | f=la cantautora
+la letra | der Text | N | 60 | La letra es bonita. | Der Text ist schön.
+la melodía | die Melodie | N | 60 | La melodía es bonita. | Die Melodie ist schön.
+la armonía | die Harmonie | N | 60 | Hay armonía. | Es gibt Harmonie.
+el compás | der Takt | N | 60 | El compás es rápido. | Der Takt ist schnell. | ff=Nicht „Kompass“: el compás = Takt. Der Kompass heißt la brújula.
+el estribillo | der Refrain | N | 60 | El estribillo es pegadizo. | Der Refrain ist eingängig.
+pegadizo | eingängig | Adj | 60 | La melodía es pegadiza. | Die Melodie ist eingängig. | f=pegadiza
+el escenario musical | die Musikszene | Ch | 60 | El escenario musical es rico. | Die Musikszene ist reich. | id=escenario_musical
+la grabación (música) | die Aufnahme | N | 60 | La grabación es buena. | Die Aufnahme ist gut. | id=grabacion_musica
+el estudio de grabación | das Tonstudio | Ch | 60 | Voy al estudio de grabación. | Ich gehe ins Tonstudio. | id=estudio_de_grabacion
+el sello discográfico | das Plattenlabel | Ch | 60 | Hay un sello discográfico. | Es gibt ein Plattenlabel. | id=sello_discografico
+el álbum | das Album | N | 60 | El álbum es nuevo. | Das Album ist neu.
+el sencillo | die Single | N | 60 | El sencillo es nuevo. | Die Single ist neu.
+la gira | die Tournee | N | 60 | La gira empieza hoy. | Die Tournee beginnt heute.
+el cartel (concierto) | das Line-up | N | 60 | El cartel del festival es bueno. | Das Line-up des Festivals ist gut. | id=cartel_concierto
+el cine de autor | das Autorenkino | Ch | 60 | Me gusta el cine de autor. | Ich mag Autorenkino. | id=cine_de_autor
+el cortometraje | der Kurzfilm | N | 60 | Hago un cortometraje. | Ich mache einen Kurzfilm.
+el largometraje | der Spielfilm | N | 60 | Es un largometraje. | Es ist ein Spielfilm.
+el fotograma | das Filmbild | N | 60 | Es un fotograma. | Es ist ein Filmbild.
+el plano | die Einstellung | N | 60 | Es un plano largo. | Es ist eine lange Einstellung. | id=plano_cine
+el encuadre | der Bildausschnitt | N | 60 | El encuadre es bueno. | Der Bildausschnitt ist gut.
+la iluminación | die Beleuchtung | N | 60 | La iluminación es buena. | Die Beleuchtung ist gut.
+el sonido | der Ton | N | 60 | El sonido es bueno. | Der Ton ist gut.
+la música de fondo | die Hintergrundmusik | Ch | 60 | Hay música de fondo. | Es gibt Hintergrundmusik. | id=musica_de_fondo
+el cineasta | der Filmemacher | N | 60 | El cineasta rueda. | Der Filmemacher dreht. | f=la cineasta
+el festival de cine | das Filmfestival | Ch | 60 | Voy al festival de cine. | Ich gehe zum Filmfestival. | id=festival_de_cine
+la crítica de cine | die Filmkritik | Ch | 60 | Leo la crítica de cine. | Ich lese die Filmkritik. | id=critica_de_cine
+# ---- Auffüllung C1-K18
+la pasión | die Leidenschaft | N | 60 | Tengo pasión por la música. | Ich habe Leidenschaft für die Musik. | pl=las pasiones
+el gesto | die Geste | N | 60 | Es un gesto fácil. | Es ist eine einfache Geste.
+la canción | das Lied | N | 60 | La canción es bonita. | Das Lied ist schön. | pl=las canciones
+el amor | die Liebe | N | 60 | El amor es un tema. | Liebe ist ein Thema.
+el desamor | der Liebeskummer | N | 60 | El desamor duele. | Liebeskummer tut weh.
+la nostalgia | die Nostalgie | N | 60 | Siento nostalgia. | Ich fühle Nostalgie.
+nostálgico | nostalgisch | Adj | 60 | Es una canción nostálgica. | Es ist ein nostalgisches Lied. | f=nostálgica
+la melancolía | die Melancholie | N | 60 | Hay melancolía. | Es gibt Melancholie.
+melancólico | melancholisch | Adj | 60 | Es un tono melancólico. | Es ist ein melancholischer Ton. | f=melancólica
+la angustia | die Angst | N | 60 | Siento angustia. | Ich fühle Angst.
+la soledad (obra) | die Einsamkeit | N | 60 | La soledad es un tema. | Einsamkeit ist ein Thema. | id=soledad_obra
+la muerte | der Tod | N | 60 | La muerte es un tema. | Der Tod ist ein Thema.
+la vida | das Leben | N | 60 | La vida es corta. | Das Leben ist kurz. | id=vida_filosofia
+el destino | das Schicksal | N | 60 | El destino es incierto. | Das Schicksal ist ungewiss.
+incierto | ungewiss | Adj | 60 | El futuro es incierto. | Die Zukunft ist ungewiss. | f=incierta
+el azar | der Zufall | N | 60 | Es cosa del azar. | Es ist Zufall.
+la suerte | das Glück | N | 60 | Tengo suerte. | Ich habe Glück. | id=suerte_destino
+el sueño | der Traum | N | 60 | Tengo un sueño. | Ich habe einen Traum. | id=sueno_ideal
+la ilusión (esperanza) | die Illusion | N | 60 | Es una ilusión. | Es ist eine Illusion. | id=ilusion_engano
+la desilusión | die Enttäuschung | N | 60 | Siento desilusión. | Ich fühle Enttäuschung.
+el engaño (literario) | die Täuschung | N | 60 | Es un engaño. | Es ist eine Täuschung. | id=engano_literario
+la verdad y la mentira | Wahrheit und Lüge | Ch | 60 | Hablo de la verdad y la mentira. | Ich spreche über Wahrheit und Lüge. | id=verdad_y_mentira
+la mentira | die Lüge | N | 60 | La mentira es mala. | Die Lüge ist schlecht.
+mentir | lügen | V | 60 | No quiero mentir. | Ich will nicht lügen. | vt=e→ie | fm=miento,mientes,miente,mentimos,mienten,mintió
+el secreto | das Geheimnis | N | 60 | Es un secreto. | Es ist ein Geheimnis.
+el misterio | das Rätsel | N | 60 | Es un misterio. | Es ist ein Rätsel.
+misterioso | geheimnisvoll | Adj | 60 | Es un personaje misterioso. | Es ist eine geheimnisvolle Figur. | f=misteriosa
+el enigma | das Rätsel | N | 60 | Es un enigma. | Es ist ein Rätsel.
+la intriga | die Intrige | N | 60 | La intriga es fuerte. | Die Spannung ist stark.
+el detective | der Detektiv | N | 60 | El detective investiga. | Der Detektiv ermittelt. | f=la detective
+la novela negra | der Krimi | Ch | 60 | Leo una novela negra. | Ich lese einen Krimi. | id=novela_negra
+la novela histórica | der historische Roman | Ch | 60 | Leo una novela histórica. | Ich lese einen historischen Roman. | id=novela_historica
+la novela de aventuras | der Abenteuerroman | Ch | 60 | Leo una novela de aventuras. | Ich lese einen Abenteuerroman. | id=novela_de_aventuras
+la aventura | das Abenteuer | N | 60 | Es una aventura. | Es ist ein Abenteuer.
+el viaje | die Reise | N | 60 | Es un viaje largo. | Es ist eine lange Reise. | id=viaje_literario
+el viajero | der Reisende | N | 60 | El viajero cuenta. | Der Reisende erzählt. | f=la viajera
+la crónica | die Reportage | N | 60 | Leo una crónica. | Ich lese eine Reportage. | pl=las crónicas
+el diario | das Tagebuch | N | 60 | Escribo un diario. | Ich schreibe ein Tagebuch.
+las memorias | die Memoiren | N | 60 | Escribo mis memorias. | Ich schreibe meine Memoiren. | g=f | na | id=memorias
+la autobiografía | die Autobiografie | N | 60 | Es una autobiografía. | Es ist eine Autobiografie.
+el testimonio | das Zeugnis | N | 60 | Es un testimonio. | Es ist ein Zeugnis.
+el epistolario | der Briefwechsel | N | 60 | Leo un epistolario. | Ich lese einen Briefwechsel.
+la carta | der Brief | N | 60 | Escribo una carta. | Ich schreibe einen Brief. | id=carta_literaria
+el lector implícito | der implizite Leser | Ch | 60 | Hay un lector implícito. | Es gibt einen impliziten Leser. | id=lector_implicito
+implícito | implizit | Adj | 60 | Es un mensaje implícito. | Es ist eine implizite Botschaft. | f=implícita
+sobrentendido | unausgesprochen | Adj | 60 | Es un mensaje sobrentendido. | Es ist eine unausgesprochene Botschaft. | f=sobrentendida
+el subtexto | der Subtext | N | 60 | Hay un subtexto. | Es gibt einen Subtext.
+la metáfora (literaria) | die Metapher | N | 60 | Es una metáfora bonita. | Es ist eine schöne Metapher. | id=metafora_literaria
+la comparación (literaria) | der Vergleich | N | 60 | Es una comparación. | Es ist ein Vergleich. | id=comparacion_literaria
+la hipérbole | die Übertreibung | N | 60 | Es una hipérbole. | Es ist eine Übertreibung.
+el juego de palabras | das Wortspiel | Ch | 60 | Es un juego de palabras. | Es ist ein Wortspiel. | id=juego_de_palabras
+el doble sentido | die Doppeldeutigkeit | Ch | 60 | Tiene doble sentido. | Es hat Doppeldeutigkeit. | id=doble_sentido
+la polisemia | die Polysemie | N | 60 | Hay polisemia. | Es gibt Polysemie.
+el sinónimo | das Synonym | N | 60 | Es un sinónimo. | Es ist ein Synonym.
+el antónimo | das Antonym | N | 60 | Es un antónimo. | Es ist ein Antonym.
+el matiz de significado | die Bedeutungsnuance | Ch | 60 | Hay un matiz de significado. | Es gibt eine Bedeutungsnuance. | id=matiz_de_significado
+el registro lingüístico | das Sprachregister | Ch | 60 | Cambio de registro lingüístico. | Ich wechsle das Sprachregister. | id=registro_linguistico
+el léxico | der Wortschatz | N | 60 | El léxico es rico. | Der Wortschatz ist reich.
+la sintaxis | die Syntax | N | 60 | La sintaxis es compleja. | Die Syntax ist komplex.
+la gramática | die Grammatik | N | 60 | La gramática es difícil. | Die Grammatik ist schwierig.
+la ortografía | die Rechtschreibung | N | 60 | La ortografía es importante. | Rechtschreibung ist wichtig.
+la puntuación | die Zeichensetzung | N | 60 | La puntuación es importante. | Zeichensetzung ist wichtig.
+la coma | das Komma | N | 60 | Falta una coma. | Es fehlt ein Komma. | id=coma_signo
+el punto y coma | das Semikolon | Ch | 60 | Uso el punto y coma. | Ich benutze das Semikolon. | id=punto_y_coma
+las comillas | die Anführungszeichen | N | 60 | Uso comillas. | Ich benutze Anführungszeichen. | g=f | na | id=comillas
+el párrafo | der Absatz | N | 60 | El párrafo es largo. | Der Absatz ist lang.
+la oración | der Satz | N | 60 | La oración es larga. | Der Satz ist lang. | pl=las oraciones
+la frase | der Satz | N | 60 | La frase es corta. | Der Satz ist kurz.
+el sujeto | das Subjekt | N | 60 | El sujeto es claro. | Das Subjekt ist klar.
+el predicado | das Prädikat | N | 60 | El predicado es largo. | Das Prädikat ist lang.
+el complemento | das Objekt | N | 60 | El complemento es directo. | Das Objekt ist direkt. | id=complemento_gramatica
+la subordinada | der Nebensatz | N | 60 | Hay una subordinada. | Es gibt einen Nebensatz.
+la oración subordinada | der Nebensatz | Ch | 60 | Es una oración subordinada. | Es ist ein Nebensatz. | id=oracion_subordinada
+el modo subjuntivo | der Konjunktiv | Ch | 60 | Uso el modo subjuntivo. | Ich benutze den Konjunktiv. | id=modo_subjuntivo
+el subjuntivo | der Subjunktiv | N | 60 | El subjuntivo es difícil. | Der Subjunktiv ist schwierig.
+el pretérito | das Präteritum | N | 60 | El pretérito es difícil. | Das Präteritum ist schwierig.
+el verbo irregular | das unregelmäßige Verb | Ch | 60 | Es un verbo irregular. | Es ist ein unregelmäßiges Verb. | id=verbo_irregular
+el tiempo verbal | die Zeitform | Ch | 60 | El tiempo verbal es el pasado. | Die Zeitform ist die Vergangenheit. | id=tiempo_verbal
+el pasado | die Vergangenheit | N | 60 | El pasado es importante. | Die Vergangenheit ist wichtig.
+el presente | die Gegenwart | N | 60 | Vivo en el presente. | Ich lebe in der Gegenwart. | id=presente_tiempo
+el futuro | die Zukunft | N | 60 | El futuro es incierto. | Die Zukunft ist ungewiss.
+la nostalgia del pasado | die Sehnsucht nach der Vergangenheit | Ch | 60 | Hay nostalgia del pasado. | Es gibt Sehnsucht nach der Vergangenheit. | id=nostalgia_del_pasado
+la modernidad | die Moderne | N | 60 | La modernidad cambia todo. | Die Moderne ändert alles.
+moderno | modern | Adj | 60 | Es un estilo moderno. | Es ist ein moderner Stil. | f=moderna
+la posmodernidad | die Postmoderne | N | 60 | La posmodernidad es compleja. | Die Postmoderne ist komplex.
+la tendencia cultural | der kulturelle Trend | Ch | 60 | Es una tendencia cultural. | Es ist ein kultureller Trend. | id=tendencia_cultural
+la cultura popular | die Populärkultur | Ch | 60 | La cultura popular es rica. | Die Populärkultur ist reich. | id=cultura_popular
+la alta cultura | die Hochkultur | Ch | 60 | La alta cultura es cara. | Die Hochkultur ist teuer. | id=alta_cultura
+la industria cultural | die Kulturindustrie | Ch | 60 | La industria cultural crece. | Die Kulturindustrie wächst. | id=industria_cultural
+el mecenas | der Mäzen | N | 60 | El mecenas paga. | Der Mäzen zahlt. | f=la mecenas
+el mecenazgo | das Mäzenatentum | N | 60 | Hay mecenazgo. | Es gibt Mäzenatentum.
+el crowdfunding | das Crowdfunding | N | 60 | Hay un crowdfunding. | Es gibt ein Crowdfunding. | t
+la autoedición | das Selbstverlegen | N | 60 | La autoedición crece. | Selbstverlegen wächst.
+la derechos de autor | das Urheberrecht | Ch | 60 | Los derechos de autor son importantes. | Das Urheberrecht ist wichtig. | id=derechos_de_autor
+el plagio | das Plagiat | N | 60 | Es un plagio. | Es ist ein Plagiat.
+plagiar | plagiieren | V | 60 | No hay que plagiar. | Man darf nicht plagiieren.
+la autoría | die Urheberschaft | N | 60 | La autoría es clara. | Die Urheberschaft ist klar.
+anónimo (autor) | anonym | Adj | 60 | El autor es anónimo. | Der Autor ist anonym. | id=anonimo_autor | f=anónima
+el seudónimo | das Pseudonym | N | 60 | Usa un seudónimo. | Er benutzt ein Pseudonym.
+la edición crítica | die kritische Ausgabe | Ch | 60 | Leo una edición crítica. | Ich lese eine kritische Ausgabe. | id=edicion_critica
+la cita literaria | das literarische Zitat | Ch | 60 | Incluyo una cita literaria. | Ich füge ein literarisches Zitat ein. | id=cita_literaria
+la nota del autor | die Anmerkung des Autors | Ch | 60 | Leo la nota del autor. | Ich lese die Anmerkung des Autors. | id=nota_del_autor
+el legado | das Erbe | N | 60 | Es su legado. | Es ist sein Erbe.
+la huella | die Spur | N | 60 | Deja huella. | Er hinterlässt Spuren.
+dejar huella | Spuren hinterlassen | Ch | 60 | Quiero dejar huella. | Ich will Spuren hinterlassen. | id=dejar_huella
+el homenaje | die Hommage | N | 60 | Es un homenaje. | Es ist eine Hommage.
+homenajear | ehren | V | 60 | Homenajean al autor. | Man ehrt den Autor.
+el centenario | das Jubiläum (100) | N | 60 | Es el centenario. | Es ist das Jubiläum.
+el aniversario | der Jahrestag | N | 60 | Es el aniversario. | Es ist der Jahrestag.
+conmemorar | gedenken | V | 60 | Conmemoramos el aniversario. | Wir gedenken des Jahrestags.
+la conmemoración | die Gedenkfeier | N | 60 | Hay una conmemoración. | Es gibt eine Gedenkfeier. | pl=las conmemoraciones
+el monumento | das Denkmal | N | 59 | Es un monumento. | Es ist ein Denkmal.
+la ruina | die Ruine | N | 59 | Es una ruina. | Es ist eine Ruine.
+el yacimiento | die Ausgrabungsstätte | N | 59 | Es un yacimiento. | Es ist eine Ausgrabungsstätte.
+la pirámide | die Pyramide | N | 59 | La pirámide es antigua. | Die Pyramide ist alt.
+el templo | der Tempel | N | 59 | El templo es antiguo. | Der Tempel ist alt.
+la catedral | die Kathedrale | N | 59 | La catedral es grande. | Die Kathedrale ist groß.
+la plaza mayor | der Hauptplatz | Ch | 59 | Estoy en la plaza mayor. | Ich bin auf dem Hauptplatz. | id=plaza_mayor
+el casco antiguo | die Altstadt | Ch | 59 | El casco antiguo es bonito. | Die Altstadt ist schön. | id=casco_antiguo
+el centro histórico | das historische Zentrum | Ch | 59 | El centro histórico es bonito. | Das historische Zentrum ist schön. | id=centro_historico
+el barrio popular | das Arbeiterviertel | Ch | 59 | Vivo en un barrio popular. | Ich wohne in einem Arbeiterviertel. | id=barrio_popular
+la favela | die Favela | N | 59 | Es una favela. | Es ist eine Favela. | t
+el mercado | der Markt | N | 59 | El mercado es grande. | Der Markt ist groß. | id=mercado_calle
+el mercado callejero | der Straßenmarkt | Ch | 59 | Voy al mercado callejero. | Ich gehe zum Straßenmarkt. | id=mercado_callejero
+el vendedor ambulante | der Straßenhändler | Ch | 59 | Hay vendedores en la calle. | Es gibt Händler auf der Straße. | id=vendedor_ambulante
+el regateo | das Feilschen | N | 59 | El regateo es normal. | Feilschen ist normal.
+regatear | feilschen | V | 59 | Regateo el precio. | Ich feilsche um den Preis.
+la economía informal | die Schattenwirtschaft | Ch | 59 | Hay economía informal. | Es gibt Schattenwirtschaft. | id=economia_informal
+informal (economía) | informell | Adj | 59 | Es un trabajo informal. | Es ist eine informelle Arbeit. | id=informal_economia | fm=informales
+la desigualdad social | die soziale Ungleichheit | Ch | 59 | La desigualdad social es grande. | Die soziale Ungleichheit ist groß. | id=desigualdad_social
+la brecha social | die soziale Kluft | Ch | 59 | Hay una brecha social. | Es gibt eine soziale Kluft. | id=brecha_social
+el narcotráfico | der Drogenhandel | N | 59 | El narcotráfico es un problema. | Drogenhandel ist ein Problem.
+el crimen organizado | das organisierte Verbrechen | Ch | 59 | El crimen organizado es un problema. | Das organisierte Verbrechen ist ein Problem. | id=crimen_organizado
+el crimen | das Verbrechen | N | 59 | El crimen aumenta. | Das Verbrechen nimmt zu.
+la inseguridad ciudadana | die Unsicherheit der Bürger | Ch | 59 | Hay inseguridad ciudadana. | Es gibt Unsicherheit der Bürger. | id=inseguridad_ciudadana
+la migración | die Migration | N | 59 | La migración crece. | Die Migration wächst.
+la frontera | die Grenze | N | 59 | La frontera es larga. | Die Grenze ist lang.
+cruzar la frontera | die Grenze überqueren | Ch | 59 | Cruzan la frontera. | Sie überqueren die Grenze. | id=cruzar_la_frontera | fm=cruzan la frontera
+el muro | die Mauer | N | 59 | Hay un muro. | Es gibt eine Mauer.
+el comercio justo | der faire Handel | Ch | 59 | Defiendo el comercio justo. | Ich trete für fairen Handel ein. | id=comercio_justo
+la deuda externa | die Auslandsschulden | Ch | 59 | La deuda externa es alta. | Die Auslandsschulden sind hoch. | id=deuda_externa
+el desarrollo económico | die wirtschaftliche Entwicklung | Ch | 59 | El desarrollo económico es lento. | Die wirtschaftliche Entwicklung ist langsam. | id=desarrollo_economico
+en vías de desarrollo | in Entwicklung | Ch | 59 | Es un país en vías de desarrollo. | Es ist ein Entwicklungsland. | id=en_vias_de_desarrollo
+# ---- Auffüllung 2
+abrumar | überwältigen | V | 56 | La noticia me abruma. | Die Nachricht überwältigt mich.
+aferrarse a | sich klammern an | Ch | 56 | Me aferro a mis valores. | Ich klammere mich an meine Werte. | id=aferrarse_a | fm=me aferro
+agitar | aufwühlen | V | 56 | El tema agita a la sociedad. | Das Thema bewegt die Gesellschaft.
+alimentar el debate | die Debatte anheizen | Ch | 56 | Eso alimenta el debate. | Das heizt die Debatte an. | id=alimentar_el_debate | fm=alimenta el debate
+anhelar | ersehnen | V | 60 | Anhelo la paz. | Ich ersehne den Frieden.
+aspirar | anstreben | V | 56 | Aspiro a la libertad. | Ich strebe nach Freiheit.
+atreverse | sich trauen | V | 56 | No me atrevo a hablar. | Ich traue mich nicht zu sprechen. | fm=me atrevo,se atreve
+bordear | grenzen an | V | 56 | Eso bordea la ilegalidad. | Das grenzt an Rechtswidrigkeit.
+cuestionarse | sich fragen | V | 56 | Me cuestiono mis valores. | Ich stelle meine Werte infrage. | fm=me cuestiono
+discrepar de | abweichen von | Ch | 56 | Discrepo de tu opinión. | Ich weiche von deiner Meinung ab. | id=discrepar_de | fm=discrepo
+dilucidar | klären | V | 56 | Quiero dilucidar la cuestión. | Ich will die Frage klären.
+disentir | widersprechen | V | 56 | Disiento de su postura. | Ich widerspreche seiner Haltung. | vt=e→ie | fm=disiento,disientes,disiente,disentimos,disienten
+dudar | zweifeln | V | 56 | Dudo de su honestidad. | Ich zweifle an seiner Ehrlichkeit.
+la duda | der Zweifel | N | 56 | Tengo una duda. | Ich habe einen Zweifel.
+dudar de | zweifeln an | Ch | 56 | Dudo de ti. | Ich zweifle an dir. | id=dudar_de | fm=dudo
+enaltecer | preisen | V | 56 | Enaltecen su valor. | Man preist seinen Wert.
+encarnar | verkörpern | V | 60 | Encarna un valor. | Er verkörpert einen Wert.
+enfrentarse a | sich stellen | Ch | 56 | Me enfrento al problema. | Ich stelle mich dem Problem. | id=enfrentarse_a | fm=me enfrento
+engrandecer | vergrößern | V | 56 | La cultura engrandece. | Kultur erhebt.
+ensalzar valores | Werte preisen | Ch | 56 | Ensalzan los valores. | Man preist die Werte. | id=ensalzar_valores | fm=ensalzan los valores
+erradicar | ausrotten | V | 56 | Quieren erradicar la pobreza. | Man will die Armut beseitigen. | fm=erradiqué
+esclavizar | versklaven | V | 56 | Esclavizaron a un pueblo. | Man versklavte ein Volk. | fm=esclavizaron
+excusarse | sich entschuldigen | V | 56 | Me excuso por el error. | Ich entschuldige mich für den Fehler. | fm=me excuso
+fomentar el diálogo | den Dialog fördern | Ch | 56 | Fomentamos el diálogo. | Wir fördern den Dialog. | id=fomentar_el_dialogo | fm=fomentamos el diálogo
+forjar | schmieden | V | 56 | Forjamos un futuro. | Wir schmieden eine Zukunft.
+germinar | keimen | V | 60 | La idea germina. | Die Idee keimt.
+glorificar | verherrlichen | V | 56 | No hay que glorificar la guerra. | Man darf den Krieg nicht verherrlichen. | fm=glorificar
+idealizar | idealisieren | V | 56 | Idealizamos el pasado. | Wir idealisieren die Vergangenheit. | fm=idealizamos
+imponerse | sich durchsetzen | V | 56 | Se impone la razón. | Die Vernunft setzt sich durch. | fm=se impone
+la razón | die Vernunft | N | 56 | La razón se impone. | Die Vernunft setzt sich durch. | id=razon_vernunft
+indignar | empören | V | 56 | La injusticia me indigna. | Die Ungerechtigkeit empört mich.
+la indignación | die Empörung | N | 56 | Hay indignación. | Es gibt Empörung.
+inculcar | einprägen | V | 56 | Inculcamos valores. | Wir vermitteln Werte. | fm=inculqué
+infringir | verstoßen gegen | V | 56 | Infringe la ley. | Er verstößt gegen das Gesetz. | fm=infrinjo
+instaurar | einführen | V | 56 | Instauran un régimen. | Man führt ein Regime ein.
+intimidar | einschüchtern | V | 56 | Quieren intimidarme. | Man will mich einschüchtern. | fm=intimidarme
+juzgar | urteilen | V | 56 | No quiero juzgar. | Ich will nicht urteilen. | fm=juzgo
+lamentar | bedauern | V | 56 | Lamento lo ocurrido. | Ich bedauere das Geschehene.
+lidiar | umgehen | V | 56 | Hay que lidiar con el problema. | Man muss mit dem Problem umgehen.
+nutrir | nähren | V | 60 | La lectura nutre. | Lesen nährt.
+pensar | denken | V | 56 | Pienso en el futuro. | Ich denke an die Zukunft. | vt=e→ie | id=pensar_valores
+perdurar | fortbestehen | V | 60 | La obra perdura. | Das Werk besteht fort.
+plantear una duda | einen Zweifel äußern | Ch | 56 | Planteo una duda. | Ich äußere einen Zweifel. | id=plantear_una_duda | fm=planteo una duda
+rebelarse | sich auflehnen | V | 56 | Se rebelan contra la ley. | Sie lehnen sich gegen das Gesetz auf.
+reivindicar valores | Werte einfordern | Ch | 56 | Reivindico valores. | Ich fordere Werte ein. | id=reivindicar_valores | fm=reivindico valores
+reprimir | unterdrücken | V | 56 | Quieren reprimir la protesta. | Man will den Protest unterdrücken.
+la represión | die Repression | N | 56 | Hay represión. | Es gibt Repression.
+resistir | widerstehen | V | 56 | Hay que resistir. | Man muss widerstehen.
+la resistencia | der Widerstand | N | 56 | La resistencia es fuerte. | Der Widerstand ist stark.
+rendirse | aufgeben | V | 56 | No me rindo. | Ich gebe nicht auf. | vt=e→i | fm=me rindo
+sacrificar | opfern | V | 56 | Sacrifico mi tiempo. | Ich opfere meine Zeit. | fm=sacrifiqué
+el sacrificio | das Opfer | N | 56 | Es un sacrificio. | Es ist ein Opfer. | id=sacrificio
+tergiversar | verdrehen | V | 56 | No hay que tergiversar los hechos. | Man darf die Tatsachen nicht verdrehen.
+tolerar | tolerieren | V | 56 | No tolero la violencia. | Ich tolerier die Gewalt nicht.
+traicionar | verraten | V | 56 | No traiciono mis valores. | Ich verrate meine Werte nicht.
+la traición | der Verrat | N | 56 | Es una traición. | Es ist ein Verrat.
+trascender | hinausgehen | V | 60 | La obra trasciende. | Das Werk geht darüber hinaus. | vt=e→ie
+vindicar | rechtfertigen | V | 56 | Vindico su memoria. | Ich rehabilitiere sein Andenken.
+el atropello | die Willkür | N | 56 | Es un atropello. | Es ist Willkür.
+la barbarie | die Barbarei | N | 56 | Es una barbarie. | Es ist Barbarei.
+la convicción | die Überzeugung | N | 56 | Tengo una convicción. | Ich habe eine Überzeugung. | pl=las convicciones
+la coherencia moral | die moralische Stimmigkeit | Ch | 56 | Falta coherencia moral. | Es fehlt moralische Stimmigkeit. | id=coherencia_moral
+el credo | das Credo | N | 56 | Es mi credo. | Es ist mein Credo.
+el desafío ético | die ethische Herausforderung | Ch | 56 | Es un desafío ético. | Es ist eine ethische Herausforderung. | id=desafio_etico
+la doctrina | die Lehre | N | 56 | Es una doctrina. | Es ist eine Lehre.
+el dogma | das Dogma | N | 56 | Es un dogma. | Es ist ein Dogma.
+el escrúpulo | das Bedenken | N | 56 | No tiene escrúpulos. | Er hat keine Skrupel.
+el fanatismo | der Fanatismus | N | 56 | El fanatismo es peligroso. | Fanatismus ist gefährlich.
+peligroso | gefährlich | Adj | 56 | Es peligroso. | Es ist gefährlich. | f=peligrosa
+el idealismo | der Idealismus | N | 56 | Hay idealismo. | Es gibt Idealismus.
+el ideal | das Ideal | N | 56 | Es un ideal. | Es ist ein Ideal.
+la utopía | die Utopie | N | 56 | Es una utopía. | Es ist eine Utopie.
+el pragmatismo | der Pragmatismus | N | 56 | Prefiero el pragmatismo. | Ich ziehe Pragmatismus vor.
+pragmático | pragmatisch | Adj | 56 | Soy pragmático. | Ich bin pragmatisch. | f=pragmática
+el juicio de valor | das Werturteil | Ch | 56 | Es un juicio de valor. | Es ist ein Werturteil. | id=juicio_de_valor
+la relatividad | die Relativität | N | 56 | Hay relatividad. | Es gibt Relativität.
+relativo | relativ | Adj | 56 | Es relativo. | Es ist relativ. | f=relativa
+absoluto (verdad) | absolut | Adj | 56 | La verdad es absoluta. | Die Wahrheit ist absolut. | id=absoluto_verdad | f=absoluta
+la verdad objetiva | die objektive Wahrheit | Ch | 56 | No hay verdad objetiva. | Es gibt keine objektive Wahrheit. | id=verdad_objetiva

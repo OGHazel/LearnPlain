@@ -1,0 +1,11592 @@
+[
+ {
+  "id": "valor_moral",
+  "es": "el valor (moral)",
+  "de": [
+   "der Wert"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La honestidad es un valor.",
+   "Ehrlichkeit ist ein Wert."
+  ]
+ },
+ {
+  "id": "moral",
+  "es": "la moral",
+  "de": [
+   "die Moral"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La moral cambia.",
+   "Die Moral ändert sich."
+  ]
+ },
+ {
+  "id": "moral_adj",
+  "es": "moral",
+  "de": [
+   "moralisch"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "morales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una cuestión moral.",
+   "Es ist eine moralische Frage."
+  ]
+ },
+ {
+  "id": "conciencia",
+  "es": "la conciencia",
+  "de": [
+   "das Gewissen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo la conciencia tranquila.",
+   "Ich habe ein ruhiges Gewissen."
+  ]
+ },
+ {
+  "id": "principio_etico",
+  "es": "el principio ético",
+  "de": [
+   "das ethische Prinzip"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un principio ético.",
+   "Es ist ein ethisches Prinzip."
+  ]
+ },
+ {
+  "id": "dignidad",
+  "es": "la dignidad",
+  "de": [
+   "die Würde"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La dignidad es importante.",
+   "Würde ist wichtig."
+  ]
+ },
+ {
+  "id": "digno",
+  "es": "digno",
+  "de": [
+   "würdig"
+  ],
+  "wt": "Adj",
+  "f": "digna",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una vida digna.",
+   "Es ist ein würdiges Leben."
+  ]
+ },
+ {
+  "id": "libertad_de_expresion",
+  "es": "la libertad de expresión",
+  "de": [
+   "die Meinungsfreiheit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La libertad de expresión es un derecho.",
+   "Meinungsfreiheit ist ein Recht."
+  ]
+ },
+ {
+  "id": "libertad_de_prensa",
+  "es": "la libertad de prensa",
+  "de": [
+   "die Pressefreiheit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La libertad de prensa es importante.",
+   "Pressefreiheit ist wichtig."
+  ]
+ },
+ {
+  "id": "censura",
+  "es": "la censura",
+  "de": [
+   "die Zensur"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La censura es injusta.",
+   "Zensur ist ungerecht."
+  ]
+ },
+ {
+  "id": "censurar",
+  "es": "censurar",
+  "de": [
+   "zensieren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quieren censurar el libro.",
+   "Man will das Buch zensieren."
+  ]
+ },
+ {
+  "id": "derechos_humanos",
+  "es": "los derechos humanos",
+  "de": [
+   "die Menschenrechte"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Defiendo los derechos humanos.",
+   "Ich verteidige die Menschenrechte."
+  ]
+ },
+ {
+  "id": "humano",
+  "es": "humano",
+  "de": [
+   "menschlich"
+  ],
+  "wt": "Adj",
+  "f": "humana",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un derecho humano.",
+   "Es ist ein Menschenrecht."
+  ]
+ },
+ {
+  "id": "ser_humano",
+  "es": "el ser humano",
+  "de": [
+   "der Mensch"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Todo ser humano tiene dignidad.",
+   "Jeder Mensch hat Würde."
+  ]
+ },
+ {
+  "id": "humanidad",
+  "es": "la humanidad",
+  "de": [
+   "die Menschheit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La humanidad avanza.",
+   "Die Menschheit schreitet voran."
+  ]
+ },
+ {
+  "id": "tolerancia_religiosa",
+  "es": "la tolerancia religiosa",
+  "de": [
+   "die religiöse Toleranz"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La tolerancia religiosa es importante.",
+   "Religiöse Toleranz ist wichtig."
+  ]
+ },
+ {
+  "id": "fe",
+  "es": "la fe",
+  "de": [
+   "der Glaube"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las fes",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene mucha fe.",
+   "Er hat viel Glauben."
+  ]
+ },
+ {
+  "id": "creyente",
+  "es": "el creyente",
+  "de": [
+   "der Gläubige"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la creyente",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un creyente.",
+   "Er ist ein Gläubiger."
+  ]
+ },
+ {
+  "id": "ateo",
+  "es": "ateo",
+  "de": [
+   "atheistisch"
+  ],
+  "wt": "Adj",
+  "f": "atea",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy ateo.",
+   "Ich bin Atheist."
+  ]
+ },
+ {
+  "id": "laico",
+  "es": "laico",
+  "de": [
+   "laizistisch"
+  ],
+  "wt": "Adj",
+  "f": "laica",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El estado es laico.",
+   "Der Staat ist laizistisch."
+  ]
+ },
+ {
+  "id": "laicidad",
+  "es": "la laicidad",
+  "de": [
+   "die Laizität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La laicidad es un principio.",
+   "Laizität ist ein Prinzip."
+  ]
+ },
+ {
+  "id": "separacion",
+  "es": "la separación",
+  "de": [
+   "die Trennung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las separaciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay separación entre estado e iglesia.",
+   "Es gibt Trennung zwischen Staat und Kirche."
+  ]
+ },
+ {
+  "id": "feminismo",
+  "es": "el feminismo",
+  "de": [
+   "der Feminismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El feminismo avanza.",
+   "Der Feminismus schreitet voran."
+  ]
+ },
+ {
+  "id": "feminista",
+  "es": "feminista",
+  "de": [
+   "feministisch"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "feministas"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un movimiento feminista.",
+   "Es ist eine feministische Bewegung."
+  ]
+ },
+ {
+  "id": "machismo",
+  "es": "el machismo",
+  "de": [
+   "der Machismo"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El machismo es un problema.",
+   "Machismo ist ein Problem."
+  ]
+ },
+ {
+  "id": "violencia_de_genero",
+  "es": "la violencia de género",
+  "de": [
+   "die geschlechtsspezifische Gewalt"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La violencia de género es grave.",
+   "Geschlechtsspezifische Gewalt ist ernst."
+  ]
+ },
+ {
+  "id": "violencia",
+  "es": "la violencia",
+  "de": [
+   "die Gewalt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La violencia es inaceptable.",
+   "Gewalt ist inakzeptabel."
+  ]
+ },
+ {
+  "id": "inaceptable",
+  "es": "inaceptable",
+  "de": [
+   "inakzeptabel"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "inaceptables"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es inaceptable.",
+   "Es ist inakzeptabel."
+  ]
+ },
+ {
+  "id": "violento",
+  "es": "violento",
+  "de": [
+   "gewalttätig"
+  ],
+  "wt": "Adj",
+  "f": "violenta",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un hombre violento.",
+   "Er ist ein gewalttätiger Mann."
+  ]
+ },
+ {
+  "id": "maltrato",
+  "es": "el maltrato",
+  "de": [
+   "die Misshandlung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay maltrato.",
+   "Es gibt Misshandlung."
+  ]
+ },
+ {
+  "id": "maltratar",
+  "es": "maltratar",
+  "de": [
+   "misshandeln"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No se puede maltratar.",
+   "Man darf nicht misshandeln."
+  ]
+ },
+ {
+  "id": "igualdad_de_genero",
+  "es": "la igualdad de género",
+  "de": [
+   "die Gleichstellung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La igualdad de género es un derecho.",
+   "Gleichstellung ist ein Recht."
+  ]
+ },
+ {
+  "id": "genero_social",
+  "es": "el género (social)",
+  "de": [
+   "das Geschlecht"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El género es un tema debatido.",
+   "Das Geschlecht ist ein debattiertes Thema."
+  ]
+ },
+ {
+  "id": "orientacion_sexual",
+  "es": "la orientación sexual",
+  "de": [
+   "die sexuelle Orientierung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La orientación sexual es personal.",
+   "Die sexuelle Orientierung ist persönlich."
+  ]
+ },
+ {
+  "id": "diversidad",
+  "es": "la diversidad",
+  "de": [
+   "die Vielfalt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La diversidad es riqueza.",
+   "Vielfalt ist Reichtum."
+  ]
+ },
+ {
+  "id": "diverso",
+  "es": "diverso",
+  "de": [
+   "vielfältig"
+  ],
+  "wt": "Adj",
+  "f": "diversa",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una sociedad diversa.",
+   "Es ist eine vielfältige Gesellschaft."
+  ]
+ },
+ {
+  "id": "inclusion",
+  "es": "la inclusión",
+  "de": [
+   "die Inklusion"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las inclusiones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La inclusión es importante.",
+   "Inklusion ist wichtig."
+  ]
+ },
+ {
+  "id": "inclusivo",
+  "es": "inclusivo",
+  "de": [
+   "inklusiv"
+  ],
+  "wt": "Adj",
+  "f": "inclusiva",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un colegio inclusivo.",
+   "Es ist eine inklusive Schule."
+  ]
+ },
+ {
+  "id": "discapacidad",
+  "es": "la discapacidad",
+  "de": [
+   "die Behinderung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay personas con discapacidad.",
+   "Es gibt Menschen mit Behinderung."
+  ]
+ },
+ {
+  "id": "racismo",
+  "es": "el racismo",
+  "de": [
+   "der Rassismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El racismo es inaceptable.",
+   "Rassismus ist inakzeptabel."
+  ]
+ },
+ {
+  "id": "racista",
+  "es": "racista",
+  "de": [
+   "rassistisch"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "racistas"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un comentario racista.",
+   "Es ist ein rassistischer Kommentar."
+  ]
+ },
+ {
+  "id": "xenofobia",
+  "es": "la xenofobia",
+  "de": [
+   "die Fremdenfeindlichkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La xenofobia crece.",
+   "Fremdenfeindlichkeit wächst."
+  ]
+ },
+ {
+  "id": "estereotipo",
+  "es": "el estereotipo",
+  "de": [
+   "das Klischee"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un estereotipo.",
+   "Es ist ein Klischee."
+  ]
+ },
+ {
+  "id": "prejuicio_racial",
+  "es": "el prejuicio racial",
+  "de": [
+   "das rassistische Vorurteil"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un prejuicio racial.",
+   "Es gibt ein rassistisches Vorurteil."
+  ]
+ },
+ {
+  "id": "extremismo",
+  "es": "el extremismo",
+  "de": [
+   "der Extremismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El extremismo preocupa.",
+   "Extremismus macht Sorgen."
+  ]
+ },
+ {
+  "id": "extremista",
+  "es": "extremista",
+  "de": [
+   "extremistisch"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "extremistas"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un grupo extremista.",
+   "Es ist eine extremistische Gruppe."
+  ]
+ },
+ {
+  "id": "polarizacion",
+  "es": "la polarización",
+  "de": [
+   "die Polarisierung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las polarizaciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay polarización.",
+   "Es gibt Polarisierung."
+  ]
+ },
+ {
+  "id": "ideologia",
+  "es": "la ideología",
+  "de": [
+   "die Ideologie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ideología es clara.",
+   "Die Ideologie ist klar."
+  ]
+ },
+ {
+  "id": "conservador",
+  "es": "conservador",
+  "de": [
+   "konservativ"
+  ],
+  "wt": "Adj",
+  "f": "conservadora",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es muy conservador.",
+   "Er ist sehr konservativ."
+  ]
+ },
+ {
+  "id": "progresista",
+  "es": "progresista",
+  "de": [
+   "fortschrittlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "progresistas"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una postura progresista.",
+   "Es ist eine progressive Haltung."
+  ]
+ },
+ {
+  "id": "liberal",
+  "es": "liberal",
+  "de": [
+   "liberal"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "liberales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un partido liberal.",
+   "Es ist eine liberale Partei."
+  ]
+ },
+ {
+  "id": "postura_politica",
+  "es": "la postura política",
+  "de": [
+   "die politische Haltung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi postura política es clara.",
+   "Meine politische Haltung ist klar."
+  ]
+ },
+ {
+  "id": "autoridad_moral",
+  "es": "la autoridad moral",
+  "de": [
+   "die moralische Autorität"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene autoridad moral.",
+   "Er hat moralische Autorität."
+  ]
+ },
+ {
+  "id": "responsabilidad_social",
+  "es": "la responsabilidad social",
+  "de": [
+   "die gesellschaftliche Verantwortung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una responsabilidad social.",
+   "Es gibt gesellschaftliche Verantwortung."
+  ]
+ },
+ {
+  "id": "ciudadania",
+  "es": "la ciudadanía",
+  "de": [
+   "die Bürgerschaft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ciudadanía opina.",
+   "Die Bürgerschaft äußert sich."
+  ]
+ },
+ {
+  "id": "soberania",
+  "es": "la soberanía",
+  "de": [
+   "die Souveränität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La soberanía es importante.",
+   "Souveränität ist wichtig."
+  ]
+ },
+ {
+  "id": "identidad",
+  "es": "la identidad",
+  "de": [
+   "die Identität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una cuestión de identidad.",
+   "Es ist eine Identitätsfrage."
+  ]
+ },
+ {
+  "id": "identidad_cultural",
+  "es": "la identidad cultural",
+  "de": [
+   "die kulturelle Identität"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La identidad cultural es importante.",
+   "Die kulturelle Identität ist wichtig."
+  ]
+ },
+ {
+  "id": "patriotismo",
+  "es": "el patriotismo",
+  "de": [
+   "der Patriotismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El patriotismo es un tema delicado.",
+   "Patriotismus ist ein heikles Thema."
+  ]
+ },
+ {
+  "id": "nacionalismo",
+  "es": "el nacionalismo",
+  "de": [
+   "der Nationalismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El nacionalismo crece.",
+   "Der Nationalismus wächst."
+  ]
+ },
+ {
+  "id": "orgullo_nacional",
+  "es": "el orgullo nacional",
+  "de": [
+   "der Nationalstolz"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay orgullo nacional.",
+   "Es gibt Nationalstolz."
+  ]
+ },
+ {
+  "id": "memoria_historica",
+  "es": "la memoria histórica",
+  "de": [
+   "das historische Gedächtnis"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La memoria histórica es importante.",
+   "Das historische Gedächtnis ist wichtig."
+  ]
+ },
+ {
+  "id": "historico",
+  "es": "histórico",
+  "de": [
+   "historisch"
+  ],
+  "wt": "Adj",
+  "f": "histórica",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un hecho histórico.",
+   "Es ist eine historische Tatsache."
+  ]
+ },
+ {
+  "id": "dictadura",
+  "es": "la dictadura",
+  "de": [
+   "die Diktatur"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La dictadura terminó.",
+   "Die Diktatur endete."
+  ]
+ },
+ {
+  "id": "transicion_democratica",
+  "es": "la transición democrática",
+  "de": [
+   "der demokratische Übergang"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La transición democrática fue larga.",
+   "Der demokratische Übergang war lang."
+  ]
+ },
+ {
+  "id": "guerra_civil",
+  "es": "la guerra civil",
+  "de": [
+   "der Bürgerkrieg"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La guerra civil fue dura.",
+   "Der Bürgerkrieg war hart."
+  ]
+ },
+ {
+  "id": "guerra",
+  "es": "la guerra",
+  "de": [
+   "der Krieg"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La guerra es terrible.",
+   "Der Krieg ist schrecklich."
+  ]
+ },
+ {
+  "id": "terrible",
+  "es": "terrible",
+  "de": [
+   "schrecklich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "terribles"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una guerra terrible.",
+   "Es ist ein schrecklicher Krieg."
+  ]
+ },
+ {
+  "id": "reconocimiento_victimas",
+  "es": "el reconocimiento de las víctimas",
+  "de": [
+   "die Anerkennung der Opfer"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pedimos reconocimiento de las víctimas.",
+   "Wir fordern die Anerkennung der Opfer."
+  ]
+ },
+ {
+  "id": "reparacion_moral",
+  "es": "la reparación (moral)",
+  "de": [
+   "die Wiedergutmachung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pedimos reparación.",
+   "Wir fordern Wiedergutmachung."
+  ]
+ },
+ {
+  "id": "memoria_colectiva",
+  "es": "la memoria colectiva",
+  "de": [
+   "das kollektive Gedächtnis"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La memoria colectiva es importante.",
+   "Das kollektive Gedächtnis ist wichtig."
+  ]
+ },
+ {
+  "id": "olvido",
+  "es": "el olvido",
+  "de": [
+   "das Vergessen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El olvido es un riesgo.",
+   "Vergessen ist ein Risiko."
+  ]
+ },
+ {
+  "id": "perdon_historico",
+  "es": "el perdón (histórico)",
+  "de": [
+   "die Vergebung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El perdón es difícil.",
+   "Vergebung ist schwierig."
+  ]
+ },
+ {
+  "id": "reconciliacion_nacional",
+  "es": "la reconciliación nacional",
+  "de": [
+   "die nationale Versöhnung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay reconciliación nacional.",
+   "Es gibt nationale Versöhnung."
+  ]
+ },
+ {
+  "id": "dilema_moral",
+  "es": "el dilema moral",
+  "de": [
+   "das moralische Dilemma"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un dilema moral.",
+   "Es ist ein moralisches Dilemma."
+  ]
+ },
+ {
+  "id": "eutanasia",
+  "es": "la eutanasia",
+  "de": [
+   "die Sterbehilfe"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La eutanasia es polémica.",
+   "Sterbehilfe ist umstritten."
+  ]
+ },
+ {
+  "id": "aborto",
+  "es": "el aborto",
+  "de": [
+   "der Schwangerschaftsabbruch"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El aborto es un tema delicado.",
+   "Der Schwangerschaftsabbruch ist ein heikles Thema."
+  ]
+ },
+ {
+  "id": "pena_de_muerte",
+  "es": "la pena de muerte",
+  "de": [
+   "die Todesstrafe"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy en contra de la pena de muerte.",
+   "Ich bin gegen die Todesstrafe."
+  ]
+ },
+ {
+  "id": "matrimonio_igualitario",
+  "es": "el matrimonio igualitario",
+  "de": [
+   "die Ehe für alle"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay matrimonio igualitario.",
+   "Es gibt die Ehe für alle."
+  ]
+ },
+ {
+  "id": "adopcion",
+  "es": "la adopción",
+  "de": [
+   "die Adoption"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las adopciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La adopción es un proceso largo.",
+   "Die Adoption ist ein langer Prozess."
+  ]
+ },
+ {
+  "id": "gestacion_subrogada",
+  "es": "la gestación subrogada",
+  "de": [
+   "die Leihmutterschaft"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La gestación subrogada es polémica.",
+   "Leihmutterschaft ist umstritten."
+  ]
+ },
+ {
+  "id": "bioetica",
+  "es": "la bioética",
+  "de": [
+   "die Bioethik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La bioética es un campo nuevo.",
+   "Bioethik ist ein neues Feld."
+  ]
+ },
+ {
+  "id": "consumismo",
+  "es": "el consumismo",
+  "de": [
+   "der Konsumismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El consumismo es un problema.",
+   "Konsumismus ist ein Problem."
+  ]
+ },
+ {
+  "id": "materialismo",
+  "es": "el materialismo",
+  "de": [
+   "der Materialismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El materialismo crece.",
+   "Der Materialismus wächst."
+  ]
+ },
+ {
+  "id": "solidaridad_social",
+  "es": "la solidaridad social",
+  "de": [
+   "der gesellschaftliche Zusammenhalt"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hace falta solidaridad social.",
+   "Es braucht gesellschaftlichen Zusammenhalt."
+  ]
+ },
+ {
+  "id": "individualismo",
+  "es": "el individualismo",
+  "de": [
+   "der Individualismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El individualismo crece.",
+   "Der Individualismus wächst."
+  ]
+ },
+ {
+  "id": "bien_comun",
+  "es": "el bien común",
+  "de": [
+   "das Gemeinwohl"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Buscamos el bien común.",
+   "Wir suchen das Gemeinwohl."
+  ]
+ },
+ {
+  "id": "interes_general",
+  "es": "el interés general",
+  "de": [
+   "das Allgemeininteresse"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Defiendo el interés general.",
+   "Ich verteidige das Allgemeininteresse."
+  ]
+ },
+ {
+  "id": "contrato_social",
+  "es": "el contrato social",
+  "de": [
+   "der Gesellschaftsvertrag"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un contrato social.",
+   "Es gibt einen Gesellschaftsvertrag."
+  ]
+ },
+ {
+  "id": "estado_de_derecho",
+  "es": "el estado de derecho",
+  "de": [
+   "der Rechtsstaat"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Defendemos el estado de derecho.",
+   "Wir verteidigen den Rechtsstaat."
+  ]
+ },
+ {
+  "id": "separacion_de_poderes",
+  "es": "la separación de poderes",
+  "de": [
+   "die Gewaltenteilung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay separación de poderes.",
+   "Es gibt Gewaltenteilung."
+  ]
+ },
+ {
+  "id": "corromper",
+  "es": "corromper",
+  "de": [
+   "korrumpieren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El poder corrompe.",
+   "Macht korrumpiert."
+  ]
+ },
+ {
+  "id": "desobediencia_civil",
+  "es": "la desobediencia civil",
+  "de": [
+   "der zivile Ungehorsam"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Defiendo la desobediencia civil.",
+   "Ich verteidige zivilen Ungehorsam."
+  ]
+ },
+ {
+  "id": "protesta",
+  "es": "la protesta",
+  "de": [
+   "der Protest"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La protesta es pacífica.",
+   "Der Protest ist friedlich."
+  ]
+ },
+ {
+  "id": "pacifico",
+  "es": "pacífico",
+  "de": [
+   "friedlich"
+  ],
+  "wt": "Adj",
+  "f": "pacífica",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La protesta es pacífica.",
+   "Der Protest ist friedlich."
+  ]
+ },
+ {
+  "id": "reivindicativo",
+  "es": "reivindicativo",
+  "de": [
+   "fordernd"
+  ],
+  "wt": "Adj",
+  "f": "reivindicativa",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un movimiento reivindicativo.",
+   "Es ist eine fordernde Bewegung."
+  ]
+ },
+ {
+  "id": "activismo",
+  "es": "el activismo",
+  "de": [
+   "der Aktivismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El activismo crece.",
+   "Aktivismus wächst."
+  ]
+ },
+ {
+  "id": "activista",
+  "es": "el activista",
+  "de": [
+   "der Aktivist"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la activista",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El activista habla.",
+   "Der Aktivist spricht."
+  ]
+ },
+ {
+  "id": "compromiso_social",
+  "es": "el compromiso social",
+  "de": [
+   "das soziale Engagement"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene compromiso social.",
+   "Er hat soziales Engagement."
+  ]
+ },
+ {
+  "id": "cooperacion_internacional",
+  "es": "la cooperación internacional",
+  "de": [
+   "die internationale Zusammenarbeit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cooperación internacional es clave.",
+   "Internationale Zusammenarbeit ist entscheidend."
+  ]
+ },
+ {
+  "id": "paz_mundial",
+  "es": "la paz mundial",
+  "de": [
+   "der Weltfrieden"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Queremos la paz mundial.",
+   "Wir wollen Weltfrieden."
+  ]
+ },
+ {
+  "id": "mundial",
+  "es": "mundial",
+  "de": [
+   "weltweit"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "mundiales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un problema mundial.",
+   "Es ist ein weltweites Problem."
+  ]
+ },
+ {
+  "id": "diplomacia",
+  "es": "la diplomacia",
+  "de": [
+   "die Diplomatie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La diplomacia es clave.",
+   "Diplomatie ist entscheidend."
+  ]
+ },
+ {
+  "id": "conflicto_armado",
+  "es": "el conflicto armado",
+  "de": [
+   "der bewaffnete Konflikt"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un conflicto armado.",
+   "Es gibt einen bewaffneten Konflikt."
+  ]
+ },
+ {
+  "id": "armado",
+  "es": "armado",
+  "de": [
+   "bewaffnet"
+  ],
+  "wt": "Adj",
+  "f": "armada",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un grupo armado.",
+   "Es ist eine bewaffnete Gruppe."
+  ]
+ },
+ {
+  "id": "armamento",
+  "es": "el armamento",
+  "de": [
+   "die Bewaffnung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El armamento es caro.",
+   "Die Bewaffnung ist teuer."
+  ]
+ },
+ {
+  "id": "desarme",
+  "es": "el desarme",
+  "de": [
+   "die Abrüstung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pedimos el desarme.",
+   "Wir fordern Abrüstung."
+  ]
+ },
+ {
+  "id": "terrorismo",
+  "es": "el terrorismo",
+  "de": [
+   "der Terrorismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El terrorismo es una amenaza.",
+   "Terrorismus ist eine Bedrohung."
+  ]
+ },
+ {
+  "id": "seguridad_internacional",
+  "es": "la seguridad internacional",
+  "de": [
+   "die internationale Sicherheit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La seguridad internacional preocupa.",
+   "Internationale Sicherheit macht Sorgen."
+  ]
+ },
+ {
+  "id": "derecho_internacional",
+  "es": "el derecho internacional",
+  "de": [
+   "das Völkerrecht"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Defiendo el derecho internacional.",
+   "Ich verteidige das Völkerrecht."
+  ]
+ },
+ {
+  "id": "union",
+  "es": "la unión",
+  "de": [
+   "die Union"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las uniones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La unión es importante.",
+   "Die Union ist wichtig."
+  ]
+ },
+ {
+  "id": "union_europea",
+  "es": "la Unión Europea",
+  "de": [
+   "die Europäische Union"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La Unión Europea decide.",
+   "Die Europäische Union entscheidet."
+  ]
+ },
+ {
+  "id": "europeo",
+  "es": "europeo",
+  "de": [
+   "europäisch"
+  ],
+  "wt": "Adj",
+  "f": "europea",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una ley europea.",
+   "Es ist ein europäisches Gesetz."
+  ]
+ },
+ {
+  "id": "integracion_europea",
+  "es": "la integración europea",
+  "de": [
+   "die europäische Integration"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La integración europea avanza.",
+   "Die europäische Integration schreitet voran."
+  ]
+ },
+ {
+  "id": "multilateralismo",
+  "es": "el multilateralismo",
+  "de": [
+   "der Multilateralismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El multilateralismo es importante.",
+   "Multilateralismus ist wichtig."
+  ]
+ },
+ {
+  "id": "onu",
+  "es": "la ONU",
+  "de": [
+   "die UNO"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La ONU decide.",
+   "Die UNO entscheidet."
+  ]
+ },
+ {
+  "id": "movimiento",
+  "es": "el movimiento",
+  "de": [
+   "die Bewegung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un movimiento social.",
+   "Es ist eine soziale Bewegung."
+  ]
+ },
+ {
+  "id": "comentario",
+  "es": "el comentario",
+  "de": [
+   "der Kommentar"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un comentario difícil.",
+   "Es ist ein schwieriger Kommentar."
+  ]
+ },
+ {
+  "id": "latinoamerica",
+  "es": "Latinoamérica",
+  "de": [
+   "Lateinamerika"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Viajo a Latinoamérica.",
+   "Ich reise nach Lateinamerika."
+  ]
+ },
+ {
+  "id": "latinoamericano",
+  "es": "latinoamericano",
+  "de": [
+   "lateinamerikanisch"
+  ],
+  "wt": "Adj",
+  "f": "latinoamericana",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un autor latinoamericano.",
+   "Es ist ein lateinamerikanischer Autor."
+  ]
+ },
+ {
+  "id": "hispanoamericano",
+  "es": "hispanoamericano",
+  "de": [
+   "hispanoamerikanisch"
+  ],
+  "wt": "Adj",
+  "f": "hispanoamericana",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un país hispanoamericano.",
+   "Es ist ein hispanoamerikanisches Land."
+  ]
+ },
+ {
+  "id": "hispanohablante",
+  "es": "hispanohablante",
+  "de": [
+   "spanischsprachig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "hispanohablantes"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un país hispanohablante.",
+   "Es ist ein spanischsprachiges Land."
+  ]
+ },
+ {
+  "id": "hispanohablante_b",
+  "es": "el hispanohablante",
+  "de": [
+   "der Spanischsprecher"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la hispanohablante",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los hispanohablantes son muchos.",
+   "Es gibt viele Spanischsprecher."
+  ]
+ },
+ {
+  "id": "espanol_de_america",
+  "es": "el español de América",
+  "de": [
+   "das amerikanische Spanisch"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Escucho el español de América.",
+   "Ich höre amerikanisches Spanisch."
+  ]
+ },
+ {
+  "id": "mexicano",
+  "es": "mexicano",
+  "de": [
+   "mexikanisch"
+  ],
+  "wt": "Adj",
+  "f": "mexicana",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es comida mexicana.",
+   "Es ist mexikanisches Essen."
+  ]
+ },
+ {
+  "id": "argentino",
+  "es": "argentino",
+  "de": [
+   "argentinisch"
+  ],
+  "wt": "Adj",
+  "f": "argentina",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un acento argentino.",
+   "Es ist ein argentinischer Akzent."
+  ]
+ },
+ {
+  "id": "colombiano",
+  "es": "colombiano",
+  "de": [
+   "kolumbianisch"
+  ],
+  "wt": "Adj",
+  "f": "colombiana",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un café colombiano.",
+   "Es ist ein kolumbianischer Kaffee."
+  ]
+ },
+ {
+  "id": "chileno",
+  "es": "chileno",
+  "de": [
+   "chilenisch"
+  ],
+  "wt": "Adj",
+  "f": "chilena",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un vino chileno.",
+   "Es ist ein chilenischer Wein."
+  ]
+ },
+ {
+  "id": "peruano",
+  "es": "peruano",
+  "de": [
+   "peruanisch"
+  ],
+  "wt": "Adj",
+  "f": "peruana",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es comida peruana.",
+   "Es ist peruanisches Essen."
+  ]
+ },
+ {
+  "id": "cubano",
+  "es": "cubano",
+  "de": [
+   "kubanisch"
+  ],
+  "wt": "Adj",
+  "f": "cubana",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es música cubana.",
+   "Es ist kubanische Musik."
+  ]
+ },
+ {
+  "id": "venezolano",
+  "es": "venezolano",
+  "de": [
+   "venezolanisch"
+  ],
+  "wt": "Adj",
+  "f": "venezolana",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un amigo venezolano.",
+   "Es ist ein venezolanischer Freund."
+  ]
+ },
+ {
+  "id": "uruguayo",
+  "es": "uruguayo",
+  "de": [
+   "uruguayisch"
+  ],
+  "wt": "Adj",
+  "f": "uruguaya",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un amigo uruguayo.",
+   "Es ist ein uruguayischer Freund."
+  ]
+ },
+ {
+  "id": "ecuatoriano",
+  "es": "ecuatoriano",
+  "de": [
+   "ecuadorianisch"
+  ],
+  "wt": "Adj",
+  "f": "ecuatoriana",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un amigo ecuatoriano.",
+   "Es ist ein ecuadorianischer Freund."
+  ]
+ },
+ {
+  "id": "boliviano",
+  "es": "boliviano",
+  "de": [
+   "bolivianisch"
+  ],
+  "wt": "Adj",
+  "f": "boliviana",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un amigo boliviano.",
+   "Es ist ein bolivianischer Freund."
+  ]
+ },
+ {
+  "id": "paraguayo",
+  "es": "paraguayo",
+  "de": [
+   "paraguayisch"
+  ],
+  "wt": "Adj",
+  "f": "paraguaya",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un amigo paraguayo.",
+   "Es ist ein paraguayischer Freund."
+  ]
+ },
+ {
+  "id": "dominicano",
+  "es": "dominicano",
+  "de": [
+   "dominikanisch"
+  ],
+  "wt": "Adj",
+  "f": "dominicana",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es música dominicana.",
+   "Es ist dominikanische Musik."
+  ]
+ },
+ {
+  "id": "centroamericano",
+  "es": "centroamericano",
+  "de": [
+   "zentralamerikanisch"
+  ],
+  "wt": "Adj",
+  "f": "centroamericana",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un país centroamericano.",
+   "Es ist ein zentralamerikanisches Land."
+  ]
+ },
+ {
+  "id": "caribeno",
+  "es": "caribeño",
+  "de": [
+   "karibisch"
+  ],
+  "wt": "Adj",
+  "f": "caribeña",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es música caribeña.",
+   "Es ist karibische Musik."
+  ]
+ },
+ {
+  "id": "andino",
+  "es": "andino",
+  "de": [
+   "andin"
+  ],
+  "wt": "Adj",
+  "f": "andina",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un pueblo andino.",
+   "Es ist ein andines Dorf."
+  ]
+ },
+ {
+  "id": "andes",
+  "es": "los Andes",
+  "de": [
+   "die Anden"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Viajo a los Andes.",
+   "Ich reise in die Anden."
+  ]
+ },
+ {
+  "id": "selva",
+  "es": "la selva",
+  "de": [
+   "der Dschungel"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La selva es grande.",
+   "Der Dschungel ist groß."
+  ]
+ },
+ {
+  "id": "amazonia",
+  "es": "la Amazonia",
+  "de": [
+   "das Amazonasgebiet"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La Amazonia es grande.",
+   "Das Amazonasgebiet ist groß."
+  ]
+ },
+ {
+  "id": "pampa",
+  "es": "la pampa",
+  "de": [
+   "die Pampa"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La pampa es plana.",
+   "Die Pampa ist flach."
+  ]
+ },
+ {
+  "id": "altiplano",
+  "es": "el altiplano",
+  "de": [
+   "das Hochland"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El altiplano es alto.",
+   "Das Hochland ist hoch."
+  ]
+ },
+ {
+  "id": "cordillera",
+  "es": "la cordillera",
+  "de": [
+   "das Gebirge"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cordillera es larga.",
+   "Das Gebirge ist lang."
+  ]
+ },
+ {
+  "id": "desierto",
+  "es": "el desierto",
+  "de": [
+   "die Wüste"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El desierto es seco.",
+   "Die Wüste ist trocken."
+  ]
+ },
+ {
+  "id": "costa",
+  "es": "la costa",
+  "de": [
+   "die Küste"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La costa es bonita.",
+   "Die Küste ist schön."
+  ]
+ },
+ {
+  "id": "caribe",
+  "es": "el caribe",
+  "de": [
+   "die Karibik"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El Caribe es bonito.",
+   "Die Karibik ist schön."
+  ]
+ },
+ {
+  "id": "vos",
+  "es": "el vos",
+  "de": [
+   "das voseo"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "En Argentina se usa el vos.",
+   "In Argentinien benutzt man vos."
+  ]
+ },
+ {
+  "id": "voseo",
+  "es": "el voseo",
+  "de": [
+   "das Voseo"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El voseo es común.",
+   "Das Voseo ist üblich."
+  ]
+ },
+ {
+  "id": "vosotros_pron",
+  "es": "vosotros",
+  "de": [
+   "ihr (Spanien)"
+  ],
+  "wt": "Pron",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vosotros sois de Madrid.",
+   "Ihr seid aus Madrid."
+  ]
+ },
+ {
+  "id": "ustedes_america",
+  "es": "ustedes",
+  "de": [
+   "ihr (Amerika)"
+  ],
+  "wt": "Pron",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ustedes son de Madrid.",
+   "Ihr seid aus Madrid."
+  ]
+ },
+ {
+  "id": "seseo",
+  "es": "el seseo",
+  "de": [
+   "das Seseo"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El seseo es común en América.",
+   "Das Seseo ist in Amerika üblich."
+  ]
+ },
+ {
+  "id": "yeismo",
+  "es": "el yeísmo",
+  "de": [
+   "das Yeísmo"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El yeísmo es común.",
+   "Das Yeísmo ist üblich."
+  ]
+ },
+ {
+  "id": "variante",
+  "es": "la variante",
+  "de": [
+   "die Variante"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una variante regional.",
+   "Es ist eine regionale Variante."
+  ]
+ },
+ {
+  "id": "regional",
+  "es": "regional",
+  "de": [
+   "regional"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "regionales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un acento regional.",
+   "Es ist ein regionaler Akzent."
+  ]
+ },
+ {
+  "id": "regionalismo",
+  "es": "el regionalismo",
+  "de": [
+   "der Regionalismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un regionalismo.",
+   "Es ist ein Regionalismus."
+  ]
+ },
+ {
+  "id": "americanismo",
+  "es": "el americanismo",
+  "de": [
+   "der Amerikanismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un americanismo.",
+   "Es ist ein Amerikanismus."
+  ]
+ },
+ {
+  "id": "anglicismo",
+  "es": "el anglicismo",
+  "de": [
+   "der Anglizismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un anglicismo.",
+   "Es ist ein Anglizismus."
+  ]
+ },
+ {
+  "id": "prestamo_linguistico",
+  "es": "el préstamo lingüístico",
+  "de": [
+   "das Lehnwort"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un préstamo lingüístico.",
+   "Es ist ein Lehnwort."
+  ]
+ },
+ {
+  "id": "linguistico",
+  "es": "lingüístico",
+  "de": [
+   "sprachlich"
+  ],
+  "wt": "Adj",
+  "f": "lingüística",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una variante lingüística.",
+   "Es ist eine sprachliche Variante."
+  ]
+ },
+ {
+  "id": "lengua_materna",
+  "es": "la lengua materna",
+  "de": [
+   "die Muttersprache"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi lengua materna es el alemán.",
+   "Meine Muttersprache ist Deutsch."
+  ]
+ },
+ {
+  "id": "lengua_indigena",
+  "es": "la lengua indígena",
+  "de": [
+   "die indigene Sprache"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hablo una lengua indígena.",
+   "Ich spreche eine indigene Sprache."
+  ]
+ },
+ {
+  "id": "indigena",
+  "es": "indígena",
+  "de": [
+   "indigen"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "indígenas"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un pueblo indígena.",
+   "Es ist ein indigenes Volk."
+  ]
+ },
+ {
+  "id": "pueblo_originario",
+  "es": "el pueblo originario",
+  "de": [
+   "das Urvolk"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un pueblo originario.",
+   "Es ist ein Urvolk."
+  ]
+ },
+ {
+  "id": "quechua",
+  "es": "el quechua",
+  "de": [
+   "das Quechua"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hablo quechua.",
+   "Ich spreche Quechua."
+  ]
+ },
+ {
+  "id": "guarani",
+  "es": "el guaraní",
+  "de": [
+   "das Guaraní"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hablo guaraní.",
+   "Ich spreche Guaraní."
+  ]
+ },
+ {
+  "id": "nahuatl",
+  "es": "el náhuatl",
+  "de": [
+   "das Nahuatl"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hablo náhuatl.",
+   "Ich spreche Nahuatl."
+  ]
+ },
+ {
+  "id": "cultura_precolombina",
+  "es": "la cultura precolombina",
+  "de": [
+   "die präkolumbische Kultur"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estudio la cultura precolombina.",
+   "Ich studiere die präkolumbische Kultur."
+  ]
+ },
+ {
+  "id": "precolombino",
+  "es": "precolombino",
+  "de": [
+   "präkolumbisch"
+  ],
+  "wt": "Adj",
+  "f": "precolombina",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una cultura precolombina.",
+   "Es ist eine präkolumbische Kultur."
+  ]
+ },
+ {
+  "id": "conquista",
+  "es": "la conquista",
+  "de": [
+   "die Eroberung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La conquista fue dura.",
+   "Die Eroberung war hart."
+  ]
+ },
+ {
+  "id": "colonia",
+  "es": "la colonia",
+  "de": [
+   "die Kolonie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Era una colonia.",
+   "Es war eine Kolonie."
+  ]
+ },
+ {
+  "id": "colonial",
+  "es": "colonial",
+  "de": [
+   "kolonial"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "coloniales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una ciudad colonial.",
+   "Es ist eine Kolonialstadt."
+  ]
+ },
+ {
+  "id": "colonialismo",
+  "es": "el colonialismo",
+  "de": [
+   "der Kolonialismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El colonialismo es historia.",
+   "Kolonialismus ist Geschichte."
+  ]
+ },
+ {
+  "id": "independencia",
+  "es": "la independencia",
+  "de": [
+   "die Unabhängigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La independencia fue importante.",
+   "Die Unabhängigkeit war wichtig."
+  ]
+ },
+ {
+  "id": "independiente",
+  "es": "independiente",
+  "de": [
+   "unabhängig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "independientes"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un país independiente.",
+   "Es ist ein unabhängiges Land."
+  ]
+ },
+ {
+  "id": "libertador",
+  "es": "el libertador",
+  "de": [
+   "der Befreier"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la libertadora",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El libertador es un héroe.",
+   "Der Befreier ist ein Held."
+  ]
+ },
+ {
+  "id": "heroe",
+  "es": "el héroe",
+  "de": [
+   "der Held"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la heroína",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un héroe nacional.",
+   "Er ist ein Nationalheld."
+  ]
+ },
+ {
+  "id": "revolucion",
+  "es": "la revolución",
+  "de": [
+   "die Revolution"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las revoluciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La revolución cambió el país.",
+   "Die Revolution veränderte das Land."
+  ]
+ },
+ {
+  "id": "golpe_de_estado",
+  "es": "el golpe de estado",
+  "de": [
+   "der Staatsstreich"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hubo un golpe de estado.",
+   "Es gab einen Staatsstreich."
+  ]
+ },
+ {
+  "id": "exilio",
+  "es": "el exilio",
+  "de": [
+   "das Exil"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vivió en el exilio.",
+   "Er lebte im Exil."
+  ]
+ },
+ {
+  "id": "exiliado",
+  "es": "el exiliado",
+  "de": [
+   "der Exilant"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la exiliada",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El exiliado vuelve.",
+   "Der Exilant kehrt zurück."
+  ]
+ },
+ {
+  "id": "desaparicion",
+  "es": "la desaparición",
+  "de": [
+   "das Verschwinden"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las desapariciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay desapariciones.",
+   "Es gibt Verschwundene."
+  ]
+ },
+ {
+  "id": "desaparecido",
+  "es": "el desaparecido",
+  "de": [
+   "der Verschwundene"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la desaparecida",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Buscan a los desaparecidos.",
+   "Man sucht die Verschwundenen."
+  ]
+ },
+ {
+  "id": "comision_de_la_verdad",
+  "es": "la comisión de la verdad",
+  "de": [
+   "die Wahrheitskommission"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una comisión de la verdad.",
+   "Es gibt eine Wahrheitskommission."
+  ]
+ },
+ {
+  "id": "reforma_agraria",
+  "es": "la reforma agraria",
+  "de": [
+   "die Agrarreform"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hubo una reforma agraria.",
+   "Es gab eine Agrarreform."
+  ]
+ },
+ {
+  "id": "latifundio",
+  "es": "el latifundio",
+  "de": [
+   "der Großgrundbesitz"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El latifundio es un problema.",
+   "Großgrundbesitz ist ein Problem."
+  ]
+ },
+ {
+  "id": "campesino",
+  "es": "el campesino",
+  "de": [
+   "der Landwirt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la campesina",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El campesino trabaja la tierra.",
+   "Der Bauer bearbeitet das Land."
+  ]
+ },
+ {
+  "id": "tierra_campo",
+  "es": "la tierra",
+  "de": [
+   "das Land"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La tierra es fértil.",
+   "Das Land ist fruchtbar."
+  ]
+ },
+ {
+  "id": "mestizaje",
+  "es": "el mestizaje",
+  "de": [
+   "die Vermischung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El mestizaje es histórico.",
+   "Die Vermischung ist historisch."
+  ]
+ },
+ {
+  "id": "mestizo",
+  "es": "el mestizo",
+  "de": [
+   "der Mestize"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la mestiza",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es mestizo.",
+   "Er ist Mestize."
+  ]
+ },
+ {
+  "id": "criollo",
+  "es": "el criollo",
+  "de": [
+   "der Kreole"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la criolla",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El criollo es de Madrid.",
+   "Der Kreole ist aus Madrid."
+  ]
+ },
+ {
+  "id": "afrodescendiente",
+  "es": "el afrodescendiente",
+  "de": [
+   "der Afrodescendent"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la afrodescendiente",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es afrodescendiente.",
+   "Er ist Afrodescendent."
+  ]
+ },
+ {
+  "id": "diaspora",
+  "es": "la diáspora",
+  "de": [
+   "die Diaspora"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una diáspora grande.",
+   "Es gibt eine große Diaspora."
+  ]
+ },
+ {
+  "id": "emigracion",
+  "es": "la emigración",
+  "de": [
+   "die Auswanderung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las emigraciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La emigración es alta.",
+   "Die Auswanderung ist hoch."
+  ]
+ },
+ {
+  "id": "emigrar",
+  "es": "emigrar",
+  "de": [
+   "auswandern"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Muchos emigran.",
+   "Viele wandern aus."
+  ]
+ },
+ {
+  "id": "emigrante",
+  "es": "el emigrante",
+  "de": [
+   "der Auswanderer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la emigrante",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El emigrante envía dinero.",
+   "Der Auswanderer schickt Geld."
+  ]
+ },
+ {
+  "id": "remesas",
+  "es": "las remesas",
+  "de": [
+   "die Rücküberweisungen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Las remesas son importantes.",
+   "Rücküberweisungen sind wichtig."
+  ]
+ },
+ {
+  "id": "ritmo_musical",
+  "es": "el ritmo musical",
+  "de": [
+   "der Rhythmus"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ritmo es contagioso.",
+   "Der Rhythmus ist ansteckend."
+  ]
+ },
+ {
+  "id": "contagioso",
+  "es": "contagioso",
+  "de": [
+   "ansteckend"
+  ],
+  "wt": "Adj",
+  "f": "contagiosa",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La música es contagiosa.",
+   "Die Musik ist ansteckend."
+  ]
+ },
+ {
+  "id": "tango",
+  "es": "el tango",
+  "de": [
+   "der Tango"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tango es argentino.",
+   "Der Tango ist argentinisch."
+  ]
+ },
+ {
+  "id": "cumbia",
+  "es": "la cumbia",
+  "de": [
+   "die Cumbia"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Escucho cumbia.",
+   "Ich höre Cumbia."
+  ]
+ },
+ {
+  "id": "regueton",
+  "es": "el reguetón",
+  "de": [
+   "der Reggaeton"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los reguetones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El reguetón es popular.",
+   "Reggaeton ist beliebt."
+  ]
+ },
+ {
+  "id": "bachata",
+  "es": "la bachata",
+  "de": [
+   "die Bachata"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Escucho bachata.",
+   "Ich höre Bachata."
+  ]
+ },
+ {
+  "id": "bolero",
+  "es": "el bolero",
+  "de": [
+   "der Bolero"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El bolero es romántico.",
+   "Der Bolero ist romantisch."
+  ]
+ },
+ {
+  "id": "romantico",
+  "es": "romántico",
+  "de": [
+   "romantisch"
+  ],
+  "wt": "Adj",
+  "f": "romántica",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La música es romántica.",
+   "Die Musik ist romantisch."
+  ]
+ },
+ {
+  "id": "mariachi",
+  "es": "el mariachi",
+  "de": [
+   "der Mariachi"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El mariachi canta.",
+   "Der Mariachi singt."
+  ]
+ },
+ {
+  "id": "charango",
+  "es": "el charango",
+  "de": [
+   "die Charango"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El charango es andino.",
+   "Die Charango ist andin."
+  ]
+ },
+ {
+  "id": "quena",
+  "es": "la quena",
+  "de": [
+   "die Quena"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La quena es andina.",
+   "Die Quena ist andin."
+  ]
+ },
+ {
+  "id": "folclore",
+  "es": "el folclore",
+  "de": [
+   "die Folklore"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El folclore es rico.",
+   "Die Folklore ist reich."
+  ]
+ },
+ {
+  "id": "folclorico",
+  "es": "folclórico",
+  "de": [
+   "folkloristisch"
+  ],
+  "wt": "Adj",
+  "f": "folclórica",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una danza folclórica.",
+   "Es ist ein Volkstanz."
+  ]
+ },
+ {
+  "id": "danza",
+  "es": "la danza",
+  "de": [
+   "der Tanz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La danza es antigua.",
+   "Der Tanz ist alt."
+  ]
+ },
+ {
+  "id": "fiesta_patronal",
+  "es": "la fiesta patronal",
+  "de": [
+   "das Patronatsfest"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una fiesta patronal.",
+   "Es gibt ein Patronatsfest."
+  ]
+ },
+ {
+  "id": "dia_de_muertos",
+  "es": "el Día de Muertos",
+  "de": [
+   "der Tag der Toten"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El Día de Muertos es en noviembre.",
+   "Der Tag der Toten ist im November."
+  ]
+ },
+ {
+  "id": "ofrenda",
+  "es": "la ofrenda",
+  "de": [
+   "die Opfergabe"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una ofrenda.",
+   "Es gibt eine Opfergabe."
+  ]
+ },
+ {
+  "id": "ritual",
+  "es": "el ritual",
+  "de": [
+   "das Ritual"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un ritual antiguo.",
+   "Es ist ein altes Ritual."
+  ]
+ },
+ {
+  "id": "artesania",
+  "es": "la artesanía",
+  "de": [
+   "das Kunsthandwerk"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La artesanía es bonita.",
+   "Das Kunsthandwerk ist schön."
+  ]
+ },
+ {
+  "id": "artesano",
+  "es": "el artesano",
+  "de": [
+   "der Kunsthandwerker"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la artesana",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El artesano vende.",
+   "Der Kunsthandwerker verkauft."
+  ]
+ },
+ {
+  "id": "gastronomia",
+  "es": "la gastronomía",
+  "de": [
+   "die Gastronomie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La gastronomía es famosa.",
+   "Die Gastronomie ist berühmt."
+  ]
+ },
+ {
+  "id": "maiz",
+  "es": "el maíz",
+  "de": [
+   "der Mais"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los maíces",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El maíz es básico.",
+   "Mais ist grundlegend."
+  ]
+ },
+ {
+  "id": "tortilla_maiz",
+  "es": "la tortilla (maíz)",
+  "de": [
+   "die Tortilla"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Como una tortilla.",
+   "Ich esse eine Tortilla."
+  ]
+ },
+ {
+  "id": "aguacate",
+  "es": "el aguacate",
+  "de": [
+   "die Avocado"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El aguacate es sano.",
+   "Die Avocado ist gesund."
+  ]
+ },
+ {
+  "id": "chile",
+  "es": "el chile",
+  "de": [
+   "die Chili"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El chile es picante.",
+   "Die Chili ist scharf."
+  ]
+ },
+ {
+  "id": "cacao",
+  "es": "el cacao",
+  "de": [
+   "der Kakao"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cacao es de América.",
+   "Kakao kommt aus Amerika."
+  ]
+ },
+ {
+  "id": "yuca",
+  "es": "la yuca",
+  "de": [
+   "die Maniok"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La yuca es básica.",
+   "Maniok ist grundlegend."
+  ]
+ },
+ {
+  "id": "mate",
+  "es": "el mate",
+  "de": [
+   "der Mate"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tomo mate.",
+   "Ich trinke Mate."
+  ]
+ },
+ {
+  "id": "ceviche",
+  "es": "el ceviche",
+  "de": [
+   "der Ceviche"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ceviche es peruano.",
+   "Ceviche ist peruanisch."
+  ]
+ },
+ {
+  "id": "empanada",
+  "es": "la empanada",
+  "de": [
+   "die Empanada"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Como una empanada.",
+   "Ich esse eine Empanada."
+  ]
+ },
+ {
+  "id": "asado",
+  "es": "el asado",
+  "de": [
+   "das Grillen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El asado es argentino.",
+   "Das Asado ist argentinisch."
+  ]
+ },
+ {
+  "id": "maguey",
+  "es": "el maguey",
+  "de": [
+   "die Agave"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El maguey es una planta.",
+   "Die Agave ist eine Pflanze."
+  ]
+ },
+ {
+  "id": "tequila",
+  "es": "el tequila",
+  "de": [
+   "der Tequila"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tequila es mexicano.",
+   "Tequila ist mexikanisch."
+  ]
+ },
+ {
+  "id": "ron",
+  "es": "el ron",
+  "de": [
+   "der Rum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ron es caribeño.",
+   "Rum ist karibisch."
+  ]
+ },
+ {
+  "id": "telenovela",
+  "es": "la telenovela",
+  "de": [
+   "die Telenovela"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La telenovela es famosa.",
+   "Die Telenovela ist berühmt."
+  ]
+ },
+ {
+  "id": "locutor",
+  "es": "el locutor",
+  "de": [
+   "der Sprecher"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la locutora",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El locutor habla rápido.",
+   "Der Sprecher spricht schnell."
+  ]
+ },
+ {
+  "id": "emisora",
+  "es": "la emisora",
+  "de": [
+   "der Sender"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La emisora es popular.",
+   "Der Sender ist beliebt."
+  ]
+ },
+ {
+  "id": "podcast",
+  "es": "el pódcast",
+  "de": [
+   "der Podcast"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Escucho un pódcast.",
+   "Ich höre einen Podcast."
+  ]
+ },
+ {
+  "id": "noticiero",
+  "es": "el noticiero",
+  "de": [
+   "die Nachrichtensendung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Veo el noticiero.",
+   "Ich sehe die Nachrichten."
+  ]
+ },
+ {
+  "id": "corresponsal",
+  "es": "el corresponsal",
+  "de": [
+   "der Korrespondent"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la corresponsal",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El corresponsal informa.",
+   "Der Korrespondent berichtet."
+  ]
+ },
+ {
+  "id": "reportero",
+  "es": "el reportero",
+  "de": [
+   "der Reporter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la reportera",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El reportero está allí.",
+   "Der Reporter ist dort."
+  ]
+ },
+ {
+  "id": "conexion_en_directo",
+  "es": "la conexión en directo",
+  "de": [
+   "die Live-Schaltung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una conexión en directo.",
+   "Es gibt eine Live-Schaltung."
+  ]
+ },
+ {
+  "id": "en_directo",
+  "es": "en directo",
+  "de": [
+   "live"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Lo vemos en directo.",
+   "Wir sehen es live."
+  ]
+ },
+ {
+  "id": "hablar_rapido",
+  "es": "hablar rápido",
+  "de": [
+   "schnell sprechen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Habla rápido.",
+   "Er spricht schnell."
+  ]
+ },
+ {
+  "id": "tragarse_las_palabras",
+  "es": "tragarse las palabras",
+  "de": [
+   "Wörter verschlucken"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "se traga"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se traga las palabras.",
+   "Er verschluckt Wörter."
+  ]
+ },
+ {
+  "id": "jerga",
+  "es": "la jerga",
+  "de": [
+   "der Slang"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La jerga es difícil.",
+   "Der Slang ist schwierig."
+  ]
+ },
+ {
+  "id": "modismo",
+  "es": "el modismo",
+  "de": [
+   "die Redewendung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un modismo.",
+   "Es ist eine Redewendung."
+  ]
+ },
+ {
+  "id": "expresion_idiomatica",
+  "es": "la expresión idiomática",
+  "de": [
+   "die idiomatische Wendung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una expresión idiomática.",
+   "Es ist eine idiomatische Wendung."
+  ]
+ },
+ {
+  "id": "idiomatico",
+  "es": "idiomático",
+  "de": [
+   "idiomatisch"
+  ],
+  "wt": "Adj",
+  "f": "idiomática",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una frase idiomática.",
+   "Es ist ein idiomatischer Satz."
+  ]
+ },
+ {
+  "id": "refran",
+  "es": "el refrán",
+  "de": [
+   "das Sprichwort"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los refranes",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un refrán.",
+   "Es ist ein Sprichwort."
+  ]
+ },
+ {
+  "id": "dicho",
+  "es": "el dicho",
+  "de": [
+   "der Spruch"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un dicho popular.",
+   "Es ist ein Volksspruch."
+  ]
+ },
+ {
+  "id": "popular",
+  "es": "popular",
+  "de": [
+   "volkstümlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "populares"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una expresión popular.",
+   "Es ist eine volkstümliche Wendung."
+  ]
+ },
+ {
+  "id": "coloquial",
+  "es": "coloquial",
+  "de": [
+   "umgangssprachlich"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "coloquiales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una palabra coloquial.",
+   "Es ist ein umgangssprachliches Wort."
+  ]
+ },
+ {
+  "id": "vulgar",
+  "es": "vulgar",
+  "de": [
+   "vulgär"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "vulgares"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una palabra vulgar.",
+   "Es ist ein vulgäres Wort."
+  ]
+ },
+ {
+  "id": "entonacion_regional",
+  "es": "la entonación regional",
+  "de": [
+   "die regionale Satzmelodie"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La entonación regional es clara.",
+   "Die regionale Satzmelodie ist deutlich."
+  ]
+ },
+ {
+  "id": "diccion",
+  "es": "la dicción",
+  "de": [
+   "die Aussprache"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las dicciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene buena dicción.",
+   "Er hat eine gute Aussprache."
+  ]
+ },
+ {
+  "id": "vocalizar",
+  "es": "vocalizar",
+  "de": [
+   "artikulieren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vocaliza bien.",
+   "Er artikuliert gut."
+  ]
+ },
+ {
+  "id": "grave_voz",
+  "es": "grave (voz)",
+  "de": [
+   "tief"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "graves"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene una voz grave.",
+   "Er hat eine tiefe Stimme."
+  ]
+ },
+ {
+  "id": "literatura",
+  "es": "la literatura",
+  "de": [
+   "die Literatur"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La literatura es mi pasión.",
+   "Literatur ist meine Leidenschaft."
+  ]
+ },
+ {
+  "id": "literario",
+  "es": "literario",
+  "de": [
+   "literarisch"
+  ],
+  "wt": "Adj",
+  "f": "literaria",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una obra literaria.",
+   "Es ist ein literarisches Werk."
+  ]
+ },
+ {
+  "id": "obra_literaria",
+  "es": "la obra literaria",
+  "de": [
+   "das literarische Werk"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una obra literaria.",
+   "Es ist ein literarisches Werk."
+  ]
+ },
+ {
+  "id": "canon",
+  "es": "el canon",
+  "de": [
+   "der Kanon"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una obra del canon.",
+   "Es ist ein Werk des Kanons."
+  ]
+ },
+ {
+  "id": "clasico_k18",
+  "es": "el clásico",
+  "de": [
+   "der Klassiker"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un clásico.",
+   "Es ist ein Klassiker."
+  ]
+ },
+ {
+  "id": "contemporaneo",
+  "es": "contemporáneo",
+  "de": [
+   "zeitgenössisch"
+  ],
+  "wt": "Adj",
+  "f": "contemporánea",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un autor contemporáneo.",
+   "Es ist ein zeitgenössischer Autor."
+  ]
+ },
+ {
+  "id": "realismo_magico",
+  "es": "el realismo mágico",
+  "de": [
+   "der magische Realismus"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El realismo mágico es latinoamericano.",
+   "Der magische Realismus ist lateinamerikanisch."
+  ]
+ },
+ {
+  "id": "realismo",
+  "es": "el realismo",
+  "de": [
+   "der Realismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El realismo es una corriente.",
+   "Der Realismus ist eine Strömung."
+  ]
+ },
+ {
+  "id": "modernismo",
+  "es": "el modernismo",
+  "de": [
+   "der Modernismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El modernismo es una corriente.",
+   "Der Modernismus ist eine Strömung."
+  ]
+ },
+ {
+  "id": "romanticismo",
+  "es": "el romanticismo",
+  "de": [
+   "die Romantik"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El romanticismo es una corriente.",
+   "Die Romantik ist eine Strömung."
+  ]
+ },
+ {
+  "id": "barroco",
+  "es": "el barroco",
+  "de": [
+   "der Barock"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El barroco es una época.",
+   "Der Barock ist eine Epoche."
+  ]
+ },
+ {
+  "id": "vanguardia",
+  "es": "la vanguardia",
+  "de": [
+   "die Avantgarde"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La vanguardia es nueva.",
+   "Die Avantgarde ist neu."
+  ]
+ },
+ {
+  "id": "siglo_de_oro",
+  "es": "el siglo de oro",
+  "de": [
+   "das Goldene Zeitalter"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El Siglo de Oro es una época.",
+   "Das Goldene Zeitalter ist eine Epoche."
+  ]
+ },
+ {
+  "id": "genero_literario",
+  "es": "el género literario",
+  "de": [
+   "die Literaturgattung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La novela es un género literario.",
+   "Der Roman ist eine Literaturgattung."
+  ]
+ },
+ {
+  "id": "narrativa",
+  "es": "la narrativa",
+  "de": [
+   "die Erzählkunst"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La narrativa es mi género.",
+   "Die Erzählkunst ist mein Genre."
+  ]
+ },
+ {
+  "id": "lirica",
+  "es": "la lírica",
+  "de": [
+   "die Lyrik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La lírica es bonita.",
+   "Lyrik ist schön."
+  ]
+ },
+ {
+  "id": "lirico",
+  "es": "lírico",
+  "de": [
+   "lyrisch"
+  ],
+  "wt": "Adj",
+  "f": "lírica",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un tono lírico.",
+   "Es ist ein lyrischer Ton."
+  ]
+ },
+ {
+  "id": "prosa",
+  "es": "la prosa",
+  "de": [
+   "die Prosa"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La prosa es clara.",
+   "Die Prosa ist klar."
+  ]
+ },
+ {
+  "id": "soneto",
+  "es": "el soneto",
+  "de": [
+   "das Sonett"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Escribo un soneto.",
+   "Ich schreibe ein Sonett."
+  ]
+ },
+ {
+  "id": "estrofa",
+  "es": "la estrofa",
+  "de": [
+   "die Strophe"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La estrofa es larga.",
+   "Die Strophe ist lang."
+  ]
+ },
+ {
+  "id": "rima",
+  "es": "la rima",
+  "de": [
+   "der Reim"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La rima es perfecta.",
+   "Der Reim ist perfekt."
+  ]
+ },
+ {
+  "id": "rimar",
+  "es": "rimar",
+  "de": [
+   "reimen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estas palabras riman.",
+   "Diese Wörter reimen sich."
+  ]
+ },
+ {
+  "id": "metrica",
+  "es": "la métrica",
+  "de": [
+   "die Metrik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estudio la métrica.",
+   "Ich studiere die Metrik."
+  ]
+ },
+ {
+  "id": "poeta",
+  "es": "el poeta",
+  "de": [
+   "der Dichter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la poetisa",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El poeta escribe.",
+   "Der Dichter schreibt."
+  ]
+ },
+ {
+  "id": "dramaturgo",
+  "es": "el dramaturgo",
+  "de": [
+   "der Dramatiker"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la dramaturga",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El dramaturgo escribe.",
+   "Der Dramatiker schreibt."
+  ]
+ },
+ {
+  "id": "novelista",
+  "es": "el novelista",
+  "de": [
+   "der Romanautor"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la novelista",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El novelista escribe.",
+   "Der Romanautor schreibt."
+  ]
+ },
+ {
+  "id": "ensayista",
+  "es": "el ensayista",
+  "de": [
+   "der Essayist"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la ensayista",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ensayista escribe.",
+   "Der Essayist schreibt."
+  ]
+ },
+ {
+  "id": "premio",
+  "es": "el premio",
+  "de": [
+   "der Preis"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Gana un premio.",
+   "Er gewinnt einen Preis."
+  ]
+ },
+ {
+  "id": "premio_nobel",
+  "es": "el Premio Nobel",
+  "de": [
+   "der Nobelpreis"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Gana el Premio Nobel.",
+   "Er gewinnt den Nobelpreis."
+  ]
+ },
+ {
+  "id": "galardonado",
+  "es": "galardonado",
+  "de": [
+   "ausgezeichnet"
+  ],
+  "wt": "Adj",
+  "f": "galardonada",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un autor galardonado.",
+   "Es ist ein ausgezeichneter Autor."
+  ]
+ },
+ {
+  "id": "trayectoria_literaria",
+  "es": "la trayectoria literaria",
+  "de": [
+   "die literarische Laufbahn"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Su trayectoria literaria es larga.",
+   "Seine literarische Laufbahn ist lang."
+  ]
+ },
+ {
+  "id": "obra_maestra",
+  "es": "la obra maestra",
+  "de": [
+   "das Meisterwerk"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una obra maestra.",
+   "Es ist ein Meisterwerk."
+  ]
+ },
+ {
+  "id": "obra_completa",
+  "es": "la obra completa",
+  "de": [
+   "das Gesamtwerk"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo su obra completa.",
+   "Ich lese sein Gesamtwerk."
+  ]
+ },
+ {
+  "id": "primera_persona",
+  "es": "la primera persona",
+  "de": [
+   "die erste Person"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Está en primera persona.",
+   "Es ist in der ersten Person."
+  ]
+ },
+ {
+  "id": "punto_de_vista_narrativo",
+  "es": "el punto de vista narrativo",
+  "de": [
+   "die Erzählperspektive"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cambia el punto de vista narrativo.",
+   "Die Erzählperspektive wechselt."
+  ]
+ },
+ {
+  "id": "narrativo",
+  "es": "narrativo",
+  "de": [
+   "erzählerisch"
+  ],
+  "wt": "Adj",
+  "f": "narrativa",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una técnica narrativa.",
+   "Es ist eine Erzähltechnik."
+  ]
+ },
+ {
+  "id": "tecnica",
+  "es": "la técnica",
+  "de": [
+   "die Technik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La técnica es nueva.",
+   "Die Technik ist neu."
+  ]
+ },
+ {
+  "id": "monologo",
+  "es": "el monólogo",
+  "de": [
+   "der Monolog"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un monólogo largo.",
+   "Es ist ein langer Monolog."
+  ]
+ },
+ {
+  "id": "dialogo_obra",
+  "es": "el diálogo (obra)",
+  "de": [
+   "der Dialog"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El diálogo es rápido.",
+   "Der Dialog ist schnell."
+  ]
+ },
+ {
+  "id": "descripcion_obra",
+  "es": "la descripción (obra)",
+  "de": [
+   "die Beschreibung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La descripción es larga.",
+   "Die Beschreibung ist lang."
+  ]
+ },
+ {
+  "id": "ambiente_relato",
+  "es": "el ambiente (relato)",
+  "de": [
+   "die Stimmung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ambiente es triste.",
+   "Die Stimmung ist traurig."
+  ]
+ },
+ {
+  "id": "simbolico",
+  "es": "simbólico",
+  "de": [
+   "symbolisch"
+  ],
+  "wt": "Adj",
+  "f": "simbólica",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un gesto simbólico.",
+   "Es ist eine symbolische Geste."
+  ]
+ },
+ {
+  "id": "simbolismo",
+  "es": "el simbolismo",
+  "de": [
+   "der Symbolismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El simbolismo es rico.",
+   "Der Symbolismus ist reich."
+  ]
+ },
+ {
+  "id": "alegoria",
+  "es": "la alegoría",
+  "de": [
+   "die Allegorie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una alegoría.",
+   "Es ist eine Allegorie."
+  ]
+ },
+ {
+  "id": "satira",
+  "es": "la sátira",
+  "de": [
+   "die Satire"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una sátira.",
+   "Es ist eine Satire."
+  ]
+ },
+ {
+  "id": "parodia",
+  "es": "la parodia",
+  "de": [
+   "die Parodie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una parodia.",
+   "Es ist eine Parodie."
+  ]
+ },
+ {
+  "id": "sarcasmo",
+  "es": "el sarcasmo",
+  "de": [
+   "der Sarkasmus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay sarcasmo.",
+   "Es gibt Sarkasmus."
+  ]
+ },
+ {
+  "id": "ironia_literaria",
+  "es": "la ironía (literaria)",
+  "de": [
+   "die Ironie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ironía es fina.",
+   "Die Ironie ist fein."
+  ]
+ },
+ {
+  "id": "fino",
+  "es": "fino",
+  "de": [
+   "fein"
+  ],
+  "wt": "Adj",
+  "f": "fina",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El humor es fino.",
+   "Der Humor ist fein."
+  ]
+ },
+ {
+  "id": "tragedia",
+  "es": "la tragedia",
+  "de": [
+   "die Tragödie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una tragedia.",
+   "Es ist eine Tragödie."
+  ]
+ },
+ {
+  "id": "tragico",
+  "es": "trágico",
+  "de": [
+   "tragisch"
+  ],
+  "wt": "Adj",
+  "f": "trágica",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un final trágico.",
+   "Es ist ein tragisches Ende."
+  ]
+ },
+ {
+  "id": "lo_comico",
+  "es": "lo cómico",
+  "de": [
+   "das Komische"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Lo cómico es difícil.",
+   "Das Komische ist schwierig."
+  ]
+ },
+ {
+  "id": "comico",
+  "es": "cómico",
+  "de": [
+   "komisch"
+  ],
+  "wt": "Adj",
+  "f": "cómica",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una escena cómica.",
+   "Es ist eine komische Szene."
+  ]
+ },
+ {
+  "id": "conflicto_dramatico",
+  "es": "el conflicto dramático",
+  "de": [
+   "der dramatische Konflikt"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un conflicto dramático.",
+   "Es gibt einen dramatischen Konflikt."
+  ]
+ },
+ {
+  "id": "dramatico",
+  "es": "dramático",
+  "de": [
+   "dramatisch"
+  ],
+  "wt": "Adj",
+  "f": "dramática",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una escena dramática.",
+   "Es ist eine dramatische Szene."
+  ]
+ },
+ {
+  "id": "climax",
+  "es": "el clímax",
+  "de": [
+   "der Höhepunkt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es el clímax.",
+   "Es ist der Höhepunkt."
+  ]
+ },
+ {
+  "id": "nudo",
+  "es": "el nudo",
+  "de": [
+   "der Knoten"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es el nudo de la trama.",
+   "Es ist der Knoten der Handlung."
+  ]
+ },
+ {
+  "id": "taller_literario",
+  "es": "el taller literario",
+  "de": [
+   "der Schreibworkshop"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy a un taller literario.",
+   "Ich gehe zu einem Schreibworkshop."
+  ]
+ },
+ {
+  "id": "borrador_texto",
+  "es": "el borrador (texto)",
+  "de": [
+   "der Entwurf"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Escribo un borrador.",
+   "Ich schreibe einen Entwurf."
+  ]
+ },
+ {
+  "id": "version_final",
+  "es": "la versión final",
+  "de": [
+   "die Endfassung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es la versión final.",
+   "Es ist die Endfassung."
+  ]
+ },
+ {
+  "id": "corrector",
+  "es": "el corrector",
+  "de": [
+   "der Lektor"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la correctora",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El corrector revisa el texto.",
+   "Der Lektor prüft den Text."
+  ]
+ },
+ {
+  "id": "reescritura",
+  "es": "la reescritura",
+  "de": [
+   "das Umschreiben"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La reescritura es larga.",
+   "Das Umschreiben ist lang."
+  ]
+ },
+ {
+  "id": "pulir",
+  "es": "pulir",
+  "de": [
+   "feilen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pulo el texto.",
+   "Ich feile am Text."
+  ]
+ },
+ {
+  "id": "estilo_propio",
+  "es": "el estilo propio",
+  "de": [
+   "der eigene Stil"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene un estilo propio.",
+   "Er hat einen eigenen Stil."
+  ]
+ },
+ {
+  "id": "voz_propia",
+  "es": "la voz propia",
+  "de": [
+   "die eigene Stimme"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Busco una voz propia.",
+   "Ich suche eine eigene Stimme."
+  ]
+ },
+ {
+  "id": "inspiracion",
+  "es": "la inspiración",
+  "de": [
+   "die Inspiration"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las inspiraciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me falta inspiración.",
+   "Mir fehlt Inspiration."
+  ]
+ },
+ {
+  "id": "musa",
+  "es": "la musa",
+  "de": [
+   "die Muse"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Busco una musa.",
+   "Ich suche eine Muse."
+  ]
+ },
+ {
+  "id": "bloqueo",
+  "es": "el bloqueo",
+  "de": [
+   "die Blockade"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un bloqueo.",
+   "Ich habe eine Blockade."
+  ]
+ },
+ {
+  "id": "imaginacion_creativa",
+  "es": "la imaginación (creativa)",
+  "de": [
+   "die Vorstellungskraft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo mucha imaginación.",
+   "Ich habe viel Fantasie."
+  ]
+ },
+ {
+  "id": "inventar_historia",
+  "es": "inventar (historia)",
+  "de": [
+   "erfinden"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Invento una historia.",
+   "Ich erfinde eine Geschichte."
+  ]
+ },
+ {
+  "id": "anecdota",
+  "es": "la anécdota",
+  "de": [
+   "die Anekdote"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cuento una anécdota.",
+   "Ich erzähle eine Anekdote."
+  ]
+ },
+ {
+  "id": "fabula",
+  "es": "la fábula",
+  "de": [
+   "die Fabel"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una fábula.",
+   "Es ist eine Fabel."
+  ]
+ },
+ {
+  "id": "mito",
+  "es": "el mito",
+  "de": [
+   "der Mythos"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un mito.",
+   "Es ist ein Mythos."
+  ]
+ },
+ {
+  "id": "mitologia",
+  "es": "la mitología",
+  "de": [
+   "die Mythologie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estudio mitología.",
+   "Ich studiere Mythologie."
+  ]
+ },
+ {
+  "id": "folclore_oral",
+  "es": "el folclore oral",
+  "de": [
+   "die mündliche Tradition"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El folclore oral es rico.",
+   "Die mündliche Tradition ist reich."
+  ]
+ },
+ {
+  "id": "tradicion_oral",
+  "es": "la tradición oral",
+  "de": [
+   "die mündliche Überlieferung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La tradición oral es antigua.",
+   "Die mündliche Überlieferung ist alt."
+  ]
+ },
+ {
+  "id": "arte",
+  "es": "el arte",
+  "de": [
+   "die Kunst"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "las artes",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El arte es libre.",
+   "Die Kunst ist frei."
+  ]
+ },
+ {
+  "id": "artista",
+  "es": "el artista",
+  "de": [
+   "der Künstler"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la artista",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El artista pinta.",
+   "Der Künstler malt."
+  ]
+ },
+ {
+  "id": "pintor",
+  "es": "el pintor",
+  "de": [
+   "der Maler"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la pintora",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pintor es famoso.",
+   "Der Maler ist berühmt."
+  ]
+ },
+ {
+  "id": "retrato",
+  "es": "el retrato",
+  "de": [
+   "das Porträt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un retrato.",
+   "Es ist ein Porträt."
+  ]
+ },
+ {
+  "id": "paisaje",
+  "es": "el paisaje",
+  "de": [
+   "die Landschaft"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El paisaje es bonito.",
+   "Die Landschaft ist schön."
+  ]
+ },
+ {
+  "id": "mural",
+  "es": "el mural",
+  "de": [
+   "das Wandgemälde"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un mural.",
+   "Es ist ein Wandgemälde."
+  ]
+ },
+ {
+  "id": "escultura",
+  "es": "la escultura",
+  "de": [
+   "die Skulptur"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La escultura es grande.",
+   "Die Skulptur ist groß."
+  ]
+ },
+ {
+  "id": "escultor",
+  "es": "el escultor",
+  "de": [
+   "der Bildhauer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la escultora",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El escultor trabaja.",
+   "Der Bildhauer arbeitet."
+  ]
+ },
+ {
+  "id": "fotografia",
+  "es": "la fotografía",
+  "de": [
+   "die Fotografie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La fotografía es un arte.",
+   "Fotografie ist eine Kunst."
+  ]
+ },
+ {
+  "id": "fotografo",
+  "es": "el fotógrafo",
+  "de": [
+   "der Fotograf"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la fotógrafa",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El fotógrafo trabaja.",
+   "Der Fotograf arbeitet."
+  ]
+ },
+ {
+  "id": "exposicion_arte",
+  "es": "la exposición (arte)",
+  "de": [
+   "die Ausstellung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La exposición es en el museo.",
+   "Die Ausstellung ist im Museum."
+  ]
+ },
+ {
+  "id": "galeria",
+  "es": "la galería",
+  "de": [
+   "die Galerie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La galería es nueva.",
+   "Die Galerie ist neu."
+  ]
+ },
+ {
+  "id": "comisario",
+  "es": "el comisario",
+  "de": [
+   "der Kurator"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la comisaria",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El comisario organiza la exposición.",
+   "Der Kurator organisiert die Ausstellung."
+  ]
+ },
+ {
+  "id": "coleccion",
+  "es": "la colección",
+  "de": [
+   "die Sammlung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las colecciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La colección es grande.",
+   "Die Sammlung ist groß."
+  ]
+ },
+ {
+  "id": "obra_de_arte",
+  "es": "la obra de arte",
+  "de": [
+   "das Kunstwerk"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una obra de arte.",
+   "Es ist ein Kunstwerk."
+  ]
+ },
+ {
+  "id": "patrimonio_cultural",
+  "es": "el patrimonio cultural",
+  "de": [
+   "das Kulturerbe"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es patrimonio cultural.",
+   "Es ist Kulturerbe."
+  ]
+ },
+ {
+  "id": "arquitectura",
+  "es": "la arquitectura",
+  "de": [
+   "die Architektur"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La arquitectura es moderna.",
+   "Die Architektur ist modern."
+  ]
+ },
+ {
+  "id": "arquitecto",
+  "es": "el arquitecto",
+  "de": [
+   "der Architekt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la arquitecta",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El arquitecto diseña.",
+   "Der Architekt entwirft."
+  ]
+ },
+ {
+  "id": "diseno",
+  "es": "el diseño",
+  "de": [
+   "das Design"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El diseño es nuevo.",
+   "Das Design ist neu."
+  ]
+ },
+ {
+  "id": "disenar",
+  "es": "diseñar",
+  "de": [
+   "entwerfen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Diseño un cartel.",
+   "Ich entwerfe ein Plakat."
+  ]
+ },
+ {
+  "id": "disenador",
+  "es": "el diseñador",
+  "de": [
+   "der Designer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la diseñadora",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El diseñador trabaja.",
+   "Der Designer arbeitet."
+  ]
+ },
+ {
+  "id": "musica_clasica",
+  "es": "la música clásica",
+  "de": [
+   "die klassische Musik"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Escucho música clásica.",
+   "Ich höre klassische Musik."
+  ]
+ },
+ {
+  "id": "compositor",
+  "es": "el compositor",
+  "de": [
+   "der Komponist"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la compositora",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El compositor escribe.",
+   "Der Komponist schreibt."
+  ]
+ },
+ {
+  "id": "componer",
+  "es": "componer",
+  "de": [
+   "komponieren"
+  ],
+  "wt": "V",
+  "forms": [
+   "compongo",
+   "compones",
+   "compone",
+   "componemos",
+   "componen",
+   "compuso",
+   "compuesto"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compongo una canción.",
+   "Ich komponiere ein Lied."
+  ]
+ },
+ {
+  "id": "composicion",
+  "es": "la composición",
+  "de": [
+   "die Komposition"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las composiciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La composición es nueva.",
+   "Die Komposition ist neu."
+  ]
+ },
+ {
+  "id": "arreglo",
+  "es": "el arreglo",
+  "de": [
+   "das Arrangement"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El arreglo es bueno.",
+   "Das Arrangement ist gut."
+  ]
+ },
+ {
+  "id": "partitura",
+  "es": "la partitura",
+  "de": [
+   "die Partitur"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La partitura es difícil.",
+   "Die Partitur ist schwierig."
+  ]
+ },
+ {
+  "id": "director_de_orquesta",
+  "es": "el director de orquesta",
+  "de": [
+   "der Dirigent"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El director de orquesta dirige.",
+   "Der Dirigent dirigiert."
+  ]
+ },
+ {
+  "id": "solista",
+  "es": "el solista",
+  "de": [
+   "der Solist"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la solista",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El solista toca.",
+   "Der Solist spielt."
+  ]
+ },
+ {
+  "id": "coro",
+  "es": "el coro",
+  "de": [
+   "der Chor"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El coro canta.",
+   "Der Chor singt."
+  ]
+ },
+ {
+  "id": "cantante",
+  "es": "el cantante",
+  "de": [
+   "der Sänger"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la cantante",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cantante es famoso.",
+   "Der Sänger ist berühmt."
+  ]
+ },
+ {
+  "id": "cantautor",
+  "es": "el cantautor",
+  "de": [
+   "der Liedermacher"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la cantautora",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cantautor canta.",
+   "Der Liedermacher singt."
+  ]
+ },
+ {
+  "id": "letra",
+  "es": "la letra",
+  "de": [
+   "der Text"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La letra es bonita.",
+   "Der Text ist schön."
+  ]
+ },
+ {
+  "id": "melodia",
+  "es": "la melodía",
+  "de": [
+   "die Melodie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La melodía es bonita.",
+   "Die Melodie ist schön."
+  ]
+ },
+ {
+  "id": "armonia",
+  "es": "la armonía",
+  "de": [
+   "die Harmonie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay armonía.",
+   "Es gibt Harmonie."
+  ]
+ },
+ {
+  "id": "compas",
+  "es": "el compás",
+  "de": [
+   "der Takt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los compases",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El compás es rápido.",
+   "Der Takt ist schnell."
+  ],
+  "ff": "Nicht „Kompass“: el compás = Takt. Der Kompass heißt la brújula."
+ },
+ {
+  "id": "estribillo",
+  "es": "el estribillo",
+  "de": [
+   "der Refrain"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El estribillo es pegadizo.",
+   "Der Refrain ist eingängig."
+  ]
+ },
+ {
+  "id": "pegadizo",
+  "es": "pegadizo",
+  "de": [
+   "eingängig"
+  ],
+  "wt": "Adj",
+  "f": "pegadiza",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La melodía es pegadiza.",
+   "Die Melodie ist eingängig."
+  ]
+ },
+ {
+  "id": "escenario_musical",
+  "es": "el escenario musical",
+  "de": [
+   "die Musikszene"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El escenario musical es rico.",
+   "Die Musikszene ist reich."
+  ]
+ },
+ {
+  "id": "grabacion_musica",
+  "es": "la grabación (música)",
+  "de": [
+   "die Aufnahme"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La grabación es buena.",
+   "Die Aufnahme ist gut."
+  ]
+ },
+ {
+  "id": "estudio_de_grabacion",
+  "es": "el estudio de grabación",
+  "de": [
+   "das Tonstudio"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy al estudio de grabación.",
+   "Ich gehe ins Tonstudio."
+  ]
+ },
+ {
+  "id": "sello_discografico",
+  "es": "el sello discográfico",
+  "de": [
+   "das Plattenlabel"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un sello discográfico.",
+   "Es gibt ein Plattenlabel."
+  ]
+ },
+ {
+  "id": "album",
+  "es": "el álbum",
+  "de": [
+   "das Album"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El álbum es nuevo.",
+   "Das Album ist neu."
+  ]
+ },
+ {
+  "id": "sencillo_k18",
+  "es": "el sencillo",
+  "de": [
+   "die Single"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El sencillo es nuevo.",
+   "Die Single ist neu."
+  ]
+ },
+ {
+  "id": "gira",
+  "es": "la gira",
+  "de": [
+   "die Tournee"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La gira empieza hoy.",
+   "Die Tournee beginnt heute."
+  ]
+ },
+ {
+  "id": "cartel_concierto",
+  "es": "el cartel (concierto)",
+  "de": [
+   "das Line-up"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cartel del festival es bueno.",
+   "Das Line-up des Festivals ist gut."
+  ]
+ },
+ {
+  "id": "cine_de_autor",
+  "es": "el cine de autor",
+  "de": [
+   "das Autorenkino"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me gusta el cine de autor.",
+   "Ich mag Autorenkino."
+  ]
+ },
+ {
+  "id": "cortometraje",
+  "es": "el cortometraje",
+  "de": [
+   "der Kurzfilm"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago un cortometraje.",
+   "Ich mache einen Kurzfilm."
+  ]
+ },
+ {
+  "id": "largometraje",
+  "es": "el largometraje",
+  "de": [
+   "der Spielfilm"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un largometraje.",
+   "Es ist ein Spielfilm."
+  ]
+ },
+ {
+  "id": "fotograma",
+  "es": "el fotograma",
+  "de": [
+   "das Filmbild"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un fotograma.",
+   "Es ist ein Filmbild."
+  ]
+ },
+ {
+  "id": "encuadre",
+  "es": "el encuadre",
+  "de": [
+   "der Bildausschnitt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El encuadre es bueno.",
+   "Der Bildausschnitt ist gut."
+  ]
+ },
+ {
+  "id": "iluminacion",
+  "es": "la iluminación",
+  "de": [
+   "die Beleuchtung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las iluminaciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La iluminación es buena.",
+   "Die Beleuchtung ist gut."
+  ]
+ },
+ {
+  "id": "sonido",
+  "es": "el sonido",
+  "de": [
+   "der Ton"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El sonido es bueno.",
+   "Der Ton ist gut."
+  ]
+ },
+ {
+  "id": "musica_de_fondo",
+  "es": "la música de fondo",
+  "de": [
+   "die Hintergrundmusik"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay música de fondo.",
+   "Es gibt Hintergrundmusik."
+  ]
+ },
+ {
+  "id": "cineasta",
+  "es": "el cineasta",
+  "de": [
+   "der Filmemacher"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la cineasta",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cineasta rueda.",
+   "Der Filmemacher dreht."
+  ]
+ },
+ {
+  "id": "festival_de_cine",
+  "es": "el festival de cine",
+  "de": [
+   "das Filmfestival"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy al festival de cine.",
+   "Ich gehe zum Filmfestival."
+  ]
+ },
+ {
+  "id": "critica_de_cine",
+  "es": "la crítica de cine",
+  "de": [
+   "die Filmkritik"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo la crítica de cine.",
+   "Ich lese die Filmkritik."
+  ]
+ },
+ {
+  "id": "pasion",
+  "es": "la pasión",
+  "de": [
+   "die Leidenschaft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las pasiones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo pasión por la música.",
+   "Ich habe Leidenschaft für die Musik."
+  ]
+ },
+ {
+  "id": "gesto",
+  "es": "el gesto",
+  "de": [
+   "die Geste"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un gesto fácil.",
+   "Es ist eine einfache Geste."
+  ]
+ },
+ {
+  "id": "cancion",
+  "es": "la canción",
+  "de": [
+   "das Lied"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las canciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La canción es bonita.",
+   "Das Lied ist schön."
+  ]
+ },
+ {
+  "id": "desamor",
+  "es": "el desamor",
+  "de": [
+   "der Liebeskummer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El desamor duele.",
+   "Liebeskummer tut weh."
+  ]
+ },
+ {
+  "id": "nostalgia",
+  "es": "la nostalgia",
+  "de": [
+   "die Nostalgie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Siento nostalgia.",
+   "Ich fühle Nostalgie."
+  ]
+ },
+ {
+  "id": "nostalgico",
+  "es": "nostálgico",
+  "de": [
+   "nostalgisch"
+  ],
+  "wt": "Adj",
+  "f": "nostálgica",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una canción nostálgica.",
+   "Es ist ein nostalgisches Lied."
+  ]
+ },
+ {
+  "id": "melancolia",
+  "es": "la melancolía",
+  "de": [
+   "die Melancholie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay melancolía.",
+   "Es gibt Melancholie."
+  ]
+ },
+ {
+  "id": "melancolico",
+  "es": "melancólico",
+  "de": [
+   "melancholisch"
+  ],
+  "wt": "Adj",
+  "f": "melancólica",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un tono melancólico.",
+   "Es ist ein melancholischer Ton."
+  ]
+ },
+ {
+  "id": "angustia",
+  "es": "la angustia",
+  "de": [
+   "die Angst"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Siento angustia.",
+   "Ich fühle Angst."
+  ]
+ },
+ {
+  "id": "soledad_obra",
+  "es": "la soledad (obra)",
+  "de": [
+   "die Einsamkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La soledad es un tema.",
+   "Einsamkeit ist ein Thema."
+  ]
+ },
+ {
+  "id": "muerte",
+  "es": "la muerte",
+  "de": [
+   "der Tod"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La muerte es un tema.",
+   "Der Tod ist ein Thema."
+  ]
+ },
+ {
+  "id": "incierto",
+  "es": "incierto",
+  "de": [
+   "ungewiss"
+  ],
+  "wt": "Adj",
+  "f": "incierta",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El futuro es incierto.",
+   "Die Zukunft ist ungewiss."
+  ]
+ },
+ {
+  "id": "azar",
+  "es": "el azar",
+  "de": [
+   "der Zufall"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es cosa del azar.",
+   "Es ist Zufall."
+  ]
+ },
+ {
+  "id": "ilusion_engano",
+  "es": "la ilusión (esperanza)",
+  "de": [
+   "die Illusion"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una ilusión.",
+   "Es ist eine Illusion."
+  ]
+ },
+ {
+  "id": "desilusion",
+  "es": "la desilusión",
+  "de": [
+   "die Enttäuschung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las desilusiones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Siento desilusión.",
+   "Ich fühle Enttäuschung."
+  ]
+ },
+ {
+  "id": "engano_literario",
+  "es": "el engaño (literario)",
+  "de": [
+   "die Täuschung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un engaño.",
+   "Es ist eine Täuschung."
+  ]
+ },
+ {
+  "id": "verdad_y_mentira",
+  "es": "la verdad y la mentira",
+  "de": [
+   "Wahrheit und Lüge"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hablo de la verdad y la mentira.",
+   "Ich spreche über Wahrheit und Lüge."
+  ]
+ },
+ {
+  "id": "secreto",
+  "es": "el secreto",
+  "de": [
+   "das Geheimnis"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un secreto.",
+   "Es ist ein Geheimnis."
+  ]
+ },
+ {
+  "id": "misterio",
+  "es": "el misterio",
+  "de": [
+   "das Rätsel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un misterio.",
+   "Es ist ein Rätsel."
+  ]
+ },
+ {
+  "id": "misterioso",
+  "es": "misterioso",
+  "de": [
+   "geheimnisvoll"
+  ],
+  "wt": "Adj",
+  "f": "misteriosa",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un personaje misterioso.",
+   "Es ist eine geheimnisvolle Figur."
+  ]
+ },
+ {
+  "id": "enigma",
+  "es": "el enigma",
+  "de": [
+   "das Rätsel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un enigma.",
+   "Es ist ein Rätsel."
+  ]
+ },
+ {
+  "id": "intriga",
+  "es": "la intriga",
+  "de": [
+   "die Intrige"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La intriga es fuerte.",
+   "Die Spannung ist stark."
+  ]
+ },
+ {
+  "id": "detective",
+  "es": "el detective",
+  "de": [
+   "der Detektiv"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la detective",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El detective investiga.",
+   "Der Detektiv ermittelt."
+  ]
+ },
+ {
+  "id": "novela_negra",
+  "es": "la novela negra",
+  "de": [
+   "der Krimi"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo una novela negra.",
+   "Ich lese einen Krimi."
+  ]
+ },
+ {
+  "id": "novela_historica",
+  "es": "la novela histórica",
+  "de": [
+   "der historische Roman"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo una novela histórica.",
+   "Ich lese einen historischen Roman."
+  ]
+ },
+ {
+  "id": "novela_de_aventuras",
+  "es": "la novela de aventuras",
+  "de": [
+   "der Abenteuerroman"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo una novela de aventuras.",
+   "Ich lese einen Abenteuerroman."
+  ]
+ },
+ {
+  "id": "aventura",
+  "es": "la aventura",
+  "de": [
+   "das Abenteuer"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una aventura.",
+   "Es ist ein Abenteuer."
+  ]
+ },
+ {
+  "id": "cronica",
+  "es": "la crónica",
+  "de": [
+   "die Reportage"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las crónicas",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo una crónica.",
+   "Ich lese eine Reportage."
+  ]
+ },
+ {
+  "id": "diario",
+  "es": "el diario",
+  "de": [
+   "das Tagebuch"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Escribo un diario.",
+   "Ich schreibe ein Tagebuch."
+  ]
+ },
+ {
+  "id": "memorias",
+  "es": "las memorias",
+  "de": [
+   "die Memoiren"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Escribo mis memorias.",
+   "Ich schreibe meine Memoiren."
+  ]
+ },
+ {
+  "id": "autobiografia",
+  "es": "la autobiografía",
+  "de": [
+   "die Autobiografie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una autobiografía.",
+   "Es ist eine Autobiografie."
+  ]
+ },
+ {
+  "id": "testimonio",
+  "es": "el testimonio",
+  "de": [
+   "das Zeugnis"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un testimonio.",
+   "Es ist ein Zeugnis."
+  ]
+ },
+ {
+  "id": "epistolario",
+  "es": "el epistolario",
+  "de": [
+   "der Briefwechsel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo un epistolario.",
+   "Ich lese einen Briefwechsel."
+  ]
+ },
+ {
+  "id": "lector_implicito",
+  "es": "el lector implícito",
+  "de": [
+   "der implizite Leser"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un lector implícito.",
+   "Es gibt einen impliziten Leser."
+  ]
+ },
+ {
+  "id": "implicito",
+  "es": "implícito",
+  "de": [
+   "implizit"
+  ],
+  "wt": "Adj",
+  "f": "implícita",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un mensaje implícito.",
+   "Es ist eine implizite Botschaft."
+  ]
+ },
+ {
+  "id": "sobrentendido",
+  "es": "sobrentendido",
+  "de": [
+   "unausgesprochen"
+  ],
+  "wt": "Adj",
+  "f": "sobrentendida",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un mensaje sobrentendido.",
+   "Es ist eine unausgesprochene Botschaft."
+  ]
+ },
+ {
+  "id": "subtexto",
+  "es": "el subtexto",
+  "de": [
+   "der Subtext"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un subtexto.",
+   "Es gibt einen Subtext."
+  ]
+ },
+ {
+  "id": "metafora_literaria",
+  "es": "la metáfora (literaria)",
+  "de": [
+   "die Metapher"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una metáfora bonita.",
+   "Es ist eine schöne Metapher."
+  ]
+ },
+ {
+  "id": "comparacion_literaria",
+  "es": "la comparación (literaria)",
+  "de": [
+   "der Vergleich"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una comparación.",
+   "Es ist ein Vergleich."
+  ]
+ },
+ {
+  "id": "hiperbole",
+  "es": "la hipérbole",
+  "de": [
+   "die Übertreibung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una hipérbole.",
+   "Es ist eine Übertreibung."
+  ]
+ },
+ {
+  "id": "juego_de_palabras",
+  "es": "el juego de palabras",
+  "de": [
+   "das Wortspiel"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un juego de palabras.",
+   "Es ist ein Wortspiel."
+  ]
+ },
+ {
+  "id": "doble_sentido",
+  "es": "el doble sentido",
+  "de": [
+   "die Doppeldeutigkeit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene doble sentido.",
+   "Es hat Doppeldeutigkeit."
+  ]
+ },
+ {
+  "id": "polisemia",
+  "es": "la polisemia",
+  "de": [
+   "die Polysemie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay polisemia.",
+   "Es gibt Polysemie."
+  ]
+ },
+ {
+  "id": "sinonimo",
+  "es": "el sinónimo",
+  "de": [
+   "das Synonym"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un sinónimo.",
+   "Es ist ein Synonym."
+  ]
+ },
+ {
+  "id": "antonimo",
+  "es": "el antónimo",
+  "de": [
+   "das Antonym"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un antónimo.",
+   "Es ist ein Antonym."
+  ]
+ },
+ {
+  "id": "matiz_de_significado",
+  "es": "el matiz de significado",
+  "de": [
+   "die Bedeutungsnuance"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un matiz de significado.",
+   "Es gibt eine Bedeutungsnuance."
+  ]
+ },
+ {
+  "id": "registro_linguistico",
+  "es": "el registro lingüístico",
+  "de": [
+   "das Sprachregister"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cambio de registro lingüístico.",
+   "Ich wechsle das Sprachregister."
+  ]
+ },
+ {
+  "id": "lexico",
+  "es": "el léxico",
+  "de": [
+   "der Wortschatz"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El léxico es rico.",
+   "Der Wortschatz ist reich."
+  ]
+ },
+ {
+  "id": "sintaxis",
+  "es": "la sintaxis",
+  "de": [
+   "die Syntax"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La sintaxis es compleja.",
+   "Die Syntax ist komplex."
+  ]
+ },
+ {
+  "id": "ortografia",
+  "es": "la ortografía",
+  "de": [
+   "die Rechtschreibung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ortografía es importante.",
+   "Rechtschreibung ist wichtig."
+  ]
+ },
+ {
+  "id": "puntuacion",
+  "es": "la puntuación",
+  "de": [
+   "die Zeichensetzung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las puntuaciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La puntuación es importante.",
+   "Zeichensetzung ist wichtig."
+  ]
+ },
+ {
+  "id": "coma_signo",
+  "es": "la coma",
+  "de": [
+   "das Komma"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Falta una coma.",
+   "Es fehlt ein Komma."
+  ]
+ },
+ {
+  "id": "punto_y_coma",
+  "es": "el punto y coma",
+  "de": [
+   "das Semikolon"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso el punto y coma.",
+   "Ich benutze das Semikolon."
+  ]
+ },
+ {
+  "id": "comillas",
+  "es": "las comillas",
+  "de": [
+   "die Anführungszeichen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso comillas.",
+   "Ich benutze Anführungszeichen."
+  ]
+ },
+ {
+  "id": "parrafo",
+  "es": "el párrafo",
+  "de": [
+   "der Absatz"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El párrafo es largo.",
+   "Der Absatz ist lang."
+  ]
+ },
+ {
+  "id": "oracion",
+  "es": "la oración",
+  "de": [
+   "der Satz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las oraciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La oración es larga.",
+   "Der Satz ist lang."
+  ]
+ },
+ {
+  "id": "sujeto",
+  "es": "el sujeto",
+  "de": [
+   "das Subjekt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El sujeto es claro.",
+   "Das Subjekt ist klar."
+  ]
+ },
+ {
+  "id": "predicado",
+  "es": "el predicado",
+  "de": [
+   "das Prädikat"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El predicado es largo.",
+   "Das Prädikat ist lang."
+  ]
+ },
+ {
+  "id": "subordinada",
+  "es": "la subordinada",
+  "de": [
+   "der Nebensatz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una subordinada.",
+   "Es gibt einen Nebensatz."
+  ]
+ },
+ {
+  "id": "oracion_subordinada",
+  "es": "la oración subordinada",
+  "de": [
+   "der Nebensatz"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una oración subordinada.",
+   "Es ist ein Nebensatz."
+  ]
+ },
+ {
+  "id": "modo_subjuntivo",
+  "es": "el modo subjuntivo",
+  "de": [
+   "der Konjunktiv"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso el modo subjuntivo.",
+   "Ich benutze den Konjunktiv."
+  ]
+ },
+ {
+  "id": "subjuntivo",
+  "es": "el subjuntivo",
+  "de": [
+   "der Subjunktiv"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El subjuntivo es difícil.",
+   "Der Subjunktiv ist schwierig."
+  ]
+ },
+ {
+  "id": "preterito",
+  "es": "el pretérito",
+  "de": [
+   "das Präteritum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pretérito es difícil.",
+   "Das Präteritum ist schwierig."
+  ]
+ },
+ {
+  "id": "verbo_irregular",
+  "es": "el verbo irregular",
+  "de": [
+   "das unregelmäßige Verb"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un verbo irregular.",
+   "Es ist ein unregelmäßiges Verb."
+  ]
+ },
+ {
+  "id": "tiempo_verbal",
+  "es": "el tiempo verbal",
+  "de": [
+   "die Zeitform"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tiempo verbal es el pasado.",
+   "Die Zeitform ist die Vergangenheit."
+  ]
+ },
+ {
+  "id": "pasado_k18",
+  "es": "el pasado",
+  "de": [
+   "die Vergangenheit"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pasado es importante.",
+   "Die Vergangenheit ist wichtig."
+  ]
+ },
+ {
+  "id": "presente_tiempo",
+  "es": "el presente",
+  "de": [
+   "die Gegenwart"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vivo en el presente.",
+   "Ich lebe in der Gegenwart."
+  ]
+ },
+ {
+  "id": "nostalgia_del_pasado",
+  "es": "la nostalgia del pasado",
+  "de": [
+   "die Sehnsucht nach der Vergangenheit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay nostalgia del pasado.",
+   "Es gibt Sehnsucht nach der Vergangenheit."
+  ]
+ },
+ {
+  "id": "modernidad",
+  "es": "la modernidad",
+  "de": [
+   "die Moderne"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La modernidad cambia todo.",
+   "Die Moderne ändert alles."
+  ]
+ },
+ {
+  "id": "posmodernidad",
+  "es": "la posmodernidad",
+  "de": [
+   "die Postmoderne"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La posmodernidad es compleja.",
+   "Die Postmoderne ist komplex."
+  ]
+ },
+ {
+  "id": "tendencia_cultural",
+  "es": "la tendencia cultural",
+  "de": [
+   "der kulturelle Trend"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una tendencia cultural.",
+   "Es ist ein kultureller Trend."
+  ]
+ },
+ {
+  "id": "cultura_popular",
+  "es": "la cultura popular",
+  "de": [
+   "die Populärkultur"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cultura popular es rica.",
+   "Die Populärkultur ist reich."
+  ]
+ },
+ {
+  "id": "alta_cultura",
+  "es": "la alta cultura",
+  "de": [
+   "die Hochkultur"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La alta cultura es cara.",
+   "Die Hochkultur ist teuer."
+  ]
+ },
+ {
+  "id": "industria_cultural",
+  "es": "la industria cultural",
+  "de": [
+   "die Kulturindustrie"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La industria cultural crece.",
+   "Die Kulturindustrie wächst."
+  ]
+ },
+ {
+  "id": "mecenas",
+  "es": "el mecenas",
+  "de": [
+   "der Mäzen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la mecenas",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El mecenas paga.",
+   "Der Mäzen zahlt."
+  ]
+ },
+ {
+  "id": "mecenazgo",
+  "es": "el mecenazgo",
+  "de": [
+   "das Mäzenatentum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay mecenazgo.",
+   "Es gibt Mäzenatentum."
+  ]
+ },
+ {
+  "id": "crowdfunding",
+  "es": "el crowdfunding",
+  "de": [
+   "das Crowdfunding"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hay un crowdfunding.",
+   "Es gibt ein Crowdfunding."
+  ]
+ },
+ {
+  "id": "autoedicion",
+  "es": "la autoedición",
+  "de": [
+   "das Selbstverlegen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las autoediciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La autoedición crece.",
+   "Selbstverlegen wächst."
+  ]
+ },
+ {
+  "id": "derechos_de_autor",
+  "es": "la derechos de autor",
+  "de": [
+   "das Urheberrecht"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los derechos de autor son importantes.",
+   "Das Urheberrecht ist wichtig."
+  ]
+ },
+ {
+  "id": "plagio",
+  "es": "el plagio",
+  "de": [
+   "das Plagiat"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un plagio.",
+   "Es ist ein Plagiat."
+  ]
+ },
+ {
+  "id": "plagiar",
+  "es": "plagiar",
+  "de": [
+   "plagiieren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No hay que plagiar.",
+   "Man darf nicht plagiieren."
+  ]
+ },
+ {
+  "id": "autoria",
+  "es": "la autoría",
+  "de": [
+   "die Urheberschaft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La autoría es clara.",
+   "Die Urheberschaft ist klar."
+  ]
+ },
+ {
+  "id": "anonimo_autor",
+  "es": "anónimo (autor)",
+  "de": [
+   "anonym"
+  ],
+  "wt": "Adj",
+  "f": "anónima",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El autor es anónimo.",
+   "Der Autor ist anonym."
+  ]
+ },
+ {
+  "id": "seudonimo",
+  "es": "el seudónimo",
+  "de": [
+   "das Pseudonym"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Usa un seudónimo.",
+   "Er benutzt ein Pseudonym."
+  ]
+ },
+ {
+  "id": "edicion_critica",
+  "es": "la edición crítica",
+  "de": [
+   "die kritische Ausgabe"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo una edición crítica.",
+   "Ich lese eine kritische Ausgabe."
+  ]
+ },
+ {
+  "id": "cita_literaria",
+  "es": "la cita literaria",
+  "de": [
+   "das literarische Zitat"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Incluyo una cita literaria.",
+   "Ich füge ein literarisches Zitat ein."
+  ]
+ },
+ {
+  "id": "nota_del_autor",
+  "es": "la nota del autor",
+  "de": [
+   "die Anmerkung des Autors"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo la nota del autor.",
+   "Ich lese die Anmerkung des Autors."
+  ]
+ },
+ {
+  "id": "legado",
+  "es": "el legado",
+  "de": [
+   "das Erbe"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es su legado.",
+   "Es ist sein Erbe."
+  ]
+ },
+ {
+  "id": "dejar_huella",
+  "es": "dejar huella",
+  "de": [
+   "Spuren hinterlassen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero dejar huella.",
+   "Ich will Spuren hinterlassen."
+  ]
+ },
+ {
+  "id": "homenaje",
+  "es": "el homenaje",
+  "de": [
+   "die Hommage"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un homenaje.",
+   "Es ist eine Hommage."
+  ]
+ },
+ {
+  "id": "homenajear",
+  "es": "homenajear",
+  "de": [
+   "ehren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Homenajean al autor.",
+   "Man ehrt den Autor."
+  ]
+ },
+ {
+  "id": "centenario",
+  "es": "el centenario",
+  "de": [
+   "das Jubiläum (100)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es el centenario.",
+   "Es ist das Jubiläum."
+  ]
+ },
+ {
+  "id": "conmemorar",
+  "es": "conmemorar",
+  "de": [
+   "gedenken"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Conmemoramos el aniversario.",
+   "Wir gedenken des Jahrestags."
+  ]
+ },
+ {
+  "id": "conmemoracion",
+  "es": "la conmemoración",
+  "de": [
+   "die Gedenkfeier"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las conmemoraciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una conmemoración.",
+   "Es gibt eine Gedenkfeier."
+  ]
+ },
+ {
+  "id": "ruina",
+  "es": "la ruina",
+  "de": [
+   "die Ruine"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una ruina.",
+   "Es ist eine Ruine."
+  ]
+ },
+ {
+  "id": "yacimiento",
+  "es": "el yacimiento",
+  "de": [
+   "die Ausgrabungsstätte"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un yacimiento.",
+   "Es ist eine Ausgrabungsstätte."
+  ]
+ },
+ {
+  "id": "piramide",
+  "es": "la pirámide",
+  "de": [
+   "die Pyramide"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La pirámide es antigua.",
+   "Die Pyramide ist alt."
+  ]
+ },
+ {
+  "id": "templo",
+  "es": "el templo",
+  "de": [
+   "der Tempel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El templo es antiguo.",
+   "Der Tempel ist alt."
+  ]
+ },
+ {
+  "id": "plaza_mayor",
+  "es": "la plaza mayor",
+  "de": [
+   "der Hauptplatz"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy en la plaza mayor.",
+   "Ich bin auf dem Hauptplatz."
+  ]
+ },
+ {
+  "id": "centro_historico",
+  "es": "el centro histórico",
+  "de": [
+   "das historische Zentrum"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El centro histórico es bonito.",
+   "Das historische Zentrum ist schön."
+  ]
+ },
+ {
+  "id": "barrio_popular",
+  "es": "el barrio popular",
+  "de": [
+   "das Arbeiterviertel"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vivo en un barrio popular.",
+   "Ich wohne in einem Arbeiterviertel."
+  ]
+ },
+ {
+  "id": "favela",
+  "es": "la favela",
+  "de": [
+   "die Favela"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una favela.",
+   "Es ist eine Favela."
+  ]
+ },
+ {
+  "id": "mercado_callejero",
+  "es": "el mercado callejero",
+  "de": [
+   "der Straßenmarkt"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voy al mercado callejero.",
+   "Ich gehe zum Straßenmarkt."
+  ]
+ },
+ {
+  "id": "vendedor_ambulante",
+  "es": "el vendedor ambulante",
+  "de": [
+   "der Straßenhändler"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay vendedores en la calle.",
+   "Es gibt Händler auf der Straße."
+  ]
+ },
+ {
+  "id": "regateo",
+  "es": "el regateo",
+  "de": [
+   "das Feilschen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El regateo es normal.",
+   "Feilschen ist normal."
+  ]
+ },
+ {
+  "id": "economia_informal",
+  "es": "la economía informal",
+  "de": [
+   "die Schattenwirtschaft"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay economía informal.",
+   "Es gibt Schattenwirtschaft."
+  ]
+ },
+ {
+  "id": "informal_economia",
+  "es": "informal (economía)",
+  "de": [
+   "informell"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "informales"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un trabajo informal.",
+   "Es ist eine informelle Arbeit."
+  ]
+ },
+ {
+  "id": "desigualdad_social",
+  "es": "la desigualdad social",
+  "de": [
+   "die soziale Ungleichheit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La desigualdad social es grande.",
+   "Die soziale Ungleichheit ist groß."
+  ]
+ },
+ {
+  "id": "brecha_social",
+  "es": "la brecha social",
+  "de": [
+   "die soziale Kluft"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una brecha social.",
+   "Es gibt eine soziale Kluft."
+  ]
+ },
+ {
+  "id": "narcotrafico",
+  "es": "el narcotráfico",
+  "de": [
+   "der Drogenhandel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El narcotráfico es un problema.",
+   "Drogenhandel ist ein Problem."
+  ]
+ },
+ {
+  "id": "crimen_organizado",
+  "es": "el crimen organizado",
+  "de": [
+   "das organisierte Verbrechen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El crimen organizado es un problema.",
+   "Das organisierte Verbrechen ist ein Problem."
+  ]
+ },
+ {
+  "id": "crimen",
+  "es": "el crimen",
+  "de": [
+   "das Verbrechen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El crimen aumenta.",
+   "Das Verbrechen nimmt zu."
+  ]
+ },
+ {
+  "id": "inseguridad_ciudadana",
+  "es": "la inseguridad ciudadana",
+  "de": [
+   "die Unsicherheit der Bürger"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay inseguridad ciudadana.",
+   "Es gibt Unsicherheit der Bürger."
+  ]
+ },
+ {
+  "id": "migracion",
+  "es": "la migración",
+  "de": [
+   "die Migration"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las migraciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La migración crece.",
+   "Die Migration wächst."
+  ]
+ },
+ {
+  "id": "frontera",
+  "es": "la frontera",
+  "de": [
+   "die Grenze"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La frontera es larga.",
+   "Die Grenze ist lang."
+  ]
+ },
+ {
+  "id": "cruzar_la_frontera",
+  "es": "cruzar la frontera",
+  "de": [
+   "die Grenze überqueren"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "cruzan la frontera"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cruzan la frontera.",
+   "Sie überqueren die Grenze."
+  ]
+ },
+ {
+  "id": "muro",
+  "es": "el muro",
+  "de": [
+   "die Mauer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un muro.",
+   "Es gibt eine Mauer."
+  ]
+ },
+ {
+  "id": "comercio_justo",
+  "es": "el comercio justo",
+  "de": [
+   "der faire Handel"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Defiendo el comercio justo.",
+   "Ich trete für fairen Handel ein."
+  ]
+ },
+ {
+  "id": "deuda_externa",
+  "es": "la deuda externa",
+  "de": [
+   "die Auslandsschulden"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La deuda externa es alta.",
+   "Die Auslandsschulden sind hoch."
+  ]
+ },
+ {
+  "id": "desarrollo_economico",
+  "es": "el desarrollo económico",
+  "de": [
+   "die wirtschaftliche Entwicklung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El desarrollo económico es lento.",
+   "Die wirtschaftliche Entwicklung ist langsam."
+  ]
+ },
+ {
+  "id": "en_vias_de_desarrollo",
+  "es": "en vías de desarrollo",
+  "de": [
+   "in Entwicklung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un país en vías de desarrollo.",
+   "Es ist ein Entwicklungsland."
+  ]
+ },
+ {
+  "id": "abrumar",
+  "es": "abrumar",
+  "de": [
+   "überwältigen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La noticia me abruma.",
+   "Die Nachricht überwältigt mich."
+  ]
+ },
+ {
+  "id": "aferrarse_a",
+  "es": "aferrarse a",
+  "de": [
+   "sich klammern an"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "me aferro"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me aferro a mis valores.",
+   "Ich klammere mich an meine Werte."
+  ]
+ },
+ {
+  "id": "agitar",
+  "es": "agitar",
+  "de": [
+   "aufwühlen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El tema agita a la sociedad.",
+   "Das Thema bewegt die Gesellschaft."
+  ]
+ },
+ {
+  "id": "alimentar_el_debate",
+  "es": "alimentar el debate",
+  "de": [
+   "die Debatte anheizen"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "alimenta el debate"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Eso alimenta el debate.",
+   "Das heizt die Debatte an."
+  ]
+ },
+ {
+  "id": "anhelar",
+  "es": "anhelar",
+  "de": [
+   "ersehnen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Anhelo la paz.",
+   "Ich ersehne den Frieden."
+  ]
+ },
+ {
+  "id": "aspirar",
+  "es": "aspirar",
+  "de": [
+   "anstreben"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Aspiro a la libertad.",
+   "Ich strebe nach Freiheit."
+  ]
+ },
+ {
+  "id": "bordear",
+  "es": "bordear",
+  "de": [
+   "grenzen an"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Eso bordea la ilegalidad.",
+   "Das grenzt an Rechtswidrigkeit."
+  ]
+ },
+ {
+  "id": "cuestionarse",
+  "es": "cuestionarse",
+  "de": [
+   "sich fragen"
+  ],
+  "wt": "V",
+  "forms": [
+   "me cuestiono"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me cuestiono mis valores.",
+   "Ich stelle meine Werte infrage."
+  ]
+ },
+ {
+  "id": "discrepar_de",
+  "es": "discrepar de",
+  "de": [
+   "abweichen von"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "discrepo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Discrepo de tu opinión.",
+   "Ich weiche von deiner Meinung ab."
+  ]
+ },
+ {
+  "id": "dilucidar",
+  "es": "dilucidar",
+  "de": [
+   "klären"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero dilucidar la cuestión.",
+   "Ich will die Frage klären."
+  ]
+ },
+ {
+  "id": "disentir",
+  "es": "disentir",
+  "de": [
+   "widersprechen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "forms": [
+   "disiento",
+   "disientes",
+   "disiente",
+   "disentimos",
+   "disienten"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Disiento de su postura.",
+   "Ich widerspreche seiner Haltung."
+  ]
+ },
+ {
+  "id": "dudar_de",
+  "es": "dudar de",
+  "de": [
+   "zweifeln an"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "dudo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dudo de ti.",
+   "Ich zweifle an dir."
+  ]
+ },
+ {
+  "id": "enaltecer",
+  "es": "enaltecer",
+  "de": [
+   "preisen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Enaltecen su valor.",
+   "Man preist seinen Wert."
+  ]
+ },
+ {
+  "id": "encarnar",
+  "es": "encarnar",
+  "de": [
+   "verkörpern"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Encarna un valor.",
+   "Er verkörpert einen Wert."
+  ]
+ },
+ {
+  "id": "engrandecer",
+  "es": "engrandecer",
+  "de": [
+   "vergrößern"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La cultura engrandece.",
+   "Kultur erhebt."
+  ]
+ },
+ {
+  "id": "ensalzar_valores",
+  "es": "ensalzar valores",
+  "de": [
+   "Werte preisen"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "ensalzan los valores"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ensalzan los valores.",
+   "Man preist die Werte."
+  ]
+ },
+ {
+  "id": "erradicar",
+  "es": "erradicar",
+  "de": [
+   "ausrotten"
+  ],
+  "wt": "V",
+  "forms": [
+   "erradiqué"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quieren erradicar la pobreza.",
+   "Man will die Armut beseitigen."
+  ]
+ },
+ {
+  "id": "esclavizar",
+  "es": "esclavizar",
+  "de": [
+   "versklaven"
+  ],
+  "wt": "V",
+  "forms": [
+   "esclavizaron"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Esclavizaron a un pueblo.",
+   "Man versklavte ein Volk."
+  ]
+ },
+ {
+  "id": "excusarse",
+  "es": "excusarse",
+  "de": [
+   "sich entschuldigen"
+  ],
+  "wt": "V",
+  "forms": [
+   "me excuso"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me excuso por el error.",
+   "Ich entschuldige mich für den Fehler."
+  ]
+ },
+ {
+  "id": "fomentar_el_dialogo",
+  "es": "fomentar el diálogo",
+  "de": [
+   "den Dialog fördern"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "fomentamos el diálogo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fomentamos el diálogo.",
+   "Wir fördern den Dialog."
+  ]
+ },
+ {
+  "id": "forjar",
+  "es": "forjar",
+  "de": [
+   "schmieden"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Forjamos un futuro.",
+   "Wir schmieden eine Zukunft."
+  ]
+ },
+ {
+  "id": "germinar",
+  "es": "germinar",
+  "de": [
+   "keimen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La idea germina.",
+   "Die Idee keimt."
+  ]
+ },
+ {
+  "id": "glorificar",
+  "es": "glorificar",
+  "de": [
+   "verherrlichen"
+  ],
+  "wt": "V",
+  "forms": [
+   "glorificar"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No hay que glorificar la guerra.",
+   "Man darf den Krieg nicht verherrlichen."
+  ]
+ },
+ {
+  "id": "idealizar",
+  "es": "idealizar",
+  "de": [
+   "idealisieren"
+  ],
+  "wt": "V",
+  "forms": [
+   "idealizamos"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Idealizamos el pasado.",
+   "Wir idealisieren die Vergangenheit."
+  ]
+ },
+ {
+  "id": "imponerse",
+  "es": "imponerse",
+  "de": [
+   "sich durchsetzen"
+  ],
+  "wt": "V",
+  "forms": [
+   "se impone"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se impone la razón.",
+   "Die Vernunft setzt sich durch."
+  ]
+ },
+ {
+  "id": "indignar",
+  "es": "indignar",
+  "de": [
+   "empören"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La injusticia me indigna.",
+   "Die Ungerechtigkeit empört mich."
+  ]
+ },
+ {
+  "id": "indignacion",
+  "es": "la indignación",
+  "de": [
+   "die Empörung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las indignaciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay indignación.",
+   "Es gibt Empörung."
+  ]
+ },
+ {
+  "id": "inculcar",
+  "es": "inculcar",
+  "de": [
+   "einprägen"
+  ],
+  "wt": "V",
+  "forms": [
+   "inculqué"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Inculcamos valores.",
+   "Wir vermitteln Werte."
+  ]
+ },
+ {
+  "id": "infringir",
+  "es": "infringir",
+  "de": [
+   "verstoßen gegen"
+  ],
+  "wt": "V",
+  "forms": [
+   "infrinjo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Infringe la ley.",
+   "Er verstößt gegen das Gesetz."
+  ]
+ },
+ {
+  "id": "instaurar",
+  "es": "instaurar",
+  "de": [
+   "einführen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Instauran un régimen.",
+   "Man führt ein Regime ein."
+  ]
+ },
+ {
+  "id": "intimidar",
+  "es": "intimidar",
+  "de": [
+   "einschüchtern"
+  ],
+  "wt": "V",
+  "forms": [
+   "intimidarme"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quieren intimidarme.",
+   "Man will mich einschüchtern."
+  ]
+ },
+ {
+  "id": "juzgar",
+  "es": "juzgar",
+  "de": [
+   "urteilen"
+  ],
+  "wt": "V",
+  "forms": [
+   "juzgo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No quiero juzgar.",
+   "Ich will nicht urteilen."
+  ]
+ },
+ {
+  "id": "lidiar",
+  "es": "lidiar",
+  "de": [
+   "umgehen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay que lidiar con el problema.",
+   "Man muss mit dem Problem umgehen."
+  ]
+ },
+ {
+  "id": "nutrir",
+  "es": "nutrir",
+  "de": [
+   "nähren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La lectura nutre.",
+   "Lesen nährt."
+  ]
+ },
+ {
+  "id": "perdurar",
+  "es": "perdurar",
+  "de": [
+   "fortbestehen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La obra perdura.",
+   "Das Werk besteht fort."
+  ]
+ },
+ {
+  "id": "plantear_una_duda",
+  "es": "plantear una duda",
+  "de": [
+   "einen Zweifel äußern"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "planteo una duda"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Planteo una duda.",
+   "Ich äußere einen Zweifel."
+  ]
+ },
+ {
+  "id": "rebelarse",
+  "es": "rebelarse",
+  "de": [
+   "sich auflehnen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se rebelan contra la ley.",
+   "Sie lehnen sich gegen das Gesetz auf."
+  ]
+ },
+ {
+  "id": "reivindicar_valores",
+  "es": "reivindicar valores",
+  "de": [
+   "Werte einfordern"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "reivindico valores"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reivindico valores.",
+   "Ich fordere Werte ein."
+  ]
+ },
+ {
+  "id": "reprimir",
+  "es": "reprimir",
+  "de": [
+   "unterdrücken"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quieren reprimir la protesta.",
+   "Man will den Protest unterdrücken."
+  ]
+ },
+ {
+  "id": "represion",
+  "es": "la represión",
+  "de": [
+   "die Repression"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las represiones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay represión.",
+   "Es gibt Repression."
+  ]
+ },
+ {
+  "id": "resistencia",
+  "es": "la resistencia",
+  "de": [
+   "der Widerstand"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La resistencia es fuerte.",
+   "Der Widerstand ist stark."
+  ]
+ },
+ {
+  "id": "rendirse",
+  "es": "rendirse",
+  "de": [
+   "aufgeben"
+  ],
+  "wt": "V",
+  "vt": "e→i",
+  "forms": [
+   "me rindo"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No me rindo.",
+   "Ich gebe nicht auf."
+  ]
+ },
+ {
+  "id": "sacrificar",
+  "es": "sacrificar",
+  "de": [
+   "opfern"
+  ],
+  "wt": "V",
+  "forms": [
+   "sacrifiqué"
+  ],
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Sacrifico mi tiempo.",
+   "Ich opfere meine Zeit."
+  ]
+ },
+ {
+  "id": "sacrificio",
+  "es": "el sacrificio",
+  "de": [
+   "das Opfer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un sacrificio.",
+   "Es ist ein Opfer."
+  ]
+ },
+ {
+  "id": "tergiversar",
+  "es": "tergiversar",
+  "de": [
+   "verdrehen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No hay que tergiversar los hechos.",
+   "Man darf die Tatsachen nicht verdrehen."
+  ]
+ },
+ {
+  "id": "traicionar",
+  "es": "traicionar",
+  "de": [
+   "verraten"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No traiciono mis valores.",
+   "Ich verrate meine Werte nicht."
+  ]
+ },
+ {
+  "id": "traicion",
+  "es": "la traición",
+  "de": [
+   "der Verrat"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las traiciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una traición.",
+   "Es ist ein Verrat."
+  ]
+ },
+ {
+  "id": "trascender",
+  "es": "trascender",
+  "de": [
+   "hinausgehen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La obra trasciende.",
+   "Das Werk geht darüber hinaus."
+  ]
+ },
+ {
+  "id": "vindicar",
+  "es": "vindicar",
+  "de": [
+   "rechtfertigen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vindico su memoria.",
+   "Ich rehabilitiere sein Andenken."
+  ]
+ },
+ {
+  "id": "atropello",
+  "es": "el atropello",
+  "de": [
+   "die Willkür"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un atropello.",
+   "Es ist Willkür."
+  ]
+ },
+ {
+  "id": "barbarie",
+  "es": "la barbarie",
+  "de": [
+   "die Barbarei"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una barbarie.",
+   "Es ist Barbarei."
+  ]
+ },
+ {
+  "id": "conviccion",
+  "es": "la convicción",
+  "de": [
+   "die Überzeugung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las convicciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo una convicción.",
+   "Ich habe eine Überzeugung."
+  ]
+ },
+ {
+  "id": "coherencia_moral",
+  "es": "la coherencia moral",
+  "de": [
+   "die moralische Stimmigkeit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Falta coherencia moral.",
+   "Es fehlt moralische Stimmigkeit."
+  ]
+ },
+ {
+  "id": "credo",
+  "es": "el credo",
+  "de": [
+   "das Credo"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es mi credo.",
+   "Es ist mein Credo."
+  ]
+ },
+ {
+  "id": "desafio_etico",
+  "es": "el desafío ético",
+  "de": [
+   "die ethische Herausforderung"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un desafío ético.",
+   "Es ist eine ethische Herausforderung."
+  ]
+ },
+ {
+  "id": "doctrina",
+  "es": "la doctrina",
+  "de": [
+   "die Lehre"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una doctrina.",
+   "Es ist eine Lehre."
+  ]
+ },
+ {
+  "id": "dogma",
+  "es": "el dogma",
+  "de": [
+   "das Dogma"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un dogma.",
+   "Es ist ein Dogma."
+  ]
+ },
+ {
+  "id": "escrupulo",
+  "es": "el escrúpulo",
+  "de": [
+   "das Bedenken"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tiene escrúpulos.",
+   "Er hat keine Skrupel."
+  ]
+ },
+ {
+  "id": "fanatismo",
+  "es": "el fanatismo",
+  "de": [
+   "der Fanatismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El fanatismo es peligroso.",
+   "Fanatismus ist gefährlich."
+  ]
+ },
+ {
+  "id": "idealismo",
+  "es": "el idealismo",
+  "de": [
+   "der Idealismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay idealismo.",
+   "Es gibt Idealismus."
+  ]
+ },
+ {
+  "id": "ideal",
+  "es": "el ideal",
+  "de": [
+   "das Ideal"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un ideal.",
+   "Es ist ein Ideal."
+  ]
+ },
+ {
+  "id": "utopia",
+  "es": "la utopía",
+  "de": [
+   "die Utopie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una utopía.",
+   "Es ist eine Utopie."
+  ]
+ },
+ {
+  "id": "pragmatismo",
+  "es": "el pragmatismo",
+  "de": [
+   "der Pragmatismus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Prefiero el pragmatismo.",
+   "Ich ziehe Pragmatismus vor."
+  ]
+ },
+ {
+  "id": "pragmatico",
+  "es": "pragmático",
+  "de": [
+   "pragmatisch"
+  ],
+  "wt": "Adj",
+  "f": "pragmática",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy pragmático.",
+   "Ich bin pragmatisch."
+  ]
+ },
+ {
+  "id": "juicio_de_valor",
+  "es": "el juicio de valor",
+  "de": [
+   "das Werturteil"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un juicio de valor.",
+   "Es ist ein Werturteil."
+  ]
+ },
+ {
+  "id": "relatividad",
+  "es": "la relatividad",
+  "de": [
+   "die Relativität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay relatividad.",
+   "Es gibt Relativität."
+  ]
+ },
+ {
+  "id": "relativo",
+  "es": "relativo",
+  "de": [
+   "relativ"
+  ],
+  "wt": "Adj",
+  "f": "relativa",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es relativo.",
+   "Es ist relativ."
+  ]
+ },
+ {
+  "id": "absoluto_verdad",
+  "es": "absoluto (verdad)",
+  "de": [
+   "absolut"
+  ],
+  "wt": "Adj",
+  "f": "absoluta",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La verdad es absoluta.",
+   "Die Wahrheit ist absolut."
+  ]
+ },
+ {
+  "id": "verdad_objetiva",
+  "es": "la verdad objetiva",
+  "de": [
+   "die objektive Wahrheit"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No hay verdad objetiva.",
+   "Es gibt keine objektive Wahrheit."
+  ]
+ }
+]

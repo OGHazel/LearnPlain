@@ -1,0 +1,160 @@
+# ---- Check-in (4)
+la llave | der Schlüssel | N | 4 | Aquí tiene la llave. | Hier ist der Schlüssel. | e=🔑
+el piso | die Wohnung | N | 4,10 | Mi piso tiene dos baños. | Meine Wohnung hat zwei Bäder. | e=🏢 | mn=In Spanien ist el piso die Wohnung, nicht das Stockwerk.
+el apartamento | das Apartment | N | 4 | El apartamento es muy grande. | Das Apartment ist sehr groß. | t
+grande | groß | Adj | 4 | La cama es grande. | Das Bett ist groß.
+pequeño | klein | Adj | 4,10 | El baño es pequeño. | Das Bad ist klein.
+la reserva | die Reservierung, die Buchung | N | 4 | Tengo una reserva a nombre de Jonas. | Ich habe eine Reservierung auf den Namen Jonas. | t | ff=Nicht „Reserve“: la reserva heißt Buchung.
+el pasaporte | der Reisepass | N | 4 | Necesito su pasaporte, por favor. | Ich brauche Ihren Reisepass, bitte. | t
+el documento | das Dokument, der Ausweis | N | 4 | Quiero ver su documento. | Ich möchte Ihren Ausweis sehen.
+el baño | das Bad, die Toilette | N | 4 | El baño es pequeño. | Das Bad ist klein. | mn=baño heißt auch die Toilette: ¿Dónde está el baño? ist die wichtigste Frage unterwegs.
+la cama | das Bett | N | 4 | La cama es muy grande. | Das Bett ist sehr groß. | e=🛏️
+la toalla | das Handtuch | N | 4 | Necesito una toalla, por favor. | Ich brauche ein Handtuch, bitte.
+el wifi | das WLAN | N | 4 | ¿Hay wifi en el piso? | Gibt es WLAN in der Wohnung? | t | mn=Sprich: „uifi“, nicht „weifei“.
+la contraseña | das Passwort | N | 4 | ¿Cuál es la contraseña del wifi? | Wie ist das WLAN-Passwort? | t | mn=Auch das ñ nicht vergessen: contraseña.
+el ascensor | der Aufzug | N | 4 | El ascensor es pequeño. | Der Aufzug ist klein.
+la escalera | die Treppe | N | 4 | Tomo la escalera. | Ich nehme die Treppe. | pl=las escaleras
+la planta | das Stockwerk | N | 4 | El piso está en la tercera planta. | Die Wohnung liegt im dritten Stock.
+primero | erste(r) | Adj | 4 | Vivo en la primera planta. | Ich wohne im ersten Stock. | f=primera | t
+segundo | zweite(r) | Adj | 4 | Mi piso es el segundo. | Meine Wohnung ist die zweite. | f=segunda | t
+tercero | dritte(r) | Adj | 4 | Es la tercera calle. | Es ist die dritte Straße. | f=tercera | t | mn=Vor männlichen Nomen wird es zu tercer: el tercer piso.
+el aire acondicionado | die Klimaanlage | N | 4 | El piso tiene aire acondicionado. | Die Wohnung hat eine Klimaanlage. | t | e=❄️
+la calefacción | die Heizung | N | 4 | La calefacción es muy buena. | Die Heizung ist sehr gut. | t
+la llegada | die Ankunft | N | 4 | La llegada es a las cuatro. | Die Ankunft ist um vier. | pl=las llegadas
+la salida | der Ausgang, die Abreise | N | 4,5 | La salida es el domingo. | Die Abreise ist am Sonntag. | pl=las salidas
+el equipaje | das Gepäck | N | 4 | Tengo mucho equipaje. | Ich habe viel Gepäck. | mn=Nur Singular: el equipaje, nie „die Equipajes“.
+la maleta | der Koffer | N | 4 | Mi maleta es muy grande. | Mein Koffer ist sehr groß. | e=🧳
+el huésped | der Gast | N | 4 | Soy el huésped del piso. | Ich bin der Gast der Wohnung. | t | pl=los huéspedes
+el dueño | der Besitzer | N | 4 | El dueño habla alemán. | Der Besitzer spricht Deutsch. | f=la dueña
+el anfitrión | der Gastgeber | N | 4 | Soy tu anfitrión. | Ich bin dein Gastgeber. | t | f=la anfitriona | pl=los anfitriones
+el aparcamiento | der Parkplatz | N | 4 | ¿Hay aparcamiento aquí? | Gibt es hier einen Parkplatz? | t
+el coche | das Auto | N | 4,5 | Tengo un coche pequeño. | Ich habe ein kleines Auto. | e=🚗 | syn=el carro (Lat.am.)
+la fianza | die Kaution | N | 4 | La fianza son cien euros. | Die Kaution beträgt hundert Euro. | t
+llegar | ankommen | V | 4,5 | Llego a las cuatro. | Ich komme um vier an. | mn=Mit a: llegar a Valencia.
+abrir | öffnen | V | 4 | Abro la puerta con la llave. | Ich öffne die Tür mit dem Schlüssel.
+cerrar | schließen | V | 4 | Cierro la puerta. | Ich schließe die Tür. | vt=e→ie
+la puerta | die Tür | N | 4 | La puerta es azul. | Die Tür ist blau.
+necesitar | brauchen | V | 4 | Necesito una toalla. | Ich brauche ein Handtuch.
+dar | geben | V | 4 | ¿Me das la llave? | Gibst du mir den Schlüssel? | fm=doy,das,da,damos,dais,dan | mn=Nur die 1. Person ist unregelmäßig: doy.
+mostrar | zeigen | V | 4 | Te muestro el piso. | Ich zeige dir die Wohnung. | vt=o→ue
+entrar | eintreten, hineingehen | V | 4 | Entro en el piso. | Ich gehe in die Wohnung.
+dejar | lassen, hinlegen | V | 4 | Dejo la maleta aquí. | Ich lasse den Koffer hier.
+esperar | warten | V | 4,5 | Espero aquí. | Ich warte hier.
+subir | hinaufgehen, einsteigen | V | 4 | Subo en el ascensor. | Ich fahre mit dem Aufzug nach oben.
+bajar | hinuntergehen, aussteigen | V | 4 | Bajo por la escalera. | Ich gehe die Treppe hinunter.
+quedarse | bleiben (übernachten) | V | 4 | Me quedo tres noches. | Ich bleibe drei Nächte. | mn=Reflexiv: me quedo = ich bleibe.
+la noche | die Nacht (Übernachtung) | Ch | 4 | Una noche, dos noches. | Eine Nacht, zwei Nächte. | id=noches_estancia
+el check-in | der Check-in | N | 4 | ¿A qué hora es el check-in? | Um wie viel Uhr ist der Check-in? | t | id=check_in
+bonito | schön, hübsch | Adj | 4,5 | El piso es muy bonito. | Die Wohnung ist sehr schön. | f=bonita
+limpio | sauber | Adj | 4 | El baño está limpio. | Das Bad ist sauber. | f=limpia
+nuevo | neu | Adj | 4 | El coche es nuevo. | Das Auto ist neu. | f=nueva
+bueno | gut | Adj | 4,10 | El wifi es muy bueno. | Das WLAN ist sehr gut. | f=buena | mn=Vor männlichen Nomen: buen día, buen viaje.
+malo | schlecht | Adj | 4 | El aire acondicionado es malo. | Die Klimaanlage ist schlecht. | f=mala
+azul | blau | Adj | 4 | La puerta es azul. | Die Tür ist blau.
+# ---- Weg (5)
+la calle | die Straße | N | 5 | La calle es muy bonita. | Die Straße ist sehr schön. | e=🛣️
+la plaza | der Platz | N | 5 | Voy a la plaza. | Ich gehe zum Platz.
+la esquina | die Ecke | N | 5 | Giro en la esquina. | Ich biege an der Ecke ab.
+el semáforo | die Ampel | N | 5 | Giro en el semáforo. | Ich biege an der Ampel ab. | e=🚦
+el puente | die Brücke | N | 5 | Cruzo el puente. | Ich überquere die Brücke.
+el parque | der Park | N | 5 | El parque es muy bonito. | Der Park ist sehr schön. | e=🌳
+la estación | der Bahnhof, die Station | N | 5 | La estación está cerca. | Der Bahnhof ist in der Nähe. | pl=las estaciones
+el metro | die U-Bahn | N | 5 | Tomo el metro. | Ich nehme die U-Bahn. | e=🚇
+el autobús | der Bus | N | 5 | Tomo el autobús. | Ich nehme den Bus. | pl=los autobuses | e=🚌 | mn=Betonung auf -bús, ohne Akzent im Plural: autobuses.
+la parada | die Haltestelle | N | 5 | La parada está aquí. | Die Haltestelle ist hier.
+el banco | die Bank | N | 5 | El banco está al lado. | Die Bank ist nebenan. | ff=el banco ist die Bank (Geld). Die Parkbank heißt auch el banco.
+la farmacia | die Apotheke | N | 5 | La farmacia está cerca. | Die Apotheke ist in der Nähe. | e=💊
+el supermercado | der Supermarkt | N | 5 | El supermercado está lejos. | Der Supermarkt ist weit.
+el museo | das Museum | N | 5 | El museo es muy grande. | Das Museum ist sehr groß.
+el hotel | das Hotel | N | 5 | El hotel está cerca. | Das Hotel ist in der Nähe.
+el aeropuerto | der Flughafen | N | 5 | Voy al aeropuerto. | Ich fahre zum Flughafen. | e=✈️
+el centro | das Zentrum | N | 5 | Vivo en el centro. | Ich wohne im Zentrum.
+el mapa | die Karte (Landkarte) | N | 5 | Tengo un mapa en el móvil. | Ich habe eine Karte auf dem Handy. | mn=el mapa ist männlich, obwohl es auf -a endet.
+el móvil | das Handy | N | 5 | Mi móvil está aquí. | Mein Handy ist hier. | e=📱 | syn=el celular (Lat.am.)
+la derecha | die rechte Seite | N | 5 | Giro a la derecha. | Ich biege rechts ab. | id=derecha
+la izquierda | die linke Seite | N | 5 | Giro a la izquierda. | Ich biege links ab. | id=izquierda
+recto | geradeaus | Adv | 5 | Sigo recto. | Ich gehe geradeaus. | mn=todo recto = immer geradeaus.
+cerca | nah | Adv | 5 | El hotel está cerca. | Das Hotel ist nah.
+lejos | weit | Adv | 5 | El museo está lejos. | Das Museum ist weit.
+al lado de | neben | Ch | 5 | El banco está al lado de la farmacia. | Die Bank ist neben der Apotheke.
+enfrente de | gegenüber von | Ch | 5 | Estoy enfrente del banco. | Ich bin gegenüber der Bank.
+detrás de | hinter | Ch | 5 | El parque está detrás del hotel. | Der Park ist hinter dem Hotel.
+delante de | vor | Ch | 5 | Espero delante del museo. | Ich warte vor dem Museum.
+girar | abbiegen | V | 5 | Giro a la derecha. | Ich biege rechts ab.
+seguir | weitergehen, folgen | V | 5 | Sigo recto. | Ich gehe geradeaus weiter. | vt=e→i | fm=sigo,sigues,sigue,siga,seguimos,seguís,siguen
+cruzar | überqueren | V | 5 | Cruzo la calle. | Ich überquere die Straße.
+coger | nehmen (Bus, Zug) | V | 5 | Cojo el autobús. | Ich nehme den Bus. | fm=cojo,coges,coge,cogemos,cogéis,cogen | mn=In Lateinamerika vulgär! Dort: tomar. In Spanien ganz normal.
+andar | gehen, laufen | V | 5 | Ando por la calle. | Ich laufe die Straße entlang.
+caminar | gehen, wandern | V | 5 | Camino por el parque. | Ich gehe durch den Park.
+a pie | zu Fuß | Ch | 5 | Voy a pie al centro. | Ich gehe zu Fuß ins Zentrum.
+el minuto | die Minute | N | 5 | Son diez minutos a pie. | Es sind zehn Minuten zu Fuß.
+el metro (unidad) | der Meter | N | 5 | Son cien metros. | Es sind hundert Meter. | id=metro_unidad | pl=los metros
+dónde está | wo ist | Ch | 5 | ¿Dónde está la farmacia? | Wo ist die Apotheke? | id=donde_esta
+cómo llego a | wie komme ich zu | Ch | 5 | ¿Cómo llego a la plaza? | Wie komme ich zum Platz? | id=como_llego_a
+está lejos | ist es weit | Ch | 5 | ¿Está lejos el museo? | Ist das Museum weit? | id=esta_lejos
+perdone | Entschuldigen Sie | Ch | 5 | Perdone, ¿dónde está el banco? | Entschuldigen Sie, wo ist die Bank? | mn=perdona (tú) / perdone (usted): bei Fremden immer usted.
+todo recto | geradeaus | Ch | 5 | Siga todo recto. | Gehen Sie geradeaus. | id=todo_recto
+ahora | jetzt | Adv | 5,10 | Ahora voy al hotel. | Jetzt gehe ich zum Hotel.
+# ---- Kernverben
+estar | sein (Ort, Zustand) | V | 4,5,10 | Estoy en casa. | Ich bin zuhause. | fm=estoy,estás,está,estamos,estáis,están | mn=Wo etwas ist: estar. Mehr dazu im nächsten Cluster.
+ir | gehen, fahren | V | 5,10 | Voy al centro. | Ich gehe ins Zentrum. | fm=voy,vas,va,vamos,vais,van | mn=ir a + Ort: voy a Valencia; a + el = al.
+venir | kommen | V | 10 | Vengo del trabajo. | Ich komme von der Arbeit. | vt=e→ie | fm=vengo,vienes,viene,venimos,venís,vienen
+hacer | machen, tun | V | 10 | ¿Qué haces hoy? | Was machst du heute? | fm=hago,haces,hace,hacemos,hacéis,hacen
+salir | hinausgehen, ausgehen | V | 10 | Salgo a las ocho. | Ich gehe um acht los. | fm=salgo,sales,sale,salimos,salís,salen
+ver | sehen | V | 5,10 | Veo el parque. | Ich sehe den Park. | fm=veo,ves,ve,vemos,veis,ven
+saber | wissen | V | 5 | No sé dónde está. | Ich weiß nicht, wo es ist. | fm=sé,sabes,sabe,sabemos,sabéis,saben | mn=no sé = ich weiß nicht; sé mit Akzent, se ohne.
+decir | sagen | V | 10 | Mi amigo dice que sí. | Mein Freund sagt ja. | vt=e→i | fm=digo,dices,dice,decimos,decís,dicen
+poner | stellen, legen | V | 10 | Pongo la maleta en la cama. | Ich lege den Koffer aufs Bett. | fm=pongo,pones,pone,ponemos,ponéis,ponen
+buscar | suchen | V | 5 | Busco la farmacia. | Ich suche die Apotheke.
+mirar | ansehen | V | 5 | Miro el mapa. | Ich sehe auf die Karte. | mn=mirar = absichtlich ansehen, ver = sehen.
+preguntar | fragen | V | 5 | Pregunto en el hotel. | Ich frage im Hotel.
+llevar | tragen, bringen | V | 4,5 | Llevo una maleta grande. | Ich trage einen großen Koffer.
+usar | benutzen | V | 5 | Uso el mapa del móvil. | Ich benutze die Karte auf dem Handy.
+entender | verstehen | V | 5 | No entiendo. | Ich verstehe nicht. | vt=e→ie
+repetir | wiederholen | V | 5 | ¿Puedes repetir, por favor? | Kannst du das bitte wiederholen? | vt=e→i
+hablar más despacio | langsamer sprechen | Ch | 5 | ¿Puede hablar más despacio? | Können Sie langsamer sprechen? | id=hablar_despacio
+despacio | langsam | Adv | 5 | Habla despacio, por favor. | Sprich langsam, bitte.
+# ---- Mein Tag (10)
+despertarse | aufwachen | V | 10 | Me despierto a las siete. | Ich wache um sieben auf. | vt=e→ie
+levantarse | aufstehen | V | 10 | Me levanto a las ocho. | Ich stehe um acht auf. | mn=me levanto: das Reflexivpronomen (me, te, se …) kommt vor das Verb.
+ducharse | duschen | V | 10 | Me ducho por la mañana. | Ich dusche morgens.
+vestirse | sich anziehen | V | 10 | Me visto rápido. | Ich ziehe mich schnell an. | vt=e→i
+desayunar | frühstücken | V | 10 | Desayuno en un café. | Ich frühstücke in einem Café.
+comer | essen | V | 10 | Como a las dos. | Ich esse um zwei.
+cenar | zu Abend essen | V | 10 | Ceno a las nueve. | Ich esse um neun zu Abend.
+beber | trinken | V | 10 | Bebo agua. | Ich trinke Wasser.
+volver | zurückkommen | V | 10 | Vuelvo a casa a las seis. | Ich komme um sechs nach Hause zurück. | vt=o→ue
+empezar | anfangen | V | 10 | Empiezo a trabajar a las nueve. | Ich fange um neun an zu arbeiten. | vt=e→ie
+terminar | beenden, aufhören | V | 10 | Termino a las cinco. | Ich höre um fünf auf.
+dormir | schlafen | V | 10 | Duermo siete horas. | Ich schlafe sieben Stunden. | vt=o→ue
+acostarse | ins Bett gehen | V | 10 | Me acuesto a las once. | Ich gehe um elf ins Bett. | vt=o→ue
+descansar | sich ausruhen | V | 10 | Descanso un poco. | Ich ruhe mich ein bisschen aus.
+leer | lesen | V | 10 | Leo el mensaje. | Ich lese die Nachricht. | fm=leo,lees,lee,leemos,leéis,leen
+escribir | schreiben | V | 10 | Escribo un mensaje a Ana. | Ich schreibe Ana eine Nachricht.
+llamar | anrufen | V | 10 | Llamo a mi amigo. | Ich rufe meinen Freund an. | mn=llamar a + Person: llamo a Ana.
+la casa | das Haus, zuhause | N | 10 | Estoy en casa. | Ich bin zuhause. | mn=en casa = zuhause; a casa = nach Hause.
+el desayuno | das Frühstück | N | 10 | El desayuno es a las ocho. | Das Frühstück ist um acht.
+la comida | das Essen, das Mittagessen | N | 10 | La comida es a las dos. | Das Mittagessen ist um zwei.
+la cena | das Abendessen | N | 10 | La cena es a las nueve. | Das Abendessen ist um neun.
+la siesta | der Mittagsschlaf | N | 10 | Después de comer, una siesta. | Nach dem Essen ein Mittagsschläfchen. | e=😴
+la oficina | das Büro | N | 10 | Estoy en la oficina. | Ich bin im Büro.
+el ordenador | der Computer | N | 10 | Trabajo con el ordenador. | Ich arbeite mit dem Computer. | syn=la computadora (Lat.am.)
+la reunión | das Meeting | N | 10 | Tengo una reunión a las diez. | Ich habe um zehn ein Meeting. | pl=las reuniones
+el supermercado (tarde) | der Supermarkt | N | 10 | Voy al supermercado. | Ich gehe zum Supermarkt. | id=supermercado_tarde
+el momento | der Moment | N | 10 | Un momento, por favor. | Einen Moment, bitte.
+el tiempo | die Zeit, das Wetter | N | 10 | No tengo tiempo. | Ich habe keine Zeit. | mn=el tiempo = Zeit UND Wetter.
+la hora (rutina) | die Stunde | N | 10 | Duermo siete horas. | Ich schlafe sieben Stunden. | id=hora_rutina | pl=las horas
+siempre | immer | Adv | 10 | Siempre desayuno en casa. | Ich frühstücke immer zuhause.
+normalmente | normalerweise | Adv | 10 | Normalmente trabajo en casa. | Normalerweise arbeite ich zuhause.
+a veces | manchmal | Ch | 10 | A veces como en la oficina. | Manchmal esse ich im Büro.
+nunca | nie | Adv | 10 | Nunca bebo cerveza. | Ich trinke nie Bier. | mn=Nach dem Verb: no bebo nunca (doppelte Verneinung ist richtig).
+temprano | früh | Adv | 10 | Me levanto temprano. | Ich stehe früh auf.
+tarde (adv) | spät | Adv | 10 | Me acuesto tarde. | Ich gehe spät ins Bett. | id=tarde_adv
+después | danach | Adv | 10 | Después voy a casa. | Danach gehe ich nach Hause.
+antes | vorher | Adv | 10 | Antes desayuno. | Vorher frühstücke ich.
+luego | dann, später | Adv | 10 | Luego voy al trabajo. | Dann gehe ich zur Arbeit.
+rápido | schnell | Adv | 10 | Como rápido. | Ich esse schnell.
+cada día | jeden Tag | Ch | 10 | Trabajo cada día. | Ich arbeite jeden Tag.
+por la mañana | morgens | Ch | 10 | Trabajo por la mañana. | Ich arbeite morgens. | id=por_la_manana
+por la tarde | nachmittags | Ch | 10 | Descanso por la tarde. | Ich ruhe mich nachmittags aus.
+por la noche | abends, nachts | Ch | 10 | Ceno por la noche. | Ich esse abends zu Abend.

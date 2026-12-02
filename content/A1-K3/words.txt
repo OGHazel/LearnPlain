@@ -1,0 +1,141 @@
+# ---- Familie und Fotos (7)
+la familia | die Familie | N | 7 | Mi familia vive en Alemania. | Meine Familie lebt in Deutschland. | e=👨‍👩‍👧
+el padre | der Vater | N | 7 | Mi padre trabaja en un banco. | Mein Vater arbeitet in einer Bank.
+la madre | die Mutter | N | 7 | Mi madre es profesora. | Meine Mutter ist Lehrerin.
+los padres | die Eltern | N | 7 | Mis padres viven en Hamburgo. | Meine Eltern leben in Hamburg. | g=m | na | id=padres | mn=los padres = Eltern; los papás ist die gesprochene Form.
+el hermano | der Bruder | N | 7 | Mi hermano estudia en Madrid. | Mein Bruder studiert in Madrid. | f=la hermana | mn=los hermanos = Geschwister (auch gemischt).
+el hijo | der Sohn | N | 7 | Tengo un hijo. | Ich habe einen Sohn. | f=la hija
+el abuelo | der Großvater | N | 7 | Mi abuelo vive en casa de mis padres. | Mein Großvater lebt im Haus meiner Eltern. | f=la abuela
+el tío | der Onkel | N | 7 | Mi tío trabaja en Madrid. | Mein Onkel arbeitet in Madrid. | f=la tía | mn=tío/tía ist umgangssprachlich auch „Typ/Frau“.
+el primo | der Cousin | N | 7 | Mi primo tiene veinte años. | Mein Cousin ist zwanzig Jahre alt. | f=la prima
+el marido | der Ehemann | N | 7 | Mi marido es alemán. | Mein Mann ist Deutscher. | syn=el esposo
+la mujer | die Frau, die Ehefrau | N | 7 | Mi mujer es española. | Meine Frau ist Spanierin. | pl=las mujeres
+el novio | der Freund (Partner) | N | 7 | Ana tiene novio. | Ana hat einen Freund. | f=la novia | mn=novio/novia = fester Partner, nicht nur Freund.
+el niño | das Kind (Junge) | N | 7 | El niño tiene seis años. | Der Junge ist sechs Jahre alt. | f=la niña
+el chico | der Junge, der junge Mann | N | 7 | El chico es mi primo. | Der junge Mann ist mein Cousin. | f=la chica
+el hombre | der Mann | N | 7 | El hombre habla con Ana. | Der Mann spricht mit Ana.
+la persona | die Person | N | 7 | Somos cuatro personas. | Wir sind vier Personen. | mn=la persona ist immer weiblich, auch für Männer.
+la gente | die Leute | N | 7 | La gente es muy simpática. | Die Leute sind sehr nett. | mn=Singular: la gente es (nicht „son“).
+la foto | das Foto | N | 7 | Mira la foto de mi familia. | Sieh dir das Foto meiner Familie an. | e=📷 | mn=la foto ist weiblich (von la fotografía).
+el perro | der Hund | N | 7 | Mi perro se llama Max. | Mein Hund heißt Max. | e=🐕
+el gato | die Katze, der Kater | N | 7 | Mi gato duerme mucho. | Meine Katze schläft viel. | e=🐈
+joven | jung | Adj | 7 | Mi madre es joven. | Meine Mutter ist jung. | fm=jóvenes
+mayor | älter, alt | Adj | 7 | Mi hermano mayor tiene treinta años. | Mein älterer Bruder ist dreißig. | fm=mayores
+alto | groß (Person), hoch | Adj | 7 | Mi padre es muy alto. | Mein Vater ist sehr groß. | f=alta
+bajo | klein (Person) | Adj | 7 | Mi madre es baja. | Meine Mutter ist klein. | f=baja
+guapo | gutaussehend, hübsch | Adj | 7 | Tu hermana es muy guapa. | Deine Schwester ist sehr hübsch. | f=guapa
+simpático | nett, sympathisch | Adj | 7 | Tu primo es muy simpático. | Dein Cousin ist sehr nett. | f=simpática | ff=Nicht „sympathisch“ im Sinn von Mitgefühl: simpático = nett, angenehm.
+divertido | lustig | Adj | 7 | Mi tía es muy divertida. | Meine Tante ist sehr lustig. | f=divertida
+tranquilo | ruhig | Adj | 7,8 | Mi padre es tranquilo. | Mein Vater ist ruhig. | f=tranquila
+trabajador | fleißig | Adj | 7 | Mi hermana es muy trabajadora. | Meine Schwester ist sehr fleißig. | f=trabajadora
+casado | verheiratet | Adj | 7 | Mi hermano está casado. | Mein Bruder ist verheiratet. | f=casada
+soltero | ledig | Adj | 7 | Mi primo es soltero. | Mein Cousin ist ledig. | f=soltera
+rubio | blond | Adj | 7 | Mi hermana es rubia. | Meine Schwester ist blond. | f=rubia
+moreno | dunkelhaarig, braun | Adj | 7 | Mi padre es moreno. | Mein Vater ist dunkelhaarig. | f=morena
+delgado | schlank | Adj | 7 | Mi hermano es alto y delgado. | Mein Bruder ist groß und schlank. | f=delgada
+cansado | müde | Adj | 7 | Mi padre está cansado. | Mein Vater ist müde. | f=cansada
+contento | zufrieden, froh | Adj | 7 | Estoy muy contento. | Ich bin sehr froh. | f=contenta
+feliz | glücklich | Adj | 7 | Mi madre está muy feliz. | Meine Mutter ist sehr glücklich. | fm=felices
+el pelo | die Haare | N | 7 | Mi hermana tiene el pelo rubio. | Meine Schwester hat blonde Haare. | mn=el pelo = Haar, Singular.
+los ojos | die Augen | N | 7 | Tiene los ojos azules. | Er hat blaue Augen. | g=m | na | id=ojos
+rojo | rot | Adj | 7,8 | La casa es roja. | Das Haus ist rot. | f=roja
+verde | grün | Adj | 7,8 | La puerta es verde. | Die Tür ist grün. | fm=verdes
+amarillo | gelb | Adj | 7,8 | El sofá es amarillo. | Das Sofa ist gelb. | f=amarilla
+negro | schwarz | Adj | 7,8 | El gato es negro. | Der Kater ist schwarz. | f=negra
+gris | grau | Adj | 7,8 | El perro es gris. | Der Hund ist grau. | fm=grises
+llevarse bien | sich gut verstehen | Ch | 7 | Me llevo bien con mi hermano. | Ich verstehe mich gut mit meinem Bruder. | id=llevarse_bien
+parecerse | ähneln | V | 7 | Me parezco a mi padre. | Ich ähnele meinem Vater. | fm=parezco,pareces,parece,parecemos,parecéis,parecen
+vivir con | wohnen mit | Ch | 7 | Vivo con mi mujer. | Ich wohne mit meiner Frau. | id=vivir_con
+con quién | mit wem | Ch | 7 | ¿Con quién vives? | Mit wem wohnst du? | id=con_quien
+quién es | wer ist das | Ch | 7 | ¿Quién es esa chica? | Wer ist dieses Mädchen? | id=quien_es
+cómo es | wie ist er/sie/es | Ch | 7,8 | ¿Cómo es tu hermano? | Wie ist dein Bruder? | id=como_es
+# ---- Wohnung (8)
+la habitación | das Zimmer | N | 8 | Mi habitación es muy pequeña. | Mein Zimmer ist sehr klein. | pl=las habitaciones | mn=la habitación = Zimmer, oft das Schlafzimmer.
+el dormitorio | das Schlafzimmer | N | 8 | El dormitorio tiene una cama grande. | Das Schlafzimmer hat ein großes Bett.
+el salón | das Wohnzimmer | N | 8 | El salón es muy luminoso. | Das Wohnzimmer ist sehr hell. | pl=los salones
+la cocina (cocina) | die Küche | N | 8 | La cocina tiene una mesa. | Die Küche hat einen Tisch. | id=cocina
+el balcón | der Balkon | N | 8 | El balcón es pequeño. | Der Balkon ist klein. | pl=los balcones
+el jardín | der Garten | N | 8 | La casa tiene jardín. | Das Haus hat einen Garten. | pl=los jardines
+el sofá | das Sofa | N | 8 | El sofá es nuevo. | Das Sofa ist neu. | e=🛋️
+la silla | der Stuhl | N | 8 | Hay cuatro sillas. | Es gibt vier Stühle.
+el armario | der Schrank | N | 8 | El armario es muy grande. | Der Schrank ist sehr groß.
+la lámpara | die Lampe | N | 8 | La lámpara está encima de la mesa. | Die Lampe ist über dem Tisch.
+la ventana | das Fenster | N | 8 | La ventana es muy grande. | Das Fenster ist sehr groß.
+la pared | die Wand | N | 8 | La pared es blanca. | Die Wand ist weiß. | pl=las paredes
+el suelo | der Boden | N | 8 | El suelo es de madera. | Der Boden ist aus Holz.
+la madera | das Holz | N | 8 | La mesa es de madera. | Der Tisch ist aus Holz.
+el frigorífico | der Kühlschrank | N | 8 | El frigorífico es nuevo. | Der Kühlschrank ist neu. | syn=la nevera
+la lavadora | die Waschmaschine | N | 8 | Hay una lavadora en el baño. | Es gibt eine Waschmaschine im Bad.
+la ducha | die Dusche | N | 8 | El baño tiene ducha. | Das Bad hat eine Dusche.
+el espejo | der Spiegel | N | 8 | Hay un espejo en el baño. | Im Bad gibt es einen Spiegel.
+la televisión | der Fernseher, das Fernsehen | N | 8 | La televisión está en el salón. | Der Fernseher ist im Wohnzimmer. | pl=las televisiones | syn=la tele
+el alquiler | die Miete | N | 8 | El alquiler es muy caro. | Die Miete ist sehr teuer. | t | pl=los alquileres
+el vecino | der Nachbar | N | 8 | Mi vecino es muy simpático. | Mein Nachbar ist sehr nett. | f=la vecina
+el edificio | das Gebäude | N | 8 | El edificio es antiguo. | Das Gebäude ist alt. | ff=el edificio = Gebäude, nicht „Edifice“.
+el barrio | das Viertel | N | 8 | Mi barrio es muy tranquilo. | Mein Viertel ist sehr ruhig.
+la vista | die Aussicht | N | 8 | El piso tiene muy buena vista. | Die Wohnung hat eine sehr gute Aussicht.
+la luz | das Licht | N | 8 | La habitación tiene mucha luz. | Das Zimmer hat viel Licht. | pl=las luces
+luminoso | hell | Adj | 8 | El salón es muy luminoso. | Das Wohnzimmer ist sehr hell. | f=luminosa
+amplio | geräumig | Adj | 8 | El piso es amplio. | Die Wohnung ist geräumig. | f=amplia
+antiguo | alt (Gebäude, Möbel) | Adj | 8 | El edificio es antiguo. | Das Gebäude ist alt. | f=antigua | mn=antiguo = historisch alt; viejo = abgenutzt, alt.
+viejo | alt | Adj | 8 | El sofá es viejo. | Das Sofa ist alt. | f=vieja
+moderno | modern | Adj | 8 | La cocina es moderna. | Die Küche ist modern. | f=moderna
+cómodo | bequem | Adj | 8 | El sofá es muy cómodo. | Das Sofa ist sehr bequem. | f=cómoda
+ruidoso | laut | Adj | 8 | La calle es ruidosa. | Die Straße ist laut. | f=ruidosa
+barato | billig | Adj | 8 | El piso es barato. | Die Wohnung ist günstig. | f=barata
+caro | teuer | Adj | 8 | El alquiler es caro. | Die Miete ist teuer. | f=cara
+largo | lang | Adj | 8 | La calle es larga. | Die Straße ist lang. | f=larga | ff=Nicht „groß“ (engl. large): largo = lang. Groß heißt grande.
+corto | kurz | Adj | 8 | La mesa es corta. | Der Tisch ist kurz. | f=corta
+alquilar | mieten, vermieten | V | 8 | Alquilo un piso en el centro. | Ich miete eine Wohnung im Zentrum.
+compartir | teilen | V | 8 | Comparto el piso con Ana. | Ich teile die Wohnung mit Ana.
+cocinar | kochen | V | 8 | Cocino en casa. | Ich koche zuhause.
+limpiar | putzen | V | 8 | Limpio la cocina. | Ich putze die Küche.
+encima de | auf, über | Ch | 8 | La lámpara está encima de la mesa. | Die Lampe ist über dem Tisch. | id=encima_de
+debajo de | unter | Ch | 8 | El gato está debajo de la mesa. | Die Katze ist unter dem Tisch. | id=debajo_de
+dentro de | in, innerhalb | Ch | 8 | Los zapatos están dentro del armario. | Die Schuhe sind im Schrank. | id=dentro_de
+fuera de | außerhalb | Ch | 8 | El perro está fuera de la casa. | Der Hund ist außerhalb des Hauses. | id=fuera_de
+a la derecha de | rechts von | Ch | 8 | El sofá está a la derecha de la ventana. | Das Sofa ist rechts vom Fenster. | id=a_la_derecha_de
+a la izquierda de | links von | Ch | 8 | La mesa está a la izquierda del sofá. | Der Tisch ist links vom Sofa. | id=a_la_izquierda_de
+el zapato | der Schuh | N | 8 | Los zapatos están en el armario. | Die Schuhe sind im Schrank. | e=👞
+# ---- Fragen, Verneinung, Verbinder
+por qué | warum | Ch | 7,8 | ¿Por qué vives en Madrid? | Warum wohnst du in Madrid? | id=por_que | mn=por qué (Frage) getrennt, porque (weil) zusammen.
+cuánto tiempo | wie lange | Ch | 8 | ¿Cuánto tiempo vives aquí? | Wie lange wohnst du hier? | id=cuanto_tiempo
+algo | etwas | Pn | 8 | ¿Quieres algo? | Willst du etwas?
+nada | nichts | Pn | 8 | No tengo nada. | Ich habe nichts. | mn=No … nada: doppelte Verneinung ist im Spanischen richtig.
+nadie | niemand | Pn | 8 | Aquí no vive nadie. | Hier wohnt niemand. | mn=No … nadie.
+alguien | jemand | Pn | 7 | ¿Hay alguien en casa? | Ist jemand zuhause? 
+ninguno | kein(er) | Pn | 8 | No hay ninguna silla. | Es gibt keinen Stuhl. | f=ninguna | fm=ningún | mn=Vor männlichem Nomen: ningún.
+además | außerdem | Adv | 8 | Es barato y además es bonito. | Es ist günstig und außerdem schön.
+entonces | dann, also | Adv | 8 | Es caro, entonces no quiero el piso. | Es ist teuer, also will ich die Wohnung nicht.
+por eso | deshalb | Ch | 8 | Es ruidoso, por eso no duermo. | Es ist laut, deshalb schlafe ich nicht. | id=por_eso
+pues | also, nun | Adv | 8 | Pues, no sé. | Nun, ich weiß nicht.
+ni | weder, noch, nicht einmal | Kj | 8 | No tengo ni sofá ni sillas. | Ich habe weder Sofa noch Stühle.
+así | so | Adv | 8 | Es así. | Es ist so.
+mismo | selbst, gleich | Adj | 8 | Vivimos en el mismo piso. | Wir wohnen in derselben Wohnung. | f=misma
+cada | jede(r) | Adj | 8 | Cada habitación tiene una ventana. | Jedes Zimmer hat ein Fenster. | mn=cada ändert sich nie: cada día, cada casa.
+solo | nur, allein | Adv | 8 | Vivo solo. | Ich wohne allein. | mn=solo ohne Akzent ist heute üblich.
+el compañero de piso | der Mitbewohner | N | 8 | Mi compañero de piso es de Madrid. | Mein Mitbewohner ist aus Madrid. | f=la compañera de piso | pl=los compañeros de piso | id=companero_de_piso
+el compañero | der Kollege, Mitschüler | N | 7 | Mi compañero trabaja en la oficina. | Mein Kollege arbeitet im Büro. | f=la compañera
+la pareja | der Partner, die Partnerin, das Paar | N | 7 | Mi pareja es muy simpática. | Mein Partner ist sehr nett. | mn=la pareja ist immer weiblich, auch für einen Mann.
+el bebé | das Baby | N | 7 | El bebé duerme. | Das Baby schläft. | e=👶
+el nieto | der Enkel | N | 7 | Mi abuela tiene tres nietos. | Meine Oma hat drei Enkel. | f=la nieta
+el sobrino | der Neffe | N | 7 | Mi sobrino tiene cinco años. | Mein Neffe ist fünf Jahre alt. | f=la sobrina
+el cuarto | das Zimmer, der Raum | N | 8 | El cuarto de baño es pequeño. | Das Badezimmer ist klein. | syn=la habitación
+el libro | das Buch | N | 8 | Hay un libro encima de la mesa. | Ein Buch liegt auf dem Tisch. | e=📖 | ff=el libro = Buch; die Bibliothek heißt la biblioteca, nicht „Librería“ (das ist die Buchhandlung).
+la estantería | das Regal | N | 8 | Los libros están en la estantería. | Die Bücher stehen im Regal.
+el cuadro | das Bild | N | 8 | El cuadro está en la pared. | Das Bild hängt an der Wand.
+la cortina | der Vorhang | N | 8 | La cortina es azul. | Der Vorhang ist blau.
+el horno | der Ofen | N | 8 | La cocina tiene horno. | Die Küche hat einen Ofen.
+el ruido | der Lärm | N | 8 | Hay mucho ruido en la calle. | Auf der Straße ist viel Lärm.
+abierto | offen | Adj | 8 | La ventana está abierta. | Das Fenster ist offen. | f=abierta
+cerrado | geschlossen | Adj | 8 | La puerta está cerrada. | Die Tür ist geschlossen. | f=cerrada
+libre | frei | Adj | 8 | La habitación está libre. | Das Zimmer ist frei. | fm=libres
+ocupado | besetzt, beschäftigt | Adj | 8 | El baño está ocupado. | Das Bad ist besetzt. | f=ocupada
+fácil | einfach, leicht | Adj | 8 | El español no es fácil. | Spanisch ist nicht einfach. | fm=fáciles
+difícil | schwierig | Adj | 8 | Es difícil hablar rápido. | Es ist schwierig, schnell zu sprechen. | fm=difíciles
+importante | wichtig | Adj | 8 | La familia es muy importante. | Die Familie ist sehr wichtig. | fm=importantes
+interesante | interessant | Adj | 8 | El barrio es muy interesante. | Das Viertel ist sehr interessant. | fm=interesantes
+diferente | verschieden | Adj | 8 | Mi hermano es diferente. | Mein Bruder ist anders. | fm=diferentes
+igual | gleich | Adj | 8 | Los pisos son iguales. | Die Wohnungen sind gleich. | fm=iguales
+bastante | ziemlich, genug | Adv | 8 | El piso es bastante caro. | Die Wohnung ist ziemlich teuer.
+demasiado | zu, zu viel | Adv | 8 | El piso es demasiado pequeño. | Die Wohnung ist zu klein.

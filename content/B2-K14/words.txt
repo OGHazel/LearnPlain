@@ -1,0 +1,447 @@
+# ---- Konflikt im Team (42)
+el malentendido | das Missverständnis | N | 42 | Fue un malentendido. | Es war ein Missverständnis.
+la tensión (equipo) | die Spannung | N | 42 | Hay tensión en el equipo. | Im Team herrscht Spannung. | pl=las tensiones
+el enfrentamiento | die Konfrontation | N | 42 | Hubo un enfrentamiento entre dos colegas. | Es gab eine Konfrontation zwischen zwei Kollegen.
+la crítica | die Kritik | N | 42 | Acepto la crítica. | Ich akzeptiere die Kritik.
+el reproche | der Vorwurf | N | 42 | Es un reproche injusto. | Es ist ein ungerechter Vorwurf.
+reprochar | vorwerfen | V | 42 | Me reprochó el retraso. | Er warf mir die Verspätung vor.
+culpar | beschuldigen | V | 42 | No quiero culpar a nadie. | Ich will niemanden beschuldigen.
+acusar | anklagen | V | 42 | Me acusa de mentir. | Er beschuldigt mich zu lügen.
+la acusación | die Anschuldigung | N | 42 | La acusación es falsa. | Die Anschuldigung ist falsch. | pl=las acusaciones
+la disculpa | die Entschuldigung | N | 42 | Te pido disculpas. | Ich bitte dich um Entschuldigung.
+el diálogo | der Dialog | N | 42 | Hace falta diálogo. | Es braucht Dialog.
+dialogar | sprechen | V | 42 | Tenemos que dialogar. | Wir müssen miteinander reden.
+el consenso | der Konsens | N | 42 | Buscamos un consenso. | Wir suchen einen Konsens.
+la tolerancia | die Toleranz | N | 42 | La tolerancia es necesaria. | Toleranz ist nötig.
+tolerante | tolerant | Adj | 42 | Mi jefe es muy tolerante. | Mein Chef ist sehr tolerant. | fm=tolerantes
+el respeto | der Respekt | N | 42 | Falta respeto. | Es fehlt Respekt.
+la falta de respeto | die Respektlosigkeit | Ch | 42 | Es una falta de respeto. | Das ist respektlos.
+la actitud | die Haltung | N | 42 | Tienes una actitud positiva. | Du hast eine positive Haltung.
+positivo | positiv | Adj | 42 | La actitud es positiva. | Die Haltung ist positiv. | f=positiva
+negativo | negativ | Adj | 42 | El resultado es negativo. | Das Ergebnis ist negativ. | f=negativa
+el comportamiento | das Verhalten | N | 42 | Su comportamiento es extraño. | Sein Verhalten ist seltsam.
+el rendimiento | die Leistung | N | 42 | Su rendimiento es bueno. | Seine Leistung ist gut.
+el reparto | die Verteilung | N | 42 | El reparto del trabajo es injusto. | Die Arbeitsverteilung ist ungerecht.
+repartir | verteilen | V | 42 | Repartimos las tareas. | Wir verteilen die Aufgaben.
+la carga de trabajo | die Arbeitsbelastung | Ch | 42 | La carga de trabajo es alta. | Die Arbeitsbelastung ist hoch. | id=carga_de_trabajo
+la sobrecarga | die Überlastung | N | 42 | Hay sobrecarga en el equipo. | Das Team ist überlastet.
+el agotamiento | die Erschöpfung | N | 42 | Siento agotamiento. | Ich fühle Erschöpfung.
+quemarse | ausbrennen | V | 42 | Me estoy quemando en el trabajo. | Ich brenne bei der Arbeit aus.
+el acoso | die Belästigung | N | 42 | Es un caso de acoso. | Es ist ein Fall von Belästigung.
+el ambiente laboral | das Arbeitsklima | Ch | 42 | El ambiente laboral es bueno. | Das Arbeitsklima ist gut. | id=ambiente_laboral
+laboral | beruflich | Adj | 42 | Es un conflicto laboral. | Es ist ein Arbeitskonflikt. | fm=laborales
+la cooperación | die Zusammenarbeit | N | 42 | La cooperación es esencial. | Zusammenarbeit ist wesentlich. | pl=las cooperaciones
+cooperar | kooperieren | V | 42 | Cooperamos con otros equipos. | Wir kooperieren mit anderen Teams.
+el liderazgo | die Führung | N | 42 | El liderazgo es importante. | Führung ist wichtig.
+el líder | der Anführer | N | 42 | Es un buen líder. | Er ist ein guter Anführer. | f=la líder | pl=los líderes
+liderar | anführen | V | 42 | Lidero el proyecto. | Ich leite das Projekt.
+el superior | der Vorgesetzte | N | 42 | Hablo con mi superior. | Ich spreche mit meinem Vorgesetzten. | f=la superior
+el subordinado | der Untergebene | N | 42 | Los subordinados esperan una decisión. | Die Mitarbeiter warten auf eine Entscheidung. | f=la subordinada
+el papel | die Rolle | N | 42 | Cada uno tiene su papel. | Jeder hat seine Rolle. | id=papel_rol
+delegar | delegieren | V | 42 | Tienes que delegar tareas. | Du musst Aufgaben delegieren.
+asignar | zuweisen | V | 42 | Me asignaron un proyecto. | Man wies mir ein Projekt zu.
+responsabilizarse | Verantwortung übernehmen | V | 42 | Me responsabilizo del error. | Ich übernehme die Verantwortung für den Fehler.
+el error | der Fehler | N | 42 | Fue un error mío. | Es war mein Fehler. | pl=los errores
+retrasar | verzögern | V | 42 | El problema retrasa el proyecto. | Das Problem verzögert das Projekt.
+la comunicación | die Kommunikation | N | 42 | La comunicación es mala. | Die Kommunikation ist schlecht. | pl=las comunicaciones
+comunicarse | sich verständigen | V | 42 | Nos comunicamos por correo. | Wir kommunizieren per E-Mail.
+la transparencia | die Transparenz | N | 42 | Pedimos transparencia. | Wir fordern Transparenz.
+transparente | transparent | Adj | 42 | El proceso es transparente. | Der Prozess ist transparent. | fm=transparentes
+el chisme | der Klatsch | N | 42 | No me gustan los chismes. | Ich mag keinen Klatsch.
+la envidia | der Neid | N | 42 | Hay envidia en la oficina. | Im Büro gibt es Neid.
+envidiar | beneiden | V | 42 | No te envidio. | Ich beneide dich nicht.
+la rivalidad | die Rivalität | N | 42 | Hay rivalidad entre los dos. | Zwischen den beiden gibt es Rivalität.
+competir | konkurrieren | V | 42 | Competimos con otras empresas. | Wir konkurrieren mit anderen Firmen. | vt=e→i
+la competencia | die Konkurrenz, Kompetenz | N | 42 | La competencia es fuerte. | Die Konkurrenz ist stark. | ff=Meist „Konkurrenz“. Kompetenzen im Lebenslauf heißen las competencias.
+el orgullo | der Stolz | N | 42 | El orgullo es un problema. | Stolz ist ein Problem.
+herir | verletzen | V | 42 | Sus palabras me hirieron. | Seine Worte verletzten mich. | vt=e→ie | fm=hirieron
+ofender | beleidigen | V | 42 | Ofendes a tu compañero. | Du beleidigst deinen Kollegen.
+el insulto | die Beleidigung | N | 42 | Fue un insulto. | Es war eine Beleidigung.
+insultar | beleidigen | V | 42 | No insultes a nadie. | Beleidige niemanden.
+gritar | schreien | V | 42 | No grites, por favor. | Schrei nicht, bitte.
+alzar la voz | laut werden | Ch | 42 | No alces la voz. | Werde nicht laut. | fm=alces
+intermediar | vermitteln | V | 42 | El director intermedia en el conflicto. | Der Direktor vermittelt im Konflikt.
+el árbitro | der Schiedsrichter | N | 42 | El árbitro decide. | Der Schiedsrichter entscheidet.
+el pacto | die Vereinbarung | N | 42 | Hicimos un pacto. | Wir trafen eine Vereinbarung.
+entenderse | sich verstehen | V | 42 | Nos entendemos bien. | Wir verstehen uns gut. | vt=e→ie
+reconciliarse | sich versöhnen | V | 42 | Se reconciliaron. | Sie versöhnten sich.
+la reconciliación | die Versöhnung | N | 42 | La reconciliación fue buena. | Die Versöhnung war gut.
+replicar | erwidern | V | 42 | Replicó que no era verdad. | Er erwiderte, es sei nicht wahr.
+confesar | gestehen | V | 42 | Confesó que había mentido. | Er gestand, dass er gelogen hatte. | vt=e→ie
+amenazar | drohen | V | 42 | Amenazó con dimitir. | Er drohte zu kündigen.
+ordenar | anordnen | V | 42 | El jefe ordenó cambiar el plan. | Der Chef ordnete an, den Plan zu ändern.
+dijo que | sagte, dass | Ch | 42 | Dijo que iba a llamar. | Er sagte, er werde anrufen. | id=dijo_que
+me preguntó si | fragte mich, ob | Ch | 42 | Me preguntó si tenía tiempo. | Er fragte mich, ob ich Zeit hätte. | id=me_pregunto_si
+me pidió que | bat mich, dass | Ch | 42 | Me pidió que viniera. | Er bat mich zu kommen. | id=me_pidio_que
+me aseguró que | versicherte mir, dass | Ch | 42 | Me aseguró que no pasaba nada. | Er versicherte mir, es sei nichts. | id=me_aseguro_que
+me comentó que | erzählte mir, dass | Ch | 42 | Me comentó que estaba cansado. | Er erzählte mir, er sei müde. | id=me_comento_que
+me contó que | erzählte mir, dass | Ch | 42 | Me contó que había perdido el trabajo. | Er erzählte mir, er habe die Stelle verloren. | id=me_conto_que
+quería saber | wollte wissen | Ch | 42 | Quería saber si venías. | Er wollte wissen, ob du kommst. | id=queria_saber
+aquel día me dijo | an jenem Tag sagte er mir | Ch | 42 | Aquel día me dijo la verdad. | An jenem Tag sagte er mir die Wahrheit. | id=aquel_dia_me_dijo
+# ---- Bewerbung (43)
+la candidatura | die Bewerbung | N | 43 | Presento mi candidatura. | Ich reiche meine Bewerbung ein.
+el candidato | der Kandidat | N | 43 | Hay tres candidatos. | Es gibt drei Kandidaten. | f=la candidata
+presentarse a | sich bewerben | Ch | 43 | Me presento al puesto. | Ich bewerbe mich auf die Stelle. | id=presentarse_a | fm=me presento
+la carta de presentación | das Anschreiben | Ch | 43 | Escribo la carta de presentación. | Ich schreibe das Anschreiben. | id=carta_de_presentacion
+el perfil | das Profil | N | 43 | Tengo el perfil adecuado. | Ich habe das passende Profil. | pl=los perfiles
+la trayectoria | der Werdegang | N | 43 | Mi trayectoria es larga. | Mein Werdegang ist lang.
+las competencias | die Kompetenzen | N | 43 | Tengo muchas competencias. | Ich habe viele Kompetenzen. | g=f | na | id=competencias
+la habilidad | die Fähigkeit | N | 43 | Tengo habilidad para negociar. | Ich habe Verhandlungsgeschick. | pl=las habilidades
+la capacidad | die Fähigkeit | N | 43 | Tengo capacidad de trabajo. | Ich bin belastbar. | pl=las capacidades
+el punto fuerte | die Stärke | Ch | 43 | Mi punto fuerte es el trabajo en equipo. | Meine Stärke ist die Teamarbeit. | id=punto_fuerte
+el punto débil | die Schwäche | Ch | 43 | Mi punto débil es la impaciencia. | Meine Schwäche ist die Ungeduld. | id=punto_debil
+la impaciencia | die Ungeduld | N | 43 | Tengo impaciencia. | Ich bin ungeduldig.
+la referencia | die Referenz | N | 43 | Tengo buenas referencias. | Ich habe gute Referenzen.
+las prácticas | das Praktikum | N | 43 | Hice prácticas en una empresa. | Ich machte ein Praktikum in einer Firma. | g=f | na | id=practicas
+el becario | der Praktikant, Stipendiat | N | 43 | Soy becario. | Ich bin Praktikant. | f=la becaria
+el nivel de idioma | das Sprachniveau | Ch | 43 | Mi nivel de idioma es alto. | Mein Sprachniveau ist hoch. | id=nivel_de_idioma
+dominar | beherrschen | V | 43 | Domino tres idiomas. | Ich beherrsche drei Sprachen.
+el dominio | die Beherrschung | N | 43 | Tengo dominio del español. | Ich beherrsche Spanisch.
+manejar | bedienen, beherrschen | V | 43 | Manejo bien el ordenador. | Ich komme gut mit dem Computer klar.
+el conocimiento | das Wissen | N | 43 | Tengo conocimientos de inglés. | Ich habe Englischkenntnisse.
+la titulación | der Abschluss | N | 43 | Tengo la titulación necesaria. | Ich habe den nötigen Abschluss.
+el licenciado | der Hochschulabsolvent | N | 43 | Soy licenciado en historia. | Ich bin Absolvent in Geschichte. | f=la licenciada
+el graduado | der Absolvent | N | 43 | Soy graduado en economía. | Ich bin Absolvent in Wirtschaft. | f=la graduada
+el doctorado | die Promotion | N | 43 | Hice un doctorado. | Ich promovierte.
+la tesis | die Abschlussarbeit | N | 43 | Escribo mi tesis. | Ich schreibe meine Abschlussarbeit. | pl=las tesis
+la nota media | der Notendurchschnitt | Ch | 43 | Mi nota media es alta. | Mein Notendurchschnitt ist hoch. | id=nota_media
+la certificación | die Zertifizierung | N | 43 | Tengo una certificación. | Ich habe eine Zertifizierung. | pl=las certificaciones
+la vacante | die freie Stelle | N | 43 | Hay una vacante en ventas. | Im Vertrieb gibt es eine freie Stelle.
+la descripción | die Beschreibung | N | 43 | Leo la descripción del puesto. | Ich lese die Stellenbeschreibung. | pl=las descripciones
+las funciones | die Aufgaben | N | 43 | Las funciones son importantes. | Die Aufgaben sind wichtig. | g=f | na | id=funciones
+la plantilla | die Belegschaft | N | 43 | La plantilla tiene cien personas. | Die Belegschaft hat hundert Personen.
+el reclutador | der Personalvermittler | N | 43 | Hablo con el reclutador. | Ich spreche mit dem Personalvermittler. | f=la reclutadora
+la selección | die Auswahl | N | 43 | El proceso de selección es largo. | Der Auswahlprozess ist lang. | pl=las selecciones
+seleccionar | auswählen | V | 43 | Seleccionaron a tres candidatos. | Man wählte drei Kandidaten aus.
+convocar | einladen, einberufen | V | 43 | Me convocaron a una entrevista. | Man lud mich zu einem Vorstellungsgespräch ein.
+la convocatoria | die Ausschreibung | N | 43 | La convocatoria está abierta. | Die Ausschreibung ist offen.
+entrevistar | befragen | V | 43 | Me entrevistaron ayer. | Man interviewte mich gestern.
+el entrevistador | der Interviewer | N | 43 | El entrevistador es amable. | Der Interviewer ist freundlich. | f=la entrevistadora
+la dinámica de grupo | die Gruppenübung | Ch | 43 | Hay una dinámica de grupo. | Es gibt eine Gruppenübung. | id=dinamica_de_grupo
+la expectativa salarial | die Gehaltsvorstellung | Ch | 43 | Mi expectativa salarial es de dos mil euros. | Meine Gehaltsvorstellung beträgt zweitausend Euro. | id=expectativa_salarial
+bruto | brutto | Adj | 43 | El salario bruto es de dos mil euros. | Das Bruttogehalt beträgt zweitausend Euro. | f=bruta
+neto | netto | Adj | 43 | El salario neto es de mil quinientos. | Das Nettogehalt beträgt tausendfünfhundert. | f=neta
+la paga extra | das zusätzliche Gehalt | Ch | 43 | Hay dos pagas extra al año. | Es gibt zwei Sonderzahlungen im Jahr. | id=paga_extra
+el convenio | der Tarifvertrag | N | 43 | El convenio establece el salario. | Der Tarifvertrag legt das Gehalt fest.
+el periodo de prueba | die Probezeit | Ch | 43 | El periodo de prueba es de seis meses. | Die Probezeit beträgt sechs Monate. | id=periodo_de_prueba
+la jornada completa | die Vollzeit | Ch | 43 | Es un trabajo de jornada completa. | Es ist eine Vollzeitstelle. | id=jornada_completa
+a tiempo parcial | in Teilzeit | Ch | 43 | Trabajo a tiempo parcial. | Ich arbeite in Teilzeit. | id=a_tiempo_parcial
+incorporarse | eintreten | V | 43 | Me incorporo el uno de mayo. | Ich trete am ersten Mai ein.
+la incorporación | der Eintritt | N | 43 | La incorporación es en mayo. | Der Eintritt ist im Mai.
+la carta de recomendación | das Empfehlungsschreiben | Ch | 43 | Necesito una carta de recomendación. | Ich brauche ein Empfehlungsschreiben. | id=carta_de_recomendacion
+el plazo de presentación | die Bewerbungsfrist | Ch | 43 | El plazo de presentación termina el lunes. | Die Bewerbungsfrist endet am Montag. | id=plazo_de_presentacion
+la lista (selección) | die Liste | N | 43 | Estoy en la lista final. | Ich bin auf der Endliste. | id=lista_seleccion
+ocupar | besetzen | V | 43 | Quiero ocupar el puesto. | Ich will die Stelle besetzen.
+destacar por | sich auszeichnen durch | Ch | 43 | Destaco por mi experiencia. | Ich zeichne mich durch meine Erfahrung aus. | id=destacar_por | fm=destaco
+aportar valor | Mehrwert bringen | Ch | 43 | Puedo aportar valor al equipo. | Ich kann dem Team Mehrwert bringen. | id=aportar_valor
+trabajar en equipo | im Team arbeiten | Ch | 43 | Me gusta trabajar en equipo. | Ich arbeite gern im Team. | id=trabajar_en_equipo
+bajo presión | unter Druck | Ch | 43 | Trabajo bien bajo presión. | Ich arbeite gut unter Druck. | id=bajo_presion
+la presión | der Druck | N | 43 | La presión es alta. | Der Druck ist hoch. | pl=las presiones
+la motivación | die Motivation | N | 43 | Tengo mucha motivación. | Ich habe viel Motivation.
+motivado | motiviert | Adj | 43 | Estoy muy motivado. | Ich bin sehr motiviert. | f=motivada
+la iniciativa | die Initiative | N | 43 | Tengo iniciativa. | Ich habe Initiative.
+la autonomía | die Selbstständigkeit | N | 43 | Trabajo con autonomía. | Ich arbeite selbstständig.
+autónomo | selbstständig | Adj | 43 | Soy autónomo. | Ich bin selbstständig. | f=autónoma
+flexible (persona) | flexibel | Adj | 43 | Soy muy flexible. | Ich bin sehr flexibel. | id=flexible_persona | fm=flexibles
+la adaptabilidad | die Anpassungsfähigkeit | N | 43 | Tengo adaptabilidad. | Ich bin anpassungsfähig.
+# ---- Schule und Elternabend (44)
+el centro educativo | die Bildungseinrichtung | Ch | 44 | El centro educativo está cerca. | Die Schule ist in der Nähe. | id=centro_educativo
+el tutor | der Klassenlehrer | N | 44 | El tutor habla con los padres. | Der Klassenlehrer spricht mit den Eltern. | f=la tutora
+la tutoría | das Elterngespräch | N | 44 | Tengo tutoría el lunes. | Ich habe am Montag ein Elterngespräch.
+el maestro | der Lehrer (Grundschule) | N | 44 | La maestra es muy buena. | Die Lehrerin ist sehr gut. | f=la maestra
+el profesorado | das Lehrerkollegium | N | 44 | El profesorado está de acuerdo. | Das Kollegium ist einverstanden.
+el AMPA | der Elternverein | N | 44 | Soy miembro del AMPA. | Ich bin Mitglied im Elternverein. | g=m | t | id=ampa
+el consejo escolar | der Schulrat | Ch | 44 | El consejo escolar decide. | Der Schulrat entscheidet. | id=consejo_escolar
+escolar | schulisch | Adj | 44 | El año escolar empieza en septiembre. | Das Schuljahr beginnt im September. | fm=escolares
+la reunión de padres | der Elternabend | Ch | 44 | La reunión de padres es el jueves. | Der Elternabend ist am Donnerstag. | id=reunion_de_padres
+el boletín de notas | das Zeugnis | Ch | 44 | Recibimos el boletín de notas. | Wir bekamen das Zeugnis. | id=boletin_de_notas
+las calificaciones | die Noten | N | 44 | Las calificaciones son buenas. | Die Noten sind gut. | g=f | na | id=calificaciones
+el rendimiento escolar | die Schulleistung | Ch | 44 | El rendimiento escolar mejora. | Die Schulleistung verbessert sich. | id=rendimiento_escolar
+el fracaso escolar | das Scheitern in der Schule | Ch | 44 | El fracaso escolar es un problema. | Schulversagen ist ein Problem. | id=fracaso_escolar
+el absentismo | das Fehlen | N | 44 | El absentismo es alto. | Die Fehlzeiten sind hoch.
+la asistencia | die Anwesenheit | N | 44 | La asistencia es obligatoria. | Die Anwesenheit ist Pflicht.
+faltar a clase | den Unterricht schwänzen | Ch | 44 | No quiero faltar a clase. | Ich will den Unterricht nicht versäumen. | id=faltar_a_clase
+justificar la falta | das Fehlen entschuldigen | Ch | 44 | Tengo que justificar la falta. | Ich muss das Fehlen entschuldigen. | id=justificar_la_falta
+el horario escolar | der Stundenplan | Ch | 44 | El horario escolar es de nueve a cinco. | Der Stundenplan geht von neun bis fünf. | id=horario_escolar
+el comedor escolar | die Schulkantine | Ch | 44 | Mi hijo come en el comedor escolar. | Mein Sohn isst in der Schulkantine. | id=comedor_escolar
+la extraescolar | die Nachmittags-AG | N | 44 | Mi hija tiene extraescolares. | Meine Tochter hat Nachmittagsangebote.
+las actividades extraescolares | die außerschulischen Aktivitäten | Ch | 44 | Las actividades extraescolares son por la tarde. | Die Aktivitäten sind nachmittags. | id=actividades_extraescolares
+el trabajo en grupo | die Gruppenarbeit | Ch | 44 | Hacemos un trabajo en grupo. | Wir machen eine Gruppenarbeit. | id=trabajo_en_grupo
+la evaluación | die Bewertung | N | 44 | La evaluación es cada trimestre. | Die Bewertung ist jedes Trimester. | pl=las evaluaciones
+el trimestre | das Trimester | N | 44 | El primer trimestre termina en diciembre. | Das erste Trimester endet im Dezember.
+repetir curso | die Klasse wiederholen | Ch | 44 | Mi hijo tiene que repetir curso. | Mein Sohn muss die Klasse wiederholen. | id=repetir_curso
+pasar de curso | versetzt werden | Ch | 44 | Mi hija pasa de curso. | Meine Tochter wird versetzt. | id=pasar_de_curso
+el refuerzo | die Nachhilfe | N | 44 | Mi hijo necesita refuerzo. | Mein Sohn braucht Förderung.
+la disciplina | die Disziplin | N | 44 | La disciplina es importante. | Disziplin ist wichtig.
+castigar | bestrafen | V | 44 | No me gusta castigar. | Ich bestrafe nicht gern.
+el castigo | die Strafe | N | 44 | El castigo es injusto. | Die Strafe ist ungerecht.
+el acoso escolar | das Mobbing in der Schule | Ch | 44 | El acoso escolar es grave. | Mobbing in der Schule ist ernst. | id=acoso_escolar
+la convivencia | das Zusammenleben | N | 44 | La convivencia es buena. | Das Zusammenleben ist gut.
+convivir | zusammenleben | V | 44 | Convivimos en paz. | Wir leben friedlich zusammen.
+la paz | der Frieden | N | 44 | Queremos paz. | Wir wollen Frieden.
+los valores | die Werte | N | 44 | Enseñamos valores. | Wir vermitteln Werte. | g=m | na | id=valores
+la educación | die Bildung, Erziehung | N | 44 | La educación es importante. | Bildung ist wichtig. | pl=las educaciones
+educar | erziehen | V | 44 | Educar es difícil. | Erziehen ist schwierig.
+la pedagogía | die Pädagogik | N | 44 | Estudio pedagogía. | Ich studiere Pädagogik.
+la atención | die Aufmerksamkeit | N | 44 | Presta atención, por favor. | Pass bitte auf. | mn=prestar atención = aufpassen.
+distraerse | abgelenkt sein | V | 44 | Mi hijo se distrae mucho. | Mein Sohn ist leicht abgelenkt. | fm=me distraigo,se distrae
+la concentración | die Konzentration | N | 44 | Le falta concentración. | Ihm fehlt Konzentration.
+el progreso | der Fortschritt | N | 44 | Hace progresos. | Er macht Fortschritte.
+progresar | Fortschritte machen | V | 44 | Mi hijo progresa mucho. | Mein Sohn macht große Fortschritte.
+avanzar | vorankommen | V | 44 | Avanzamos poco a poco. | Wir kommen langsam voran. | fm=avancé
+la dificultad de aprendizaje | die Lernschwierigkeit | Ch | 44 | Tiene dificultades de aprendizaje. | Er hat Lernschwierigkeiten. | id=dificultad_aprendizaje
+el orientador | der Schulberater | N | 44 | El orientador habla con la familia. | Der Berater spricht mit der Familie. | f=la orientadora
+orientar | beraten, orientieren | V | 44 | Nos orienta el tutor. | Der Klassenlehrer berät uns.
+el bachillerato | das Abitur (Stufe) | N | 44 | Mi hija está en bachillerato. | Meine Tochter ist in der Oberstufe. | ff=Nicht „Bachelor“: el bachillerato = Oberstufe/Abitur. Der Bachelor heißt el grado.
+la selectividad | die Aufnahmeprüfung (Uni) | N | 44 | La selectividad es en junio. | Die Hochschulzugangsprüfung ist im Juni.
+la formación profesional | die Berufsausbildung | Ch | 44 | Quiere hacer formación profesional. | Er will eine Berufsausbildung machen. | id=formacion_profesional
+profesional | beruflich, Profi | Adj | 44 | Es una formación profesional. | Es ist eine Berufsausbildung. | fm=profesionales
+la enseñanza | der Unterricht, das Bildungswesen | N | 44 | La enseñanza pública es gratuita. | Das öffentliche Bildungswesen ist kostenlos.
+privado | privat | Adj | 44 | Es un colegio privado. | Es ist eine Privatschule. | f=privada
+concertado | teilfinanziert | Adj | 44 | Es un colegio concertado. | Es ist eine teilstaatliche Schule. | f=concertada | t
+la admisión | die Aufnahme | N | 44 | La admisión es en marzo. | Die Aufnahme ist im März. | pl=las admisiones
+el curso escolar | das Schuljahr | Ch | 44 | El curso escolar empieza en septiembre. | Das Schuljahr beginnt im September. | id=curso_escolar
+la autoridad | die Autorität | N | 44 | Los profesores tienen autoridad. | Die Lehrer haben Autorität. | pl=las autoridades
+el niño con necesidades | das Kind mit Förderbedarf | Ch | 44 | Hay niños con necesidades especiales. | Es gibt Kinder mit besonderem Förderbedarf. | id=nino_con_necesidades
+la necesidad | die Notwendigkeit | N | 44 | Hay necesidad de refuerzo. | Es besteht Förderbedarf. | pl=las necesidades
+# ---- Verbraucherrechte (48)
+la ley de consumo | das Verbraucherrecht | Ch | 48 | La ley de consumo protege al comprador. | Das Verbraucherrecht schützt den Käufer. | id=ley_de_consumo
+la garantía legal | die gesetzliche Gewährleistung | Ch | 48 | La garantía legal es de dos años. | Die gesetzliche Gewährleistung beträgt zwei Jahre. | id=garantia_legal
+la conformidad | die Vertragsmäßigkeit | N | 48 | Hay falta de conformidad. | Es liegt ein Mangel vor.
+la falta de conformidad | der Mangel | Ch | 48 | El producto tiene falta de conformidad. | Das Produkt hat einen Mangel. | id=falta_de_conformidad
+el derecho de desistimiento | das Widerrufsrecht | Ch | 48 | Tengo derecho de desistimiento. | Ich habe ein Widerrufsrecht. | id=derecho_de_desistimiento
+desistir | zurücktreten | V | 48 | Quiero desistir de la compra. | Ich will vom Kauf zurücktreten.
+la compra a distancia | der Fernabsatz | Ch | 48 | La compra a distancia tiene catorce días. | Beim Fernabsatz gibt es vierzehn Tage. | id=compra_a_distancia
+el comercio electrónico | der Onlinehandel | Ch | 48 | El comercio electrónico crece. | Der Onlinehandel wächst. | id=comercio_electronico
+electrónico | elektronisch | Adj | 48 | Es un documento electrónico. | Es ist ein elektronisches Dokument. | f=electrónica
+la tienda virtual | der Webshop | Ch | 48 | Compro en una tienda virtual. | Ich kaufe in einem Webshop. | id=tienda_virtual
+virtual | virtuell | Adj | 48 | La reunión es virtual. | Das Meeting ist virtuell. | fm=virtuales
+el servicio técnico | der technische Kundendienst | Ch | 48 | Llamo al servicio técnico. | Ich rufe den Kundendienst an. | id=servicio_tecnico
+el servicio posventa | der Kundendienst nach dem Kauf | Ch | 48 | El servicio posventa es malo. | Der Kundendienst ist schlecht. | id=servicio_posventa
+los gastos de envío | die Versandkosten | Ch | 48 | Los gastos de envío son gratis. | Die Versandkosten sind gratis. | id=gastos_de_envio
+el transportista | der Spediteur | N | 48 | El transportista llega mañana. | Der Spediteur kommt morgen. | f=la transportista
+la mensajería | der Kurierdienst | N | 48 | Uso una mensajería. | Ich nutze einen Kurierdienst.
+el repartidor | der Zusteller | N | 48 | El repartidor llamó al timbre. | Der Zusteller klingelte. | f=la repartidora
+el albarán | der Lieferschein | N | 48 | Firmo el albarán. | Ich unterschreibe den Lieferschein.
+la publicidad | die Werbung | N | 48 | La publicidad es engañosa. | Die Werbung ist irreführend.
+engañoso | irreführend | Adj | 48 | La oferta es engañosa. | Das Angebot ist irreführend. | f=engañosa
+el engaño | der Betrug | N | 48 | Es un engaño. | Das ist Betrug.
+engañar | täuschen | V | 48 | Me engañaron con el precio. | Man täuschte mich beim Preis.
+la estafa | der Betrug | N | 48 | Es una estafa. | Das ist Betrug.
+estafar | betrügen | V | 48 | Me quisieron estafar. | Man wollte mich betrügen.
+el fraude | der Betrug | N | 48 | Es un fraude. | Das ist ein Betrug.
+abusivo | missbräuchlich | Adj | 48 | La cláusula es abusiva. | Die Klausel ist missbräuchlich. | f=abusiva
+el abuso | der Missbrauch | N | 48 | Es un abuso. | Das ist Missbrauch.
+las condiciones generales | die AGB | Ch | 48 | Leo las condiciones generales. | Ich lese die AGB. | id=condiciones_generales
+la política de privacidad | die Datenschutzerklärung | Ch | 48 | Acepto la política de privacidad. | Ich akzeptiere die Datenschutzerklärung. | id=politica_de_privacidad
+la privacidad | die Privatsphäre | N | 48 | La privacidad es importante. | Privatsphäre ist wichtig.
+los datos personales | die persönlichen Daten | Ch | 48 | Doy mis datos personales. | Ich gebe meine persönlichen Daten an. | id=datos_personales
+la protección de datos | der Datenschutz | Ch | 48 | La protección de datos es una ley. | Datenschutz ist ein Gesetz. | id=proteccion_de_datos
+el cobro | die Abbuchung | N | 48 | Hay un cobro que no entiendo. | Es gibt eine Abbuchung, die ich nicht verstehe.
+cobrar | kassieren, verlangen | V | 48 | Me cobraron dos veces. | Man kassierte zweimal bei mir.
+indebido | unberechtigt | Adj | 48 | Es un cobro indebido. | Es ist eine unberechtigte Abbuchung. | f=indebida
+el libro de reclamaciones | das Beschwerdebuch | Ch | 48 | Pido el libro de reclamaciones. | Ich verlange das Beschwerdebuch. | id=libro_de_reclamaciones
+la oficina de consumo | die Verbraucherzentrale | Ch | 48 | Voy a la oficina de consumo. | Ich gehe zur Verbraucherzentrale. | id=oficina_de_consumo
+la asociación | der Verband, Verein | N | 48 | Es una asociación de consumidores. | Es ist ein Verbraucherverband. | pl=las asociaciones
+el arbitraje | die Schlichtung | N | 48 | Pido un arbitraje de consumo. | Ich beantrage eine Verbraucherschlichtung.
+la queja formal | die formelle Beschwerde | Ch | 48 | Presento una queja formal. | Ich reiche eine formelle Beschwerde ein. | id=queja_formal
+el requerimiento | die Aufforderung | N | 48 | Envío un requerimiento. | Ich schicke eine Aufforderung.
+la vía judicial | der Rechtsweg | Ch | 48 | Voy por la vía judicial. | Ich gehe den Rechtsweg. | id=via_judicial
+judicial | gerichtlich | Adj | 48 | Es un proceso judicial. | Es ist ein Gerichtsverfahren. | fm=judiciales
+amistoso | gütlich | Adj | 48 | Buscamos una solución amistosa. | Wir suchen eine gütliche Lösung. | f=amistosa
+el juzgado | das Amtsgericht | N | 48 | Presento la demanda en el juzgado. | Ich reiche die Klage beim Gericht ein.
+el consumo responsable | der verantwortungsvolle Konsum | Ch | 48 | Defiendo el consumo responsable. | Ich trete für verantwortungsvollen Konsum ein. | id=consumo_responsable
+la obsolescencia | die Obsoleszenz | N | 48 | La obsolescencia es un problema. | Obsoleszenz ist ein Problem. | t
+la durabilidad | die Haltbarkeit | N | 48 | La durabilidad es importante. | Haltbarkeit ist wichtig.
+el precio final | der Endpreis | Ch | 48 | El precio final incluye los impuestos. | Der Endpreis enthält die Steuern. | id=precio_final
+el IVA | die Mehrwertsteuer | N | 48 | El IVA es del veintiuno por ciento. | Die Mehrwertsteuer beträgt einundzwanzig Prozent. | t
+el cupón | der Gutschein | N | 48 | Tengo un cupón de descuento. | Ich habe einen Rabattgutschein.
+el código promocional | der Aktionscode | Ch | 48 | Uso un código promocional. | Ich benutze einen Aktionscode. | id=codigo_promocional
+la suscripción | das Abonnement | N | 48 | Cancelo la suscripción. | Ich kündige das Abo. | pl=las suscripciones
+suscribirse | abonnieren | V | 48 | Me suscribí a un servicio. | Ich habe einen Dienst abonniert.
+la renovación automática | die automatische Verlängerung | Ch | 48 | Hay renovación automática. | Es gibt eine automatische Verlängerung. | id=renovacion_automatica
+automático | automatisch | Adj | 48 | El pago es automático. | Die Zahlung ist automatisch. | f=automática
+la reparabilidad | die Reparierbarkeit | N | 48 | La reparabilidad es baja. | Die Reparierbarkeit ist niedrig.
+sustituir (producto) | ersetzen | V | 48 | Me sustituyeron el producto. | Man ersetzte mir das Produkt. | id=sustituir_producto | fm=sustituyeron
+la rebaja del precio | die Preisminderung | Ch | 48 | Pido una rebaja del precio. | Ich bitte um eine Preisminderung. | id=rebaja_del_precio
+la resolución del contrato | die Vertragsauflösung | Ch | 48 | Pido la resolución del contrato. | Ich verlange die Vertragsauflösung. | id=resolucion_del_contrato
+el vicio oculto | der versteckte Mangel | Ch | 48 | Es un vicio oculto. | Es ist ein versteckter Mangel. | id=vicio_oculto
+oculto | versteckt | Adj | 48 | El defecto está oculto. | Der Mangel ist versteckt. | f=oculta
+# ---- Allgemeinwortschatz B2 (Verben)
+acercarse | sich nähern | V | 42 | Me acerco a la puerta. | Ich nähere mich der Tür.
+acostumbrarse | sich gewöhnen | V | 42 | Me acostumbro al ruido. | Ich gewöhne mich an den Lärm.
+acudir | hingehen | V | 44 | Acudo a la reunión. | Ich gehe zum Treffen.
+afrontar | sich stellen | V | 42 | Quiero afrontar el problema. | Ich will mich dem Problem stellen.
+alejarse | sich entfernen | V | 42 | Me alejo del conflicto. | Ich entferne mich vom Konflikt.
+alimentar | ernähren | V | 44 | Alimento al gato. | Ich füttere die Katze.
+alojarse | übernachten | V | 43 | Me alojo en un hotel. | Ich übernachte in einem Hotel.
+animar | ermutigen | V | 42 | Te animo a hablar con él. | Ich ermutige dich, mit ihm zu sprechen.
+apostar | wetten, setzen | V | 43 | Apuesto por el proyecto. | Ich setze auf das Projekt. | vt=o→ue
+arriesgar | riskieren | V | 43 | No quiero arriesgar. | Ich will nicht riskieren.
+asistir | teilnehmen | V | 44 | Asisto a la reunión de padres. | Ich nehme am Elternabend teil.
+aspirar a | anstreben | Ch | 43 | Aspiro a un puesto mejor. | Ich strebe eine bessere Stelle an. | id=aspirar_a | fm=aspiro
+bromear | scherzen | V | 42 | Me gusta bromear. | Ich scherze gern.
+burlarse | sich lustig machen | V | 42 | No te burles de él. | Mach dich nicht über ihn lustig. | fm=burles
+cometer | begehen | V | 48 | Cometí un error. | Ich machte einen Fehler.
+compensar | ausgleichen | V | 48 | La empresa compensa el daño. | Die Firma gleicht den Schaden aus.
+complicar | verkomplizieren | V | 42 | No compliques las cosas. | Mach es nicht kompliziert. | fm=compliques
+comprender | verstehen | V | 42 | Te comprendo. | Ich verstehe dich.
+confundir | verwechseln | V | 48 | Confundí las fechas. | Ich verwechselte die Daten.
+consolar | trösten | V | 42 | Quiero consolar a mi amigo. | Ich will meinen Freund trösten. | vt=o→ue
+contener | enthalten | V | 48 | El contrato contiene una cláusula. | Der Vertrag enthält eine Klausel. | fm=contengo,contienes,contiene,contenemos,contienen
+continuar | fortfahren | V | 42 | Continuamos la reunión. | Wir setzen das Meeting fort. | fm=continúo,continúas,continúa,continuamos,continúan
+convencer | überzeugen | V | 42 | Quiero convencerte. | Ich will dich überzeugen. | fm=convenzo,convences,convence,convencemos,convencen,convencerte
+curar | heilen | V | 42 | El tratamiento cura la infección. | Die Behandlung heilt die Infektion.
+dedicarse a | sich widmen | Ch | 43 | Me dedico a la enseñanza. | Ich arbeite im Bildungsbereich. | id=dedicarse_a | fm=me dedico
+describir | beschreiben | V | 43 | Describo mi experiencia. | Ich beschreibe meine Erfahrung. | fm=descrito
+destruir | zerstören | V | 48 | El fuego destruyó la casa. | Das Feuer zerstörte das Haus. | fm=destruyo,destruyes,destruye,destruimos,destruyen,destruyó
+detener | anhalten | V | 48 | La policía detuvo al ladrón. | Die Polizei hielt den Dieb an. | fm=detengo,detienes,detiene,detenemos,detienen,detuvo
+dibujar | zeichnen | V | 44 | Mi hijo dibuja muy bien. | Mein Sohn zeichnet sehr gut.
+eliminar | beseitigen | V | 48 | Hay que eliminar la cláusula. | Man muss die Klausel streichen.
+empeorar | schlechter werden | V | 42 | La situación empeora. | Die Lage wird schlechter.
+empujar | schieben | V | 48 | Empujo la puerta. | Ich schiebe die Tür.
+enojarse | wütend werden | V | 42 | Se enojó con su jefe. | Er wurde wütend auf seinen Chef.
+equivocarse | sich irren | V | 42 | Me equivoqué de número. | Ich habe mich in der Nummer geirrt. | fm=equivoqué
+escapar | fliehen | V | 48 | El ladrón escapó. | Der Dieb floh.
+esconder | verstecken | V | 48 | No escondas la verdad. | Verstecke die Wahrheit nicht.
+exagerar | übertreiben | V | 42 | No exageres. | Übertreib nicht.
+experimentar | erleben | V | 43 | Experimento un cambio. | Ich erlebe eine Veränderung.
+explorar | erkunden | V | 43 | Quiero explorar la ciudad. | Ich will die Stadt erkunden.
+expresar | ausdrücken | V | 42 | Quiero expresar mi opinión. | Ich will meine Meinung ausdrücken.
+extrañar | vermissen | V | 42 | Extraño a mi familia. | Ich vermisse meine Familie.
+fallar | versagen | V | 48 | El sistema falló. | Das System versagte.
+fastidiar | ärgern | V | 42 | Me fastidia el ruido. | Der Lärm nervt mich.
+fijar | festlegen | V | 43 | Fijamos una fecha. | Wir legen ein Datum fest.
+financiar | finanzieren | V | 43 | Quiero financiar el proyecto. | Ich will das Projekt finanzieren.
+fracasar | scheitern | V | 43 | El proyecto fracasó. | Das Projekt scheiterte.
+gozar de | genießen | Ch | 43 | Gozo de buena salud. | Ich erfreue mich guter Gesundheit. | id=gozar_de | fm=gozo
+heredar | erben | V | 48 | Heredé un piso. | Ich erbte eine Wohnung.
+huir | fliehen | V | 48 | El conductor huyó. | Der Fahrer floh. | fm=huyo,huyes,huye,huimos,huyen,huyó
+identificar | identifizieren | V | 48 | Puedo identificar el problema. | Ich kann das Problem identifizieren.
+improvisar | improvisieren | V | 42 | Tuve que improvisar. | Ich musste improvisieren.
+inspirar | inspirieren | V | 43 | Su trabajo me inspira. | Seine Arbeit inspiriert mich.
+integrar | integrieren | V | 43 | Quiero integrarme en el equipo. | Ich will mich ins Team integrieren. | fm=integrarme
+interpretar | deuten | V | 48 | No sé cómo interpretar la cláusula. | Ich weiß nicht, wie ich die Klausel deuten soll.
+interrumpir | unterbrechen | V | 42 | No me interrumpas. | Unterbrich mich nicht.
+inventar | erfinden | V | 48 | No inventes excusas. | Erfinde keine Ausreden.
+la excusa | die Ausrede | N | 42 | No acepto excusas. | Ich akzeptiere keine Ausreden.
+investigar | forschen | V | 48 | La policía investiga el caso. | Die Polizei ermittelt im Fall.
+jurar | schwören | V | 48 | Te lo juro. | Ich schwöre es dir.
+lanzar | werfen, starten | V | 43 | Lanzamos un producto nuevo. | Wir bringen ein neues Produkt heraus. | fm=lancé
+luchar | kämpfen | V | 48 | Lucho por mis derechos. | Ich kämpfe für meine Rechte.
+madrugar | früh aufstehen | V | 43 | Madrugo todos los días. | Ich stehe jeden Tag früh auf.
+medir | messen | V | 43 | Medimos el piso. | Wir messen die Wohnung. | vt=e→i
+memorizar | auswendig lernen | V | 44 | Memorizo el vocabulario. | Ich lerne die Vokabeln auswendig.
+meter | hineinstecken | V | 48 | Meto la maleta en el maletero. | Ich stecke den Koffer in den Kofferraum.
+modificar | ändern | V | 43 | Quiero modificar el contrato. | Ich will den Vertrag ändern.
+mover | bewegen | V | 42 | No puedo mover el brazo. | Ich kann den Arm nicht bewegen. | vt=o→ue
+navegar | surfen, segeln | V | 48 | Navego por internet. | Ich surfe im Internet.
+obedecer | gehorchen | V | 44 | Los niños obedecen. | Die Kinder gehorchen. | fm=obedezco,obedeces,obedece,obedecemos,obedecen
+observar | beobachten | V | 44 | Observo el comportamiento. | Ich beobachte das Verhalten.
+ocultar | verbergen | V | 48 | Ocultan la verdad. | Sie verbergen die Wahrheit.
+odiar | hassen | V | 42 | Odio esperar. | Ich hasse es zu warten.
+parar | anhalten | V | 48 | El coche paró en el semáforo. | Das Auto hielt an der Ampel.
+pegar | schlagen, kleben | V | 44 | No se puede pegar. | Man darf nicht schlagen.
+pelear | kämpfen | V | 44 | No quiero pelear. | Ich will nicht kämpfen.
+percibir | wahrnehmen | V | 43 | Percibo un cambio. | Ich nehme eine Änderung wahr.
+perjudicar | schaden | V | 48 | Eso me perjudica. | Das schadet mir.
+permanecer | bleiben | V | 48 | Permanezco en casa. | Ich bleibe zuhause. | fm=permanezco,permaneces,permanece,permanecemos,permanecen
+perseguir | verfolgen | V | 48 | La policía persigue al ladrón. | Die Polizei verfolgt den Dieb. | vt=e→i | fm=persigo,persigues,persigue,perseguimos,persiguen
+persuadir | überreden | V | 42 | Persuado a mi jefe. | Ich überrede meinen Chef.
+pisar | betreten | V | 44 | Está prohibido pisar aquí. | Hier betreten verboten.
+planificar | planen | V | 43 | Planifico mi trabajo. | Ich plane meine Arbeit.
+portarse | sich benehmen | V | 44 | Se porta muy bien. | Er benimmt sich sehr gut.
+premiar | belohnen | V | 43 | Quieren premiar mi esfuerzo. | Man will meine Anstrengung belohnen.
+presumir | angeben | V | 42 | No presumas tanto. | Gib nicht so an.
+pretender | beabsichtigen | V | 43 | Pretendo aprobar. | Ich beabsichtige zu bestehen.
+prevenir | vorbeugen | V | 42 | Es mejor prevenir. | Vorbeugen ist besser. | fm=prevengo,previenes,previene,prevenimos,previenen
+prolongar | verlängern | V | 43 | Quiero prolongar el contrato. | Ich will den Vertrag verlängern.
+publicar | veröffentlichen | V | 48 | Publicamos un artículo. | Wir veröffentlichen einen Artikel. | fm=publiqué
+recorrer | durchlaufen | V | 43 | Recorro la ciudad a pie. | Ich durchstreife die Stadt zu Fuß.
+recuperar | zurückbekommen | V | 48 | Quiero recuperar el dinero. | Ich will das Geld zurückbekommen.
+reemplazar | ersetzen | V | 48 | Reemplazamos el producto. | Wir ersetzen das Produkt. | fm=reemplacé
+regresar | zurückkehren | V | 43 | Regreso mañana. | Ich komme morgen zurück.
+renunciar | verzichten | V | 43 | Renuncio al cargo. | Ich trete vom Amt zurück.
+reunir | versammeln | V | 42 | Reunimos al equipo. | Wir versammeln das Team. | fm=reúno,reúnes,reúne,reunimos,reúnen
+rodear | umgeben | V | 48 | Los árboles rodean la casa. | Bäume umgeben das Haus.
+saludar | grüßen | V | 42 | Saludo a mis colegas. | Ich grüße meine Kollegen.
+servir | dienen, servieren | V | 42 | ¿Para qué sirve esto? | Wofür dient das? | vt=e→i
+simplificar | vereinfachen | V | 48 | Hay que simplificar el trámite. | Man muss den Vorgang vereinfachen.
+sobrevivir | überleben | V | 48 | Sobrevivió al accidente. | Er überlebte den Unfall.
+soltar | loslassen | V | 48 | No sueltes la mano. | Lass die Hand nicht los. | vt=o→ue
+soñar | träumen | V | 43 | Sueño con un trabajo mejor. | Ich träume von einer besseren Arbeit. | vt=o→ue
+sospechar | vermuten | V | 48 | Sospecho que hay un error. | Ich vermute, dass es einen Fehler gibt.
+sostener | halten | V | 48 | Sostengo mi opinión. | Ich halte an meiner Meinung fest. | vt=e→ie | fm=sostengo,sostienes,sostiene,sostenemos,sostienen
+subrayar | unterstreichen | V | 44 | Subrayo las palabras importantes. | Ich unterstreiche die wichtigen Wörter.
+sufrir | leiden | V | 42 | Sufro de migraña. | Ich leide an Migräne.
+sumar | addieren | V | 43 | Sumamos los gastos. | Wir addieren die Ausgaben.
+temer | fürchten | V | 42 | Temo que sea grave. | Ich fürchte, dass es schlimm ist.
+transformar | verwandeln | V | 43 | Queremos transformar el piso. | Wir wollen die Wohnung umgestalten.
+trasladar | verlegen | V | 43 | Me trasladan a Madrid. | Man versetzt mich nach Madrid.
+triunfar | Erfolg haben | V | 43 | Quiero triunfar. | Ich will erfolgreich sein.
+vigilar | überwachen | V | 48 | Vigilo la casa. | Ich beaufsichtige das Haus.
+volar | fliegen | V | 43 | Volamos a Madrid. | Wir fliegen nach Madrid. | vt=o→ue
+# ---- Allgemeinwortschatz B2 (abstrakte Nomen, Adjektive)
+la amenaza | die Drohung | N | 42 | Es una amenaza. | Das ist eine Drohung.
+el bienestar | das Wohlbefinden | N | 42 | El bienestar es importante. | Wohlbefinden ist wichtig.
+la calma | die Ruhe | N | 42 | Mantengo la calma. | Ich bleibe ruhig.
+el cariño | die Zuneigung | N | 42 | Le tengo mucho cariño. | Ich habe ihn sehr gern.
+la ciencia | die Wissenschaft | N | 44 | La ciencia avanza. | Die Wissenschaft schreitet voran.
+el comienzo | der Beginn | N | 43 | Es el comienzo del curso. | Es ist der Beginn des Kurses.
+la creatividad | die Kreativität | N | 43 | La creatividad es importante. | Kreativität ist wichtig.
+la cultura | die Kultur | N | 44 | La cultura es importante. | Kultur ist wichtig.
+el deber | die Pflicht | N | 44 | Es mi deber. | Es ist meine Pflicht.
+el deseo | der Wunsch | N | 43 | Tengo un deseo. | Ich habe einen Wunsch.
+la emoción | die Emotion | N | 42 | Siento una emoción fuerte. | Ich spüre eine starke Emotion.
+el entusiasmo | die Begeisterung | N | 43 | Tengo mucho entusiasmo. | Ich bin sehr begeistert.
+la esperanza | die Hoffnung | N | 42 | Tengo esperanza. | Ich habe Hoffnung.
+la felicidad | das Glück | N | 42 | La felicidad es importante. | Glück ist wichtig.
+la fuerza | die Kraft | N | 48 | Tengo mucha fuerza. | Ich habe viel Kraft. | pl=las fuerzas
+la honestidad | die Ehrlichkeit | N | 42 | La honestidad es un valor. | Ehrlichkeit ist ein Wert.
+la ilusión | die Vorfreude, Hoffnung | N | 43 | Tengo mucha ilusión. | Ich freue mich sehr.
+la imaginación | die Fantasie | N | 44 | Mi hijo tiene mucha imaginación. | Mein Sohn hat viel Fantasie.
+la injusticia | die Ungerechtigkeit | N | 42 | Es una injusticia. | Das ist eine Ungerechtigkeit.
+la inquietud | die Unruhe | N | 42 | Siento inquietud. | Ich spüre Unruhe.
+la justicia | die Gerechtigkeit | N | 48 | La justicia es lenta. | Die Justiz ist langsam.
+la libertad | die Freiheit | N | 43 | La libertad es importante. | Freiheit ist wichtig. | pl=las libertades
+la lealtad | die Loyalität | N | 42 | La lealtad es importante. | Loyalität ist wichtig.
+la memoria | das Gedächtnis | N | 44 | Tengo mala memoria. | Ich habe ein schlechtes Gedächtnis.
+la mentalidad | die Mentalität | N | 43 | Tiene una mentalidad abierta. | Er hat eine offene Mentalität.
+el placer | das Vergnügen | N | 42 | Es un placer. | Es ist ein Vergnügen. | pl=los placeres
+el prejuicio | das Vorurteil | N | 42 | Tengo prejuicios. | Ich habe Vorurteile.
+el sentido | der Sinn | N | 42 | Eso no tiene sentido. | Das hat keinen Sinn. | mn=tener sentido = Sinn machen.
+el sentimiento | das Gefühl | N | 42 | Es un sentimiento fuerte. | Es ist ein starkes Gefühl.
+la voluntad | der Wille | N | 43 | Tengo voluntad. | Ich habe Willen.
+ajeno | fremd | Adj | 42 | Es un problema ajeno. | Es ist ein fremdes Problem. | f=ajena
+amargo | bitter | Adj | 42 | El café está amargo. | Der Kaffee ist bitter. | f=amarga
+ansioso | ängstlich | Adj | 42 | Estoy ansioso. | Ich bin ängstlich. | f=ansiosa
+apasionado | leidenschaftlich | Adj | 43 | Es un profesor apasionado. | Er ist ein leidenschaftlicher Lehrer. | f=apasionada
+avergonzado | beschämt | Adj | 42 | Estoy avergonzado. | Ich schäme mich. | f=avergonzada
+cercano | nah | Adj | 42 | Es un amigo cercano. | Er ist ein enger Freund. | f=cercana
+confuso | verwirrt | Adj | 42 | La respuesta es confusa. | Die Antwort ist verwirrend. | f=confusa
+consciente | bewusst | Adj | 43 | Soy consciente del problema. | Ich bin mir des Problems bewusst. | fm=conscientes
+cuidadoso | sorgfältig | Adj | 43 | Soy muy cuidadoso. | Ich bin sehr sorgfältig. | f=cuidadosa
+decepcionado | enttäuscht | Adj | 42 | Estoy decepcionado. | Ich bin enttäuscht. | f=decepcionada | ff=Nicht „getäuscht“ (engl. deceived): decepcionado = enttäuscht.
+desesperado | verzweifelt | Adj | 42 | Estoy desesperado. | Ich bin verzweifelt. | f=desesperada
+dispuesto | bereit | Adj | 43 | Estoy dispuesto a negociar. | Ich bin bereit zu verhandeln. | f=dispuesta
+emocionado | gerührt | Adj | 42 | Estoy muy emocionado. | Ich bin sehr gerührt. | f=emocionada
+equivocado | im Irrtum | Adj | 42 | Estás equivocado. | Du irrst dich. | f=equivocada
+estricto | streng | Adj | 44 | El profesor es muy estricto. | Der Lehrer ist sehr streng. | f=estricta
+exigente | anspruchsvoll | Adj | 43 | Mi jefe es muy exigente. | Mein Chef ist sehr anspruchsvoll. | fm=exigentes
+fiel | treu | Adj | 42 | Mi perro es muy fiel. | Mein Hund ist sehr treu. | fm=fieles
+harto | satt, genervt | Adj | 42 | Estoy harto del ruido. | Ich habe den Lärm satt. | f=harta
+humilde | bescheiden | Adj | 43 | Es una persona humilde. | Er ist ein bescheidener Mensch. | fm=humildes
+ingenuo | naiv | Adj | 42 | No seas ingenuo. | Sei nicht naiv. | f=ingenua
+inquieto | unruhig | Adj | 44 | Mi hijo es inquieto. | Mein Sohn ist unruhig. | f=inquieta
+insoportable | unerträglich | Adj | 42 | El ruido es insoportable. | Der Lärm ist unerträglich. | fm=insoportables
+íntimo | vertraut | Adj | 42 | Es un amigo íntimo. | Er ist ein enger Freund. | f=íntima
+molesto | lästig | Adj | 42 | Es muy molesto. | Das ist sehr lästig. | f=molesta
+obstinado | stur | Adj | 42 | Es muy obstinado. | Er ist sehr stur. | f=obstinada
+profundo | tief | Adj | 42 | Tengo un dolor profundo. | Ich habe einen tiefen Schmerz. | f=profunda
+sabio | weise | Adj | 42 | Mi abuelo es muy sabio. | Mein Großvater ist sehr weise. | f=sabia
+sereno | gelassen | Adj | 42 | Estoy sereno. | Ich bin gelassen. | f=serena
+solitario | einsam | Adj | 42 | Es un hombre solitario. | Er ist ein einsamer Mann. | f=solitaria
+sospechoso | verdächtig | Adj | 48 | Es muy sospechoso. | Das ist sehr verdächtig. | f=sospechosa
+tenso | angespannt | Adj | 42 | El ambiente está tenso. | Die Stimmung ist angespannt. | f=tensa
+terco | stur | Adj | 42 | Eres muy terco. | Du bist sehr stur. | f=terca
+torpe | ungeschickt | Adj | 42 | Soy muy torpe. | Ich bin sehr ungeschickt. | fm=torpes

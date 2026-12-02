@@ -1,0 +1,20 @@
+56 | La libertad de expresión no justifica el racismo ni la violencia contra nadie. | Meinungsfreiheit rechtfertigt weder Rassismus noch Gewalt gegen irgendwen. | justifican,justificó
+56 | Por mucho que discrepemos, debemos respetar la dignidad de cada ser humano. | So sehr wir auch anderer Meinung sind, müssen wir die Würde jedes Menschen achten. | discrepamos,discrepábamos
+56 | El debate sobre la eutanasia sigue siendo muy polémico en nuestra sociedad. | Die Debatte über Sterbehilfe ist in unserer Gesellschaft weiterhin sehr umstritten. | siga,siguió
+56 | No se trata de imponer valores, sino de fomentar el diálogo entre todos. | Es geht nicht darum, Werte aufzuzwingen, sondern den Dialog zwischen allen zu fördern. | impone,imponía
+56 | Aunque el tema sea delicado, hay que hablar de él con respeto. | Auch wenn das Thema heikel ist, muss man respektvoll darüber sprechen. | es,fue
+56 | Hay que tener en cuenta el contexto histórico antes de juzgar a nadie. | Man muss den historischen Kontext berücksichtigen, bevor man über jemanden urteilt. | tiene,tenga
+59 | En Argentina se usa el vos en lugar del tú en casi todo el país. | In Argentinien benutzt man fast im ganzen Land vos statt tú. | usan,usó
+59 | El locutor hablaba tan rápido que me costaba entender las noticias de la radio. | Der Sprecher redete so schnell, dass ich die Radionachrichten kaum verstand. | habla,hable
+59 | En casi toda Latinoamérica se usa ustedes en lugar de vosotros. | In fast ganz Lateinamerika benutzt man ustedes statt vosotros. | usan,usaba
+59 | Mi amiga colombiana me explicó varios modismos que yo no entendía. | Meine kolumbianische Freundin erklärte mir einige Redewendungen, die ich nicht verstand. | entiendo,entienda
+59 | Las remesas de los emigrantes son muy importantes para la economía del país. | Die Rücküberweisungen der Auswanderer sind sehr wichtig für die Wirtschaft des Landes. | sean,eran
+59 | Ese locutor se traga las palabras cuando habla muy rápido en la radio. | Dieser Sprecher verschluckt Wörter, wenn er im Radio sehr schnell spricht. | hablan,hablaba
+60 | Para muchos lectores, el realismo mágico mezcla la realidad con el mito. | Für viele Leser vermischt der magische Realismus die Wirklichkeit mit dem Mythos. | mezclan,mezcle
+60 | Si hubiera tenido más tiempo, habría terminado la novela este mismo verano. | Hätte ich mehr Zeit gehabt, hätte ich den Roman noch diesen Sommer beendet. | tuve,termino
+60 | La autora escribió sus memorias poco antes de su muerte en el exilio. | Die Autorin schrieb ihre Memoiren kurz vor ihrem Tod im Exil. | escribe,escriba
+60 | Me cuesta mucho encontrar mi propia voz cuando escribo poesía. | Es fällt mir schwer, meine eigene Stimme zu finden, wenn ich Gedichte schreibe. | cuestan,costó
+60 | El estribillo es tan pegadizo que no me lo puedo quitar de la cabeza. | Der Refrain ist so eingängig, dass ich ihn nicht aus dem Kopf bekomme. | era,sea
+60 | El poeta usa la metáfora del mar para hablar de la soledad. | Der Dichter benutzt die Metapher des Meeres, um über die Einsamkeit zu sprechen. | usan,usara
+60 | Fue un homenaje al escritor en el aniversario de su muerte. | Es war eine Hommage an den Schriftsteller am Jahrestag seines Todes. | es,era
+56 | Quien defiende la memoria histórica quiere reconocer a todas las víctimas. | Wer das historische Gedächtnis verteidigt, will alle Opfer anerkennen. | defienda,defendía

@@ -1,0 +1,4984 @@
+[
+ {
+  "id": "pedido",
+  "es": "el pedido",
+  "de": [
+   "die Bestellung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pedido llega mañana.",
+   "Die Bestellung kommt morgen."
+  ]
+ },
+ {
+  "id": "tienda_online",
+  "es": "la tienda online",
+  "de": [
+   "der Online-Shop"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compré en una tienda online.",
+   "Ich kaufte in einem Online-Shop."
+  ]
+ },
+ {
+  "id": "defecto",
+  "es": "el defecto",
+  "de": [
+   "der Mangel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El abrigo tiene un defecto.",
+   "Der Mantel hat einen Mangel."
+  ]
+ },
+ {
+  "id": "defectuoso",
+  "es": "defectuoso",
+  "de": [
+   "fehlerhaft"
+  ],
+  "wt": "Adj",
+  "f": "defectuosa",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El producto es defectuoso.",
+   "Das Produkt ist fehlerhaft."
+  ]
+ },
+ {
+  "id": "vale_gutschein",
+  "es": "el vale (Gutschein)",
+  "de": [
+   "der Gutschein"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me dieron un vale.",
+   "Man gab mir einen Gutschein."
+  ],
+  "mn": "un vale = Gutschein; vale = okay."
+ },
+ {
+  "id": "hoja_de_reclamaciones",
+  "es": "la hoja de reclamaciones",
+  "de": [
+   "das Beschwerdeformular"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero la hoja de reclamaciones.",
+   "Ich möchte das Beschwerdeformular."
+  ]
+ },
+ {
+  "id": "atencion_al_cliente",
+  "es": "el servicio de atención al cliente",
+  "de": [
+   "der Kundenservice"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Llamo al servicio de atención al cliente.",
+   "Ich rufe den Kundenservice an."
+  ]
+ },
+ {
+  "id": "encargado",
+  "es": "el encargado",
+  "de": [
+   "der Verantwortliche, Filialleiter"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la encargada",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero hablar con el encargado.",
+   "Ich möchte mit dem Filialleiter sprechen."
+  ]
+ },
+ {
+  "id": "dependiente",
+  "es": "el dependiente",
+  "de": [
+   "der Verkäufer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la dependienta",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El dependiente me ayudó.",
+   "Der Verkäufer half mir."
+  ]
+ },
+ {
+  "id": "vendedor",
+  "es": "el vendedor",
+  "de": [
+   "der Verkäufer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la vendedora",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El vendedor no está.",
+   "Der Verkäufer ist nicht da."
+  ]
+ },
+ {
+  "id": "comprador",
+  "es": "el comprador",
+  "de": [
+   "der Käufer"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la compradora",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El comprador tiene derechos.",
+   "Der Käufer hat Rechte."
+  ]
+ },
+ {
+  "id": "compra_producto",
+  "es": "la compra (producto)",
+  "de": [
+   "der Kauf"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La compra fue ayer.",
+   "Der Kauf war gestern."
+  ]
+ },
+ {
+  "id": "marca",
+  "es": "la marca",
+  "de": [
+   "die Marke"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una marca conocida.",
+   "Es ist eine bekannte Marke."
+  ]
+ },
+ {
+  "id": "conocido",
+  "es": "conocido",
+  "de": [
+   "bekannt"
+  ],
+  "wt": "Adj",
+  "f": "conocida",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un actor conocido.",
+   "Er ist ein bekannter Schauspieler."
+  ]
+ },
+ {
+  "id": "actor",
+  "es": "el actor",
+  "de": [
+   "der Schauspieler"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la actriz",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El actor es famoso.",
+   "Der Schauspieler ist berühmt."
+  ]
+ },
+ {
+  "id": "famoso",
+  "es": "famoso",
+  "de": [
+   "berühmt"
+  ],
+  "wt": "Adj",
+  "f": "famosa",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un restaurante famoso.",
+   "Es ist ein berühmtes Restaurant."
+  ]
+ },
+ {
+  "id": "modelo",
+  "es": "el modelo",
+  "de": [
+   "das Modell"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es el mismo modelo.",
+   "Es ist dasselbe Modell."
+  ]
+ },
+ {
+  "id": "calidad",
+  "es": "la calidad",
+  "de": [
+   "die Qualität"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las calidades",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La calidad es mala.",
+   "Die Qualität ist schlecht."
+  ]
+ },
+ {
+  "id": "estado",
+  "es": "el estado",
+  "de": [
+   "der Zustand, der Staat"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El estado del producto es bueno.",
+   "Der Zustand des Produkts ist gut."
+  ]
+ },
+ {
+  "id": "usado",
+  "es": "usado",
+  "de": [
+   "gebraucht"
+  ],
+  "wt": "Adj",
+  "f": "usada",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El móvil está usado.",
+   "Das Handy ist gebraucht."
+  ]
+ },
+ {
+  "id": "sin_usar",
+  "es": "sin usar",
+  "de": [
+   "unbenutzt"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Está sin usar.",
+   "Es ist unbenutzt."
+  ]
+ },
+ {
+  "id": "etiqueta",
+  "es": "la etiqueta",
+  "de": [
+   "das Etikett"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiene la etiqueta.",
+   "Es hat das Etikett."
+  ]
+ },
+ {
+  "id": "dentro_del_plazo",
+  "es": "dentro del plazo",
+  "de": [
+   "innerhalb der Frist"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estoy dentro del plazo.",
+   "Ich bin innerhalb der Frist."
+  ]
+ },
+ {
+  "id": "fuera_de_plazo",
+  "es": "fuera de plazo",
+  "de": [
+   "nach Fristablauf"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Está fuera de plazo.",
+   "Die Frist ist abgelaufen."
+  ]
+ },
+ {
+  "id": "derecho",
+  "es": "el derecho",
+  "de": [
+   "das Recht"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo derecho a devolverlo.",
+   "Ich habe das Recht, es zurückzugeben."
+  ]
+ },
+ {
+  "id": "consumidor",
+  "es": "el consumidor",
+  "de": [
+   "der Verbraucher"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la consumidora",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los consumidores tienen derechos.",
+   "Verbraucher haben Rechte."
+  ]
+ },
+ {
+  "id": "exigir",
+  "es": "exigir",
+  "de": [
+   "verlangen"
+  ],
+  "wt": "V",
+  "forms": [
+   "exijo",
+   "exiges",
+   "exige",
+   "exigimos",
+   "exigen"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Exijo un reembolso.",
+   "Ich verlange eine Erstattung."
+  ]
+ },
+ {
+  "id": "negarse_a",
+  "es": "negarse a",
+  "de": [
+   "sich weigern"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "se niega"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se niega a devolver el dinero.",
+   "Er weigert sich, das Geld zurückzugeben."
+  ]
+ },
+ {
+  "id": "tarjeta_de_credito",
+  "es": "la tarjeta de crédito",
+  "de": [
+   "die Kreditkarte"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pago con tarjeta de crédito.",
+   "Ich zahle mit Kreditkarte."
+  ]
+ },
+ {
+  "id": "cuenta_bancaria",
+  "es": "la cuenta bancaria",
+  "de": [
+   "das Bankkonto"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi cuenta bancaria está vacía.",
+   "Mein Bankkonto ist leer."
+  ]
+ },
+ {
+  "id": "pago",
+  "es": "el pago",
+  "de": [
+   "die Zahlung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El pago es seguro.",
+   "Die Zahlung ist sicher."
+  ]
+ },
+ {
+  "id": "pagar_a_plazos",
+  "es": "pagar a plazos",
+  "de": [
+   "in Raten zahlen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero pagar a plazos.",
+   "Ich möchte in Raten zahlen."
+  ]
+ },
+ {
+  "id": "agotado",
+  "es": "agotado",
+  "de": [
+   "ausverkauft, erschöpft"
+  ],
+  "wt": "Adj",
+  "f": "agotada",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El modelo está agotado.",
+   "Das Modell ist ausverkauft."
+  ]
+ },
+ {
+  "id": "hacer_un_pedido",
+  "es": "hacer un pedido",
+  "de": [
+   "bestellen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hice un pedido ayer.",
+   "Ich bestellte gestern."
+  ]
+ },
+ {
+  "id": "no_me_lo_des",
+  "es": "no me lo des",
+  "de": [
+   "gib es mir nicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No me lo des así.",
+   "Gib es mir nicht so."
+  ]
+ },
+ {
+  "id": "no_se_lo_digas",
+  "es": "no se lo digas",
+  "de": [
+   "sag es ihm nicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No se lo digas a nadie.",
+   "Sag es niemandem."
+  ]
+ },
+ {
+  "id": "no_lo_hagas",
+  "es": "no lo hagas",
+  "de": [
+   "tu es nicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No lo hagas ahora.",
+   "Tu es nicht jetzt."
+  ]
+ },
+ {
+  "id": "no_hables",
+  "es": "no hables",
+  "de": [
+   "sprich nicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No hables tan rápido.",
+   "Sprich nicht so schnell."
+  ]
+ },
+ {
+  "id": "no_vengas",
+  "es": "no vengas",
+  "de": [
+   "komm nicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No vengas tarde.",
+   "Komm nicht spät."
+  ]
+ },
+ {
+  "id": "no_te_vayas",
+  "es": "no te vayas",
+  "de": [
+   "geh nicht weg"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No te vayas todavía.",
+   "Geh noch nicht weg."
+  ]
+ },
+ {
+  "id": "no_te_olvides",
+  "es": "no te olvides",
+  "de": [
+   "vergiss nicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No te olvides de la llave.",
+   "Vergiss den Schlüssel nicht."
+  ]
+ },
+ {
+  "id": "no_tengas_miedo",
+  "es": "no tengas miedo",
+  "de": [
+   "hab keine Angst"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tengas miedo.",
+   "Hab keine Angst."
+  ]
+ },
+ {
+  "id": "no_pierdas",
+  "es": "no pierdas",
+  "de": [
+   "verlier nicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No pierdas el ticket.",
+   "Verlier den Kassenbon nicht."
+  ]
+ },
+ {
+  "id": "no_pagues",
+  "es": "no pagues",
+  "de": [
+   "zahl nicht"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No pagues todavía.",
+   "Zahl noch nicht."
+  ]
+ },
+ {
+  "id": "no_te_preocupes_por",
+  "es": "no te preocupes por",
+  "de": [
+   "mach dir keine Sorgen um"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No te preocupes por el dinero.",
+   "Mach dir keine Sorgen ums Geld."
+  ]
+ },
+ {
+  "id": "nos_lo",
+  "es": "nos lo",
+  "de": [
+   "es uns"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Nos lo traen mañana.",
+   "Sie bringen es uns morgen."
+  ]
+ },
+ {
+  "id": "me_los",
+  "es": "me los",
+  "de": [
+   "sie mir"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me los envían hoy.",
+   "Sie schicken sie mir heute."
+  ]
+ },
+ {
+  "id": "se_la",
+  "es": "se la",
+  "de": [
+   "sie ihm"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se la mando por correo.",
+   "Ich schicke sie ihm per Post."
+  ]
+ },
+ {
+  "id": "se_los",
+  "es": "se los",
+  "de": [
+   "sie ihm"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se los devuelvo hoy.",
+   "Ich gebe sie ihm heute zurück."
+  ]
+ },
+ {
+  "id": "noticias",
+  "es": "las noticias",
+  "de": [
+   "die Nachrichten"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Veo las noticias por la noche.",
+   "Ich sehe abends die Nachrichten."
+  ]
+ },
+ {
+  "id": "telediario",
+  "es": "el telediario",
+  "de": [
+   "die Tagesschau"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El telediario empieza a las nueve.",
+   "Die Tagesschau beginnt um neun."
+  ]
+ },
+ {
+  "id": "radio",
+  "es": "la radio",
+  "de": [
+   "das Radio"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Escucho la radio en el coche.",
+   "Ich höre im Auto Radio."
+  ],
+  "mn": "la radio (f)."
+ },
+ {
+  "id": "programa",
+  "es": "el programa",
+  "de": [
+   "die Sendung, das Programm"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un programa muy bueno.",
+   "Es ist eine sehr gute Sendung."
+  ],
+  "mn": "el programa (m): Wörter auf -ma."
+ },
+ {
+  "id": "canal",
+  "es": "el canal",
+  "de": [
+   "der Kanal"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los canales",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cambio de canal.",
+   "Ich wechsle den Kanal."
+  ]
+ },
+ {
+  "id": "reportaje",
+  "es": "el reportaje",
+  "de": [
+   "die Reportage"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Vi un reportaje sobre Valencia.",
+   "Ich sah eine Reportage über Valencia."
+  ]
+ },
+ {
+  "id": "periodista",
+  "es": "el periodista",
+  "de": [
+   "der Journalist"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la periodista",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La periodista habla con el alcalde.",
+   "Die Journalistin spricht mit dem Bürgermeister."
+  ]
+ },
+ {
+  "id": "presentador",
+  "es": "el presentador",
+  "de": [
+   "der Moderator"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la presentadora",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El presentador es muy conocido.",
+   "Der Moderator ist sehr bekannt."
+  ]
+ },
+ {
+  "id": "titular_noticia",
+  "es": "el titular (noticia)",
+  "de": [
+   "die Schlagzeile"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Leo el titular.",
+   "Ich lese die Schlagzeile."
+  ]
+ },
+ {
+  "id": "medios",
+  "es": "los medios",
+  "de": [
+   "die Medien"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los medios hablan del tema.",
+   "Die Medien sprechen über das Thema."
+  ]
+ },
+ {
+  "id": "red_social",
+  "es": "la red social",
+  "de": [
+   "das soziale Netzwerk"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso mucho las redes sociales.",
+   "Ich nutze oft soziale Netzwerke."
+  ]
+ },
+ {
+  "id": "bulo",
+  "es": "el bulo",
+  "de": [
+   "die Falschmeldung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es un bulo.",
+   "Das ist eine Falschmeldung."
+  ]
+ },
+ {
+  "id": "fuente",
+  "es": "la fuente",
+  "de": [
+   "die Quelle"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Cuál es la fuente?",
+   "Was ist die Quelle?"
+  ]
+ },
+ {
+  "id": "fiable",
+  "es": "fiable",
+  "de": [
+   "zuverlässig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "fiables"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La fuente es fiable.",
+   "Die Quelle ist zuverlässig."
+  ]
+ },
+ {
+  "id": "dudoso",
+  "es": "dudoso",
+  "de": [
+   "zweifelhaft"
+  ],
+  "wt": "Adj",
+  "f": "dudosa",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La noticia es dudosa.",
+   "Die Nachricht ist zweifelhaft."
+  ]
+ },
+ {
+  "id": "gobierno",
+  "es": "el gobierno",
+  "de": [
+   "die Regierung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El gobierno anuncia una ley.",
+   "Die Regierung kündigt ein Gesetz an."
+  ]
+ },
+ {
+  "id": "presidente",
+  "es": "el presidente",
+  "de": [
+   "der Präsident"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la presidenta",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El presidente habla hoy.",
+   "Der Präsident spricht heute."
+  ]
+ },
+ {
+  "id": "ministro",
+  "es": "el ministro",
+  "de": [
+   "der Minister"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la ministra",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La ministra habla de la economía.",
+   "Die Ministerin spricht über die Wirtschaft."
+  ]
+ },
+ {
+  "id": "ley",
+  "es": "la ley",
+  "de": [
+   "das Gesetz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las leyes",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una ley nueva.",
+   "Es gibt ein neues Gesetz."
+  ]
+ },
+ {
+  "id": "politico",
+  "es": "el político",
+  "de": [
+   "der Politiker"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la política",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los políticos hablan mucho.",
+   "Die Politiker reden viel."
+  ]
+ },
+ {
+  "id": "politica",
+  "es": "la política",
+  "de": [
+   "die Politik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No me interesa la política.",
+   "Politik interessiert mich nicht."
+  ]
+ },
+ {
+  "id": "elecciones",
+  "es": "las elecciones",
+  "de": [
+   "die Wahlen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Las elecciones son en mayo.",
+   "Die Wahlen sind im Mai."
+  ]
+ },
+ {
+  "id": "votar",
+  "es": "votar",
+  "de": [
+   "wählen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Voto en las elecciones.",
+   "Ich wähle bei den Wahlen."
+  ]
+ },
+ {
+  "id": "voto",
+  "es": "el voto",
+  "de": [
+   "die Stimme"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi voto es importante.",
+   "Meine Stimme ist wichtig."
+  ]
+ },
+ {
+  "id": "manifestacion",
+  "es": "la manifestación",
+  "de": [
+   "die Demonstration"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las manifestaciones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una manifestación en la plaza.",
+   "Auf dem Platz gibt es eine Demonstration."
+  ],
+  "ff": "Nicht „Manifest“: la manifestación = Demonstration."
+ },
+ {
+  "id": "ciudadano",
+  "es": "el ciudadano",
+  "de": [
+   "der Bürger"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la ciudadana",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los ciudadanos protestan.",
+   "Die Bürger protestieren."
+  ]
+ },
+ {
+  "id": "protestar",
+  "es": "protestar",
+  "de": [
+   "protestieren"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La gente protesta.",
+   "Die Leute protestieren."
+  ]
+ },
+ {
+  "id": "sociedad",
+  "es": "la sociedad",
+  "de": [
+   "die Gesellschaft"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las sociedades",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La sociedad cambia.",
+   "Die Gesellschaft verändert sich."
+  ]
+ },
+ {
+  "id": "alcalde",
+  "es": "el alcalde",
+  "de": [
+   "der Bürgermeister"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la alcaldesa",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La alcaldesa habla en el ayuntamiento.",
+   "Die Bürgermeisterin spricht im Rathaus."
+  ]
+ },
+ {
+  "id": "poblacion",
+  "es": "la población",
+  "de": [
+   "die Bevölkerung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las poblaciones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La población de Valencia crece.",
+   "Die Bevölkerung Valencias wächst."
+  ]
+ },
+ {
+  "id": "habitante",
+  "es": "el habitante",
+  "de": [
+   "der Einwohner"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la habitante",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Valencia tiene muchos habitantes.",
+   "Valencia hat viele Einwohner."
+  ]
+ },
+ {
+  "id": "anunciar",
+  "es": "anunciar",
+  "de": [
+   "ankündigen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El gobierno anuncia cambios.",
+   "Die Regierung kündigt Änderungen an."
+  ]
+ },
+ {
+  "id": "declarar",
+  "es": "declarar",
+  "de": [
+   "erklären"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ministro declara que no hay problema.",
+   "Der Minister erklärt, es gebe kein Problem."
+  ]
+ },
+ {
+  "id": "afirmar",
+  "es": "afirmar",
+  "de": [
+   "behaupten"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Afirma que es verdad.",
+   "Er behauptet, es sei wahr."
+  ]
+ },
+ {
+  "id": "asegurar_decir",
+  "es": "asegurar (decir)",
+  "de": [
+   "versichern"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Asegura que viene mañana.",
+   "Er versichert, dass er morgen kommt."
+  ]
+ },
+ {
+  "id": "advertir",
+  "es": "advertir",
+  "de": [
+   "warnen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Advierten del riesgo.",
+   "Man warnt vor dem Risiko."
+  ]
+ },
+ {
+  "id": "comentar",
+  "es": "comentar",
+  "de": [
+   "kommentieren"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Comenta la noticia.",
+   "Er kommentiert die Nachricht."
+  ]
+ },
+ {
+  "id": "senalar",
+  "es": "señalar",
+  "de": [
+   "hinweisen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Señala que hay problemas.",
+   "Er weist darauf hin, dass es Probleme gibt."
+  ]
+ },
+ {
+  "id": "indicar",
+  "es": "indicar",
+  "de": [
+   "angeben"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El informe indica que no hay riesgo.",
+   "Der Bericht gibt an, dass es kein Risiko gibt."
+  ]
+ },
+ {
+  "id": "dice_que",
+  "es": "dice que",
+  "de": [
+   "er sagt, dass"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Dice que viene mañana.",
+   "Er sagt, dass er morgen kommt."
+  ]
+ },
+ {
+  "id": "me_dijo_que",
+  "es": "me dijo que",
+  "de": [
+   "er sagte mir, dass"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me dijo que no podía venir.",
+   "Er sagte mir, er könne nicht kommen."
+  ]
+ },
+ {
+  "id": "pregunta_si",
+  "es": "pregunta si",
+  "de": [
+   "er fragt, ob"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pregunta si hay entradas.",
+   "Er fragt, ob es Karten gibt."
+  ]
+ },
+ {
+  "id": "pide_que",
+  "es": "pide que",
+  "de": [
+   "er bittet darum, dass"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pide que vengas.",
+   "Er bittet, dass du kommst."
+  ]
+ },
+ {
+  "id": "se_dice_que",
+  "es": "se dice que",
+  "de": [
+   "man sagt"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Se dice que habrá lluvia.",
+   "Man sagt, es wird regnen."
+  ]
+ },
+ {
+  "id": "al_parecer",
+  "es": "al parecer",
+  "de": [
+   "anscheinend"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Al parecer, no hay problema.",
+   "Anscheinend gibt es kein Problem."
+  ]
+ },
+ {
+  "id": "parece_que",
+  "es": "parece que",
+  "de": [
+   "es scheint, dass"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Parece que va a llover.",
+   "Es sieht nach Regen aus."
+  ]
+ },
+ {
+  "id": "resulta_que",
+  "es": "resulta que",
+  "de": [
+   "es stellt sich heraus"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Resulta que no era verdad.",
+   "Es stellt sich heraus, dass es nicht wahr war."
+  ]
+ },
+ {
+  "id": "rumor",
+  "es": "el rumor",
+  "de": [
+   "das Gerücht"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es solo un rumor.",
+   "Es ist nur ein Gerücht."
+  ]
+ },
+ {
+  "id": "desinformacion",
+  "es": "la desinformación",
+  "de": [
+   "die Falschinformation"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las desinformaciones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La desinformación es peligrosa.",
+   "Falschinformation ist gefährlich."
+  ]
+ },
+ {
+  "id": "segun_la_noticia",
+  "es": "según la noticia",
+  "de": [
+   "laut Nachricht"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Según la noticia, hay huelga.",
+   "Laut Nachricht gibt es einen Streik."
+  ]
+ },
+ {
+  "id": "en_resumen",
+  "es": "en resumen",
+  "de": [
+   "zusammengefasst"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En resumen, no hay problema.",
+   "Zusammengefasst gibt es kein Problem."
+  ]
+ },
+ {
+  "id": "en_conclusion",
+  "es": "en conclusión",
+  "de": [
+   "abschließend"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En conclusión, tienes razón.",
+   "Abschließend: du hast Recht."
+  ]
+ },
+ {
+  "id": "por_una_parte",
+  "es": "por una parte",
+  "de": [
+   "einerseits"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Por una parte, es caro.",
+   "Einerseits ist es teuer."
+  ]
+ },
+ {
+  "id": "por_otra_parte",
+  "es": "por otra parte",
+  "de": [
+   "andererseits"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Por otra parte, es útil.",
+   "Andererseits ist es nützlich."
+  ]
+ },
+ {
+  "id": "ademas_de",
+  "es": "además de",
+  "de": [
+   "außer, zusätzlich zu"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Además del precio, hay otro problema.",
+   "Zusätzlich zum Preis gibt es ein anderes Problem."
+  ]
+ },
+ {
+  "id": "en_primer_lugar_texto",
+  "es": "en primer lugar (texto)",
+  "de": [
+   "erstens"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En primer lugar, el precio.",
+   "Erstens der Preis."
+  ]
+ },
+ {
+  "id": "en_segundo_lugar",
+  "es": "en segundo lugar",
+  "de": [
+   "zweitens"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En segundo lugar, la calidad.",
+   "Zweitens die Qualität."
+  ]
+ },
+ {
+  "id": "finalmente",
+  "es": "finalmente",
+  "de": [
+   "schließlich"
+  ],
+  "wt": "Adv",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Finalmente, llegó el tren.",
+   "Schließlich kam der Zug."
+  ]
+ },
+ {
+  "id": "por_consiguiente",
+  "es": "por consiguiente",
+  "de": [
+   "folglich"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Por consiguiente, no voy.",
+   "Folglich gehe ich nicht."
+  ]
+ },
+ {
+  "id": "debido_a",
+  "es": "debido a",
+  "de": [
+   "aufgrund von"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Debido a la lluvia, no salimos.",
+   "Wegen des Regens gingen wir nicht aus."
+  ]
+ },
+ {
+  "id": "a_causa_de",
+  "es": "a causa de",
+  "de": [
+   "wegen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "A causa de la huelga, hay retraso.",
+   "Wegen des Streiks gibt es Verspätung."
+  ]
+ },
+ {
+  "id": "ya_que",
+  "es": "ya que",
+  "de": [
+   "da, weil"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ya que llueve, me quedo.",
+   "Da es regnet, bleibe ich."
+  ]
+ },
+ {
+  "id": "puesto_que",
+  "es": "puesto que",
+  "de": [
+   "da"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Puesto que es caro, no lo compro.",
+   "Da es teuer ist, kaufe ich es nicht."
+  ]
+ },
+ {
+  "id": "mientras_que",
+  "es": "mientras que",
+  "de": [
+   "während (Gegensatz)"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   36
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Yo trabajo, mientras que tú descansas.",
+   "Ich arbeite, während du dich ausruhst."
+  ]
+ },
+ {
+  "id": "tradicion",
+  "es": "la tradición",
+  "de": [
+   "die Tradition"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las tradiciones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una tradición de mi familia.",
+   "Es ist eine Tradition meiner Familie."
+  ]
+ },
+ {
+  "id": "costumbre",
+  "es": "la costumbre",
+  "de": [
+   "die Gewohnheit, der Brauch"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una costumbre antigua.",
+   "Es ist ein alter Brauch."
+  ]
+ },
+ {
+  "id": "festival",
+  "es": "el festival",
+  "de": [
+   "das Festival"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los festivales",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El festival es en verano.",
+   "Das Festival ist im Sommer."
+  ]
+ },
+ {
+  "id": "feria",
+  "es": "la feria",
+  "de": [
+   "die Messe, das Volksfest"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La feria es en julio.",
+   "Das Volksfest ist im Juli."
+  ]
+ },
+ {
+  "id": "fallas",
+  "es": "las Fallas",
+  "de": [
+   "die Fallas"
+  ],
+  "wt": "N",
+  "g": "f",
+  "noart": true,
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Las Fallas son en marzo.",
+   "Die Fallas sind im März."
+  ],
+  "e": "🔥"
+ },
+ {
+  "id": "semana_santa",
+  "es": "la Semana Santa",
+  "de": [
+   "die Karwoche"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En Semana Santa hay procesiones.",
+   "In der Karwoche gibt es Prozessionen."
+  ]
+ },
+ {
+  "id": "navidad",
+  "es": "la Navidad",
+  "de": [
+   "Weihnachten"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En Navidad vamos a casa.",
+   "An Weihnachten fahren wir nach Hause."
+  ],
+  "e": "🎄"
+ },
+ {
+  "id": "nochebuena",
+  "es": "la Nochebuena",
+  "de": [
+   "der Heilige Abend"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En Nochebuena cenamos con la familia.",
+   "Am Heiligen Abend essen wir mit der Familie."
+  ]
+ },
+ {
+  "id": "nochevieja",
+  "es": "la Nochevieja",
+  "de": [
+   "Silvester"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En Nochevieja tomamos doce uvas.",
+   "An Silvester essen wir zwölf Trauben."
+  ],
+  "mn": "Tradition: zwölf Trauben zu den zwölf Glockenschlägen."
+ },
+ {
+  "id": "ano_nuevo",
+  "es": "el Año Nuevo",
+  "de": [
+   "Neujahr"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Feliz Año Nuevo.",
+   "Frohes neues Jahr."
+  ]
+ },
+ {
+  "id": "reyes_magos",
+  "es": "los Reyes Magos",
+  "de": [
+   "die Heiligen Drei Könige"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los Reyes Magos traen regalos.",
+   "Die Heiligen Drei Könige bringen Geschenke."
+  ]
+ },
+ {
+  "id": "carnaval",
+  "es": "el carnaval",
+  "de": [
+   "der Karneval"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En carnaval me disfrazo.",
+   "An Karneval verkleide ich mich."
+  ]
+ },
+ {
+  "id": "procesion",
+  "es": "la procesión",
+  "de": [
+   "die Prozession"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las procesiones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La procesión pasa por la calle.",
+   "Die Prozession zieht durch die Straße."
+  ]
+ },
+ {
+  "id": "desfile",
+  "es": "el desfile",
+  "de": [
+   "der Umzug"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El desfile empieza a las cinco.",
+   "Der Umzug beginnt um fünf."
+  ]
+ },
+ {
+  "id": "fuegos_artificiales",
+  "es": "los fuegos artificiales",
+  "de": [
+   "das Feuerwerk"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay fuegos artificiales por la noche.",
+   "Nachts gibt es ein Feuerwerk."
+  ]
+ },
+ {
+  "id": "hoguera",
+  "es": "la hoguera",
+  "de": [
+   "das Feuer"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hacemos una hoguera en la playa.",
+   "Wir machen ein Feuer am Strand."
+  ]
+ },
+ {
+  "id": "quemar",
+  "es": "quemar",
+  "de": [
+   "verbrennen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Queman las figuras.",
+   "Man verbrennt die Figuren."
+  ]
+ },
+ {
+  "id": "figura",
+  "es": "la figura",
+  "de": [
+   "die Figur"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La figura es muy grande.",
+   "Die Figur ist sehr groß."
+  ]
+ },
+ {
+  "id": "dia_festivo",
+  "es": "el día festivo",
+  "de": [
+   "der Feiertag"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mañana es día festivo.",
+   "Morgen ist Feiertag."
+  ]
+ },
+ {
+  "id": "festivo",
+  "es": "el festivo",
+  "de": [
+   "der Feiertag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El lunes es festivo.",
+   "Montag ist Feiertag."
+  ]
+ },
+ {
+  "id": "disfrazarse",
+  "es": "disfrazarse",
+  "de": [
+   "sich verkleiden"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me disfrazo de médico.",
+   "Ich verkleide mich als Arzt."
+  ]
+ },
+ {
+  "id": "disfraz",
+  "es": "el disfraz",
+  "de": [
+   "das Kostüm"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los disfraces",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi disfraz es muy bonito.",
+   "Mein Kostüm ist sehr schön."
+  ]
+ },
+ {
+  "id": "baile",
+  "es": "el baile",
+  "de": [
+   "der Tanz"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El baile es tradicional.",
+   "Der Tanz ist traditionell."
+  ]
+ },
+ {
+  "id": "banda",
+  "es": "la banda",
+  "de": [
+   "die Kapelle, Band"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La banda toca en la plaza.",
+   "Die Kapelle spielt auf dem Platz."
+  ]
+ },
+ {
+  "id": "orquesta",
+  "es": "la orquesta",
+  "de": [
+   "das Orchester"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La orquesta toca música clásica.",
+   "Das Orchester spielt klassische Musik."
+  ]
+ },
+ {
+  "id": "clasico",
+  "es": "clásico",
+  "de": [
+   "klassisch"
+  ],
+  "wt": "Adj",
+  "f": "clásica",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Me gusta la música clásica.",
+   "Ich mag klassische Musik."
+  ]
+ },
+ {
+  "id": "tipico",
+  "es": "típico",
+  "de": [
+   "typisch"
+  ],
+  "wt": "Adj",
+  "f": "típica",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La paella es un plato típico.",
+   "Paella ist ein typisches Gericht."
+  ]
+ },
+ {
+  "id": "tradicional",
+  "es": "tradicional",
+  "de": [
+   "traditionell"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "tradicionales"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una fiesta tradicional.",
+   "Es ist ein traditionelles Fest."
+  ]
+ },
+ {
+  "id": "dulce_nomen",
+  "es": "el dulce",
+  "de": [
+   "die Süßigkeit"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Comemos dulces en Navidad.",
+   "An Weihnachten essen wir Süßes."
+  ]
+ },
+ {
+  "id": "turron",
+  "es": "el turrón",
+  "de": [
+   "der Turrón"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los turrones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "En Navidad comemos turrón.",
+   "An Weihnachten essen wir Turrón."
+  ]
+ },
+ {
+  "id": "decoracion",
+  "es": "la decoración",
+  "de": [
+   "die Dekoration"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las decoraciones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La decoración es muy bonita.",
+   "Die Dekoration ist sehr schön."
+  ]
+ },
+ {
+  "id": "decorar",
+  "es": "decorar",
+  "de": [
+   "dekorieren"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Decoramos la casa.",
+   "Wir dekorieren das Haus."
+  ]
+ },
+ {
+  "id": "arbol",
+  "es": "el árbol",
+  "de": [
+   "der Baum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los árboles",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El árbol está en el salón.",
+   "Der Baum steht im Wohnzimmer."
+  ]
+ },
+ {
+  "id": "cabalgata",
+  "es": "la cabalgata",
+  "de": [
+   "der Umzug (Dreikönig)"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La cabalgata es el cinco de enero.",
+   "Der Umzug ist am fünften Januar."
+  ]
+ },
+ {
+  "id": "multitud",
+  "es": "la multitud",
+  "de": [
+   "die Menschenmenge"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una multitud en la calle.",
+   "Auf der Straße ist eine Menschenmenge."
+  ]
+ },
+ {
+  "id": "ambiente",
+  "es": "el ambiente",
+  "de": [
+   "die Stimmung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El ambiente es muy bueno.",
+   "Die Stimmung ist sehr gut."
+  ]
+ },
+ {
+  "id": "origen",
+  "es": "el origen",
+  "de": [
+   "der Ursprung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los orígenes",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El origen de la fiesta es antiguo.",
+   "Der Ursprung des Festes ist alt."
+  ]
+ },
+ {
+  "id": "leyenda",
+  "es": "la leyenda",
+  "de": [
+   "die Legende"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una leyenda de mi pueblo.",
+   "Es ist eine Legende meines Dorfes."
+  ]
+ },
+ {
+  "id": "significado",
+  "es": "el significado",
+  "de": [
+   "die Bedeutung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Cuál es el significado?",
+   "Was ist die Bedeutung?"
+  ]
+ },
+ {
+  "id": "significar",
+  "es": "significar",
+  "de": [
+   "bedeuten"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Qué significa esta palabra?",
+   "Was bedeutet dieses Wort?"
+  ]
+ },
+ {
+  "id": "palabra",
+  "es": "la palabra",
+  "de": [
+   "das Wort"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No conozco esta palabra.",
+   "Ich kenne dieses Wort nicht."
+  ]
+ },
+ {
+  "id": "simbolo",
+  "es": "el símbolo",
+  "de": [
+   "das Symbol"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un símbolo de la ciudad.",
+   "Es ist ein Symbol der Stadt."
+  ]
+ },
+ {
+  "id": "religion",
+  "es": "la religión",
+  "de": [
+   "die Religion"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las religiones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La religión es importante para ella.",
+   "Religion ist ihr wichtig."
+  ]
+ },
+ {
+  "id": "religioso",
+  "es": "religioso",
+  "de": [
+   "religiös"
+  ],
+  "wt": "Adj",
+  "f": "religiosa",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una fiesta religiosa.",
+   "Es ist ein religiöses Fest."
+  ]
+ },
+ {
+  "id": "iglesia",
+  "es": "la iglesia",
+  "de": [
+   "die Kirche"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La iglesia está en la plaza.",
+   "Die Kirche ist auf dem Platz."
+  ]
+ },
+ {
+  "id": "catedral",
+  "es": "la catedral",
+  "de": [
+   "die Kathedrale"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La catedral es muy antigua.",
+   "Die Kathedrale ist sehr alt."
+  ]
+ },
+ {
+  "id": "misa",
+  "es": "la misa",
+  "de": [
+   "die Messe"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La misa es a las doce.",
+   "Die Messe ist um zwölf."
+  ]
+ },
+ {
+  "id": "creencia",
+  "es": "la creencia",
+  "de": [
+   "der Glaube"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es una creencia antigua.",
+   "Es ist ein alter Glaube."
+  ]
+ },
+ {
+  "id": "boda_fiesta",
+  "es": "la boda (fiesta)",
+  "de": [
+   "die Hochzeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Fuimos a una boda.",
+   "Wir waren auf einer Hochzeit."
+  ]
+ },
+ {
+  "id": "bautizo",
+  "es": "el bautizo",
+  "de": [
+   "die Taufe"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El bautizo es el domingo.",
+   "Die Taufe ist am Sonntag."
+  ]
+ },
+ {
+  "id": "comunion",
+  "es": "la comunión",
+  "de": [
+   "die Kommunion"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las comuniones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi sobrina hace la comunión.",
+   "Meine Nichte hat Kommunion."
+  ]
+ },
+ {
+  "id": "funeral",
+  "es": "el funeral",
+  "de": [
+   "die Beerdigung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El funeral es mañana.",
+   "Die Beerdigung ist morgen."
+  ]
+ },
+ {
+  "id": "aniversario",
+  "es": "el aniversario",
+  "de": [
+   "der Jahrestag"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Celebramos nuestro aniversario.",
+   "Wir feiern unseren Jahrestag."
+  ]
+ },
+ {
+  "id": "brindis",
+  "es": "el brindis",
+  "de": [
+   "der Trinkspruch"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hacemos un brindis.",
+   "Wir stoßen an."
+  ]
+ },
+ {
+  "id": "brindar",
+  "es": "brindar",
+  "de": [
+   "anstoßen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Brindamos por ti.",
+   "Wir stoßen auf dich an."
+  ]
+ },
+ {
+  "id": "patron",
+  "es": "el patrón",
+  "de": [
+   "der Schutzpatron"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la patrona",
+  "pl": "los patrones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es la fiesta del patrón.",
+   "Es ist das Fest des Schutzpatrons."
+  ]
+ },
+ {
+  "id": "santo",
+  "es": "el santo",
+  "de": [
+   "der Heilige"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la santa",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es el día del santo.",
+   "Es ist der Namenstag."
+  ]
+ },
+ {
+  "id": "medio_ambiente",
+  "es": "el medio ambiente",
+  "de": [
+   "die Umwelt"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay que cuidar el medio ambiente.",
+   "Man muss die Umwelt schützen."
+  ]
+ },
+ {
+  "id": "clima",
+  "es": "el clima",
+  "de": [
+   "das Klima"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El clima de Valencia es suave.",
+   "Das Klima in Valencia ist mild."
+  ]
+ },
+ {
+  "id": "cambio_climatico",
+  "es": "el cambio climático",
+  "de": [
+   "der Klimawandel"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El cambio climático es un problema.",
+   "Der Klimawandel ist ein Problem."
+  ]
+ },
+ {
+  "id": "contaminacion",
+  "es": "la contaminación",
+  "de": [
+   "die Verschmutzung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las contaminaciones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay mucha contaminación.",
+   "Es gibt viel Verschmutzung."
+  ]
+ },
+ {
+  "id": "contaminar",
+  "es": "contaminar",
+  "de": [
+   "verschmutzen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los coches contaminan.",
+   "Autos verschmutzen die Luft."
+  ]
+ },
+ {
+  "id": "aire",
+  "es": "el aire",
+  "de": [
+   "die Luft"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El aire es limpio.",
+   "Die Luft ist sauber."
+  ]
+ },
+ {
+  "id": "energia",
+  "es": "la energía",
+  "de": [
+   "die Energie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las energías",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ahorro energía en casa.",
+   "Ich spare zuhause Energie."
+  ]
+ },
+ {
+  "id": "energia_solar",
+  "es": "la energía solar",
+  "de": [
+   "die Solarenergie"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tenemos energía solar.",
+   "Wir haben Solarenergie."
+  ]
+ },
+ {
+  "id": "renovable",
+  "es": "renovable",
+  "de": [
+   "erneuerbar"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "renovables"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La energía es renovable.",
+   "Die Energie ist erneuerbar."
+  ]
+ },
+ {
+  "id": "electricidad",
+  "es": "la electricidad",
+  "de": [
+   "der Strom"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La electricidad es cara.",
+   "Der Strom ist teuer."
+  ]
+ },
+ {
+  "id": "residuos",
+  "es": "los residuos",
+  "de": [
+   "der Abfall"
+  ],
+  "wt": "N",
+  "g": "m",
+  "noart": true,
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Separamos los residuos.",
+   "Wir trennen den Abfall."
+  ]
+ },
+ {
+  "id": "plastico",
+  "es": "el plástico",
+  "de": [
+   "das Plastik"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso poco plástico.",
+   "Ich benutze wenig Plastik."
+  ]
+ },
+ {
+  "id": "envase",
+  "es": "el envase",
+  "de": [
+   "die Verpackung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El envase es de plástico.",
+   "Die Verpackung ist aus Plastik."
+  ]
+ },
+ {
+  "id": "reutilizar",
+  "es": "reutilizar",
+  "de": [
+   "wiederverwenden"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Reutilizo las bolsas.",
+   "Ich verwende die Tüten wieder."
+  ]
+ },
+ {
+  "id": "carton",
+  "es": "el cartón",
+  "de": [
+   "der Karton"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los cartones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tiro el cartón al contenedor azul.",
+   "Ich werfe den Karton in die blaue Tonne."
+  ]
+ },
+ {
+  "id": "vidrio",
+  "es": "el vidrio",
+  "de": [
+   "das Glas (Material)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El vidrio va al contenedor verde.",
+   "Glas kommt in die grüne Tonne."
+  ]
+ },
+ {
+  "id": "organico",
+  "es": "orgánico",
+  "de": [
+   "organisch"
+  ],
+  "wt": "Adj",
+  "f": "orgánica",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los residuos orgánicos van en otro contenedor.",
+   "Biomüll kommt in eine andere Tonne."
+  ]
+ },
+ {
+  "id": "coche_electrico",
+  "es": "el coche eléctrico",
+  "de": [
+   "das Elektroauto"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero un coche eléctrico.",
+   "Ich möchte ein Elektroauto."
+  ]
+ },
+ {
+  "id": "electrico",
+  "es": "eléctrico",
+  "de": [
+   "elektrisch"
+  ],
+  "wt": "Adj",
+  "f": "eléctrica",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La bici es eléctrica.",
+   "Das Rad ist elektrisch."
+  ]
+ },
+ {
+  "id": "transporte_publico",
+  "es": "el transporte público",
+  "de": [
+   "der öffentliche Verkehr"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Uso el transporte público.",
+   "Ich nutze den öffentlichen Verkehr."
+  ]
+ },
+ {
+  "id": "publico",
+  "es": "público",
+  "de": [
+   "öffentlich"
+  ],
+  "wt": "Adj",
+  "f": "pública",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El parque es público.",
+   "Der Park ist öffentlich."
+  ]
+ },
+ {
+  "id": "carril_bici",
+  "es": "el carril bici",
+  "de": [
+   "der Radweg"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un carril bici nuevo.",
+   "Es gibt einen neuen Radweg."
+  ]
+ },
+ {
+  "id": "sostenibilidad",
+  "es": "la sostenibilidad",
+  "de": [
+   "die Nachhaltigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La sostenibilidad es importante.",
+   "Nachhaltigkeit ist wichtig."
+  ]
+ },
+ {
+  "id": "sostenible",
+  "es": "sostenible",
+  "de": [
+   "nachhaltig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "sostenibles"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero una vida sostenible.",
+   "Ich will ein nachhaltiges Leben."
+  ]
+ },
+ {
+  "id": "ecologico",
+  "es": "ecológico",
+  "de": [
+   "ökologisch"
+  ],
+  "wt": "Adj",
+  "f": "ecológica",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Compro productos ecológicos.",
+   "Ich kaufe Ökoprodukte."
+  ]
+ },
+ {
+  "id": "huerto",
+  "es": "el huerto",
+  "de": [
+   "der Gemüsegarten"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un huerto urbano.",
+   "Ich habe einen Stadtgarten."
+  ]
+ },
+ {
+  "id": "urbano",
+  "es": "urbano",
+  "de": [
+   "städtisch"
+  ],
+  "wt": "Adj",
+  "f": "urbana",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La vida urbana es muy ruidosa.",
+   "Das Stadtleben ist sehr laut."
+  ]
+ },
+ {
+  "id": "planta_pflanze",
+  "es": "la planta (Pflanze)",
+  "de": [
+   "die Pflanze"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las plantas",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo muchas plantas en casa.",
+   "Ich habe viele Pflanzen zuhause."
+  ],
+  "e": "🪴"
+ },
+ {
+  "id": "flor",
+  "es": "la flor",
+  "de": [
+   "die Blume"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las flores",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Las flores son rojas.",
+   "Die Blumen sind rot."
+  ],
+  "e": "🌸"
+ },
+ {
+  "id": "hoja",
+  "es": "la hoja",
+  "de": [
+   "das Blatt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Las hojas son verdes.",
+   "Die Blätter sind grün."
+  ]
+ },
+ {
+  "id": "animal",
+  "es": "el animal",
+  "de": [
+   "das Tier"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los animales",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo dos animales en casa.",
+   "Ich habe zwei Tiere zuhause."
+  ]
+ },
+ {
+  "id": "especie",
+  "es": "la especie",
+  "de": [
+   "die Art"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay muchas especies.",
+   "Es gibt viele Arten."
+  ]
+ },
+ {
+  "id": "incendio",
+  "es": "el incendio",
+  "de": [
+   "der Brand"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay un incendio en el bosque.",
+   "Im Wald gibt es einen Brand."
+  ]
+ },
+ {
+  "id": "sequia",
+  "es": "la sequía",
+  "de": [
+   "die Dürre"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay sequía este año.",
+   "Dieses Jahr gibt es Dürre."
+  ]
+ },
+ {
+  "id": "inundacion",
+  "es": "la inundación",
+  "de": [
+   "die Überschwemmung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las inundaciones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hubo una inundación.",
+   "Es gab eine Überschwemmung."
+  ]
+ },
+ {
+  "id": "ola_de_calor",
+  "es": "la ola de calor",
+  "de": [
+   "die Hitzewelle"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una ola de calor.",
+   "Es gibt eine Hitzewelle."
+  ]
+ },
+ {
+  "id": "escasez",
+  "es": "la escasez",
+  "de": [
+   "die Knappheit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las escaseces",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay escasez de agua.",
+   "Es gibt Wasserknappheit."
+  ]
+ },
+ {
+  "id": "consumo",
+  "es": "el consumo",
+  "de": [
+   "der Verbrauch"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El consumo de agua es alto.",
+   "Der Wasserverbrauch ist hoch."
+  ]
+ },
+ {
+  "id": "consumir",
+  "es": "consumir",
+  "de": [
+   "verbrauchen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Consumimos mucha energía.",
+   "Wir verbrauchen viel Energie."
+  ]
+ },
+ {
+  "id": "desperdicio",
+  "es": "el desperdicio",
+  "de": [
+   "die Verschwendung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El desperdicio de comida es un problema.",
+   "Lebensmittelverschwendung ist ein Problem."
+  ]
+ },
+ {
+  "id": "huella",
+  "es": "la huella",
+  "de": [
+   "der Fußabdruck"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero reducir mi huella.",
+   "Ich will meinen Fußabdruck verkleinern."
+  ]
+ },
+ {
+  "id": "proteger",
+  "es": "proteger",
+  "de": [
+   "schützen"
+  ],
+  "wt": "V",
+  "forms": [
+   "protejo",
+   "proteges",
+   "protege",
+   "protegemos",
+   "protegen"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay que proteger la naturaleza.",
+   "Man muss die Natur schützen."
+  ]
+ },
+ {
+  "id": "proteccion",
+  "es": "la protección",
+  "de": [
+   "der Schutz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las protecciones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La protección de la naturaleza es importante.",
+   "Naturschutz ist wichtig."
+  ]
+ },
+ {
+  "id": "cuidar",
+  "es": "cuidar",
+  "de": [
+   "pflegen, aufpassen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Cuido las plantas.",
+   "Ich pflege die Pflanzen."
+  ]
+ },
+ {
+  "id": "conservar",
+  "es": "conservar",
+  "de": [
+   "bewahren"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quiero conservar la naturaleza.",
+   "Ich will die Natur bewahren."
+  ]
+ },
+ {
+  "id": "parque_natural",
+  "es": "el parque natural",
+  "de": [
+   "der Naturpark"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Visitamos un parque natural.",
+   "Wir besuchten einen Naturpark."
+  ]
+ },
+ {
+  "id": "apagar_la_luz",
+  "es": "apagar la luz",
+  "de": [
+   "das Licht ausmachen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Apago la luz al salir.",
+   "Ich mache beim Gehen das Licht aus."
+  ]
+ },
+ {
+  "id": "separar",
+  "es": "separar",
+  "de": [
+   "trennen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Separo la basura.",
+   "Ich trenne den Müll."
+  ]
+ },
+ {
+  "id": "visitante",
+  "es": "el visitante",
+  "de": [
+   "der Besucher"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la visitante",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Los visitantes llegan hoy.",
+   "Die Besucher kommen heute."
+  ]
+ },
+ {
+  "id": "casco_antiguo",
+  "es": "el casco antiguo",
+  "de": [
+   "die Altstadt"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El casco antiguo es muy bonito.",
+   "Die Altstadt ist sehr schön."
+  ]
+ },
+ {
+  "id": "monumento",
+  "es": "el monumento",
+  "de": [
+   "das Denkmal"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es un monumento muy famoso.",
+   "Es ist ein sehr berühmtes Denkmal."
+  ]
+ },
+ {
+  "id": "castillo",
+  "es": "el castillo",
+  "de": [
+   "das Schloss"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Visitamos el castillo.",
+   "Wir besuchten das Schloss."
+  ]
+ },
+ {
+  "id": "palacio",
+  "es": "el palacio",
+  "de": [
+   "der Palast"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El palacio está en el centro.",
+   "Der Palast ist im Zentrum."
+  ]
+ },
+ {
+  "id": "traducir",
+  "es": "traducir",
+  "de": [
+   "übersetzen"
+  ],
+  "wt": "V",
+  "forms": [
+   "traduzco",
+   "traduces",
+   "traduce",
+   "traducimos",
+   "traducen"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te traduzco la carta.",
+   "Ich übersetze dir den Brief."
+  ]
+ },
+ {
+  "id": "traduccion",
+  "es": "la traducción",
+  "de": [
+   "die Übersetzung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las traducciones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La traducción es difícil.",
+   "Die Übersetzung ist schwierig."
+  ]
+ },
+ {
+  "id": "interprete",
+  "es": "el intérprete",
+  "de": [
+   "der Dolmetscher"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la intérprete",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Soy intérprete.",
+   "Ich bin Dolmetscher."
+  ]
+ },
+ {
+  "id": "querer_decir",
+  "es": "querer decir",
+  "de": [
+   "bedeuten"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Qué quiere decir esto?",
+   "Was bedeutet das?"
+  ]
+ },
+ {
+  "id": "o_sea",
+  "es": "o sea",
+  "de": [
+   "das heißt"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "O sea, no hay entradas.",
+   "Das heißt, es gibt keine Karten."
+  ]
+ },
+ {
+  "id": "en_otras_palabras",
+  "es": "en otras palabras",
+  "de": [
+   "mit anderen Worten"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En otras palabras, es caro.",
+   "Mit anderen Worten, es ist teuer."
+  ]
+ },
+ {
+  "id": "pronunciar",
+  "es": "pronunciar",
+  "de": [
+   "aussprechen"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No sé pronunciar esta palabra.",
+   "Ich kann dieses Wort nicht aussprechen."
+  ]
+ },
+ {
+  "id": "frase",
+  "es": "la frase",
+  "de": [
+   "der Satz"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La frase es muy larga.",
+   "Der Satz ist sehr lang."
+  ]
+ },
+ {
+  "id": "dialecto",
+  "es": "el dialecto",
+  "de": [
+   "der Dialekt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hablan un dialecto.",
+   "Sie sprechen einen Dialekt."
+  ]
+ },
+ {
+  "id": "acento",
+  "es": "el acento",
+  "de": [
+   "der Akzent"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tienes un acento muy bonito.",
+   "Du hast einen sehr schönen Akzent."
+  ]
+ },
+ {
+  "id": "valenciano",
+  "es": "el valenciano",
+  "de": [
+   "das Valencianische"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "En Valencia hablan valenciano.",
+   "In Valencia spricht man Valencianisch."
+  ]
+ },
+ {
+  "id": "catalan",
+  "es": "el catalán",
+  "de": [
+   "das Katalanische"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los catalanes",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El catalán es parecido al valenciano.",
+   "Katalanisch ist dem Valencianischen ähnlich."
+  ]
+ },
+ {
+  "id": "castellano",
+  "es": "el castellano",
+  "de": [
+   "das Kastilische"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El castellano es el español.",
+   "Kastilisch ist Spanisch."
+  ]
+ },
+ {
+  "id": "bilingue",
+  "es": "bilingüe",
+  "de": [
+   "zweisprachig"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "bilingües"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Valencia es bilingüe.",
+   "Valencia ist zweisprachig."
+  ]
+ },
+ {
+  "id": "plano",
+  "es": "el plano",
+  "de": [
+   "der Stadtplan"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Tengo un plano de la ciudad.",
+   "Ich habe einen Stadtplan."
+  ]
+ },
+ {
+  "id": "oficina_de_turismo",
+  "es": "la oficina de turismo",
+  "de": [
+   "das Touristenbüro"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La oficina de turismo está en la plaza.",
+   "Das Touristenbüro ist am Platz."
+  ]
+ },
+ {
+  "id": "horario_de_apertura",
+  "es": "el horario de apertura",
+  "de": [
+   "die Öffnungszeiten"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El horario de apertura es de diez a seis.",
+   "Die Öffnungszeiten sind von zehn bis sechs."
+  ]
+ },
+ {
+  "id": "visita_guiada",
+  "es": "la visita guiada",
+  "de": [
+   "die Führung"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay una visita guiada a las once.",
+   "Um elf gibt es eine Führung."
+  ]
+ },
+ {
+  "id": "guiado",
+  "es": "guiado",
+  "de": [
+   "geführt"
+  ],
+  "wt": "Adj",
+  "f": "guiada",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "La visita es guiada.",
+   "Die Besichtigung ist geführt."
+  ]
+ },
+ {
+  "id": "descuento_estudiantes",
+  "es": "el descuento de estudiantes",
+  "de": [
+   "der Studentenrabatt"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hay descuento de estudiantes.",
+   "Es gibt Studentenrabatt."
+  ]
+ },
+ {
+  "id": "hacer_de_interprete",
+  "es": "hacer de intérprete",
+  "de": [
+   "dolmetschen"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hago de intérprete para mi amigo.",
+   "Ich dolmetsche für meinen Freund."
+  ]
+ },
+ {
+  "id": "itinerario",
+  "es": "el itinerario",
+  "de": [
+   "die Reiseroute"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El itinerario es muy completo.",
+   "Die Route ist sehr vollständig."
+  ]
+ },
+ {
+  "id": "recomendacion",
+  "es": "la recomendación",
+  "de": [
+   "die Empfehlung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las recomendaciones",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te doy una recomendación.",
+   "Ich gebe dir eine Empfehlung."
+  ]
+ },
+ {
+  "id": "imprescindible",
+  "es": "imprescindible",
+  "de": [
+   "unverzichtbar"
+  ],
+  "wt": "Adj",
+  "forms": [
+   "imprescindibles"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Es imprescindible reservar.",
+   "Reservieren ist unverzichtbar."
+  ]
+ },
+ {
+  "id": "merecer_la_pena",
+  "es": "merecer la pena",
+  "de": [
+   "sich lohnen"
+  ],
+  "wt": "Chunk",
+  "forms": [
+   "merece"
+  ],
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Merece la pena visitar el museo.",
+   "Das Museum zu besuchen lohnt sich."
+  ]
+ },
+ {
+  "id": "conviene",
+  "es": "conviene",
+  "de": [
+   "es empfiehlt sich"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   40
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Conviene llegar temprano.",
+   "Es empfiehlt sich, früh zu kommen."
+  ]
+ }
+]
