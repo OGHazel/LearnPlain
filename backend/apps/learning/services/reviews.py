@@ -1,0 +1,38 @@
+"""Lernstände lesen und schreiben. Andere Module nutzen nur diese Funktionen."""
+from django.db.models import Max
+from django.utils import timezone
+
+from ..models import ReviewState
+from .srs import MASTERED_DAYS, schedule
+
+
+def record(user, item_kind: str, item_id: str, grade: int) -> dict:
+    st, _ = ReviewState.objects.get_or_create(user=user, item_kind=item_kind, item_id=item_id)
+    schedule(st, grade)
+    st.save()
+    return {"item_id": st.item_id, "due": st.due, "interval": st.interval}
+
+
+def due_ids(user, item_kind: str, candidates=None, limit: int = 50) -> list[str]:
+    qs = ReviewState.objects.filter(user=user, item_kind=item_kind, due__lte=timezone.now()).order_by("due")
+    if candidates is not None:
+        qs = qs.filter(item_id__in=list(candidates))
+    return list(qs.values_list("item_id", flat=True)[:limit])
+
+
+def due_count(user) -> int:
+    return ReviewState.objects.filter(user=user, due__lte=timezone.now()).count()
+
+
+def word_intervals(user) -> dict[str, float]:
+    """item_id -> Intervall in Tagen, für alle gesehenen Wörter."""
+    return dict(ReviewState.objects.filter(user=user, item_kind="word").values_list("item_id", "interval"))
+
+
+def is_mastered(interval: float) -> bool:
+    return interval >= MASTERED_DAYS
+
+
+def last_change(user):
+    """Zeitpunkt der letzten Änderung (für Cache-Schlüssel anderer Module)."""
+    return ReviewState.objects.filter(user=user).aggregate(m=Max("updated"))["m"]

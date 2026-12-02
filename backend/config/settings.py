@@ -83,6 +83,10 @@ AUDIO_DIR = Path(env("AUDIO_DIR", BASE_DIR.parent / "audio"))
 VOICES_DIR = Path(env("VOICES_DIR", BASE_DIR.parent / "voices"))
 TTS_ENGINE = env("TTS_ENGINE", "piper")
 
+# Spiele, die das Frontend schon kann. Neues Spiel: View-Komponente bauen, Rundenaufbau in
+# apps/games/services/round_builder.py ergänzen, hier eintragen.
+PLAYABLE_GAMES = ["artikel_swipe", "ff_falle", "satzpuzzle"]
+
 # ---- Konten: nur der Admin legt Nutzer an. Einladungen und Passwort-Links per SMTP.
 AUTH_PASSWORD_VALIDATORS = [
     {"NAME": "django.contrib.auth.password_validation.UserAttributeSimilarityValidator"},

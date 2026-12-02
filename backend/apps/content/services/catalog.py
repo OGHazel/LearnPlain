@@ -1,0 +1,70 @@
+"""Lesezugriff auf Inhalte mit Prozess-Cache.
+
+Inhalte ändern sich nur beim Import. Nach dem ersten Zugriff liegen sie im Speicher;
+der Cache-Schlüssel enthält die Importversion, ein neuer Import macht ihn ungültig.
+Rückgabewerte sind einfache Dicts, damit andere Module keine Models brauchen.
+"""
+from functools import lru_cache
+
+from django.conf import settings
+
+from ..models import Cluster, ContentImport, GameSlot, Puzzle, Word
+
+
+def version() -> int:
+    return ContentImport.objects.order_by("-id").values_list("id", flat=True).first() or 0
+
+
+def invalidate() -> None:
+    _words.cache_clear()
+    _puzzles.cache_clear()
+    _clusters.cache_clear()
+
+
+@lru_cache(maxsize=4)
+def _words(ver: int) -> dict:
+    return {w["id"]: w for w in Word.objects.values()}
+
+
+@lru_cache(maxsize=4)
+def _puzzles(ver: int) -> dict:
+    return {p["id"]: p for p in Puzzle.objects.values()}
+
+
+@lru_cache(maxsize=4)
+def _clusters(ver: int) -> list:
+    playable = set(settings.PLAYABLE_GAMES)
+    out = []
+    for c in Cluster.objects.prefetch_related("slots__game"):
+        out.append({
+            "id": c.id, "level": c.level, "title": c.title, "blocks": c.blocks, "scenarios": c.scenarios,
+            "word_count": c.words.count(),
+            "slots": [{"id": s.id, "game": s.game_id, "name": s.game.name, "focus": s.focus, "tiers": s.tiers,
+                       "auto": s.game.auto, "ready": s.game_id in playable and bool(s.pool)} for s in c.slots.all()],
+        })
+    return out
+
+
+def words() -> dict:
+    return _words(version())
+
+
+def puzzles() -> dict:
+    return _puzzles(version())
+
+
+def clusters() -> list:
+    return _clusters(version())
+
+
+def cluster(cid: str) -> dict | None:
+    return next((c for c in clusters() if c["id"] == cid), None)
+
+
+def slot(slot_id: int) -> dict | None:
+    """Ein Spiel-Slot als Dict (inkl. Pool), oder None."""
+    s = GameSlot.objects.select_related("game").filter(id=slot_id).first()
+    if not s:
+        return None
+    return {"id": s.id, "cluster_id": s.cluster_id, "game": s.game_id, "name": s.game.name, "focus": s.focus,
+            "tiers": s.tiers, "params": s.params, "pool": s.pool, "extra": s.extra}

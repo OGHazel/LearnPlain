@@ -3,7 +3,7 @@ from django.contrib import admin, messages
 from django.contrib.auth import get_user_model
 from django.contrib.auth.admin import UserAdmin as BaseUserAdmin
 
-from . import services
+from .services import invitations
 
 User = get_user_model()
 admin.site.unregister(User)
@@ -43,8 +43,8 @@ class UserAdmin(BaseUserAdmin):
         return obj.has_usable_password()
 
     def _invite(self, request, user):
-        link = services.send_invite(user)
-        if services.smtp_configured() and user.email:
+        link = invitations.send_invite(user)
+        if invitations.smtp_configured() and user.email:
             self.message_user(request, f"Link an {user.email} geschickt.")
         else:
             self.message_user(request, f"Kein SMTP eingerichtet. Link für {user.username} (7 Tage gültig): {link}",
