@@ -6,11 +6,21 @@ from ..models import ReviewState
 from .srs import MASTERED_DAYS, schedule
 
 
-def record(user, item_kind: str, item_id: str, grade: int) -> dict:
-    st, _ = ReviewState.objects.get_or_create(user=user, item_kind=item_kind, item_id=item_id)
+RECOGNIZE, PRODUCE, RULE = ReviewState.RECOGNIZE, ReviewState.PRODUCE, ReviewState.RULE
+
+
+def record(user, item_kind: str, item_id: str, grade: int, skill: str = RECOGNIZE) -> dict:
+    st, _ = ReviewState.objects.get_or_create(user=user, item_kind=item_kind, item_id=item_id, skill=skill)
     schedule(st, grade)
     st.save()
     return {"item_id": st.item_id, "due": st.due, "interval": st.interval}
+
+
+def add_new(user, item_kind: str, item_id: str, skill: str, due) -> bool:
+    """Legt einen Lernstand an, falls es ihn noch nicht gibt. Vorhandene bleiben unverändert."""
+    _, created = ReviewState.objects.get_or_create(user=user, item_kind=item_kind, item_id=item_id, skill=skill,
+                                                   defaults={"due": due})
+    return created
 
 
 def due_ids(user, item_kind: str, candidates=None, limit: int = 50) -> list[str]:
@@ -26,7 +36,7 @@ def due_count(user) -> int:
 
 def word_intervals(user) -> dict[str, float]:
     """item_id -> Intervall in Tagen, für alle gesehenen Wörter."""
-    return dict(ReviewState.objects.filter(user=user, item_kind="word").values_list("item_id", "interval"))
+    return dict(ReviewState.objects.filter(user=user, item_kind="word", skill=RECOGNIZE).values_list("item_id", "interval"))
 
 
 def is_mastered(interval: float) -> bool:
