@@ -1,8 +1,72 @@
-"""Tagesplan: was heute dran ist."""
-from . import placement
+"""Tagesplan: was heute dran ist (Vorbild: planToday im Prototyp)."""
+from datetime import timedelta
+
+from apps.content.services import catalog
+
+from ..models import DayLog, LearnerProfile, LessonState
+from . import clock, reviews, vocab
+
+MAX_DUE_FOR_NEW = 45     # mehr fällige Karten: heute kein neuer Stoff
+NEW_WORDS_PER_DAY = 8
+WEEK_GOAL = 5
+CHAPTERS = {"lesson": ["neu", "practice", "apply"], "consolidate": ["practice", "apply"],
+            "review": ["practice", "apply"], "check": ["check"]}
+
+
+def next_lesson(user) -> dict | None:
+    done = set(LessonState.objects.filter(user=user).values_list("lesson_id", flat=True))
+    return next((L for L in catalog.lessons() if L["id"] not in done), None)
+
+
+def due_today(user) -> int:
+    return reviews.due_until(user, clock.day_offset(1)).count()
+
+
+def plan(user, profile) -> dict:
+    """Art der heutigen Sitzung mit Kapiteln; Grundlage für Anzeige und Sitzungsaufbau."""
+    due = due_today(user)
+    nxt = next_lesson(user)
+    kind, lesson = "review", None
+    if nxt is None and not profile.check_passed and profile.check_after and clock.today() >= profile.check_after:
+        kind, lesson = "check", catalog.checks()[0] if catalog.checks() else None
+    elif profile.consolidate and catalog.lesson(profile.consolidate):
+        kind, lesson = "consolidate", catalog.lesson(profile.consolidate)
+    elif nxt is not None and due <= MAX_DUE_FOR_NEW:
+        kind, lesson = "lesson", nxt
+    if kind == "check" and lesson is None:
+        kind = "review"
+    new_words = min(NEW_WORDS_PER_DAY, len(vocab.pending_words(user, lesson, catalog.lessons()))) if kind == "lesson" else 0
+    label = {
+        "lesson": lambda: f"{lesson.get('emoji', '')} {lesson['title']} · {new_words} neue Wörter",
+        "consolidate": lambda: f"🔧 Festigen: {lesson['title']}",
+        "check": lambda: f"🎯 {lesson['title']}",
+        "review": lambda: "🔁 Viele Wiederholungen – heute kein neuer Stoff" if due > MAX_DUE_FOR_NEW
+        else "🔁 Wiederholen und festigen",
+    }[kind]()
+    return {"kind": kind, "label": label.strip(), "due": due, "new_words": new_words,
+            "chapters": (["warm"] if due else []) + CHAPTERS[kind],
+            "lesson": {"id": lesson["id"], "title": lesson["title"], "emoji": lesson.get("emoji", "")} if lesson else None}
+
+
+def week(user) -> dict:
+    t = clock.today()
+    monday = t - timedelta(days=t.weekday())
+    days = [monday + timedelta(days=k) for k in range(7)]
+    learned = set(DayLog.objects.filter(user=user, day__in=days).values_list("day", flat=True))
+    return {"goal": WEEK_GOAL, "count": len(learned),
+            "days": [{"date": d.isoformat(), "learned": d in learned, "today": d == t} for d in days]}
 
 
 def today(user) -> dict:
-    if not placement.is_placed(user):
+    profile = LearnerProfile.objects.filter(user=user).first()
+    if profile is None:
         return {"needs_placement": True}
-    return {"needs_placement": False}
+    t = clock.today()
+    return {
+        "needs_placement": False,
+        "day_no": (t - profile.placed_on).days + 1,
+        "done": DayLog.objects.filter(user=user, day=t).exists(),
+        "week": week(user),
+        "plan": plan(user, profile),
+        "due_tomorrow": reviews.due_until(user, clock.day_offset(2)).count(),
+    }

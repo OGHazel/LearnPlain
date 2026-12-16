@@ -30,6 +30,11 @@ def due_ids(user, item_kind: str, candidates=None, limit: int = 50) -> list[str]
     return list(qs.values_list("item_id", flat=True)[:limit])
 
 
+def due_until(user, until):
+    """Lernstände, die vor `until` fällig sind (z. B. Beginn von morgen = heute fällig)."""
+    return ReviewState.objects.filter(user=user, due__lt=until)
+
+
 def due_count(user) -> int:
     return ReviewState.objects.filter(user=user, due__lte=timezone.now()).count()
 
