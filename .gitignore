@@ -8,3 +8,5 @@ node_modules/
 backend/staticfiles/
 voices/*
 !voices/.gitkeep
+secrets/
+.env.bak*
