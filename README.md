@@ -29,20 +29,34 @@ Schichten, Regeln und "neues Spiel hinzufügen": siehe [ARCHITECTURE.md](ARCHITE
 
 ## Start
 
-Voraussetzung: Docker mit Compose. Für den Aussprache-Dienst zusätzlich NVIDIA-Treiber und das
-NVIDIA Container Toolkit (unter Windows: Docker Desktop mit WSL2 und GPU-Unterstützung).
+Voraussetzung: Git und Docker mit Compose (Windows: Docker Desktop mit WSL2). Eine Grafikkarte
+braucht die App nicht.
 
 ```bash
 cp .env.example .env        # Passwörter und Secret Key setzen
 docker compose up -d --build
 ```
 
-Dann http://localhost:3000 öffnen und mit `APP_USER` / `APP_PASSWORD` aus der `.env` anmelden.
-Derselbe Benutzer kommt in den Admin: http://localhost:3000/admin/
+Das startet Datenbank, Backend und Frontend. Dann http://localhost:3000 öffnen und mit
+`APP_USER` / `APP_PASSWORD` aus der `.env` anmelden. Derselbe Benutzer kommt in den Admin:
+http://localhost:3000/admin/
 
-Beim Start des Backends laufen automatisch: Migrationen, Cache-Tabelle, Inhaltsimport, Benutzer
-anlegen. Der Aussprache-Dienst lädt beim ersten Start das Modell (mehrere hundert MB) in das
-Volume `hfcache`; danach geht es schnell.
+Beim Start des Backends laufen automatisch: Migrationen, Cache-Tabelle, Inhaltsimport,
+Admin-Konto anlegen.
+
+### Aussprache-Dienst (optional)
+
+Der Dienst für Ausspracheprüfung und Spracherkennung startet nur auf Wunsch:
+
+```bash
+# auf jedem Rechner (CPU)
+docker compose --profile speech up -d --build
+# mit NVIDIA-Karte (Treiber + NVIDIA Container Toolkit nötig)
+docker compose -f docker-compose.yml -f docker-compose.gpu.yml --profile speech up -d --build
+```
+
+Beim ersten Aufruf lädt er die Modelle (etwa 1,5–2 GB) in das Volume `hfcache`.
+Auf der CPU dauert eine Prüfung grob eine Sekunde pro Satz, auf der GPU deutlich weniger.
 
 ## Konten
 
