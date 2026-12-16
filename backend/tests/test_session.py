@@ -234,3 +234,10 @@ def test_order_tiles_keep_names_capitalized(db):
     from apps.learning.services import tasks
     task = {"ch": "practice", "type": "order", "item": {"w": ["¿Ana", "vive", "aquí?"], "de": "x", "code": "ORD"}}
     assert sorted(tasks.public(task)["item"]["tiles"]) == sorted(["Ana", "vive", "aquí"])
+
+
+def test_no_typing_help_in_check_mode(db):
+    from apps.learning.services import tasks
+    task = {"ch": "check", "type": "type", "test": True, "item": {"s": "___ libro", "a": ["el"], "code": "GEN", "rule": "r"}}
+    assert "help" not in tasks.public(task)["item"]
+    assert tasks.public({**task, "test": False})["item"]["help"] == {"first": "e", "len": 2}

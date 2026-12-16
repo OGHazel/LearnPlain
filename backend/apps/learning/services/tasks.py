@@ -58,7 +58,7 @@ def public(task: dict) -> dict:
         tiles = tiles_of(it.pop("w"))
         random.Random(" ".join(tiles)).shuffle(tiles)
         it["tiles"] = tiles
-    if t in ("type", "review", "vtype", "vsyn"):
+    if t in ("type", "review", "vtype", "vsyn") and not task.get("test"):   # Prüfung: ohne Hilfen
         exact = task["item"].get("accent") or task["item"]["a"][0]
         it["help"] = {"first": exact.lstrip("¿¡-")[:1], "len": len(exact)}
     out = {"ch": task["ch"], "type": t, "item": it}

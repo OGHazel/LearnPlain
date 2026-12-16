@@ -18,7 +18,7 @@ export function AccentBar({ insert }: { insert: (c: string) => void }) {
 
 /** Rückmeldung zur letzten Antwort. Bei falscher, abgeschlossener Aufgabe mit Weiter-Knopf. */
 export function FeedbackBox({ last, cont }: { last: AnswerResult | null; cont: () => void }) {
-  if (!last) return null;
+  if (!last || last.ok === null) return null;
   const f = last.feedback;
   const cls = last.ok === true ? (f.accent ? "hint" : "ok") : last.done ? "bad" : "hint";
   return (
