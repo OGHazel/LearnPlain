@@ -1,0 +1,1159 @@
+{
+ "cl": "A1-K2",
+ "lessons": [
+  {
+   "id": "L03",
+   "block": 0,
+   "title": "Präsens der -ar-Verben",
+   "emoji": "🗣️",
+   "can": "Ich kann erzählen, was ich an einem normalen Tag mache.",
+   "merk": {
+    "f": "-ar: o · as · a · amos · áis · an",
+    "b": "Die Endung ist das Pronomen – darum fällt „yo“ weg."
+   },
+   "words": [
+    "hablar",
+    "trabajar",
+    "estudiar",
+    "empezar",
+    "terminar",
+    "bailar",
+    "cantar",
+    "cocina",
+    "cocinar",
+    "companero_de_piso",
+    "comprar",
+    "ensenar",
+    "escuchar",
+    "fruta",
+    "hermano",
+    "hijo",
+    "idioma",
+    "libro",
+    "madre",
+    "a_mediodia",
+    "musica",
+    "padre",
+    "pan",
+    "radio",
+    "universidad"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Stamm + Endung:"
+      ],
+      [
+       "",
+       " habl-ar → habl- + Endung."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Person"
+       ]
+      ],
+      [
+       [
+        "",
+        "hablar"
+       ]
+      ],
+      [
+       [
+        "",
+        "trabajar"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "yo"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablo"
+        ]
+       ],
+       [
+        [
+         "",
+         "trabajo"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "tú"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablas"
+        ]
+       ],
+       [
+        [
+         "",
+         "trabajas"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "él / ella / usted"
+        ]
+       ],
+       [
+        [
+         "",
+         "habla"
+        ]
+       ],
+       [
+        [
+         "",
+         "trabaja"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "nosotros"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablamos"
+        ]
+       ],
+       [
+        [
+         "",
+         "trabajamos"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "vosotros"
+        ]
+       ],
+       [
+        [
+         "",
+         "habláis"
+        ]
+       ],
+       [
+        [
+         "",
+         "trabajáis"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "ellos / ustedes"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablan"
+        ]
+       ],
+       [
+        [
+         "",
+         "trabajan"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Deutsch braucht das Pronomen („ich arbeite“). Im Spanischen zeigt die Endung die Person: "
+      ],
+      [
+       "i",
+       "Trabajo en Berlín."
+      ],
+      [
+       "",
+       " „Yo“ nur zur Betonung."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Häufige -ar-Verben:"
+      ],
+      [
+       "",
+       " trabajar, estudiar, cocinar, escuchar, tomar, comprar, llegar."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Me llamo Ana. Trabajo en un hotel y estudio inglés. Mi hermano cocina muy bien. Los domingos compramos pan y tomamos café.",
+    "targets": [
+     "llamo",
+     "trabajo",
+     "estudio",
+     "cocina",
+     "compramos",
+     "tomamos"
+    ],
+    "q": {
+     "q": "Wer kauft sonntags Brot?",
+     "o": [
+      "ich",
+      "wir",
+      "mein Bruder"
+     ],
+     "a": 1,
+     "why": "compramos: -amos = wir."
+    }
+   },
+   "choice": [
+    {
+     "s": "Trabajas mucho.",
+     "q": "Wer arbeitet viel?",
+     "o": [
+      "ich",
+      "du",
+      "er"
+     ],
+     "a": 1,
+     "code": "PER",
+     "why": "-as = du."
+    },
+    {
+     "s": "Cocinamos en casa.",
+     "q": "Wer kocht?",
+     "o": [
+      "wir",
+      "ihr",
+      "sie (Plural)"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "-amos = wir."
+    },
+    {
+     "s": "Estudian alemán.",
+     "q": "Wer lernt Deutsch?",
+     "o": [
+      "ich",
+      "wir",
+      "sie (Plural)"
+     ],
+     "a": 2,
+     "code": "PER",
+     "why": "-an = sie (Plural) oder ustedes."
+    },
+    {
+     "s": "Hablo con Ana.",
+     "q": "Wer spricht mit Ana?",
+     "o": [
+      "ich",
+      "Ana",
+      "er"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "-o = ich."
+    },
+    {
+     "s": "¿Escucha música?",
+     "q": "Wer hört Musik?",
+     "o": [
+      "du",
+      "er / sie / Sie",
+      "wir"
+     ],
+     "a": 1,
+     "code": "PER",
+     "why": "-a = er, sie oder Sie (usted)."
+    }
+   ],
+   "type": [
+    {
+     "s": "(yo) ___ en una oficina.",
+     "h": "trabajar",
+     "a": [
+      "trabajo"
+     ],
+     "code": "PER",
+     "rule": "yo → -o."
+    },
+    {
+     "s": "(nosotros) ___ español.",
+     "h": "estudiar",
+     "a": [
+      "estudiamos"
+     ],
+     "code": "PER",
+     "rule": "nosotros → -amos."
+    },
+    {
+     "s": "(tú) ___ muy bien.",
+     "h": "cocinar",
+     "a": [
+      "cocinas"
+     ],
+     "code": "PER",
+     "rule": "tú → -as."
+    },
+    {
+     "s": "(ellos) ___ tres idiomas.",
+     "h": "hablar",
+     "a": [
+      "hablan"
+     ],
+     "code": "PER",
+     "rule": "ellos → -an."
+    },
+    {
+     "s": "(ella) ___ la radio.",
+     "h": "escuchar",
+     "a": [
+      "escucha"
+     ],
+     "code": "PER",
+     "rule": "ella → -a."
+    },
+    {
+     "s": "(nosotros) ___ toda la noche.",
+     "h": "bailar – neues Verb!",
+     "a": [
+      "bailamos"
+     ],
+     "code": "PER",
+     "rule": "Gleiche Endungen wie bei hablar: nosotros → -amos.",
+     "pattern": true
+    },
+    {
+     "s": "(tú) ___ muy bien.",
+     "h": "cantar – neues Verb!",
+     "a": [
+      "cantas"
+     ],
+     "code": "PER",
+     "rule": "tú → -as, wie bei hablas.",
+     "pattern": true
+    }
+   ],
+   "order": [
+    {
+     "w": [
+      "Mi",
+      "hermano",
+      "habla",
+      "tres",
+      "idiomas."
+     ],
+     "de": "Mein Bruder spricht drei Sprachen.",
+     "code": "ORD",
+     "tip": "Subjekt – Verb – Objekt wie im Deutschen."
+    },
+    {
+     "w": [
+      "Los",
+      "sábados",
+      "compramos",
+      "fruta."
+     ],
+     "de": "Samstags kaufen wir Obst.",
+     "code": "ORD",
+     "tip": "Kein „nosotros“ nötig – die Endung reicht."
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Mis amigos ___ español.",
+     "o": [
+      "habla",
+      "hablan"
+     ],
+     "a": 1,
+     "code": "PER",
+     "why": "mis amigos = ellos → -an."
+    },
+    {
+     "s": "___ ciudad es bonita.",
+     "o": [
+      "El",
+      "La"
+     ],
+     "a": 1,
+     "code": "GEN",
+     "why": "-dad → feminin."
+    },
+    {
+     "s": "Compro dos libros ___.",
+     "o": [
+      "nuevo",
+      "nuevos"
+     ],
+     "a": 1,
+     "code": "GEN",
+     "why": "libros: maskulin Plural."
+    },
+    {
+     "s": "¿Tú ___ en casa?",
+     "o": [
+      "cocinas",
+      "cocina"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "tú → -as."
+    }
+   ],
+   "read": {
+    "title": "La familia García",
+    "text": "Los García viven en Sevilla. El padre trabaja en un banco y la madre enseña música. Sus hijos estudian en la universidad. Los domingos todos cocinan y escuchan la radio.",
+    "q": [
+     {
+      "q": "¿Dónde trabaja el padre?",
+      "o": [
+       "en un banco",
+       "en un hotel",
+       "en la universidad"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué hacen los domingos?",
+      "o": [
+       "estudian",
+       "cocinan",
+       "trabajan"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Was machst du an einem normalen Tag? Schreibe 3–5 Sätze mit -ar-Verben – ohne „yo“.",
+    "minSent": 3,
+    "req": [
+     {
+      "label": "-ar-Verb in der Ich-Form",
+      "re": "\\b(trabajo|estudio|cocino|escucho|hablo|tomo|llego|compro|ceno|desayuno|miro|camino|descanso|limpio|preparo)\\b"
+     },
+     {
+      "label": "kein unnötiges „yo“",
+      "re": "\\byo\\b",
+      "neg": true
+     }
+    ],
+    "model": "Por la mañana tomo café. Trabajo en una oficina en el centro. A mediodía hablo con mis compañeros. Por la tarde cocino y escucho música.",
+    "codes": [
+     "PER",
+     "GEN",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "p": "(nosotros) trabajar → ?",
+     "a": [
+      "trabajamos"
+     ],
+     "code": "PER"
+    },
+    {
+     "p": "(tú) hablar → ?",
+     "a": [
+      "hablas"
+     ],
+     "code": "PER"
+    },
+    {
+     "p": "(ellos) estudiar → ?",
+     "a": [
+      "estudian"
+     ],
+     "code": "PER"
+    },
+    {
+     "p": "Wir kaufen Brot. → ?",
+     "a": [
+      "compramos pan"
+     ],
+     "code": "PER"
+    },
+    {
+     "p": "Formel: -ar · nosotros → Endung?",
+     "a": [
+      "-amos",
+      "amos"
+     ],
+     "code": "PER"
+    },
+    {
+     "vars": [
+      [
+       "(ellos) trabajar → ?",
+       "trabajan"
+      ],
+      [
+       "(ellos) cocinar → ?",
+       "cocinan"
+      ],
+      [
+       "(ellos) bailar → ?",
+       "bailan"
+      ]
+     ],
+     "code": "PER"
+    }
+   ],
+   "fast": [
+    [
+     "(nosotros) ___",
+     [
+      "trabajamos",
+      "trabajan"
+     ],
+     0
+    ],
+    [
+     "(tú) ___",
+     [
+      "hablas",
+      "habla"
+     ],
+     0
+    ],
+    [
+     "(ellos) ___",
+     [
+      "estudian",
+      "estudiamos"
+     ],
+     0
+    ],
+    [
+     "(yo) ___",
+     [
+      "cocino",
+      "cocina"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Sevilla"
+   ],
+   "cluster": "A1-K2"
+  },
+  {
+   "id": "L04",
+   "block": 1,
+   "title": "Präsens der -er- und -ir-Verben",
+   "emoji": "📗",
+   "can": "Ich kann sagen, was ich esse und trinke und wo ich wohne.",
+   "merk": {
+    "f": "-er: o · es · e · emos · éis · en-ir: o · es · e · imos · ís · en",
+    "b": "-er und -ir sind Zwillinge 👯 – nur bei nosotros und vosotros verschieden."
+   },
+   "words": [
+    "comer",
+    "beber",
+    "leer",
+    "vivir",
+    "escribir",
+    "abrir",
+    "tener",
+    "vaso",
+    "leche",
+    "aprender",
+    "articulo",
+    "cocina",
+    "hermano",
+    "libro",
+    "a_mediodia",
+    "paella",
+    "pan",
+    "pareja",
+    "periodico",
+    "persona",
+    "vender"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Gleiche Logik wie bei -ar:"
+      ],
+      [
+       "",
+       " Stamm + Endung. Nur der Vokal der Endung ändert sich."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Person"
+       ]
+      ],
+      [
+       [
+        "",
+        "comer"
+       ]
+      ],
+      [
+       [
+        "",
+        "vivir"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "yo"
+        ]
+       ],
+       [
+        [
+         "",
+         "como"
+        ]
+       ],
+       [
+        [
+         "",
+         "vivo"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "tú"
+        ]
+       ],
+       [
+        [
+         "",
+         "comes"
+        ]
+       ],
+       [
+        [
+         "",
+         "vives"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "él / ella / usted"
+        ]
+       ],
+       [
+        [
+         "",
+         "come"
+        ]
+       ],
+       [
+        [
+         "",
+         "vive"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "nosotros"
+        ]
+       ],
+       [
+        [
+         "",
+         "comemos"
+        ]
+       ],
+       [
+        [
+         "",
+         "vivimos"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "vosotros"
+        ]
+       ],
+       [
+        [
+         "",
+         "coméis"
+        ]
+       ],
+       [
+        [
+         "",
+         "vivís"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "ellos / ustedes"
+        ]
+       ],
+       [
+        [
+         "",
+         "comen"
+        ]
+       ],
+       [
+        [
+         "",
+         "viven"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Deutsch hat für fast alle Verben dieselben Endungen (-e, -st, -t, -en). Spanisch hat drei Familien – aber ein einziges Muster."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Häufige Verben:"
+      ],
+      [
+       "",
+       " comer, beber, leer, aprender, vender · vivir, escribir, abrir, recibir."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Vivo en Valencia y aprendo español. Por la mañana leo el periódico y bebo café. Mis amigos escriben mensajes y comen paella los domingos.",
+    "targets": [
+     "vivo",
+     "aprendo",
+     "leo",
+     "bebo",
+     "escriben",
+     "comen"
+    ],
+    "q": {
+     "q": "Welche Endung haben -er- und -ir-Verben bei „ellos“?",
+     "o": [
+      "-en",
+      "-an",
+      "-in"
+     ],
+     "a": 0,
+     "why": "comen, escriben – beide enden auf -en."
+    }
+   },
+   "choice": [
+    {
+     "s": "Comemos a las dos.",
+     "q": "Wer isst um zwei?",
+     "o": [
+      "ich",
+      "wir",
+      "sie (Plural)"
+     ],
+     "a": 1,
+     "code": "PER",
+     "why": "-emos = wir."
+    },
+    {
+     "s": "¿Vives en Berlín?",
+     "q": "Wer wohnt in Berlin?",
+     "o": [
+      "ich",
+      "du",
+      "er"
+     ],
+     "a": 1,
+     "code": "PER",
+     "why": "-es = du."
+    },
+    {
+     "s": "Escriben un libro.",
+     "q": "Wer schreibt ein Buch?",
+     "o": [
+      "wir",
+      "ihr",
+      "sie (Plural)"
+     ],
+     "a": 2,
+     "code": "PER",
+     "why": "-en = sie (Plural)."
+    },
+    {
+     "s": "Bebo agua.",
+     "q": "Wer trinkt Wasser?",
+     "o": [
+      "ich",
+      "er",
+      "du"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "-o = ich – bei allen drei Familien."
+    },
+    {
+     "s": "Lee mucho.",
+     "q": "Wer liest viel?",
+     "o": [
+      "du",
+      "er / sie / Sie",
+      "wir"
+     ],
+     "a": 1,
+     "code": "PER",
+     "why": "-e = er, sie oder Sie."
+    }
+   ],
+   "type": [
+    {
+     "s": "(nosotros) ___ a las dos.",
+     "h": "comer",
+     "a": [
+      "comemos"
+     ],
+     "code": "PER",
+     "rule": "-er, nosotros → -emos."
+    },
+    {
+     "s": "(nosotros) ___ en Valencia.",
+     "h": "vivir",
+     "a": [
+      "vivimos"
+     ],
+     "code": "PER",
+     "rule": "-ir, nosotros → -imos. Das ist der einzige Unterschied zu -er (neben vosotros)."
+    },
+    {
+     "s": "(tú) ___ mucho café.",
+     "h": "beber",
+     "a": [
+      "bebes"
+     ],
+     "code": "PER",
+     "rule": "tú → -es."
+    },
+    {
+     "s": "(ellos) ___ un correo.",
+     "h": "escribir",
+     "a": [
+      "escriben"
+     ],
+     "code": "PER",
+     "rule": "ellos → -en."
+    },
+    {
+     "s": "(yo) ___ mi coche.",
+     "h": "vender – neues Verb!",
+     "a": [
+      "vendo"
+     ],
+     "code": "PER",
+     "rule": "yo → -o, wie immer.",
+     "pattern": true
+    },
+    {
+     "s": "(nosotros) ___ la puerta.",
+     "h": "abrir – neues Verb!",
+     "a": [
+      "abrimos"
+     ],
+     "code": "PER",
+     "rule": "-ir, nosotros → -imos.",
+     "pattern": true
+    },
+    {
+     "s": "(ella) ___ inglés.",
+     "h": "aprender – neues Verb!",
+     "a": [
+      "aprende"
+     ],
+     "code": "PER",
+     "rule": "-er, ella → -e.",
+     "pattern": true
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Nosotros ___ en Madrid.",
+     "o": [
+      "vivimos",
+      "vivemos"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "-ir → -imos."
+    },
+    {
+     "s": "Ellos ___ español.",
+     "o": [
+      "hablan",
+      "hablen"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "-ar → -an."
+    },
+    {
+     "s": "Tú ___ mucho.",
+     "o": [
+      "lees",
+      "leas"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "-er, tú → -es."
+    },
+    {
+     "s": "Mi hermana ___ en un banco.",
+     "o": [
+      "trabaja",
+      "trabaje"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "-ar, ella → -a."
+    },
+    {
+     "s": "Nosotros ___ paella.",
+     "o": [
+      "comemos",
+      "comimos"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "Präsens, -er → -emos."
+    }
+   ],
+   "read": {
+    "title": "Un piso compartido",
+    "text": "En el piso de Marta viven tres personas. Marta escribe artículos para un periódico. Pablo aprende alemán y lee mucho. Por la noche todos comen en la cocina y beben un poco de vino.",
+    "q": [
+     {
+      "q": "¿Qué hace Marta?",
+      "o": [
+       "escribe artículos",
+       "aprende alemán",
+       "vende pan"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Dónde comen por la noche?",
+      "o": [
+       "en la cocina",
+       "en un bar",
+       "en la oficina"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Was isst und trinkst du normalerweise, und wo wohnst du? 3–5 Sätze mit -er- und -ir-Verben.",
+    "minSent": 3,
+    "req": [
+     {
+      "label": "-er/-ir-Verb in der Ich-Form",
+      "re": "\\b(como|bebo|leo|aprendo|vivo|escribo|vendo|abro|recibo)\\b"
+     },
+     {
+      "label": "ein -ir-Verb",
+      "re": "\\b(vivo|escribo|abro|recibo)\\b"
+     }
+    ],
+    "model": "Vivo en Hamburgo con mi pareja. Por la mañana bebo café y como pan. A mediodía como en la oficina. Por la noche leo un libro o escribo mensajes.",
+    "codes": [
+     "PER",
+     "GEN",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "vars": [
+      [
+       "(nosotros) comer → ?",
+       "comemos"
+      ],
+      [
+       "(nosotros) beber → ?",
+       "bebemos"
+      ],
+      [
+       "(nosotros) leer → ?",
+       "leemos"
+      ]
+     ],
+     "code": "PER"
+    },
+    {
+     "vars": [
+      [
+       "(nosotros) vivir → ?",
+       "vivimos"
+      ],
+      [
+       "(nosotros) escribir → ?",
+       "escribimos"
+      ],
+      [
+       "(nosotros) abrir → ?",
+       "abrimos"
+      ]
+     ],
+     "code": "PER"
+    },
+    {
+     "p": "Formel: -ir · nosotros → Endung?",
+     "a": [
+      "-imos",
+      "imos"
+     ],
+     "code": "PER"
+    },
+    {
+     "p": "Formel: -er · ellos → Endung?",
+     "a": [
+      "-en",
+      "en"
+     ],
+     "code": "PER"
+    },
+    {
+     "p": "Ich wohne in Berlin. → ?",
+     "a": [
+      "vivo en berlín",
+      "vivo en berlin"
+     ],
+     "accent": "vivo en berlín",
+     "code": "PER"
+    }
+   ],
+   "fast": [
+    [
+     "(nosotros) ___ (vivir)",
+     [
+      "vivimos",
+      "vivemos"
+     ],
+     0
+    ],
+    [
+     "(ellos) ___ (comer)",
+     [
+      "comen",
+      "coman"
+     ],
+     0
+    ],
+    [
+     "(tú) ___ (leer)",
+     [
+      "lees",
+      "lee"
+     ],
+     0
+    ],
+    [
+     "(yo) ___ (beber)",
+     [
+      "bebo",
+      "bebe"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Berlin",
+    "Marta"
+   ],
+   "cluster": "A1-K2"
+  }
+ ]
+}

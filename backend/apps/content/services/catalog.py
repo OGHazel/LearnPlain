@@ -8,7 +8,7 @@ from functools import lru_cache
 
 from django.conf import settings
 
-from ..models import Cluster, ContentImport, GameSlot, Puzzle, Word
+from ..models import Cluster, ContentImport, GameSlot, Lesson, PlacementItem, Puzzle, Word
 
 
 def version() -> int:
@@ -19,6 +19,7 @@ def invalidate() -> None:
     _words.cache_clear()
     _puzzles.cache_clear()
     _clusters.cache_clear()
+    _lessons.cache_clear()
 
 
 @lru_cache(maxsize=4)
@@ -43,6 +44,39 @@ def _clusters(ver: int) -> list:
                        "auto": s.game.auto, "ready": s.game_id in playable and bool(s.pool)} for s in c.slots.all()],
         })
     return out
+
+
+@lru_cache(maxsize=4)
+def _lessons(ver: int) -> dict:
+    out = {"lesson": [], "check": {}, "placement": [p.data for p in PlacementItem.objects.all()]}
+    for L in Lesson.objects.all():
+        d = {**L.data, "id": L.id, "cluster": L.cluster_id, "block": L.block, "order": L.order}
+        if L.kind == "check":
+            out["check"][L.id] = d
+        else:
+            out["lesson"].append(d)
+    return out
+
+
+def lessons() -> list:
+    """Alle Lektionen in Kursreihenfolge."""
+    return _lessons(version())["lesson"]
+
+
+def lesson(lid: str) -> dict | None:
+    return next((x for x in lessons() if x["id"] == lid), None)
+
+
+def placement() -> list:
+    return _lessons(version())["placement"]
+
+
+def check(cid: str) -> dict | None:
+    return _lessons(version())["check"].get(cid)
+
+
+def checks() -> list:
+    return list(_lessons(version())["check"].values())
 
 
 def words() -> dict:

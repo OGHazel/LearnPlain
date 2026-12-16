@@ -7,7 +7,7 @@ from pathlib import Path
 
 from django.db import transaction
 
-from ..models import Cluster, ContentImport, GameSlot, GameType, Puzzle, Text, Word
+from ..models import Cluster, ContentImport, GameSlot, GameType, Lesson, PlacementItem, Puzzle, Text, Word
 from . import catalog
 
 WORD_FIELDS = {"id", "es", "de", "wt", "g", "kind", "scen", "ex", "ff", "mn", "e", "cl", "lvl"}
@@ -38,8 +38,8 @@ def import_all(root: Path, warn=print) -> dict:
         raise ImportError_(f"Kein content-Ordner unter {root}")
     clusters = _read(root / "clusters.json")["clusters"]
     games = _read(root / "games.json")
-    stats = {"clusters": 0, "words": 0, "texts": 0, "puzzles": 0, "slots": 0}
-    keep = {"cl": [], "w": [], "t": [], "p": []}
+    stats = {"clusters": 0, "words": 0, "texts": 0, "puzzles": 0, "slots": 0, "lessons": 0}
+    keep = {"cl": [], "w": [], "t": [], "p": [], "l": []}
 
     for order, c in enumerate(clusters):
         Cluster.objects.update_or_create(id=c["id"], defaults=dict(
@@ -69,6 +69,20 @@ def import_all(root: Path, warn=print) -> dict:
                 keep["p"].append(p["id"])
                 stats["puzzles"] += 1
 
+        if (folder / "lessons.json").exists():
+            les = _read(folder / "lessons.json")
+            for L in les.get("lessons", []) + ([{**les["check"], "kind": "check"}] if les.get("check") else []):
+                Lesson.objects.update_or_create(id=L["id"], defaults=dict(
+                    cluster_id=c["id"], order=len(keep["l"]), kind=L.get("kind", "lesson"), block=L.get("block"),
+                    title=L["title"], data=L))
+                keep["l"].append(L["id"])
+                stats["lessons"] += 1
+
+    PlacementItem.objects.all().delete()   # abgeleitet, einfach neu anlegen
+    if (root / "placement.json").exists():
+        PlacementItem.objects.bulk_create(
+            [PlacementItem(order=i, data=it) for i, it in enumerate(_read(root / "placement.json")["items"])])
+
     for g in games["games"]:
         GameType.objects.update_or_create(id=g["id"], defaults=dict(
             name=g["name"], skill=g["skill"], input=g["input"], auto=g["auto"],
@@ -89,6 +103,7 @@ def import_all(root: Path, warn=print) -> dict:
     Word.objects.exclude(id__in=keep["w"]).delete()
     Text.objects.exclude(id__in=keep["t"]).delete()
     Puzzle.objects.exclude(id__in=keep["p"]).delete()
+    Lesson.objects.exclude(id__in=keep["l"]).delete()
     Cluster.objects.exclude(id__in=keep["cl"]).delete()
     stats["clusters"] = len(keep["cl"])
     ContentImport.objects.create(stats=stats)

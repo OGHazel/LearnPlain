@@ -1,0 +1,981 @@
+{
+ "cl": "A1-K1",
+ "lessons": [
+  {
+   "id": "L01",
+   "block": 0,
+   "title": "Artikel und Genus",
+   "emoji": "🏷️",
+   "can": "Ich kann sagen, was es in meiner Straße gibt.",
+   "merk": {
+    "f": "-o, -l, -r → meist el · -a, -ción, -dad → meist la",
+    "b": "Am Tag (el día) hatte ich ein Problem (el problema) mit der Hand (la mano) – die drei Ausnahmen in einem Satz."
+   },
+   "words": [
+    "mesa",
+    "dia",
+    "armario",
+    "bar",
+    "calle",
+    "cama",
+    "cancion",
+    "cerca",
+    "coche",
+    "estar",
+    "farmacia",
+    "grande",
+    "habitacion",
+    "libro",
+    "llamar",
+    "lampara",
+    "mano",
+    "nuevo",
+    "ordenador",
+    "parque",
+    "pequeno",
+    "problema",
+    "supermercado",
+    "viejo"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Jedes spanische Nomen ist maskulin oder feminin."
+      ],
+      [
+       "",
+       " Ein Neutrum gibt es nicht."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [],
+      [
+       [
+        "",
+        "maskulin"
+       ]
+      ],
+      [
+       [
+        "",
+        "feminin"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "bestimmt"
+        ]
+       ],
+       [
+        [
+         "",
+         "el libro"
+        ]
+       ],
+       [
+        [
+         "",
+         "la mesa"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "unbestimmt"
+        ]
+       ],
+       [
+        [
+         "",
+         "un libro"
+        ]
+       ],
+       [
+        [
+         "",
+         "una mesa"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Faustregeln:"
+      ],
+      [
+       "",
+       " -o → meist maskulin (el libro) · -a → meist feminin (la casa) · -ción, -dad → feminin (la canción, la ciudad)."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Ausnahmen:"
+      ],
+      [
+       "",
+       " el día, el problema, el mapa, la mano."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Das deutsche Genus hilft nicht. "
+      ],
+      [
+       "i",
+       "Der"
+      ],
+      [
+       "",
+       " Tisch → "
+      ],
+      [
+       "i",
+       "la"
+      ],
+      [
+       "",
+       " mesa, "
+      ],
+      [
+       "i",
+       "das"
+      ],
+      [
+       "",
+       " Auto → "
+      ],
+      [
+       "i",
+       "el"
+      ],
+      [
+       "",
+       " coche. Lerne jedes Nomen mit Artikel."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Beispiele:"
+      ],
+      [
+       "",
+       " Hay un bar. El bar es pequeño. (erst un/una, danach el/la)"
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "En mi calle hay un supermercado, un bar y una farmacia. El bar es pequeño y la farmacia es nueva. También hay un parque.",
+    "targets": [
+     "el",
+     "la",
+     "un",
+     "una"
+    ],
+    "q": {
+     "q": "Welcher Artikel steht vor einem femininen Nomen, das zum ersten Mal genannt wird?",
+     "o": [
+      "una",
+      "la",
+      "el"
+     ],
+     "a": 0,
+     "why": "Beim ersten Nennen unbestimmt: una farmacia. Danach bestimmt: la farmacia."
+    }
+   },
+   "choice": [
+    {
+     "s": "mesa (Tisch)",
+     "q": "el oder la?",
+     "o": [
+      "el",
+      "la"
+     ],
+     "a": 1,
+     "code": "GEN",
+     "why": "-a → meist feminin."
+    },
+    {
+     "s": "coche (Auto)",
+     "q": "el oder la?",
+     "o": [
+      "el",
+      "la"
+     ],
+     "a": 0,
+     "code": "GEN",
+     "why": "Bei -e hilft keine Regel: el coche merken."
+    },
+    {
+     "s": "ciudad (Stadt)",
+     "q": "el oder la?",
+     "o": [
+      "el",
+      "la"
+     ],
+     "a": 1,
+     "code": "GEN",
+     "why": "-dad → feminin."
+    },
+    {
+     "s": "problema (Problem)",
+     "q": "el oder la?",
+     "o": [
+      "el",
+      "la"
+     ],
+     "a": 0,
+     "code": "GEN",
+     "why": "Ausnahme: el problema, obwohl es auf -a endet."
+    },
+    {
+     "s": "mano (Hand)",
+     "q": "el oder la?",
+     "o": [
+      "el",
+      "la"
+     ],
+     "a": 1,
+     "code": "GEN",
+     "why": "Ausnahme: la mano, obwohl es auf -o endet."
+    },
+    {
+     "s": "canción (Lied)",
+     "q": "el oder la?",
+     "o": [
+      "el",
+      "la"
+     ],
+     "a": 1,
+     "code": "GEN",
+     "why": "-ción → feminin."
+    }
+   ],
+   "type": [
+    {
+     "s": "___ libro",
+     "h": "bestimmter Artikel",
+     "a": [
+      "el"
+     ],
+     "code": "GEN",
+     "rule": "-o → maskulin → el."
+    },
+    {
+     "s": "___ ciudad",
+     "h": "bestimmter Artikel",
+     "a": [
+      "la"
+     ],
+     "code": "GEN",
+     "rule": "-dad → feminin → la."
+    },
+    {
+     "s": "___ problema",
+     "h": "bestimmter Artikel",
+     "a": [
+      "el"
+     ],
+     "code": "GEN",
+     "rule": "Ausnahme: el problema."
+    },
+    {
+     "s": "___ canción",
+     "h": "unbestimmter Artikel",
+     "a": [
+      "una"
+     ],
+     "code": "GEN",
+     "rule": "-ción → feminin → una."
+    },
+    {
+     "s": "___ día",
+     "h": "unbestimmter Artikel",
+     "a": [
+      "un"
+     ],
+     "code": "GEN",
+     "rule": "Ausnahme: el día → un día."
+    }
+   ],
+   "mixed": [
+    {
+     "s": "En mi calle hay ___ bar.",
+     "o": [
+      "un",
+      "el"
+     ],
+     "a": 0,
+     "r": [
+      "1️⃣ erstes Nennen",
+      "👀 schon bekannt"
+     ],
+     "ra": 0,
+     "code": "GEN"
+    },
+    {
+     "s": "___ bar se llama Pepe.",
+     "o": [
+      "Un",
+      "El"
+     ],
+     "a": 1,
+     "r": [
+      "1️⃣ erstes Nennen",
+      "👀 schon bekannt"
+     ],
+     "ra": 1,
+     "code": "GEN"
+    },
+    {
+     "s": "Hay ___ problema con el coche.",
+     "o": [
+      "un",
+      "una"
+     ],
+     "a": 0,
+     "r": [
+      "Ausnahme (maskulin trotz -a)",
+      "Regel -a = feminin"
+     ],
+     "ra": 0,
+     "code": "GEN"
+    },
+    {
+     "s": "¿Dónde está ___ mano?",
+     "o": [
+      "el",
+      "la"
+     ],
+     "a": 1,
+     "r": [
+      "Ausnahme (feminin trotz -o)",
+      "Regel -o = maskulin"
+     ],
+     "ra": 0,
+     "code": "GEN"
+    }
+   ],
+   "read": {
+    "title": "La habitación de Lucía",
+    "text": "Lucía tiene una habitación pequeña. Hay una cama, una mesa y un armario. En la mesa hay un ordenador y una lámpara. El armario es viejo, pero la cama es nueva.",
+    "q": [
+     {
+      "q": "¿Qué hay en la mesa?",
+      "o": [
+       "un ordenador y una lámpara",
+       "una cama",
+       "un armario"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Cómo es el armario?",
+      "o": [
+       "nuevo",
+       "viejo",
+       "grande"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Was gibt es in deiner Straße oder deinem Viertel? Schreibe 3–5 Sätze mit „hay“ + un/una und danach el/la.",
+    "minSent": 3,
+    "req": [
+     {
+      "label": "„hay“ benutzt",
+      "re": "\\bhay\\b"
+     },
+     {
+      "label": "un/una benutzt",
+      "re": "\\b(un|una)\\b"
+     },
+     {
+      "label": "el/la benutzt",
+      "re": "\\b(el|la)\\b"
+     }
+    ],
+    "model": "En mi calle hay un supermercado y una farmacia. El supermercado es grande. También hay un parque. La farmacia está cerca del parque.",
+    "codes": [
+     "GEN",
+     "ORT",
+     "LEX"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Tisch → ?",
+     "a": [
+      "la mesa"
+     ],
+     "code": "GEN"
+    },
+    {
+     "p": "Auto → ?",
+     "a": [
+      "el coche"
+     ],
+     "code": "GEN"
+    },
+    {
+     "p": "Problem → ?",
+     "a": [
+      "el problema"
+     ],
+     "code": "GEN"
+    },
+    {
+     "p": "Stadt → ?",
+     "a": [
+      "la ciudad"
+     ],
+     "code": "GEN"
+    },
+    {
+     "p": "Hand → ?",
+     "a": [
+      "la mano"
+     ],
+     "code": "GEN"
+    },
+    {
+     "p": "Formel: Endung -dad / -ción → Artikel?",
+     "a": [
+      "la"
+     ],
+     "code": "GEN"
+    }
+   ],
+   "fast": [
+    [
+     "___ mesa",
+     [
+      "el",
+      "la"
+     ],
+     1
+    ],
+    [
+     "___ libro",
+     [
+      "el",
+      "la"
+     ],
+     0
+    ],
+    [
+     "___ ciudad",
+     [
+      "el",
+      "la"
+     ],
+     1
+    ],
+    [
+     "___ día",
+     [
+      "el",
+      "la"
+     ],
+     0
+    ],
+    [
+     "___ canción",
+     [
+      "el",
+      "la"
+     ],
+     1
+    ],
+    [
+     "___ problema",
+     [
+      "el",
+      "la"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Pepe"
+   ],
+   "cluster": "A1-K1"
+  },
+  {
+   "id": "L02",
+   "block": 0,
+   "title": "Plural und Adjektive",
+   "emoji": "🎨",
+   "can": "Ich kann Dinge mit Farbe und Größe beschreiben – auch im Plural.",
+   "merk": {
+    "f": "Nomen + Adjektiv: gleiches Genus, gleiche Zahl · Vokal + s, Konsonant + es",
+    "b": "Das Adjektiv ist der Schatten des Nomens 👥: Es läuft hinterher und zieht sich genauso an."
+   },
+   "words": [
+    "blanco",
+    "azul",
+    "bar",
+    "bonito",
+    "cama",
+    "casa",
+    "coche",
+    "color",
+    "dulce",
+    "estar",
+    "flor",
+    "fresco",
+    "fruta",
+    "gato",
+    "grande",
+    "habitacion",
+    "largo",
+    "libro",
+    "mano",
+    "mercado",
+    "negro",
+    "nuevo",
+    "pared",
+    "pequeno",
+    "pescado",
+    "planta",
+    "problema",
+    "rojo",
+    "silla",
+    "simpatico",
+    "vendedor",
+    "ventana",
+    "verde",
+    "verdura",
+    "viejo"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Plural:"
+      ],
+      [
+       "",
+       " Vokal + s (casa → casas) · Konsonant + es (ciudad → ciudades). Artikel: los / las, unos / unas."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Adjektive stehen meist nach dem Nomen und passen sich an Genus und Zahl an:"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [],
+      [
+       [
+        "",
+        "Singular"
+       ]
+      ],
+      [
+       [
+        "",
+        "Plural"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "maskulin"
+        ]
+       ],
+       [
+        [
+         "",
+         "el coche rojo"
+        ]
+       ],
+       [
+        [
+         "",
+         "los coches rojos"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "feminin"
+        ]
+       ],
+       [
+        [
+         "",
+         "la casa roja"
+        ]
+       ],
+       [
+        [
+         "",
+         "las casas rojas"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "",
+       "Adjektive auf -e oder Konsonant ändern nur die Zahl: la casa grande → las casas grandes · el libro azul → los libros azules."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Im Deutschen steht das Adjektiv vor dem Nomen und ändert sich nach dem Fall (ein roter Wagen, mit einem roten Wagen). Im Spanischen steht es danach und kennt keinen Fall – nur Genus und Zahl."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Tengo dos gatos negros y una casa blanca. Las plantas verdes están en la ventana. Mis libros son viejos.",
+    "targets": [
+     "negros",
+     "blanca",
+     "verdes",
+     "viejos",
+     "viejos"
+    ],
+    "q": {
+     "q": "Warum heißt es „gatos negros“?",
+     "o": [
+      "Maskulin Plural – das Adjektiv passt sich an",
+      "Adjektive enden immer auf -os",
+      "Weil es vor dem Nomen steht"
+     ],
+     "a": 0,
+     "why": "gatos ist maskulin Plural, also negros."
+    }
+   },
+   "choice": [
+    {
+     "s": "la casa ___ (blanco)",
+     "o": [
+      "blanco",
+      "blanca",
+      "blancos",
+      "blancas"
+     ],
+     "a": 1,
+     "code": "GEN",
+     "why": "feminin Singular → blanca."
+    },
+    {
+     "s": "los coches ___ (rojo)",
+     "o": [
+      "rojo",
+      "roja",
+      "rojos",
+      "rojas"
+     ],
+     "a": 2,
+     "code": "GEN",
+     "why": "maskulin Plural → rojos."
+    },
+    {
+     "s": "las mesas ___ (nuevo)",
+     "o": [
+      "nuevo",
+      "nueva",
+      "nuevos",
+      "nuevas"
+     ],
+     "a": 3,
+     "code": "GEN",
+     "why": "feminin Plural → nuevas."
+    },
+    {
+     "s": "las casas ___ (grande)",
+     "o": [
+      "grande",
+      "grandes",
+      "grandas"
+     ],
+     "a": 1,
+     "code": "GEN",
+     "why": "-e ändert nur die Zahl → grandes."
+    }
+   ],
+   "type": [
+    {
+     "s": "la ciudad → las ___",
+     "a": [
+      "ciudades"
+     ],
+     "code": "GEN",
+     "rule": "Konsonant + -es."
+    },
+    {
+     "s": "un coche rojo → unos ___",
+     "a": [
+      "coches rojos"
+     ],
+     "code": "GEN",
+     "rule": "Nomen und Adjektiv bekommen beide -s."
+    },
+    {
+     "s": "la casa bonita → las ___",
+     "a": [
+      "casas bonitas"
+     ],
+     "code": "GEN",
+     "rule": "feminin Plural: -as."
+    },
+    {
+     "s": "el bar pequeño → los ___",
+     "a": [
+      "bares pequeños"
+     ],
+     "code": "GEN",
+     "rule": "bar + es, pequeño + s."
+    },
+    {
+     "s": "una flor azul → unas ___",
+     "a": [
+      "flores azules"
+     ],
+     "code": "GEN",
+     "rule": "Konsonant + -es, auch beim Adjektiv."
+    }
+   ],
+   "mixed": [
+    {
+     "s": "___ problemas son grandes.",
+     "o": [
+      "Los",
+      "Las"
+     ],
+     "a": 0,
+     "code": "GEN",
+     "why": "el problema → los problemas (Ausnahme bleibt maskulin)."
+    },
+    {
+     "s": "Tengo una mano ___ (frío).",
+     "o": [
+      "frío",
+      "fría"
+     ],
+     "a": 1,
+     "code": "GEN",
+     "why": "la mano ist feminin → fría."
+    },
+    {
+     "s": "___ días son largos.",
+     "o": [
+      "Los",
+      "Las"
+     ],
+     "a": 0,
+     "code": "GEN",
+     "why": "el día → los días."
+    },
+    {
+     "s": "Hay unas ciudades ___ (bonito).",
+     "o": [
+      "bonitos",
+      "bonitas"
+     ],
+     "a": 1,
+     "code": "GEN",
+     "why": "la ciudad → feminin Plural."
+    }
+   ],
+   "read": {
+    "title": "El mercado",
+    "text": "En el mercado de Valencia hay frutas frescas y verduras verdes. Las naranjas son muy dulces. También hay pescados grandes y flores rojas. Los vendedores son simpáticos.",
+    "q": [
+     {
+      "q": "¿Cómo son las naranjas?",
+      "o": [
+       "dulces",
+       "verdes",
+       "grandes"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿De qué color son las flores?",
+      "o": [
+       "azules",
+       "rojas",
+       "blancas"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Beschreibe dein Zimmer oder deine Wohnung in 3–5 Sätzen. Benutze mindestens zwei Nomen mit Adjektiv, eins davon im Plural.",
+    "minSent": 3,
+    "req": [
+     {
+      "label": "mindestens ein Wort im Plural (z. B. casas, coches rojos)",
+      "re": "\\b(los|las|unos|unas|dos|tres|muchos|muchas)\\s+\\w+s\\b"
+     },
+     {
+      "label": "„hay“ benutzt",
+      "re": "\\bhay\\b"
+     }
+    ],
+    "model": "Mi habitación es pequeña. Hay una cama grande y dos sillas negras. Las paredes son blancas. En la mesa hay unos libros viejos.",
+    "codes": [
+     "GEN",
+     "KON",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "p": "die Städte → ?",
+     "a": [
+      "las ciudades"
+     ],
+     "code": "GEN"
+    },
+    {
+     "p": "die roten Autos → ?",
+     "a": [
+      "los coches rojos"
+     ],
+     "code": "GEN"
+    },
+    {
+     "p": "ein weißes Haus → ?",
+     "a": [
+      "una casa blanca"
+     ],
+     "code": "GEN"
+    },
+    {
+     "p": "die großen Probleme → ?",
+     "a": [
+      "los problemas grandes",
+      "los grandes problemas"
+     ],
+     "code": "GEN"
+    },
+    {
+     "vars": [
+      [
+       "la casa ___ (blanco)",
+       "blanca"
+      ],
+      [
+       "los coches ___ (rojo)",
+       "rojos"
+      ],
+      [
+       "unas mesas ___ (nuevo)",
+       "nuevas"
+      ]
+     ],
+     "code": "GEN"
+    }
+   ],
+   "fast": [
+    [
+     "las casas ___",
+     [
+      "blancos",
+      "blancas"
+     ],
+     1
+    ],
+    [
+     "los coches ___",
+     [
+      "rojos",
+      "rojas"
+     ],
+     0
+    ],
+    [
+     "el libro ___",
+     [
+      "viejo",
+      "vieja"
+     ],
+     0
+    ],
+    [
+     "unas flores ___",
+     [
+      "azul",
+      "azules"
+     ],
+     1
+    ],
+    [
+     "las ___",
+     [
+      "ciudad",
+      "ciudades"
+     ],
+     1
+    ]
+   ],
+   "cluster": "A1-K1"
+  }
+ ]
+}

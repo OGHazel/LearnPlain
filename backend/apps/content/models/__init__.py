@@ -6,8 +6,9 @@ befüllt `services.importer` (aufgerufen von `manage.py import_content`).
 from .audio import AudioClip
 from .cluster import Cluster, ContentImport
 from .game import GameSlot, GameType
+from .lesson import Lesson, PlacementItem
 from .puzzle import Puzzle
 from .text import Text
 from .word import Word
 
-__all__ = ["AudioClip", "Cluster", "ContentImport", "GameSlot", "GameType", "Puzzle", "Text", "Word"]
+__all__ = ["AudioClip", "Cluster", "ContentImport", "GameSlot", "GameType", "Lesson", "PlacementItem", "Puzzle", "Text", "Word"]

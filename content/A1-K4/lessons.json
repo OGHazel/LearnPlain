@@ -1,0 +1,683 @@
+{
+ "cl": "A1-K4",
+ "lessons": [
+  {
+   "id": "L07",
+   "block": 0,
+   "title": "me gusta / me gustan",
+   "emoji": "❤️",
+   "can": "Ich kann sagen, was ich mag und was nicht – mit Begründung.",
+   "merk": {
+    "f": "eins oder Infinitiv → gusta · mehrere → gustan",
+    "b": "Nicht ich mag – mir gefällt. Was gefällt, bestimmt die Endung."
+   },
+   "words": [
+    "gustar",
+    "encantar",
+    "cafe",
+    "perro",
+    "bailar",
+    "chocolate",
+    "futbol",
+    "musica",
+    "narrador",
+    "playa",
+    "trafico"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "gustar = gefallen."
+      ],
+      [
+       "",
+       " Was gefällt, ist das Subjekt. Danach richtet sich das Verb:"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Was gefällt?"
+       ]
+      ],
+      [
+       [
+        "",
+        "Form"
+       ]
+      ],
+      [
+       [
+        "",
+        "Beispiel"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "eine Sache (Singular)"
+        ]
+       ],
+       [
+        [
+         "",
+         "gusta"
+        ]
+       ],
+       [
+        [
+         "",
+         "Me gusta el café."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "mehrere Sachen (Plural)"
+        ]
+       ],
+       [
+        [
+         "",
+         "gustan"
+        ]
+       ],
+       [
+        [
+         "",
+         "Me gustan las fresas."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "eine Tätigkeit (Infinitiv)"
+        ]
+       ],
+       [
+        [
+         "",
+         "gusta"
+        ]
+       ],
+       [
+        [
+         "",
+         "Me gusta bailar."
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Wem?"
+      ],
+      [
+       "",
+       " me, te, le, nos, os, les · Verneinung: "
+      ],
+      [
+       "i",
+       "No me gusta."
+      ],
+      [
+       "",
+       " · Reaktion: "
+      ],
+      [
+       "i",
+       "A mí también."
+      ],
+      [
+       "",
+       " / "
+      ],
+      [
+       "i",
+       "A mí tampoco."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " „"
+      ],
+      [
+       "i",
+       "Ich"
+      ],
+      [
+       "",
+       " mag Kaffee“ – ich ist Subjekt. Spanisch denkt wie „Mir gefällt der Kaffee“. Darum heißt es gust"
+      ],
+      [
+       "b",
+       "an"
+      ],
+      [
+       "",
+       ", wenn mehrere Dinge gefallen – egal, wer sie mag."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Me gusta mucho Valencia. Me gustan las playas y la comida. No me gusta el tráfico. ¿Te gustan los museos?",
+    "targets": [
+     "gusta",
+     "gustan"
+    ],
+    "q": {
+     "q": "Warum heißt es „me gustan las playas“?",
+     "o": [
+      "Was gefällt, ist Plural",
+      "Ich bin Plural",
+      "Nach „me“ steht immer -n"
+     ],
+     "a": 0,
+     "why": "las playas ist Plural → gustan."
+    }
+   },
+   "choice": [
+    {
+     "s": "Nos gustan los museos.",
+     "q": "Wem gefallen die Museen?",
+     "o": [
+      "uns",
+      "euch",
+      "ihnen"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "nos = uns."
+    },
+    {
+     "s": "¿Te gusta bailar?",
+     "q": "Wer wird gefragt?",
+     "o": [
+      "ich",
+      "du",
+      "er"
+     ],
+     "a": 1,
+     "code": "PER",
+     "why": "te = dir."
+    },
+    {
+     "s": "Me gustan las fresas.",
+     "q": "Warum „gustan“?",
+     "o": [
+      "weil die Erdbeeren Plural sind",
+      "weil ich Plural bin"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "Das Verb richtet sich nach dem, was gefällt."
+    },
+    {
+     "s": "—No me gusta el café. —A mí tampoco.",
+     "q": "Mag die zweite Person Kaffee?",
+     "o": [
+      "ja",
+      "nein"
+     ],
+     "a": 1,
+     "code": "LEX",
+     "why": "tampoco = auch nicht."
+    }
+   ],
+   "type": [
+    {
+     "s": "Me ___ el chocolate.",
+     "h": "gustar",
+     "a": [
+      "gusta"
+     ],
+     "code": "PER",
+     "rule": "Eine Sache → gusta."
+    },
+    {
+     "s": "Me ___ los perros.",
+     "h": "gustar",
+     "a": [
+      "gustan"
+     ],
+     "code": "PER",
+     "rule": "Mehrere Sachen → gustan."
+    },
+    {
+     "s": "¿Te ___ cocinar?",
+     "h": "gustar",
+     "a": [
+      "gusta"
+     ],
+     "code": "PER",
+     "rule": "Infinitiv → gusta."
+    },
+    {
+     "s": "No me ___ las verduras.",
+     "h": "gustar",
+     "a": [
+      "gustan"
+     ],
+     "code": "PER",
+     "rule": "las verduras = Plural → gustan."
+    },
+    {
+     "s": "A Ana le ___ la música.",
+     "h": "gustar",
+     "a": [
+      "gusta"
+     ],
+     "code": "PER",
+     "rule": "la música = Singular → gusta."
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Me gustan las casas ___ (antiguo).",
+     "o": [
+      "antiguas",
+      "antiguos"
+     ],
+     "a": 0,
+     "code": "GEN",
+     "why": "las casas → feminin Plural."
+    },
+    {
+     "s": "La playa ___ cerca del hotel.",
+     "o": [
+      "es",
+      "está"
+     ],
+     "a": 1,
+     "code": "SE",
+     "why": "Ort → estar."
+    },
+    {
+     "s": "¿Te gusta ___ ciudad?",
+     "o": [
+      "el",
+      "la"
+     ],
+     "a": 1,
+     "code": "GEN",
+     "why": "la ciudad."
+    },
+    {
+     "s": "Nos ___ los perros.",
+     "o": [
+      "gusta",
+      "gustan"
+     ],
+     "a": 1,
+     "code": "PER",
+     "why": "los perros = Plural."
+    },
+    {
+     "s": "Mis amigos no ___ los lunes.",
+     "o": [
+      "trabaja",
+      "trabajan"
+     ],
+     "a": 1,
+     "code": "PER",
+     "why": "mis amigos → -an."
+    }
+   ],
+   "read": {
+    "title": "Gustos de la familia",
+    "text": "En mi familia a cada uno le gusta algo diferente. A mi padre le gusta el fútbol, pero a mi madre no le gusta nada. A mis hermanos les gustan los perros. Y a mí me gusta leer en la playa.",
+    "q": [
+     {
+      "q": "¿A quién no le gusta el fútbol?",
+      "o": [
+       "al padre",
+       "a la madre",
+       "a los hermanos"
+      ],
+      "a": 1
+     },
+     {
+      "q": "¿Qué le gusta al narrador?",
+      "o": [
+       "los perros",
+       "leer",
+       "el fútbol"
+      ],
+      "a": 1
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Was magst du, was nicht? 4–5 Sätze mit me gusta / me gustan / no me gusta und mindestens einmal „porque“.",
+    "minSent": 4,
+    "req": [
+     {
+      "label": "„gusta“ benutzt",
+      "re": "\\bgusta\\b"
+     },
+     {
+      "label": "„gustan“ benutzt",
+      "re": "\\bgustan\\b"
+     },
+     {
+      "label": "„porque“ benutzt",
+      "re": "\\bporque\\b"
+     }
+    ],
+    "model": "Me gusta mucho el café. Me gustan las ciudades grandes porque son interesantes. No me gusta el frío. Tampoco me gustan las verduras.",
+    "codes": [
+     "PER",
+     "GEN",
+     "SE",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Ich mag Kaffee. → ?",
+     "a": [
+      "me gusta el café"
+     ],
+     "accent": "me gusta el café",
+     "code": "PER"
+    },
+    {
+     "p": "Ich mag Hunde. → ?",
+     "a": [
+      "me gustan los perros"
+     ],
+     "code": "PER"
+    },
+    {
+     "p": "Magst du tanzen? → ?",
+     "a": [
+      "¿te gusta bailar?"
+     ],
+     "code": "PER"
+    },
+    {
+     "p": "Ich auch nicht. → ?",
+     "a": [
+      "a mí tampoco",
+      "yo tampoco"
+     ],
+     "accent": "a mí tampoco",
+     "code": "LEX"
+    },
+    {
+     "vars": [
+      [
+       "Me ___ el café.",
+       "gusta"
+      ],
+      [
+       "Me ___ los perros.",
+       "gustan"
+      ],
+      [
+       "¿Te ___ bailar?",
+       "gusta"
+      ],
+      [
+       "Nos ___ las playas.",
+       "gustan"
+      ]
+     ],
+     "code": "PER"
+    }
+   ],
+   "fast": [
+    [
+     "Me ___ el café.",
+     [
+      "gusta",
+      "gustan"
+     ],
+     0
+    ],
+    [
+     "Me ___ los perros.",
+     [
+      "gusta",
+      "gustan"
+     ],
+     1
+    ],
+    [
+     "¿Te ___ leer?",
+     [
+      "gusta",
+      "gustan"
+     ],
+     0
+    ],
+    [
+     "Nos ___ las playas.",
+     [
+      "gusta",
+      "gustan"
+     ],
+     1
+    ]
+   ],
+   "cluster": "A1-K4"
+  }
+ ],
+ "check": {
+  "id": "C01",
+  "title": "Nachprüfung Lektion 1–7",
+  "covers": [
+   "L01",
+   "L02",
+   "L03",
+   "L04",
+   "L05",
+   "L06",
+   "L07"
+  ],
+  "choice": [
+   {
+    "s": "___ problema es grande.",
+    "o": [
+     "El",
+     "La"
+    ],
+    "a": 0,
+    "code": "GEN",
+    "why": "Ausnahme: el problema."
+   },
+   {
+    "s": "Las casas son ___.",
+    "o": [
+     "blancos",
+     "blancas"
+    ],
+    "a": 1,
+    "code": "KON",
+    "why": "feminin Plural."
+   },
+   {
+    "s": "Mi hermana ___ en Madrid.",
+    "o": [
+     "es",
+     "está"
+    ],
+    "a": 1,
+    "code": "SE",
+    "why": "Ort → estar."
+   },
+   {
+    "s": "Me ___ los gatos.",
+    "o": [
+     "gusta",
+     "gustan"
+    ],
+    "a": 1,
+    "code": "PER",
+    "why": "Plural → gustan."
+   },
+   {
+    "s": "¿___ trabajas? – En un banco.",
+    "o": [
+     "Dónde",
+     "Cuándo"
+    ],
+    "a": 0,
+    "code": "LEX",
+    "why": "Ort → dónde."
+   },
+   {
+    "s": "Ellos ___ español.",
+    "o": [
+     "hablan",
+     "hablamos"
+    ],
+    "a": 0,
+    "code": "PER",
+    "why": "ellos → -an."
+   }
+  ],
+  "type": [
+   {
+    "s": "(nosotros) ___ en casa.",
+    "h": "cocinar",
+    "a": [
+     "cocinamos"
+    ],
+    "code": "PER",
+    "rule": ""
+   },
+   {
+    "s": "Yo ___ de Hamburgo.",
+    "h": "ser",
+    "a": [
+     "soy"
+    ],
+    "code": "SE",
+    "rule": ""
+   },
+   {
+    "s": "la canción → las ___",
+    "a": [
+     "canciones"
+    ],
+    "code": "GEN",
+    "rule": ""
+   },
+   {
+    "s": "Hoy ___ cansada. (yo)",
+    "h": "ser oder estar?",
+    "a": [
+     "estoy"
+    ],
+    "code": "SE",
+    "rule": ""
+   },
+   {
+    "s": "No me ___ el frío.",
+    "h": "gustar",
+    "a": [
+     "gusta"
+    ],
+    "code": "PER",
+    "rule": ""
+   },
+   {
+    "s": "¿___ te llamas?",
+    "h": "Fragewort",
+    "a": [
+     "cómo",
+     "como"
+    ],
+    "accent": "cómo",
+    "code": "LEX",
+    "rule": ""
+   },
+   {
+    "s": "(nosotros) ___ en Valencia.",
+    "h": "vivir",
+    "a": [
+     "vivimos"
+    ],
+    "code": "PER",
+    "rule": ""
+   }
+  ],
+  "write": {
+   "prompt": "Freier Text ohne Hilfen: Stell dich einer neuen Mitbewohnerin vor. Wer bist du, wo bist du gerade, was machst du an einem normalen Tag, was magst du und was nicht? Stell ihr zum Schluss zwei Fragen. 6–8 Sätze.",
+   "minSent": 6,
+   "req": [
+    {
+     "label": "ser",
+     "re": "\\b(soy|es)\\b"
+    },
+    {
+     "label": "estar",
+     "re": "\\b(estoy|está|esta)\\b"
+    },
+    {
+     "label": "gustar",
+     "re": "\\bgustan?\\b"
+    },
+    {
+     "label": "Verb in der Ich- oder Wir-Form",
+     "re": "\\b\\w+(o|amos)\\b"
+    },
+    {
+     "label": "2 Fragen",
+     "re": "¿",
+     "min": 2
+    },
+    {
+     "label": "Verneinung",
+     "re": "\\bno\\b"
+    }
+   ],
+   "model": "¡Hola! Soy Tom y soy de Hamburgo. Ahora estoy en Valencia. Trabajo en una oficina y por la tarde estudio español. Me gusta mucho la ciudad porque es bonita. No me gustan las mañanas. ¿De dónde eres? ¿Te gusta cocinar?",
+   "codes": [
+    "GEN",
+    "KON",
+    "PER",
+    "SE",
+    "ORD",
+    "LEX",
+    "ORT"
+   ]
+  },
+  "words": [
+   "cancion",
+   "problema"
+  ],
+  "names": [
+   "Tom"
+  ],
+  "cluster": "A1-K4"
+ }
+}
