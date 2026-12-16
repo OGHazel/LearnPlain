@@ -4,6 +4,7 @@ Inhalte ändern sich nur beim Import. Nach dem ersten Zugriff liegen sie im Spei
 der Cache-Schlüssel enthält die Importversion, ein neuer Import macht ihn ungültig.
 Rückgabewerte sind einfache Dicts, damit andere Module keine Models brauchen.
 """
+import unicodedata
 from functools import lru_cache
 
 from django.conf import settings
@@ -21,6 +22,7 @@ def invalidate() -> None:
     _clusters.cache_clear()
     _lessons.cache_clear()
     _forms.cache_clear()
+    _forms_plain.cache_clear()
 
 
 @lru_cache(maxsize=4)
@@ -93,6 +95,31 @@ def _forms(ver: int) -> dict:
 
 def is_word_form(form: str) -> bool:
     return form.lower() in _forms(version())
+
+
+def _plain(s: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
+
+
+@lru_cache(maxsize=4)
+def _forms_plain(ver: int) -> dict:
+    out: dict[str, list[str]] = {}
+    for f, ids in _forms(ver).items():
+        out.setdefault(_plain(f), []).extend(ids)
+    return out
+
+
+def search(q: str, limit: int = 20) -> list[str]:
+    """Wort-IDs zu einer Eingabe: exakte Form (auch konjugiert oder im Plural), dann ohne Akzente,
+    dann Wörter, deren Grundform so beginnt."""
+    q = q.strip().lower()
+    ver = version()
+    ids = list(_forms(ver).get(q, [])) + list(_forms_plain(ver).get(_plain(q), []))
+    if len(ids) < limit:
+        p = _plain(q)
+        ids += [w["id"] for w in _words(ver).values() if _plain(w["es"]).split(" ")[-1].startswith(p)
+                or _plain(w["es"]).startswith(p)]
+    return list(dict.fromkeys(ids))[:limit]
 
 
 def words() -> dict:

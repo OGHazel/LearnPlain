@@ -1,4 +1,5 @@
 """Wörter im Vokabelheft: getrennt geplant für Erkennen und Selbst-Sagen."""
+import re
 from collections import Counter
 from datetime import timedelta
 
@@ -33,6 +34,44 @@ def mc_item(wid: str, pool: list[str], rng) -> dict:
     opts = [right] + rng.sample(distract, min(2, len(distract)))
     rng.shuffle(opts)
     return {"id": wid, "es": w["es"], "emoji": w["emoji"], "o": opts, "a": opts.index(right)}
+
+
+SYN_MIN_REPS = 2   # Synonym erst, wenn das Wort selbst schon zweimal sicher gesagt wurde
+
+
+def syn_item(wid: str) -> dict | None:
+    """Anderes Wort für ein gut bekanntes Wort (z. B. el zumo -> el jugo)."""
+    w = catalog.words().get(wid)
+    syn = (w or {}).get("extra", {}).get("syn")
+    if not syn:
+        return None
+    clean = re.sub(r"\s*\(.*?\)", "", syn).strip()
+    return {"id": wid, "es": w["es"], "de": w["de"], "a": [clean], "accent": clean, "note": syn}
+
+
+def syn_candidates(user) -> list[str]:
+    words = catalog.words()
+    ids = ReviewState.objects.filter(user=user, item_kind="word", skill=reviews.PRODUCE,
+                                     reps__gte=SYN_MIN_REPS).values_list("item_id", flat=True)
+    return sorted(i for i in ids if words.get(i, {}).get("extra", {}).get("syn"))
+
+
+def notebook(user, wt: str | None = None, q: str | None = None) -> list[dict]:
+    """Eigene Wörter mit Gedächtnisstand je Fähigkeit (Erkennen, Sagen)."""
+    words = catalog.words()
+    per: dict[str, dict] = {}
+    for st in ReviewState.objects.filter(user=user, item_kind="word").order_by("item_id"):
+        per.setdefault(st.item_id, {})[st.skill] = {"interval": st.interval, "reps": st.reps,
+                                                   "due": clock.local_date(st.due).isoformat()}
+    allowed = set(catalog.search(q, limit=500)) if q else None
+    out = []
+    for wid, skills in per.items():
+        w = words.get(wid)
+        if not w or (wt and w["wt"] != wt) or (allowed is not None and wid not in allowed):
+            continue
+        out.append({"id": wid, "es": w["es"], "de": w["de"], "wt": w["wt"], "emoji": w["emoji"],
+                    "recognize": skills.get(reviews.RECOGNIZE), "produce": skills.get(reviews.PRODUCE)})
+    return sorted(out, key=lambda x: x["es"].split(" ")[-1])
 
 
 def top_codes(user, days: int = 14, n: int = 2) -> list[str]:

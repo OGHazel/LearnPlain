@@ -44,6 +44,9 @@ def warm_tasks(user, rng) -> list[dict]:
             words.append(_t("warm", "vflip" if st.skill == reviews.RECOGNIZE else "vtype", w, review=True))
     rng.shuffle(words)
     out += words[:max(0, MAX_WARM - len(out))]
+    syn = vocab.syn_candidates(user)
+    if syn:
+        out.append(_t("warm", "vsyn", vocab.syn_item(rng.choice(syn))))
     rng.shuffle(out)
     return out
 

@@ -215,9 +215,16 @@ def _vocab_code(it, raw, exact) -> str:
     return "GEN" if it.get("wt") == "N" and same_noun else "LEX"
 
 
+def h_vsyn(task, it, st, ans, is_word):
+    r = grading.check_text(_text(ans), it["a"], it.get("accent"), is_word)
+    if r["ok"]:
+        return _res(True, True, [True], ["ORT"] if r["accent"] else [], feedback={**r, "note": it.get("note", "")})
+    return _res(False, True, [False], ["LEX"], feedback={"exact": r["exact"], "note": it.get("note", "")})
+
+
 HANDLERS = {"theory": h_ack, "vintro": h_ack, "notice": h_notice, "choice": h_choice, "type": h_type,
             "order": h_order, "read": h_read, "write": h_write, "review": h_review, "vmc": h_vmc,
-            "vflip": h_vflip, "vtype": h_vtype, "vsyn": h_vtype}
+            "vflip": h_vflip, "vtype": h_vtype, "vsyn": h_vsyn}
 
 
 # ---------- Inhalte für Aufgaben ----------

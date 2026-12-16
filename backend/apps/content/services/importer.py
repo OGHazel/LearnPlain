@@ -23,12 +23,15 @@ def _read(path: Path):
         return json.load(fh)
 
 
-def _word(w: dict, cid: str, order: int) -> Word:
+def _word(w: dict, cid: str, order: int, forms: dict) -> Word:
     ex = w.get("ex") or ["", ""]
+    extra = {k: v for k, v in w.items() if k not in WORD_FIELDS}
+    if w["id"] in forms:
+        extra["inflected"] = forms[w["id"]]   # alle Formen, für die Suche (tools/build_forms.py)
     return Word(id=w["id"], cluster_id=cid, order=order, es=w["es"], de=w.get("de", []), wt=w["wt"],
                 gender=w.get("g", "") if w["wt"] == "N" else "", kind=w.get("kind", "core"),
                 scen=w.get("scen", []), ex_es=ex[0], ex_de=ex[1], ff=w.get("ff", ""), mn=w.get("mn", ""),
-                emoji=w.get("e", ""), extra={k: v for k, v in w.items() if k not in WORD_FIELDS})
+                emoji=w.get("e", ""), extra=extra)
 
 
 @transaction.atomic
@@ -38,6 +41,7 @@ def import_all(root: Path, warn=print) -> dict:
         raise ImportError_(f"Kein content-Ordner unter {root}")
     clusters = _read(root / "clusters.json")["clusters"]
     games = _read(root / "games.json")
+    forms = _read(root / "forms.json") if (root / "forms.json").exists() else {}
     stats = {"clusters": 0, "words": 0, "texts": 0, "puzzles": 0, "slots": 0, "lessons": 0}
     keep = {"cl": [], "w": [], "t": [], "p": [], "l": []}
 
@@ -49,7 +53,7 @@ def import_all(root: Path, warn=print) -> dict:
         folder = root / c["id"]
 
         words = _read(folder / "words.json") if (folder / "words.json").exists() else []
-        objs = [_word(w, c["id"], i) for i, w in enumerate(words)]
+        objs = [_word(w, c["id"], i, forms) for i, w in enumerate(words)]
         Word.objects.bulk_create(objs, update_conflicts=True, unique_fields=["id"], update_fields=[
             "cluster", "order", "es", "de", "wt", "gender", "kind", "scen", "ex_es", "ex_de", "ff", "mn", "emoji", "extra"])
         keep["w"] += [o.id for o in objs]
