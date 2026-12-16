@@ -33,12 +33,33 @@ Voraussetzung: Docker mit Compose. Für den Aussprache-Dienst zusätzlich NVIDIA
 NVIDIA Container Toolkit (unter Windows: Docker Desktop mit WSL2 und GPU-Unterstützung).
 
 ```bash
-cp .env.example .env        # Passwörter und Secret Key setzen
+sh scripts/setup-secrets.sh   # legt secrets/ und .env an (keine Passwörter in der .env)
 docker compose up -d --build
+docker compose logs backend | grep -A2 Einladungslink
 ```
 
-Dann http://localhost:3000 öffnen und mit `APP_USER` / `APP_PASSWORD` aus der `.env` anmelden.
-Derselbe Benutzer kommt in den Admin: http://localhost:3000/admin/
+Den Einladungslink öffnen und dort das Admin-Passwort festlegen (mindestens 10 Zeichen). Danach
+mit `APP_USER` (Standard `admin`) anmelden: http://localhost:3000, Admin unter /admin/.
+Der Link gilt 7 Tage und nur einmal. Neuer Link, falls nötig:
+`docker compose exec backend python manage.py ensure_user --link`
+
+### Geheimnisse und Passwörter
+
+- **Benutzerpasswörter** stehen nirgends im Klartext. PostgreSQL speichert sie nur als
+  Argon2-Hash (`argon2id`). Ältere PBKDF2-Hashes werden beim nächsten Login automatisch umgestellt.
+- **Admin-Konto**: wird beim ersten Start ohne Passwort angelegt. Das Passwort setzt der Admin
+  selbst über den Einmal-Link aus dem Log. In der `.env` steht kein Passwort.
+- **DB-Passwort, Django Secret Key, SMTP-Passwort**: liegen als Docker Secrets in `secrets/`.
+  Der Ordner ist nur für den Besitzer lesbar und steht nicht im Git. Im Container erscheinen sie
+  unter `/run/secrets/`, nicht als Umgebungsvariable (also auch nicht in `docker inspect`).
+  `setup-secrets.sh` erzeugt zufällige Werte und fragt das SMTP-Passwort verdeckt ab.
+- Ohne Secret Key startet das Backend im Betrieb (`DJANGO_DEBUG=0`) gar nicht erst.
+- **Bestehende Installation umstellen:** `sh scripts/setup-secrets.sh` übernimmt DB-Passwort,
+  Secret Key und SMTP-Passwort aus der alten `.env` nach `secrets/` (die vorhandene Datenbank
+  kennt nur das alte Passwort) und löscht sie zusammen mit `APP_PASSWORD` aus der `.env`.
+  Das bestehende Admin-Konto behält sein Passwort.
+- DB-Passwort später ändern: in Postgres `ALTER USER lernapp PASSWORD '…'` und denselben Wert
+  in `secrets/postgres_password` schreiben, dann `docker compose up -d`.
 
 Beim Start des Backends laufen automatisch: Migrationen, Cache-Tabelle, Inhaltsimport, Benutzer
 anlegen. Der Aussprache-Dienst lädt beim ersten Start das Modell (mehrere hundert MB) in das
@@ -46,8 +67,8 @@ Volume `hfcache`; danach geht es schnell.
 
 ## Konten
 
-Es gibt keine Selbstregistrierung. Das Admin-Konto entsteht beim Start aus `APP_USER` /
-`APP_PASSWORD`. Lernende legt nur der Admin an, auf zwei Wegen:
+Es gibt keine Selbstregistrierung. Das Admin-Konto entsteht beim ersten Start (ohne Passwort,
+siehe oben). Lernende legt nur der Admin an, auf zwei Wegen:
 
 - **Admin-Oberfläche** (`/admin/` → Benutzer → Hinzufügen): Benutzername, E-Mail, Haken
   „Einladung per E-Mail senden“. Das Konto hat zunächst kein Passwort; die Person setzt es über
@@ -56,10 +77,11 @@ Es gibt keine Selbstregistrierung. Das Admin-Konto entsteht beim Start aus `APP_
   z. B. bei vergessenem Passwort.
 - **Datenbank / Kommandozeile:**
   `docker compose exec backend python manage.py create_learner anna --email anna@example.org --invite`
-  (oder mit `--password …` direkt ohne Mail).
+  (oder mit `--set-password`: fragt das Passwort verdeckt ab, ohne Mail).
 
-SMTP kommt aus der `.env` (`EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`, `EMAIL_HOST_PASSWORD`,
-`EMAIL_USE_TLS`/`EMAIL_USE_SSL`, `DEFAULT_FROM_EMAIL`, dazu `APP_BASE_URL` für die Links).
+SMTP kommt aus der `.env` (`EMAIL_HOST`, `EMAIL_PORT`, `EMAIL_HOST_USER`,
+`EMAIL_USE_TLS`/`EMAIL_USE_SSL`, `DEFAULT_FROM_EMAIL`, dazu `APP_BASE_URL` für die Links), das
+Passwort aus `secrets/email_host_password`.
 Ohne SMTP zeigt der Admin den Link direkt an, zum Weitergeben von Hand.
 Lernende sehen den Admin-Bereich nicht und kommen dort auch nicht hinein.
 
@@ -95,7 +117,7 @@ Das Sprechtempo der Diktat-Jagd regelt der Browser (`playbackRate`), es gibt pro
 # Postgres lokal (Datenbank/Benutzer lernapp), dann:
 cd backend && pip install -r requirements.txt
 python manage.py migrate && python manage.py createcachetable
-python manage.py import_content && APP_USER=ich APP_PASSWORD=... python manage.py ensure_user
+python manage.py import_content && python manage.py ensure_user   # gibt den Admin-Link aus
 python manage.py runserver 8000
 cd ../frontend && npm install && npm run dev          # http://localhost:3000
 python ../speech/pron_server.py --port 8001           # optional, braucht PyTorch
