@@ -1,0 +1,660 @@
+{
+ "cl": "C1-K18",
+ "scenarios": [
+  {
+   "id": "C1-K18-S56",
+   "n": 56,
+   "slug": "wertedebatte",
+   "cluster": "C1-K18",
+   "title": "Wertedebatte",
+   "emoji": "⚖️",
+   "can": "Ich kann in einer Debatte über Werte differenziert argumentieren, einräumen und widersprechen.",
+   "partner": "👩 Lucía",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "dignidad",
+      "libertad_de_expresion",
+      "censura",
+      "humano",
+      "ser_humano",
+      "valor_moral",
+      "moral",
+      "moral_adj",
+      "conciencia",
+      "principio_etico"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Aunque ___ en la libertad de expresión, tiene límites.",
+       "o": [
+        "creo",
+        "crea"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "aunque + Indikativ bei Tatsache."
+      },
+      {
+       "s": "Por mucho que lo ___, no estoy de acuerdo.",
+       "o": [
+        "repitas",
+        "repites"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "por mucho que + Subjuntivo."
+      },
+      {
+       "s": "No se trata de que ___ censura, sino de responsabilidad.",
+       "o": [
+        "haya",
+        "hay"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "no se trata de que + Subjuntivo."
+      },
+      {
+       "s": "Hay que respetar los derechos ___.",
+       "o": [
+        "humanos",
+        "humanas"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "los derechos → humanos."
+      }
+     ],
+     "type": [
+      {
+       "s": "Hay que defender la ___ de prensa. (Freiheit)",
+       "h": "Freiheit",
+       "a": [
+        "libertad"
+       ],
+       "code": "LEX",
+       "rule": "la libertad de prensa"
+      },
+      {
+       "s": "Todo ser humano tiene ___. (Würde)",
+       "h": "Würde",
+       "a": [
+        "dignidad"
+       ],
+       "code": "LEX",
+       "rule": "la dignidad"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "No",
+        "se",
+        "trata",
+        "de",
+        "prohibir,",
+        "sino",
+        "de",
+        "educar",
+        "en",
+        "valores."
+       ],
+       "de": "Es geht nicht darum zu verbieten, sondern zu Werten zu erziehen.",
+       "code": "ORD",
+       "tip": "no se trata de …, sino de …"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Lucía",
+       "es": "Creo que en las redes sociales debería poder decirse todo.",
+       "de": "Ich finde, in sozialen Netzwerken sollte man alles sagen dürfen."
+      },
+      {
+       "you": "type",
+       "q": "Räume ein, dass die Meinungsfreiheit grundlegend ist.",
+       "acc": [
+        "libertad de expresion"
+       ],
+       "model": "Es cierto que la libertad de expresión es fundamental.",
+       "hint": "es cierto que = es stimmt, dass"
+      },
+      {
+       "you": "choice",
+       "q": "Widersprich, dass es nicht um Zensur geht, sondern um Verantwortung.",
+       "o": [
+        {
+         "t": "Pero no se trata de que haya censura, sino de responsabilidad.",
+         "ok": true
+        },
+        {
+         "t": "Pero no se trata de que hay censura, sino de responsabilidad.",
+         "fb": "no se trata de que + Subjuntivo: haya.",
+         "code": "MOD"
+        },
+        {
+         "t": "Pero no se trata de que haya censura, pero de responsabilidad.",
+         "fb": "nicht …, sondern → sino.",
+         "code": "KON"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Y quién decide qué es responsable?",
+       "de": "Und wer entscheidet, was verantwortungsvoll ist?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass die Gesetze die Würde der Menschen schützen müssen.",
+       "acc": [
+        "leyes|ley",
+        "dignidad"
+       ],
+       "model": "Las leyes tienen que proteger la dignidad de las personas.",
+       "hint": "Würde = la dignidad"
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "Por mucho que digas, me parece peligroso.",
+       "de": "Egal was du sagst, ich finde das gefährlich."
+      },
+      {
+       "you": "type",
+       "q": "Gesteh zu, dass sie in einem Punkt recht hat, auch wenn du nicht zustimmst.",
+       "acc": [
+        "razon",
+        "aunque"
+       ],
+       "model": "Aunque no esté de acuerdo, en eso tienes razón.",
+       "hint": "aunque + Subjuntivo"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Lucía",
+       "es": "¿Qué valores son más importantes para ti?",
+       "de": "Welche Werte sind dir am wichtigsten?"
+      },
+      {
+       "you": "type",
+       "q": "Nenn Toleranz und Respekt.",
+       "acc": [
+        "tolerancia",
+        "respeto"
+       ],
+       "model": "La tolerancia y el respeto.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du nicht zustimmst, so oft sie es auch wiederholt.",
+       "acc": [
+        "por mucho que",
+        "repitas"
+       ],
+       "model": "Por mucho que lo repitas, no estoy de acuerdo.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-K18-S59",
+   "n": 59,
+   "slug": "lateinamerika",
+   "cluster": "C1-K18",
+   "title": "Lateinamerika hören",
+   "emoji": "🌎",
+   "can": "Ich kann über regionale Varianten des Spanischen sprechen und Unterschiede zwischen Spanien und Lateinamerika erklären.",
+   "partner": "👨 Colega argentino",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "vosotros_pron",
+      "ustedes_america",
+      "variante",
+      "latinoamerica",
+      "andes",
+      "vos",
+      "latinoamericano",
+      "hispanoamericano",
+      "hispanohablante",
+      "hispanohablante_b"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "En Argentina se usa ___ en vez de tú.",
+       "o": [
+        "vos",
+        "vosotros"
+       ],
+       "a": 0,
+       "code": "PRO",
+       "why": "voseo: vos."
+      },
+      {
+       "s": "En Latinoamérica no se usa ___; se dice ustedes.",
+       "o": [
+        "vosotros",
+        "usted"
+       ],
+       "a": 0,
+       "code": "PRO",
+       "why": "vosotros nur in Spanien."
+      },
+      {
+       "s": "Me sorprendió que en Latinoamérica ___ coger de otra forma.",
+       "o": [
+        "entendieran",
+        "entendían"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Gefühl in der Vergangenheit + Imperf. Subj."
+      },
+      {
+       "s": "El español ___ América tiene muchas variantes.",
+       "o": [
+        "de",
+        "en"
+       ],
+       "a": 0,
+       "code": "PRE",
+       "why": "el español de América."
+      }
+     ],
+     "type": [
+      {
+       "s": "Muchos ___ viven en América. (Spanischsprachige)",
+       "h": "Spanischsprachige",
+       "a": [
+        "hispanohablantes"
+       ],
+       "code": "LEX",
+       "rule": "el hispanohablante"
+      },
+      {
+       "s": "Viví un año en la ___ de los Andes. (Gebirge)",
+       "h": "Gebirge",
+       "a": [
+        "cordillera"
+       ],
+       "code": "LEX",
+       "rule": "la cordillera"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Me",
+        "sorprendió",
+        "que",
+        "en",
+        "Argentina",
+        "se",
+        "usara",
+        "vos",
+        "en",
+        "vez",
+        "de",
+        "tú."
+       ],
+       "de": "Mich überraschte, dass man in Argentinien vos statt tú benutzt.",
+       "code": "ORD",
+       "tip": "sorprender que + Imperf. Subj."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨 Colega argentino",
+       "es": "Che, ¿vos sos de Alemania?",
+       "de": "Sag mal, bist du aus Deutschland?"
+      },
+      {
+       "you": "type",
+       "q": "Sag ja, und dass du in Valencia Spanisch gelernt hast.",
+       "acc": [
+        "valencia",
+        "aprendi|he aprendido"
+       ],
+       "model": "Sí, y aprendí español en Valencia.",
+       "hint": "ich lernte = aprendí"
+      },
+      {
+       "who": "👨 Colega argentino",
+       "es": "¡Con razón decís vosotros! Acá decimos ustedes.",
+       "de": "Darum sagst du vosotros! Hier sagen wir ustedes."
+      },
+      {
+       "you": "choice",
+       "q": "Sag, dass es dich überrascht hat, dass man in Argentinien vos benutzt.",
+       "o": [
+        {
+         "t": "Me sorprendió que en Argentina se usara vos.",
+         "ok": true
+        },
+        {
+         "t": "Me sorprendió que en Argentina se usaba vos.",
+         "fb": "Gefühl + que → Subjuntivo: se usara.",
+         "code": "MOD"
+        },
+        {
+         "t": "Me sorprendí que en Argentina se usara vos.",
+         "fb": "sorprender wie gustar: me sorprendió.",
+         "code": "PRO"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Colega argentino",
+       "es": "Y la pronunciación también cambia mucho.",
+       "de": "Und die Aussprache ändert sich auch sehr."
+      },
+      {
+       "you": "type",
+       "q": "Frag, welche Variante er am leichtesten zu verstehen findet.",
+       "acc": [
+        "variante|acento",
+        "facil"
+       ],
+       "model": "¿Qué variante te parece más fácil de entender?",
+       "hint": "am leichtesten = más fácil"
+      },
+      {
+       "who": "👨 Colega argentino",
+       "es": "Para mí, la colombiana.",
+       "de": "Für mich die kolumbianische."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du gern einmal nach Lateinamerika reisen würdest.",
+       "acc": [
+        "latinoamerica",
+        "viajar|ir"
+       ],
+       "model": "Me encantaría viajar a Latinoamérica algún día.",
+       "hint": "me encantaría"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👨 Colega argentino",
+       "es": "¿Qué diferencias conocés entre el español de España y el de América?",
+       "de": "Welche Unterschiede kennst du?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass man in Lateinamerika ustedes statt vosotros benutzt.",
+       "acc": [
+        "ustedes",
+        "vosotros"
+       ],
+       "model": "En Latinoamérica se usa ustedes en vez de vosotros.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass sich auch der Wortschatz und der Akzent unterscheiden.",
+       "acc": [
+        "vocabulario|palabras",
+        "acento"
+       ],
+       "model": "También cambian el vocabulario y el acento.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-K18-S60",
+   "n": 60,
+   "slug": "literatur",
+   "cluster": "C1-K18",
+   "title": "Literatur und Kreatives",
+   "emoji": "📚",
+   "can": "Ich kann über Literatur sprechen, ein Werk einordnen und meine Lektüre begründet bewerten.",
+   "partner": "👩 Ana",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "literario",
+      "realismo_magico",
+      "realismo",
+      "genero_literario",
+      "narrativa",
+      "lirica",
+      "prosa",
+      "siglo_de_oro",
+      "literatura",
+      "obra_literaria"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Es una novela que ___ en el realismo mágico.",
+       "o": [
+        "se enmarca",
+        "se enmarque"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Tatsache im Relativsatz → Indikativ."
+      },
+      {
+       "s": "Ojalá ___ leído antes a este autor.",
+       "o": [
+        "hubiera",
+        "había"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "ojalá + Plusc. Subj. = hätte ich doch."
+      },
+      {
+       "s": "El poema está ___ en sonetos.",
+       "o": [
+        "escrito",
+        "escrita"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "el poema → escrito."
+      },
+      {
+       "s": "Fue el autor ___ más me gustó.",
+       "o": [
+        "que",
+        "quien que"
+       ],
+       "a": 0,
+       "code": "PRO",
+       "why": "Relativpronomen: que."
+      }
+     ],
+     "type": [
+      {
+       "s": "La obra pertenece al Siglo de ___. (Gold)",
+       "h": "Gold",
+       "a": [
+        "Oro"
+       ],
+       "code": "LEX",
+       "rule": "el Siglo de Oro"
+      },
+      {
+       "s": "Me gusta más la ___ que la lírica. (Prosa)",
+       "h": "Prosa",
+       "a": [
+        "prosa"
+       ],
+       "code": "LEX",
+       "rule": "la prosa"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Ojalá",
+        "hubiera",
+        "leído",
+        "antes",
+        "esta",
+        "novela."
+       ],
+       "de": "Hätte ich diesen Roman doch früher gelesen.",
+       "code": "ORD",
+       "tip": "ojalá + Plusc. Subj."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Ana",
+       "es": "¿Qué estás leyendo ahora?",
+       "de": "Was liest du gerade?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du einen Roman des magischen Realismus liest.",
+       "acc": [
+        "novela",
+        "realismo magico"
+       ],
+       "model": "Estoy leyendo una novela del realismo mágico.",
+       "hint": "magischer Realismus = realismo mágico"
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¿Y qué te parece?",
+       "de": "Und wie findest du ihn?"
+      },
+      {
+       "you": "choice",
+       "q": "Sag, dass du wünschtest, du hättest ihn früher gelesen.",
+       "o": [
+        {
+         "t": "Me encanta. Ojalá la hubiera leído antes.",
+         "ok": true
+        },
+        {
+         "t": "Me encanta. Ojalá la había leído antes.",
+         "fb": "ojalá + Plusc. Subj.: hubiera.",
+         "code": "MOD"
+        },
+        {
+         "t": "Me encanta. Ojalá lo hubiera leído antes.",
+         "fb": "la novela → la.",
+         "code": "PRO"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Ana",
+       "es": "A mí me cuesta un poco su estilo.",
+       "de": "Mir fällt sein Stil etwas schwer."
+      },
+      {
+       "you": "type",
+       "q": "Räum ein, dass der Stil anspruchsvoll ist, aber die Erzählung dich fesselt.",
+       "acc": [
+        "estilo",
+        "aunque|pero"
+       ],
+       "model": "Es verdad que el estilo es difícil, pero la narrativa me encanta.",
+       "hint": "es verdad que …, pero …"
+      },
+      {
+       "you": "type",
+       "q": "Empfiehl ihr ein klassisches Werk des Siglo de Oro.",
+       "acc": [
+        "siglo de oro"
+       ],
+       "model": "Te recomiendo una obra clásica del Siglo de Oro.",
+       "hint": "te recomiendo"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Ana",
+       "es": "¿Qué género literario prefieres?",
+       "de": "Welches literarische Genre bevorzugst du?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du Romane der Lyrik vorziehst.",
+       "acc": [
+        "novela|narrativa|prosa",
+        "poesia|lirica"
+       ],
+       "model": "Prefiero la novela a la lírica.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es der Autor war, der dir am besten gefallen hat.",
+       "acc": [
+        "autor",
+        "gusto|impresion"
+       ],
+       "model": "Fue el autor que más me gustó.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+scenarios:
+  - n: 53
+    slug: gehaltsverhandlung
+    emoji: "💶"
+    can: Ich kann ein Gehalt verhandeln, Argumente gewichten und Vertragsbedingungen präzise klären.
+    partner: "👩 Directora de RR. HH."
+    practice:
+      choice:
+        - "Aceptaría la oferta siempre y cuando se ___ la parte variable. | aumentara / aumentaba | 0 | MOD | siempre y cuando + Imperf. Subj. bei hypothetischer Bedingung."
+        - "De haberlo sabido, ___ otra cantidad. | habría pedido / había pedido | 0 | MOD | de + Infinitiv compuesto = irreale Bedingung."
+        - "Dada mi ___, considero justo un aumento. | antigüedad / antiguo | 0 | LEX | la antigüedad = die Betriebszugehörigkeit."
+        - "Me ofrecen un contrato ___, no temporal. | indefinido / indefinida | 0 | KON | el contrato → indefinido."
+      type:
+        - "Además del sueldo base, hay un ___ por objetivos. (Anreiz) | Anreiz | incentivo | LEX | el incentivo"
+        - "La empresa ___ un seguro médico. (bietet an, Präs.) | bietet an | ofrece | PER | ofrecer → ofrece"
+      order:
+        - "Teniendo en cuenta mi experiencia, esperaría una remuneración mayor. | In Anbetracht meiner Erfahrung würde ich eine höhere Vergütung erwarten. | ORD | Gerundio-Einschub am Satzanfang."
+    role:
+      - say: "Le ofrecemos un sueldo base de cuarenta mil euros anuales. | Wir bieten Ihnen ein Grundgehalt von vierzigtausend Euro im Jahr."
+      - type: Bedank dich und sag, dass du angesichts deiner Erfahrung mehr erwartet hättest.
+        acc: ["experiencia", "esperaba|habria esperado|esperaria"]
+        model: Gracias. Teniendo en cuenta mi experiencia, esperaba algo más.
+        hint: teniendo en cuenta = in Anbetracht
+      - say: "Entiendo. ¿Qué cifra esperaba? | Verstehe. An welche Summe hatten Sie gedacht?"
+      - choice: Nenn eine Summe, sofern der variable Anteil unverändert bleibt.
+        o:
+          - "+Unos cuarenta y cinco mil, siempre y cuando se mantenga la parte variable."
+          - "Unos cuarenta y cinco mil, siempre y cuando se mantiene la parte variable. | siempre y cuando + Subjuntivo: mantenga. | MOD"
+          - "Unos cuarenta y cinco mil, siempre y cuando se mantenga el parte variable. | la parte (Anteil) ist feminin. | GEN"
+      - say: "El sueldo base no puedo subirlo tanto, pero podríamos mejorar los incentivos. | Das Grundgehalt kann ich nicht so weit erhöhen, aber wir könnten die Anreize verbessern."
+      - type: Frag nach Leistungen außerhalb des Gehalts, etwa Krankenversicherung oder Betriebsrente.
+        acc: ["seguro medico|plan de pensiones"]
+        model: ¿Y qué hay de la retribución en especie, como el seguro médico o el plan de pensiones?
+        hint: Sachleistungen = la retribución en especie
+      - choice: Sag, dass du hättest zusagen können, wenn sie dir das früher angeboten hätten.
+        o:
+          - "+Si me lo hubieran ofrecido antes, habría aceptado sin dudarlo."
+          - "Si me lo hubieran ofrecido antes, había aceptado sin dudarlo. | irreale Folge: habría aceptado. | MOD"
+          - "Si me lo habrían ofrecido antes, habría aceptado sin dudarlo. | Nach si nie Condicional: hubieran. | MOD"
+      - say: "Entonces lo dejamos en cuarenta y dos mil más el seguro médico. | Dann einigen wir uns auf zweiundvierzigtausend plus Krankenversicherung."
+      - type: Nimm an und bitte darum, es schriftlich festzuhalten.
+        acc: ["acepto|de acuerdo", "por escrito"]
+        model: De acuerdo, acepto. ¿Me lo pueden enviar por escrito?
+        hint: schriftlich = por escrito
+    test:
+      - say: "¿Tiene alguna pregunta sobre el contrato? | Haben Sie Fragen zum Vertrag?"
+      - type: Frag, ob es eine Verschwiegenheitsklausel gibt.
+        acc: ["confidencialidad"]
+        model: ¿Incluye una cláusula de confidencialidad?
+      - type: Frag, ob der Vertrag unbefristet ist.
+        acc: ["indefinido"]
+        model: ¿El contrato es indefinido?
+      - type: Sag, dass du unter der Bedingung annimmst, dass die Betriebszugehörigkeit anerkannt wird.
+        acc: ["siempre que|siempre y cuando|con tal de que", "antiguedad"]
+        model: Acepto siempre y cuando se reconozca mi antigüedad.
+
+  - n: 54
+    slug: praesentation
+    emoji: "🎤"
+    can: Ich kann einen Vortrag strukturiert halten, Übergänge setzen und auf Fragen aus dem Publikum eingehen.
+    partner: "👥 Público"
+    practice:
+      choice:
+        - "Cabe ___ que los datos son de este año. | destacar / destacado | 0 | LEX | cabe destacar = hervorzuheben ist."
+        - "A continuación ___ al segundo apartado. | paso / pase | 0 | MOD | Ankündigung, Tatsache → Indikativ."
+        - "Como ya ___ al principio, el proyecto tiene tres fases. | mencioné / mencionaba | 0 | TEM | abgeschlossene Handlung → Indefinido."
+        - "Por muy complejo que ___, el tema es esencial. | parezca / parece | 0 | MOD | por muy … que + Subjuntivo."
+      type:
+        - "Para ___, repasemos los puntos clave. (zusammenfassen) | zusammenfassen | recapitular | LEX | recapitular"
+        - "Me gustaría ___ la idea del principio. (wieder aufgreifen) | wieder aufgreifen | retomar | LEX | retomar"
+      order:
+        - "Antes de pasar a las conclusiones, quisiera retomar una idea. | Bevor ich zu den Schlussfolgerungen komme, möchte ich eine Idee aufgreifen. | ORD | quisiera = höfliches möchte."
+    role:
+      - say: "Puede empezar cuando quiera. | Sie können anfangen, wann Sie möchten."
+      - type: Begrüß das Publikum und kündige an, dass dein Vortrag drei Teile hat.
+        acc: ["tres", "partes|apartados"]
+        model: Buenos días a todos. Mi ponencia tiene tres apartados.
+        hint: Abschnitt = el apartado
+      - choice: Leite zum zweiten Teil über.
+        o:
+          - "+Dicho esto, paso al segundo apartado."
+          - "Dicho esto, pase al segundo apartado. | Ankündigung (Tatsache) → Indikativ: paso. | MOD"
+          - "Dicho esto, paso a segundo apartado. | a + el = al. | PRE"
+      - type: Betone, dass die Ergebnisse besonders hervorzuheben sind.
+        acc: ["cabe destacar|destacar"]
+        model: Cabe destacar los resultados de este año.
+        hint: cabe destacar
+      - say: "Perdone, ¿podría repetir la última cifra? | Entschuldigung, könnten Sie die letzte Zahl wiederholen?"
+      - type: Antworte höflich und wiederhole, dass es ein Anstieg von zwanzig Prozent war.
+        acc: ["veinte por ciento"]
+        model: Por supuesto. Fue un aumento del veinte por ciento.
+        hint: Prozent = por ciento
+      - choice: Fasse am Ende zusammen.
+        o:
+          - "+Para recapitular, quisiera destacar tres ideas."
+          - "Para recapitular, quisiera destacando tres ideas. | quisiera + Infinitiv. | PER"
+          - "Por recapitular, quisiera destacar tres ideas. | Zweck → para. | PP"
+      - say: "Muchas gracias por su ponencia. | Vielen Dank für Ihren Vortrag."
+    test:
+      - say: "¿Cuál es el hilo conductor de su presentación? | Was ist der rote Faden Ihres Vortrags?"
+      - type: Sag, dass der rote Faden die Nachhaltigkeit ist.
+        acc: ["hilo conductor|es la sostenibilidad", "sostenibilidad"]
+        model: El hilo conductor es la sostenibilidad.
+      - type: Sag, dass das Thema wichtig ist, so komplex es auch scheinen mag.
+        acc: ["por muy|aunque", "parezca"]
+        model: Por muy complejo que parezca, el tema es esencial.
+      - type: Kündige an, dass du zu den Schlussfolgerungen übergehst.
+        acc: ["paso a|pasamos a", "conclusiones"]
+        model: Paso a las conclusiones.
+
+  - n: 61
+    slug: sitzung-protokoll
+    emoji: "🗂️"
+    can: Ich kann eine formelle Sitzung leiten, Beschlüsse festhalten und ein Protokoll verlesen.
+    partner: "👨 Secretario"
+    practice:
+      choice:
+        - "Se ___ el acta de la sesión anterior. | aprueba / aprueban | 0 | KON | se + Singular bei el acta."
+        - "Que conste en acta que el tesorero ___ ausente. | estaba / era | 0 | SE | Abwesenheit = Zustand → estar."
+        - "Si no hay quórum, la sesión ___ aplazarse. | deberá / debiera | 0 | TEM | formell, Zukunft: deberá."
+        - "Se acordó que la junta ___ en junio. | se reuniera / se reúne | 0 | MOD | Beschluss in der Vergangenheit + Subjuntivo."
+      type:
+        - "Queda ___ constancia de la votación. (gemacht, f.) | festgehalten | hecha | KON | constancia → hecha"
+        - "Se propone una ___ al punto tres. (Änderungsantrag) | Änderungsantrag | enmienda | LEX | la enmienda"
+      order:
+        - "Se procede a dar lectura del acta de la sesión anterior. | Es wird das Protokoll der letzten Sitzung verlesen. | ORD | se procede a + Infinitiv."
+    role:
+      - say: "Somos ocho. ¿Hay quórum? | Wir sind acht. Sind wir beschlussfähig?"
+      - type: Stell fest, dass Beschlussfähigkeit besteht, und eröffne die Sitzung.
+        acc: ["quorum", "sesion"]
+        model: Sí, hay quórum. Se abre la sesión.
+        hint: se abre la sesión
+      - choice: Lass das letzte Protokoll verlesen.
+        o:
+          - "+Se procede a dar lectura del acta anterior."
+          - "Se procede a dar la lectura de la acta anterior. | el acta (feminin, aber el vor betontem a-). | GEN"
+          - "Se procede dar lectura del acta anterior. | proceder a + Infinitiv. | PRE"
+      - say: "La vocal propone una enmienda al punto tres. | Die Beisitzerin schlägt eine Änderung zu Punkt drei vor."
+      - type: Lass über den Änderungsantrag abstimmen.
+        acc: ["votacion|votamos|votar", "enmienda"]
+        model: Sometemos la enmienda a votación.
+        hint: zur Abstimmung stellen = someter a votación
+      - say: "Seis a favor, dos abstenciones. | Sechs dafür, zwei Enthaltungen."
+      - type: Halte fest, dass der Antrag angenommen ist.
+        acc: ["aprobad|aprueba"]
+        model: Queda aprobada la enmienda. Que conste en acta.
+        hint: que conste en acta
+    test:
+      - type: Lass festhalten, dass der Kassenwart abwesend war.
+        acc: ["conste|constancia", "tesorero"]
+        model: Que conste en acta que el tesorero estaba ausente.
+      - say: "¿Algo más? | Noch etwas?"
+      - type: Sag, dass beschlossen wurde, dass sich der Vorstand im Juni trifft.
+        acc: ["acord", "junio"]
+        model: Se acordó que la junta directiva se reuniera en junio.
+
+  - n: 62
+    slug: ehrenamt
+    emoji: "🤲"
+    can: Ich kann mich für ein Ehrenamt bewerben, meine Motivation erklären und über soziales Engagement diskutieren.
+    partner: "👩 Coordinadora"
+    practice:
+      choice:
+        - "Me hice voluntario para que otros ___ las oportunidades que yo tuve. | tuvieran / tienen | 0 | MOD | para que in der Vergangenheit → Imperf. Subj."
+        - "No hay nada que me ___ más satisfacción. | dé / da | 0 | MOD | verneinter Bezug + Subjuntivo."
+        - "Trabajamos ___ una asociación sin ánimo de lucro. | con / por | 0 | PRE | mit einer Organisation zusammenarbeiten = con."
+        - "La acogida de refugiados es un ___ para todos. | reto / retos | 0 | KON | un → Singular: reto."
+      type:
+        - "Ayudo en el banco de ___. (Lebensmittel) | Lebensmittel | alimentos | LEX | el banco de alimentos"
+        - "Es una persona muy ___. (solidarisch) | solidarisch | solidaria | KON | la persona → solidaria"
+      order:
+        - "Me gustaría colaborar para que la integración sea más fácil. | Ich möchte mitarbeiten, damit die Integration leichter wird. | ORD | para que + Subjuntivo."
+    role:
+      - say: "¿Por qué quieres hacer voluntariado con nosotros? | Warum möchtest du bei uns ehrenamtlich arbeiten?"
+      - type: Sag, dass du selbst als Ausländer Hilfe bekommen hast und etwas zurückgeben möchtest.
+        acc: ["ayuda", "devolver|dar"]
+        model: Cuando llegué como extranjero me ayudaron, y quiero devolver esa ayuda.
+        hint: zurückgeben = devolver
+      - choice: Sag, dass du helfen möchtest, damit Neuankömmlinge sich schneller integrieren.
+        o:
+          - "+Quiero ayudar para que los que acaban de llegar se integren más rápido."
+          - "Quiero ayudar para que los que acaban de llegar se integran más rápido. | para que + Subjuntivo: se integren. | MOD"
+          - "Quiero ayudar por que los que acaban de llegar se integren más rápido. | Zweck → para que. | PP"
+      - say: "Tenemos un comedor social y clases de español. ¿Qué prefieres? | Wir haben eine Tafel und Spanischkurse. Was ist dir lieber?"
+      - type: Sag, dass du lieber Kurse gibst, weil du weißt, wie schwer eine neue Sprache ist.
+        acc: ["clases", "dificil"]
+        model: Prefiero dar clases, porque sé lo difícil que es aprender un idioma nuevo.
+        hint: wie schwer = lo difícil que
+      - say: "¿Cuántas horas podrías dedicar? | Wie viele Stunden könntest du aufwenden?"
+      - type: Sag, zwei Abende pro Woche.
+        acc: ["dos", "semana"]
+        model: Dos tardes a la semana.
+        hint: pro Woche = a la semana
+    test:
+      - say: "¿Qué opinas del voluntariado? | Was hältst du vom Ehrenamt?"
+      - type: Sag, dass es dir am meisten Zufriedenheit gibt.
+        acc: ["satisfaccion"]
+        model: No hay nada que me dé más satisfacción.
+      - type: Sag, dass Integration eine Aufgabe der ganzen Gesellschaft ist.
+        acc: ["integracion", "sociedad"]
+        model: La integración es un reto de toda la sociedad.
