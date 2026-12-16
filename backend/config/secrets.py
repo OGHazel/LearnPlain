@@ -12,10 +12,14 @@ secrets/ (angelegt von scripts/setup-secrets.sh). In der .env stehen keine Passw
 import os
 from pathlib import Path
 
+from django.core.exceptions import ImproperlyConfigured
+
 SECRETS_DIR = Path(os.environ.get("SECRETS_DIR", "/run/secrets"))
 
 
-def read_secret(name: str, default: str = "") -> str:
+def read_secret(name: str, default: str = "", required: bool = False) -> str:
+    """required=True: ohne Datei oder Variable bricht der Start ab, statt still einen
+    Standardwert zu nehmen."""
     path = os.environ.get(f"{name}_FILE")
     candidates = [Path(path)] if path else []
     candidates.append(SECRETS_DIR / name.lower())
@@ -26,4 +30,10 @@ def read_secret(name: str, default: str = "") -> str:
             continue
         if value:
             return value
-    return os.environ.get(name, default)
+    value = os.environ.get(name, "")
+    if value:
+        return value
+    if required:
+        raise ImproperlyConfigured(
+            f"Geheimnis {name} fehlt: scripts/setup-secrets.sh ausführen (legt secrets/{name.lower()} an).")
+    return default

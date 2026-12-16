@@ -28,7 +28,9 @@ random() {
 
 from_env() {  # Wert einer Variablen aus der alten .env, Platzhalter zählen nicht
   [ -f .env ] || return 0
-  v=$(sed -n "s/^$1=//p" .env | tail -n1)
+  v=$(sed -n "s/^$1=//p" .env | tail -n1 | tr -d '\r')
+  # umschließende Anführungszeichen wie in "wert" oder 'wert' entfernen
+  case "$v" in \"*\") v=${v#\"}; v=${v%\"} ;; \'*\') v=${v#\'}; v=${v%\'} ;; esac
   case "$v" in ""|bitte-*) ;; *) printf %s "$v" ;; esac
 }
 
@@ -51,7 +53,9 @@ else
   v=$(from_env EMAIL_HOST_PASSWORD)
   if [ -z "$v" ] && [ -t 0 ]; then
     printf "  SMTP-Passwort (Enter = kein SMTP): "
+    trap 'stty echo' EXIT INT TERM   # Echo auch bei Strg+C wieder einschalten
     stty -echo; read -r v || v=""; stty echo; echo
+    trap - EXIT INT TERM
   fi
   write email_host_password "$v"
 fi

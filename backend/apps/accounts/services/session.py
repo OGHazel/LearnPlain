@@ -1,6 +1,7 @@
 """Anmelden, Abmelden, Passwort über Einladungslink setzen."""
 from django.contrib.auth import authenticate, login, logout
 from django.contrib.auth.password_validation import validate_password
+from django.core.cache import cache
 from django.core.exceptions import ValidationError
 from django.middleware.csrf import get_token
 
@@ -11,14 +12,33 @@ class AuthError(Exception):
     pass
 
 
+class TooManyAttempts(AuthError):
+    pass
+
+
+# Gegen Durchprobieren: nach 5 Fehlversuchen ist das Konto 15 Minuten gesperrt.
+# Gezählt wird pro Benutzername (hinter dem Next-Proxy sehen alle Anfragen gleich aus).
+MAX_FAILS = 5
+LOCK_SECONDS = 15 * 60
+
+
+def _fail_key(username: str) -> str:
+    return "login-fails:" + username.strip().lower()[:150]
+
+
 def csrf_token(request) -> str:
     return get_token(request)
 
 
 def sign_in(request, username: str, password: str) -> dict:
+    key = _fail_key(username)
+    if cache.get(key, 0) >= MAX_FAILS:
+        raise TooManyAttempts("Zu viele Fehlversuche. Bitte in 15 Minuten erneut versuchen.")
     user = authenticate(request, username=username, password=password)
     if not user:
+        cache.set(key, cache.get(key, 0) + 1, LOCK_SECONDS)
         raise AuthError("Benutzername oder Passwort falsch")
+    cache.delete(key)
     login(request, user)
     return {"username": user.username}
 
@@ -46,5 +66,6 @@ def set_password(request, uid: str, token: str, password: str) -> dict:
         raise AuthError(" ".join(ex.messages)) from ex
     user.set_password(password)
     user.save()
+    cache.delete(_fail_key(user.username))
     login(request, user, backend="django.contrib.auth.backends.ModelBackend")
     return {"username": user.username}

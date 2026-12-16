@@ -10,12 +10,14 @@ from .secrets import read_secret
 BASE_DIR = Path(__file__).resolve().parent.parent
 env = os.environ.get
 
-DEV_SECRET_KEY = "nur-fuer-entwicklung"
-SECRET_KEY = read_secret("DJANGO_SECRET_KEY", DEV_SECRET_KEY)
+# DEBUG ist ohne Angabe an (Entwicklung). Im Betrieb DJANGO_DEBUG=0 setzen: dann müssen
+# Secret Key und DB-Passwort als Secret vorhanden sein, sonst startet das Backend nicht.
 DEBUG = env("DJANGO_DEBUG", "1") == "1"
-if not DEBUG and (SECRET_KEY == DEV_SECRET_KEY or len(SECRET_KEY) < 40):
+DEV_SECRET_KEY = "nur-fuer-entwicklung"
+SECRET_KEY = read_secret("DJANGO_SECRET_KEY", DEV_SECRET_KEY, required=not DEBUG)
+if not DEBUG and len(SECRET_KEY) < 40:
     raise ImproperlyConfigured(
-        "Kein Secret Key: scripts/setup-secrets.sh ausführen (legt secrets/django_secret_key an).")
+        "Secret Key zu kurz: scripts/setup-secrets.sh ausführen (legt secrets/django_secret_key an).")
 ALLOWED_HOSTS = env("DJANGO_ALLOWED_HOSTS", "*").split(",")
 CSRF_TRUSTED_ORIGINS = env("DJANGO_CSRF_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000").split(",")
 
@@ -61,7 +63,7 @@ DATABASES = {"default": {
     "ENGINE": "django.db.backends.postgresql",
     "NAME": env("POSTGRES_DB", "lernapp"),
     "USER": env("POSTGRES_USER", "lernapp"),
-    "PASSWORD": read_secret("POSTGRES_PASSWORD", "lernapp"),
+    "PASSWORD": read_secret("POSTGRES_PASSWORD", "lernapp", required=not DEBUG),
     "HOST": env("POSTGRES_HOST", "localhost"),
     "PORT": env("POSTGRES_PORT", "5432"),
     "CONN_MAX_AGE": 60,
