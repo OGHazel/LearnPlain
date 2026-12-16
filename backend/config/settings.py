@@ -1,12 +1,23 @@
-"""Einstellungen. Alles Umgebungsabhängige kommt aus Umgebungsvariablen (.env)."""
+"""Einstellungen. Normale Werte kommen aus Umgebungsvariablen (.env), Geheimnisse
+(DB-Passwort, Secret Key, SMTP-Passwort) aus Docker Secrets, siehe config/secrets.py."""
 import os
 from pathlib import Path
+
+from django.core.exceptions import ImproperlyConfigured
+
+from .secrets import read_secret
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 env = os.environ.get
 
-SECRET_KEY = env("DJANGO_SECRET_KEY", "nur-fuer-entwicklung")
+# DEBUG ist ohne Angabe an (Entwicklung). Im Betrieb DJANGO_DEBUG=0 setzen: dann müssen
+# Secret Key und DB-Passwort als Secret vorhanden sein, sonst startet das Backend nicht.
 DEBUG = env("DJANGO_DEBUG", "1") == "1"
+DEV_SECRET_KEY = "nur-fuer-entwicklung"
+SECRET_KEY = read_secret("DJANGO_SECRET_KEY", DEV_SECRET_KEY, required=not DEBUG)
+if not DEBUG and len(SECRET_KEY) < 40:
+    raise ImproperlyConfigured(
+        "Secret Key zu kurz: scripts/setup-secrets.sh ausführen (legt secrets/django_secret_key an).")
 ALLOWED_HOSTS = env("DJANGO_ALLOWED_HOSTS", "*").split(",")
 CSRF_TRUSTED_ORIGINS = env("DJANGO_CSRF_ORIGINS", "http://localhost:3000,http://127.0.0.1:3000").split(",")
 
@@ -52,7 +63,7 @@ DATABASES = {"default": {
     "ENGINE": "django.db.backends.postgresql",
     "NAME": env("POSTGRES_DB", "lernapp"),
     "USER": env("POSTGRES_USER", "lernapp"),
-    "PASSWORD": env("POSTGRES_PASSWORD", "lernapp"),
+    "PASSWORD": read_secret("POSTGRES_PASSWORD", "lernapp", required=not DEBUG),
     "HOST": env("POSTGRES_HOST", "localhost"),
     "PORT": env("POSTGRES_PORT", "5432"),
     "CONN_MAX_AGE": 60,
@@ -88,6 +99,13 @@ TTS_ENGINE = env("TTS_ENGINE", "piper")
 PLAYABLE_GAMES = ["artikel_swipe", "ff_falle", "satzpuzzle"]
 
 # ---- Konten: nur der Admin legt Nutzer an. Einladungen und Passwort-Links per SMTP.
+# Passwörter speichert PostgreSQL nur als Argon2-Hash. Ältere PBKDF2-Hashes bleiben gültig und
+# werden beim nächsten Login automatisch auf Argon2 umgestellt.
+AUTHENTICATION_BACKENDS = ["apps.accounts.services.lockout.LockoutModelBackend"]   # mit Login-Sperre
+PASSWORD_HASHERS = [
+    "django.contrib.auth.hashers.Argon2PasswordHasher",
+    "django.contrib.auth.hashers.PBKDF2PasswordHasher",
+]
 AUTH_PASSWORD_VALIDATORS = [
     {"NAME": "django.contrib.auth.password_validation.UserAttributeSimilarityValidator"},
     {"NAME": "django.contrib.auth.password_validation.MinimumLengthValidator", "OPTIONS": {"min_length": 10}},
@@ -100,7 +118,7 @@ APP_BASE_URL = env("APP_BASE_URL", "http://localhost:3000").rstrip("/")
 EMAIL_HOST = env("EMAIL_HOST", "")
 EMAIL_PORT = int(env("EMAIL_PORT", "587"))
 EMAIL_HOST_USER = env("EMAIL_HOST_USER", "")
-EMAIL_HOST_PASSWORD = env("EMAIL_HOST_PASSWORD", "")
+EMAIL_HOST_PASSWORD = read_secret("EMAIL_HOST_PASSWORD", "")
 EMAIL_USE_TLS = env("EMAIL_USE_TLS", "1") == "1"
 EMAIL_USE_SSL = env("EMAIL_USE_SSL", "0") == "1"
 EMAIL_TIMEOUT = 15

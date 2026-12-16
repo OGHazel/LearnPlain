@@ -4,10 +4,14 @@ from django.contrib.auth.password_validation import validate_password
 from django.core.exceptions import ValidationError
 from django.middleware.csrf import get_token
 
-from . import invitations
+from . import invitations, lockout
 
 
 class AuthError(Exception):
+    pass
+
+
+class TooManyAttempts(AuthError):
     pass
 
 
@@ -16,7 +20,9 @@ def csrf_token(request) -> str:
 
 
 def sign_in(request, username: str, password: str) -> dict:
-    user = authenticate(request, username=username, password=password)
+    if lockout.is_locked(username):
+        raise TooManyAttempts("Zu viele Fehlversuche. Bitte in 15 Minuten erneut versuchen.")
+    user = authenticate(request, username=username, password=password)   # zählt Fehlversuche
     if not user:
         raise AuthError("Benutzername oder Passwort falsch")
     login(request, user)
@@ -46,5 +52,6 @@ def set_password(request, uid: str, token: str, password: str) -> dict:
         raise AuthError(" ".join(ex.messages)) from ex
     user.set_password(password)
     user.save()
-    login(request, user, backend="django.contrib.auth.backends.ModelBackend")
+    lockout.clear(user.username)
+    login(request, user, backend=lockout.BACKEND)
     return {"username": user.username}

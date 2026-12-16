@@ -16,6 +16,8 @@ def csrf(request):
 def login(request, data: LoginIn):
     try:
         return session.sign_in(request, data.username, data.password)
+    except session.TooManyAttempts as ex:
+        raise HttpError(429, str(ex)) from ex
     except session.AuthError as ex:
         raise HttpError(401, str(ex)) from ex
 
