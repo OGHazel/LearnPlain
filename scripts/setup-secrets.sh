@@ -11,7 +11,7 @@
 #   EMAIL_HOST_PASSWORD oder APP_PASSWORD, werden die ersten drei in secrets/ übernommen
 #   (die bestehende Datenbank kennt nur das alte Passwort) und alle vier aus der .env gelöscht.
 set -eu
-cd "$(dirname "$0")/.."
+cd "${PROJECT_DIR:-$(dirname "$0")/..}"   # PROJECT_DIR: wenn das Skript von woanders läuft (Windows/Docker)
 
 umask 077
 mkdir -p secrets

@@ -1,0 +1,2 @@
+# Shell-Skripte immer mit LF auschecken, auch unter Windows (sonst bricht sh ab)
+*.sh text eol=lf
