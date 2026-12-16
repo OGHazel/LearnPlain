@@ -1,0 +1,212 @@
+scenarios:
+  - n: 16
+    slug: besichtigung
+    emoji: "🏘️"
+    can: Ich kann bei einer Wohnungsbesichtigung Fragen stellen und Wohnungen vergleichen.
+    partner: "👨 Dueño"
+    practice:
+      choice:
+        - "Este piso es ___ grande que el otro. | más / mucho | 0 | KON | Vergleich: más … que."
+        - "El salón es tan luminoso ___ la cocina. | como / que | 0 | KON | Gleichheit: tan … como."
+        - "Este barrio es ___ tranquilo de la ciudad. | el más / más | 0 | KON | Superlativ: el más …"
+        - "Tienes que ___ dos meses de fianza. | pagar / pagas | 0 | PER | tener que + Infinitiv."
+      type:
+        - "El alquiler es ___ caro que en el centro. (weniger) | weniger | menos | KON | menos … que = weniger … als"
+        - "Voy a ___ el piso mañana. (sehen) | ver | ver | PER | ir a + Infinitiv"
+      order:
+        - "Este piso es más pequeño pero más barato. | Diese Wohnung ist kleiner, aber billiger. | ORD | más + Adjektiv."
+    role:
+      - say: "Este es el salón. Tiene mucha luz. | Das ist das Wohnzimmer. Es hat viel Licht."
+      - type: Frag, wie viel die Miete ist.
+        acc: ["alquiler|cuanto"]
+        model: ¿Cuánto es el alquiler?
+        hint: die Miete = el alquiler
+      - say: "Seiscientos euros al mes, con los gastos incluidos. | 600 Euro im Monat, mit Nebenkosten."
+      - type: Frag, ob du eine Kaution zahlen musst.
+        acc: ["fianza"]
+        model: ¿Tengo que pagar fianza?
+        hint: Kaution = la fianza, müssen = tener que
+      - say: "Sí, dos meses. | Ja, zwei Monatsmieten."
+      - choice: Vergleiche mit der Wohnung von gestern, die teurer war.
+        o:
+          - "+Este piso es más barato que el de ayer."
+          - "Este piso es más barato como el de ayer. | Vergleich mit más … que. | KON"
+          - "Este piso es más barata que el de ayer. | el piso → barato. | KON"
+      - say: "Y es más tranquilo. | Und sie ist ruhiger."
+      - type: Sag, dass du es dir überlegen und morgen anrufen wirst.
+        acc: ["voy a llamar|llamo manana|le llamo"]
+        model: Lo voy a pensar. Le voy a llamar mañana.
+        hint: ich werde anrufen = voy a llamar
+    test:
+      - say: "Bienvenido. Aquí está la cocina. | Willkommen. Hier ist die Küche."
+      - type: Frag, ob die Wohnung möbliert ist.
+        acc: ["muebles|amueblado"]
+        model: ¿El piso tiene muebles?
+      - say: "Sí, tiene todos los muebles. | Ja, alle Möbel sind da."
+      - type: Frag, ob die Nebenkosten inklusive sind.
+        acc: ["agua|luz|gastos"]
+        model: ¿El agua y la luz están incluidos?
+      - say: "No, no están incluidos. | Nein, die sind nicht enthalten."
+      - type: Sag, dass die andere Wohnung größer war.
+        acc: ["mas grande"]
+        model: El otro piso era más grande.
+
+  - n: 20
+    slug: einladen
+    emoji: "🎉"
+    can: Ich kann jemanden einladen, eine Einladung annehmen oder höflich absagen.
+    partner: "👩 Lucía"
+    practice:
+      choice:
+        - "¿Quieres ___ a mi cumpleaños? | venir / vienes | 0 | PER | querer + Infinitiv."
+        - "Lo siento, ese día ___ trabajar. | tengo que / tengo | 0 | PER | müssen = tener que + Infinitiv."
+        - "Acabo ___ volver de viaje. | de / a | 0 | PRE | gerade getan haben = acabar de."
+        - "Ahora mismo ___ cocinando. | estoy / soy | 0 | SE | gerade dabei → estar + Gerundium."
+      type:
+        - "¿Te ___ bien el sábado? | passen | va | LEX | ¿Te va bien …? = Passt dir …?"
+        - "Voy a ___ una fiesta. (machen) | hacer | hacer | PER | ir a + Infinitiv"
+      order:
+        - "Lo siento, el sábado no puedo porque tengo que trabajar. | Tut mir leid, am Samstag kann ich nicht, weil ich arbeiten muss. | ORD | Absage mit Grund: porque."
+    role:
+      - say: "¡Hola, Jonas! El sábado voy a hacer una fiesta en casa. ¿Quieres venir? | Hallo Jonas! Am Samstag mache ich eine Party bei mir. Willst du kommen?"
+      - type: Sag begeistert zu.
+        acc: ["si"]
+        model: ¡Sí, me encanta la idea!
+        hint: gern = sí, me encanta
+      - type: Frag, was du mitbringen sollst.
+        acc: ["llevo|traigo"]
+        model: ¿Qué llevo?
+        hint: Was bringe ich mit? = ¿Qué llevo?
+      - say: "Puedes llevar algo de beber. | Du kannst etwas zu trinken mitbringen."
+      - say: "Una semana después… ¿Vienes al cine el viernes? | Eine Woche später … Kommst du am Freitag mit ins Kino?"
+      - choice: Sag höflich ab, du musst arbeiten.
+        o:
+          - "+Lo siento, el viernes tengo que trabajar."
+          - "Lo siento, el viernes tengo trabajar. | müssen = tener que + Infinitiv. | PER"
+          - "No quiero, el viernes trabajo. | Das klingt unhöflich. Besser: lo siento, … | LEX"
+      - type: Schlag einen anderen Tag vor.
+        acc: ["sabado|domingo|otro dia"]
+        model: ¿Qué tal el domingo?
+        hint: Wie wäre … = ¿Qué tal …?
+      - say: "¡Vale, el domingo! | Okay, am Sonntag!"
+    test:
+      - say: "¿Vienes a cenar el jueves? | Kommst du am Donnerstag zum Abendessen?"
+      - type: Sag ab, du bist gerade erst von einer Reise zurück und müde.
+        acc: ["cansad"]
+        model: Lo siento, acabo de volver de viaje y estoy muy cansado.
+      - say: "¿Y la semana que viene? | Und nächste Woche?"
+      - type: Sag zu und frag nach der Uhrzeit.
+        acc: ["hora"]
+        model: ¡Sí! ¿A qué hora?
+      - say: "A las nueve. | Um neun."
+      - type: Bestätige.
+        acc: ["vale|perfecto|nueve"]
+        model: Perfecto, a las nueve.
+
+  - n: 25
+    slug: nachbarn
+    emoji: "🚪"
+    can: Ich kann mit Nachbarn über Hausregeln sprechen und ein Problem freundlich ansprechen.
+    partner: "👵 Vecina"
+    practice:
+      choice:
+        - "No se ___ hacer ruido después de las diez. | puede / pueden | 0 | PER | Unpersönlich: no se puede."
+        - "Hay que ___ la basura por la noche. | sacar / tirar | 0 | LEX | den Müll rausbringen = sacar la basura."
+        - "Mi vecino es ___ simpático que el otro. | más / tan | 0 | KON | Vergleich: más … que."
+        - "Mis vecinos están ___ ahora. | cocinando / cocinan | 0 | PER | estar + Gerundium."
+      type:
+        - "___ que cerrar la puerta. (man muss) | man muss | hay | LEX | hay que = man muss"
+        - "No se ___ fumar aquí. | dürfen | puede | PER | no se puede = man darf nicht"
+      order:
+        - "Perdone, la música está un poco alta. | Entschuldigung, die Musik ist etwas laut. | ORD | Höflich mit perdone beginnen."
+    role:
+      - say: "¡Hola! ¿Usted es el nuevo vecino? | Hallo! Sind Sie der neue Nachbar?"
+      - type: Stell dich vor.
+        acc: ["me llamo|soy"]
+        model: Sí, me llamo Jonas. Encantado.
+        hint: ich heiße = me llamo
+      - say: "Encantada. Aquí hay que sacar la basura después de las ocho. | Freut mich. Hier muss man den Müll nach acht Uhr rausbringen."
+      - choice: Was gilt für den Müll?
+        de: true
+        o:
+          - "+nach acht Uhr rausbringen"
+          - "vor acht Uhr rausbringen | después de = nach. | LEX"
+          - "nur am Samstag | Davon hat sie nichts gesagt. | LEX"
+      - say: "Y por la noche no se puede hacer ruido. | Und nachts darf man keinen Lärm machen."
+      - type: Sag, dass das kein Problem ist.
+        acc: ["problema"]
+        model: No hay problema.
+        hint: kein Problem = no hay problema
+      - say: "Tres semanas después… | Drei Wochen später …"
+        who: "🕙"
+      - type: Sag der Nachbarin freundlich, dass ihr Hund nachts viel bellt.
+        acc: ["perro"]
+        model: Perdone, su perro hace mucho ruido por la noche.
+        hint: Lärm machen = hacer ruido
+      - say: "¡Lo siento mucho! | Das tut mir sehr leid!"
+    test:
+      - type: Frag den Nachbarn, wann man den Müll rausbringen muss.
+        acc: ["basura"]
+        model: ¿Cuándo hay que sacar la basura?
+        who: "👨 Vecino"
+      - say: "Por la noche, después de las ocho. | Abends, nach acht."
+        who: "👨 Vecino"
+      - type: Frag, ob man auf dem Balkon rauchen darf.
+        acc: ["se puede", "fumar"]
+        model: ¿Se puede fumar en el balcón?
+      - say: "Sí, pero no en la escalera. | Ja, aber nicht im Treppenhaus."
+        who: "👨 Vecino"
+      - type: Bedanke dich.
+        acc: ["gracias"]
+        model: Muchas gracias.
+
+  - n: 26
+    slug: fitnessstudio
+    emoji: "🏋️"
+    can: Ich kann mich im Fitnessstudio anmelden und Angebote vergleichen.
+    partner: "🧑 Recepcionista"
+    practice:
+      choice:
+        - "La cuota mensual es ___ barata que la anual. | más / mejor | 0 | KON | más + Adjektiv."
+        - "El horario de tarde es ___ que el de mañana. | mejor / más bueno | 0 | KON | bueno → mejor."
+        - "Este gimnasio es ___ moderno de la ciudad. | el más / más | 0 | KON | Superlativ: el más …"
+        - "Voy a ___ tres veces por semana. | entrenar / entreno | 0 | PER | ir a + Infinitiv."
+      type:
+        - "¿Cuánto ___ la cuota? | kosten | cuesta | PER | costar: o → ue."
+        - "Tengo que ___ el carné. (mitbringen) | traer | traer | PER | tener que + Infinitiv"
+      order:
+        - "¿Qué incluye la cuota mensual? | Was ist im Monatsbeitrag enthalten? | ORD | Fragewort zuerst."
+    role:
+      - say: "¡Hola! ¿En qué puedo ayudarte? | Hallo! Wie kann ich dir helfen?"
+      - type: Sag, dass du dich anmelden möchtest.
+        acc: ["apunt"]
+        model: Quiero apuntarme al gimnasio.
+        hint: sich anmelden = apuntarse
+      - say: "La cuota mensual es de sesenta euros y la anual de seiscientos. | Der Monatsbeitrag ist 60 Euro und der Jahresbeitrag 600."
+      - choice: Was ist pro Monat günstiger?
+        de: true
+        o:
+          - "+der Jahresbeitrag"
+          - "der Monatsbeitrag | 600 durch 12 sind 50 Euro im Monat. | LEX"
+          - "beide gleich | 60 Euro gegen 50 Euro im Monat. | LEX"
+      - type: Sag, dass der Jahresbeitrag günstiger ist und du ihn nimmst.
+        acc: ["anual"]
+        model: La anual es más barata. Quiero la anual.
+        hint: más barata = günstiger
+      - say: "Perfecto. Tienes que traer el carné y una foto. | Perfekt. Du musst den Ausweis und ein Foto mitbringen."
+      - type: Frag, ob die Kurse inklusive sind.
+        acc: ["clases|cursos"]
+        model: ¿Las clases están incluidas?
+        hint: die Kurse = las clases
+    test:
+      - type: Sag, dass du dich anmelden möchtest.
+        acc: ["apunt"]
+        model: Hola, quiero apuntarme.
+      - say: "Muy bien. ¿Mensual o anual? | Sehr gut. Monatlich oder jährlich?"
+      - type: Frag, was billiger ist.
+        acc: ["mas barat"]
+        model: ¿Qué es más barato?
+      - say: "La anual. | Jährlich."
+      - type: Frag nach den Öffnungszeiten.
+        acc: ["horario|hora"]
+        model: ¿Cuál es el horario?

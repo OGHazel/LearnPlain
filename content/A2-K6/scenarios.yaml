@@ -1,0 +1,230 @@
+scenarios:
+  - n: 13
+    slug: restaurant
+    emoji: "🍽️"
+    can: Ich kann im Restaurant das Tagesmenü bestellen, nachfragen und mich beschweren.
+    partner: "🧑‍🍳 Camarero"
+    practice:
+      choice:
+        - "De primero, ___ la ensalada. | quiero / quiere | 0 | PER | yo → quiero."
+        - "¿Qué lleva ___ sopa? | la / el | 0 | GEN | la sopa."
+        - "La cuenta, ___ favor. | por / para | 0 | PP | Feste Wendung: por favor."
+        - "La carne está ___. | fría / frío | 0 | KON | la carne → fría."
+      type:
+        - "De ___, el pescado. (Hauptgang) | Hauptgang | segundo | LEX | de primero / de segundo / de postre"
+        - "¿Qué hay de ___? | Nachtisch | postre | LEX | el postre = der Nachtisch"
+      order:
+        - "De primero quiero la sopa y de segundo el pescado. | Als Vorspeise möchte ich die Suppe und als Hauptgang den Fisch. | ORD | de primero / de segundo stehen vorne."
+    role:
+      - say: "¡Buenas tardes! ¿Ya saben qué van a tomar? | Guten Tag! Wissen Sie schon, was Sie nehmen?"
+      - type: Frag, was es heute im Tagesmenü gibt.
+        acc: ["menu"]
+        model: ¿Qué hay en el menú del día?
+        hint: das Tagesmenü = el menú del día
+      - say: "De primero, sopa o ensalada. De segundo, pollo o pescado. | Als Vorspeise Suppe oder Salat. Als Hauptgang Hähnchen oder Fisch."
+      - choice: Du nimmst Salat und Fisch.
+        o:
+          - "+De primero, la ensalada, y de segundo, el pescado."
+          - "De primero, el ensalada, y de segundo, la pescado. | la ensalada, el pescado. | GEN"
+          - "De segundo, la ensalada, y de primero, el pescado. | primero = Vorspeise, segundo = Hauptgang. | LEX"
+      - say: "¿Y para beber? | Und zu trinken?"
+      - type: Bestelle ein Glas Rotwein.
+        acc: ["vino tinto"]
+        model: Una copa de vino tinto, por favor.
+        hint: ein Glas Wein = una copa de vino
+      - say: "Aquí tienen. | Bitte schön."
+      - type: Sag freundlich, dass der Fisch kalt ist.
+        acc: ["frio"]
+        model: Perdone, el pescado está frío.
+        hint: kalt = frío (estar)
+      - say: "¡Lo siento mucho! Ahora mismo lo cambio. | Das tut mir sehr leid! Ich tausche ihn sofort aus."
+      - type: Bitte am Ende um die Rechnung.
+        acc: ["cuenta"]
+        model: La cuenta, por favor.
+        hint: die Rechnung = la cuenta
+    test:
+      - say: "¡Hola! ¿Qué van a tomar? | Hallo! Was nehmen Sie?"
+      - type: Bestelle die Suppe als Vorspeise.
+        acc: ["sopa"]
+        model: De primero, la sopa.
+      - say: "¿Y de segundo? | Und als Hauptgang?"
+      - type: Frag, was das Hähnchen dabei hat.
+        acc: ["pollo"]
+        model: ¿Qué lleva el pollo?
+      - say: "Lleva patatas y verduras. | Mit Kartoffeln und Gemüse."
+      - type: Nimm das Hähnchen.
+        acc: ["pollo"]
+        model: Entonces, el pollo.
+      - say: "¿Y de postre? | Und als Nachtisch?"
+      - type: Frag, was es als Nachtisch gibt.
+        acc: ["postre"]
+        model: ¿Qué hay de postre?
+
+  - n: 15
+    slug: arzttermin
+    emoji: "🩺"
+    can: Ich kann einen Arzttermin vereinbaren, Beschwerden schildern und Anweisungen verstehen.
+    partner: "👩‍⚕️ Médica"
+    practice:
+      choice:
+        - "Me ___ la espalda desde ayer. | duele / duelen | 0 | PER | la espalda → duele."
+        - "___ esta pastilla dos veces al día. | Tome / Toma usted | 0 | PER | Imperativ usted: tome."
+        - "No ___ café. | beba / bebe | 0 | MOD | verneinter Imperativ usted: no beba."
+        - "Cuando era niño, ___ mucho. | me ponía enfermo / me puse enfermo siempre | 0 | TEM | Gewohnheit früher → Imperfecto."
+      type:
+        - "Quiero pedir ___ con el médico. | einen Termin | cita | LEX | la cita = der Termin"
+        - "___ la boca, por favor. (abrir, usted) | abrir, Imperativ usted | abra | PER | -ir → abra"
+      order:
+        - "Me duele la cabeza y tengo fiebre desde el lunes. | Ich habe Kopfschmerzen und seit Montag Fieber. | ORD | Seit = desde."
+    role:
+      - say: "Centro de salud, buenos días. | Gesundheitszentrum, guten Tag."
+        who: "📞 Recepcionista"
+      - type: Sag, dass du einen Termin beim Arzt möchtest.
+        acc: ["cita"]
+        model: Quiero pedir cita con el médico.
+        hint: Termin vereinbaren = pedir cita
+      - say: "¿Le va bien mañana a las diez? | Passt Ihnen morgen um zehn?"
+        who: "📞 Recepcionista"
+      - type: Sag zu.
+        acc: ["si|vale|perfecto|bien"]
+        model: Sí, perfecto.
+        hint: ja, perfekt
+      - say: "Buenos días. ¿Qué le pasa? | Guten Tag. Was fehlt Ihnen?"
+      - choice: Du hast seit drei Tagen Rückenschmerzen.
+        o:
+          - "+Me duele la espalda desde hace tres días."
+          - "Me duelen la espalda desde hace tres días. | la espalda (Singular) → duele. | PER"
+          - "Tengo la espalda desde hace tres días. | Schmerzen = me duele … | LEX"
+      - say: "¿Tiene fiebre? | Haben Sie Fieber?"
+      - type: Sag, dass du kein Fieber hast.
+        acc: ["no"]
+        model: No, no tengo fiebre.
+        hint: no tengo …
+      - say: "Tome esta pastilla después de comer y no trabaje esta semana. | Nehmen Sie diese Tablette nach dem Essen und arbeiten Sie diese Woche nicht."
+      - choice: Was sollst du nicht tun?
+        de: true
+        o:
+          - "+arbeiten"
+          - "essen | Essen ist erlaubt: después de comer = nach dem Essen. | LEX"
+          - "die Tablette nehmen | Die Tablette sollst du nehmen. | LEX"
+    test:
+      - say: "Buenos días, ¿qué le pasa? | Guten Tag, was fehlt Ihnen?"
+      - type: Sag, dass du Halsschmerzen und Husten hast.
+        acc: ["garganta", "tos"]
+        model: Me duele la garganta y tengo tos.
+      - say: "¿Desde cuándo? | Seit wann?"
+      - type: Sag, seit Montag.
+        acc: ["lunes"]
+        model: Desde el lunes.
+      - say: "Beba mucha agua y descanse. | Trinken Sie viel Wasser und ruhen Sie sich aus."
+      - type: Frag, ob du ein Rezept brauchst.
+        acc: ["receta"]
+        model: ¿Necesito una receta?
+
+  - n: 21
+    slug: kochen
+    emoji: "🥘"
+    can: Ich kann beim gemeinsamen Kochen Anweisungen geben und verstehen.
+    partner: "👩 Ana"
+    practice:
+      choice:
+        - "___ la cebolla en trozos pequeños. | Corta / Cortas | 0 | PER | Imperativ tú: corta."
+        - "No ___ mucha sal. | uses / usas | 0 | MOD | verneinter Imperativ tú: no uses."
+        - "Primero ___ el aceite. | calienta / calientas | 0 | PER | Imperativ tú: calienta."
+        - "Mi abuela siempre ___ los domingos. | cocinaba / cocinó | 0 | TEM | Gewohnheit früher → Imperfecto."
+      type:
+        - "___ el agua. (hervir lassen → poner a hervir, tú) | poner, Imperativ tú | pon | PER | poner → pon"
+        - "___ las patatas. (pelar, tú) | pelar, Imperativ tú | pela | PER | -ar → -a"
+      order:
+        - "Primero corta la cebolla y luego pon el aceite. | Schneide zuerst die Zwiebel und gib dann das Öl hinein. | ORD | Primero … luego … = zuerst … dann …"
+    role:
+      - say: "¡Vamos a hacer una tortilla! ¿Me ayudas? | Wir machen eine Tortilla! Hilfst du mir?"
+      - type: Sag ja und frag, was du machen sollst.
+        acc: ["que hago|que tengo que hacer"]
+        model: ¡Sí! ¿Qué hago?
+        hint: Was mache ich? = ¿Qué hago?
+      - say: "Pela las patatas y córtalas en trozos pequeños. | Schäl die Kartoffeln und schneide sie in kleine Stücke."
+      - choice: Was sollst du tun?
+        de: true
+        o:
+          - "+Kartoffeln schälen und klein schneiden"
+          - "Zwiebeln schälen | patatas = Kartoffeln. | LEX"
+          - "Kartoffeln kochen | pela = schäl, corta = schneide. | LEX"
+      - type: Frag, ob du auch die Zwiebel schneiden sollst.
+        acc: ["cebolla"]
+        model: ¿Corto también la cebolla?
+        hint: die Zwiebel = la cebolla
+      - say: "Sí. Y no uses mucho aceite. | Ja. Und nimm nicht viel Öl."
+      - type: Sag ihr, sie soll die Eier holen.
+        acc: ["huevos"]
+        model: Y tú, busca los huevos.
+        hint: suchen, holen = buscar → busca
+      - say: "¡Ya está! Mi abuela siempre la hacía así. | Fertig! Meine Oma hat sie immer so gemacht."
+      - type: Sag, dass sie sehr gut ist.
+        acc: ["buena"]
+        model: ¡Está muy buena!
+        hint: lecker = buena (mit estar)
+    test:
+      - say: "¿Qué hacemos primero? | Was machen wir zuerst?"
+      - type: Sag ihr, sie soll das Öl erhitzen.
+        acc: ["calienta", "aceite"]
+        model: Calienta el aceite.
+      - say: "¿Y luego? | Und dann?"
+      - type: Sag ihr, sie soll die Kartoffeln hineingeben.
+        acc: ["pon|echa", "patatas"]
+        model: Pon las patatas.
+      - say: "¿Cuánta sal? | Wie viel Salz?"
+      - type: Sag, nicht viel Salz.
+        acc: ["no", "sal"]
+        model: No uses mucha sal.
+
+  - n: 24
+    slug: kindheit
+    emoji: "🧸"
+    can: Ich kann von meiner Kindheit erzählen und wichtige Stationen meines Lebenslaufs nennen.
+    partner: "👨 Pablo"
+    practice:
+      choice:
+        - "Cuando ___ pequeño, vivía en un pueblo. | era / fui | 0 | TEM | Beschreibung früher → Imperfecto: era."
+        - "En 2015 ___ a Berlín. | me mudé / me mudaba | 0 | TEM | einmaliges Ereignis mit Jahr → Indefinido."
+        - "De niño ___ al fútbol cada tarde. | jugaba / jugué | 0 | TEM | Gewohnheit → Imperfecto."
+        - "Mis abuelos ___ una casa con jardín. | tenían / tuvieron | 0 | TEM | Zustand früher → Imperfecto."
+      type:
+        - "Cuando era niño, ___ mucho. (leer, yo, Imperfecto) | leer, yo, Imperfecto | leía | TEM | -er → -ía"
+        - "En 2010 ___ la universidad. (terminar, yo, Indefinido) | terminar, yo, Indefinido | terminé | TEM | -ar → -é"
+      order:
+        - "Cuando era pequeño vivía con mis abuelos. | Als ich klein war, wohnte ich bei meinen Großeltern. | ORD | Hintergrund im Imperfecto."
+    role:
+      - say: "¿Dónde vivías cuando eras niño? | Wo hast du als Kind gewohnt?"
+      - type: Sag, dass du in einem kleinen Dorf gewohnt hast.
+        acc: ["vivia", "pueblo"]
+        model: Vivía en un pueblo pequeño.
+        hint: ich wohnte = vivía, das Dorf = el pueblo
+      - say: "¿Y qué hacías por las tardes? | Und was hast du nachmittags gemacht?"
+      - choice: Du hast jeden Nachmittag Fußball gespielt.
+        o:
+          - "+Jugaba al fútbol cada tarde."
+          - "Jugué al fútbol cada tarde. | Gewohnheit → Imperfecto: jugaba. | TEM"
+          - "Juego al fútbol cada tarde. | Das ist Gegenwart. Früher → jugaba. | TEM"
+      - say: "¿Y cuándo llegaste a Berlín? | Und wann bist du nach Berlin gekommen?"
+      - type: Sag, dass du 2015 nach Berlin gezogen bist.
+        acc: ["mude|llegue"]
+        model: Me mudé a Berlín en 2015.
+        hint: ich zog um = me mudé
+      - type: Sag, dass du dort studiert und gearbeitet hast.
+        acc: ["estudie"]
+        model: Allí estudié y trabajé.
+        hint: ich studierte = estudié
+    test:
+      - say: "¿Cómo eras de niño? | Wie warst du als Kind?"
+      - type: Sag, dass du sehr ruhig warst.
+        acc: ["era", "tranquilo"]
+        model: Era muy tranquilo.
+      - say: "¿Tenías un perro o un gato? | Hattest du einen Hund oder eine Katze?"
+      - type: Sag, dass du einen Hund hattest.
+        acc: ["tenia", "perro"]
+        model: Sí, tenía un perro.
+      - say: "¿Y cuándo empezaste a trabajar? | Und wann hast du angefangen zu arbeiten?"
+      - type: Sag, 2018.
+        acc: ["empece|2018"]
+        model: Empecé a trabajar en 2018.

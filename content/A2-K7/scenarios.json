@@ -1,0 +1,934 @@
+{
+ "cl": "A2-K7",
+ "scenarios": [
+  {
+   "id": "A2-K7-S16",
+   "n": 16,
+   "slug": "besichtigung",
+   "cluster": "A2-K7",
+   "title": "Wohnungsbesichtigung",
+   "emoji": "🏘️",
+   "can": "Ich kann bei einer Wohnungsbesichtigung Fragen stellen und Wohnungen vergleichen.",
+   "partner": "👨 Dueño",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "gastos",
+      "al_mes",
+      "tan",
+      "el_mas",
+      "seiscientos",
+      "contrato",
+      "propietario",
+      "inquilino",
+      "agencia",
+      "anuncio"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Este piso es ___ grande que el otro.",
+       "o": [
+        "más",
+        "mucho"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "Vergleich: más … que."
+      },
+      {
+       "s": "El salón es tan luminoso ___ la cocina.",
+       "o": [
+        "como",
+        "que"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "Gleichheit: tan … como."
+      },
+      {
+       "s": "Este barrio es ___ tranquilo de la ciudad.",
+       "o": [
+        "el más",
+        "más"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "Superlativ: el más …"
+      },
+      {
+       "s": "Tienes que ___ dos meses de fianza.",
+       "o": [
+        "pagar",
+        "pagas"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "tener que + Infinitiv."
+      }
+     ],
+     "type": [
+      {
+       "s": "El alquiler es ___ caro que en el centro. (weniger)",
+       "h": "weniger",
+       "a": [
+        "menos"
+       ],
+       "code": "KON",
+       "rule": "menos … que = weniger … als"
+      },
+      {
+       "s": "Voy a ___ el piso mañana. (sehen)",
+       "h": "ver",
+       "a": [
+        "ver"
+       ],
+       "code": "PER",
+       "rule": "ir a + Infinitiv"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Este",
+        "piso",
+        "es",
+        "más",
+        "pequeño",
+        "pero",
+        "más",
+        "barato."
+       ],
+       "de": "Diese Wohnung ist kleiner, aber billiger.",
+       "code": "ORD",
+       "tip": "más + Adjektiv."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨 Dueño",
+       "es": "Este es el salón. Tiene mucha luz.",
+       "de": "Das ist das Wohnzimmer. Es hat viel Licht."
+      },
+      {
+       "you": "type",
+       "q": "Frag, wie viel die Miete ist.",
+       "acc": [
+        "alquiler|cuanto"
+       ],
+       "model": "¿Cuánto es el alquiler?",
+       "hint": "die Miete = el alquiler"
+      },
+      {
+       "who": "👨 Dueño",
+       "es": "Seiscientos euros al mes, con los gastos incluidos.",
+       "de": "600 Euro im Monat, mit Nebenkosten."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du eine Kaution zahlen musst.",
+       "acc": [
+        "fianza"
+       ],
+       "model": "¿Tengo que pagar fianza?",
+       "hint": "Kaution = la fianza, müssen = tener que"
+      },
+      {
+       "who": "👨 Dueño",
+       "es": "Sí, dos meses.",
+       "de": "Ja, zwei Monatsmieten."
+      },
+      {
+       "you": "choice",
+       "q": "Vergleiche mit der Wohnung von gestern, die teurer war.",
+       "o": [
+        {
+         "t": "Este piso es más barato que el de ayer.",
+         "ok": true
+        },
+        {
+         "t": "Este piso es más barato como el de ayer.",
+         "fb": "Vergleich mit más … que.",
+         "code": "KON"
+        },
+        {
+         "t": "Este piso es más barata que el de ayer.",
+         "fb": "el piso → barato.",
+         "code": "KON"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Dueño",
+       "es": "Y es más tranquilo.",
+       "de": "Und sie ist ruhiger."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du es dir überlegen und morgen anrufen wirst.",
+       "acc": [
+        "voy a llamar|llamo manana|le llamo"
+       ],
+       "model": "Lo voy a pensar. Le voy a llamar mañana.",
+       "hint": "ich werde anrufen = voy a llamar"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👨 Dueño",
+       "es": "Bienvenido. Aquí está la cocina.",
+       "de": "Willkommen. Hier ist die Küche."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob die Wohnung möbliert ist.",
+       "acc": [
+        "muebles|amueblado"
+       ],
+       "model": "¿El piso tiene muebles?",
+       "hint": ""
+      },
+      {
+       "who": "👨 Dueño",
+       "es": "Sí, tiene todos los muebles.",
+       "de": "Ja, alle Möbel sind da."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob die Nebenkosten inklusive sind.",
+       "acc": [
+        "agua|luz|gastos"
+       ],
+       "model": "¿El agua y la luz están incluidos?",
+       "hint": ""
+      },
+      {
+       "who": "👨 Dueño",
+       "es": "No, no están incluidos.",
+       "de": "Nein, die sind nicht enthalten."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass die andere Wohnung größer war.",
+       "acc": [
+        "mas grande"
+       ],
+       "model": "El otro piso era más grande.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2-K7-S20",
+   "n": 20,
+   "slug": "einladen",
+   "cluster": "A2-K7",
+   "title": "Einladen und absagen",
+   "emoji": "🎉",
+   "can": "Ich kann jemanden einladen, eine Einladung annehmen oder höflich absagen.",
+   "partner": "👩 Lucía",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "ahora_mismo",
+      "los_sabados",
+      "ir_a",
+      "acabar_de",
+      "acabar",
+      "estar_gerundio",
+      "seguir_gerundio",
+      "ya_adv",
+      "todavia_no",
+      "invitacion"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "¿Quieres ___ a mi cumpleaños?",
+       "o": [
+        "venir",
+        "vienes"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "querer + Infinitiv."
+      },
+      {
+       "s": "Lo siento, ese día ___ trabajar.",
+       "o": [
+        "tengo que",
+        "tengo"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "müssen = tener que + Infinitiv."
+      },
+      {
+       "s": "Acabo ___ volver de viaje.",
+       "o": [
+        "de",
+        "a"
+       ],
+       "a": 0,
+       "code": "PRE",
+       "why": "gerade getan haben = acabar de."
+      },
+      {
+       "s": "Ahora mismo ___ cocinando.",
+       "o": [
+        "estoy",
+        "soy"
+       ],
+       "a": 0,
+       "code": "SE",
+       "why": "gerade dabei → estar + Gerundium."
+      }
+     ],
+     "type": [
+      {
+       "s": "¿Te ___ bien el sábado?",
+       "h": "passen",
+       "a": [
+        "va"
+       ],
+       "code": "LEX",
+       "rule": "¿Te va bien …? = Passt dir …?"
+      },
+      {
+       "s": "Voy a ___ una fiesta. (machen)",
+       "h": "hacer",
+       "a": [
+        "hacer"
+       ],
+       "code": "PER",
+       "rule": "ir a + Infinitiv"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Lo",
+        "siento,",
+        "el",
+        "sábado",
+        "no",
+        "puedo",
+        "porque",
+        "tengo",
+        "que",
+        "trabajar."
+       ],
+       "de": "Tut mir leid, am Samstag kann ich nicht, weil ich arbeiten muss.",
+       "code": "ORD",
+       "tip": "Absage mit Grund: porque."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Lucía",
+       "es": "¡Hola, Jonas! El sábado voy a hacer una fiesta en casa. ¿Quieres venir?",
+       "de": "Hallo Jonas! Am Samstag mache ich eine Party bei mir. Willst du kommen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag begeistert zu.",
+       "acc": [
+        "si"
+       ],
+       "model": "¡Sí, me encanta la idea!",
+       "hint": "gern = sí, me encanta"
+      },
+      {
+       "you": "type",
+       "q": "Frag, was du mitbringen sollst.",
+       "acc": [
+        "llevo|traigo"
+       ],
+       "model": "¿Qué llevo?",
+       "hint": "Was bringe ich mit? = ¿Qué llevo?"
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "Puedes llevar algo de beber.",
+       "de": "Du kannst etwas zu trinken mitbringen."
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "Una semana después… ¿Vienes al cine el viernes?",
+       "de": "Eine Woche später … Kommst du am Freitag mit ins Kino?"
+      },
+      {
+       "you": "choice",
+       "q": "Sag höflich ab, du musst arbeiten.",
+       "o": [
+        {
+         "t": "Lo siento, el viernes tengo que trabajar.",
+         "ok": true
+        },
+        {
+         "t": "Lo siento, el viernes tengo trabajar.",
+         "fb": "müssen = tener que + Infinitiv.",
+         "code": "PER"
+        },
+        {
+         "t": "No quiero, el viernes trabajo.",
+         "fb": "Das klingt unhöflich. Besser: lo siento, …",
+         "code": "LEX"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "you": "type",
+       "q": "Schlag einen anderen Tag vor.",
+       "acc": [
+        "sabado|domingo|otro dia"
+       ],
+       "model": "¿Qué tal el domingo?",
+       "hint": "Wie wäre … = ¿Qué tal …?"
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¡Vale, el domingo!",
+       "de": "Okay, am Sonntag!"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Lucía",
+       "es": "¿Vienes a cenar el jueves?",
+       "de": "Kommst du am Donnerstag zum Abendessen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag ab, du bist gerade erst von einer Reise zurück und müde.",
+       "acc": [
+        "cansad"
+       ],
+       "model": "Lo siento, acabo de volver de viaje y estoy muy cansado.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Y la semana que viene?",
+       "de": "Und nächste Woche?"
+      },
+      {
+       "you": "type",
+       "q": "Sag zu und frag nach der Uhrzeit.",
+       "acc": [
+        "hora"
+       ],
+       "model": "¡Sí! ¿A qué hora?",
+       "hint": ""
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "A las nueve.",
+       "de": "Um neun."
+      },
+      {
+       "you": "type",
+       "q": "Bestätige.",
+       "acc": [
+        "vale|perfecto|nueve"
+       ],
+       "model": "Perfecto, a las nueve.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2-K7-S25",
+   "n": 25,
+   "slug": "nachbarn",
+   "cluster": "A2-K7",
+   "title": "Nachbarn und Hausregeln",
+   "emoji": "🚪",
+   "can": "Ich kann mit Nachbarn über Hausregeln sprechen und ein Problem freundlich ansprechen.",
+   "partner": "👵 Vecina",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "basura",
+      "sacar_basura",
+      "hacer_ruido",
+      "fumar",
+      "vecino_fiesta",
+      "contenedor",
+      "reciclaje",
+      "reciclar",
+      "papel",
+      "cristal"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "No se ___ hacer ruido después de las diez.",
+       "o": [
+        "puede",
+        "pueden"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "Unpersönlich: no se puede."
+      },
+      {
+       "s": "Hay que ___ la basura por la noche.",
+       "o": [
+        "sacar",
+        "tirar"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "den Müll rausbringen = sacar la basura."
+      },
+      {
+       "s": "Mi vecino es ___ simpático que el otro.",
+       "o": [
+        "más",
+        "tan"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "Vergleich: más … que."
+      },
+      {
+       "s": "Mis vecinos están ___ ahora.",
+       "o": [
+        "cocinando",
+        "cocinan"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "estar + Gerundium."
+      }
+     ],
+     "type": [
+      {
+       "s": "___ que cerrar la puerta. (man muss)",
+       "h": "man muss",
+       "a": [
+        "hay"
+       ],
+       "code": "LEX",
+       "rule": "hay que = man muss"
+      },
+      {
+       "s": "No se ___ fumar aquí.",
+       "h": "dürfen",
+       "a": [
+        "puede"
+       ],
+       "code": "PER",
+       "rule": "no se puede = man darf nicht"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Perdone,",
+        "la",
+        "música",
+        "está",
+        "un",
+        "poco",
+        "alta."
+       ],
+       "de": "Entschuldigung, die Musik ist etwas laut.",
+       "code": "ORD",
+       "tip": "Höflich mit perdone beginnen."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👵 Vecina",
+       "es": "¡Hola! ¿Usted es el nuevo vecino?",
+       "de": "Hallo! Sind Sie der neue Nachbar?"
+      },
+      {
+       "you": "type",
+       "q": "Stell dich vor.",
+       "acc": [
+        "me llamo|soy"
+       ],
+       "model": "Sí, me llamo Jonas. Encantado.",
+       "hint": "ich heiße = me llamo"
+      },
+      {
+       "who": "👵 Vecina",
+       "es": "Encantada. Aquí hay que sacar la basura después de las ocho.",
+       "de": "Freut mich. Hier muss man den Müll nach acht Uhr rausbringen."
+      },
+      {
+       "you": "choice",
+       "q": "Was gilt für den Müll?",
+       "o": [
+        {
+         "t": "nach acht Uhr rausbringen",
+         "ok": true
+        },
+        {
+         "t": "vor acht Uhr rausbringen",
+         "fb": "después de = nach.",
+         "code": "LEX"
+        },
+        {
+         "t": "nur am Samstag",
+         "fb": "Davon hat sie nichts gesagt.",
+         "code": "LEX"
+        }
+       ],
+       "o_de": true
+      },
+      {
+       "who": "👵 Vecina",
+       "es": "Y por la noche no se puede hacer ruido.",
+       "de": "Und nachts darf man keinen Lärm machen."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass das kein Problem ist.",
+       "acc": [
+        "problema"
+       ],
+       "model": "No hay problema.",
+       "hint": "kein Problem = no hay problema"
+      },
+      {
+       "who": "🕙",
+       "es": "Tres semanas después…",
+       "de": "Drei Wochen später …"
+      },
+      {
+       "you": "type",
+       "q": "Sag der Nachbarin freundlich, dass ihr Hund nachts viel bellt.",
+       "acc": [
+        "perro"
+       ],
+       "model": "Perdone, su perro hace mucho ruido por la noche.",
+       "hint": "Lärm machen = hacer ruido"
+      },
+      {
+       "who": "👵 Vecina",
+       "es": "¡Lo siento mucho!",
+       "de": "Das tut mir sehr leid!"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Frag den Nachbarn, wann man den Müll rausbringen muss.",
+       "acc": [
+        "basura"
+       ],
+       "model": "¿Cuándo hay que sacar la basura?",
+       "hint": ""
+      },
+      {
+       "who": "👨 Vecino",
+       "es": "Por la noche, después de las ocho.",
+       "de": "Abends, nach acht."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob man auf dem Balkon rauchen darf.",
+       "acc": [
+        "se puede",
+        "fumar"
+       ],
+       "model": "¿Se puede fumar en el balcón?",
+       "hint": ""
+      },
+      {
+       "who": "👨 Vecino",
+       "es": "Sí, pero no en la escalera.",
+       "de": "Ja, aber nicht im Treppenhaus."
+      },
+      {
+       "you": "type",
+       "q": "Bedanke dich.",
+       "acc": [
+        "gracias"
+       ],
+       "model": "Muchas gracias.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2-K7-S26",
+   "n": 26,
+   "slug": "fitnessstudio",
+   "cluster": "A2-K7",
+   "title": "Fitnessstudio anmelden",
+   "emoji": "🏋️",
+   "can": "Ich kann mich im Fitnessstudio anmelden und Angebote vergleichen.",
+   "partner": "🧑 Recepcionista",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "gimnasio",
+      "carne_ausweis",
+      "mensual",
+      "anual",
+      "tres_veces_por_semana",
+      "por_semana",
+      "cuota",
+      "gratis",
+      "socio",
+      "clase"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "La cuota mensual es ___ barata que la anual.",
+       "o": [
+        "más",
+        "mejor"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "más + Adjektiv."
+      },
+      {
+       "s": "El horario de tarde es ___ que el de mañana.",
+       "o": [
+        "mejor",
+        "más bueno"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "bueno → mejor."
+      },
+      {
+       "s": "Este gimnasio es ___ moderno de la ciudad.",
+       "o": [
+        "el más",
+        "más"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "Superlativ: el más …"
+      },
+      {
+       "s": "Voy a ___ tres veces por semana.",
+       "o": [
+        "entrenar",
+        "entreno"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "ir a + Infinitiv."
+      }
+     ],
+     "type": [
+      {
+       "s": "¿Cuánto ___ la cuota?",
+       "h": "kosten",
+       "a": [
+        "cuesta"
+       ],
+       "code": "PER",
+       "rule": "costar: o → ue."
+      },
+      {
+       "s": "Tengo que ___ el carné. (mitbringen)",
+       "h": "traer",
+       "a": [
+        "traer"
+       ],
+       "code": "PER",
+       "rule": "tener que + Infinitiv"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "¿Qué",
+        "incluye",
+        "la",
+        "cuota",
+        "mensual?"
+       ],
+       "de": "Was ist im Monatsbeitrag enthalten?",
+       "code": "ORD",
+       "tip": "Fragewort zuerst."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "🧑 Recepcionista",
+       "es": "¡Hola! ¿En qué puedo ayudarte?",
+       "de": "Hallo! Wie kann ich dir helfen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du dich anmelden möchtest.",
+       "acc": [
+        "apunt"
+       ],
+       "model": "Quiero apuntarme al gimnasio.",
+       "hint": "sich anmelden = apuntarse"
+      },
+      {
+       "who": "🧑 Recepcionista",
+       "es": "La cuota mensual es de sesenta euros y la anual de seiscientos.",
+       "de": "Der Monatsbeitrag ist 60 Euro und der Jahresbeitrag 600."
+      },
+      {
+       "you": "choice",
+       "q": "Was ist pro Monat günstiger?",
+       "o": [
+        {
+         "t": "der Jahresbeitrag",
+         "ok": true
+        },
+        {
+         "t": "der Monatsbeitrag",
+         "fb": "600 durch 12 sind 50 Euro im Monat.",
+         "code": "LEX"
+        },
+        {
+         "t": "beide gleich",
+         "fb": "60 Euro gegen 50 Euro im Monat.",
+         "code": "LEX"
+        }
+       ],
+       "o_de": true
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass der Jahresbeitrag günstiger ist und du ihn nimmst.",
+       "acc": [
+        "anual"
+       ],
+       "model": "La anual es más barata. Quiero la anual.",
+       "hint": "más barata = günstiger"
+      },
+      {
+       "who": "🧑 Recepcionista",
+       "es": "Perfecto. Tienes que traer el carné y una foto.",
+       "de": "Perfekt. Du musst den Ausweis und ein Foto mitbringen."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob die Kurse inklusive sind.",
+       "acc": [
+        "clases|cursos"
+       ],
+       "model": "¿Las clases están incluidas?",
+       "hint": "die Kurse = las clases"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Sag, dass du dich anmelden möchtest.",
+       "acc": [
+        "apunt"
+       ],
+       "model": "Hola, quiero apuntarme.",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Recepcionista",
+       "es": "Muy bien. ¿Mensual o anual?",
+       "de": "Sehr gut. Monatlich oder jährlich?"
+      },
+      {
+       "you": "type",
+       "q": "Frag, was billiger ist.",
+       "acc": [
+        "mas barat"
+       ],
+       "model": "¿Qué es más barato?",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Recepcionista",
+       "es": "La anual.",
+       "de": "Jährlich."
+      },
+      {
+       "you": "type",
+       "q": "Frag nach den Öffnungszeiten.",
+       "acc": [
+        "horario|hora"
+       ],
+       "model": "¿Cuál es el horario?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+scenarios:
+  - n: 17
+    slug: handyvertrag
+    emoji: "📱"
+    can: Ich kann einen Handytarif oder eine SIM-Karte auswählen und Probleme mit dem Handy erklären.
+    partner: "🧑 Dependiente"
+    practice:
+      choice:
+        - "Busco una tarifa ___ permanencia. | sin / con | 0 | PRE | ohne Vertragsbindung = sin permanencia."
+        - "La tarjeta SIM no funciona. ¿Puede comprobar___? | la / lo | 0 | PRO | la tarjeta → la."
+        - "El cargador que ___ compré no funciona. | me / te | 1 | PRO | Du hast es mir verkauft: … que te compré (ich kaufte dir)."
+        - "Es la tarifa ___ más me gusta. | que / quien | 0 | PRO | Relativsatz für Dinge: que."
+      type:
+        - "Quiero ___ esta tarifa. (abschließen) | contratar | contratar | LEX | contratar = abschließen"
+        - "Necesito ___ el móvil. (aufladen) | recargar | recargar | LEX | recargar = aufladen (Guthaben)"
+      order:
+        - "¿Cuántos gigas tiene la tarifa? | Wie viele Gigabyte hat der Tarif? | ORD | Fragewort zuerst."
+    role:
+      - say: "¡Hola! ¿En qué le puedo ayudar? | Hallo! Wie kann ich Ihnen helfen?"
+      - type: Sag, dass du eine SIM-Karte mit Daten brauchst.
+        acc: ["sim", "datos"]
+        model: Necesito una tarjeta SIM con datos.
+        hint: Daten = los datos
+      - say: "Tenemos una tarifa de veinte gigas por quince euros al mes. | Wir haben einen Tarif mit 20 GB für 15 Euro im Monat."
+      - type: Frag, ob es ohne Vertragsbindung ist.
+        acc: ["permanencia"]
+        model: ¿Es sin permanencia?
+        hint: ohne Bindung = sin permanencia
+      - say: "Sí, sin permanencia. ¿La quiere? | Ja, ohne Bindung. Möchten Sie ihn?"
+      - choice: Du nimmst ihn.
+        o:
+          - "+Sí, la quiero."
+          - "Sí, lo quiero. | la tarifa → la. | PRO"
+          - "Sí, le quiero. | Für Dinge: lo/la, nicht le. | PRO"
+      - say: "Una semana después… | Eine Woche später …"
+        who: "🕙"
+      - type: Erkläre, dass das Internet sehr langsam ist.
+        acc: ["lent"]
+        model: El internet va muy lento.
+        hint: langsam = lento
+      - say: "¿Puede enseñarme el móvil? | Können Sie mir das Handy zeigen?"
+      - type: Gib es ihm.
+        acc: ["aqui"]
+        model: Sí, aquí lo tiene.
+        hint: hier haben Sie es = aquí lo tiene
+    test:
+      - type: Sag, dass du den Tarif wechseln möchtest.
+        acc: ["tarifa"]
+        model: Quiero cambiar de tarifa.
+      - say: "¿Cuántos datos necesita? | Wie viele Daten brauchen Sie?"
+      - type: Sag, dass du unbegrenzte Daten möchtest.
+        acc: ["ilimitad"]
+        model: Datos ilimitados, por favor.
+      - say: "Son treinta euros al mes. | Das sind 30 Euro im Monat."
+      - type: Frag, ob du jederzeit kündigen kannst.
+        acc: ["baja"]
+        model: ¿Puedo darme de baja cuando quiera?
+
+  - n: 18
+    slug: post
+    emoji: "📦"
+    can: Ich kann ein Paket aufgeben, eine Sendung abholen und nach dem Versand fragen.
+    partner: "👩 Empleada"
+    practice:
+      choice:
+        - "Quiero enviar este paquete ___ Alemania. | a / en | 0 | PRE | senden nach = enviar a."
+        - "¿El paquete? Se ___ envío mañana. | lo / la | 0 | PRO | se lo = es ihm/ihr (le → se vor lo)."
+        - "Es un regalo para mi madre. ___ envío mañana. | Se lo / Le lo | 0 | PRO | le + lo → se lo."
+        - "¿Puede ___ el paquete? Es frágil. | embalar / embala | 0 | PER | poder + Infinitiv."
+      type:
+        - "¿Cuánto cuesta un ___ para Alemania? (Briefmarke) | Briefmarke | sello | LEX | el sello = die Briefmarke"
+        - "Vengo a ___ un paquete. (abholen) | recoger | recoger | LEX | recoger = abholen"
+      order:
+        - "Quiero enviar este paquete a Alemania. | Ich möchte dieses Paket nach Deutschland schicken. | ORD | Verb – Objekt – Ziel."
+    role:
+      - say: "¡Buenos días! ¿Qué necesita? | Guten Morgen! Was brauchen Sie?"
+      - type: Sag, dass du ein Paket nach Deutschland schicken willst.
+        acc: ["paquete", "alemania"]
+        model: Quiero enviar un paquete a Alemania.
+        hint: schicken = enviar
+      - say: "¿Nacional o urgente? | Normal oder Express?"
+        who: "👩 Empleada"
+      - choice: Du möchtest es per Express schicken.
+        o:
+          - "+Urgente, por favor."
+          - "Internacional, por favor. | Gemeint ist die Versandart: urgente = Express. | LEX"
+          - "Nacional, por favor. | nacional = Inland. Express = urgente. | LEX"
+      - say: "Son veinte euros. ¿Quiere seguimiento? | Das macht 20 Euro. Möchten Sie Sendungsverfolgung?"
+      - type: Sag ja und frag, wann es ankommt.
+        acc: ["cuando", "lleg"]
+        model: Sí. ¿Cuándo llega?
+        hint: Wann kommt es an? = ¿Cuándo llega?
+      - say: "En tres días. | In drei Tagen."
+      - type: Sag, dass du außerdem ein Paket abholen möchtest und den Abholschein hast.
+        acc: ["recoger", "aviso"]
+        model: También quiero recoger un paquete. Aquí tengo el aviso.
+        hint: der Abholschein = el aviso
+    test:
+      - type: Sag, dass du einen Brief einschreiben lassen willst.
+        acc: ["certificad"]
+        model: Quiero enviar una carta certificada.
+      - say: "¿A dónde? | Wohin?"
+      - type: Sag, nach Berlin.
+        acc: ["berlin"]
+        model: A Berlín, en Alemania.
+      - say: "Son seis euros. | Das macht sechs Euro."
+      - type: Frag, ob du mit Karte zahlen kannst.
+        acc: ["tarjeta"]
+        model: ¿Puedo pagar con tarjeta?
+
+  - n: 22
+    slug: friseur
+    emoji: "💇"
+    can: Ich kann beim Friseur sagen, wie ich meine Haare geschnitten haben möchte.
+    partner: "💇 Peluquera"
+    practice:
+      choice:
+        - "Quiero ___ el pelo. | cortarme / cortar me | 0 | PRO | sich die Haare schneiden lassen = cortarse el pelo."
+        - "Un poco más ___, por favor. | corto / corta | 0 | KON | el pelo → corto."
+        - "¿Las puntas? Sí, ___ corta un poco, por favor. | me las / me los | 0 | PRO | las puntas → las."
+        - "Lo quiero ___ en la foto. | como / que | 0 | KON | wie auf dem Foto = como en la foto."
+      type:
+        - "Solo las ___, por favor. (Spitzen) | Spitzen | puntas | LEX | las puntas = die Spitzen"
+        - "¿Me ___ el pelo también? (waschen, Sie) | lavar | lava | PER | ¿Me lava …? = Waschen Sie mir …?"
+      order:
+        - "Quiero cortarme el pelo un poco más corto. | Ich möchte mir die Haare etwas kürzer schneiden lassen. | ORD | Pronomen am Infinitiv: cortarme."
+    role:
+      - say: "¡Hola! ¿Qué te hacemos hoy? | Hallo! Was machen wir heute?"
+      - type: Sag, dass du dir die Haare schneiden lassen möchtest.
+        acc: ["cortar", "pelo"]
+        model: Quiero cortarme el pelo.
+        hint: cortarse el pelo
+      - say: "¿Cómo lo quieres? | Wie möchtest du es?"
+      - choice: Etwas kürzer, an den Seiten.
+        o:
+          - "+Un poco más corto a los lados."
+          - "Un poco más corta a los lados. | el pelo → corto. | KON"
+          - "Un poco más largo a los lados. | kürzer = más corto. | LEX"
+      - say: "¿Y arriba? | Und oben?"
+      - type: Sag, oben nur die Spitzen.
+        acc: ["puntas"]
+        model: Arriba solo las puntas.
+        hint: die Spitzen = las puntas
+      - say: "¿Te lavo el pelo? | Soll ich dir die Haare waschen?"
+      - type: Sag ja, bitte.
+        acc: ["si"]
+        model: Sí, por favor.
+        hint: ja = sí
+    test:
+      - type: Sag, dass du einen Termin beim Friseur hast.
+        acc: ["cita"]
+        model: Hola, tengo cita a las cinco.
+      - say: "¿Qué te hago? | Was soll ich machen?"
+      - type: Sag, dass du es wie auf dem Foto möchtest.
+        acc: ["como en la foto"]
+        model: Lo quiero como en la foto.
+      - say: "¿Más corto atrás? | Hinten kürzer?"
+      - type: Sag nein, hinten gleich wie vorher.
+        acc: ["igual"]
+        model: No, atrás igual que antes.
