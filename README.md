@@ -5,7 +5,7 @@ Lokale Lernapp (A1–C1) für einen Lerner bzw. eine Handvoll Nutzer auf einem P
 ## Aufbau
 
 ```
-frontend  Next.js     Port 3000, einziger Einstieg. Leitet /api, /audio, /admin an Django,
+frontend  Next.js     Port 3000 (APP_PORT), einziger Einstieg. Leitet /api, /audio, /admin an Django,
                       /speech an den Aussprache-Dienst weiter (alles ein Origin).
 backend   Django      Modularer Monolith mit Django Ninja (API) und Django-Admin.
                       Jedes Modul in models/ schemas/ services/ controllers/ gegliedert.
