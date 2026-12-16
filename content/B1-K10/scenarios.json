@@ -1,0 +1,717 @@
+{
+ "cl": "B1-K10",
+ "scenarios": [
+  {
+   "id": "B1-K10-S32",
+   "n": 32,
+   "slug": "reisepanne",
+   "cluster": "B1-K10",
+   "title": "Reisepanne",
+   "emoji": "✈️",
+   "can": "Ich kann eine Reisepanne schildern, erzählen, was passiert war, und eine Lösung verlangen.",
+   "partner": "🧑‍✈️ Aerolínea",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "vuelo",
+      "avion",
+      "puerta_de_embarque",
+      "embarque",
+      "tarjeta_de_embarque",
+      "reembolso",
+      "indemnizacion",
+      "huelga",
+      "cuando_llegue",
+      "aerolinea"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Cuando llegué al aeropuerto, el vuelo ya ___.",
+       "o": [
+        "había salido",
+        "salió"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "Vorvergangenheit → Pluscuamperfecto."
+      },
+      {
+       "s": "Mi maleta no ___.",
+       "o": [
+        "había llegar",
+        "ha llegado"
+       ],
+       "a": 1,
+       "code": "TEM",
+       "why": "Ergebnis jetzt → Perfecto."
+      },
+      {
+       "s": "Me dijeron que ___ una huelga.",
+       "o": [
+        "había",
+        "haya"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "decir (Information) + Indikativ: había."
+      },
+      {
+       "s": "Quiero ___ el reembolso.",
+       "o": [
+        "solicitar",
+        "solicito"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "querer + Infinitiv."
+      }
+     ],
+     "type": [
+      {
+       "s": "El vuelo fue ___. (gestrichen)",
+       "h": "gestrichen",
+       "a": [
+        "cancelado"
+       ],
+       "code": "LEX",
+       "rule": "cancelado = gestrichen"
+      },
+      {
+       "s": "Cuando llegué, el avión ya ___ despegado.",
+       "h": "haber, 3. Person, Imperfecto",
+       "a": [
+        "había"
+       ],
+       "code": "TEM",
+       "rule": "Pluscuamperfecto: había + Partizip"
+      }
+     ],
+     "order": [
+      {
+       "es": "Cuando llegué a la puerta de embarque, ya habían cerrado.",
+       "w": [
+        "cuando",
+        "llegué",
+        "a",
+        "la",
+        "puerta",
+        "de",
+        "embarque",
+        "ya",
+        "habían",
+        "cerrado"
+       ],
+       "end": ".",
+       "de": "Als ich am Gate ankam, hatten sie schon geschlossen.",
+       "code": "ORD",
+       "tip": "Was vorher war → había/habían + Partizip."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "🧑‍✈️ Aerolínea",
+       "es": "Buenas tardes. ¿En qué puedo ayudarle?",
+       "de": "Guten Tag. Wie kann ich Ihnen helfen?"
+      },
+      {
+       "you": "type",
+       "q": "Erkläre, dass dein Gepäck nicht angekommen ist.",
+       "acc": [
+        "(?<!\\w)(?:maleta|equipaje)(?!\\w)",
+        "(?<!\\w)(?:llegado)(?!\\w)"
+       ],
+       "model": "Mi maleta no ha llegado.",
+       "hint": "ist nicht angekommen = no ha llegado"
+      },
+      {
+       "who": "🧑‍✈️ Aerolínea",
+       "es": "¿Puede darme su tarjeta de embarque?",
+       "de": "Können Sie mir Ihre Bordkarte geben?"
+      },
+      {
+       "you": "choice",
+       "q": "Erzähl, dass du schon am Gepäckband gewartet hattest.",
+       "o": [
+        {
+         "t": "Ya habías esperado una hora en la recogida de equipajes.",
+         "fb": "habías = du hattest. Ich = había.",
+         "code": "PER"
+        },
+        {
+         "t": "Ya he esperado una hora en la recogida de equipajes ayer.",
+         "fb": "Vor dem Gespräch abgeschlossen → había esperado.",
+         "code": "TEM"
+        },
+        {
+         "t": "Ya había esperado una hora en la recogida de equipajes.",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "🧑‍✈️ Aerolínea",
+       "es": "Lo siento. La maleta está en Madrid. Llegará mañana.",
+       "de": "Tut mir leid. Der Koffer ist in Madrid. Er kommt morgen."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob sie ihn ins Hotel bringen können.",
+       "acc": [
+        "(?<!\\w)(?:hotel)(?!\\w)"
+       ],
+       "model": "¿Pueden llevarla a mi hotel?",
+       "hint": "bringen = llevar"
+      },
+      {
+       "who": "🧑‍✈️ Aerolínea",
+       "es": "Sí, sin problema.",
+       "de": "Ja, kein Problem."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du eine Entschädigung bekommst.",
+       "acc": [
+        "(?<!\\w)(?:indemnizacion|reembolso)(?!\\w)"
+       ],
+       "model": "¿Me van a pagar una indemnización?",
+       "hint": "Entschädigung = la indemnización"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Sag, dass dein Flug gestrichen wurde.",
+       "acc": [
+        "(?<!\\w)(?:cancelad\\w*)(?!\\w)"
+       ],
+       "model": "Mi vuelo ha sido cancelado.",
+       "hint": ""
+      },
+      {
+       "who": "🧑‍✈️ Aerolínea",
+       "es": "Sí, hay una huelga.",
+       "de": "Ja, es gibt einen Streik."
+      },
+      {
+       "you": "type",
+       "q": "Frag, wann der nächste Flug geht.",
+       "acc": [
+        "(?<!\\w)(?:proximo|siguiente)(?!\\w)",
+        "(?<!\\w)(?:vuelo)(?!\\w)"
+       ],
+       "model": "¿Cuándo sale el próximo vuelo?",
+       "hint": ""
+      },
+      {
+       "who": "🧑‍✈️ Aerolínea",
+       "es": "Mañana a las siete.",
+       "de": "Morgen um sieben."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du das Geld zurückbekommen kannst.",
+       "acc": [
+        "(?<!\\w)(?:reembolso|devolver)(?!\\w)"
+       ],
+       "model": "¿Puedo pedir el reembolso?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-K10-S33",
+   "n": 33,
+   "slug": "notaufnahme",
+   "cluster": "B1-K10",
+   "title": "Notaufnahme und Versicherung",
+   "emoji": "🚑",
+   "can": "Ich kann in der Notaufnahme einen Unfall schildern und Fragen zur Versicherung beantworten.",
+   "partner": "🧑‍⚕️ Enfermero",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "accidente",
+      "fractura",
+      "seguro_de_viaje",
+      "alergico",
+      "medicamento",
+      "poliza",
+      "urgencias_sala",
+      "ambulancia",
+      "caida",
+      "caerse"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Me ___ en la escalera.",
+       "o": [
+        "caí",
+        "caía"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "einmaliges Ereignis → Indefinido."
+      },
+      {
+       "s": "Cuando me caí, ___ mucho.",
+       "o": [
+        "llovió",
+        "llovía"
+       ],
+       "a": 1,
+       "code": "TEM",
+       "why": "Hintergrund → Imperfecto."
+      },
+      {
+       "s": "Tengo un seguro ___ viaje.",
+       "o": [
+        "para",
+        "de"
+       ],
+       "a": 1,
+       "code": "PRE",
+       "why": "Reiseversicherung = seguro de viaje."
+      },
+      {
+       "s": "Soy ___ a los gatos.",
+       "o": [
+        "alérgica",
+        "alérgico"
+       ],
+       "a": 1,
+       "code": "KON",
+       "why": "Jonas → alérgico."
+      }
+     ],
+     "type": [
+      {
+       "s": "Creo que es un ___ (Verstauchung)",
+       "h": "Verstauchung",
+       "a": [
+        "esguince"
+       ],
+       "code": "LEX",
+       "rule": "el esguince = die Verstauchung"
+      },
+      {
+       "s": "¿Cuándo me dan de ___? (entlassen)",
+       "h": "entlassen",
+       "a": [
+        "alta"
+       ],
+       "code": "LEX",
+       "rule": "dar de alta = entlassen"
+      }
+     ],
+     "order": [
+      {
+       "es": "Me caí mientras bajaba la escalera.",
+       "w": [
+        "me",
+        "caí",
+        "mientras",
+        "bajaba",
+        "la",
+        "escalera"
+       ],
+       "end": ".",
+       "de": "Ich bin gestürzt, als ich die Treppe hinunterging.",
+       "code": "ORD",
+       "tip": "Handlung im Indefinido, Hintergrund im Imperfecto."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "🧑‍⚕️ Enfermero",
+       "es": "¿Qué le ha pasado?",
+       "de": "Was ist Ihnen passiert?"
+      },
+      {
+       "you": "type",
+       "q": "Erzähl, dass du beim Treppe-Hinuntergehen gestürzt bist.",
+       "acc": [
+        "(?<!\\w)(?:cai)(?!\\w)",
+        "(?<!\\w)(?:escalera)(?!\\w)"
+       ],
+       "model": "Me caí cuando bajaba la escalera.",
+       "hint": "ich bin gestürzt = me caí"
+      },
+      {
+       "who": "🧑‍⚕️ Enfermero",
+       "es": "¿Le duele mucho?",
+       "de": "Tut es sehr weh?"
+      },
+      {
+       "you": "choice",
+       "q": "Der Fuß tut sehr weh, du kannst nicht gehen.",
+       "o": [
+        {
+         "t": "Sí, estoy mucho el pie y no puedo andar.",
+         "fb": "Schmerzen → me duele.",
+         "code": "LEX"
+        },
+        {
+         "t": "Sí, me duelen mucho el pie y no puedo andar.",
+         "fb": "el pie → duele.",
+         "code": "PER"
+        },
+        {
+         "t": "Sí, me duele mucho el pie y no puedo andar.",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "🧑‍⚕️ Enfermero",
+       "es": "Vamos a hacer una radiografía. ¿Es alérgico a un medicamento?",
+       "de": "Wir machen ein Röntgenbild. Sind Sie gegen ein Medikament allergisch?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du keine Allergien hast.",
+       "acc": [
+        "(?<!\\w)(?:alergi\\w*|alergic\\w*)(?!\\w)",
+        "(?<!\\w)(?:no|ninguna)(?!\\w)"
+       ],
+       "model": "No, no soy alérgico a nada.",
+       "hint": "gegen nichts = a nada"
+      },
+      {
+       "who": "🧑‍⚕️ Enfermero",
+       "es": "¿Tiene seguro médico?",
+       "de": "Haben Sie eine Krankenversicherung?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du eine Reiseversicherung hast, und gib die Police.",
+       "acc": [
+        "(?<!\\w)(?:seguro de viaje)(?!\\w)"
+       ],
+       "model": "Sí, tengo un seguro de viaje. Aquí tiene la póliza.",
+       "hint": "die Police = la póliza"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "🧑‍⚕️ Enfermero",
+       "es": "¿Qué ha pasado?",
+       "de": "Was ist passiert?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du einen Unfall mit dem Auto hattest.",
+       "acc": [
+        "(?<!\\w)(?:accidente)(?!\\w)"
+       ],
+       "model": "He tenido un accidente con el coche.",
+       "hint": ""
+      },
+      {
+       "who": "🧑‍⚕️ Enfermero",
+       "es": "¿Dónde le duele?",
+       "de": "Wo tut es weh?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass dir der Arm wehtut.",
+       "acc": [
+        "(?<!\\w)(?:brazo)(?!\\w)"
+       ],
+       "model": "Me duele el brazo.",
+       "hint": ""
+      },
+      {
+       "who": "🧑‍⚕️ Enfermero",
+       "es": "Tiene una fractura.",
+       "de": "Sie haben einen Bruch."
+      },
+      {
+       "you": "type",
+       "q": "Frag, wann du nach Hause darfst.",
+       "acc": [
+        "(?<!\\w)(?:cuando)(?!\\w)",
+        "(?<!\\w)(?:alta|casa)(?!\\w)"
+       ],
+       "model": "¿Cuándo me dan de alta?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-K10-S34",
+   "n": 34,
+   "slug": "telefonate",
+   "cluster": "B1-K10",
+   "title": "Telefonate und Sprachnachrichten",
+   "emoji": "☎️",
+   "can": "Ich kann am Telefon Nachrichten aufnehmen, hinterlassen und Termine verschieben.",
+   "partner": "📞 Secretaria",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "digame",
+      "de_parte_de_quien",
+      "no_se_oye",
+      "recado",
+      "aplazar",
+      "descolgar",
+      "colgar",
+      "dejar_un_mensaje",
+      "buzon_de_voz",
+      "llamada_perdida"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "¿De parte de ___?",
+       "o": [
+        "quién",
+        "qué"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "Wer ist am Apparat? = ¿De parte de quién?"
+      },
+      {
+       "s": "¿Puede decirle que me ___?",
+       "o": [
+        "llame",
+        "llama"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Bitte an jemanden → Subjuntivo nach decir que."
+      },
+      {
+       "s": "Le dejo un ___: llego a las cinco.",
+       "o": [
+        "recado",
+        "registro"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "el recado = die Nachricht."
+      },
+      {
+       "s": "Perdone, no se ___ bien.",
+       "o": [
+        "oyen",
+        "oye"
+       ],
+       "a": 1,
+       "code": "PER",
+       "why": "Unpersönlich: no se oye."
+      }
+     ],
+     "type": [
+      {
+       "s": "¿Puede ___ su nombre? (buchstabieren)",
+       "h": "buchstabieren",
+       "a": [
+        "deletrear"
+       ],
+       "code": "LEX",
+       "rule": "deletrear = buchstabieren"
+      },
+      {
+       "s": "Tengo que ___ la reunión. (verschieben)",
+       "h": "verschieben",
+       "a": [
+        "aplazar"
+       ],
+       "code": "LEX",
+       "rule": "aplazar = verschieben"
+      }
+     ],
+     "order": [
+      {
+       "es": "¿Le puede decir que me devuelva la llamada?",
+       "w": [
+        "le",
+        "puede",
+        "decir",
+        "que",
+        "me",
+        "devuelva",
+        "la",
+        "llamada"
+       ],
+       "end": "?",
+       "de": "Können Sie ihm ausrichten, dass er mich zurückruft?",
+       "code": "ORD",
+       "tip": "decir que + Subjuntivo."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "📞 Secretaria",
+       "es": "Oficina de Ana García, ¿dígame?",
+       "de": "Büro von Ana García, ja bitte?"
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du mit Frau García sprechen kannst.",
+       "acc": [
+        "(?<!\\w)(?:hablar con)(?!\\w)"
+       ],
+       "model": "Hola, ¿puedo hablar con la señora García?",
+       "hint": "sprechen mit = hablar con"
+      },
+      {
+       "who": "📞 Secretaria",
+       "es": "En este momento no está. ¿De parte de quién?",
+       "de": "Im Moment ist sie nicht da. Wer spricht?"
+      },
+      {
+       "you": "type",
+       "q": "Sag deinen Namen.",
+       "acc": [
+        "(?<!\\w)(?:jonas)(?!\\w)"
+       ],
+       "model": "De parte de Jonas.",
+       "hint": "de parte de …"
+      },
+      {
+       "you": "choice",
+       "q": "Bitte darum, dass sie dich zurückruft.",
+       "o": [
+        {
+         "t": "¿Puede decirle que me llama, por favor?",
+         "fb": "Bitte → Subjuntivo: que me llame.",
+         "code": "MOD"
+        },
+        {
+         "t": "¿Puede decirle que me llame, por favor?",
+         "ok": true
+        },
+        {
+         "t": "¿Puede decirle me llamar, por favor?",
+         "fb": "decir que + Subjuntivo: que me llame.",
+         "code": "ORD"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "📞 Secretaria",
+       "es": "Por supuesto. ¿Algo más?",
+       "de": "Selbstverständlich. Sonst noch etwas?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du die Besprechung von morgen verschieben musst.",
+       "acc": [
+        "(?<!\\w)(?:aplazar|cambiar|mover)(?!\\w)",
+        "(?<!\\w)(?:reunion)(?!\\w)"
+       ],
+       "model": "Sí, tengo que aplazar la reunión de mañana.",
+       "hint": "verschieben = aplazar"
+      },
+      {
+       "who": "📞 Secretaria",
+       "es": "De acuerdo, se lo digo.",
+       "de": "In Ordnung, ich sage es ihr."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "📞 Secretaria",
+       "es": "¿Dígame?",
+       "de": "Ja bitte?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass die Verbindung schlecht ist.",
+       "acc": [
+        "(?<!\\w)(?:oye|corta)(?!\\w)"
+       ],
+       "model": "Perdone, no se oye bien.",
+       "hint": ""
+      },
+      {
+       "who": "📞 Secretaria",
+       "es": "¿Ahora mejor?",
+       "de": "Jetzt besser?"
+      },
+      {
+       "you": "type",
+       "q": "Bitte, eine Nachricht für Herrn García zu hinterlassen.",
+       "acc": [
+        "(?<!\\w)(?:recado|mensaje)(?!\\w)"
+       ],
+       "model": "Sí. ¿Puedo dejar un recado para el señor García?",
+       "hint": ""
+      },
+      {
+       "who": "📞 Secretaria",
+       "es": "Claro, dígame.",
+       "de": "Natürlich, bitte."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du dich verspätest und um fünf kommst.",
+       "acc": [
+        "(?<!\\w)(?:tarde|cinco)(?!\\w)"
+       ],
+       "model": "Que llego tarde, a las cinco.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

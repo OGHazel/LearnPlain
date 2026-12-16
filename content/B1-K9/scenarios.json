@@ -1,0 +1,722 @@
+{
+ "cl": "B1-K9",
+ "scenarios": [
+  {
+   "id": "B1-K9-S27",
+   "n": 27,
+   "slug": "behoerdengang",
+   "cluster": "B1-K9",
+   "title": "Behördengang",
+   "emoji": "🏛️",
+   "can": "Ich kann bei einer Behörde einen Termin wahrnehmen, Unterlagen vorlegen und höflich nachfragen.",
+   "partner": "👩‍💼 Funcionaria",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "tramite",
+      "formulario",
+      "cita_previa",
+      "sede_electronica",
+      "semana_que_viene",
+      "empadronamiento",
+      "ayuntamiento",
+      "administracion",
+      "solicitud",
+      "funcionario"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "¿___ decirme qué documentos necesito?",
+       "o": [
+        "Podría",
+        "Puedo"
+       ],
+       "a": 0,
+       "code": "REG",
+       "why": "Höfliche Bitte → Condicional: ¿Podría …?"
+      },
+      {
+       "s": "Me ___ saber cuándo estará listo.",
+       "o": [
+        "gustaría",
+        "gustará"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Wunsch höflich → Condicional: me gustaría."
+      },
+      {
+       "s": "El certificado ___ listo la semana que viene.",
+       "o": [
+        "estará",
+        "estaría"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "Zukunft → Futuro: estará."
+      },
+      {
+       "s": "Tendrá que ___ este formulario.",
+       "o": [
+        "rellena",
+        "rellenar"
+       ],
+       "a": 1,
+       "code": "PER",
+       "why": "tener que + Infinitiv."
+      }
+     ],
+     "type": [
+      {
+       "s": "¿Me ___ explicar el trámite? (können, Sie, Condicional)",
+       "h": "poder, usted, Condicional",
+       "a": [
+        "podría"
+       ],
+       "code": "MOD",
+       "rule": "poder → podría"
+      },
+      {
+       "s": "Vengo a ___ el empadronamiento. (beantragen)",
+       "h": "solicitar",
+       "a": [
+        "solicitar"
+       ],
+       "code": "LEX",
+       "rule": "solicitar = beantragen"
+      }
+     ],
+     "order": [
+      {
+       "es": "¿Podría decirme dónde tengo que firmar?",
+       "w": [
+        "podría",
+        "decirme",
+        "dónde",
+        "tengo",
+        "que",
+        "firmar"
+       ],
+       "end": "?",
+       "de": "Könnten Sie mir sagen, wo ich unterschreiben muss?",
+       "code": "ORD",
+       "tip": "Höfliche Frage mit Podría."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩‍💼 Funcionaria",
+       "es": "Buenos días. ¿Tiene cita previa?",
+       "de": "Guten Tag. Haben Sie einen Termin?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du einen Termin um zehn hast, für die Anmeldung.",
+       "acc": [
+        "(?<!\\w)(?:cita)(?!\\w)",
+        "(?<!\\w)(?:empadron\\w*)(?!\\w)"
+       ],
+       "model": "Sí, tengo cita a las diez para el empadronamiento.",
+       "hint": "die Anmeldung = el empadronamiento"
+      },
+      {
+       "who": "👩‍💼 Funcionaria",
+       "es": "Muy bien. ¿Tiene el pasaporte y el contrato de alquiler?",
+       "de": "Sehr gut. Haben Sie den Pass und den Mietvertrag?"
+      },
+      {
+       "you": "choice",
+       "q": "Du hast den Pass, aber den Mietvertrag vergessen.",
+       "o": [
+        {
+         "t": "Tengo el pasaporte, pero olvidaba el contrato.",
+         "fb": "Einmaliges Vergessen → he olvidado.",
+         "code": "TEM"
+        },
+        {
+         "t": "Tengo el pasaporte, pero he olvidado el contrato.",
+         "ok": true
+        },
+        {
+         "t": "Tengo el pasaporte, pero olvido el contrato.",
+         "fb": "olvido = ich vergesse (Gegenwart). Passiert ist es schon → he olvidado.",
+         "code": "TEM"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩‍💼 Funcionaria",
+       "es": "Sin el contrato no puedo hacer el trámite.",
+       "de": "Ohne den Vertrag kann ich den Vorgang nicht bearbeiten."
+      },
+      {
+       "you": "type",
+       "q": "Frag höflich, ob du ihn per E-Mail schicken könntest.",
+       "acc": [
+        "(?<!\\w)(?:podria)(?!\\w)",
+        "(?<!\\w)(?:correo)(?!\\w)"
+       ],
+       "model": "¿Podría enviarlo por correo electrónico?",
+       "hint": "könnte ich … = ¿podría …?"
+      },
+      {
+       "who": "👩‍💼 Funcionaria",
+       "es": "No, lo siento. Tendrá que pedir otra cita.",
+       "de": "Nein, tut mir leid. Sie müssen einen neuen Termin machen."
+      },
+      {
+       "you": "type",
+       "q": "Frag, wann der nächste freie Termin ist.",
+       "acc": [
+        "(?<!\\w)(?:proxim|cuando)(?!\\w)"
+       ],
+       "model": "¿Cuándo sería la próxima cita libre?",
+       "hint": "der nächste = el próximo / la próxima"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩‍💼 Funcionaria",
+       "es": "Hola, ¿qué necesita?",
+       "de": "Hallo, was brauchen Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du die Bescheinigung abholen möchtest.",
+       "acc": [
+        "(?<!\\w)(?:certificado)(?!\\w)"
+       ],
+       "model": "Vengo a recoger el certificado.",
+       "hint": ""
+      },
+      {
+       "who": "👩‍💼 Funcionaria",
+       "es": "Todavía no está listo. Estará el lunes.",
+       "de": "Sie ist noch nicht fertig. Am Montag."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du sie auch online bekommen könntest.",
+       "acc": [
+        "(?<!\\w)(?:podria|internet|online)(?!\\w)"
+       ],
+       "model": "¿Podría recibirlo por internet?",
+       "hint": ""
+      },
+      {
+       "who": "👩‍💼 Funcionaria",
+       "es": "Sí, en la sede electrónica.",
+       "de": "Ja, über das Onlineportal."
+      },
+      {
+       "you": "type",
+       "q": "Bedanke dich höflich.",
+       "acc": [
+        "(?<!\\w)(?:gracias)(?!\\w)"
+       ],
+       "model": "Muchas gracias por su ayuda.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-K9-S28",
+   "n": 28,
+   "slug": "reparatur",
+   "cluster": "B1-K9",
+   "title": "Reparatur in der Mietwohnung",
+   "emoji": "🔧",
+   "can": "Ich kann einen Schaden in der Mietwohnung melden, beschreiben und einen Reparaturtermin ausmachen.",
+   "partner": "👨 Casero",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "grifo",
+      "fontanero",
+      "tecnico",
+      "reparacion",
+      "caldera",
+      "lavabo",
+      "atascado",
+      "techo",
+      "lo_antes_posible",
+      "agua_caliente"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "El grifo ___ desde hace una semana.",
+       "o": [
+        "gotea",
+        "gotear"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "el grifo → gotea."
+      },
+      {
+       "s": "¿Podría venir ___ antes posible?",
+       "o": [
+        "el",
+        "lo"
+       ],
+       "a": 1,
+       "code": "PRO",
+       "why": "so schnell wie möglich = lo antes posible."
+      },
+      {
+       "s": "El fontanero ___ mañana por la mañana.",
+       "o": [
+        "vendrá",
+        "vendría"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "sichere Zukunft → Futuro."
+      },
+      {
+       "s": "Yo en su lugar ___ al técnico.",
+       "o": [
+        "llamaría",
+        "llamaré"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Ratschlag → Condicional."
+      }
+     ],
+     "type": [
+      {
+       "s": "Hay una ___ en el techo. (Feuchtigkeit/undichte Stelle)",
+       "h": "undichte Stelle",
+       "a": [
+        "gotera"
+       ],
+       "code": "LEX",
+       "rule": "la gotera = undichte Stelle im Dach"
+      },
+      {
+       "s": "El lavabo está ___. (verstopft)",
+       "h": "verstopft",
+       "a": [
+        "atascado"
+       ],
+       "code": "LEX",
+       "rule": "atascado = verstopft"
+      }
+     ],
+     "order": [
+      {
+       "es": "Desde hace una semana no hay agua caliente.",
+       "w": [
+        "desde",
+        "hace",
+        "una",
+        "semana",
+        "no",
+        "hay",
+        "agua",
+        "caliente"
+       ],
+       "end": ".",
+       "de": "Seit einer Woche gibt es kein warmes Wasser.",
+       "code": "ORD",
+       "tip": "Desde hace + Zeitraum."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Sag dem Vermieter, dass es seit drei Tagen kein warmes Wasser gibt.",
+       "acc": [
+        "(?<!\\w)(?:agua caliente)(?!\\w)"
+       ],
+       "model": "Hola, desde hace tres días no hay agua caliente.",
+       "hint": "warmes Wasser = agua caliente"
+      },
+      {
+       "who": "👨 Casero",
+       "es": "Lo siento. ¿Ha revisado la caldera?",
+       "de": "Das tut mir leid. Haben Sie den Boiler überprüft?"
+      },
+      {
+       "you": "choice",
+       "q": "Du hast ihn überprüft, er funktioniert nicht.",
+       "o": [
+        {
+         "t": "Sí, la he revisado, pero no funciona.",
+         "ok": true
+        },
+        {
+         "t": "Sí, lo he revisado, pero no funciona.",
+         "fb": "la caldera → la.",
+         "code": "PRO"
+        },
+        {
+         "t": "Sí, la revisaré, pero no funciona.",
+         "fb": "Schon passiert → Perfecto: la he revisado.",
+         "code": "TEM"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Casero",
+       "es": "Mandaré a un técnico. ¿Cuándo le va bien?",
+       "de": "Ich schicke einen Techniker. Wann passt es Ihnen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es lieber so schnell wie möglich sein sollte, am besten morgen.",
+       "acc": [
+        "(?<!\\w)(?:lo antes posible|manana)(?!\\w)"
+       ],
+       "model": "Lo antes posible, mañana si puede.",
+       "hint": "so schnell wie möglich = lo antes posible"
+      },
+      {
+       "who": "👨 Casero",
+       "es": "El técnico pasará mañana a las nueve.",
+       "de": "Der Techniker kommt morgen um neun vorbei."
+      },
+      {
+       "you": "type",
+       "q": "Frag, wer die Reparatur bezahlt.",
+       "acc": [
+        "(?<!\\w)(?:quien)(?!\\w)",
+        "(?<!\\w)(?:pag\\w*)(?!\\w)"
+       ],
+       "model": "¿Quién paga la reparación?",
+       "hint": "wer = quién"
+      },
+      {
+       "who": "👨 Casero",
+       "es": "Yo me hago cargo, no se preocupe.",
+       "de": "Ich übernehme das, keine Sorge."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Melde, dass die Waschbecken-Abfluss verstopft ist.",
+       "acc": [
+        "(?<!\\w)(?:atascad\\w*)(?!\\w)"
+       ],
+       "model": "El lavabo está atascado.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Casero",
+       "es": "¿Desde cuándo?",
+       "de": "Seit wann?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, seit gestern.",
+       "acc": [
+        "(?<!\\w)(?:ayer)(?!\\w)"
+       ],
+       "model": "Desde ayer.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Casero",
+       "es": "Llamaré al fontanero.",
+       "de": "Ich rufe den Klempner an."
+      },
+      {
+       "you": "type",
+       "q": "Frag, wann er kommen wird.",
+       "acc": [
+        "(?<!\\w)(?:cuando)(?!\\w)",
+        "(?<!\\w)(?:vendra|viene)(?!\\w)"
+       ],
+       "model": "¿Cuándo vendrá?",
+       "hint": ""
+      },
+      {
+       "who": "👨 Casero",
+       "es": "Pasado mañana.",
+       "de": "Übermorgen."
+      },
+      {
+       "you": "type",
+       "q": "Sag höflich, dass es dir lieber früher wäre.",
+       "acc": [
+        "(?<!\\w)(?:antes)(?!\\w)"
+       ],
+       "model": "¿Podría ser antes, por favor?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-K9-S39",
+   "n": 39,
+   "slug": "kurs",
+   "cluster": "B1-K9",
+   "title": "Kurs oder Weiterbildung",
+   "emoji": "🎓",
+   "can": "Ich kann mich über einen Kurs informieren, nach Bedingungen fragen und mich anmelden.",
+   "partner": "👩 Secretaria",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "diploma",
+      "escuela_de_idiomas",
+      "grupo",
+      "examen",
+      "conversacion",
+      "presencial",
+      "intensivo",
+      "oral",
+      "me_gustaria",
+      "informacion"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Me ___ información sobre el curso intensivo.",
+       "o": [
+        "gustaría",
+        "gustaba"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "höflicher Wunsch → Condicional."
+      },
+      {
+       "s": "¿Cuánto ___ el curso?",
+       "o": [
+        "dura",
+        "dure"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "el curso → dura."
+      },
+      {
+       "s": "Si apruebo, ___ un diploma.",
+       "o": [
+        "recibiré",
+        "recibiría"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "realer Fall → Futuro."
+      },
+      {
+       "s": "___ la pena hacer el curso presencial.",
+       "o": [
+        "Vale",
+        "Valer"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "valer la pena = sich lohnen: vale la pena."
+      }
+     ],
+     "type": [
+      {
+       "s": "Quiero ___ en el curso de conversación. (sich einschreiben)",
+       "h": "sich einschreiben",
+       "a": [
+        "inscribirme"
+       ],
+       "code": "PRO",
+       "rule": "inscribirse → inscribirme"
+      },
+      {
+       "s": "¿El curso es presencial o a ___? (Fernkurs)",
+       "h": "Fern-",
+       "a": [
+        "distancia"
+       ],
+       "code": "LEX",
+       "rule": "a distancia = als Fernkurs"
+      }
+     ],
+     "order": [
+      {
+       "es": "Me gustaría saber cuánto dura el curso.",
+       "w": [
+        "me",
+        "gustaría",
+        "saber",
+        "cuánto",
+        "dura",
+        "el",
+        "curso"
+       ],
+       "end": ".",
+       "de": "Ich würde gern wissen, wie lange der Kurs dauert.",
+       "code": "ORD",
+       "tip": "Indirekte Frage: Fragewort bleibt."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Secretaria",
+       "es": "Escuela de idiomas, buenos días.",
+       "de": "Sprachschule, guten Tag."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du gern Informationen über den Konversationskurs hättest.",
+       "acc": [
+        "(?<!\\w)(?:gustaria)(?!\\w)",
+        "(?<!\\w)(?:informacion)(?!\\w)"
+       ],
+       "model": "Me gustaría tener información sobre el curso de conversación.",
+       "hint": "ich hätte gern = me gustaría"
+      },
+      {
+       "who": "👩 Secretaria",
+       "es": "Hay un grupo de tarde, dos días a la semana.",
+       "de": "Es gibt eine Nachmittagsgruppe, zwei Tage pro Woche."
+      },
+      {
+       "you": "type",
+       "q": "Frag, wie lange der Kurs dauert.",
+       "acc": [
+        "(?<!\\w)(?:cuanto (tiempo )?dura|duracion)(?!\\w)"
+       ],
+       "model": "¿Cuánto dura el curso?",
+       "hint": "dauern = durar"
+      },
+      {
+       "who": "👩 Secretaria",
+       "es": "Tres meses. Al final hay un examen oral.",
+       "de": "Drei Monate. Am Ende gibt es eine mündliche Prüfung."
+      },
+      {
+       "you": "choice",
+       "q": "Frag, ob man ein Zertifikat bekommt.",
+       "o": [
+        {
+         "t": "¿Recibiría un diploma si apruebo?",
+         "fb": "realer Fall → Futuro: recibiré.",
+         "code": "TEM"
+        },
+        {
+         "t": "¿Recibiré un diploma si apruebo?",
+         "ok": true
+        },
+        {
+         "t": "¿Recibo un diploma si apruebe?",
+         "fb": "Nach si steht hier Indikativ: si apruebo.",
+         "code": "MOD"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Secretaria",
+       "es": "Sí, claro.",
+       "de": "Ja, natürlich."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du dich anmelden möchtest.",
+       "acc": [
+        "(?<!\\w)(?:inscrib\\w*|matricul\\w*)(?!\\w)"
+       ],
+       "model": "Entonces quiero inscribirme.",
+       "hint": "sich anmelden = inscribirse"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Frag, ob es einen Intensivkurs im Sommer gibt.",
+       "acc": [
+        "(?<!\\w)(?:intensivo)(?!\\w)"
+       ],
+       "model": "¿Hay un curso intensivo en verano?",
+       "hint": ""
+      },
+      {
+       "who": "👩 Secretaria",
+       "es": "Sí, en julio, todas las mañanas.",
+       "de": "Ja, im Juli, jeden Vormittag."
+      },
+      {
+       "you": "type",
+       "q": "Frag nach dem Preis.",
+       "acc": [
+        "(?<!\\w)(?:cuanto|precio)(?!\\w)"
+       ],
+       "model": "¿Cuánto cuesta?",
+       "hint": ""
+      },
+      {
+       "who": "👩 Secretaria",
+       "es": "Quinientos euros.",
+       "de": "Fünfhundert Euro."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du es dir überlegen wirst.",
+       "acc": [
+        "(?<!\\w)(?:pensar|pensare)(?!\\w)"
+       ],
+       "model": "Lo pensaré, gracias.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

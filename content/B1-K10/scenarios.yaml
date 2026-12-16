@@ -1,0 +1,155 @@
+scenarios:
+  - n: 32
+    slug: reisepanne
+    emoji: "✈️"
+    can: Ich kann eine Reisepanne schildern, erzählen, was passiert war, und eine Lösung verlangen.
+    partner: "🧑‍✈️ Aerolínea"
+    practice:
+      choice:
+        - "Cuando llegué al aeropuerto, el vuelo ya ___. | había salido / salió | 0 | TEM | Vorvergangenheit → Pluscuamperfecto."
+        - "Mi maleta no ___. | ha llegado / había llegar | 0 | TEM | Ergebnis jetzt → Perfecto."
+        - "Me dijeron que ___ una huelga. | había / haya | 0 | MOD | decir (Information) + Indikativ: había."
+        - "Quiero ___ el reembolso. | solicitar / solicito | 0 | PER | querer + Infinitiv."
+      type:
+        - "El vuelo fue ___. (gestrichen) | gestrichen | cancelado | LEX | cancelado = gestrichen"
+        - "Cuando llegué, el avión ya ___ despegado. | haber, 3. Person, Imperfecto | había | TEM | Pluscuamperfecto: había + Partizip"
+      order:
+        - "Cuando llegué a la puerta de embarque, ya habían cerrado. | Als ich am Gate ankam, hatten sie schon geschlossen. | ORD | Was vorher war → había/habían + Partizip."
+    role:
+      - say: "Buenas tardes. ¿En qué puedo ayudarle? | Guten Tag. Wie kann ich Ihnen helfen?"
+      - type: Erkläre, dass dein Gepäck nicht angekommen ist.
+        acc: ["maleta|equipaje", "llegado"]
+        model: Mi maleta no ha llegado.
+        hint: ist nicht angekommen = no ha llegado
+      - say: "¿Puede darme su tarjeta de embarque? | Können Sie mir Ihre Bordkarte geben?"
+      - choice: Erzähl, dass du schon am Gepäckband gewartet hattest.
+        o:
+          - "+Ya había esperado una hora en la recogida de equipajes."
+          - "Ya he esperado una hora en la recogida de equipajes ayer. | Vor dem Gespräch abgeschlossen → había esperado. | TEM"
+          - "Ya habías esperado una hora en la recogida de equipajes. | habías = du hattest. Ich = había. | PER"
+      - say: "Lo siento. La maleta está en Madrid. Llegará mañana. | Tut mir leid. Der Koffer ist in Madrid. Er kommt morgen."
+      - type: Frag, ob sie ihn ins Hotel bringen können.
+        acc: ["hotel"]
+        model: ¿Pueden llevarla a mi hotel?
+        hint: bringen = llevar
+      - say: "Sí, sin problema. | Ja, kein Problem."
+      - type: Frag, ob du eine Entschädigung bekommst.
+        acc: ["indemnizacion|reembolso"]
+        model: ¿Me van a pagar una indemnización?
+        hint: Entschädigung = la indemnización
+    test:
+      - type: Sag, dass dein Flug gestrichen wurde.
+        acc: ["cancelad\\w*"]
+        model: Mi vuelo ha sido cancelado.
+      - say: "Sí, hay una huelga. | Ja, es gibt einen Streik."
+      - type: Frag, wann der nächste Flug geht.
+        acc: ["proximo|siguiente", "vuelo"]
+        model: ¿Cuándo sale el próximo vuelo?
+      - say: "Mañana a las siete. | Morgen um sieben."
+      - type: Frag, ob du das Geld zurückbekommen kannst.
+        acc: ["reembolso|devolver"]
+        model: ¿Puedo pedir el reembolso?
+
+  - n: 33
+    slug: notaufnahme
+    emoji: "🚑"
+    can: Ich kann in der Notaufnahme einen Unfall schildern und Fragen zur Versicherung beantworten.
+    partner: "🧑‍⚕️ Enfermero"
+    practice:
+      choice:
+        - "Me ___ en la escalera. | caí / caía | 0 | TEM | einmaliges Ereignis → Indefinido."
+        - "Cuando me caí, ___ mucho. | llovía / llovió | 0 | TEM | Hintergrund → Imperfecto."
+        - "Tengo un seguro ___ viaje. | de / para | 0 | PRE | Reiseversicherung = seguro de viaje."
+        - "Soy ___ a los gatos. | alérgico / alérgica | 0 | KON | Jonas → alérgico."
+      type:
+        - "Creo que es un ___ (Verstauchung) | Verstauchung | esguince | LEX | el esguince = die Verstauchung"
+        - "¿Cuándo me dan de ___? (entlassen) | entlassen | alta | LEX | dar de alta = entlassen"
+      order:
+        - "Me caí mientras bajaba la escalera. | Ich bin gestürzt, als ich die Treppe hinunterging. | ORD | Handlung im Indefinido, Hintergrund im Imperfecto."
+    role:
+      - say: "¿Qué le ha pasado? | Was ist Ihnen passiert?"
+      - type: Erzähl, dass du beim Treppe-Hinuntergehen gestürzt bist.
+        acc: ["cai", "escalera"]
+        model: Me caí cuando bajaba la escalera.
+        hint: ich bin gestürzt = me caí
+      - say: "¿Le duele mucho? | Tut es sehr weh?"
+      - choice: Der Fuß tut sehr weh, du kannst nicht gehen.
+        o:
+          - "+Sí, me duele mucho el pie y no puedo andar."
+          - "Sí, me duelen mucho el pie y no puedo andar. | el pie → duele. | PER"
+          - "Sí, estoy mucho el pie y no puedo andar. | Schmerzen → me duele. | LEX"
+      - say: "Vamos a hacer una radiografía. ¿Es alérgico a un medicamento? | Wir machen ein Röntgenbild. Sind Sie gegen ein Medikament allergisch?"
+      - type: Sag, dass du keine Allergien hast.
+        acc: ["alergi\\w*|alergic\\w*", "no|ninguna"]
+        model: No, no soy alérgico a nada.
+        hint: gegen nichts = a nada
+      - say: "¿Tiene seguro médico? | Haben Sie eine Krankenversicherung?"
+      - type: Sag, dass du eine Reiseversicherung hast, und gib die Police.
+        acc: ["seguro de viaje"]
+        model: Sí, tengo un seguro de viaje. Aquí tiene la póliza.
+        hint: die Police = la póliza
+    test:
+      - say: "¿Qué ha pasado? | Was ist passiert?"
+      - type: Sag, dass du einen Unfall mit dem Auto hattest.
+        acc: ["accidente"]
+        model: He tenido un accidente con el coche.
+      - say: "¿Dónde le duele? | Wo tut es weh?"
+      - type: Sag, dass dir der Arm wehtut.
+        acc: ["brazo"]
+        model: Me duele el brazo.
+      - say: "Tiene una fractura. | Sie haben einen Bruch."
+      - type: Frag, wann du nach Hause darfst.
+        acc: ["cuando", "alta|casa"]
+        model: ¿Cuándo me dan de alta?
+
+  - n: 34
+    slug: telefonate
+    emoji: "☎️"
+    can: Ich kann am Telefon Nachrichten aufnehmen, hinterlassen und Termine verschieben.
+    partner: "📞 Secretaria"
+    practice:
+      choice:
+        - "¿De parte de ___? | quién / qué | 0 | LEX | Wer ist am Apparat? = ¿De parte de quién?"
+        - "¿Puede decirle que me ___? | llame / llama | 0 | MOD | Bitte an jemanden → Subjuntivo nach decir que."
+        - "Le dejo un ___: llego a las cinco. | recado / registro | 0 | LEX | el recado = die Nachricht."
+        - "Perdone, no se ___ bien. | oye / oyen | 0 | PER | Unpersönlich: no se oye."
+      type:
+        - "¿Puede ___ su nombre? (buchstabieren) | buchstabieren | deletrear | LEX | deletrear = buchstabieren"
+        - "Tengo que ___ la reunión. (verschieben) | verschieben | aplazar | LEX | aplazar = verschieben"
+      order:
+        - "¿Le puede decir que me devuelva la llamada? | Können Sie ihm ausrichten, dass er mich zurückruft? | ORD | decir que + Subjuntivo."
+    role:
+      - say: "Oficina de Ana García, ¿dígame? | Büro von Ana García, ja bitte?"
+      - type: Frag, ob du mit Frau García sprechen kannst.
+        acc: ["hablar con"]
+        model: Hola, ¿puedo hablar con la señora García?
+        hint: sprechen mit = hablar con
+      - say: "En este momento no está. ¿De parte de quién? | Im Moment ist sie nicht da. Wer spricht?"
+      - type: Sag deinen Namen.
+        acc: ["jonas"]
+        model: De parte de Jonas.
+        hint: de parte de …
+      - choice: Bitte darum, dass sie dich zurückruft.
+        o:
+          - "+¿Puede decirle que me llame, por favor?"
+          - "¿Puede decirle que me llama, por favor? | Bitte → Subjuntivo: que me llame. | MOD"
+          - "¿Puede decirle me llamar, por favor? | decir que + Subjuntivo: que me llame. | ORD"
+      - say: "Por supuesto. ¿Algo más? | Selbstverständlich. Sonst noch etwas?"
+      - type: Sag, dass du die Besprechung von morgen verschieben musst.
+        acc: ["aplazar|cambiar|mover", "reunion"]
+        model: Sí, tengo que aplazar la reunión de mañana.
+        hint: verschieben = aplazar
+      - say: "De acuerdo, se lo digo. | In Ordnung, ich sage es ihr."
+    test:
+      - say: "¿Dígame? | Ja bitte?"
+      - type: Sag, dass die Verbindung schlecht ist.
+        acc: ["oye|corta"]
+        model: Perdone, no se oye bien.
+      - say: "¿Ahora mejor? | Jetzt besser?"
+      - type: Bitte, eine Nachricht für Herrn García zu hinterlassen.
+        acc: ["recado|mensaje"]
+        model: Sí. ¿Puedo dejar un recado para el señor García?
+      - say: "Claro, dígame. | Natürlich, bitte."
+      - type: Sag, dass du dich verspätest und um fünf kommst.
+        acc: ["tarde|cinco"]
+        model: Que llego tarde, a las cinco.

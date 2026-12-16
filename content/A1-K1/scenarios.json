@@ -1,0 +1,886 @@
+{
+ "cl": "A1-K1",
+ "scenarios": [
+  {
+   "id": "A1-K1-S1",
+   "n": 1,
+   "slug": "kennenlernen",
+   "cluster": "A1-K1",
+   "title": "Kennenlernen",
+   "emoji": "👋",
+   "can": "Ich kann mich vorstellen und sagen, woher ich komme, wo ich wohne und was ich mache.",
+   "partner": "👩 Lucía",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "encantado",
+      "mucho_gusto",
+      "me_llamo",
+      "como_te_llamas",
+      "de_donde_eres",
+      "cuantos_anos_tienes",
+      "a_que_te_dedicas",
+      "un_poco",
+      "alemania",
+      "aleman"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Me ___ Jonas.",
+       "o": [
+        "llamo",
+        "tengo"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "Ich heiße … = me llamo."
+      },
+      {
+       "s": "___ de Alemania.",
+       "o": [
+        "Soy",
+        "Es"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "ich → soy, er/sie → es."
+      },
+      {
+       "s": "¿De dónde ___?",
+       "o": [
+        "eres",
+        "es",
+        "soy"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "tú → eres."
+      },
+      {
+       "s": "Vivo ___ Hamburgo.",
+       "o": [
+        "de",
+        "en",
+        "a"
+       ],
+       "a": 1,
+       "code": "PRE",
+       "why": "wohnen in = vivir en."
+      }
+     ],
+     "type": [
+      {
+       "s": "(yo) ___ en Valencia.",
+       "h": "vivir",
+       "a": [
+        "vivo"
+       ],
+       "code": "PER",
+       "rule": "yo → -o."
+      },
+      {
+       "s": "(yo) ___ alemán y un poco de español.",
+       "h": "hablar",
+       "a": [
+        "hablo"
+       ],
+       "code": "PER",
+       "rule": "yo → -o."
+      },
+      {
+       "s": "¿Cuántos años ___?",
+       "h": "tener, tú",
+       "a": [
+        "tienes"
+       ],
+       "code": "PER",
+       "rule": "tener: tengo, tienes, tiene …"
+      }
+     ],
+     "order": [
+      {
+       "es": "Soy de Alemania y vivo en Hamburgo.",
+       "w": [
+        "soy",
+        "de",
+        "Alemania",
+        "y",
+        "vivo",
+        "en",
+        "Hamburgo"
+       ],
+       "end": ".",
+       "de": "Ich komme aus Deutschland und wohne in Hamburg.",
+       "code": "ORD",
+       "tip": "Herkunft mit ser, Wohnort mit vivir en."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Lucía",
+       "es": "¡Hola! Me llamo Lucía. ¿Y tú?",
+       "de": "Hallo! Ich heiße Lucía. Und du?"
+      },
+      {
+       "you": "type",
+       "q": "Sag deinen Namen.",
+       "acc": [
+        "(?<!\\w)(?:(me llamo|soy) \\w+)(?!\\w)"
+       ],
+       "model": "Me llamo Jonas.",
+       "hint": "Ich heiße … = Me llamo …"
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¡Encantada! ¿De dónde eres?",
+       "de": "Freut mich! Woher kommst du?"
+      },
+      {
+       "you": "choice",
+       "q": "Du kommst aus Deutschland.",
+       "o": [
+        {
+         "t": "Soy de Alemania.",
+         "ok": true
+        },
+        {
+         "t": "Soy en Alemania.",
+         "fb": "Herkunft mit de: soy de …",
+         "code": "PRE"
+        },
+        {
+         "t": "Es de Alemania.",
+         "fb": "es = er/sie/Sie ist. Ich bin = soy.",
+         "code": "PER"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Y dónde vives?",
+       "de": "Und wo wohnst du?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du in Hamburg wohnst.",
+       "acc": [
+        "(?<!\\w)(?:vivo en)(?!\\w)"
+       ],
+       "model": "Vivo en Hamburgo.",
+       "hint": "Ich wohne in … = Vivo en …"
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¡Qué bien! Yo vivo en Valencia. ¿A qué te dedicas?",
+       "de": "Wie schön! Ich wohne in Valencia. Was machst du beruflich?"
+      },
+      {
+       "you": "choice",
+       "q": "Du bist Ingenieur.",
+       "o": [
+        {
+         "t": "Soy un ingeniero.",
+         "fb": "Bei Berufen fällt un weg: soy ingeniero.",
+         "code": "GEN"
+        },
+        {
+         "t": "Es ingeniero.",
+         "fb": "es = er/sie ist. Ich bin = soy.",
+         "code": "PER"
+        },
+        {
+         "t": "Soy ingeniero.",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¡Mucho gusto, Jonas!",
+       "de": "Freut mich sehr, Jonas!"
+      },
+      {
+       "you": "type",
+       "q": "Sag: Freut mich!",
+       "acc": [
+        "(?<!\\w)(?:encantad\\w*|mucho gusto\\w*)(?!\\w)"
+       ],
+       "model": "¡Encantado!",
+       "hint": "encantado (Mann) / encantada (Frau) oder mucho gusto"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👨 Pablo",
+       "es": "¡Buenas tardes! Soy Pablo. ¿Cómo te llamas?",
+       "de": "Guten Tag! Ich bin Pablo. Wie heißt du?"
+      },
+      {
+       "you": "type",
+       "q": "Sag deinen Namen.",
+       "acc": [
+        "(?<!\\w)(?:(me llamo|soy) \\w+)(?!\\w)"
+       ],
+       "model": "Me llamo Jonas.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿De dónde eres?",
+       "de": "Woher kommst du?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, woher du kommst.",
+       "acc": [
+        "(?<!\\w)(?:soy de)(?!\\w)"
+       ],
+       "model": "Soy de Alemania.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Y a qué te dedicas?",
+       "de": "Und was machst du beruflich?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du Student bist.",
+       "acc": [
+        "(?<!\\w)(?:soy estudiante|estudio)(?!\\w)"
+       ],
+       "model": "Soy estudiante.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Cuántos años tienes?",
+       "de": "Wie alt bist du?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du dreißig bist.",
+       "acc": [
+        "(?<!\\w)(?:tengo treinta)(?!\\w)"
+       ],
+       "model": "Tengo treinta años.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¡Encantado!",
+       "de": "Freut mich!"
+      },
+      {
+       "you": "type",
+       "q": "Antworte höflich.",
+       "acc": [
+        "(?<!\\w)(?:encantad\\w*|mucho gusto\\w*)(?!\\w)"
+       ],
+       "model": "¡Encantado!",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-K1-S2",
+   "n": 2,
+   "slug": "cafe",
+   "cluster": "A1-K1",
+   "title": "Im Café bestellen",
+   "emoji": "☕",
+   "can": "Ich kann im Café bestellen, nachfragen und bezahlen.",
+   "partner": "🧑‍🍳 Camarero",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "por_favor",
+      "muchas_gracias",
+      "te",
+      "agua",
+      "leche",
+      "que_le_pongo",
+      "para_mi",
+      "algo_mas",
+      "cuenta",
+      "cuanto_es"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "___ café con leche, por favor.",
+       "o": [
+        "Un",
+        "Una"
+       ],
+       "a": 0,
+       "code": "GEN",
+       "why": "el café → un café."
+      },
+      {
+       "s": "Para mí, ___ tostada.",
+       "o": [
+        "una",
+        "un"
+       ],
+       "a": 0,
+       "code": "GEN",
+       "why": "la tostada → una tostada."
+      },
+      {
+       "s": "Quiero ___ agua.",
+       "o": [
+        "un",
+        "una"
+       ],
+       "a": 0,
+       "code": "GEN",
+       "why": "agua ist feminin, vor betontem a- steht aber un bzw. el: un agua."
+      },
+      {
+       "s": "¿___ es? – Son cuatro euros.",
+       "o": [
+        "Qué",
+        "Cuánto"
+       ],
+       "a": 1,
+       "code": "LEX",
+       "why": "Nach dem Preis fragt man mit ¿Cuánto es?"
+      }
+     ],
+     "type": [
+      {
+       "s": "___ un té, por favor.",
+       "h": "querer, yo",
+       "a": [
+        "quiero"
+       ],
+       "code": "PER",
+       "rule": "querer: quiero, quieres, quiere …"
+      },
+      {
+       "s": "La ___, por favor.",
+       "h": "Rechnung",
+       "a": [
+        "cuenta"
+       ],
+       "code": "LEX",
+       "rule": "la cuenta = die Rechnung"
+      }
+     ],
+     "order": [
+      {
+       "es": "Un café con leche, por favor.",
+       "w": [
+        "un",
+        "café",
+        "con",
+        "leche",
+        "por",
+        "favor"
+       ],
+       "end": ".",
+       "de": "Einen Milchkaffee, bitte.",
+       "code": "ORD",
+       "tip": "Bestellung zuerst, por favor ans Ende."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "¡Hola! ¿Qué quieres tomar?",
+       "de": "Hallo! Was möchtest du trinken?"
+      },
+      {
+       "you": "choice",
+       "q": "Du möchtest einen Milchkaffee.",
+       "o": [
+        {
+         "t": "Un café con leche, por favor.",
+         "ok": true
+        },
+        {
+         "t": "Una café con leche, por favor.",
+         "fb": "café ist maskulin → un café.",
+         "code": "GEN"
+        },
+        {
+         "t": "Soy un café con leche.",
+         "fb": "„Soy“ heißt „ich bin“ – du bist kein Kaffee.",
+         "code": "SE"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "Muy bien. ¿Algo más?",
+       "de": "Sehr gut. Sonst noch etwas?"
+      },
+      {
+       "you": "type",
+       "q": "Bestelle zusätzlich einen Toast.",
+       "acc": [
+        "(?<!\\w)(?:tostada)(?!\\w)"
+       ],
+       "model": "Sí, una tostada, por favor.",
+       "hint": "la tostada → una tostada"
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "¡Aquí tiene! Un café con leche y una tostada.",
+       "de": "Bitte schön! Ein Milchkaffee und ein Toast."
+      },
+      {
+       "you": "type",
+       "q": "Du möchtest bezahlen. Bitte um die Rechnung.",
+       "acc": [
+        "(?<!\\w)(?:cuenta)(?!\\w)"
+       ],
+       "model": "La cuenta, por favor.",
+       "hint": "Rechnung = la cuenta"
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "Son cuatro euros.",
+       "de": "Das macht vier Euro."
+      },
+      {
+       "you": "choice",
+       "q": "Wie viel zahlst du?",
+       "o": [
+        {
+         "t": "cuarenta euros",
+         "fb": "cuatro = vier, cuarenta = vierzig.",
+         "code": "LEX"
+        },
+        {
+         "t": "catorce euros",
+         "fb": "cuatro = vier, catorce = vierzehn.",
+         "code": "LEX"
+        },
+        {
+         "t": "cuatro euros",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du mit Karte zahlen kannst.",
+       "acc": [
+        "(?<!\\w)(?:tarjeta)(?!\\w)"
+       ],
+       "model": "¿Puedo pagar con tarjeta?",
+       "hint": "mit Karte = con tarjeta"
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "Sí, vale.",
+       "de": "Ja, okay."
+      },
+      {
+       "you": "type",
+       "q": "Bedanke dich und verabschiede dich.",
+       "acc": [
+        "(?<!\\w)(?:gracias)(?!\\w)"
+       ],
+       "model": "¡Gracias! ¡Adiós!",
+       "hint": "danke = gracias, tschüss = adiós"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "¡Buenos días! ¿Qué le pongo?",
+       "de": "Guten Morgen! Was darf ich Ihnen bringen?"
+      },
+      {
+       "you": "type",
+       "q": "Bestelle einen Tee.",
+       "acc": [
+        "(?<!\\w)(?:(un|el|quiero|mi|para mi) te|te por favor)(?!\\w)"
+       ],
+       "model": "Un té, por favor.",
+       "hint": ""
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "Un té. ¿Algo más?",
+       "de": "Einen Tee. Sonst noch etwas?"
+      },
+      {
+       "you": "type",
+       "q": "Bestelle für dich ein Wasser.",
+       "acc": [
+        "(?<!\\w)(?:agua)(?!\\w)"
+       ],
+       "model": "Para mí, un agua, por favor.",
+       "hint": ""
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "¿Con gas?",
+       "de": "Mit Kohlensäure?"
+      },
+      {
+       "you": "type",
+       "q": "Sag nein, ohne Kohlensäure.",
+       "acc": [
+        "(?<!\\w)(?:no)(?!\\w)",
+        "(?<!\\w)(?:sin gas)(?!\\w)"
+       ],
+       "model": "No, sin gas, por favor.",
+       "hint": ""
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "Muy bien.",
+       "de": "Sehr gut."
+      },
+      {
+       "you": "type",
+       "q": "Frag, was es kostet.",
+       "acc": [
+        "(?<!\\w)(?:cuanto)(?!\\w)"
+       ],
+       "model": "¿Cuánto es?",
+       "hint": ""
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "Son tres euros.",
+       "de": "Das macht drei Euro."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du bar zahlst.",
+       "acc": [
+        "(?<!\\w)(?:efectivo)(?!\\w)"
+       ],
+       "model": "En efectivo, por favor.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Bedanke dich.",
+       "acc": [
+        "(?<!\\w)(?:gracias)(?!\\w)"
+       ],
+       "model": "¡Muchas gracias!",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-K1-S6",
+   "n": 6,
+   "slug": "verabredung",
+   "cluster": "A1-K1",
+   "title": "Verabredung per Chat",
+   "emoji": "💬",
+   "can": "Ich kann mich per Nachricht verabreden, Tag, Uhrzeit und Ort ausmachen und absagen.",
+   "partner": "📱 Ana",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "hora",
+      "a_las",
+      "y_media",
+      "de_la_manana",
+      "de_la_tarde",
+      "manana_adv",
+      "manana_n",
+      "tarde",
+      "viernes",
+      "sabado"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "¿Quedamos ___ sábado?",
+       "o": [
+        "la",
+        "el"
+       ],
+       "a": 1,
+       "code": "GEN",
+       "why": "Wochentage sind maskulin: el sábado."
+      },
+      {
+       "s": "Nos vemos ___ las ocho.",
+       "o": [
+        "a",
+        "en"
+       ],
+       "a": 0,
+       "code": "PRE",
+       "why": "Uhrzeit: a las ocho."
+      },
+      {
+       "s": "Son ___ cinco y media.",
+       "o": [
+        "la",
+        "las"
+       ],
+       "a": 1,
+       "code": "GEN",
+       "why": "es la una, aber son las dos, las tres …"
+      },
+      {
+       "s": "El sábado no ___.",
+       "o": [
+        "puede",
+        "puedo"
+       ],
+       "a": 1,
+       "code": "PER",
+       "why": "yo → puedo."
+      }
+     ],
+     "type": [
+      {
+       "s": "¿Te ___ bien el viernes?",
+       "h": "va / van",
+       "a": [
+        "va"
+       ],
+       "code": "PER",
+       "rule": "¿Te va bien …? = Passt es dir …?"
+      },
+      {
+       "s": "¿___ quedamos? – En la terraza.",
+       "h": "wo?",
+       "a": [
+        "dónde"
+       ],
+       "code": "LEX",
+       "rule": "dónde = wo"
+      }
+     ],
+     "order": [
+      {
+       "es": "¿Quedamos el viernes a las siete?",
+       "w": [
+        "quedamos",
+        "el",
+        "viernes",
+        "a",
+        "las",
+        "siete"
+       ],
+       "end": "?",
+       "de": "Treffen wir uns am Freitag um sieben?",
+       "code": "ORD",
+       "tip": "Tag mit el, Uhrzeit mit a las."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "📱 Ana",
+       "es": "¡Hola, Jonas! ¿Qué tal?",
+       "de": "Hallo Jonas! Wie geht's?"
+      },
+      {
+       "you": "type",
+       "q": "Antworte, dass es dir gut geht.",
+       "acc": [
+        "(?<!\\w)(?:bien)(?!\\w)"
+       ],
+       "model": "¡Muy bien! ¿Y tú?",
+       "hint": "gut = bien"
+      },
+      {
+       "who": "📱 Ana",
+       "es": "Bien, gracias. ¿Quedamos el sábado?",
+       "de": "Gut, danke. Treffen wir uns am Samstag?"
+      },
+      {
+       "you": "choice",
+       "q": "Am Samstag kannst du nicht. Schlag Sonntag vor.",
+       "o": [
+        {
+         "t": "La sábado no puedo. ¿Y la domingo?",
+         "fb": "Wochentage sind maskulin: el sábado, el domingo.",
+         "code": "GEN"
+        },
+        {
+         "t": "El sábado no puede. ¿Y el domingo?",
+         "fb": "ich kann nicht = no puedo.",
+         "code": "PER"
+        },
+        {
+         "t": "El sábado no puedo. ¿Y el domingo?",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "📱 Ana",
+       "es": "¡Perfecto! ¿A qué hora?",
+       "de": "Perfekt! Um wie viel Uhr?"
+      },
+      {
+       "you": "type",
+       "q": "Schlag elf Uhr vormittags vor.",
+       "acc": [
+        "(?<!\\w)(?:a las once)(?!\\w)"
+       ],
+       "model": "A las once de la mañana.",
+       "hint": "um elf = a las once"
+      },
+      {
+       "who": "📱 Ana",
+       "es": "Vale. ¿Dónde quedamos?",
+       "de": "Okay. Wo treffen wir uns?"
+      },
+      {
+       "you": "type",
+       "q": "Schlag die Terrasse des Cafés vor.",
+       "acc": [
+        "(?<!\\w)(?:terraza)(?!\\w)"
+       ],
+       "model": "En la terraza del café.",
+       "hint": "auf der Terrasse = en la terraza"
+      },
+      {
+       "who": "📱 Ana",
+       "es": "¡Vale! Nos vemos el domingo.",
+       "de": "Okay! Wir sehen uns am Sonntag."
+      },
+      {
+       "you": "type",
+       "q": "Verabschiede dich bis Sonntag.",
+       "acc": [
+        "(?<!\\w)(?:hasta|nos vemos|adios)(?!\\w)"
+       ],
+       "model": "¡Hasta el domingo!",
+       "hint": "bis Sonntag = hasta el domingo"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "📱 Ana",
+       "es": "¡Hola! ¿Te va bien quedar el viernes?",
+       "de": "Hallo! Passt es dir, dich am Freitag zu treffen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass Freitag perfekt ist.",
+       "acc": [
+        "(?<!\\w)(?:perfecto|vale|si)(?!\\w)"
+       ],
+       "model": "¡Sí, perfecto!",
+       "hint": ""
+      },
+      {
+       "who": "📱 Ana",
+       "es": "¿A qué hora?",
+       "de": "Um wie viel Uhr?"
+      },
+      {
+       "you": "type",
+       "q": "Schlag halb acht abends vor.",
+       "acc": [
+        "(?<!\\w)(?:siete y media)(?!\\w)"
+       ],
+       "model": "A las siete y media de la tarde.",
+       "hint": ""
+      },
+      {
+       "who": "📱 Ana",
+       "es": "A las siete y media no puedo. ¿A las ocho?",
+       "de": "Um halb acht kann ich nicht. Um acht?"
+      },
+      {
+       "you": "type",
+       "q": "Sag zu.",
+       "acc": [
+        "(?<!\\w)(?:vale|perfecto|si)(?!\\w)"
+       ],
+       "model": "¡Vale, a las ocho!",
+       "hint": ""
+      },
+      {
+       "who": "📱 Ana",
+       "es": "¿Dónde quedamos?",
+       "de": "Wo treffen wir uns?"
+      },
+      {
+       "you": "type",
+       "q": "Schlag die Terrasse des Cafés vor.",
+       "acc": [
+        "(?<!\\w)(?:terraza)(?!\\w)"
+       ],
+       "model": "En la terraza del café.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Verabschiede dich.",
+       "acc": [
+        "(?<!\\w)(?:nos vemos|hasta|adios)(?!\\w)"
+       ],
+       "model": "¡Nos vemos!",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

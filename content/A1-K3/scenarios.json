@@ -1,0 +1,546 @@
+{
+ "cl": "A1-K3",
+ "scenarios": [
+  {
+   "id": "A1-K3-S7",
+   "n": 7,
+   "slug": "familie",
+   "cluster": "A1-K3",
+   "title": "Familie und Fotos",
+   "emoji": "👨‍👩‍👧",
+   "can": "Ich kann meine Familie anhand von Fotos vorstellen und Personen beschreiben.",
+   "partner": "👩 Lucía",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "familia",
+      "madre",
+      "padres",
+      "hermano",
+      "abuelo",
+      "primo",
+      "chico",
+      "hombre",
+      "foto",
+      "perro"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Mi hermano ___ alto y moreno.",
+       "o": [
+        "está",
+        "es"
+       ],
+       "a": 1,
+       "code": "SE",
+       "why": "Aussehen und Charakter → ser."
+      },
+      {
+       "s": "Hoy mi madre ___ cansada.",
+       "o": [
+        "es",
+        "está"
+       ],
+       "a": 1,
+       "code": "SE",
+       "why": "Zustand gerade → estar."
+      },
+      {
+       "s": "Mis padres son muy ___.",
+       "o": [
+        "simpáticos",
+        "simpático"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "mis padres = Plural → simpáticos."
+      },
+      {
+       "s": "En la foto ___ mi abuelo.",
+       "o": [
+        "hay",
+        "está"
+       ],
+       "a": 1,
+       "code": "SE",
+       "why": "Eine bestimmte Person ist da → está. hay für unbestimmte Dinge."
+      }
+     ],
+     "type": [
+      {
+       "s": "¿___ es este chico? – Es mi primo.",
+       "h": "wer?",
+       "a": [
+        "quién"
+       ],
+       "code": "LEX",
+       "rule": "quién = wer"
+      },
+      {
+       "s": "Mi hermana ___ casada.",
+       "h": "estar",
+       "a": [
+        "está"
+       ],
+       "code": "SE",
+       "rule": "verheiratet sein = estar casado/a."
+      }
+     ],
+     "order": [
+      {
+       "es": "Mi hermano es alto y tiene los ojos verdes.",
+       "w": [
+        "mi",
+        "hermano",
+        "es",
+        "alto",
+        "y",
+        "tiene",
+        "los",
+        "ojos",
+        "verdes"
+       ],
+       "end": ".",
+       "de": "Mein Bruder ist groß und hat grüne Augen.",
+       "code": "ORD",
+       "tip": "Augenfarbe mit tener: tiene los ojos …"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Lucía",
+       "es": "¡Qué foto bonita! ¿Quién es?",
+       "de": "Was für ein schönes Foto! Wer ist das?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass das deine Familie ist.",
+       "acc": [
+        "(?<!\\w)(?:familia)(?!\\w)"
+       ],
+       "model": "Es mi familia.",
+       "hint": "meine Familie = mi familia"
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Y este hombre alto?",
+       "de": "Und dieser große Mann?"
+      },
+      {
+       "you": "choice",
+       "q": "Das ist dein Vater.",
+       "o": [
+        {
+         "t": "Está mi padre.",
+         "fb": "Wer jemand ist → ser: es mi padre.",
+         "code": "SE"
+        },
+        {
+         "t": "Es mi padre.",
+         "ok": true
+        },
+        {
+         "t": "Es mi madre.",
+         "fb": "madre = Mutter, padre = Vater.",
+         "code": "LEX"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Y cómo es?",
+       "de": "Und wie ist er?"
+      },
+      {
+       "you": "type",
+       "q": "Beschreibe ihn als ruhig und nett.",
+       "acc": [
+        "(?<!\\w)(?:tranquilo)(?!\\w)",
+        "(?<!\\w)(?:simpatico)(?!\\w)"
+       ],
+       "model": "Es muy tranquilo y simpático.",
+       "hint": "ruhig = tranquilo, nett = simpático"
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Tienes hermanos?",
+       "de": "Hast du Geschwister?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du eine Schwester hast und sie verheiratet ist.",
+       "acc": [
+        "(?<!\\w)(?:hermana)(?!\\w)",
+        "(?<!\\w)(?:casada)(?!\\w)"
+       ],
+       "model": "Sí, tengo una hermana. Está casada.",
+       "hint": "verheiratet = casada (estar)"
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Y el perro?",
+       "de": "Und der Hund?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass der Hund Max heißt und sehr lustig ist.",
+       "acc": [
+        "(?<!\\w)(?:max)(?!\\w)",
+        "(?<!\\w)(?:divertido)(?!\\w)"
+       ],
+       "model": "Se llama Max. Es muy divertido.",
+       "hint": "lustig = divertido"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Lucía",
+       "es": "¿Quién es la chica de la foto?",
+       "de": "Wer ist das Mädchen auf dem Foto?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es deine Cousine ist.",
+       "acc": [
+        "(?<!\\w)(?:prima)(?!\\w)"
+       ],
+       "model": "Es mi prima.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Cómo es?",
+       "de": "Wie ist sie?"
+      },
+      {
+       "you": "type",
+       "q": "Beschreibe sie (blond, jung, lustig).",
+       "acc": [
+        "(?<!\\w)(?:rubia)(?!\\w)"
+       ],
+       "model": "Es rubia, joven y muy divertida.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Y dónde vive?",
+       "de": "Und wo wohnt sie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass sie mit ihren Eltern in Berlin wohnt.",
+       "acc": [
+        "(?<!\\w)(?:vive con)(?!\\w)",
+        "(?<!\\w)(?:berlin)(?!\\w)"
+       ],
+       "model": "Vive con sus padres en Berlín.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Os lleváis bien?",
+       "de": "Versteht ihr euch gut?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass ihr euch sehr gut versteht.",
+       "acc": [
+        "(?<!\\w)(?:llevamos)(?!\\w)",
+        "(?<!\\w)(?:bien)(?!\\w)"
+       ],
+       "model": "Sí, nos llevamos muy bien.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-K3-S8",
+   "n": 8,
+   "slug": "wohnung",
+   "cluster": "A1-K3",
+   "title": "Meine Wohnung",
+   "emoji": "🏠",
+   "can": "Ich kann meine Wohnung beschreiben und sagen, was wo steht.",
+   "partner": "👨 Pablo",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "salon",
+      "cocina",
+      "balcon",
+      "sofa",
+      "lampara",
+      "ventana",
+      "edificio",
+      "vista",
+      "luminoso",
+      "antiguo"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "En el salón ___ un sofá.",
+       "o": [
+        "está",
+        "hay"
+       ],
+       "a": 1,
+       "code": "SE",
+       "why": "Etwas Unbestimmtes ist vorhanden → hay."
+      },
+      {
+       "s": "El sofá ___ al lado de la ventana.",
+       "o": [
+        "está",
+        "hay"
+       ],
+       "a": 0,
+       "code": "SE",
+       "why": "Ein bestimmtes Ding an einem Ort → está."
+      },
+      {
+       "s": "La cocina es ___.",
+       "o": [
+        "pequeña",
+        "pequeño"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "la cocina → pequeña."
+      },
+      {
+       "s": "Los dormitorios son muy ___.",
+       "o": [
+        "luminosos",
+        "luminosas"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "los dormitorios → luminosos."
+      }
+     ],
+     "type": [
+      {
+       "s": "La lámpara está ___ la mesa.",
+       "h": "auf",
+       "a": [
+        "encima de"
+       ],
+       "code": "PRE",
+       "rule": "auf = encima de"
+      },
+      {
+       "s": "¿___ habitaciones tiene el piso?",
+       "h": "wie viele?",
+       "a": [
+        "cuántas"
+       ],
+       "code": "LEX",
+       "rule": "las habitaciones → cuántas."
+      }
+     ],
+     "order": [
+      {
+       "es": "En mi piso hay dos dormitorios y un balcón.",
+       "w": [
+        "en",
+        "mi",
+        "piso",
+        "hay",
+        "dos",
+        "dormitorios",
+        "y",
+        "un",
+        "balcón"
+       ],
+       "end": ".",
+       "de": "In meiner Wohnung gibt es zwei Schlafzimmer und einen Balkon.",
+       "code": "ORD",
+       "tip": "Mit hay: was es gibt, folgt dem Verb."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨 Pablo",
+       "es": "¿Cómo es tu piso nuevo?",
+       "de": "Wie ist deine neue Wohnung?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass sie klein, aber sehr hell ist.",
+       "acc": [
+        "(?<!\\w)(?:pequeno)(?!\\w)",
+        "(?<!\\w)(?:luminoso)(?!\\w)"
+       ],
+       "model": "Es pequeño, pero muy luminoso.",
+       "hint": "hell = luminoso"
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Cuántas habitaciones tiene?",
+       "de": "Wie viele Zimmer hat sie?"
+      },
+      {
+       "you": "choice",
+       "q": "Sie hat zwei Zimmer und eine Küche.",
+       "o": [
+        {
+         "t": "Hay dos habitaciones y un cocina.",
+         "fb": "la cocina → una cocina.",
+         "code": "GEN"
+        },
+        {
+         "t": "Hay dos habitaciones y una cocina.",
+         "ok": true
+        },
+        {
+         "t": "Están dos habitaciones y una cocina.",
+         "fb": "Was es gibt → hay.",
+         "code": "SE"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Y tienes balcón?",
+       "de": "Und hast du einen Balkon?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es einen kleinen Balkon mit Aussicht gibt.",
+       "acc": [
+        "(?<!\\w)(?:balcon)(?!\\w)",
+        "(?<!\\w)(?:vista)(?!\\w)"
+       ],
+       "model": "Sí, hay un balcón pequeño con vista.",
+       "hint": "mit Aussicht = con vista"
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Y el alquiler? ¿Es caro?",
+       "de": "Und die Miete? Ist sie teuer?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass die Miete nicht teuer ist.",
+       "acc": [
+        "(?<!\\w)(?:no es caro|barato)(?!\\w)"
+       ],
+       "model": "No, no es caro.",
+       "hint": "teuer = caro, günstig = barato"
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Vives solo?",
+       "de": "Wohnst du allein?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du die Wohnung mit einem Mitbewohner teilst.",
+       "acc": [
+        "(?<!\\w)(?:compart\\w*)(?!\\w)"
+       ],
+       "model": "No, comparto el piso con un compañero.",
+       "hint": "teilen = compartir"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👨 Pablo",
+       "es": "¿Dónde está tu piso?",
+       "de": "Wo ist deine Wohnung?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass sie im Zentrum ist, in einem alten Gebäude.",
+       "acc": [
+        "(?<!\\w)(?:centro)(?!\\w)",
+        "(?<!\\w)(?:edificio)(?!\\w)"
+       ],
+       "model": "Está en el centro, en un edificio antiguo.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Y cómo es el salón?",
+       "de": "Und wie ist das Wohnzimmer?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es groß und gemütlich ist.",
+       "acc": [
+        "(?<!\\w)(?:grande|amplio)(?!\\w)",
+        "(?<!\\w)(?:comodo)(?!\\w)"
+       ],
+       "model": "Es grande y cómodo.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Qué hay en el salón?",
+       "de": "Was gibt es im Wohnzimmer?"
+      },
+      {
+       "you": "type",
+       "q": "Nenne zwei Möbel.",
+       "acc": [
+        "(?<!\\w)(?:(sofa|mesa|cama|silla|armario|estanteria|sillon|escritorio).*(sofa|mesa|cama|silla|armario|estanteria|sillon|escritorio))(?!\\w)"
+       ],
+       "model": "Hay un sofá y una mesa.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Es ruidoso?",
+       "de": "Ist es laut?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es ruhig ist.",
+       "acc": [
+        "(?<!\\w)(?:tranquilo|no es ruidoso)(?!\\w)"
+       ],
+       "model": "No, es muy tranquilo.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

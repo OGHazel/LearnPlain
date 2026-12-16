@@ -1,0 +1,1114 @@
+{
+ "cl": "B1-K12",
+ "scenarios": [
+  {
+   "id": "B1-K12-S29",
+   "n": 29,
+   "slug": "reklamation",
+   "cluster": "B1-K12",
+   "title": "Rückgabe und Reklamation",
+   "emoji": "🧾",
+   "can": "Ich kann ein fehlerhaftes Produkt reklamieren, meine Rechte nennen und eine Lösung aushandeln.",
+   "partner": "🧑 Encargado",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "pedido",
+      "vale_gutschein",
+      "hoja_de_reclamaciones",
+      "vendedor",
+      "modelo",
+      "dentro_del_plazo",
+      "derecho",
+      "tienda_online",
+      "defecto",
+      "defectuoso"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "El vendedor me dijo que ___ cambiarlo.",
+       "o": [
+        "pueda",
+        "podía"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "decir (Information) + Indikativ: podía."
+      },
+      {
+       "s": "¿Me lo ___ cambiar?",
+       "o": [
+        "pueden ustedes",
+        "puede"
+       ],
+       "a": 1,
+       "code": "PER",
+       "why": "usted → puede."
+      },
+      {
+       "s": "Quiero que me ___ el dinero.",
+       "o": [
+        "devuelvan",
+        "devuelven"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "querer que + Subjuntivo."
+      },
+      {
+       "s": "Lo compré hace una semana, ___ estoy dentro del plazo.",
+       "o": [
+        "aunque",
+        "así que"
+       ],
+       "a": 1,
+       "code": "LEX",
+       "why": "así que = also, deshalb."
+      }
+     ],
+     "type": [
+      {
+       "s": "El producto es ___. (fehlerhaft)",
+       "h": "fehlerhaft",
+       "a": [
+        "defectuoso"
+       ],
+       "code": "LEX",
+       "rule": "defectuoso = fehlerhaft"
+      },
+      {
+       "s": "Quiero la hoja de ___. (Beschwerdeformular)",
+       "h": "Beschwerde",
+       "a": [
+        "reclamaciones"
+       ],
+       "code": "LEX",
+       "rule": "la hoja de reclamaciones = das Beschwerdeformular"
+      }
+     ],
+     "order": [
+      {
+       "es": "Se lo he dicho dos veces y no me lo han cambiado.",
+       "w": [
+        "se",
+        "lo",
+        "he",
+        "dicho",
+        "dos",
+        "veces",
+        "y",
+        "no",
+        "me",
+        "lo",
+        "han",
+        "cambiado"
+       ],
+       "end": ".",
+       "de": "Ich habe es Ihnen zweimal gesagt und Sie haben es mir nicht umgetauscht.",
+       "code": "ORD",
+       "tip": "Doppelte Pronomen vor dem Verb: se lo, me lo."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "🧑 Encargado",
+       "es": "Buenas tardes, ¿qué desea?",
+       "de": "Guten Tag, was möchten Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du dieses Handy letzte Woche gekauft hast und es nicht funktioniert.",
+       "acc": [
+        "(?<!\\w)(?:compre)(?!\\w)",
+        "(?<!\\w)(?:no funciona)(?!\\w)"
+       ],
+       "model": "Compré este móvil la semana pasada y no funciona.",
+       "hint": "ich kaufte = compré"
+      },
+      {
+       "who": "🧑 Encargado",
+       "es": "¿Tiene el ticket?",
+       "de": "Haben Sie den Kassenbon?"
+      },
+      {
+       "you": "type",
+       "q": "Sag ja und dass du ihn umtauschen möchtest.",
+       "acc": [
+        "(?<!\\w)(?:cambiar\\w*)(?!\\w)"
+       ],
+       "model": "Sí, aquí lo tiene. Quiero cambiarlo.",
+       "hint": "umtauschen = cambiar"
+      },
+      {
+       "who": "🧑 Encargado",
+       "es": "Lo siento, de este modelo no nos quedan.",
+       "de": "Tut mir leid, von diesem Modell haben wir keine mehr."
+      },
+      {
+       "you": "choice",
+       "q": "Verlange dein Geld zurück.",
+       "o": [
+        {
+         "t": "Entonces quiero devolverme el dinero.",
+         "fb": "Die anderen sollen zahlen → que me devuelvan.",
+         "code": "ORD"
+        },
+        {
+         "t": "Entonces quiero que me devuelven el dinero.",
+         "fb": "querer que + Subjuntivo: devuelvan.",
+         "code": "MOD"
+        },
+        {
+         "t": "Entonces quiero que me devuelvan el dinero.",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "🧑 Encargado",
+       "es": "Solo podemos darle un vale.",
+       "de": "Wir können Ihnen nur einen Gutschein geben."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du ein Recht auf Rückerstattung hast und das Beschwerdeformular möchtest.",
+       "acc": [
+        "(?<!\\w)(?:derecho)(?!\\w)",
+        "(?<!\\w)(?:reclamaciones)(?!\\w)"
+       ],
+       "model": "Tengo derecho al reembolso. Quiero la hoja de reclamaciones.",
+       "hint": "Recht = el derecho"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Erklär, dass dir die Bestellung kaputt geliefert wurde.",
+       "acc": [
+        "(?<!\\w)(?:pedido)(?!\\w)",
+        "(?<!\\w)(?:roto|defectuoso)(?!\\w)"
+       ],
+       "model": "El pedido llegó roto.",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Encargado",
+       "es": "¿Cuándo lo recibió?",
+       "de": "Wann haben Sie es erhalten?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, vor drei Tagen.",
+       "acc": [
+        "(?<!\\w)(?:hace tres dias)(?!\\w)"
+       ],
+       "model": "Hace tres días.",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Encargado",
+       "es": "Le enviamos uno nuevo.",
+       "de": "Wir schicken Ihnen ein neues."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du den Versand zahlen musst.",
+       "acc": [
+        "(?<!\\w)(?:pagar)(?!\\w)"
+       ],
+       "model": "¿Tengo que pagar el envío?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-K12-S36",
+   "n": 36,
+   "slug": "nachrichten",
+   "cluster": "B1-K12",
+   "title": "Nachrichten verstehen",
+   "emoji": "📰",
+   "can": "Ich kann Nachrichten wiedergeben, sagen, was jemand gesagt hat, und Quellen einschätzen.",
+   "partner": "👩 Ana",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "noticias",
+      "radio",
+      "red_social",
+      "fuente",
+      "fiable",
+      "presidente",
+      "ministro",
+      "ley",
+      "elecciones",
+      "alcalde"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Ayer el ministro anunció que la semana siguiente ___ la ley.",
+       "o": [
+        "cambiaron",
+        "cambiarían"
+       ],
+       "a": 1,
+       "code": "TEM",
+       "why": "Zukunft aus Sicht der Vergangenheit → Condicional."
+      },
+      {
+       "s": "El presidente afirmó que la situación ___ mejorando.",
+       "o": [
+        "estaba",
+        "esté"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "afirmar + Indikativ: estaba."
+      },
+      {
+       "s": "No creo que la noticia ___ verdad.",
+       "o": [
+        "sea",
+        "es"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "no creo que + Subjuntivo."
+      },
+      {
+       "s": "Según ___ periódico, hay elecciones en mayo.",
+       "o": [
+        "la",
+        "el"
+       ],
+       "a": 1,
+       "code": "GEN",
+       "why": "el periódico."
+      }
+     ],
+     "type": [
+      {
+       "s": "Eso es un ___. (Falschmeldung)",
+       "h": "Falschmeldung",
+       "a": [
+        "bulo"
+       ],
+       "code": "LEX",
+       "rule": "el bulo = die Falschmeldung"
+      },
+      {
+       "s": "¿Cuál es la ___ de la noticia? (Quelle)",
+       "h": "Quelle",
+       "a": [
+        "fuente"
+       ],
+       "code": "LEX",
+       "rule": "la fuente = die Quelle"
+      }
+     ],
+     "order": [
+      {
+       "es": "El alcalde dijo que iban a construir un carril bici.",
+       "w": [
+        "el",
+        "alcalde",
+        "dijo",
+        "que",
+        "iban",
+        "a",
+        "construir",
+        "un",
+        "carril",
+        "bici"
+       ],
+       "end": ".",
+       "de": "Der Bürgermeister sagte, sie würden einen Radweg bauen.",
+       "code": "ORD",
+       "tip": "dijo que + iban a …"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Ana",
+       "es": "¿Has visto las noticias?",
+       "de": "Hast du die Nachrichten gesehen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du sie im Radio gehört hast.",
+       "acc": [
+        "(?<!\\w)(?:radio)(?!\\w)"
+       ],
+       "model": "Sí, las he escuchado en la radio.",
+       "hint": "im Radio = en la radio"
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¿Qué dijeron sobre las elecciones?",
+       "de": "Was haben sie über die Wahlen gesagt?"
+      },
+      {
+       "you": "choice",
+       "q": "Gib wieder, dass die Wahlen im Mai stattfinden würden.",
+       "o": [
+        {
+         "t": "Dijeron que las elecciones sean en mayo.",
+         "fb": "Nach decir (Information) kein Subjuntivo.",
+         "code": "MOD"
+        },
+        {
+         "t": "Dijeron que las elecciones serían en mayo.",
+         "ok": true
+        },
+        {
+         "t": "Dijeron que las elecciones son en mayo ayer.",
+         "fb": "indirekte Rede, Vergangenheit: serían.",
+         "code": "TEM"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Ana",
+       "es": "En una red social dicen que el presidente va a dimitir.",
+       "de": "In einem sozialen Netzwerk heißt es, der Präsident tritt zurück."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du nicht glaubst, dass das stimmt.",
+       "acc": [
+        "(?<!\\w)(?:no creo que)(?!\\w)",
+        "(?<!\\w)(?:sea)(?!\\w)"
+       ],
+       "model": "No creo que sea verdad. Puede ser un bulo.",
+       "hint": "no creo que + sea"
+      },
+      {
+       "you": "type",
+       "q": "Frag, was die Quelle ist.",
+       "acc": [
+        "(?<!\\w)(?:fuente)(?!\\w)"
+       ],
+       "model": "¿Cuál es la fuente?",
+       "hint": "die Quelle = la fuente"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Ana",
+       "es": "¿Qué ha dicho el alcalde?",
+       "de": "Was hat der Bürgermeister gesagt?"
+      },
+      {
+       "you": "type",
+       "q": "Gib wieder, dass er mehr Busse versprochen hat.",
+       "acc": [
+        "(?<!\\w)(?:dijo que|ha dicho que)(?!\\w)",
+        "(?<!\\w)(?:autobuses)(?!\\w)"
+       ],
+       "model": "Dijo que habría más autobuses.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¿Es fiable la noticia?",
+       "de": "Ist die Nachricht verlässlich?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es aus einer verlässlichen Quelle kommt.",
+       "acc": [
+        "(?<!\\w)(?:fuente)(?!\\w)",
+        "(?<!\\w)(?:fiable)(?!\\w)"
+       ],
+       "model": "Sí, es de una fuente fiable.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-K12-S37",
+   "n": 37,
+   "slug": "feste",
+   "cluster": "B1-K12",
+   "title": "Feste und Traditionen",
+   "emoji": "🎆",
+   "can": "Ich kann Feste und Traditionen beschreiben und vergleichen, wie man sie feiert.",
+   "partner": "👨 Pablo",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "tradicion",
+      "navidad",
+      "nochebuena",
+      "nochevieja",
+      "arbol",
+      "fallas",
+      "turron",
+      "costumbre",
+      "festival",
+      "feria"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "En las Fallas ___ figuras muy grandes.",
+       "o": [
+        "se queman",
+        "queman se"
+       ],
+       "a": 0,
+       "code": "ORD",
+       "why": "unpersönlich mit se: se queman."
+      },
+      {
+       "s": "En Alemania la Navidad se celebra ___ en España.",
+       "o": [
+        "tan que",
+        "igual que"
+       ],
+       "a": 1,
+       "code": "KON",
+       "why": "genauso wie = igual que."
+      },
+      {
+       "s": "Cuando era niño, siempre ___ el turrón.",
+       "o": [
+        "comí",
+        "comía"
+       ],
+       "a": 1,
+       "code": "TEM",
+       "why": "Gewohnheit → Imperfecto."
+      },
+      {
+       "s": "Ojalá ___ a ver las Fallas el año que viene.",
+       "o": [
+        "podemos",
+        "podamos"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "ojalá + Subjuntivo."
+      }
+     ],
+     "type": [
+      {
+       "s": "En Nochevieja ___ doce uvas. (man isst)",
+       "h": "man isst",
+       "a": [
+        "se comen"
+       ],
+       "code": "ORD",
+       "rule": "unpersönlich: se comen"
+      },
+      {
+       "s": "La fiesta es muy ___. (typisch)",
+       "h": "typisch",
+       "a": [
+        "típica"
+       ],
+       "code": "KON",
+       "rule": "la fiesta → típica"
+      }
+     ],
+     "order": [
+      {
+       "es": "En Valencia se celebran las Fallas en marzo.",
+       "w": [
+        "en",
+        "Valencia",
+        "se",
+        "celebran",
+        "las",
+        "Fallas",
+        "en",
+        "marzo"
+       ],
+       "end": ".",
+       "de": "In Valencia feiert man die Fallas im März.",
+       "code": "ORD",
+       "tip": "Ort und Zeit können vorne stehen."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨 Pablo",
+       "es": "¿Conoces las Fallas?",
+       "de": "Kennst du die Fallas?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du sie nur aus dem Fernsehen kennst.",
+       "acc": [
+        "(?<!\\w)(?:television|tele)(?!\\w)"
+       ],
+       "model": "Solo las conozco de la televisión.",
+       "hint": "aus dem Fernsehen = de la televisión"
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "En marzo se queman figuras muy grandes en la calle.",
+       "de": "Im März verbrennt man riesige Figuren auf der Straße."
+      },
+      {
+       "you": "choice",
+       "q": "Frag, warum man sie verbrennt.",
+       "o": [
+        {
+         "t": "¿Por qué queman se?",
+         "fb": "se steht vor dem Verb: se queman.",
+         "code": "ORD"
+        },
+        {
+         "t": "¿Porque se queman?",
+         "fb": "Frage: por qué (getrennt, mit Akzent).",
+         "code": "ORT"
+        },
+        {
+         "t": "¿Por qué se queman?",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "Es una tradición muy antigua, para empezar la primavera.",
+       "de": "Das ist eine sehr alte Tradition, um den Frühling zu beginnen."
+      },
+      {
+       "you": "type",
+       "q": "Erzähl, dass man in Deutschland an Weihnachten einen Baum schmückt.",
+       "acc": [
+        "(?<!\\w)(?:arbol)(?!\\w)",
+        "(?<!\\w)(?:navidad)(?!\\w)"
+       ],
+       "model": "En Alemania, en Navidad se decora un árbol.",
+       "hint": "man schmückt = se decora"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du hoffst, nächstes Jahr zu den Fallas zu kommen.",
+       "acc": [
+        "(?<!\\w)(?:ojala|espero)(?!\\w)"
+       ],
+       "model": "Ojalá pueda ver las Fallas el año que viene.",
+       "hint": "ojalá + Subjuntivo"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👨 Pablo",
+       "es": "¿Qué fiesta te gusta más?",
+       "de": "Welches Fest magst du am liebsten?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, Weihnachten.",
+       "acc": [
+        "(?<!\\w)(?:navidad)(?!\\w)"
+       ],
+       "model": "La Navidad.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Cómo la celebráis en tu familia?",
+       "de": "Wie feiert ihr es in deiner Familie?"
+      },
+      {
+       "you": "type",
+       "q": "Erzähl, dass ihr am Heiligabend zusammen esst.",
+       "acc": [
+        "(?<!\\w)(?:nochebuena)(?!\\w)",
+        "(?<!\\w)(?:cenamos|comemos)(?!\\w)"
+       ],
+       "model": "En Nochebuena cenamos toda la familia.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-K12-S38",
+   "n": 38,
+   "slug": "umwelt",
+   "cluster": "B1-K12",
+   "title": "Umwelt im Alltag",
+   "emoji": "♻️",
+   "can": "Ich kann über Umweltschutz im Alltag sprechen und Vorschläge machen.",
+   "partner": "👩 Lucía",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "medio_ambiente",
+      "contaminacion",
+      "energia",
+      "energia_solar",
+      "plastico",
+      "vidrio",
+      "transporte_publico",
+      "publico",
+      "carril_bici",
+      "clima"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Es necesario que ___ menos plástico.",
+       "o": [
+        "usamos",
+        "usemos"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "es necesario que + Subjuntivo."
+      },
+      {
+       "s": "Si todos usamos el transporte público, ___ menos contaminación.",
+       "o": [
+        "haya",
+        "habrá"
+       ],
+       "a": 1,
+       "code": "TEM",
+       "why": "realer Fall: si + Präsens → Futur."
+      },
+      {
+       "s": "El vidrio se tira en ___ contenedor verde.",
+       "o": [
+        "el",
+        "la"
+       ],
+       "a": 0,
+       "code": "GEN",
+       "why": "el contenedor."
+      },
+      {
+       "s": "Creo que la energía solar ___ el futuro.",
+       "o": [
+        "sea",
+        "es"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "creo que + Indikativ."
+      }
+     ],
+     "type": [
+      {
+       "s": "Hay que ___ las bolsas. (wiederverwenden)",
+       "h": "wiederverwenden",
+       "a": [
+        "reutilizar"
+       ],
+       "code": "LEX",
+       "rule": "reutilizar = wiederverwenden"
+      },
+      {
+       "s": "El cambio ___ es un problema grave. (Klima-)",
+       "h": "Klima-",
+       "a": [
+        "climático"
+       ],
+       "code": "LEX",
+       "rule": "el cambio climático"
+      }
+     ],
+     "order": [
+      {
+       "es": "Es importante que todos reciclemos en casa.",
+       "w": [
+        "es",
+        "importante",
+        "que",
+        "todos",
+        "reciclemos",
+        "en",
+        "casa"
+       ],
+       "end": ".",
+       "de": "Es ist wichtig, dass wir alle zu Hause recyceln.",
+       "code": "ORD",
+       "tip": "es importante que + Subjuntivo."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Lucía",
+       "es": "¿Tú reciclas en casa?",
+       "de": "Recycelst du zu Hause?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du Papier, Glas und Plastik trennst.",
+       "acc": [
+        "(?<!\\w)(?:papel)(?!\\w)",
+        "(?<!\\w)(?:vidrio)(?!\\w)",
+        "(?<!\\w)(?:plastico)(?!\\w)"
+       ],
+       "model": "Sí, separo el papel, el vidrio y el plástico.",
+       "hint": "trennen = separar"
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "Yo intento usar menos el coche.",
+       "de": "Ich versuche, weniger Auto zu fahren."
+      },
+      {
+       "you": "choice",
+       "q": "Sag, dass es wichtig ist, dass alle mehr den Nahverkehr nutzen.",
+       "o": [
+        {
+         "t": "Es importante que todos usemos más el transporte público.",
+         "ok": true
+        },
+        {
+         "t": "Es importante que todos usar más el transporte público.",
+         "fb": "Nach que braucht es ein konjugiertes Verb.",
+         "code": "PER"
+        },
+        {
+         "t": "Es importante que todos usamos más el transporte público.",
+         "fb": "es importante que + Subjuntivo: usemos.",
+         "code": "MOD"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "Sí, pero en mi barrio no hay carril bici.",
+       "de": "Ja, aber in meinem Viertel gibt es keinen Radweg."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass die Stadt mehr Radwege bauen sollte.",
+       "acc": [
+        "(?<!\\w)(?:deberia)(?!\\w)",
+        "(?<!\\w)(?:carril|carriles)(?!\\w)"
+       ],
+       "model": "El ayuntamiento debería construir más carriles bici.",
+       "hint": "sollte = debería"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Lucía",
+       "es": "¿Qué haces tú por el medio ambiente?",
+       "de": "Was tust du für die Umwelt?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du kein Plastik kaufst und Taschen wiederverwendest.",
+       "acc": [
+        "(?<!\\w)(?:plastico)(?!\\w)",
+        "(?<!\\w)(?:reutiliz\\w*)(?!\\w)"
+       ],
+       "model": "No compro plástico y reutilizo las bolsas.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass Solarenergie die Zukunft ist.",
+       "acc": [
+        "(?<!\\w)(?:energia solar)(?!\\w)"
+       ],
+       "model": "Creo que la energía solar es el futuro.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-K12-S40",
+   "n": 40,
+   "slug": "vermitteln-besuch",
+   "cluster": "B1-K12",
+   "title": "Für Besuch vermitteln",
+   "emoji": "🧳",
+   "can": "Ich kann für Besuch dolmetschen, Sehenswürdigkeiten empfehlen und Missverständnisse klären.",
+   "partner": "👨 Guía",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "casco_antiguo",
+      "castillo",
+      "plano",
+      "oficina_de_turismo",
+      "visita_guiada",
+      "imprescindible",
+      "visitante",
+      "monumento",
+      "palacio",
+      "traducir"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Mi amigo pregunta ___ hay descuento para estudiantes.",
+       "o": [
+        "si",
+        "que"
+       ],
+       "a": 0,
+       "code": "ORD",
+       "why": "indirekte Ja-Nein-Frage: si."
+      },
+      {
+       "s": "Dice que le ___ la visita guiada.",
+       "o": [
+        "interesa",
+        "interesan"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "la visita → interesa."
+      },
+      {
+       "s": "___ la pena ver el castillo.",
+       "o": [
+        "Merecen",
+        "Merece"
+       ],
+       "a": 1,
+       "code": "PER",
+       "why": "merecer la pena = sich lohnen."
+      },
+      {
+       "s": "O ___, la entrada es gratis los domingos.",
+       "o": [
+        "sea",
+        "es"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "o sea = also, das heißt."
+      }
+     ],
+     "type": [
+      {
+       "s": "¿Qué ___ decir esta palabra? (bedeuten)",
+       "h": "bedeuten",
+       "a": [
+        "quiere"
+       ],
+       "code": "LEX",
+       "rule": "querer decir = bedeuten"
+      },
+      {
+       "s": "Les recomiendo el casco ___. (Altstadt)",
+       "h": "Altstadt",
+       "a": [
+        "antiguo"
+       ],
+       "code": "LEX",
+       "rule": "el casco antiguo = die Altstadt"
+      }
+     ],
+     "order": [
+      {
+       "es": "Mi amigo pregunta si la visita es en inglés.",
+       "w": [
+        "mi",
+        "amigo",
+        "pregunta",
+        "si",
+        "la",
+        "visita",
+        "es",
+        "en",
+        "inglés"
+       ],
+       "end": ".",
+       "de": "Mein Freund fragt, ob die Führung auf Englisch ist.",
+       "code": "ORD",
+       "tip": "preguntar si + Satz."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨 Guía",
+       "es": "Bienvenidos a la oficina de turismo.",
+       "de": "Willkommen in der Touristeninformation."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass dein Freund kein Spanisch spricht und du übersetzt.",
+       "acc": [
+        "(?<!\\w)(?:traduzco|traduc|interprete)(?!\\w)"
+       ],
+       "model": "Mi amigo no habla español, yo traduzco.",
+       "hint": "übersetzen = traducir"
+      },
+      {
+       "you": "choice",
+       "q": "Dein Freund fragt, ob es Ermäßigung für Studenten gibt.",
+       "o": [
+        {
+         "t": "Mi amigo pregunta si hay descuento por estudiantes.",
+         "fb": "für Studenten = para estudiantes.",
+         "code": "PP"
+        },
+        {
+         "t": "Mi amigo pregunta que hay descuento para estudiantes.",
+         "fb": "indirekte Ja-Nein-Frage: si.",
+         "code": "ORD"
+        },
+        {
+         "t": "Mi amigo pregunta si hay descuento para estudiantes.",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Guía",
+       "es": "Sí, un veinte por ciento con el carné.",
+       "de": "Ja, zwanzig Prozent mit Ausweis."
+      },
+      {
+       "you": "type",
+       "q": "Frag, was es sich lohnt anzusehen.",
+       "acc": [
+        "(?<!\\w)(?:merece la pena|vale la pena)(?!\\w)"
+       ],
+       "model": "¿Qué merece la pena ver?",
+       "hint": "sich lohnen = merecer la pena"
+      },
+      {
+       "who": "👨 Guía",
+       "es": "El casco antiguo es imprescindible.",
+       "de": "Die Altstadt muss man gesehen haben."
+      },
+      {
+       "you": "type",
+       "q": "Erklär deinem Freund auf Spanisch, dass die Altstadt ein Muss ist.",
+       "acc": [
+        "(?<!\\w)(?:imprescindible|tienes que ver)(?!\\w)"
+       ],
+       "model": "Dice que el casco antiguo es imprescindible.",
+       "hint": "dice que …"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👨 Guía",
+       "es": "¿En qué les puedo ayudar?",
+       "de": "Wie kann ich Ihnen helfen?"
+      },
+      {
+       "you": "type",
+       "q": "Frag nach einem Stadtplan.",
+       "acc": [
+        "(?<!\\w)(?:plano)(?!\\w)"
+       ],
+       "model": "¿Tiene un plano de la ciudad?",
+       "hint": ""
+      },
+      {
+       "who": "👨 Guía",
+       "es": "Aquí tiene.",
+       "de": "Bitte schön."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob die Führung auf Deutsch ist.",
+       "acc": [
+        "(?<!\\w)(?:visita)(?!\\w)",
+        "(?<!\\w)(?:aleman)(?!\\w)"
+       ],
+       "model": "¿La visita guiada es en alemán?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

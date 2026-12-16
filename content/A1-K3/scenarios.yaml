@@ -1,0 +1,122 @@
+scenarios:
+  - n: 7
+    slug: familie
+    emoji: "👨‍👩‍👧"
+    can: Ich kann meine Familie anhand von Fotos vorstellen und Personen beschreiben.
+    partner: "👩 Lucía"
+    practice:
+      choice:
+        - "Mi hermano ___ alto y moreno. | es / está | 0 | SE | Aussehen und Charakter → ser."
+        - "Hoy mi madre ___ cansada. | está / es | 0 | SE | Zustand gerade → estar."
+        - "Mis padres son muy ___. | simpáticos / simpático | 0 | KON | mis padres = Plural → simpáticos."
+        - "En la foto ___ mi abuelo. | hay / está | 1 | SE | Eine bestimmte Person ist da → está. hay für unbestimmte Dinge."
+      type:
+        - "¿___ es este chico? – Es mi primo. | wer? | quién | LEX | quién = wer"
+        - "Mi hermana ___ casada. | estar | está | SE | verheiratet sein = estar casado/a."
+      order:
+        - "Mi hermano es alto y tiene los ojos verdes. | Mein Bruder ist groß und hat grüne Augen. | ORD | Augenfarbe mit tener: tiene los ojos …"
+    role:
+      - say: "¡Qué foto bonita! ¿Quién es? | Was für ein schönes Foto! Wer ist das?"
+      - type: Sag, dass das deine Familie ist.
+        acc: ["familia"]
+        model: Es mi familia.
+        hint: meine Familie = mi familia
+      - say: "¿Y este hombre alto? | Und dieser große Mann?"
+      - choice: Das ist dein Vater.
+        o:
+          - "+Es mi padre."
+          - "Está mi padre. | Wer jemand ist → ser: es mi padre. | SE"
+          - "Es mi madre. | madre = Mutter, padre = Vater. | LEX"
+      - say: "¿Y cómo es? | Und wie ist er?"
+      - type: Beschreibe ihn als ruhig und nett.
+        acc: ["tranquilo", "simpatico"]
+        model: Es muy tranquilo y simpático.
+        hint: ruhig = tranquilo, nett = simpático
+      - say: "¿Tienes hermanos? | Hast du Geschwister?"
+      - type: Sag, dass du eine Schwester hast und sie verheiratet ist.
+        acc: ["hermana", "casada"]
+        model: Sí, tengo una hermana. Está casada.
+        hint: verheiratet = casada (estar)
+      - say: "¿Y el perro? | Und der Hund?"
+      - type: Sag, dass der Hund Max heißt und sehr lustig ist.
+        acc: ["max", "divertido"]
+        model: Se llama Max. Es muy divertido.
+        hint: lustig = divertido
+    test:
+      - say: "¿Quién es la chica de la foto? | Wer ist das Mädchen auf dem Foto?"
+      - type: Sag, dass es deine Cousine ist.
+        acc: ["prima"]
+        model: Es mi prima.
+      - say: "¿Cómo es? | Wie ist sie?"
+      - type: Beschreibe sie (blond, jung, lustig).
+        acc: ["rubia"]
+        model: Es rubia, joven y muy divertida.
+      - say: "¿Y dónde vive? | Und wo wohnt sie?"
+      - type: Sag, dass sie mit ihren Eltern in Berlin wohnt.
+        acc: ["vive con", "berlin"]
+        model: Vive con sus padres en Berlín.
+      - say: "¿Os lleváis bien? | Versteht ihr euch gut?"
+      - type: Sag, dass ihr euch sehr gut versteht.
+        acc: ["llevamos", "bien"]
+        model: Sí, nos llevamos muy bien.
+
+  - n: 8
+    slug: wohnung
+    emoji: "🏠"
+    can: Ich kann meine Wohnung beschreiben und sagen, was wo steht.
+    partner: "👨 Pablo"
+    practice:
+      choice:
+        - "En el salón ___ un sofá. | hay / está | 0 | SE | Etwas Unbestimmtes ist vorhanden → hay."
+        - "El sofá ___ al lado de la ventana. | está / hay | 0 | SE | Ein bestimmtes Ding an einem Ort → está."
+        - "La cocina es ___. | pequeña / pequeño | 0 | KON | la cocina → pequeña."
+        - "Los dormitorios son muy ___. | luminosos / luminosas | 0 | KON | los dormitorios → luminosos."
+      type:
+        - "La lámpara está ___ la mesa. | auf | encima de | PRE | auf = encima de"
+        - "¿___ habitaciones tiene el piso? | wie viele? | cuántas | LEX | las habitaciones → cuántas."
+      order:
+        - "En mi piso hay dos dormitorios y un balcón. | In meiner Wohnung gibt es zwei Schlafzimmer und einen Balkon. | ORD | Mit hay: was es gibt, folgt dem Verb."
+    role:
+      - say: "¿Cómo es tu piso nuevo? | Wie ist deine neue Wohnung?"
+      - type: Sag, dass sie klein, aber sehr hell ist.
+        acc: ["pequeno", "luminoso"]
+        model: Es pequeño, pero muy luminoso.
+        hint: hell = luminoso
+      - say: "¿Cuántas habitaciones tiene? | Wie viele Zimmer hat sie?"
+      - choice: Sie hat zwei Zimmer und eine Küche.
+        o:
+          - "+Hay dos habitaciones y una cocina."
+          - "Están dos habitaciones y una cocina. | Was es gibt → hay. | SE"
+          - "Hay dos habitaciones y un cocina. | la cocina → una cocina. | GEN"
+      - say: "¿Y tienes balcón? | Und hast du einen Balkon?"
+      - type: Sag, dass es einen kleinen Balkon mit Aussicht gibt.
+        acc: ["balcon", "vista"]
+        model: Sí, hay un balcón pequeño con vista.
+        hint: mit Aussicht = con vista
+      - say: "¿Y el alquiler? ¿Es caro? | Und die Miete? Ist sie teuer?"
+      - type: Sag, dass die Miete nicht teuer ist.
+        acc: ["no es caro|barato"]
+        model: No, no es caro.
+        hint: teuer = caro, günstig = barato
+      - say: "¿Vives solo? | Wohnst du allein?"
+      - type: Sag, dass du die Wohnung mit einem Mitbewohner teilst.
+        acc: ["compart\\w*"]
+        model: No, comparto el piso con un compañero.
+        hint: teilen = compartir
+    test:
+      - say: "¿Dónde está tu piso? | Wo ist deine Wohnung?"
+      - type: Sag, dass sie im Zentrum ist, in einem alten Gebäude.
+        acc: ["centro", "edificio"]
+        model: Está en el centro, en un edificio antiguo.
+      - say: "¿Y cómo es el salón? | Und wie ist das Wohnzimmer?"
+      - type: Sag, dass es groß und gemütlich ist.
+        acc: ["grande|amplio", "comodo"]
+        model: Es grande y cómodo.
+      - say: "¿Qué hay en el salón? | Was gibt es im Wohnzimmer?"
+      - type: Nenne zwei Möbel.
+        acc: ["(sofa|mesa|cama|silla|armario|estanteria|sillon|escritorio).*(sofa|mesa|cama|silla|armario|estanteria|sillon|escritorio)"]
+        model: Hay un sofá y una mesa.
+      - say: "¿Es ruidoso? | Ist es laut?"
+      - type: Sag, dass es ruhig ist.
+        acc: ["tranquilo|no es ruidoso"]
+        model: No, es muy tranquilo.

@@ -29,8 +29,8 @@ Schichten, Regeln und "neues Spiel hinzufügen": siehe [ARCHITECTURE.md](ARCHITE
 
 ## Start
 
-Voraussetzung: Docker mit Compose. Für den Aussprache-Dienst zusätzlich NVIDIA-Treiber und das
-NVIDIA Container Toolkit (unter Windows: Docker Desktop mit WSL2 und GPU-Unterstützung).
+Voraussetzung: Git und Docker mit Compose (Windows: Docker Desktop mit WSL2). Eine Grafikkarte
+braucht die App nicht.
 
 ```bash
 sh scripts/setup-secrets.sh   # legt secrets/ und .env an (keine Passwörter in der .env)
@@ -39,8 +39,8 @@ docker compose up -d --build
 docker compose logs backend | grep -A2 Einladungslink
 ```
 
-Den Einladungslink öffnen und dort das Admin-Passwort festlegen (mindestens 10 Zeichen). Danach
-mit `APP_USER` (Standard `admin`) anmelden: http://localhost:3000, Admin unter /admin/.
+Das startet Datenbank, Backend und Frontend. Den Einladungslink öffnen und dort das
+Admin-Passwort festlegen (mindestens 10 Zeichen). Danach mit `APP_USER` (Standard `admin`) anmelden: http://localhost:3000, Admin unter /admin/.
 Der Link gilt 1 Stunde und nur einmal; solange kein Passwort gesetzt ist, steht nach jedem
 Neustart ein frischer Link im Log. Neuer Link, falls nötig:
 `docker compose exec backend python manage.py ensure_user --link`
@@ -67,9 +67,22 @@ Neustart ein frischer Link im Log. Neuer Link, falls nötig:
 - DB-Passwort später ändern: in Postgres `ALTER USER lernapp PASSWORD '…'` und denselben Wert
   in `secrets/postgres_password` schreiben, dann `docker compose up -d`.
 
-Beim Start des Backends laufen automatisch: Migrationen, Cache-Tabelle, Inhaltsimport, Benutzer
-anlegen. Der Aussprache-Dienst lädt beim ersten Start das Modell (mehrere hundert MB) in das
-Volume `hfcache`; danach geht es schnell.
+Beim Start des Backends laufen automatisch: Migrationen, Cache-Tabelle, Inhaltsimport,
+Admin-Konto anlegen.
+
+### Aussprache-Dienst (optional)
+
+Der Dienst für Ausspracheprüfung und Spracherkennung startet nur auf Wunsch:
+
+```bash
+# auf jedem Rechner (CPU)
+docker compose --profile speech up -d --build
+# mit NVIDIA-Karte (Treiber + NVIDIA Container Toolkit nötig)
+docker compose -f docker-compose.yml -f docker-compose.gpu.yml --profile speech up -d --build
+```
+
+Beim ersten Aufruf lädt er die Modelle (etwa 1,5–2 GB) in das Volume `hfcache`.
+Auf der CPU dauert eine Prüfung grob eine Sekunde pro Satz, auf der GPU deutlich weniger.
 
 ## Konten
 

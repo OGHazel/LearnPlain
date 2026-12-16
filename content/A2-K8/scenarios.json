@@ -1,0 +1,717 @@
+{
+ "cl": "A2-K8",
+ "scenarios": [
+  {
+   "id": "A2-K8-S17",
+   "n": 17,
+   "slug": "handyvertrag",
+   "cluster": "A2-K8",
+   "title": "Handyvertrag und SIM",
+   "emoji": "📱",
+   "can": "Ich kann einen Handytarif oder eine SIM-Karte auswählen und Probleme mit dem Handy erklären.",
+   "partner": "🧑 Dependiente",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "tarifa",
+      "tarjeta_sim",
+      "datos",
+      "sin_permanencia",
+      "cargador",
+      "internet",
+      "lento",
+      "el_que",
+      "lo_pron",
+      "permanencia"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Busco una tarifa ___ permanencia.",
+       "o": [
+        "sin",
+        "con"
+       ],
+       "a": 0,
+       "code": "PRE",
+       "why": "ohne Vertragsbindung = sin permanencia."
+      },
+      {
+       "s": "La tarjeta SIM no funciona. ¿Puede comprobar___?",
+       "o": [
+        "lo",
+        "la"
+       ],
+       "a": 1,
+       "code": "PRO",
+       "why": "la tarjeta → la."
+      },
+      {
+       "s": "El cargador que ___ compré no funciona.",
+       "o": [
+        "me",
+        "te"
+       ],
+       "a": 1,
+       "code": "PRO",
+       "why": "Du hast es mir verkauft: … que te compré (ich kaufte dir)."
+      },
+      {
+       "s": "Es la tarifa ___ más me gusta.",
+       "o": [
+        "quien",
+        "que"
+       ],
+       "a": 1,
+       "code": "PRO",
+       "why": "Relativsatz für Dinge: que."
+      }
+     ],
+     "type": [
+      {
+       "s": "Quiero ___ esta tarifa. (abschließen)",
+       "h": "contratar",
+       "a": [
+        "contratar"
+       ],
+       "code": "LEX",
+       "rule": "contratar = abschließen"
+      },
+      {
+       "s": "Necesito ___ el móvil. (aufladen)",
+       "h": "recargar",
+       "a": [
+        "recargar"
+       ],
+       "code": "LEX",
+       "rule": "recargar = aufladen (Guthaben)"
+      }
+     ],
+     "order": [
+      {
+       "es": "¿Cuántos gigas tiene la tarifa?",
+       "w": [
+        "cuántos",
+        "gigas",
+        "tiene",
+        "la",
+        "tarifa"
+       ],
+       "end": "?",
+       "de": "Wie viele Gigabyte hat der Tarif?",
+       "code": "ORD",
+       "tip": "Fragewort zuerst."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "🧑 Dependiente",
+       "es": "¡Hola! ¿En qué le puedo ayudar?",
+       "de": "Hallo! Wie kann ich Ihnen helfen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du eine SIM-Karte mit Daten brauchst.",
+       "acc": [
+        "(?<!\\w)(?:sim)(?!\\w)",
+        "(?<!\\w)(?:datos)(?!\\w)"
+       ],
+       "model": "Necesito una tarjeta SIM con datos.",
+       "hint": "Daten = los datos"
+      },
+      {
+       "who": "🧑 Dependiente",
+       "es": "Tenemos una tarifa de veinte gigas por quince euros al mes.",
+       "de": "Wir haben einen Tarif mit 20 GB für 15 Euro im Monat."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob es ohne Vertragsbindung ist.",
+       "acc": [
+        "(?<!\\w)(?:permanencia)(?!\\w)"
+       ],
+       "model": "¿Es sin permanencia?",
+       "hint": "ohne Bindung = sin permanencia"
+      },
+      {
+       "who": "🧑 Dependiente",
+       "es": "Sí, sin permanencia. ¿La quiere?",
+       "de": "Ja, ohne Bindung. Möchten Sie ihn?"
+      },
+      {
+       "you": "choice",
+       "q": "Du nimmst ihn.",
+       "o": [
+        {
+         "t": "Sí, lo quiero.",
+         "fb": "la tarifa → la.",
+         "code": "PRO"
+        },
+        {
+         "t": "Sí, le quiero.",
+         "fb": "Für Dinge: lo/la, nicht le.",
+         "code": "PRO"
+        },
+        {
+         "t": "Sí, la quiero.",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "🕙",
+       "es": "Una semana después…",
+       "de": "Eine Woche später …"
+      },
+      {
+       "you": "type",
+       "q": "Erkläre, dass das Internet sehr langsam ist.",
+       "acc": [
+        "(?<!\\w)(?:internet)(?!\\w)",
+        "(?<!\\w)(?:lent\\w*)(?!\\w)"
+       ],
+       "model": "El internet va muy lento.",
+       "hint": "langsam = lento"
+      },
+      {
+       "who": "🧑 Dependiente",
+       "es": "¿Puede enseñarme el móvil?",
+       "de": "Können Sie mir das Handy zeigen?"
+      },
+      {
+       "you": "type",
+       "q": "Gib es ihm.",
+       "acc": [
+        "(?<!\\w)(?:aqui)(?!\\w)"
+       ],
+       "model": "Sí, aquí lo tiene.",
+       "hint": "hier haben Sie es = aquí lo tiene"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Sag, dass du den Tarif wechseln möchtest.",
+       "acc": [
+        "(?<!\\w)(?:tarifa)(?!\\w)"
+       ],
+       "model": "Quiero cambiar de tarifa.",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Dependiente",
+       "es": "¿Cuántos datos necesita?",
+       "de": "Wie viele Daten brauchen Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du unbegrenzte Daten möchtest.",
+       "acc": [
+        "(?<!\\w)(?:ilimitad\\w*)(?!\\w)"
+       ],
+       "model": "Datos ilimitados, por favor.",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Dependiente",
+       "es": "Son treinta euros al mes.",
+       "de": "Das sind 30 Euro im Monat."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du jederzeit kündigen kannst.",
+       "acc": [
+        "(?<!\\w)(?:baja)(?!\\w)",
+        "(?<!\\w)(?:cuando|siempre)(?!\\w)"
+       ],
+       "model": "¿Puedo darme de baja cuando quiera?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2-K8-S18",
+   "n": 18,
+   "slug": "post",
+   "cluster": "A2-K8",
+   "title": "Post und Paket",
+   "emoji": "📦",
+   "can": "Ich kann ein Paket aufgeben, eine Sendung abholen und nach dem Versand fragen.",
+   "partner": "👩 Empleada",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "envio",
+      "aviso",
+      "enviar",
+      "recoger",
+      "fragil",
+      "urgente",
+      "nacional",
+      "donde_rel",
+      "carta_certificada",
+      "paquete_correos"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Quiero enviar este paquete ___ Alemania.",
+       "o": [
+        "a",
+        "en"
+       ],
+       "a": 0,
+       "code": "PRE",
+       "why": "senden nach = enviar a."
+      },
+      {
+       "s": "¿El paquete? Se ___ envío mañana.",
+       "o": [
+        "lo",
+        "la"
+       ],
+       "a": 0,
+       "code": "PRO",
+       "why": "se lo = es ihm/ihr (le → se vor lo)."
+      },
+      {
+       "s": "Es un regalo para mi madre. ___ envío mañana.",
+       "o": [
+        "Se lo",
+        "Le lo"
+       ],
+       "a": 0,
+       "code": "PRO",
+       "why": "le + lo → se lo."
+      },
+      {
+       "s": "¿Puede ___ el paquete? Es frágil.",
+       "o": [
+        "embalar",
+        "embala"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "poder + Infinitiv."
+      }
+     ],
+     "type": [
+      {
+       "s": "¿Cuánto cuesta un ___ para Alemania? (Briefmarke)",
+       "h": "Briefmarke",
+       "a": [
+        "sello"
+       ],
+       "code": "LEX",
+       "rule": "el sello = die Briefmarke"
+      },
+      {
+       "s": "Vengo a ___ un paquete. (abholen)",
+       "h": "recoger",
+       "a": [
+        "recoger"
+       ],
+       "code": "LEX",
+       "rule": "recoger = abholen"
+      }
+     ],
+     "order": [
+      {
+       "es": "Quiero enviar este paquete a Alemania.",
+       "w": [
+        "quiero",
+        "enviar",
+        "este",
+        "paquete",
+        "a",
+        "Alemania"
+       ],
+       "end": ".",
+       "de": "Ich möchte dieses Paket nach Deutschland schicken.",
+       "code": "ORD",
+       "tip": "Verb – Objekt – Ziel."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Empleada",
+       "es": "¡Buenos días! ¿Qué necesita?",
+       "de": "Guten Morgen! Was brauchen Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du ein Paket nach Deutschland schicken willst.",
+       "acc": [
+        "(?<!\\w)(?:paquete)(?!\\w)",
+        "(?<!\\w)(?:alemania)(?!\\w)"
+       ],
+       "model": "Quiero enviar un paquete a Alemania.",
+       "hint": "schicken = enviar"
+      },
+      {
+       "who": "👩 Empleada",
+       "es": "¿Nacional o urgente?",
+       "de": "Normal oder Express?"
+      },
+      {
+       "you": "choice",
+       "q": "Du möchtest es per Express schicken.",
+       "o": [
+        {
+         "t": "Nacional, por favor.",
+         "fb": "nacional = Inland. Express = urgente.",
+         "code": "LEX"
+        },
+        {
+         "t": "Internacional, por favor.",
+         "fb": "Gemeint ist die Versandart: urgente = Express.",
+         "code": "LEX"
+        },
+        {
+         "t": "Urgente, por favor.",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Empleada",
+       "es": "Son veinte euros. ¿Quiere seguimiento?",
+       "de": "Das macht 20 Euro. Möchten Sie Sendungsverfolgung?"
+      },
+      {
+       "you": "type",
+       "q": "Sag ja und frag, wann es ankommt.",
+       "acc": [
+        "(?<!\\w)(?:cuando)(?!\\w)",
+        "(?<!\\w)(?:lleg\\w*)(?!\\w)"
+       ],
+       "model": "Sí. ¿Cuándo llega?",
+       "hint": "Wann kommt es an? = ¿Cuándo llega?"
+      },
+      {
+       "who": "👩 Empleada",
+       "es": "En tres días.",
+       "de": "In drei Tagen."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du außerdem ein Paket abholen möchtest und den Abholschein hast.",
+       "acc": [
+        "(?<!\\w)(?:recoger)(?!\\w)",
+        "(?<!\\w)(?:aviso)(?!\\w)"
+       ],
+       "model": "También quiero recoger un paquete. Aquí tengo el aviso.",
+       "hint": "der Abholschein = el aviso"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Sag, dass du einen Brief einschreiben lassen willst.",
+       "acc": [
+        "(?<!\\w)(?:certificad\\w*)(?!\\w)"
+       ],
+       "model": "Quiero enviar una carta certificada.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Empleada",
+       "es": "¿A dónde?",
+       "de": "Wohin?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, nach Berlin.",
+       "acc": [
+        "(?<!\\w)(?:berlin)(?!\\w)"
+       ],
+       "model": "A Berlín, en Alemania.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Empleada",
+       "es": "Son seis euros.",
+       "de": "Das macht sechs Euro."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du mit Karte zahlen kannst.",
+       "acc": [
+        "(?<!\\w)(?:tarjeta)(?!\\w)"
+       ],
+       "model": "¿Puedo pagar con tarjeta?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2-K8-S22",
+   "n": 22,
+   "slug": "friseur",
+   "cluster": "A2-K8",
+   "title": "Friseur",
+   "emoji": "💇",
+   "can": "Ich kann beim Friseur sagen, wie ich meine Haare geschnitten haben möchte.",
+   "partner": "💇 Peluquera",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "puntas",
+      "un_poco_mas_corto",
+      "como_en_la_foto",
+      "igual_que_antes",
+      "arriba",
+      "atras",
+      "peluqueria",
+      "peluquero",
+      "corte",
+      "flequillo"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Quiero ___ el pelo.",
+       "o": [
+        "cortar me",
+        "cortarme"
+       ],
+       "a": 1,
+       "code": "PRO",
+       "why": "sich die Haare schneiden lassen = cortarse el pelo."
+      },
+      {
+       "s": "Un poco más ___, por favor.",
+       "o": [
+        "corto",
+        "corta"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "el pelo → corto."
+      },
+      {
+       "s": "¿Las puntas? Sí, ___ corta un poco, por favor.",
+       "o": [
+        "me las",
+        "me los"
+       ],
+       "a": 0,
+       "code": "PRO",
+       "why": "las puntas → las."
+      },
+      {
+       "s": "Lo quiero ___ en la foto.",
+       "o": [
+        "que",
+        "como"
+       ],
+       "a": 1,
+       "code": "KON",
+       "why": "wie auf dem Foto = como en la foto."
+      }
+     ],
+     "type": [
+      {
+       "s": "Solo las ___, por favor. (Spitzen)",
+       "h": "Spitzen",
+       "a": [
+        "puntas"
+       ],
+       "code": "LEX",
+       "rule": "las puntas = die Spitzen"
+      },
+      {
+       "s": "¿Me ___ el pelo también? (waschen, Sie)",
+       "h": "lavar",
+       "a": [
+        "lava"
+       ],
+       "code": "PER",
+       "rule": "¿Me lava …? = Waschen Sie mir …?"
+      }
+     ],
+     "order": [
+      {
+       "es": "Quiero cortarme el pelo un poco más corto.",
+       "w": [
+        "quiero",
+        "cortarme",
+        "el",
+        "pelo",
+        "un",
+        "poco",
+        "más",
+        "corto"
+       ],
+       "end": ".",
+       "de": "Ich möchte mir die Haare etwas kürzer schneiden lassen.",
+       "code": "ORD",
+       "tip": "Pronomen am Infinitiv: cortarme."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "💇 Peluquera",
+       "es": "¡Hola! ¿Qué te hacemos hoy?",
+       "de": "Hallo! Was machen wir heute?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du dir die Haare schneiden lassen möchtest.",
+       "acc": [
+        "(?<!\\w)(?:cortar\\w*)(?!\\w)",
+        "(?<!\\w)(?:pelo)(?!\\w)"
+       ],
+       "model": "Quiero cortarme el pelo.",
+       "hint": "cortarse el pelo"
+      },
+      {
+       "who": "💇 Peluquera",
+       "es": "¿Cómo lo quieres?",
+       "de": "Wie möchtest du es?"
+      },
+      {
+       "you": "choice",
+       "q": "Etwas kürzer, an den Seiten.",
+       "o": [
+        {
+         "t": "Un poco más largo a los lados.",
+         "fb": "kürzer = más corto.",
+         "code": "LEX"
+        },
+        {
+         "t": "Un poco más corta a los lados.",
+         "fb": "el pelo → corto.",
+         "code": "KON"
+        },
+        {
+         "t": "Un poco más corto a los lados.",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "💇 Peluquera",
+       "es": "¿Y arriba?",
+       "de": "Und oben?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, oben nur die Spitzen.",
+       "acc": [
+        "(?<!\\w)(?:puntas)(?!\\w)"
+       ],
+       "model": "Arriba solo las puntas.",
+       "hint": "die Spitzen = las puntas"
+      },
+      {
+       "who": "💇 Peluquera",
+       "es": "¿Te lavo el pelo?",
+       "de": "Soll ich dir die Haare waschen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag ja, bitte.",
+       "acc": [
+        "(?<!\\w)(?:si)(?!\\w)"
+       ],
+       "model": "Sí, por favor.",
+       "hint": "ja = sí"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Sag, dass du einen Termin beim Friseur hast.",
+       "acc": [
+        "(?<!\\w)(?:cita)(?!\\w)"
+       ],
+       "model": "Hola, tengo cita a las cinco.",
+       "hint": ""
+      },
+      {
+       "who": "💇 Peluquera",
+       "es": "¿Qué te hago?",
+       "de": "Was soll ich machen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du es wie auf dem Foto möchtest.",
+       "acc": [
+        "(?<!\\w)(?:como en la foto)(?!\\w)"
+       ],
+       "model": "Lo quiero como en la foto.",
+       "hint": ""
+      },
+      {
+       "who": "💇 Peluquera",
+       "es": "¿Más corto atrás?",
+       "de": "Hinten kürzer?"
+      },
+      {
+       "you": "type",
+       "q": "Sag nein, hinten gleich wie vorher.",
+       "acc": [
+        "(?<!\\w)(?:igual)(?!\\w)"
+       ],
+       "model": "No, atrás igual que antes.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

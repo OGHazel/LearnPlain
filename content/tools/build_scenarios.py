@@ -1,0 +1,188 @@
+r"""<Cluster>/scenarios.yaml -> scenarios.json
+
+Aufbau eines Szenarios (YAML):
+
+  - n: 2                      # Nummer aus clusters.json
+    slug: cafe
+    emoji: "☕"
+    can: Ich kann im Café bestellen und bezahlen.
+    partner: "🧑‍🍳 Camarero"   # Standard-Sprecher im Rollenspiel
+    practice:                 # Sprachmittel, kurze Übungen
+      choice:  ["Satz mit ___ | Option / Option | Index | CODE | Erklärung", ...]
+      type:    ["Satz mit ___ | Hinweis | Antwort / Variante | CODE | Regel", ...]
+      order:   ["Satz in richtiger Reihenfolge | Deutsch | CODE | Tipp", ...]
+    role:  [Schritt, ...]     # Rollenspiel mit Hilfen
+    test:  [Schritt, ...]     # Generalprobe ohne Auswahl und Tipps
+
+Schritte:
+  - say: "Spanisch | Deutsch"            (optional who: anderer Sprecher)
+  - choice: Aufgabe auf Deutsch       (de: true, wenn die Optionen deutsch sind)
+    o: ["+richtige Antwort", "falsche Antwort | Rückmeldung | CODE", ...]
+  - type: Aufgabe auf Deutsch
+    acc: [regex, ...]     # alle müssen auf die normalisierte Antwort passen
+    model: Musterantwort
+    hint: Tipp (nur im Rollenspiel sichtbar)
+
+Normalisiert = klein, ohne Akzente, ohne Satzzeichen.
+Erkennungsmuster gelten für ganze Wörter: der Builder schreibt jedes Muster als
+(?<!\w)(?:muster)(?!\w). „no“ passt also nicht auf „bueno“. Wortanfänge mit \w* schreiben
+(„reinici\w*“). Die Optionen werden beim Bauen gemischt (fest pro Szenario, damit die
+Ausgabe stabil bleibt); im YAML steht die richtige Option der Übersicht halber vorne. Die Wortliste der Einheit
+„Wörter“ entsteht automatisch: Wörter mit diesem Szenario, die im Szenario vorkommen, zuerst.
+"""
+import json
+import random
+import re
+import sys
+import unicodedata
+import zlib
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def norm(s: str) -> str:
+    s = "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", s)).strip()
+
+
+def split(s, n):
+    parts = [p.strip() for p in str(s).split(" | ")]
+    if len(parts) > n:
+        raise SystemExit(f"zu viele Felder (\" | \" im Text?): {s}")
+    return parts + [""] * (n - len(parts))
+
+
+def need_code(code, where):
+    if not code:
+        raise SystemExit(f"Fehlercode fehlt: {where}")
+    return code
+
+
+def rng_for(key):
+    return random.Random(zlib.crc32(key.encode("utf-8")))
+
+
+def word_rx(rx):
+    return rf"(?<!\w)(?:{rx})(?!\w)"
+
+
+def item_choice(s, key):
+    t, opts, a, code, why = split(s, 5)
+    o = [x.strip() for x in opts.split(" / ")]
+    right = o[int(a or 0)]
+    rng_for(key).shuffle(o)
+    return {"s": t, "o": o, "a": o.index(right), "code": need_code(code, s), "why": why}
+
+
+def item_type(s):
+    t, h, ans, code, rule = split(s, 5)
+    return {"s": t, "h": h, "a": [x.strip() for x in ans.split(" / ")], "code": need_code(code, s), "rule": rule}
+
+
+PUNCT = re.compile(r"^[¿¡\"“(]+|[.,;:!?\"”)…]+$")
+
+
+def names_until(cl):
+    """Eigennamen (texts.json) aller Cluster bis hier: bleiben in den Kacheln großgeschrieben."""
+    clusters = [c["id"] for c in json.load(open(ROOT / "clusters.json", encoding="utf-8"))["clusters"]]
+    out = set()
+    for c in clusters[: clusters.index(cl) + 1]:
+        p = ROOT / c / "texts.json"
+        if p.exists():
+            out |= set(json.load(open(p, encoding="utf-8")).get("names", []))
+    return out
+
+
+def tiles_of(sentence, names):
+    """Wie die Satzpuzzle-Spiele: ohne Satzzeichen, erstes Wort klein (außer Namen),
+    damit Großschreibung und ¿…? die Lösung nicht verraten."""
+    toks = [t for t in (PUNCT.sub("", x) for x in sentence.split()) if t]
+    if toks and toks[0] not in names and not toks[0].isupper() and len(toks[0]) > 1:
+        toks[0] = toks[0][0].lower() + toks[0][1:]
+    return toks
+
+
+def item_order(s, names):
+    t, de, code, tip = split(s, 4)
+    end = t.strip()[-1] if t.strip()[-1:] in (".", "?", "!") else ""
+    return {"es": t, "w": tiles_of(t, names), "end": end, "de": de, "code": need_code(code, s), "tip": tip}
+
+
+def step(x, partner, key):
+    if "say" in x:
+        es, de = split(x["say"], 2)
+        return {"who": x.get("who", partner), "es": es, "de": de}
+    if "choice" in x:
+        opts = []
+        for o in x["o"]:
+            if o.startswith("+"):
+                opts.append({"t": o[1:].strip(), "ok": True})
+            else:
+                t, fb, code = split(o, 3)
+                opts.append({"t": t, "fb": fb, "code": need_code(code, o)})
+        rng_for(key).shuffle(opts)
+        return {"you": "choice", "q": x["choice"], "o": opts, "o_de": bool(x.get("de"))}
+    if "type" in x:
+        return {"you": "type", "q": x["type"], "acc": [word_rx(r) for r in x.get("acc", [])],
+                "model": x["model"], "hint": x.get("hint", "")}
+    raise ValueError(f"unbekannter Schritt: {x}")
+
+
+def words_for(cl, n, texts):
+    """Wörter dieses Szenarios (aus allen Clustern bis hier), die im Szenario vorkommen, zuerst."""
+    clusters = [c["id"] for c in json.load(open(ROOT / "clusters.json", encoding="utf-8"))["clusters"]]
+    pool = []
+    for c in clusters[: clusters.index(cl) + 1]:
+        p = ROOT / c / "words.json"
+        if p.exists():
+            pool += [w for w in json.load(open(p, encoding="utf-8")) if n in w.get("scen", [])]
+    blob = " " + norm(" ".join(texts)) + " "
+    def used(w):
+        core = norm(re.sub(r"\([^)]*\)", "", w["es"]))
+        core = re.sub(r"^(el|la|los|las) ", "", core)
+        return f" {core} " in blob
+    # zuerst Wörter, die im Szenario vorkommen; davon die spezifischen (wenige Szenarien) vorne
+    pool.sort(key=lambda w: (not used(w), len(w.get("scen", [])), w.get("kind") != "core"))
+    return [w["id"] for w in pool[:10]]
+
+
+def build(cl):
+    src = yaml.safe_load(open(ROOT / cl / "scenarios.yaml", encoding="utf-8"))
+    titles = {s["n"]: s["title"] for c in json.load(open(ROOT / "clusters.json", encoding="utf-8"))["clusters"]
+              if c["id"] == cl for s in c["scenarios"]}
+    names = names_until(cl)
+    out = []
+    for sc in src["scenarios"]:
+        n, partner = sc["n"], sc.get("partner", "")
+        if n not in titles:
+            raise SystemExit(f"{cl}: Szenario {n} gehört nicht zu diesem Cluster")
+        pr = sc.get("practice", {})
+        sid = f"{cl}-S{n}"
+        practice = {"choice": [item_choice(x, f"{sid}-p{i}") for i, x in enumerate(pr.get("choice", []))],
+                    "type": [item_type(x) for x in pr.get("type", [])],
+                    "order": [item_order(x, names) for x in pr.get("order", [])]}
+        role = [step(x, partner, f"{sid}-r{i}") for i, x in enumerate(sc.get("role", []))]
+        test = [step(x, partner, f"{sid}-t{i}") for i, x in enumerate(sc.get("test", []))]
+        texts = [s.get("es", "") for s in role + test] + [s.get("model", "") for s in role + test] + \
+                [i["s"] for i in practice["choice"] + practice["type"]] + [i["es"] for i in practice["order"]]
+        out.append({
+            "id": f"{cl}-S{n}", "n": n, "slug": sc["slug"], "cluster": cl, "title": titles[n],
+            "emoji": sc.get("emoji", ""), "can": sc["can"], "partner": partner,
+            "units": [
+                {"kind": "words", "title": "Wörter", "words": words_for(cl, n, texts)},
+                {"kind": "practice", "title": sc.get("practice_title", "Sprachmittel"), **practice},
+                {"kind": "role", "title": "Rollenspiel", "test": False, "steps": role},
+                {"kind": "role", "title": "Generalprobe – ohne Hilfen", "test": True, "steps": test},
+            ],
+        })
+    json.dump({"cl": cl, "scenarios": out}, open(ROOT / cl / "scenarios.json", "w", encoding="utf-8"),
+              ensure_ascii=False, indent=1)
+    print(f"{cl}: {len(out)} Szenarien")
+
+
+if __name__ == "__main__":
+    for cl in sys.argv[1:]:
+        build(cl)

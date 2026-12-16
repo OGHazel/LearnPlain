@@ -1,0 +1,1026 @@
+{
+ "cl": "A2-K6",
+ "scenarios": [
+  {
+   "id": "A2-K6-S13",
+   "n": 13,
+   "slug": "restaurant",
+   "cluster": "A2-K6",
+   "title": "Restaurant und Menú del día",
+   "emoji": "🍽️",
+   "can": "Ich kann im Restaurant das Tagesmenü bestellen, nachfragen und mich beschweren.",
+   "partner": "🧑‍🍳 Camarero",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "menu_del_dia",
+      "postre",
+      "sopa",
+      "ensalada",
+      "copa",
+      "la_cuenta_por_favor",
+      "primer_plato",
+      "segundo_plato",
+      "plato",
+      "bebida"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "De primero, ___ la ensalada.",
+       "o": [
+        "quiere",
+        "quiero"
+       ],
+       "a": 1,
+       "code": "PER",
+       "why": "yo → quiero."
+      },
+      {
+       "s": "¿Qué lleva ___ sopa?",
+       "o": [
+        "el",
+        "la"
+       ],
+       "a": 1,
+       "code": "GEN",
+       "why": "la sopa."
+      },
+      {
+       "s": "La cuenta, ___ favor.",
+       "o": [
+        "por",
+        "para"
+       ],
+       "a": 0,
+       "code": "PP",
+       "why": "Feste Wendung: por favor."
+      },
+      {
+       "s": "La carne está ___.",
+       "o": [
+        "fría",
+        "frío"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "la carne → fría."
+      }
+     ],
+     "type": [
+      {
+       "s": "De ___, el pescado. (Hauptgang)",
+       "h": "Hauptgang",
+       "a": [
+        "segundo"
+       ],
+       "code": "LEX",
+       "rule": "de primero / de segundo / de postre"
+      },
+      {
+       "s": "¿Qué hay de ___?",
+       "h": "Nachtisch",
+       "a": [
+        "postre"
+       ],
+       "code": "LEX",
+       "rule": "el postre = der Nachtisch"
+      }
+     ],
+     "order": [
+      {
+       "es": "De primero quiero la sopa y de segundo el pescado.",
+       "w": [
+        "de",
+        "primero",
+        "quiero",
+        "la",
+        "sopa",
+        "y",
+        "de",
+        "segundo",
+        "el",
+        "pescado"
+       ],
+       "end": ".",
+       "de": "Als Vorspeise möchte ich die Suppe und als Hauptgang den Fisch.",
+       "code": "ORD",
+       "tip": "de primero / de segundo stehen vorne."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "¡Buenas tardes! ¿Ya saben qué van a tomar?",
+       "de": "Guten Tag! Wissen Sie schon, was Sie nehmen?"
+      },
+      {
+       "you": "type",
+       "q": "Frag, was es heute im Tagesmenü gibt.",
+       "acc": [
+        "(?<!\\w)(?:que hay|que tiene|cual es)(?!\\w)",
+        "(?<!\\w)(?:menu)(?!\\w)"
+       ],
+       "model": "¿Qué hay en el menú del día?",
+       "hint": "das Tagesmenü = el menú del día"
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "De primero, sopa o ensalada. De segundo, pollo o pescado.",
+       "de": "Als Vorspeise Suppe oder Salat. Als Hauptgang Hähnchen oder Fisch."
+      },
+      {
+       "you": "choice",
+       "q": "Du nimmst Salat und Fisch.",
+       "o": [
+        {
+         "t": "De segundo, la ensalada, y de primero, el pescado.",
+         "fb": "primero = Vorspeise, segundo = Hauptgang.",
+         "code": "LEX"
+        },
+        {
+         "t": "De primero, el ensalada, y de segundo, la pescado.",
+         "fb": "la ensalada, el pescado.",
+         "code": "GEN"
+        },
+        {
+         "t": "De primero, la ensalada, y de segundo, el pescado.",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "¿Y para beber?",
+       "de": "Und zu trinken?"
+      },
+      {
+       "you": "type",
+       "q": "Bestelle ein Glas Rotwein.",
+       "acc": [
+        "(?<!\\w)(?:vino tinto)(?!\\w)"
+       ],
+       "model": "Una copa de vino tinto, por favor.",
+       "hint": "ein Glas Wein = una copa de vino"
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "Aquí tienen.",
+       "de": "Bitte schön."
+      },
+      {
+       "you": "type",
+       "q": "Sag freundlich, dass der Fisch kalt ist.",
+       "acc": [
+        "(?<!\\w)(?:pescado)(?!\\w)",
+        "(?<!\\w)(?:frio)(?!\\w)"
+       ],
+       "model": "Perdone, el pescado está frío.",
+       "hint": "kalt = frío (estar)"
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "¡Lo siento mucho! Ahora mismo lo cambio.",
+       "de": "Das tut mir sehr leid! Ich tausche ihn sofort aus."
+      },
+      {
+       "you": "type",
+       "q": "Bitte am Ende um die Rechnung.",
+       "acc": [
+        "(?<!\\w)(?:cuenta)(?!\\w)"
+       ],
+       "model": "La cuenta, por favor.",
+       "hint": "die Rechnung = la cuenta"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "¡Hola! ¿Qué van a tomar?",
+       "de": "Hallo! Was nehmen Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Bestelle die Suppe als Vorspeise.",
+       "acc": [
+        "(?<!\\w)(?:sopa)(?!\\w)"
+       ],
+       "model": "De primero, la sopa.",
+       "hint": ""
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "¿Y de segundo?",
+       "de": "Und als Hauptgang?"
+      },
+      {
+       "you": "type",
+       "q": "Frag, was das Hähnchen dabei hat.",
+       "acc": [
+        "(?<!\\w)(?:pollo)(?!\\w)"
+       ],
+       "model": "¿Qué lleva el pollo?",
+       "hint": ""
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "Lleva patatas y verduras.",
+       "de": "Mit Kartoffeln und Gemüse."
+      },
+      {
+       "you": "type",
+       "q": "Nimm das Hähnchen.",
+       "acc": [
+        "(?<!\\w)(?:pollo)(?!\\w)"
+       ],
+       "model": "Entonces, el pollo.",
+       "hint": ""
+      },
+      {
+       "who": "🧑‍🍳 Camarero",
+       "es": "¿Y de postre?",
+       "de": "Und als Nachtisch?"
+      },
+      {
+       "you": "type",
+       "q": "Frag, was es als Nachtisch gibt.",
+       "acc": [
+        "(?<!\\w)(?:postre)(?!\\w)"
+       ],
+       "model": "¿Qué hay de postre?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2-K6-S15",
+   "n": 15,
+   "slug": "arzttermin",
+   "cluster": "A2-K6",
+   "title": "Arzttermin",
+   "emoji": "🩺",
+   "can": "Ich kann einen Arzttermin vereinbaren, Beschwerden schildern und Anweisungen verstehen.",
+   "partner": "👩‍⚕️ Médica",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "cita",
+      "pedir_cita",
+      "boca",
+      "desde_cuando",
+      "salud",
+      "doctora",
+      "consulta",
+      "paciente",
+      "sintoma",
+      "gripe"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Me ___ la espalda desde ayer.",
+       "o": [
+        "duelen",
+        "duele"
+       ],
+       "a": 1,
+       "code": "PER",
+       "why": "la espalda → duele."
+      },
+      {
+       "s": "___ esta pastilla dos veces al día.",
+       "o": [
+        "Tome",
+        "Toma usted"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "Imperativ usted: tome."
+      },
+      {
+       "s": "No ___ café.",
+       "o": [
+        "bebe",
+        "beba"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "verneinter Imperativ usted: no beba."
+      },
+      {
+       "s": "Cuando era niño, ___ mucho.",
+       "o": [
+        "me ponía enfermo",
+        "me puse enfermo siempre"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "Gewohnheit früher → Imperfecto."
+      }
+     ],
+     "type": [
+      {
+       "s": "Quiero pedir ___ con el médico.",
+       "h": "einen Termin",
+       "a": [
+        "cita"
+       ],
+       "code": "LEX",
+       "rule": "la cita = der Termin"
+      },
+      {
+       "s": "___ la boca, por favor. (abrir, usted)",
+       "h": "abrir, Imperativ usted",
+       "a": [
+        "abra"
+       ],
+       "code": "PER",
+       "rule": "-ir → abra"
+      }
+     ],
+     "order": [
+      {
+       "es": "Me duele la cabeza y tengo fiebre desde el lunes.",
+       "w": [
+        "me",
+        "duele",
+        "la",
+        "cabeza",
+        "y",
+        "tengo",
+        "fiebre",
+        "desde",
+        "el",
+        "lunes"
+       ],
+       "end": ".",
+       "de": "Ich habe Kopfschmerzen und seit Montag Fieber.",
+       "code": "ORD",
+       "tip": "Seit = desde."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "📞 Recepcionista",
+       "es": "Centro de salud, buenos días.",
+       "de": "Gesundheitszentrum, guten Tag."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du einen Termin beim Arzt möchtest.",
+       "acc": [
+        "(?<!\\w)(?:cita)(?!\\w)",
+        "(?<!\\w)(?:medico|doctor|consulta)(?!\\w)"
+       ],
+       "model": "Quiero pedir cita con el médico.",
+       "hint": "Termin vereinbaren = pedir cita"
+      },
+      {
+       "who": "📞 Recepcionista",
+       "es": "¿Le va bien mañana a las diez?",
+       "de": "Passt Ihnen morgen um zehn?"
+      },
+      {
+       "you": "type",
+       "q": "Sag zu.",
+       "acc": [
+        "(?<!\\w)(?:si|vale|perfecto|bien)(?!\\w)"
+       ],
+       "model": "Sí, perfecto.",
+       "hint": "ja, perfekt"
+      },
+      {
+       "who": "👩‍⚕️ Médica",
+       "es": "Buenos días. ¿Qué le pasa?",
+       "de": "Guten Tag. Was fehlt Ihnen?"
+      },
+      {
+       "you": "choice",
+       "q": "Du hast seit drei Tagen Rückenschmerzen.",
+       "o": [
+        {
+         "t": "Me duelen la espalda desde hace tres días.",
+         "fb": "la espalda (Singular) → duele.",
+         "code": "PER"
+        },
+        {
+         "t": "Tengo la espalda desde hace tres días.",
+         "fb": "Schmerzen = me duele …",
+         "code": "LEX"
+        },
+        {
+         "t": "Me duele la espalda desde hace tres días.",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩‍⚕️ Médica",
+       "es": "¿Tiene fiebre?",
+       "de": "Haben Sie Fieber?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du kein Fieber hast.",
+       "acc": [
+        "(?<!\\w)(?:no tengo fiebre|sin fiebre)(?!\\w)"
+       ],
+       "model": "No, no tengo fiebre.",
+       "hint": "no tengo …"
+      },
+      {
+       "who": "👩‍⚕️ Médica",
+       "es": "Tome esta pastilla después de comer y no trabaje esta semana.",
+       "de": "Nehmen Sie diese Tablette nach dem Essen und arbeiten Sie diese Woche nicht."
+      },
+      {
+       "you": "choice",
+       "q": "Was sollst du nicht tun?",
+       "o": [
+        {
+         "t": "essen",
+         "fb": "Essen ist erlaubt: después de comer = nach dem Essen.",
+         "code": "LEX"
+        },
+        {
+         "t": "die Tablette nehmen",
+         "fb": "Die Tablette sollst du nehmen.",
+         "code": "LEX"
+        },
+        {
+         "t": "arbeiten",
+         "ok": true
+        }
+       ],
+       "o_de": true
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩‍⚕️ Médica",
+       "es": "Buenos días, ¿qué le pasa?",
+       "de": "Guten Tag, was fehlt Ihnen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du Halsschmerzen und Husten hast.",
+       "acc": [
+        "(?<!\\w)(?:garganta)(?!\\w)",
+        "(?<!\\w)(?:tos)(?!\\w)"
+       ],
+       "model": "Me duele la garganta y tengo tos.",
+       "hint": ""
+      },
+      {
+       "who": "👩‍⚕️ Médica",
+       "es": "¿Desde cuándo?",
+       "de": "Seit wann?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, seit Montag.",
+       "acc": [
+        "(?<!\\w)(?:lunes)(?!\\w)"
+       ],
+       "model": "Desde el lunes.",
+       "hint": ""
+      },
+      {
+       "who": "👩‍⚕️ Médica",
+       "es": "Beba mucha agua y descanse.",
+       "de": "Trinken Sie viel Wasser und ruhen Sie sich aus."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du ein Rezept brauchst.",
+       "acc": [
+        "(?<!\\w)(?:receta)(?!\\w)"
+       ],
+       "model": "¿Necesito una receta?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2-K6-S21",
+   "n": 21,
+   "slug": "kochen",
+   "cluster": "A2-K6",
+   "title": "Zusammen kochen",
+   "emoji": "🥘",
+   "can": "Ich kann beim gemeinsamen Kochen Anweisungen geben und verstehen.",
+   "partner": "👩 Ana",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "pelar",
+      "hervir",
+      "ingrediente",
+      "sarten",
+      "olla",
+      "fuego",
+      "pimienta",
+      "ajo",
+      "harina",
+      "trozo"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "___ la cebolla en trozos pequeños.",
+       "o": [
+        "Corta",
+        "Cortas"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "Imperativ tú: corta."
+      },
+      {
+       "s": "No ___ mucha sal.",
+       "o": [
+        "usas",
+        "uses"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "verneinter Imperativ tú: no uses."
+      },
+      {
+       "s": "Primero ___ el aceite.",
+       "o": [
+        "calientas",
+        "calienta"
+       ],
+       "a": 1,
+       "code": "PER",
+       "why": "Imperativ tú: calienta."
+      },
+      {
+       "s": "Mi abuela siempre ___ los domingos.",
+       "o": [
+        "cocinaba",
+        "cocinó"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "Gewohnheit früher → Imperfecto."
+      }
+     ],
+     "type": [
+      {
+       "s": "___ el agua. (hervir lassen → poner a hervir, tú)",
+       "h": "poner, Imperativ tú",
+       "a": [
+        "pon"
+       ],
+       "code": "PER",
+       "rule": "poner → pon"
+      },
+      {
+       "s": "___ las patatas. (pelar, tú)",
+       "h": "pelar, Imperativ tú",
+       "a": [
+        "pela"
+       ],
+       "code": "PER",
+       "rule": "-ar → -a"
+      }
+     ],
+     "order": [
+      {
+       "es": "Primero corta la cebolla y luego pon el aceite.",
+       "w": [
+        "primero",
+        "corta",
+        "la",
+        "cebolla",
+        "y",
+        "luego",
+        "pon",
+        "el",
+        "aceite"
+       ],
+       "end": ".",
+       "de": "Schneide zuerst die Zwiebel und gib dann das Öl hinein.",
+       "code": "ORD",
+       "tip": "Primero … luego … = zuerst … dann …"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Ana",
+       "es": "¡Vamos a hacer una tortilla! ¿Me ayudas?",
+       "de": "Wir machen eine Tortilla! Hilfst du mir?"
+      },
+      {
+       "you": "type",
+       "q": "Sag ja und frag, was du machen sollst.",
+       "acc": [
+        "(?<!\\w)(?:que hago|que tengo que hacer)(?!\\w)"
+       ],
+       "model": "¡Sí! ¿Qué hago?",
+       "hint": "Was mache ich? = ¿Qué hago?"
+      },
+      {
+       "who": "👩 Ana",
+       "es": "Pela las patatas y córtalas en trozos pequeños.",
+       "de": "Schäl die Kartoffeln und schneide sie in kleine Stücke."
+      },
+      {
+       "you": "choice",
+       "q": "Was sollst du tun?",
+       "o": [
+        {
+         "t": "Kartoffeln schälen und klein schneiden",
+         "ok": true
+        },
+        {
+         "t": "Zwiebeln schälen",
+         "fb": "patatas = Kartoffeln.",
+         "code": "LEX"
+        },
+        {
+         "t": "Kartoffeln kochen",
+         "fb": "pela = schäl, corta = schneide.",
+         "code": "LEX"
+        }
+       ],
+       "o_de": true
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du auch die Zwiebel schneiden sollst.",
+       "acc": [
+        "(?<!\\w)(?:cebolla)(?!\\w)"
+       ],
+       "model": "¿Corto también la cebolla?",
+       "hint": "die Zwiebel = la cebolla"
+      },
+      {
+       "who": "👩 Ana",
+       "es": "Sí. Y no uses mucho aceite.",
+       "de": "Ja. Und nimm nicht viel Öl."
+      },
+      {
+       "you": "type",
+       "q": "Sag ihr, sie soll die Eier holen.",
+       "acc": [
+        "(?<!\\w)(?:huevos)(?!\\w)"
+       ],
+       "model": "Y tú, busca los huevos.",
+       "hint": "suchen, holen = buscar → busca"
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¡Ya está! Mi abuela siempre la hacía así.",
+       "de": "Fertig! Meine Oma hat sie immer so gemacht."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass sie sehr gut ist.",
+       "acc": [
+        "(?<!\\w)(?:buena)(?!\\w)"
+       ],
+       "model": "¡Está muy buena!",
+       "hint": "lecker = buena (mit estar)"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Ana",
+       "es": "¿Qué hacemos primero?",
+       "de": "Was machen wir zuerst?"
+      },
+      {
+       "you": "type",
+       "q": "Sag ihr, sie soll das Öl erhitzen.",
+       "acc": [
+        "(?<!\\w)(?:calienta)(?!\\w)",
+        "(?<!\\w)(?:aceite)(?!\\w)"
+       ],
+       "model": "Calienta el aceite.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¿Y luego?",
+       "de": "Und dann?"
+      },
+      {
+       "you": "type",
+       "q": "Sag ihr, sie soll die Kartoffeln hineingeben.",
+       "acc": [
+        "(?<!\\w)(?:pon|echa)(?!\\w)",
+        "(?<!\\w)(?:patatas)(?!\\w)"
+       ],
+       "model": "Pon las patatas.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¿Cuánta sal?",
+       "de": "Wie viel Salz?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, nicht viel Salz.",
+       "acc": [
+        "(?<!\\w)(?:no)(?!\\w)",
+        "(?<!\\w)(?:sal)(?!\\w)"
+       ],
+       "model": "No uses mucha sal.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2-K6-S24",
+   "n": 24,
+   "slug": "kindheit",
+   "cluster": "A2-K6",
+   "title": "Kindheit und Lebenslauf",
+   "emoji": "🧸",
+   "can": "Ich kann von meiner Kindheit erzählen und wichtige Stationen meines Lebenslaufs nennen.",
+   "partner": "👨 Pablo",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "universidad",
+      "cuando_era_nino",
+      "infancia",
+      "de_pequeno",
+      "colegio",
+      "escuela",
+      "instituto",
+      "carrera",
+      "titulo",
+      "recuerdo"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Cuando ___ pequeño, vivía en un pueblo.",
+       "o": [
+        "fui",
+        "era"
+       ],
+       "a": 1,
+       "code": "TEM",
+       "why": "Beschreibung früher → Imperfecto: era."
+      },
+      {
+       "s": "En 2015 ___ a Berlín.",
+       "o": [
+        "me mudaba",
+        "me mudé"
+       ],
+       "a": 1,
+       "code": "TEM",
+       "why": "einmaliges Ereignis mit Jahr → Indefinido."
+      },
+      {
+       "s": "De niño ___ al fútbol cada tarde.",
+       "o": [
+        "jugaba",
+        "jugué"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "Gewohnheit → Imperfecto."
+      },
+      {
+       "s": "Mis abuelos ___ una casa con jardín.",
+       "o": [
+        "tenían",
+        "tuvieron"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "Zustand früher → Imperfecto."
+      }
+     ],
+     "type": [
+      {
+       "s": "Cuando era niño, ___ mucho. (leer, yo, Imperfecto)",
+       "h": "leer, yo, Imperfecto",
+       "a": [
+        "leía"
+       ],
+       "code": "TEM",
+       "rule": "-er → -ía"
+      },
+      {
+       "s": "En 2010 ___ la universidad. (terminar, yo, Indefinido)",
+       "h": "terminar, yo, Indefinido",
+       "a": [
+        "terminé"
+       ],
+       "code": "TEM",
+       "rule": "-ar → -é"
+      }
+     ],
+     "order": [
+      {
+       "es": "Cuando era pequeño vivía con mis abuelos.",
+       "w": [
+        "cuando",
+        "era",
+        "pequeño",
+        "vivía",
+        "con",
+        "mis",
+        "abuelos"
+       ],
+       "end": ".",
+       "de": "Als ich klein war, wohnte ich bei meinen Großeltern.",
+       "code": "ORD",
+       "tip": "Hintergrund im Imperfecto."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨 Pablo",
+       "es": "¿Dónde vivías cuando eras niño?",
+       "de": "Wo hast du als Kind gewohnt?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du in einem kleinen Dorf gewohnt hast.",
+       "acc": [
+        "(?<!\\w)(?:vivia)(?!\\w)",
+        "(?<!\\w)(?:pueblo)(?!\\w)"
+       ],
+       "model": "Vivía en un pueblo pequeño.",
+       "hint": "ich wohnte = vivía, das Dorf = el pueblo"
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Y qué hacías por las tardes?",
+       "de": "Und was hast du nachmittags gemacht?"
+      },
+      {
+       "you": "choice",
+       "q": "Du hast jeden Nachmittag Fußball gespielt.",
+       "o": [
+        {
+         "t": "Jugaba al fútbol cada tarde.",
+         "ok": true
+        },
+        {
+         "t": "Juego al fútbol cada tarde.",
+         "fb": "Das ist Gegenwart. Früher → jugaba.",
+         "code": "TEM"
+        },
+        {
+         "t": "Jugué al fútbol cada tarde.",
+         "fb": "Gewohnheit → Imperfecto: jugaba.",
+         "code": "TEM"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Y cuándo llegaste a Berlín?",
+       "de": "Und wann bist du nach Berlin gekommen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du 2015 nach Berlin gezogen bist.",
+       "acc": [
+        "(?<!\\w)(?:mude|llegue|vivo|vine)(?!\\w)",
+        "(?<!\\w)(?:2015)(?!\\w)"
+       ],
+       "model": "Me mudé a Berlín en 2015.",
+       "hint": "ich zog um = me mudé"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du dort studiert und gearbeitet hast.",
+       "acc": [
+        "(?<!\\w)(?:estudie)(?!\\w)"
+       ],
+       "model": "Allí estudié y trabajé.",
+       "hint": "ich studierte = estudié"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👨 Pablo",
+       "es": "¿Cómo eras de niño?",
+       "de": "Wie warst du als Kind?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du sehr ruhig warst.",
+       "acc": [
+        "(?<!\\w)(?:era)(?!\\w)",
+        "(?<!\\w)(?:tranquilo)(?!\\w)"
+       ],
+       "model": "Era muy tranquilo.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Tenías un perro o un gato?",
+       "de": "Hattest du einen Hund oder eine Katze?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du einen Hund hattest.",
+       "acc": [
+        "(?<!\\w)(?:tenia)(?!\\w)",
+        "(?<!\\w)(?:perro)(?!\\w)"
+       ],
+       "model": "Sí, tenía un perro.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Y cuándo empezaste a trabajar?",
+       "de": "Und wann hast du angefangen zu arbeiten?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, 2018.",
+       "acc": [
+        "(?<!\\w)(?:empece|2018)(?!\\w)"
+       ],
+       "model": "Empecé a trabajar en 2018.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

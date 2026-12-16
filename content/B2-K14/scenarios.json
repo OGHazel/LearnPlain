@@ -1,0 +1,899 @@
+{
+ "cl": "B2-K14",
+ "scenarios": [
+  {
+   "id": "B2-K14-S42",
+   "n": 42,
+   "slug": "konflikt-team",
+   "cluster": "B2-K14",
+   "title": "Konflikt im Team",
+   "emoji": "⚡",
+   "can": "Ich kann einen Konflikt im Team ansprechen, Kritik sachlich äußern und eine Lösung vorschlagen.",
+   "partner": "👨 Colega",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "carga_de_trabajo",
+      "tenso",
+      "malentendido",
+      "tension_equipo",
+      "enfrentamiento",
+      "critica",
+      "reproche",
+      "reprochar",
+      "culpar",
+      "acusar"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Me molesta que siempre ___ tarde a las reuniones.",
+       "o": [
+        "llegues",
+        "llegas"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Gefühl + que → Subjuntivo."
+      },
+      {
+       "s": "No es que no ___ tu trabajo, pero…",
+       "o": [
+        "valoro",
+        "valore"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "no es que + Subjuntivo."
+      },
+      {
+       "s": "Habría sido mejor que me lo ___ antes.",
+       "o": [
+        "dices",
+        "dijeras"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "habría sido mejor que + Imperf. Subj."
+      },
+      {
+       "s": "Creo que hay un ___.",
+       "o": [
+        "malentendidos",
+        "malentendido"
+       ],
+       "a": 1,
+       "code": "LEX",
+       "why": "el malentendido = das Missverständnis."
+      }
+     ],
+     "type": [
+      {
+       "s": "Tenemos mucha ___ de trabajo. (Last)",
+       "h": "Last",
+       "a": [
+        "carga"
+       ],
+       "code": "LEX",
+       "rule": "la carga de trabajo = die Arbeitslast"
+      },
+      {
+       "s": "Te pido ___ si te he molestado. (Entschuldigung)",
+       "h": "Entschuldigung",
+       "a": [
+        "disculpas"
+       ],
+       "code": "LEX",
+       "rule": "pedir disculpas"
+      }
+     ],
+     "order": [
+      {
+       "es": "No es que no crea en ti, pero necesito más información.",
+       "w": [
+        "no",
+        "es",
+        "que",
+        "no",
+        "crea",
+        "en",
+        "ti",
+        "pero",
+        "necesito",
+        "más",
+        "información"
+       ],
+       "end": ".",
+       "de": "Es ist nicht so, dass ich nicht an dich glaube, aber ich brauche mehr Informationen.",
+       "code": "ORD",
+       "tip": "no es que + Subjuntivo, pero …"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨 Colega",
+       "es": "¿Querías hablar conmigo?",
+       "de": "Wolltest du mit mir reden?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du über den Bericht von gestern reden möchtest.",
+       "acc": [
+        "(?<!\\w)(?:informe)(?!\\w)"
+       ],
+       "model": "Sí, quería hablar del informe de ayer.",
+       "hint": "der Bericht = el informe"
+      },
+      {
+       "who": "👨 Colega",
+       "es": "¿Qué le pasa al informe?",
+       "de": "Was ist mit dem Bericht?"
+      },
+      {
+       "you": "choice",
+       "q": "Sag sachlich, dass es dich stört, dass er ihn ohne deine Daten geschickt hat.",
+       "o": [
+        {
+         "t": "Me molesta que lo enviaras sin mis datos.",
+         "ok": true
+        },
+        {
+         "t": "Me molesta que lo enviaste sin mis datos.",
+         "fb": "Gefühl + que → Subjuntivo: enviaras.",
+         "code": "MOD"
+        },
+        {
+         "t": "Me molesto que lo enviaras sin mis datos.",
+         "fb": "molestar wie gustar: me molesta.",
+         "code": "PRO"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Colega",
+       "es": "Bueno, el jefe lo quería ya y tú no estabas.",
+       "de": "Naja, der Chef wollte ihn sofort und du warst nicht da."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es besser gewesen wäre, wenn er dich angerufen hätte.",
+       "acc": [
+        "(?<!\\w)(?:mejor)(?!\\w)",
+        "(?<!\\w)(?:llamado|llamaras|llamases)(?!\\w)"
+       ],
+       "model": "Habría sido mejor que me hubieras llamado.",
+       "hint": "habría sido mejor que …"
+      },
+      {
+       "who": "👨 Colega",
+       "es": "Tienes razón. Lo siento.",
+       "de": "Du hast recht. Tut mir leid."
+      },
+      {
+       "you": "type",
+       "q": "Schlag vor, dass ihr die Aufgaben künftig besser verteilt.",
+       "acc": [
+        "(?<!\\w)(?:repart\\w*)(?!\\w)"
+       ],
+       "model": "Propongo que repartamos mejor las tareas.",
+       "hint": "verteilen = repartir"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👨 Colega",
+       "es": "Te veo un poco tenso. ¿Todo bien?",
+       "de": "Du wirkst angespannt. Alles gut?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du zu viel Arbeit hast und erschöpft bist.",
+       "acc": [
+        "(?<!\\w)(?:trabajo)(?!\\w)",
+        "(?<!\\w)(?:agotado|cansado)(?!\\w)"
+       ],
+       "model": "Tengo mucha carga de trabajo y estoy agotado.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es nicht so ist, dass du nicht arbeiten willst, aber du Hilfe brauchst.",
+       "acc": [
+        "(?<!\\w)(?:no es que)(?!\\w)",
+        "(?<!\\w)(?:ayuda)(?!\\w)"
+       ],
+       "model": "No es que no quiera trabajar, pero necesito ayuda.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2-K14-S43",
+   "n": 43,
+   "slug": "vorstellungsgespraech",
+   "cluster": "B2-K14",
+   "title": "Bewerbung",
+   "emoji": "👔",
+   "can": "Ich kann mich in einem Vorstellungsgespräch präsentieren, Stärken und Schwächen nennen und Fragen stellen.",
+   "partner": "👩 Entrevistadora",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "trayectoria",
+      "punto_debil",
+      "impaciencia",
+      "trabajar_en_equipo",
+      "candidatura",
+      "candidato",
+      "presentarse_a",
+      "carta_de_presentacion",
+      "perfil",
+      "competencias"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Busco un puesto en el que ___ aprender.",
+       "o": [
+        "pueda",
+        "puedo"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Relativsatz mit gesuchtem Merkmal → Subjuntivo."
+      },
+      {
+       "s": "Llevo cinco años ___ en ventas.",
+       "o": [
+        "trabajar",
+        "trabajando"
+       ],
+       "a": 1,
+       "code": "PER",
+       "why": "llevar + Zeit + Gerundio."
+      },
+      {
+       "s": "Mi punto ___ es la impaciencia.",
+       "o": [
+        "débiles",
+        "débil"
+       ],
+       "a": 1,
+       "code": "KON",
+       "why": "Singular: débil."
+      },
+      {
+       "s": "Domino el inglés y ___ un nivel alto de español.",
+       "o": [
+        "soy",
+        "tengo"
+       ],
+       "a": 1,
+       "code": "SE",
+       "why": "tener un nivel."
+      }
+     ],
+     "type": [
+      {
+       "s": "Me gustaría ___ a este puesto. (mich bewerben)",
+       "h": "mich bewerben",
+       "a": [
+        "presentarme"
+       ],
+       "code": "LEX",
+       "rule": "presentarse a = sich bewerben"
+      },
+      {
+       "s": "Hice unas ___ en una empresa alemana. (Praktikum)",
+       "h": "Praktikum",
+       "a": [
+        "prácticas"
+       ],
+       "code": "LEX",
+       "rule": "las prácticas = das Praktikum"
+      }
+     ],
+     "order": [
+      {
+       "es": "Busco una empresa en la que pueda crecer.",
+       "w": [
+        "busco",
+        "una",
+        "empresa",
+        "en",
+        "la",
+        "que",
+        "pueda",
+        "crecer"
+       ],
+       "end": ".",
+       "de": "Ich suche ein Unternehmen, in dem ich wachsen kann.",
+       "code": "ORD",
+       "tip": "en la que + Subjuntivo."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Entrevistadora",
+       "es": "Háblenos un poco de su trayectoria.",
+       "de": "Erzählen Sie uns etwas über Ihren Werdegang."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du seit fünf Jahren als Ingenieur arbeitest.",
+       "acc": [
+        "(?<!\\w)(?:ingeniero)(?!\\w)",
+        "(?<!\\w)(?:cinco anos)(?!\\w)"
+       ],
+       "model": "Llevo cinco años trabajando como ingeniero.",
+       "hint": "llevar + Zeit + Gerundio"
+      },
+      {
+       "who": "👩 Entrevistadora",
+       "es": "¿Por qué quiere cambiar de empresa?",
+       "de": "Warum wollen Sie das Unternehmen wechseln?"
+      },
+      {
+       "you": "choice",
+       "q": "Sag, dass du eine Stelle suchst, in der du mehr Verantwortung übernehmen kannst.",
+       "o": [
+        {
+         "t": "Busco un puesto en el que pueda tener más responsabilidad.",
+         "ok": true
+        },
+        {
+         "t": "Busco un puesto en lo que pueda tener más responsabilidad.",
+         "fb": "el puesto → en el que.",
+         "code": "PRO"
+        },
+        {
+         "t": "Busco un puesto en el que puedo tener más responsabilidad.",
+         "fb": "gesuchtes Merkmal → Subjuntivo: pueda.",
+         "code": "MOD"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Entrevistadora",
+       "es": "¿Cuáles son sus puntos fuertes?",
+       "de": "Was sind Ihre Stärken?"
+      },
+      {
+       "you": "type",
+       "q": "Nenn Teamarbeit und Organisation.",
+       "acc": [
+        "(?<!\\w)(?:equipo)(?!\\w)",
+        "(?<!\\w)(?:organiz\\w*)(?!\\w)"
+       ],
+       "model": "Sé trabajar en equipo y soy muy organizado.",
+       "hint": "im Team = en equipo"
+      },
+      {
+       "who": "👩 Entrevistadora",
+       "es": "¿Y un punto débil?",
+       "de": "Und eine Schwäche?"
+      },
+      {
+       "you": "type",
+       "q": "Nenn Ungeduld als Schwäche und sag, dass du daran arbeitest.",
+       "acc": [
+        "(?<!\\w)(?:impaciencia)(?!\\w)"
+       ],
+       "model": "Mi punto débil es la impaciencia, pero estoy trabajando para mejorar.",
+       "hint": "Ungeduld = la impaciencia"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Entrevistadora",
+       "es": "¿Qué nivel de idiomas tiene?",
+       "de": "Welches Sprachniveau haben Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du Englisch fließend sprichst und gut Spanisch.",
+       "acc": [
+        "(?<!\\w)(?:ingles)(?!\\w)",
+        "(?<!\\w)(?:espanol)(?!\\w)"
+       ],
+       "model": "Domino el inglés y tengo un buen nivel de español.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Entrevistadora",
+       "es": "¿Tiene preguntas para nosotros?",
+       "de": "Haben Sie Fragen an uns?"
+      },
+      {
+       "you": "type",
+       "q": "Frag, wie das Team aussieht, in dem du arbeiten würdest.",
+       "acc": [
+        "(?<!\\w)(?:equipo)(?!\\w)"
+       ],
+       "model": "¿Cómo es el equipo en el que trabajaría?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2-K14-S44",
+   "n": 44,
+   "slug": "elternabend",
+   "cluster": "B2-K14",
+   "title": "Schule und Elternabend",
+   "emoji": "🏫",
+   "can": "Ich kann mit Lehrkräften über die Leistungen eines Kindes sprechen und Unterstützung vereinbaren.",
+   "partner": "👩 Tutora",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "tutoria",
+      "calificaciones",
+      "justificar_la_falta",
+      "actividades_extraescolares",
+      "refuerzo",
+      "centro_educativo",
+      "tutor",
+      "maestro",
+      "profesorado",
+      "consejo_escolar"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Es necesario que Max ___ más en clase.",
+       "o": [
+        "participe",
+        "participa"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "es necesario que + Subjuntivo."
+      },
+      {
+       "s": "Ha faltado a clase ___ estaba enfermo.",
+       "o": [
+        "porque",
+        "por"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "Grund mit Satz → porque."
+      },
+      {
+       "s": "Le sugiero que ___ menos actividades extraescolares.",
+       "o": [
+        "hace",
+        "haga"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "sugerir que + Subjuntivo."
+      },
+      {
+       "s": "Sus calificaciones ___ mejorado.",
+       "o": [
+        "han",
+        "ha"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "las calificaciones → Plural: han."
+      }
+     ],
+     "type": [
+      {
+       "s": "Tengo que ___ la falta de ayer. (entschuldigen)",
+       "h": "entschuldigen",
+       "a": [
+        "justificar"
+       ],
+       "code": "LEX",
+       "rule": "justificar la falta"
+      },
+      {
+       "s": "Pedimos una ___ con la tutora. (Sprechstunde)",
+       "h": "Sprechstunde",
+       "a": [
+        "tutoría"
+       ],
+       "code": "LEX",
+       "rule": "la tutoría"
+      }
+     ],
+     "order": [
+      {
+       "es": "Me preocupa que mi hijo no haga los deberes.",
+       "w": [
+        "me",
+        "preocupa",
+        "que",
+        "mi",
+        "hijo",
+        "no",
+        "haga",
+        "los",
+        "deberes"
+       ],
+       "end": ".",
+       "de": "Mich beunruhigt, dass mein Sohn die Hausaufgaben nicht macht.",
+       "code": "ORD",
+       "tip": "preocupar que + Subjuntivo."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Tutora",
+       "es": "Gracias por venir. Quería hablar del rendimiento de Max.",
+       "de": "Danke fürs Kommen. Ich wollte über Max' Leistungen sprechen."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob es Probleme gibt.",
+       "acc": [
+        "(?<!\\w)(?:problema\\w*)(?!\\w)"
+       ],
+       "model": "¿Hay problemas?",
+       "hint": "Problem = el problema"
+      },
+      {
+       "who": "👩 Tutora",
+       "es": "En inglés va bien, pero en lengua le cuesta.",
+       "de": "In Englisch läuft es gut, aber in Sprache tut er sich schwer."
+      },
+      {
+       "you": "choice",
+       "q": "Sag, dass es dich beunruhigt, dass er nicht genug liest.",
+       "o": [
+        {
+         "t": "Me preocupo que no lea lo suficiente.",
+         "fb": "preocupar wie gustar: me preocupa.",
+         "code": "PRO"
+        },
+        {
+         "t": "Me preocupa que no lee lo suficiente.",
+         "fb": "Gefühl + que → Subjuntivo: lea.",
+         "code": "MOD"
+        },
+        {
+         "t": "Me preocupa que no lea lo suficiente.",
+         "ok": true
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Tutora",
+       "es": "Le sugiero que lea veinte minutos cada día.",
+       "de": "Ich schlage vor, dass er jeden Tag zwanzig Minuten liest."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob die Schule Nachhilfe anbietet.",
+       "acc": [
+        "(?<!\\w)(?:refuerzo|clases|apoyo)(?!\\w)"
+       ],
+       "model": "¿El colegio ofrece clases de refuerzo?",
+       "hint": "Nachhilfe = clases de refuerzo"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass ihr zu Hause mit ihm lesen werdet.",
+       "acc": [
+        "(?<!\\w)(?:casa)(?!\\w)",
+        "(?<!\\w)(?:leer|leeremos)(?!\\w)"
+       ],
+       "model": "En casa vamos a leer con él.",
+       "hint": "zu Hause = en casa"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Tutora",
+       "es": "Max faltó el lunes.",
+       "de": "Max hat am Montag gefehlt."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass er krank war und du die Fehlzeit entschuldigen möchtest.",
+       "acc": [
+        "(?<!\\w)(?:enfermo)(?!\\w)",
+        "(?<!\\w)(?:justificar)(?!\\w)"
+       ],
+       "model": "Estaba enfermo. Quiero justificar la falta.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Bitte um eine Sprechstunde nächste Woche.",
+       "acc": [
+        "(?<!\\w)(?:tutoria|reunion)(?!\\w)"
+       ],
+       "model": "¿Podemos tener una tutoría la semana que viene?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2-K14-S48",
+   "n": 48,
+   "slug": "online-kauf",
+   "cluster": "B2-K14",
+   "title": "Verbraucherrechte",
+   "emoji": "📦",
+   "can": "Ich kann bei Online-Käufen meine Verbraucherrechte durchsetzen und mit dem Kundenservice verhandeln.",
+   "partner": "👨 Atención al cliente",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "desistir",
+      "servicio_posventa",
+      "gastos_de_envio",
+      "transportista",
+      "publicidad",
+      "ley_de_consumo",
+      "garantia_legal",
+      "conformidad",
+      "falta_de_conformidad",
+      "derecho_de_desistimiento"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Según la ley, tengo catorce días para ___.",
+       "o": [
+        "desistir",
+        "desisto"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "para + Infinitiv."
+      },
+      {
+       "s": "Exijo que me ___ el importe.",
+       "o": [
+        "devuelvan",
+        "devuelven"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "exigir que + Subjuntivo."
+      },
+      {
+       "s": "El paquete nunca ___ entregado.",
+       "o": [
+        "estuvo",
+        "fue"
+       ],
+       "a": 1,
+       "code": "SE",
+       "why": "Passiv: ser + Partizip."
+      },
+      {
+       "s": "La publicidad era ___.",
+       "o": [
+        "engañosa",
+        "engañoso"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "la publicidad → engañosa."
+      }
+     ],
+     "type": [
+      {
+       "s": "Tengo derecho de ___. (Widerruf)",
+       "h": "Widerruf",
+       "a": [
+        "desistimiento"
+       ],
+       "code": "LEX",
+       "rule": "el derecho de desistimiento"
+      },
+      {
+       "s": "Los gastos de ___ corren por su cuenta. (Versand)",
+       "h": "Versand",
+       "a": [
+        "envío"
+       ],
+       "code": "LEX",
+       "rule": "los gastos de envío"
+      }
+     ],
+     "order": [
+      {
+       "es": "Exijo que me devuelvan el dinero en un plazo de catorce días.",
+       "w": [
+        "exijo",
+        "que",
+        "me",
+        "devuelvan",
+        "el",
+        "dinero",
+        "en",
+        "un",
+        "plazo",
+        "de",
+        "catorce",
+        "días"
+       ],
+       "end": ".",
+       "de": "Ich verlange, dass Sie mir das Geld innerhalb von vierzehn Tagen zurückzahlen.",
+       "code": "ORD",
+       "tip": "exigir que + Subjuntivo."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨 Atención al cliente",
+       "es": "Servicio posventa, dígame.",
+       "de": "Kundendienst, ich höre."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du vor zwei Wochen etwas bestellt hast und es nie angekommen ist.",
+       "acc": [
+        "(?<!\\w)(?:hace dos semanas)(?!\\w)",
+        "(?<!\\w)(?:llego|llegado)(?!\\w)"
+       ],
+       "model": "Hice un pedido hace dos semanas y nunca llegó.",
+       "hint": "es kam nie an = nunca llegó"
+      },
+      {
+       "who": "👨 Atención al cliente",
+       "es": "Según el transportista, fue entregado el martes.",
+       "de": "Laut Spediteur wurde es am Dienstag zugestellt."
+      },
+      {
+       "you": "choice",
+       "q": "Widersprich und verlange einen Lieferschein mit Unterschrift.",
+       "o": [
+        {
+         "t": "No es verdad. Exijo que me enseñen la albarán.",
+         "fb": "el albarán (maskulin).",
+         "code": "GEN"
+        },
+        {
+         "t": "No es verdad. Exijo que me enseñen el albarán firmado.",
+         "ok": true
+        },
+        {
+         "t": "No es verdad. Exijo que me enseñan el albarán firmado.",
+         "fb": "exigir que + Subjuntivo: enseñen.",
+         "code": "MOD"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Atención al cliente",
+       "es": "Lo comprobaremos. ¿Desea otro envío o el reembolso?",
+       "de": "Wir prüfen das. Möchten Sie eine neue Sendung oder die Erstattung?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du lieber die Erstattung möchtest.",
+       "acc": [
+        "(?<!\\w)(?:reembolso)(?!\\w)"
+       ],
+       "model": "Prefiero el reembolso.",
+       "hint": "lieber = prefiero"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du sonst eine Beschwerde einreichst.",
+       "acc": [
+        "(?<!\\w)(?:reclamacion)(?!\\w)"
+       ],
+       "model": "Si no, presentaré una reclamación.",
+       "hint": "sonst = si no"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Sag, dass das Produkt nicht der Beschreibung entspricht.",
+       "acc": [
+        "(?<!\\w)(?:descripcion)(?!\\w)"
+       ],
+       "model": "El producto no corresponde a la descripción.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Atención al cliente",
+       "es": "¿Qué quiere hacer?",
+       "de": "Was möchten Sie tun?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du vom Kauf zurücktreten willst.",
+       "acc": [
+        "(?<!\\w)(?:desistir|devolver)(?!\\w)"
+       ],
+       "model": "Quiero desistir de la compra.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Frag, wer die Rücksendekosten zahlt.",
+       "acc": [
+        "(?<!\\w)(?:quien paga)(?!\\w)",
+        "(?<!\\w)(?:envio|devolucion)(?!\\w)"
+       ],
+       "model": "¿Quién paga los gastos de envío de la devolución?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

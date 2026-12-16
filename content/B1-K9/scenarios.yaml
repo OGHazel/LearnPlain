@@ -1,0 +1,158 @@
+scenarios:
+  - n: 27
+    slug: behoerdengang
+    emoji: "🏛️"
+    can: Ich kann bei einer Behörde einen Termin wahrnehmen, Unterlagen vorlegen und höflich nachfragen.
+    partner: "👩‍💼 Funcionaria"
+    practice:
+      choice:
+        - "¿___ decirme qué documentos necesito? | Podría / Puedo | 0 | REG | Höfliche Bitte → Condicional: ¿Podría …?"
+        - "Me ___ saber cuándo estará listo. | gustaría / gustará | 0 | MOD | Wunsch höflich → Condicional: me gustaría."
+        - "El certificado ___ listo la semana que viene. | estará / estaría | 0 | TEM | Zukunft → Futuro: estará."
+        - "Tendrá que ___ este formulario. | rellenar / rellena | 0 | PER | tener que + Infinitiv."
+      type:
+        - "¿Me ___ explicar el trámite? (können, Sie, Condicional) | poder, usted, Condicional | podría | MOD | poder → podría"
+        - "Vengo a ___ el empadronamiento. (beantragen) | solicitar | solicitar | LEX | solicitar = beantragen"
+      order:
+        - "¿Podría decirme dónde tengo que firmar? | Könnten Sie mir sagen, wo ich unterschreiben muss? | ORD | Höfliche Frage mit Podría."
+    role:
+      - say: "Buenos días. ¿Tiene cita previa? | Guten Tag. Haben Sie einen Termin?"
+      - type: Sag, dass du einen Termin um zehn hast, für die Anmeldung.
+        acc: ["cita", "empadron\\w*"]
+        model: Sí, tengo cita a las diez para el empadronamiento.
+        hint: die Anmeldung = el empadronamiento
+      - say: "Muy bien. ¿Tiene el pasaporte y el contrato de alquiler? | Sehr gut. Haben Sie den Pass und den Mietvertrag?"
+      - choice: Du hast den Pass, aber den Mietvertrag vergessen.
+        o:
+          - "+Tengo el pasaporte, pero he olvidado el contrato."
+          - "Tengo el pasaporte, pero olvido el contrato. | olvido = ich vergesse (Gegenwart). Passiert ist es schon → he olvidado. | TEM"
+          - "Tengo el pasaporte, pero olvidaba el contrato. | Einmaliges Vergessen → he olvidado. | TEM"
+      - say: "Sin el contrato no puedo hacer el trámite. | Ohne den Vertrag kann ich den Vorgang nicht bearbeiten."
+      - type: Frag höflich, ob du ihn per E-Mail schicken könntest.
+        acc: ["podria", "correo"]
+        model: ¿Podría enviarlo por correo electrónico?
+        hint: könnte ich … = ¿podría …?
+      - say: "No, lo siento. Tendrá que pedir otra cita. | Nein, tut mir leid. Sie müssen einen neuen Termin machen."
+      - type: Frag, wann der nächste freie Termin ist.
+        acc: ["proxim|cuando"]
+        model: ¿Cuándo sería la próxima cita libre?
+        hint: der nächste = el próximo / la próxima
+    test:
+      - say: "Hola, ¿qué necesita? | Hallo, was brauchen Sie?"
+      - type: Sag, dass du die Bescheinigung abholen möchtest.
+        acc: ["certificado"]
+        model: Vengo a recoger el certificado.
+      - say: "Todavía no está listo. Estará el lunes. | Sie ist noch nicht fertig. Am Montag."
+      - type: Frag, ob du sie auch online bekommen könntest.
+        acc: ["podria|internet|online"]
+        model: ¿Podría recibirlo por internet?
+      - say: "Sí, en la sede electrónica. | Ja, über das Onlineportal."
+      - type: Bedanke dich höflich.
+        acc: ["gracias"]
+        model: Muchas gracias por su ayuda.
+
+  - n: 28
+    slug: reparatur
+    emoji: "🔧"
+    can: Ich kann einen Schaden in der Mietwohnung melden, beschreiben und einen Reparaturtermin ausmachen.
+    partner: "👨 Casero"
+    practice:
+      choice:
+        - "El grifo ___ desde hace una semana. | gotea / gotear | 0 | PER | el grifo → gotea."
+        - "¿Podría venir ___ antes posible? | lo / el | 0 | PRO | so schnell wie möglich = lo antes posible."
+        - "El fontanero ___ mañana por la mañana. | vendrá / vendría | 0 | TEM | sichere Zukunft → Futuro."
+        - "Yo en su lugar ___ al técnico. | llamaría / llamaré | 0 | MOD | Ratschlag → Condicional."
+      type:
+        - "Hay una ___ en el techo. (Feuchtigkeit/undichte Stelle) | undichte Stelle | gotera | LEX | la gotera = undichte Stelle im Dach"
+        - "El lavabo está ___. (verstopft) | verstopft | atascado | LEX | atascado = verstopft"
+      order:
+        - "Desde hace una semana no hay agua caliente. | Seit einer Woche gibt es kein warmes Wasser. | ORD | Desde hace + Zeitraum."
+    role:
+      - type: Sag dem Vermieter, dass es seit drei Tagen kein warmes Wasser gibt.
+        acc: ["agua caliente"]
+        model: Hola, desde hace tres días no hay agua caliente.
+        hint: warmes Wasser = agua caliente
+      - say: "Lo siento. ¿Ha revisado la caldera? | Das tut mir leid. Haben Sie den Boiler überprüft?"
+      - choice: Du hast ihn überprüft, er funktioniert nicht.
+        o:
+          - "+Sí, la he revisado, pero no funciona."
+          - "Sí, lo he revisado, pero no funciona. | la caldera → la. | PRO"
+          - "Sí, la revisaré, pero no funciona. | Schon passiert → Perfecto: la he revisado. | TEM"
+      - say: "Mandaré a un técnico. ¿Cuándo le va bien? | Ich schicke einen Techniker. Wann passt es Ihnen?"
+      - type: Sag, dass es lieber so schnell wie möglich sein sollte, am besten morgen.
+        acc: ["lo antes posible|manana"]
+        model: Lo antes posible, mañana si puede.
+        hint: so schnell wie möglich = lo antes posible
+      - say: "El técnico pasará mañana a las nueve. | Der Techniker kommt morgen um neun vorbei."
+      - type: Frag, wer die Reparatur bezahlt.
+        acc: ["quien", "pag\\w*"]
+        model: ¿Quién paga la reparación?
+        hint: wer = quién
+      - say: "Yo me hago cargo, no se preocupe. | Ich übernehme das, keine Sorge."
+    test:
+      - type: Melde, dass die Waschbecken-Abfluss verstopft ist.
+        acc: ["atascad\\w*"]
+        model: El lavabo está atascado.
+      - say: "¿Desde cuándo? | Seit wann?"
+      - type: Sag, seit gestern.
+        acc: ["ayer"]
+        model: Desde ayer.
+      - say: "Llamaré al fontanero. | Ich rufe den Klempner an."
+      - type: Frag, wann er kommen wird.
+        acc: ["cuando", "vendra|viene"]
+        model: ¿Cuándo vendrá?
+      - say: "Pasado mañana. | Übermorgen."
+      - type: Sag höflich, dass es dir lieber früher wäre.
+        acc: ["antes"]
+        model: ¿Podría ser antes, por favor?
+
+  - n: 39
+    slug: kurs
+    emoji: "🎓"
+    can: Ich kann mich über einen Kurs informieren, nach Bedingungen fragen und mich anmelden.
+    partner: "👩 Secretaria"
+    practice:
+      choice:
+        - "Me ___ información sobre el curso intensivo. | gustaría / gustaba | 0 | MOD | höflicher Wunsch → Condicional."
+        - "¿Cuánto ___ el curso? | dura / dure | 0 | PER | el curso → dura."
+        - "Si apruebo, ___ un diploma. | recibiré / recibiría | 0 | TEM | realer Fall → Futuro."
+        - "___ la pena hacer el curso presencial. | Vale / Valer | 0 | PER | valer la pena = sich lohnen: vale la pena."
+      type:
+        - "Quiero ___ en el curso de conversación. (sich einschreiben) | sich einschreiben | inscribirme | PRO | inscribirse → inscribirme"
+        - "¿El curso es presencial o a ___? (Fernkurs) | Fern- | distancia | LEX | a distancia = als Fernkurs"
+      order:
+        - "Me gustaría saber cuánto dura el curso. | Ich würde gern wissen, wie lange der Kurs dauert. | ORD | Indirekte Frage: Fragewort bleibt."
+    role:
+      - say: "Escuela de idiomas, buenos días. | Sprachschule, guten Tag."
+      - type: Sag, dass du gern Informationen über den Konversationskurs hättest.
+        acc: ["gustaria", "informacion"]
+        model: Me gustaría tener información sobre el curso de conversación.
+        hint: ich hätte gern = me gustaría
+      - say: "Hay un grupo de tarde, dos días a la semana. | Es gibt eine Nachmittagsgruppe, zwei Tage pro Woche."
+      - type: Frag, wie lange der Kurs dauert.
+        acc: ["cuanto (tiempo )?dura|duracion"]
+        model: ¿Cuánto dura el curso?
+        hint: dauern = durar
+      - say: "Tres meses. Al final hay un examen oral. | Drei Monate. Am Ende gibt es eine mündliche Prüfung."
+      - choice: Frag, ob man ein Zertifikat bekommt.
+        o:
+          - "+¿Recibiré un diploma si apruebo?"
+          - "¿Recibiría un diploma si apruebo? | realer Fall → Futuro: recibiré. | TEM"
+          - "¿Recibo un diploma si apruebe? | Nach si steht hier Indikativ: si apruebo. | MOD"
+      - say: "Sí, claro. | Ja, natürlich."
+      - type: Sag, dass du dich anmelden möchtest.
+        acc: ["inscrib\\w*|matricul\\w*"]
+        model: Entonces quiero inscribirme.
+        hint: sich anmelden = inscribirse
+    test:
+      - type: Frag, ob es einen Intensivkurs im Sommer gibt.
+        acc: ["intensivo"]
+        model: ¿Hay un curso intensivo en verano?
+      - say: "Sí, en julio, todas las mañanas. | Ja, im Juli, jeden Vormittag."
+      - type: Frag nach dem Preis.
+        acc: ["cuanto|precio"]
+        model: ¿Cuánto cuesta?
+      - say: "Quinientos euros. | Fünfhundert Euro."
+      - type: Sag, dass du es dir überlegen wirst.
+        acc: ["pensar|pensare"]
+        model: Lo pensaré, gracias.
