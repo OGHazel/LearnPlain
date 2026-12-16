@@ -136,7 +136,7 @@ scenarios:
         model: No puedo iniciar sesión.
       - say: "¿Ha probado a reiniciar? | Haben Sie einen Neustart probiert?"
       - type: Sag, dass du es zweimal neu gestartet hast und es immer noch nicht geht.
-        acc: ["reinici", "dos veces"]
+        acc: ["reinici\\w*", "dos veces"]
         model: Lo he reiniciado dos veces y sigue sin funcionar.
 
   - n: 50
@@ -158,7 +158,7 @@ scenarios:
     role:
       - say: "¡Tío! ¿Qué pasa? ¿Te vienes esta noche? | Alter! Was geht? Kommst du heute Abend mit?"
       - type: Frag locker, was geplant ist.
-        acc: ["que"]
+        acc: ["que (hay|plan|planes|pasa|hacemos)"]
         model: ¿Qué hay?
         hint: ¿Qué hay? = Was ist los?
       - say: "Hay un concierto en el barrio. Va a estar guay. | Es gibt ein Konzert im Viertel. Wird cool."
@@ -180,7 +180,7 @@ scenarios:
         model: Fue alucinante.
       - say: "¿Vamos mañana a la playa? | Gehen wir morgen an den Strand?"
       - type: Lehne locker ab – ach was, du musst arbeiten.
-        acc: ["que va", "curr|trabaj"]
+        acc: ["que va", "curr\\w*|trabaj\\w*"]
         model: ¡Qué va! Tengo que currar.
 
   - n: 52
@@ -222,7 +222,7 @@ scenarios:
     test:
       - say: "¿Y qué hago si me pide perdón? | Und was mache ich, wenn er sich entschuldigt?"
       - type: Rate ihr, ihm zu verzeihen.
-        acc: ["perdon"]
+        acc: ["perdon\\w*"]
         model: Yo que tú, lo perdonaría.
       - type: Sag, dass es sich nicht lohnt, Groll zu hegen.
         acc: ["rencor"]

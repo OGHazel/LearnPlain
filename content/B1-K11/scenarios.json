@@ -44,10 +44,10 @@
       {
        "s": "Es importante que ___ a tiempo.",
        "o": [
-        "entreguemos",
-        "entregamos"
+        "entregamos",
+        "entreguemos"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "es importante que + Subjuntivo."
       },
@@ -64,10 +64,10 @@
       {
        "s": "Trabajo ___ casa los viernes.",
        "o": [
-        "desde",
-        "de"
+        "de",
+        "desde"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PRE",
        "why": "von zu Hause = desde casa."
       }
@@ -123,7 +123,7 @@
        "you": "type",
        "q": "Sag, dass es gut läuft, du aber sehr viel Arbeit hast.",
        "acc": [
-        "trabajo"
+        "(?<!\\w)(?:trabajo)(?!\\w)"
        ],
        "model": "Bien, pero tengo mucho trabajo.",
        "hint": "viel Arbeit = mucho trabajo"
@@ -142,14 +142,14 @@
          "ok": true
         },
         {
-         "t": "Sí, necesito que me mandas los datos de ventas.",
-         "fb": "necesito que + Subjuntivo: mandes.",
-         "code": "MOD"
-        },
-        {
          "t": "Sí, necesito mandarme los datos de ventas.",
          "fb": "Jemand anderes soll es tun → que me mandes.",
          "code": "ORD"
+        },
+        {
+         "t": "Sí, necesito que me mandas los datos de ventas.",
+         "fb": "necesito que + Subjuntivo: mandes.",
+         "code": "MOD"
         }
        ],
        "o_de": false
@@ -163,8 +163,8 @@
        "you": "type",
        "q": "Sag, dass es wichtig ist, dass ihr am Freitag liefert.",
        "acc": [
-        "importante",
-        "entreguemos"
+        "(?<!\\w)(?:importante)(?!\\w)",
+        "(?<!\\w)(?:entreguemos)(?!\\w)"
        ],
        "model": "Es importante que entreguemos el viernes.",
        "hint": "es importante que + Subjuntivo"
@@ -178,8 +178,8 @@
        "you": "type",
        "q": "Sag, dass du lieber morgen früher anfängst.",
        "acc": [
-        "prefiero|mejor",
-        "temprano|antes"
+        "(?<!\\w)(?:prefiero|mejor)(?!\\w)",
+        "(?<!\\w)(?:temprano|antes)(?!\\w)"
        ],
        "model": "Prefiero empezar más temprano mañana.",
        "hint": "ich ziehe vor = prefiero"
@@ -200,8 +200,8 @@
        "you": "type",
        "q": "Sag, dass du Gleitzeit hast und freitags von zu Hause arbeitest.",
        "acc": [
-        "flexible",
-        "casa"
+        "(?<!\\w)(?:flexible)(?!\\w)",
+        "(?<!\\w)(?:casa)(?!\\w)"
        ],
        "model": "Tengo horario flexible y los viernes trabajo desde casa.",
        "hint": ""
@@ -215,7 +215,7 @@
        "you": "type",
        "q": "Bitte deinen Chef, dass er dir mehr Zeit gibt.",
        "acc": [
-        "que me de|darme"
+        "(?<!\\w)(?:que me de|darme)(?!\\w)"
        ],
        "model": "Necesito que me dé más tiempo.",
        "hint": ""
@@ -257,30 +257,30 @@
       {
        "s": "No creo que ___ una buena idea.",
        "o": [
-        "sea",
-        "es"
+        "es",
+        "sea"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "no creo que + Subjuntivo."
       },
       {
        "s": "Creo que ___ razón.",
        "o": [
-        "tienes",
-        "tengas"
+        "tengas",
+        "tienes"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "creo que + Indikativ."
       },
       {
        "s": "Dudo que el cliente ___.",
        "o": [
-        "acepte",
-        "acepta"
+        "acepta",
+        "acepte"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "dudar que + Subjuntivo."
       },
@@ -372,7 +372,7 @@
        "you": "type",
        "q": "Begründe, dass das Vertriebsteam neue Kunden bringt.",
        "acc": [
-        "clientes"
+        "(?<!\\w)(?:clientes)(?!\\w)"
        ],
        "model": "Porque el equipo de ventas nos trae nuevos clientes.",
        "hint": "Kunden = clientes"
@@ -386,8 +386,8 @@
        "you": "type",
        "q": "Schlag vor, dass ihr stattdessen die Reisekosten senkt.",
        "acc": [
-        "bajemos|reducir",
-        "viajes|gastos"
+        "(?<!\\w)(?:bajemos|reducir)(?!\\w)",
+        "(?<!\\w)(?:viajes|gastos)(?!\\w)"
        ],
        "model": "Propongo que bajemos los gastos de viajes.",
        "hint": "proponer que + Subjuntivo"
@@ -413,7 +413,7 @@
        "you": "type",
        "q": "Sag, dass du sie gut findest.",
        "acc": [
-        "me parece"
+        "(?<!\\w)(?:me parece)(?!\\w)"
        ],
        "model": "Me parece muy buena.",
        "hint": ""
@@ -427,7 +427,7 @@
        "you": "type",
        "q": "Zweifle daran.",
        "acc": [
-        "dudo que|no creo que"
+        "(?<!\\w)(?:dudo que|no creo que)(?!\\w)"
        ],
        "model": "Dudo que lo cumplamos este año.",
        "hint": ""
@@ -436,7 +436,7 @@
        "you": "type",
        "q": "Sag, dass es wichtig ist, dass alle mitmachen.",
        "acc": [
-        "importante que"
+        "(?<!\\w)(?:importante que)(?!\\w)"
        ],
        "model": "Es importante que todos ayuden.",
        "hint": ""
@@ -498,20 +498,20 @@
       {
        "s": "Te aconsejo que ___ sincero.",
        "o": [
-        "seas",
-        "eres"
+        "eres",
+        "seas"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "aconsejar que + Subjuntivo."
       },
       {
        "s": "No te ___, todo va a salir bien.",
        "o": [
-        "preocupes",
-        "preocupas"
+        "preocupas",
+        "preocupes"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "verneinter Imperativ tú → Subjuntivo."
       }
@@ -567,7 +567,7 @@
        "you": "type",
        "q": "Zeig Mitgefühl und frag, was passiert ist.",
        "acc": [
-        "que ha pasado|que paso"
+        "(?<!\\w)(?:que ha pasado|que paso)(?!\\w)"
        ],
        "model": "Lo siento mucho. ¿Qué ha pasado?",
        "hint": "Was ist passiert? = ¿Qué ha pasado?"
@@ -582,13 +582,13 @@
        "q": "Rate ihm, ehrlich zu sein.",
        "o": [
         {
-         "t": "Te aconsejo que seas sincero con ella.",
-         "ok": true
-        },
-        {
          "t": "Te aconsejo que eres sincero con ella.",
          "fb": "aconsejar que + Subjuntivo: seas.",
          "code": "MOD"
+        },
+        {
+         "t": "Te aconsejo que seas sincero con ella.",
+         "ok": true
         },
         {
          "t": "Te aconsejo que estés sincero con ella.",
@@ -607,8 +607,8 @@
        "you": "type",
        "q": "Sag, an seiner Stelle würdest du sie um Verzeihung bitten.",
        "acc": [
-        "yo que tu|si yo fuera tu",
-        "pediria"
+        "(?<!\\w)(?:yo que tu|si yo fuera tu)(?!\\w)",
+        "(?<!\\w)(?:pediria)(?!\\w)"
        ],
        "model": "Yo que tú, le pediría perdón.",
        "hint": "an deiner Stelle = yo que tú"
@@ -617,7 +617,7 @@
        "you": "type",
        "q": "Mach ihm Mut und sag, dass er auf dich zählen kann.",
        "acc": [
-        "cuenta conmigo|animo"
+        "(?<!\\w)(?:cuenta conmigo|animo)(?!\\w)"
        ],
        "model": "¡Ánimo! Cuenta conmigo.",
        "hint": "Kopf hoch = ánimo"
@@ -638,7 +638,7 @@
        "you": "type",
        "q": "Rate ihm, es zu tun.",
        "acc": [
-        "deberias|yo que tu|te aconsejo"
+        "(?<!\\w)(?:deberias|yo que tu|te aconsejo)(?!\\w)"
        ],
        "model": "Yo que tú, lo aceptaría.",
        "hint": ""
@@ -652,7 +652,7 @@
        "you": "type",
        "q": "Beruhige ihn.",
        "acc": [
-        "no te preocupes"
+        "(?<!\\w)(?:no te preocupes)(?!\\w)"
        ],
        "model": "No te preocupes, todo va a salir bien.",
        "hint": ""

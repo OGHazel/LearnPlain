@@ -48,7 +48,7 @@ scenarios:
         model: Un billete de ida para Valencia, por favor.
       - say: "Muy bien. Son treinta euros. | Sehr gut. Dreißig Euro."
       - type: Frag, wann der nächste Zug fährt.
-        acc: ["proximo|sale"]
+        acc: ["proximo", "tren|sale"]
         model: ¿A qué hora sale el próximo tren?
       - say: "A las once y media, del andén dos. | Um halb zwölf, von Gleis zwei."
       - type: Frag, ob er direkt fährt.
@@ -67,7 +67,7 @@ scenarios:
     practice:
       choice:
         - "El sábado ___ a la playa. | fui / fue | 0 | PER | yo → fui."
-        - "Este fin de semana ___ mucho. | he descansado / descansé ayer | 0 | TEM | este fin de semana → Perfecto."
+        - "Este fin de semana ___ mucho. | he descansado / descansaba | 0 | TEM | abgeschlossen, Zeitraum noch nicht vorbei → Perfecto."
         - "Ayer ___ una película. | vimos / hemos visto | 0 | TEM | ayer → Indefinido."
         - "¿Qué ___ el domingo? | hiciste / hizo | 0 | PER | tú → hiciste."
       type:
@@ -94,7 +94,7 @@ scenarios:
         hint: mit Freunden = con unos amigos
       - say: "¿Y el domingo? | Und am Sonntag?"
       - type: Sag, dass du am Sonntag zu Hause geblieben bist und dich ausgeruht hast.
-        acc: ["casa", "descans"]
+        acc: ["casa", "descans\\w*"]
         model: El domingo me quedé en casa y descansé.
         hint: ich blieb = me quedé, ich ruhte mich aus = descansé
       - type: Frag zurück, was sie gemacht hat.
@@ -112,7 +112,7 @@ scenarios:
         model: Sí, me gustó mucho.
       - say: "¿Y por la noche? | Und abends?"
       - type: Sag, dass du mit Ana zu Abend gegessen hast.
-        acc: ["cen", "ana"]
+        acc: ["cen\\w*", "ana"]
         model: Cené con Ana.
       - type: Frag, was sie am Wochenende gemacht hat.
         acc: ["hiciste"]
@@ -159,7 +159,7 @@ scenarios:
     test:
       - say: "¿Qué tiempo hace hoy en Valencia? | Wie ist das Wetter heute in Valencia?"
       - type: Sag, dass es heiß und sonnig ist.
-        acc: ["calor|sol"]
+        acc: ["calor", "sol"]
         model: Hace calor y hace sol.
       - say: "¿Y ayer? | Und gestern?"
       - type: Sag, dass es gestern bewölkt war.

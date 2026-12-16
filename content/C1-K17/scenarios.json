@@ -44,10 +44,10 @@
       {
        "s": "En caso de que no ___ los documentos, se cerrará la solicitud.",
        "o": [
-        "presente",
-        "presenta"
+        "presenta",
+        "presente"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "en caso de que + Subjuntivo."
       },
@@ -64,10 +64,10 @@
       {
        "s": "Por medio del presente escrito, ___ la renovación del permiso.",
        "o": [
-        "solicito",
-        "solicite"
+        "solicite",
+        "solicito"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "Antrag, Tatsache → Indikativ."
       }
@@ -128,8 +128,8 @@
        "you": "type",
        "q": "Frag, welche Unterlagen genau fehlen.",
        "acc": [
-        "documentos|documentacion",
-        "falta"
+        "(?<!\\w)(?:documentos|documentacion)(?!\\w)",
+        "(?<!\\w)(?:falta\\w*)(?!\\w)"
        ],
        "model": "¿Qué documentos faltan exactamente?",
        "hint": "fehlen = faltar"
@@ -144,10 +144,6 @@
        "q": "Frag, was passiert, falls du sie nicht rechtzeitig einreichen kannst.",
        "o": [
         {
-         "t": "¿Qué pasa en caso de que no pueda presentarlos a tiempo?",
-         "ok": true
-        },
-        {
          "t": "¿Qué pasa en caso de que no puedo presentarlos a tiempo?",
          "fb": "en caso de que + Subjuntivo: pueda.",
          "code": "MOD"
@@ -156,6 +152,10 @@
          "t": "¿Qué pasa en caso que no pueda presentarlos a tiempo?",
          "fb": "en caso de que.",
          "code": "PRE"
+        },
+        {
+         "t": "¿Qué pasa en caso de que no pueda presentarlos a tiempo?",
+         "ok": true
         }
        ],
        "o_de": false
@@ -169,8 +169,8 @@
        "you": "type",
        "q": "Sag, dass du eine Verlängerung der Frist beantragen möchtest.",
        "acc": [
-        "prorroga|ampliacion",
-        "plazo"
+        "(?<!\\w)(?:prorroga|ampliacion)(?!\\w)",
+        "(?<!\\w)(?:plazo)(?!\\w)"
        ],
        "model": "Quisiera solicitar una prórroga del plazo.",
        "hint": "quisiera solicitar"
@@ -179,7 +179,7 @@
        "you": "type",
        "q": "Frag, ob du die Unterlagen elektronisch einreichen kannst.",
        "acc": [
-        "electronic|online|internet"
+        "(?<!\\w)(?:electronic\\w*|online\\w*|internet\\w*)(?!\\w)"
        ],
        "model": "¿Puedo presentar los documentos por vía electrónica?",
        "hint": "elektronisch = por vía electrónica"
@@ -200,8 +200,8 @@
        "you": "type",
        "q": "Beginne ein formelles Schreiben, mit dem du die Verlängerung deiner Aufenthaltserlaubnis beantragst.",
        "acc": [
-        "solicito",
-        "permiso de residencia"
+        "(?<!\\w)(?:solicito)(?!\\w)",
+        "(?<!\\w)(?:permiso de residencia)(?!\\w)"
        ],
        "model": "Por medio del presente escrito, solicito la renovación del permiso de residencia.",
        "hint": ""
@@ -210,8 +210,8 @@
        "you": "type",
        "q": "Schreib, dass du eine beglaubigte Kopie beifügst.",
        "acc": [
-        "adjunto",
-        "compulsada"
+        "(?<!\\w)(?:adjunto)(?!\\w)",
+        "(?<!\\w)(?:compulsada)(?!\\w)"
        ],
        "model": "Adjunto una copia compulsada del pasaporte.",
        "hint": ""
@@ -220,7 +220,7 @@
        "you": "type",
        "q": "Bitte um eine Empfangsbestätigung.",
        "acc": [
-        "acuse de recibo"
+        "(?<!\\w)(?:acuse de recibo)(?!\\w)"
        ],
        "model": "Les ruego que me manden un acuse de recibo.",
        "hint": ""
@@ -262,10 +262,10 @@
       {
        "s": "Que haya correlación no significa que ___ causalidad.",
        "o": [
-        "haya",
-        "hay"
+        "hay",
+        "haya"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "Que + Subjuntivo als Subjekt; no significa que + Subjuntivo."
       },
@@ -354,7 +354,7 @@
        "you": "type",
        "q": "Frag, wie viele Personen an der Studie teilgenommen haben.",
        "acc": [
-        "cuantas personas|cuantos"
+        "(?<!\\w)(?:cuantas personas|cuantos)(?!\\w)"
        ],
        "model": "¿Cuántas personas participaron en el estudio?",
        "hint": "teilnehmen = participar"
@@ -369,8 +369,9 @@
        "q": "Wende ein, dass Korrelation keine Kausalität bedeutet.",
        "o": [
         {
-         "t": "Pero que haya correlación no significa que haya causalidad.",
-         "ok": true
+         "t": "Pero que haya correlación no significa que sea causalidad de.",
+         "fb": "Ohne de; no significa que haya causalidad.",
+         "code": "PRE"
         },
         {
          "t": "Pero que hay correlación no significa que hay causalidad.",
@@ -378,9 +379,8 @@
          "code": "MOD"
         },
         {
-         "t": "Pero que haya correlación no significa que sea causalidad de.",
-         "fb": "Ohne de; no significa que haya causalidad.",
-         "code": "PRE"
+         "t": "Pero que haya correlación no significa que haya causalidad.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -394,7 +394,7 @@
        "you": "type",
        "q": "Frag, ob es eine Kontrollgruppe gab.",
        "acc": [
-        "grupo de control"
+        "(?<!\\w)(?:grupo de control)(?!\\w)"
        ],
        "model": "¿Hubo un grupo de control?",
        "hint": "Kontrollgruppe = grupo de control"
@@ -403,7 +403,7 @@
        "you": "type",
        "q": "Frag, welche Methode sie verwendet haben.",
        "acc": [
-        "metodo|metodologia"
+        "(?<!\\w)(?:metodo|metodologia)(?!\\w)"
        ],
        "model": "¿Qué metodología utilizaron?",
        "hint": "Methodik = la metodología"
@@ -424,8 +424,8 @@
        "you": "type",
        "q": "Sag, dass die Ergebnisse interessant, aber nicht signifikant sind.",
        "acc": [
-        "resultados",
-        "significativ"
+        "(?<!\\w)(?:resultados)(?!\\w)",
+        "(?<!\\w)(?:significativ\\w*)(?!\\w)"
        ],
        "model": "Los resultados son interesantes, pero no son significativos.",
        "hint": ""
@@ -434,8 +434,8 @@
        "you": "type",
        "q": "Gib vorsichtig wieder, dass Kaffee laut Studie das Risiko senken würde.",
        "acc": [
-        "segun",
-        "reduciria"
+        "(?<!\\w)(?:segun)(?!\\w)",
+        "(?<!\\w)(?:reduciria)(?!\\w)"
        ],
        "model": "Según el estudio, el café reduciría el riesgo.",
        "hint": ""
@@ -507,10 +507,10 @@
       {
        "s": "La renta se presenta ___ Hacienda.",
        "o": [
-        "ante",
-        "delante"
+        "delante",
+        "ante"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PRE",
        "why": "ante = vor (Behörde)."
       }
@@ -568,7 +568,7 @@
        "you": "type",
        "q": "Sag, dass du erst seit März in Spanien steuerpflichtig bist.",
        "acc": [
-        "marzo"
+        "(?<!\\w)(?:marzo)(?!\\w)"
        ],
        "model": "Solo desde marzo. Antes trabajaba en Alemania.",
        "hint": "seit März = desde marzo"
@@ -583,10 +583,6 @@
        "q": "Frag, ob du die Miete absetzen kannst.",
        "o": [
         {
-         "t": "¿Puedo desgravar el alquiler?",
-         "ok": true
-        },
-        {
          "t": "¿Puedo desgravarme el alquiler a Hacienda?",
          "fb": "Ohne Pronomen und Behörde: desgravar el alquiler.",
          "code": "PRO"
@@ -595,6 +591,10 @@
          "t": "¿Puedo desgravando el alquiler?",
          "fb": "poder + Infinitiv.",
          "code": "PER"
+        },
+        {
+         "t": "¿Puedo desgravar el alquiler?",
+         "ok": true
         }
        ],
        "o_de": false
@@ -608,8 +608,8 @@
        "you": "type",
        "q": "Frag, welche Ausgaben noch absetzbar sind.",
        "acc": [
-        "gastos",
-        "deducibles|desgrav"
+        "(?<!\\w)(?:gastos)(?!\\w)",
+        "(?<!\\w)(?:deducibles|desgrav)(?!\\w)"
        ],
        "model": "¿Qué otros gastos son deducibles?",
        "hint": "absetzbar = deducible"
@@ -623,8 +623,8 @@
        "you": "type",
        "q": "Sag, dass du hättest mehr sparen können, wenn du die Quittungen aufbewahrt hättest.",
        "acc": [
-        "si hubiera|si hubiese",
-        "habria"
+        "(?<!\\w)(?:si hubiera|si hubiese)(?!\\w)",
+        "(?<!\\w)(?:habria)(?!\\w)"
        ],
        "model": "Si hubiera guardado los recibos, habría podido ahorrar más.",
        "hint": "si + Pluscuamperfecto de subjuntivo"
@@ -640,7 +640,7 @@
        "you": "type",
        "q": "Frag, bis wann die Steuererklärung abgegeben werden muss.",
        "acc": [
-        "hasta cuando|plazo|cuando"
+        "(?<!\\w)(?:hasta cuando|plazo|cuando)(?!\\w)"
        ],
        "model": "¿Hasta cuándo hay que presentar la declaración?",
        "hint": ""
@@ -654,7 +654,7 @@
        "you": "type",
        "q": "Frag, ob es dir passt, eine gemeinsame Erklärung zu machen.",
        "acc": [
-        "conjunta"
+        "(?<!\\w)(?:conjunta)(?!\\w)"
        ],
        "model": "¿Me conviene hacer la declaración conjunta?",
        "hint": ""

@@ -32,14 +32,14 @@
      "title": "Sprachmittel",
      "choice": [
       {
-       "s": "Aunque ___ en la libertad de expresión, tiene límites.",
+       "s": "No es que no ___ en la libertad de expresión, pero tiene límites.",
        "o": [
         "creo",
         "crea"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
-       "why": "aunque + Indikativ bei Tatsache."
+       "why": "no es que + Subjuntivo."
       },
       {
        "s": "Por mucho que lo ___, no estoy de acuerdo.",
@@ -126,7 +126,7 @@
        "you": "type",
        "q": "Räume ein, dass die Meinungsfreiheit grundlegend ist.",
        "acc": [
-        "libertad de expresion"
+        "(?<!\\w)(?:libertad de expresion)(?!\\w)"
        ],
        "model": "Es cierto que la libertad de expresión es fundamental.",
        "hint": "es cierto que = es stimmt, dass"
@@ -140,14 +140,14 @@
          "ok": true
         },
         {
-         "t": "Pero no se trata de que hay censura, sino de responsabilidad.",
-         "fb": "no se trata de que + Subjuntivo: haya.",
-         "code": "MOD"
-        },
-        {
          "t": "Pero no se trata de que haya censura, pero de responsabilidad.",
          "fb": "nicht …, sondern → sino.",
          "code": "KON"
+        },
+        {
+         "t": "Pero no se trata de que hay censura, sino de responsabilidad.",
+         "fb": "no se trata de que + Subjuntivo: haya.",
+         "code": "MOD"
         }
        ],
        "o_de": false
@@ -161,8 +161,8 @@
        "you": "type",
        "q": "Sag, dass die Gesetze die Würde der Menschen schützen müssen.",
        "acc": [
-        "leyes|ley",
-        "dignidad"
+        "(?<!\\w)(?:leyes|ley)(?!\\w)",
+        "(?<!\\w)(?:dignidad)(?!\\w)"
        ],
        "model": "Las leyes tienen que proteger la dignidad de las personas.",
        "hint": "Würde = la dignidad"
@@ -176,11 +176,11 @@
        "you": "type",
        "q": "Gesteh zu, dass sie in einem Punkt recht hat, auch wenn du nicht zustimmst.",
        "acc": [
-        "razon",
-        "aunque"
+        "(?<!\\w)(?:razon)(?!\\w)",
+        "(?<!\\w)(?:aunque)(?!\\w)"
        ],
-       "model": "Aunque no esté de acuerdo, en eso tienes razón.",
-       "hint": "aunque + Subjuntivo"
+       "model": "Aunque no estoy de acuerdo, en eso tienes razón.",
+       "hint": "aunque + Indikativ (Tatsache)"
       }
      ]
     },
@@ -198,8 +198,8 @@
        "you": "type",
        "q": "Nenn Toleranz und Respekt.",
        "acc": [
-        "tolerancia",
-        "respeto"
+        "(?<!\\w)(?:tolerancia)(?!\\w)",
+        "(?<!\\w)(?:respeto)(?!\\w)"
        ],
        "model": "La tolerancia y el respeto.",
        "hint": ""
@@ -208,8 +208,8 @@
        "you": "type",
        "q": "Sag, dass du nicht zustimmst, so oft sie es auch wiederholt.",
        "acc": [
-        "por mucho que",
-        "repitas"
+        "(?<!\\w)(?:por mucho que)(?!\\w)",
+        "(?<!\\w)(?:repitas)(?!\\w)"
        ],
        "model": "Por mucho que lo repitas, no estoy de acuerdo.",
        "hint": ""
@@ -269,12 +269,12 @@
        "why": "vosotros nur in Spanien."
       },
       {
-       "s": "Me sorprendió que en Latinoamérica ___ coger de otra forma.",
+       "s": "Me sorprendió que en algunos países ___ coger de otra forma.",
        "o": [
-        "entendieran",
-        "entendían"
+        "entendían",
+        "entendieran"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "Gefühl in der Vergangenheit + Imperf. Subj."
       },
@@ -345,8 +345,8 @@
        "you": "type",
        "q": "Sag ja, und dass du in Valencia Spanisch gelernt hast.",
        "acc": [
-        "valencia",
-        "aprendi|he aprendido"
+        "(?<!\\w)(?:valencia)(?!\\w)",
+        "(?<!\\w)(?:aprendi|he aprendido)(?!\\w)"
        ],
        "model": "Sí, y aprendí español en Valencia.",
        "hint": "ich lernte = aprendí"
@@ -361,10 +361,6 @@
        "q": "Sag, dass es dich überrascht hat, dass man in Argentinien vos benutzt.",
        "o": [
         {
-         "t": "Me sorprendió que en Argentina se usara vos.",
-         "ok": true
-        },
-        {
          "t": "Me sorprendió que en Argentina se usaba vos.",
          "fb": "Gefühl + que → Subjuntivo: se usara.",
          "code": "MOD"
@@ -373,6 +369,10 @@
          "t": "Me sorprendí que en Argentina se usara vos.",
          "fb": "sorprender wie gustar: me sorprendió.",
          "code": "PRO"
+        },
+        {
+         "t": "Me sorprendió que en Argentina se usara vos.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -386,8 +386,8 @@
        "you": "type",
        "q": "Frag, welche Variante er am leichtesten zu verstehen findet.",
        "acc": [
-        "variante|acento",
-        "facil"
+        "(?<!\\w)(?:variante|acento)(?!\\w)",
+        "(?<!\\w)(?:facil)(?!\\w)"
        ],
        "model": "¿Qué variante te parece más fácil de entender?",
        "hint": "am leichtesten = más fácil"
@@ -401,8 +401,8 @@
        "you": "type",
        "q": "Sag, dass du gern einmal nach Lateinamerika reisen würdest.",
        "acc": [
-        "latinoamerica",
-        "viajar|ir"
+        "(?<!\\w)(?:latinoamerica)(?!\\w)",
+        "(?<!\\w)(?:viajar|ir)(?!\\w)"
        ],
        "model": "Me encantaría viajar a Latinoamérica algún día.",
        "hint": "me encantaría"
@@ -423,8 +423,8 @@
        "you": "type",
        "q": "Sag, dass man in Lateinamerika ustedes statt vosotros benutzt.",
        "acc": [
-        "ustedes",
-        "vosotros"
+        "(?<!\\w)(?:ustedes)(?!\\w)",
+        "(?<!\\w)(?:vosotros)(?!\\w)"
        ],
        "model": "En Latinoamérica se usa ustedes en vez de vosotros.",
        "hint": ""
@@ -433,8 +433,8 @@
        "you": "type",
        "q": "Sag, dass sich auch der Wortschatz und der Akzent unterscheiden.",
        "acc": [
-        "vocabulario|palabras",
-        "acento"
+        "(?<!\\w)(?:vocabulario|palabras)(?!\\w)",
+        "(?<!\\w)(?:acento)(?!\\w)"
        ],
        "model": "También cambian el vocabulario y el acento.",
        "hint": ""
@@ -476,30 +476,30 @@
       {
        "s": "Es una novela que ___ en el realismo mágico.",
        "o": [
-        "se enmarca",
-        "se enmarque"
+        "se enmarque",
+        "se enmarca"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "Tatsache im Relativsatz → Indikativ."
       },
       {
        "s": "Ojalá ___ leído antes a este autor.",
        "o": [
-        "hubiera",
-        "había"
+        "había",
+        "hubiera"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "ojalá + Plusc. Subj. = hätte ich doch."
       },
       {
        "s": "El poema está ___ en sonetos.",
        "o": [
-        "escrito",
-        "escrita"
+        "escrita",
+        "escrito"
        ],
-       "a": 0,
+       "a": 1,
        "code": "KON",
        "why": "el poema → escrito."
       },
@@ -564,8 +564,8 @@
        "you": "type",
        "q": "Sag, dass du einen Roman des magischen Realismus liest.",
        "acc": [
-        "novela",
-        "realismo magico"
+        "(?<!\\w)(?:novela)(?!\\w)",
+        "(?<!\\w)(?:realismo magico)(?!\\w)"
        ],
        "model": "Estoy leyendo una novela del realismo mágico.",
        "hint": "magischer Realismus = realismo mágico"
@@ -580,10 +580,6 @@
        "q": "Sag, dass du wünschtest, du hättest ihn früher gelesen.",
        "o": [
         {
-         "t": "Me encanta. Ojalá la hubiera leído antes.",
-         "ok": true
-        },
-        {
          "t": "Me encanta. Ojalá la había leído antes.",
          "fb": "ojalá + Plusc. Subj.: hubiera.",
          "code": "MOD"
@@ -592,6 +588,10 @@
          "t": "Me encanta. Ojalá lo hubiera leído antes.",
          "fb": "la novela → la.",
          "code": "PRO"
+        },
+        {
+         "t": "Me encanta. Ojalá la hubiera leído antes.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -603,10 +603,10 @@
       },
       {
        "you": "type",
-       "q": "Räum ein, dass der Stil anspruchsvoll ist, aber die Erzählung dich fesselt.",
+       "q": "Räum ein, dass der Stil anspruchsvoll ist, dir die Erzählung aber sehr gefällt.",
        "acc": [
-        "estilo",
-        "aunque|pero"
+        "(?<!\\w)(?:estilo)(?!\\w)",
+        "(?<!\\w)(?:aunque|pero)(?!\\w)"
        ],
        "model": "Es verdad que el estilo es difícil, pero la narrativa me encanta.",
        "hint": "es verdad que …, pero …"
@@ -615,7 +615,7 @@
        "you": "type",
        "q": "Empfiehl ihr ein klassisches Werk des Siglo de Oro.",
        "acc": [
-        "siglo de oro"
+        "(?<!\\w)(?:siglo de oro)(?!\\w)"
        ],
        "model": "Te recomiendo una obra clásica del Siglo de Oro.",
        "hint": "te recomiendo"
@@ -636,8 +636,8 @@
        "you": "type",
        "q": "Sag, dass du Romane der Lyrik vorziehst.",
        "acc": [
-        "novela|narrativa|prosa",
-        "poesia|lirica"
+        "(?<!\\w)(?:novela|narrativa|prosa)(?!\\w)",
+        "(?<!\\w)(?:poesia|lirica)(?!\\w)"
        ],
        "model": "Prefiero la novela a la lírica.",
        "hint": ""
@@ -646,8 +646,8 @@
        "you": "type",
        "q": "Sag, dass es der Autor war, der dir am besten gefallen hat.",
        "acc": [
-        "autor",
-        "gusto|impresion"
+        "(?<!\\w)(?:autor)(?!\\w)",
+        "(?<!\\w)(?:gusto|impresion)(?!\\w)"
        ],
        "model": "Fue el autor que más me gustó.",
        "hint": ""

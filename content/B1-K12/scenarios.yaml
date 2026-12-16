@@ -6,7 +6,7 @@ scenarios:
     partner: "🧑 Encargado"
     practice:
       choice:
-        - "El vendedor me dijo que ___ cambiarlo. | podía / puedo | 0 | TEM | indirekte Rede in der Vergangenheit: puedo → podía."
+        - "El vendedor me dijo que ___ cambiarlo. | podía / pueda | 0 | MOD | decir (Information) + Indikativ: podía."
         - "¿Me lo ___ cambiar? | puede / pueden ustedes | 0 | PER | usted → puede."
         - "Quiero que me ___ el dinero. | devuelvan / devuelven | 0 | MOD | querer que + Subjuntivo."
         - "Lo compré hace una semana, ___ estoy dentro del plazo. | así que / aunque | 0 | LEX | así que = also, deshalb."
@@ -23,7 +23,7 @@ scenarios:
         hint: ich kaufte = compré
       - say: "¿Tiene el ticket? | Haben Sie den Kassenbon?"
       - type: Sag ja und dass du ihn umtauschen möchtest.
-        acc: ["cambiar"]
+        acc: ["cambiar\\w*"]
         model: Sí, aquí lo tiene. Quiero cambiarlo.
         hint: umtauschen = cambiar
       - say: "Lo siento, de este modelo no nos quedan. | Tut mir leid, von diesem Modell haben wir keine mehr."
@@ -57,8 +57,8 @@ scenarios:
     partner: "👩 Ana"
     practice:
       choice:
-        - "El ministro dijo que ___ la ley. | cambiarían / cambiarán ayer | 0 | TEM | indirekte Rede, Vergangenheit: Futuro → Condicional."
-        - "El presidente afirmó que la situación ___ mejorando. | estaba / está ayer | 0 | TEM | indirekte Rede: está → estaba."
+        - "Ayer el ministro anunció que la semana siguiente ___ la ley. | cambiarían / cambiaron | 0 | TEM | Zukunft aus Sicht der Vergangenheit → Condicional."
+        - "El presidente afirmó que la situación ___ mejorando. | estaba / esté | 0 | MOD | afirmar + Indikativ: estaba."
         - "No creo que la noticia ___ verdad. | sea / es | 0 | MOD | no creo que + Subjuntivo."
         - "Según ___ periódico, hay elecciones en mayo. | el / la | 0 | GEN | el periódico."
       type:
@@ -174,13 +174,13 @@ scenarios:
           - "Es importante que todos usar más el transporte público. | Nach que braucht es ein konjugiertes Verb. | PER"
       - say: "Sí, pero en mi barrio no hay carril bici. | Ja, aber in meinem Viertel gibt es keinen Radweg."
       - type: Sag, dass die Stadt mehr Radwege bauen sollte.
-        acc: ["deberia", "carril"]
-        model: El ayuntamiento debería construir más carril bici.
+        acc: ["deberia", "carril|carriles"]
+        model: El ayuntamiento debería construir más carriles bici.
         hint: sollte = debería
     test:
       - say: "¿Qué haces tú por el medio ambiente? | Was tust du für die Umwelt?"
       - type: Sag, dass du kein Plastik kaufst und Taschen wiederverwendest.
-        acc: ["plastico", "reutiliz"]
+        acc: ["plastico", "reutiliz\\w*"]
         model: No compro plástico y reutilizo las bolsas.
       - type: Sag, dass Solarenergie die Zukunft ist.
         acc: ["energia solar"]

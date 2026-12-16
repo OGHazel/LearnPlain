@@ -18,7 +18,7 @@ scenarios:
     role:
       - say: "Aquí tiene el contrato de arrendamiento. La renta es de mil euros. | Hier ist der Mietvertrag. Die Miete beträgt tausend Euro."
       - type: Frag, ob die Nebenkosten inbegriffen sind.
-        acc: ["suministros", "inclu"]
+        acc: ["suministros", "inclu\\w*"]
         model: ¿Los suministros están incluidos?
         hint: inbegriffen = incluido
       - say: "No, no están incluidos. Y la renta se actualiza cada año. | Nein, die zahlt man extra. Und die Miete wird jedes Jahr angepasst."
@@ -41,7 +41,7 @@ scenarios:
     test:
       - say: "¿Tiene dudas sobre el contrato? | Haben Sie Fragen zum Vertrag?"
       - type: Frag, ob der Vertrag verlängert werden kann.
-        acc: ["prorrog|prorroga"]
+        acc: ["prorrog\\w*|prorroga\\w*"]
         model: ¿Se puede prorrogar el contrato?
       - say: "Sí, se prorroga cada año. | Ja, er verlängert sich jährlich."
       - type: Sag, dass du lieber einen Vertrag ohne Bürgschaft hättest.
@@ -81,7 +81,7 @@ scenarios:
           - "Sí, sobre todo me duelo más después de hacer deporte. | doler wie gustar: me duele. | PRO"
       - say: "Vamos a hacer una ecografía. Puede ser una inflamación. | Wir machen einen Ultraschall. Es kann eine Entzündung sein."
       - type: Frag, ob es etwas Chronisches ist.
-        acc: ["cronic"]
+        acc: ["cronic\\w*"]
         model: ¿Es algo crónico?
         hint: chronisch = crónico
       - say: "No lo creo. Le recomiendo fisioterapia. | Glaube ich nicht. Ich empfehle Ihnen Physiotherapie."
@@ -140,11 +140,11 @@ scenarios:
     test:
       - say: "¿Hubo heridos? | Gab es Verletzte?"
       - type: Sag, dass es nur Sachschaden gab.
-        acc: ["dano|danos", "material"]
+        acc: ["dano|danos", "material\\w*"]
         model: No, solo daños materiales.
       - say: "¿Quién tuvo la culpa? | Wer war schuld?"
       - type: Sag, dass der andere Fahrer bei Rot gefahren ist.
-        acc: ["rojo"]
+        acc: ["rojo", "paso|se salto|cruzo"]
         model: El otro conductor pasó en rojo.
       - type: Sag, dass nichts passiert wäre, wenn er gebremst hätte.
         acc: ["si hubiera|si hubiese", "habria"]

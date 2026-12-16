@@ -18,7 +18,7 @@ scenarios:
     role:
       - say: "¡Buenas tardes! ¿Ya saben qué van a tomar? | Guten Tag! Wissen Sie schon, was Sie nehmen?"
       - type: Frag, was es heute im Tagesmenü gibt.
-        acc: ["menu"]
+        acc: ["que hay|que tiene|cual es", "menu"]
         model: ¿Qué hay en el menú del día?
         hint: das Tagesmenü = el menú del día
       - say: "De primero, sopa o ensalada. De segundo, pollo o pescado. | Als Vorspeise Suppe oder Salat. Als Hauptgang Hähnchen oder Fisch."
@@ -34,7 +34,7 @@ scenarios:
         hint: ein Glas Wein = una copa de vino
       - say: "Aquí tienen. | Bitte schön."
       - type: Sag freundlich, dass der Fisch kalt ist.
-        acc: ["frio"]
+        acc: ["pescado", "frio"]
         model: Perdone, el pescado está frío.
         hint: kalt = frío (estar)
       - say: "¡Lo siento mucho! Ahora mismo lo cambio. | Das tut mir sehr leid! Ich tausche ihn sofort aus."
@@ -80,7 +80,7 @@ scenarios:
       - say: "Centro de salud, buenos días. | Gesundheitszentrum, guten Tag."
         who: "📞 Recepcionista"
       - type: Sag, dass du einen Termin beim Arzt möchtest.
-        acc: ["cita"]
+        acc: ["cita", "medico|doctor|consulta"]
         model: Quiero pedir cita con el médico.
         hint: Termin vereinbaren = pedir cita
       - say: "¿Le va bien mañana a las diez? | Passt Ihnen morgen um zehn?"
@@ -97,7 +97,7 @@ scenarios:
           - "Tengo la espalda desde hace tres días. | Schmerzen = me duele … | LEX"
       - say: "¿Tiene fiebre? | Haben Sie Fieber?"
       - type: Sag, dass du kein Fieber hast.
-        acc: ["no"]
+        acc: ["no tengo fiebre|sin fiebre"]
         model: No, no tengo fiebre.
         hint: no tengo …
       - say: "Tome esta pastilla después de comer y no trabaje esta semana. | Nehmen Sie diese Tablette nach dem Essen und arbeiten Sie diese Woche nicht."
@@ -208,7 +208,7 @@ scenarios:
           - "Juego al fútbol cada tarde. | Das ist Gegenwart. Früher → jugaba. | TEM"
       - say: "¿Y cuándo llegaste a Berlín? | Und wann bist du nach Berlin gekommen?"
       - type: Sag, dass du 2015 nach Berlin gezogen bist.
-        acc: ["mude|llegue"]
+        acc: ["mude|llegue|vivo|vine", "2015"]
         model: Me mudé a Berlín en 2015.
         hint: ich zog um = me mudé
       - type: Sag, dass du dort studiert und gearbeitet hast.

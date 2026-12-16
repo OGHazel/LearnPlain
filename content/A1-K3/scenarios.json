@@ -34,20 +34,20 @@
       {
        "s": "Mi hermano ___ alto y moreno.",
        "o": [
-        "es",
-        "está"
+        "está",
+        "es"
        ],
-       "a": 0,
+       "a": 1,
        "code": "SE",
        "why": "Aussehen und Charakter → ser."
       },
       {
        "s": "Hoy mi madre ___ cansada.",
        "o": [
-        "está",
-        "es"
+        "es",
+        "está"
        ],
-       "a": 0,
+       "a": 1,
        "code": "SE",
        "why": "Zustand gerade → estar."
       },
@@ -125,7 +125,7 @@
        "you": "type",
        "q": "Sag, dass das deine Familie ist.",
        "acc": [
-        "familia"
+        "(?<!\\w)(?:familia)(?!\\w)"
        ],
        "model": "Es mi familia.",
        "hint": "meine Familie = mi familia"
@@ -140,13 +140,13 @@
        "q": "Das ist dein Vater.",
        "o": [
         {
-         "t": "Es mi padre.",
-         "ok": true
-        },
-        {
          "t": "Está mi padre.",
          "fb": "Wer jemand ist → ser: es mi padre.",
          "code": "SE"
+        },
+        {
+         "t": "Es mi padre.",
+         "ok": true
         },
         {
          "t": "Es mi madre.",
@@ -165,8 +165,8 @@
        "you": "type",
        "q": "Beschreibe ihn als ruhig und nett.",
        "acc": [
-        "tranquilo",
-        "simpatico"
+        "(?<!\\w)(?:tranquilo)(?!\\w)",
+        "(?<!\\w)(?:simpatico)(?!\\w)"
        ],
        "model": "Es muy tranquilo y simpático.",
        "hint": "ruhig = tranquilo, nett = simpático"
@@ -180,8 +180,8 @@
        "you": "type",
        "q": "Sag, dass du eine Schwester hast und sie verheiratet ist.",
        "acc": [
-        "hermana",
-        "casada"
+        "(?<!\\w)(?:hermana)(?!\\w)",
+        "(?<!\\w)(?:casada)(?!\\w)"
        ],
        "model": "Sí, tengo una hermana. Está casada.",
        "hint": "verheiratet = casada (estar)"
@@ -195,8 +195,8 @@
        "you": "type",
        "q": "Sag, dass der Hund Max heißt und sehr lustig ist.",
        "acc": [
-        "max",
-        "divertido"
+        "(?<!\\w)(?:max)(?!\\w)",
+        "(?<!\\w)(?:divertido)(?!\\w)"
        ],
        "model": "Se llama Max. Es muy divertido.",
        "hint": "lustig = divertido"
@@ -217,7 +217,7 @@
        "you": "type",
        "q": "Sag, dass es deine Cousine ist.",
        "acc": [
-        "prima"
+        "(?<!\\w)(?:prima)(?!\\w)"
        ],
        "model": "Es mi prima.",
        "hint": ""
@@ -231,7 +231,7 @@
        "you": "type",
        "q": "Beschreibe sie (blond, jung, lustig).",
        "acc": [
-        "rubia"
+        "(?<!\\w)(?:rubia)(?!\\w)"
        ],
        "model": "Es rubia, joven y muy divertida.",
        "hint": ""
@@ -245,8 +245,8 @@
        "you": "type",
        "q": "Sag, dass sie mit ihren Eltern in Berlin wohnt.",
        "acc": [
-        "vive con",
-        "berlin"
+        "(?<!\\w)(?:vive con)(?!\\w)",
+        "(?<!\\w)(?:berlin)(?!\\w)"
        ],
        "model": "Vive con sus padres en Berlín.",
        "hint": ""
@@ -260,7 +260,8 @@
        "you": "type",
        "q": "Sag, dass ihr euch sehr gut versteht.",
        "acc": [
-        "bien"
+        "(?<!\\w)(?:llevamos)(?!\\w)",
+        "(?<!\\w)(?:bien)(?!\\w)"
        ],
        "model": "Sí, nos llevamos muy bien.",
        "hint": ""
@@ -302,10 +303,10 @@
       {
        "s": "En el salón ___ un sofá.",
        "o": [
-        "hay",
-        "está"
+        "está",
+        "hay"
        ],
-       "a": 0,
+       "a": 1,
        "code": "SE",
        "why": "Etwas Unbestimmtes ist vorhanden → hay."
       },
@@ -393,8 +394,8 @@
        "you": "type",
        "q": "Sag, dass sie klein, aber sehr hell ist.",
        "acc": [
-        "pequeno",
-        "luminoso"
+        "(?<!\\w)(?:pequeno)(?!\\w)",
+        "(?<!\\w)(?:luminoso)(?!\\w)"
        ],
        "model": "Es pequeño, pero muy luminoso.",
        "hint": "hell = luminoso"
@@ -409,6 +410,11 @@
        "q": "Sie hat zwei Zimmer und eine Küche.",
        "o": [
         {
+         "t": "Hay dos habitaciones y un cocina.",
+         "fb": "la cocina → una cocina.",
+         "code": "GEN"
+        },
+        {
          "t": "Hay dos habitaciones y una cocina.",
          "ok": true
         },
@@ -416,11 +422,6 @@
          "t": "Están dos habitaciones y una cocina.",
          "fb": "Was es gibt → hay.",
          "code": "SE"
-        },
-        {
-         "t": "Hay dos habitaciones y un cocina.",
-         "fb": "la cocina → una cocina.",
-         "code": "GEN"
         }
        ],
        "o_de": false
@@ -434,8 +435,8 @@
        "you": "type",
        "q": "Sag, dass es einen kleinen Balkon mit Aussicht gibt.",
        "acc": [
-        "balcon",
-        "vista"
+        "(?<!\\w)(?:balcon)(?!\\w)",
+        "(?<!\\w)(?:vista)(?!\\w)"
        ],
        "model": "Sí, hay un balcón pequeño con vista.",
        "hint": "mit Aussicht = con vista"
@@ -449,7 +450,7 @@
        "you": "type",
        "q": "Sag, dass die Miete nicht teuer ist.",
        "acc": [
-        "no es caro|barato"
+        "(?<!\\w)(?:no es caro|barato)(?!\\w)"
        ],
        "model": "No, no es caro.",
        "hint": "teuer = caro, günstig = barato"
@@ -463,7 +464,7 @@
        "you": "type",
        "q": "Sag, dass du die Wohnung mit einem Mitbewohner teilst.",
        "acc": [
-        "compart"
+        "(?<!\\w)(?:compart\\w*)(?!\\w)"
        ],
        "model": "No, comparto el piso con un compañero.",
        "hint": "teilen = compartir"
@@ -484,8 +485,8 @@
        "you": "type",
        "q": "Sag, dass sie im Zentrum ist, in einem alten Gebäude.",
        "acc": [
-        "centro",
-        "edificio"
+        "(?<!\\w)(?:centro)(?!\\w)",
+        "(?<!\\w)(?:edificio)(?!\\w)"
        ],
        "model": "Está en el centro, en un edificio antiguo.",
        "hint": ""
@@ -499,8 +500,8 @@
        "you": "type",
        "q": "Sag, dass es groß und gemütlich ist.",
        "acc": [
-        "grande|amplio",
-        "comodo"
+        "(?<!\\w)(?:grande|amplio)(?!\\w)",
+        "(?<!\\w)(?:comodo)(?!\\w)"
        ],
        "model": "Es grande y cómodo.",
        "hint": ""
@@ -514,7 +515,7 @@
        "you": "type",
        "q": "Nenne zwei Möbel.",
        "acc": [
-        "hay"
+        "(?<!\\w)(?:(sofa|mesa|cama|silla|armario|estanteria|sillon|escritorio).*(sofa|mesa|cama|silla|armario|estanteria|sillon|escritorio))(?!\\w)"
        ],
        "model": "Hay un sofá y una mesa.",
        "hint": ""
@@ -528,7 +529,7 @@
        "you": "type",
        "q": "Sag, dass es ruhig ist.",
        "acc": [
-        "tranquilo|no es ruidoso"
+        "(?<!\\w)(?:tranquilo|no es ruidoso)(?!\\w)"
        ],
        "model": "No, es muy tranquilo.",
        "hint": ""

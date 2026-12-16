@@ -19,7 +19,7 @@ scenarios:
     role:
       - say: "¡Hola! Me llamo Lucía. ¿Y tú? | Hallo! Ich heiße Lucía. Und du?"
       - type: Sag deinen Namen.
-        acc: ["(me llamo|soy) \\w"]
+        acc: ["(me llamo|soy) \\w+"]
         model: Me llamo Jonas.
         hint: Ich heiße … = Me llamo …
       - say: "¡Encantada! ¿De dónde eres? | Freut mich! Woher kommst du?"
@@ -41,14 +41,14 @@ scenarios:
           - "Soy un ingeniero. | Bei Berufen fällt un weg: soy ingeniero. | GEN"
       - say: "¡Mucho gusto, Jonas! | Freut mich sehr, Jonas!"
       - type: "Sag: Freut mich!"
-        acc: ["encantad|mucho gusto"]
+        acc: ["encantad\\w*|mucho gusto\\w*"]
         model: ¡Encantado!
         hint: encantado (Mann) / encantada (Frau) oder mucho gusto
     test:
       - say: "¡Buenas tardes! Soy Pablo. ¿Cómo te llamas? | Guten Tag! Ich bin Pablo. Wie heißt du?"
         who: "👨 Pablo"
       - type: Sag deinen Namen.
-        acc: ["(me llamo|soy) \\w"]
+        acc: ["(me llamo|soy) \\w+"]
         model: Me llamo Jonas.
       - say: "¿De dónde eres? | Woher kommst du?"
         who: "👨 Pablo"
@@ -58,7 +58,7 @@ scenarios:
       - say: "¿Y a qué te dedicas? | Und was machst du beruflich?"
         who: "👨 Pablo"
       - type: Sag, dass du Student bist.
-        acc: ["(soy|estudio)"]
+        acc: ["soy estudiante|estudio"]
         model: Soy estudiante.
       - say: "¿Cuántos años tienes? | Wie alt bist du?"
         who: "👨 Pablo"
@@ -68,7 +68,7 @@ scenarios:
       - say: "¡Encantado! | Freut mich!"
         who: "👨 Pablo"
       - type: Antworte höflich.
-        acc: ["encantad|mucho gusto"]
+        acc: ["encantad\\w*|mucho gusto\\w*"]
         model: ¡Encantado!
 
   - n: 2
@@ -122,7 +122,7 @@ scenarios:
     test:
       - say: "¡Buenos días! ¿Qué le pongo? | Guten Morgen! Was darf ich Ihnen bringen?"
       - type: Bestelle einen Tee.
-        acc: ["te\\b"]
+        acc: ["(un|el|quiero|mi|para mi) te|te por favor"]
         model: Un té, por favor.
       - say: "Un té. ¿Algo más? | Einen Tee. Sonst noch etwas?"
       - type: Bestelle für dich ein Wasser.
@@ -130,7 +130,7 @@ scenarios:
         model: Para mí, un agua, por favor.
       - say: "¿Con gas? | Mit Kohlensäure?"
       - type: Sag nein, ohne Kohlensäure.
-        acc: ["no"]
+        acc: ["no", "sin gas"]
         model: No, sin gas, por favor.
       - say: "Muy bien. | Sehr gut."
       - type: Frag, was es kostet.

@@ -44,20 +44,20 @@
       {
        "s": "___ kilo de tomates.",
        "o": [
-        "Medio",
-        "Media"
+        "Media",
+        "Medio"
        ],
-       "a": 0,
+       "a": 1,
        "code": "GEN",
        "why": "el kilo → medio kilo."
       },
       {
        "s": "¿Cuánto ___ las fresas?",
        "o": [
-        "cuestan",
-        "cuesta"
+        "cuesta",
+        "cuestan"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "las fresas (Plural) → cuestan."
       },
@@ -123,7 +123,7 @@
        "you": "type",
        "q": "Bestelle ein Kilo Äpfel.",
        "acc": [
-        "kilo de manzanas"
+        "(?<!\\w)(?:kilo de manzanas)(?!\\w)"
        ],
        "model": "Un kilo de manzanas, por favor.",
        "hint": "un kilo de + Plural"
@@ -138,10 +138,6 @@
        "q": "Du möchtest noch Tomaten.",
        "o": [
         {
-         "t": "Y un kilo de tomates.",
-         "ok": true
-        },
-        {
          "t": "Y una kilo de tomates.",
          "fb": "el kilo → un kilo.",
          "code": "GEN"
@@ -150,6 +146,10 @@
          "t": "Y un kilo de tomate.",
          "fb": "Bei Mengen steht der Plural: tomates.",
          "code": "GEN"
+        },
+        {
+         "t": "Y un kilo de tomates.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -163,7 +163,7 @@
        "you": "type",
        "q": "Frag, was es kostet.",
        "acc": [
-        "cuanto (es|cuesta)"
+        "(?<!\\w)(?:cuanto (es|cuesta))(?!\\w)"
        ],
        "model": "¿Cuánto es?",
        "hint": "Was macht das? = ¿Cuánto es?"
@@ -178,10 +178,6 @@
        "q": "Wie viel zahlst du?",
        "o": [
         {
-         "t": "cinco euros",
-         "ok": true
-        },
-        {
          "t": "quince euros",
          "fb": "cinco = fünf, quince = fünfzehn.",
          "code": "LEX"
@@ -190,6 +186,10 @@
          "t": "cincuenta euros",
          "fb": "cinco = fünf, cincuenta = fünfzig.",
          "code": "LEX"
+        },
+        {
+         "t": "cinco euros",
+         "ok": true
         }
        ],
        "o_de": false
@@ -198,7 +198,7 @@
        "you": "type",
        "q": "Bedanke dich.",
        "acc": [
-        "gracias"
+        "(?<!\\w)(?:gracias)(?!\\w)"
        ],
        "model": "¡Gracias!",
        "hint": "gracias"
@@ -219,7 +219,7 @@
        "you": "type",
        "q": "Bestelle ein Kilo Tomaten.",
        "acc": [
-        "kilo de tomates"
+        "(?<!\\w)(?:kilo de tomates)(?!\\w)"
        ],
        "model": "Un kilo de tomates, por favor.",
        "hint": ""
@@ -233,7 +233,8 @@
        "you": "type",
        "q": "Frag, was die Äpfel kosten.",
        "acc": [
-        "cuanto (cuestan|cuesta|es)"
+        "(?<!\\w)(?:cuanto (cuestan|cuesta|es|valen))(?!\\w)",
+        "(?<!\\w)(?:manzanas)(?!\\w)"
        ],
        "model": "¿Cuánto cuestan las manzanas?",
        "hint": ""
@@ -247,7 +248,7 @@
        "you": "type",
        "q": "Bestelle zwei Kilo Äpfel.",
        "acc": [
-        "dos kilos de manzanas"
+        "(?<!\\w)(?:dos kilos de manzanas)(?!\\w)"
        ],
        "model": "Dos kilos de manzanas, por favor.",
        "hint": ""
@@ -261,7 +262,7 @@
        "you": "type",
        "q": "Bedanke dich und verabschiede dich.",
        "acc": [
-        "gracias"
+        "(?<!\\w)(?:gracias)(?!\\w)"
        ],
        "model": "¡Gracias! ¡Adiós!",
        "hint": ""
@@ -323,10 +324,10 @@
       {
        "s": "Este pantalón me ___ grande.",
        "o": [
-        "queda",
-        "quedan"
+        "quedan",
+        "queda"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "el pantalón (Singular) → queda."
       },
@@ -390,7 +391,7 @@
        "you": "type",
        "q": "Sag, dass du ein T-Shirt suchst.",
        "acc": [
-        "camiseta"
+        "(?<!\\w)(?:camiseta)(?!\\w)"
        ],
        "model": "Sí, busco una camiseta.",
        "hint": "ich suche = busco"
@@ -405,13 +406,13 @@
        "q": "Du möchtest ein weißes.",
        "o": [
         {
-         "t": "Blanca, por favor.",
-         "ok": true
-        },
-        {
          "t": "Blanco, por favor.",
          "fb": "la camiseta → blanca.",
          "code": "KON"
+        },
+        {
+         "t": "Blanca, por favor.",
+         "ok": true
         },
         {
          "t": "Blancas, por favor.",
@@ -430,7 +431,7 @@
        "you": "type",
        "q": "Sag, dass du Größe 38 hast.",
        "acc": [
-        "talla"
+        "(?<!\\w)(?:talla)(?!\\w)"
        ],
        "model": "La talla treinta y ocho.",
        "hint": "die Größe = la talla"
@@ -449,7 +450,7 @@
        "you": "type",
        "q": "Sag, dass es dir zu klein ist.",
        "acc": [
-        "pequena"
+        "(?<!\\w)(?:pequena)(?!\\w)"
        ],
        "model": "Me queda pequeña.",
        "hint": "es ist mir zu klein = me queda pequeña"
@@ -463,21 +464,22 @@
        "you": "type",
        "q": "Sag, dass es gut passt und du es nimmst.",
        "acc": [
-        "bien"
+        "(?<!\\w)(?:queda bien|me queda)(?!\\w)",
+        "(?<!\\w)(?:llevo|compro)(?!\\w)"
        ],
-       "model": "Me queda bien. ¿Cuánto cuesta?",
+       "model": "Me queda bien. Me lo llevo.",
        "hint": "passt gut = me queda bien"
       },
       {
        "who": "👩 Dependienta",
-       "es": "Quince euros. Hoy hay un descuento del diez por ciento.",
-       "de": "Fünfzehn Euro. Heute gibt es zehn Prozent Rabatt."
+       "es": "Muy bien. Son quince euros. Hoy hay un descuento del diez por ciento.",
+       "de": "Sehr gut. Das macht fünfzehn Euro. Heute gibt es zehn Prozent Rabatt."
       },
       {
        "you": "type",
        "q": "Frag, ob du mit Karte zahlen kannst.",
        "acc": [
-        "tarjeta"
+        "(?<!\\w)(?:tarjeta)(?!\\w)"
        ],
        "model": "¿Puedo pagar con tarjeta?",
        "hint": "mit Karte = con tarjeta"
@@ -498,7 +500,7 @@
        "you": "type",
        "q": "Sag, dass du eine Jacke suchst.",
        "acc": [
-        "chaqueta"
+        "(?<!\\w)(?:chaqueta)(?!\\w)"
        ],
        "model": "Busco una chaqueta.",
        "hint": ""
@@ -512,8 +514,8 @@
        "you": "type",
        "q": "Sag, dass du Größe 40 hast.",
        "acc": [
-        "talla",
-        "cuarenta"
+        "(?<!\\w)(?:talla)(?!\\w)",
+        "(?<!\\w)(?:cuarenta)(?!\\w)"
        ],
        "model": "La talla cuarenta.",
        "hint": ""
@@ -527,7 +529,7 @@
        "you": "type",
        "q": "Sag, dass du die braune möchtest.",
        "acc": [
-        "marron"
+        "(?<!\\w)(?:marron)(?!\\w)"
        ],
        "model": "En marrón, por favor.",
        "hint": ""
@@ -541,7 +543,7 @@
        "you": "type",
        "q": "Sag, dass sie dir zu groß ist.",
        "acc": [
-        "grande"
+        "(?<!\\w)(?:grande)(?!\\w)"
        ],
        "model": "Me queda grande.",
        "hint": ""
@@ -550,7 +552,7 @@
        "you": "type",
        "q": "Frag, ob es sie in Größe 38 gibt.",
        "acc": [
-        "talla"
+        "(?<!\\w)(?:talla)(?!\\w)"
        ],
        "model": "¿Tiene la talla treinta y ocho?",
        "hint": ""
@@ -674,7 +676,7 @@
        "you": "type",
        "q": "Frag den Mitarbeiter, wo du Butter findest.",
        "acc": [
-        "mantequilla"
+        "(?<!\\w)(?:mantequilla)(?!\\w)"
        ],
        "model": "Perdone, ¿dónde puedo encontrar la mantequilla?",
        "hint": "die Butter = la mantequilla"
@@ -689,10 +691,6 @@
        "q": "Wo ist die Butter?",
        "o": [
         {
-         "t": "en el pasillo cinco",
-         "ok": true
-        },
-        {
          "t": "en el pasillo quince",
          "fb": "cinco = fünf.",
          "code": "LEX"
@@ -701,6 +699,10 @@
          "t": "al lado del pan",
          "fb": "Er sagte: al lado del queso (neben dem Käse).",
          "code": "LEX"
+        },
+        {
+         "t": "en el pasillo cinco",
+         "ok": true
         }
        ],
        "o_de": false
@@ -709,8 +711,8 @@
        "you": "type",
        "q": "Frag, ob es Joghurt im Angebot gibt.",
        "acc": [
-        "yogur",
-        "oferta"
+        "(?<!\\w)(?:yogur)(?!\\w)",
+        "(?<!\\w)(?:oferta)(?!\\w)"
        ],
        "model": "¿Hay yogur en oferta?",
        "hint": "im Angebot = en oferta"
@@ -729,7 +731,7 @@
        "you": "type",
        "q": "Sag, dass du eine Tüte brauchst.",
        "acc": [
-        "bolsa|si"
+        "(?<!\\w)(?:bolsa)(?!\\w)"
        ],
        "model": "Sí, una bolsa, por favor.",
        "hint": "die Tüte = la bolsa"
@@ -738,7 +740,7 @@
        "you": "type",
        "q": "Sag, dass du mit Karte zahlst.",
        "acc": [
-        "tarjeta"
+        "(?<!\\w)(?:tarjeta)(?!\\w)"
        ],
        "model": "Con tarjeta, por favor.",
        "hint": "mit Karte = con tarjeta"
@@ -752,7 +754,7 @@
        "you": "type",
        "q": "Sag ja, bitte.",
        "acc": [
-        "si"
+        "(?<!\\w)(?:si)(?!\\w)"
        ],
        "model": "Sí, por favor.",
        "hint": "ja = sí"
@@ -768,7 +770,7 @@
        "you": "type",
        "q": "Frag, wo du Reis findest.",
        "acc": [
-        "arroz"
+        "(?<!\\w)(?:arroz)(?!\\w)"
        ],
        "model": "¿Dónde puedo encontrar el arroz?",
        "hint": ""
@@ -782,7 +784,7 @@
        "you": "type",
        "q": "Frag, wo die Tiefkühlprodukte sind.",
        "acc": [
-        "congelad"
+        "(?<!\\w)(?:congelad\\w*)(?!\\w)"
        ],
        "model": "¿Y los productos congelados?",
        "hint": ""
@@ -801,8 +803,8 @@
        "you": "type",
        "q": "Sag, dass du keine Tüte brauchst und bar zahlst.",
        "acc": [
-        "no",
-        "efectivo"
+        "(?<!\\w)(?:no)(?!\\w)",
+        "(?<!\\w)(?:efectivo)(?!\\w)"
        ],
        "model": "No, gracias. Pago en efectivo.",
        "hint": ""
@@ -844,10 +846,10 @@
       {
        "s": "Me ___ la cabeza.",
        "o": [
-        "duele",
-        "duelen"
+        "duelen",
+        "duele"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "la cabeza (Singular) → duele."
       },
@@ -933,7 +935,7 @@
        "you": "type",
        "q": "Sag, dass dir der Hals weh tut.",
        "acc": [
-        "me duele la garganta"
+        "(?<!\\w)(?:me duele la garganta)(?!\\w)"
        ],
        "model": "Me duele la garganta.",
        "hint": "mir tut … weh = me duele …"
@@ -948,13 +950,13 @@
        "q": "Du hast kein Fieber, aber Husten.",
        "o": [
         {
-         "t": "No, pero tengo tos.",
-         "ok": true
-        },
-        {
          "t": "No, pero estoy tos.",
          "fb": "Husten haben = tener tos.",
          "code": "SE"
+        },
+        {
+         "t": "No, pero tengo tos.",
+         "ok": true
         },
         {
          "t": "Sí, pero tengo tos.",
@@ -978,13 +980,13 @@
          "ok": true
         },
         {
-         "t": "zweimal täglich vor dem Essen",
-         "fb": "después de comer = nach dem Essen.",
+         "t": "zwölfmal täglich",
+         "fb": "dos = zwei.",
          "code": "LEX"
         },
         {
-         "t": "zwölfmal täglich",
-         "fb": "dos = zwei.",
+         "t": "zweimal täglich vor dem Essen",
+         "fb": "después de comer = nach dem Essen.",
          "code": "LEX"
         }
        ],
@@ -994,7 +996,7 @@
        "you": "type",
        "q": "Frag, ob du ein Rezept brauchst.",
        "acc": [
-        "receta"
+        "(?<!\\w)(?:receta)(?!\\w)"
        ],
        "model": "¿Necesito receta?",
        "hint": "das Rezept = la receta"
@@ -1008,7 +1010,7 @@
        "you": "type",
        "q": "Bedanke dich.",
        "acc": [
-        "gracias"
+        "(?<!\\w)(?:gracias)(?!\\w)"
        ],
        "model": "¡Muchas gracias!",
        "hint": "gracias"
@@ -1029,7 +1031,7 @@
        "you": "type",
        "q": "Sag, dass du Kopfschmerzen hast.",
        "acc": [
-        "cabeza"
+        "(?<!\\w)(?:cabeza)(?!\\w)"
        ],
        "model": "Tengo dolor de cabeza.",
        "hint": ""
@@ -1043,7 +1045,7 @@
        "you": "type",
        "q": "Sag, seit heute Morgen.",
        "acc": [
-        "esta manana"
+        "(?<!\\w)(?:esta manana)(?!\\w)"
        ],
        "model": "Desde esta mañana.",
        "hint": ""
@@ -1057,7 +1059,7 @@
        "you": "type",
        "q": "Wiederhole zur Sicherheit.",
        "acc": [
-        "ocho horas"
+        "(?<!\\w)(?:ocho horas)(?!\\w)"
        ],
        "model": "¿Una pastilla cada ocho horas?",
        "hint": ""
@@ -1071,7 +1073,7 @@
        "you": "type",
        "q": "Frag, was es kostet.",
        "acc": [
-        "cuanto"
+        "(?<!\\w)(?:cuanto)(?!\\w)"
        ],
        "model": "¿Cuánto es?",
        "hint": ""

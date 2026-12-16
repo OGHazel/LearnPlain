@@ -44,10 +44,10 @@
       {
        "s": "El salón es tan luminoso ___ la cocina.",
        "o": [
-        "como",
-        "que"
+        "que",
+        "como"
        ],
-       "a": 0,
+       "a": 1,
        "code": "KON",
        "why": "Gleichheit: tan … como."
       },
@@ -124,7 +124,7 @@
        "you": "type",
        "q": "Frag, wie viel die Miete ist.",
        "acc": [
-        "alquiler|cuanto"
+        "(?<!\\w)(?:alquiler|cuanto)(?!\\w)"
        ],
        "model": "¿Cuánto es el alquiler?",
        "hint": "die Miete = el alquiler"
@@ -138,7 +138,7 @@
        "you": "type",
        "q": "Frag, ob du eine Kaution zahlen musst.",
        "acc": [
-        "fianza"
+        "(?<!\\w)(?:fianza)(?!\\w)"
        ],
        "model": "¿Tengo que pagar fianza?",
        "hint": "Kaution = la fianza, müssen = tener que"
@@ -153,8 +153,9 @@
        "q": "Vergleiche mit der Wohnung von gestern, die teurer war.",
        "o": [
         {
-         "t": "Este piso es más barato que el de ayer.",
-         "ok": true
+         "t": "Este piso es más barata que el de ayer.",
+         "fb": "el piso → barato.",
+         "code": "KON"
         },
         {
          "t": "Este piso es más barato como el de ayer.",
@@ -162,9 +163,8 @@
          "code": "KON"
         },
         {
-         "t": "Este piso es más barata que el de ayer.",
-         "fb": "el piso → barato.",
-         "code": "KON"
+         "t": "Este piso es más barato que el de ayer.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -178,7 +178,7 @@
        "you": "type",
        "q": "Sag, dass du es dir überlegen und morgen anrufen wirst.",
        "acc": [
-        "voy a llamar|llamo manana|le llamo"
+        "(?<!\\w)(?:voy a llamar|llamo manana|le llamo)(?!\\w)"
        ],
        "model": "Lo voy a pensar. Le voy a llamar mañana.",
        "hint": "ich werde anrufen = voy a llamar"
@@ -199,7 +199,7 @@
        "you": "type",
        "q": "Frag, ob die Wohnung möbliert ist.",
        "acc": [
-        "muebles|amueblado"
+        "(?<!\\w)(?:muebles|amueblado)(?!\\w)"
        ],
        "model": "¿El piso tiene muebles?",
        "hint": ""
@@ -213,7 +213,7 @@
        "you": "type",
        "q": "Frag, ob die Nebenkosten inklusive sind.",
        "acc": [
-        "agua|luz|gastos"
+        "(?<!\\w)(?:agua|luz|gastos)(?!\\w)"
        ],
        "model": "¿El agua y la luz están incluidos?",
        "hint": ""
@@ -227,7 +227,7 @@
        "you": "type",
        "q": "Sag, dass die andere Wohnung größer war.",
        "acc": [
-        "mas grande"
+        "(?<!\\w)(?:mas grande)(?!\\w)"
        ],
        "model": "El otro piso era más grande.",
        "hint": ""
@@ -289,10 +289,10 @@
       {
        "s": "Acabo ___ volver de viaje.",
        "o": [
-        "de",
-        "a"
+        "a",
+        "de"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PRE",
        "why": "gerade getan haben = acabar de."
       },
@@ -361,7 +361,7 @@
        "you": "type",
        "q": "Sag begeistert zu.",
        "acc": [
-        "si"
+        "(?<!\\w)(?:si|claro|me encanta|genial|vale)(?!\\w)"
        ],
        "model": "¡Sí, me encanta la idea!",
        "hint": "gern = sí, me encanta"
@@ -370,7 +370,7 @@
        "you": "type",
        "q": "Frag, was du mitbringen sollst.",
        "acc": [
-        "llevo|traigo"
+        "(?<!\\w)(?:llevo|traigo)(?!\\w)"
        ],
        "model": "¿Qué llevo?",
        "hint": "Was bringe ich mit? = ¿Qué llevo?"
@@ -410,7 +410,7 @@
        "you": "type",
        "q": "Schlag einen anderen Tag vor.",
        "acc": [
-        "sabado|domingo|otro dia"
+        "(?<!\\w)(?:sabado|domingo|otro dia)(?!\\w)"
        ],
        "model": "¿Qué tal el domingo?",
        "hint": "Wie wäre … = ¿Qué tal …?"
@@ -436,7 +436,7 @@
        "you": "type",
        "q": "Sag ab, du bist gerade erst von einer Reise zurück und müde.",
        "acc": [
-        "cansad"
+        "(?<!\\w)(?:cansad\\w*)(?!\\w)"
        ],
        "model": "Lo siento, acabo de volver de viaje y estoy muy cansado.",
        "hint": ""
@@ -450,7 +450,7 @@
        "you": "type",
        "q": "Sag zu und frag nach der Uhrzeit.",
        "acc": [
-        "hora"
+        "(?<!\\w)(?:a que hora|que hora|cuando)(?!\\w)"
        ],
        "model": "¡Sí! ¿A qué hora?",
        "hint": ""
@@ -464,7 +464,7 @@
        "you": "type",
        "q": "Bestätige.",
        "acc": [
-        "vale|perfecto|nueve"
+        "(?<!\\w)(?:vale|perfecto|nueve)(?!\\w)"
        ],
        "model": "Perfecto, a las nueve.",
        "hint": ""
@@ -526,10 +526,10 @@
       {
        "s": "Mi vecino es ___ simpático que el otro.",
        "o": [
-        "más",
-        "tan"
+        "tan",
+        "más"
        ],
-       "a": 0,
+       "a": 1,
        "code": "KON",
        "why": "Vergleich: más … que."
       },
@@ -595,7 +595,7 @@
        "you": "type",
        "q": "Stell dich vor.",
        "acc": [
-        "me llamo|soy"
+        "(?<!\\w)(?:me llamo|soy)(?!\\w)"
        ],
        "model": "Sí, me llamo Jonas. Encantado.",
        "hint": "ich heiße = me llamo"
@@ -610,13 +610,13 @@
        "q": "Was gilt für den Müll?",
        "o": [
         {
-         "t": "nach acht Uhr rausbringen",
-         "ok": true
-        },
-        {
          "t": "vor acht Uhr rausbringen",
          "fb": "después de = nach.",
          "code": "LEX"
+        },
+        {
+         "t": "nach acht Uhr rausbringen",
+         "ok": true
         },
         {
          "t": "nur am Samstag",
@@ -635,7 +635,7 @@
        "you": "type",
        "q": "Sag, dass das kein Problem ist.",
        "acc": [
-        "problema"
+        "(?<!\\w)(?:problema)(?!\\w)"
        ],
        "model": "No hay problema.",
        "hint": "kein Problem = no hay problema"
@@ -649,7 +649,7 @@
        "you": "type",
        "q": "Sag der Nachbarin freundlich, dass ihr Hund nachts viel bellt.",
        "acc": [
-        "perro"
+        "(?<!\\w)(?:perro)(?!\\w)"
        ],
        "model": "Perdone, su perro hace mucho ruido por la noche.",
        "hint": "Lärm machen = hacer ruido"
@@ -670,7 +670,7 @@
        "you": "type",
        "q": "Frag den Nachbarn, wann man den Müll rausbringen muss.",
        "acc": [
-        "basura"
+        "(?<!\\w)(?:basura)(?!\\w)"
        ],
        "model": "¿Cuándo hay que sacar la basura?",
        "hint": ""
@@ -684,8 +684,8 @@
        "you": "type",
        "q": "Frag, ob man auf dem Balkon rauchen darf.",
        "acc": [
-        "se puede",
-        "fumar"
+        "(?<!\\w)(?:se puede)(?!\\w)",
+        "(?<!\\w)(?:fumar)(?!\\w)"
        ],
        "model": "¿Se puede fumar en el balcón?",
        "hint": ""
@@ -699,7 +699,7 @@
        "you": "type",
        "q": "Bedanke dich.",
        "acc": [
-        "gracias"
+        "(?<!\\w)(?:gracias)(?!\\w)"
        ],
        "model": "Muchas gracias.",
        "hint": ""
@@ -761,20 +761,20 @@
       {
        "s": "Este gimnasio es ___ moderno de la ciudad.",
        "o": [
-        "el más",
-        "más"
+        "más",
+        "el más"
        ],
-       "a": 0,
+       "a": 1,
        "code": "KON",
        "why": "Superlativ: el más …"
       },
       {
        "s": "Voy a ___ tres veces por semana.",
        "o": [
-        "entrenar",
-        "entreno"
+        "entreno",
+        "entrenar"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "ir a + Infinitiv."
       }
@@ -828,7 +828,7 @@
        "you": "type",
        "q": "Sag, dass du dich anmelden möchtest.",
        "acc": [
-        "apunt"
+        "(?<!\\w)(?:apunt\\w*)(?!\\w)"
        ],
        "model": "Quiero apuntarme al gimnasio.",
        "hint": "sich anmelden = apuntarse"
@@ -847,13 +847,13 @@
          "ok": true
         },
         {
-         "t": "der Monatsbeitrag",
-         "fb": "600 durch 12 sind 50 Euro im Monat.",
+         "t": "beide gleich",
+         "fb": "60 Euro gegen 50 Euro im Monat.",
          "code": "LEX"
         },
         {
-         "t": "beide gleich",
-         "fb": "60 Euro gegen 50 Euro im Monat.",
+         "t": "der Monatsbeitrag",
+         "fb": "600 durch 12 sind 50 Euro im Monat.",
          "code": "LEX"
         }
        ],
@@ -863,7 +863,7 @@
        "you": "type",
        "q": "Sag, dass der Jahresbeitrag günstiger ist und du ihn nimmst.",
        "acc": [
-        "anual"
+        "(?<!\\w)(?:anual)(?!\\w)"
        ],
        "model": "La anual es más barata. Quiero la anual.",
        "hint": "más barata = günstiger"
@@ -877,7 +877,7 @@
        "you": "type",
        "q": "Frag, ob die Kurse inklusive sind.",
        "acc": [
-        "clases|cursos"
+        "(?<!\\w)(?:clases|cursos)(?!\\w)"
        ],
        "model": "¿Las clases están incluidas?",
        "hint": "die Kurse = las clases"
@@ -893,7 +893,7 @@
        "you": "type",
        "q": "Sag, dass du dich anmelden möchtest.",
        "acc": [
-        "apunt"
+        "(?<!\\w)(?:apunt\\w*)(?!\\w)"
        ],
        "model": "Hola, quiero apuntarme.",
        "hint": ""
@@ -907,7 +907,7 @@
        "you": "type",
        "q": "Frag, was billiger ist.",
        "acc": [
-        "mas barat"
+        "(?<!\\w)(?:mas barat\\w*)(?!\\w)"
        ],
        "model": "¿Qué es más barato?",
        "hint": ""
@@ -921,7 +921,7 @@
        "you": "type",
        "q": "Frag nach den Öffnungszeiten.",
        "acc": [
-        "horario|hora"
+        "(?<!\\w)(?:horario|a que hora (abre|abren|cierra|cierran))(?!\\w)"
        ],
        "model": "¿Cuál es el horario?",
        "hint": ""

@@ -34,30 +34,30 @@
       {
        "s": "Tengo una ___ para dos noches.",
        "o": [
-        "reserva",
-        "llave"
+        "llave",
+        "reserva"
        ],
-       "a": 0,
+       "a": 1,
        "code": "LEX",
        "why": "la reserva = die Reservierung."
       },
       {
        "s": "¿Cuál es la contraseña ___ wifi?",
        "o": [
-        "del",
-        "de la"
+        "de la",
+        "del"
        ],
-       "a": 0,
+       "a": 1,
        "code": "GEN",
        "why": "el wifi → del wifi."
       },
       {
        "s": "El piso está en la ___ planta.",
        "o": [
-        "tercera",
-        "tercero"
+        "tercero",
+        "tercera"
        ],
-       "a": 0,
+       "a": 1,
        "code": "KON",
        "why": "la planta ist feminin → tercera."
       },
@@ -120,7 +120,7 @@
        "you": "type",
        "q": "Bestätige und sag, dass du eine Reservierung hast.",
        "acc": [
-        "reserva"
+        "(?<!\\w)(?:reserva)(?!\\w)"
        ],
        "model": "Sí, soy Jonas. Tengo una reserva.",
        "hint": "Ich habe eine Reservierung = tengo una reserva"
@@ -135,10 +135,6 @@
        "q": "Gib ihm den Pass.",
        "o": [
         {
-         "t": "Aquí tiene.",
-         "ok": true
-        },
-        {
          "t": "Aquí tengo.",
          "fb": "Beim Überreichen: aquí tiene.",
          "code": "PER"
@@ -147,6 +143,10 @@
          "t": "Aquí es.",
          "fb": "Beim Überreichen: aquí tiene.",
          "code": "SE"
+        },
+        {
+         "t": "Aquí tiene.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -160,7 +160,7 @@
        "you": "type",
        "q": "Frag nach dem Passwort für das WLAN.",
        "acc": [
-        "contrasena"
+        "(?<!\\w)(?:contrasena)(?!\\w)"
        ],
        "model": "¿Cuál es la contraseña del wifi?",
        "hint": "das Passwort = la contraseña"
@@ -174,7 +174,7 @@
        "you": "type",
        "q": "Frag, um wie viel Uhr der Check-out ist.",
        "acc": [
-        "salida"
+        "(?<!\\w)(?:salida)(?!\\w)"
        ],
        "model": "¿A qué hora es la salida?",
        "hint": "der Check-out = la salida"
@@ -188,7 +188,7 @@
        "you": "type",
        "q": "Bedanke dich.",
        "acc": [
-        "gracias"
+        "(?<!\\w)(?:gracias)(?!\\w)"
        ],
        "model": "¡Muchas gracias!",
        "hint": "gracias"
@@ -209,7 +209,7 @@
        "you": "type",
        "q": "Sag, dass du für drei Nächte reserviert hast.",
        "acc": [
-        "tres noches"
+        "(?<!\\w)(?:tres noches)(?!\\w)"
        ],
        "model": "Sí, tengo una reserva para tres noches.",
        "hint": ""
@@ -223,7 +223,7 @@
        "you": "type",
        "q": "Frag, ob es einen Aufzug gibt.",
        "acc": [
-        "ascensor"
+        "(?<!\\w)(?:ascensor)(?!\\w)"
        ],
        "model": "¿Hay ascensor?",
        "hint": ""
@@ -237,7 +237,7 @@
        "you": "type",
        "q": "Sag, dass du ein Handtuch mehr brauchst.",
        "acc": [
-        "toalla"
+        "(?<!\\w)(?:toalla)(?!\\w)"
        ],
        "model": "Necesito una toalla más, por favor.",
        "hint": ""
@@ -251,7 +251,7 @@
        "you": "type",
        "q": "Frag nach dem WLAN-Passwort.",
        "acc": [
-        "contrasena"
+        "(?<!\\w)(?:contrasena)(?!\\w)"
        ],
        "model": "¿Cuál es la contraseña del wifi?",
        "hint": ""
@@ -377,7 +377,7 @@
        "you": "type",
        "q": "Sprich die Frau an und frag, wo das Museum ist.",
        "acc": [
-        "museo"
+        "(?<!\\w)(?:museo)(?!\\w)"
        ],
        "model": "Perdone, ¿dónde está el museo?",
        "hint": "Entschuldigung = perdone"
@@ -391,7 +391,7 @@
        "you": "type",
        "q": "Frag, ob es weit ist.",
        "acc": [
-        "lejos"
+        "(?<!\\w)(?:lejos)(?!\\w)"
        ],
        "model": "¿Está lejos?",
        "hint": "weit = lejos"
@@ -411,13 +411,13 @@
        "q": "Was musst du am Platz tun?",
        "o": [
         {
-         "t": "a la izquierda",
-         "ok": true
-        },
-        {
          "t": "a la derecha",
          "fb": "izquierda = links, derecha = rechts.",
          "code": "LEX"
+        },
+        {
+         "t": "a la izquierda",
+         "ok": true
         },
         {
          "t": "todo recto",
@@ -431,7 +431,7 @@
        "you": "type",
        "q": "Bitte sie, langsamer zu sprechen.",
        "acc": [
-        "despacio"
+        "(?<!\\w)(?:despacio)(?!\\w)"
        ],
        "model": "¿Puede hablar más despacio, por favor?",
        "hint": "langsamer sprechen = hablar más despacio"
@@ -445,7 +445,7 @@
        "you": "type",
        "q": "Bedanke dich.",
        "acc": [
-        "gracias"
+        "(?<!\\w)(?:gracias)(?!\\w)"
        ],
        "model": "¡Muchas gracias!",
        "hint": "gracias"
@@ -461,7 +461,7 @@
        "you": "type",
        "q": "Frag, wie du zum Bahnhof kommst.",
        "acc": [
-        "estacion"
+        "(?<!\\w)(?:estacion)(?!\\w)"
        ],
        "model": "Perdone, ¿cómo llego a la estación?",
        "hint": ""
@@ -475,7 +475,7 @@
        "you": "type",
        "q": "Frag, wo die U-Bahn ist.",
        "acc": [
-        "metro"
+        "(?<!\\w)(?:metro)(?!\\w)"
        ],
        "model": "¿Dónde está el metro?",
        "hint": ""
@@ -489,7 +489,7 @@
        "you": "type",
        "q": "Wiederhole zur Sicherheit, wo die U-Bahn ist.",
        "acc": [
-        "al lado del supermercado"
+        "(?<!\\w)(?:al lado del supermercado)(?!\\w)"
        ],
        "model": "¿Al lado del supermercado?",
        "hint": ""
@@ -503,7 +503,7 @@
        "you": "type",
        "q": "Bedanke dich und verabschiede dich.",
        "acc": [
-        "gracias"
+        "(?<!\\w)(?:gracias)(?!\\w)"
        ],
        "model": "¡Gracias! ¡Adiós!",
        "hint": ""
@@ -545,20 +545,20 @@
       {
        "s": "Normalmente ___ a las siete.",
        "o": [
-        "me levanto",
-        "levanto"
+        "levanto",
+        "me levanto"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PRO",
        "why": "sich aufstehen = levantarse: me levanto."
       },
       {
        "s": "Por la mañana ___ café.",
        "o": [
-        "tomo",
-        "toma"
+        "toma",
+        "tomo"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "yo → -o."
       },
@@ -575,10 +575,10 @@
       {
        "s": "___ ceno tarde.",
        "o": [
-        "Siempre",
-        "Nunca no"
+        "Nunca no",
+        "Siempre"
        ],
-       "a": 0,
+       "a": 1,
        "code": "ORD",
        "why": "nunca braucht kein zweites no vor dem Verb."
       }
@@ -644,7 +644,7 @@
        "you": "type",
        "q": "Sag, wann du aufstehst (um sieben).",
        "acc": [
-        "me levanto"
+        "(?<!\\w)(?:me levanto)(?!\\w)"
        ],
        "model": "Me levanto a las siete.",
        "hint": "ich stehe auf = me levanto"
@@ -659,10 +659,6 @@
        "q": "Du frühstückst immer Kaffee mit Toast.",
        "o": [
         {
-         "t": "Sí, siempre desayuno café con tostada.",
-         "ok": true
-        },
-        {
          "t": "Sí, siempre desayuna café con tostada.",
          "fb": "desayuna = er/sie frühstückt. Ich = desayuno.",
          "code": "PER"
@@ -671,6 +667,10 @@
          "t": "Sí, nunca desayuno café con tostada.",
          "fb": "nunca = nie. Immer = siempre.",
          "code": "LEX"
+        },
+        {
+         "t": "Sí, siempre desayuno café con tostada.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -684,7 +684,7 @@
        "you": "type",
        "q": "Sag, dass du um neun anfängst.",
        "acc": [
-        "a las nueve"
+        "(?<!\\w)(?:a las nueve)(?!\\w)"
        ],
        "model": "Empiezo a las nueve.",
        "hint": "ich fange an = empiezo"
@@ -698,8 +698,8 @@
        "you": "type",
        "q": "Sag, dass du zu Hause isst und danach Siesta machst.",
        "acc": [
-        "casa",
-        "siesta"
+        "(?<!\\w)(?:casa)(?!\\w)",
+        "(?<!\\w)(?:siesta)(?!\\w)"
        ],
        "model": "No, como en casa y después hago la siesta.",
        "hint": "zu Hause = en casa, danach = después"
@@ -713,8 +713,8 @@
        "you": "type",
        "q": "Sag, dass du spät zu Abend isst und liest.",
        "acc": [
-        "ceno",
-        "leo"
+        "(?<!\\w)(?:ceno)(?!\\w)",
+        "(?<!\\w)(?:leo)(?!\\w)"
        ],
        "model": "Ceno tarde y leo un poco.",
        "hint": "ich esse zu Abend = ceno, ich lese = leo"
@@ -735,7 +735,7 @@
        "you": "type",
        "q": "Antworte (um halb acht).",
        "acc": [
-        "siete y media"
+        "(?<!\\w)(?:siete y media)(?!\\w)"
        ],
        "model": "Me levanto a las siete y media.",
        "hint": ""
@@ -749,8 +749,8 @@
        "you": "type",
        "q": "Sag, dass du duschst und frühstückst.",
        "acc": [
-        "ducho",
-        "desayuno"
+        "(?<!\\w)(?:ducho)(?!\\w)",
+        "(?<!\\w)(?:desayuno)(?!\\w)"
        ],
        "model": "Me ducho y desayuno.",
        "hint": ""
@@ -764,7 +764,7 @@
        "you": "type",
        "q": "Sag, dass du in einem Büro im Zentrum arbeitest.",
        "acc": [
-        "oficina"
+        "(?<!\\w)(?:oficina)(?!\\w)"
        ],
        "model": "Trabajo en una oficina en el centro.",
        "hint": ""
@@ -778,7 +778,7 @@
        "you": "type",
        "q": "Sag, dass du um sechs zurückkommst.",
        "acc": [
-        "a las seis"
+        "(?<!\\w)(?:a las seis)(?!\\w)"
        ],
        "model": "Vuelvo a las seis.",
        "hint": ""
@@ -792,7 +792,7 @@
        "you": "type",
        "q": "Sag, dass du nie spät schlafen gehst.",
        "acc": [
-        "nunca"
+        "(?<!\\w)(?:nunca)(?!\\w)"
        ],
        "model": "No, nunca me acuesto tarde.",
        "hint": ""

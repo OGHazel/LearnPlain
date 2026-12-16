@@ -6,7 +6,7 @@ scenarios:
     partner: "👩 Lucía"
     practice:
       choice:
-        - "Aunque ___ en la libertad de expresión, tiene límites. | creo / crea | 0 | MOD | aunque + Indikativ bei Tatsache."
+        - "No es que no ___ en la libertad de expresión, pero tiene límites. | crea / creo | 0 | MOD | no es que + Subjuntivo."
         - "Por mucho que lo ___, no estoy de acuerdo. | repitas / repites | 0 | MOD | por mucho que + Subjuntivo."
         - "No se trata de que ___ censura, sino de responsabilidad. | haya / hay | 0 | MOD | no se trata de que + Subjuntivo."
         - "Hay que respetar los derechos ___. | humanos / humanas | 0 | KON | los derechos → humanos."
@@ -34,8 +34,8 @@ scenarios:
       - say: "Por mucho que digas, me parece peligroso. | Egal was du sagst, ich finde das gefährlich."
       - type: Gesteh zu, dass sie in einem Punkt recht hat, auch wenn du nicht zustimmst.
         acc: ["razon", "aunque"]
-        model: Aunque no esté de acuerdo, en eso tienes razón.
-        hint: aunque + Subjuntivo
+        model: Aunque no estoy de acuerdo, en eso tienes razón.
+        hint: aunque + Indikativ (Tatsache)
     test:
       - say: "¿Qué valores son más importantes para ti? | Welche Werte sind dir am wichtigsten?"
       - type: Nenn Toleranz und Respekt.
@@ -54,7 +54,7 @@ scenarios:
       choice:
         - "En Argentina se usa ___ en vez de tú. | vos / vosotros | 0 | PRO | voseo: vos."
         - "En Latinoamérica no se usa ___; se dice ustedes. | vosotros / usted | 0 | PRO | vosotros nur in Spanien."
-        - "Me sorprendió que en Latinoamérica ___ coger de otra forma. | entendieran / entendían | 0 | MOD | Gefühl in der Vergangenheit + Imperf. Subj."
+        - "Me sorprendió que en algunos países ___ coger de otra forma. | entendieran / entendían | 0 | MOD | Gefühl in der Vergangenheit + Imperf. Subj."
         - "El español ___ América tiene muchas variantes. | de / en | 0 | PRE | el español de América."
       type:
         - "Muchos ___ viven en América. (Spanischsprachige) | Spanischsprachige | hispanohablantes | LEX | el hispanohablante"
@@ -121,7 +121,7 @@ scenarios:
           - "Me encanta. Ojalá la había leído antes. | ojalá + Plusc. Subj.: hubiera. | MOD"
           - "Me encanta. Ojalá lo hubiera leído antes. | la novela → la. | PRO"
       - say: "A mí me cuesta un poco su estilo. | Mir fällt sein Stil etwas schwer."
-      - type: Räum ein, dass der Stil anspruchsvoll ist, aber die Erzählung dich fesselt.
+      - type: Räum ein, dass der Stil anspruchsvoll ist, dir die Erzählung aber sehr gefällt.
         acc: ["estilo", "aunque|pero"]
         model: Es verdad que el estilo es difícil, pero la narrativa me encanta.
         hint: es verdad que …, pero …

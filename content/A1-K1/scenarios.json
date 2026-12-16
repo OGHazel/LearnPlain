@@ -65,11 +65,11 @@
       {
        "s": "Vivo ___ Hamburgo.",
        "o": [
-        "en",
         "de",
+        "en",
         "a"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PRE",
        "why": "wohnen in = vivir en."
       }
@@ -134,7 +134,7 @@
        "you": "type",
        "q": "Sag deinen Namen.",
        "acc": [
-        "(me llamo|soy) \\w"
+        "(?<!\\w)(?:(me llamo|soy) \\w+)(?!\\w)"
        ],
        "model": "Me llamo Jonas.",
        "hint": "Ich heiße … = Me llamo …"
@@ -153,14 +153,14 @@
          "ok": true
         },
         {
-         "t": "Es de Alemania.",
-         "fb": "es = er/sie/Sie ist. Ich bin = soy.",
-         "code": "PER"
-        },
-        {
          "t": "Soy en Alemania.",
          "fb": "Herkunft mit de: soy de …",
          "code": "PRE"
+        },
+        {
+         "t": "Es de Alemania.",
+         "fb": "es = er/sie/Sie ist. Ich bin = soy.",
+         "code": "PER"
         }
        ],
        "o_de": false
@@ -174,7 +174,7 @@
        "you": "type",
        "q": "Sag, dass du in Hamburg wohnst.",
        "acc": [
-        "vivo en"
+        "(?<!\\w)(?:vivo en)(?!\\w)"
        ],
        "model": "Vivo en Hamburgo.",
        "hint": "Ich wohne in … = Vivo en …"
@@ -189,8 +189,9 @@
        "q": "Du bist Ingenieur.",
        "o": [
         {
-         "t": "Soy ingeniero.",
-         "ok": true
+         "t": "Soy un ingeniero.",
+         "fb": "Bei Berufen fällt un weg: soy ingeniero.",
+         "code": "GEN"
         },
         {
          "t": "Es ingeniero.",
@@ -198,9 +199,8 @@
          "code": "PER"
         },
         {
-         "t": "Soy un ingeniero.",
-         "fb": "Bei Berufen fällt un weg: soy ingeniero.",
-         "code": "GEN"
+         "t": "Soy ingeniero.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -214,7 +214,7 @@
        "you": "type",
        "q": "Sag: Freut mich!",
        "acc": [
-        "encantad|mucho gusto"
+        "(?<!\\w)(?:encantad\\w*|mucho gusto\\w*)(?!\\w)"
        ],
        "model": "¡Encantado!",
        "hint": "encantado (Mann) / encantada (Frau) oder mucho gusto"
@@ -235,7 +235,7 @@
        "you": "type",
        "q": "Sag deinen Namen.",
        "acc": [
-        "(me llamo|soy) \\w"
+        "(?<!\\w)(?:(me llamo|soy) \\w+)(?!\\w)"
        ],
        "model": "Me llamo Jonas.",
        "hint": ""
@@ -249,7 +249,7 @@
        "you": "type",
        "q": "Sag, woher du kommst.",
        "acc": [
-        "soy de"
+        "(?<!\\w)(?:soy de)(?!\\w)"
        ],
        "model": "Soy de Alemania.",
        "hint": ""
@@ -263,7 +263,7 @@
        "you": "type",
        "q": "Sag, dass du Student bist.",
        "acc": [
-        "(soy|estudio)"
+        "(?<!\\w)(?:soy estudiante|estudio)(?!\\w)"
        ],
        "model": "Soy estudiante.",
        "hint": ""
@@ -277,7 +277,7 @@
        "you": "type",
        "q": "Sag, dass du dreißig bist.",
        "acc": [
-        "tengo treinta"
+        "(?<!\\w)(?:tengo treinta)(?!\\w)"
        ],
        "model": "Tengo treinta años.",
        "hint": ""
@@ -291,7 +291,7 @@
        "you": "type",
        "q": "Antworte höflich.",
        "acc": [
-        "encantad|mucho gusto"
+        "(?<!\\w)(?:encantad\\w*|mucho gusto\\w*)(?!\\w)"
        ],
        "model": "¡Encantado!",
        "hint": ""
@@ -343,10 +343,10 @@
       {
        "s": "Para mí, ___ tostada.",
        "o": [
-        "un",
-        "una"
+        "una",
+        "un"
        ],
-       "a": 1,
+       "a": 0,
        "code": "GEN",
        "why": "la tostada → una tostada."
       },
@@ -363,10 +363,10 @@
       {
        "s": "¿___ es? – Son cuatro euros.",
        "o": [
-        "Cuánto",
-        "Qué"
+        "Qué",
+        "Cuánto"
        ],
-       "a": 0,
+       "a": 1,
        "code": "LEX",
        "why": "Nach dem Preis fragt man mit ¿Cuánto es?"
       }
@@ -447,7 +447,7 @@
        "you": "type",
        "q": "Bestelle zusätzlich einen Toast.",
        "acc": [
-        "tostada"
+        "(?<!\\w)(?:tostada)(?!\\w)"
        ],
        "model": "Sí, una tostada, por favor.",
        "hint": "la tostada → una tostada"
@@ -461,7 +461,7 @@
        "you": "type",
        "q": "Du möchtest bezahlen. Bitte um die Rechnung.",
        "acc": [
-        "cuenta"
+        "(?<!\\w)(?:cuenta)(?!\\w)"
        ],
        "model": "La cuenta, por favor.",
        "hint": "Rechnung = la cuenta"
@@ -476,8 +476,9 @@
        "q": "Wie viel zahlst du?",
        "o": [
         {
-         "t": "cuatro euros",
-         "ok": true
+         "t": "cuarenta euros",
+         "fb": "cuatro = vier, cuarenta = vierzig.",
+         "code": "LEX"
         },
         {
          "t": "catorce euros",
@@ -485,9 +486,8 @@
          "code": "LEX"
         },
         {
-         "t": "cuarenta euros",
-         "fb": "cuatro = vier, cuarenta = vierzig.",
-         "code": "LEX"
+         "t": "cuatro euros",
+         "ok": true
         }
        ],
        "o_de": false
@@ -496,7 +496,7 @@
        "you": "type",
        "q": "Frag, ob du mit Karte zahlen kannst.",
        "acc": [
-        "tarjeta"
+        "(?<!\\w)(?:tarjeta)(?!\\w)"
        ],
        "model": "¿Puedo pagar con tarjeta?",
        "hint": "mit Karte = con tarjeta"
@@ -510,7 +510,7 @@
        "you": "type",
        "q": "Bedanke dich und verabschiede dich.",
        "acc": [
-        "gracias"
+        "(?<!\\w)(?:gracias)(?!\\w)"
        ],
        "model": "¡Gracias! ¡Adiós!",
        "hint": "danke = gracias, tschüss = adiós"
@@ -531,7 +531,7 @@
        "you": "type",
        "q": "Bestelle einen Tee.",
        "acc": [
-        "te\\b"
+        "(?<!\\w)(?:(un|el|quiero|mi|para mi) te|te por favor)(?!\\w)"
        ],
        "model": "Un té, por favor.",
        "hint": ""
@@ -545,7 +545,7 @@
        "you": "type",
        "q": "Bestelle für dich ein Wasser.",
        "acc": [
-        "agua"
+        "(?<!\\w)(?:agua)(?!\\w)"
        ],
        "model": "Para mí, un agua, por favor.",
        "hint": ""
@@ -559,7 +559,8 @@
        "you": "type",
        "q": "Sag nein, ohne Kohlensäure.",
        "acc": [
-        "no"
+        "(?<!\\w)(?:no)(?!\\w)",
+        "(?<!\\w)(?:sin gas)(?!\\w)"
        ],
        "model": "No, sin gas, por favor.",
        "hint": ""
@@ -573,7 +574,7 @@
        "you": "type",
        "q": "Frag, was es kostet.",
        "acc": [
-        "cuanto"
+        "(?<!\\w)(?:cuanto)(?!\\w)"
        ],
        "model": "¿Cuánto es?",
        "hint": ""
@@ -587,7 +588,7 @@
        "you": "type",
        "q": "Sag, dass du bar zahlst.",
        "acc": [
-        "efectivo"
+        "(?<!\\w)(?:efectivo)(?!\\w)"
        ],
        "model": "En efectivo, por favor.",
        "hint": ""
@@ -596,7 +597,7 @@
        "you": "type",
        "q": "Bedanke dich.",
        "acc": [
-        "gracias"
+        "(?<!\\w)(?:gracias)(?!\\w)"
        ],
        "model": "¡Muchas gracias!",
        "hint": ""
@@ -638,10 +639,10 @@
       {
        "s": "¿Quedamos ___ sábado?",
        "o": [
-        "el",
-        "la"
+        "la",
+        "el"
        ],
-       "a": 0,
+       "a": 1,
        "code": "GEN",
        "why": "Wochentage sind maskulin: el sábado."
       },
@@ -658,20 +659,20 @@
       {
        "s": "Son ___ cinco y media.",
        "o": [
-        "las",
-        "la"
+        "la",
+        "las"
        ],
-       "a": 0,
+       "a": 1,
        "code": "GEN",
        "why": "es la una, aber son las dos, las tres …"
       },
       {
        "s": "El sábado no ___.",
        "o": [
-        "puedo",
-        "puede"
+        "puede",
+        "puedo"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "yo → puedo."
       }
@@ -726,7 +727,7 @@
        "you": "type",
        "q": "Antworte, dass es dir gut geht.",
        "acc": [
-        "bien"
+        "(?<!\\w)(?:bien)(?!\\w)"
        ],
        "model": "¡Muy bien! ¿Y tú?",
        "hint": "gut = bien"
@@ -741,10 +742,6 @@
        "q": "Am Samstag kannst du nicht. Schlag Sonntag vor.",
        "o": [
         {
-         "t": "El sábado no puedo. ¿Y el domingo?",
-         "ok": true
-        },
-        {
          "t": "La sábado no puedo. ¿Y la domingo?",
          "fb": "Wochentage sind maskulin: el sábado, el domingo.",
          "code": "GEN"
@@ -753,6 +750,10 @@
          "t": "El sábado no puede. ¿Y el domingo?",
          "fb": "ich kann nicht = no puedo.",
          "code": "PER"
+        },
+        {
+         "t": "El sábado no puedo. ¿Y el domingo?",
+         "ok": true
         }
        ],
        "o_de": false
@@ -766,7 +767,7 @@
        "you": "type",
        "q": "Schlag elf Uhr vormittags vor.",
        "acc": [
-        "a las once"
+        "(?<!\\w)(?:a las once)(?!\\w)"
        ],
        "model": "A las once de la mañana.",
        "hint": "um elf = a las once"
@@ -780,7 +781,7 @@
        "you": "type",
        "q": "Schlag die Terrasse des Cafés vor.",
        "acc": [
-        "terraza"
+        "(?<!\\w)(?:terraza)(?!\\w)"
        ],
        "model": "En la terraza del café.",
        "hint": "auf der Terrasse = en la terraza"
@@ -794,7 +795,7 @@
        "you": "type",
        "q": "Verabschiede dich bis Sonntag.",
        "acc": [
-        "hasta|nos vemos|adios"
+        "(?<!\\w)(?:hasta|nos vemos|adios)(?!\\w)"
        ],
        "model": "¡Hasta el domingo!",
        "hint": "bis Sonntag = hasta el domingo"
@@ -815,7 +816,7 @@
        "you": "type",
        "q": "Sag, dass Freitag perfekt ist.",
        "acc": [
-        "perfecto|vale|si"
+        "(?<!\\w)(?:perfecto|vale|si)(?!\\w)"
        ],
        "model": "¡Sí, perfecto!",
        "hint": ""
@@ -829,7 +830,7 @@
        "you": "type",
        "q": "Schlag halb acht abends vor.",
        "acc": [
-        "siete y media"
+        "(?<!\\w)(?:siete y media)(?!\\w)"
        ],
        "model": "A las siete y media de la tarde.",
        "hint": ""
@@ -843,7 +844,7 @@
        "you": "type",
        "q": "Sag zu.",
        "acc": [
-        "vale|perfecto|si"
+        "(?<!\\w)(?:vale|perfecto|si)(?!\\w)"
        ],
        "model": "¡Vale, a las ocho!",
        "hint": ""
@@ -857,7 +858,7 @@
        "you": "type",
        "q": "Schlag die Terrasse des Cafés vor.",
        "acc": [
-        "terraza"
+        "(?<!\\w)(?:terraza)(?!\\w)"
        ],
        "model": "En la terraza del café.",
        "hint": ""
@@ -866,7 +867,7 @@
        "you": "type",
        "q": "Verabschiede dich.",
        "acc": [
-        "nos vemos|hasta|adios"
+        "(?<!\\w)(?:nos vemos|hasta|adios)(?!\\w)"
        ],
        "model": "¡Nos vemos!",
        "hint": ""

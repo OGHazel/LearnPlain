@@ -34,7 +34,7 @@ scenarios:
         hint: habría sido mejor que …
       - say: "Tienes razón. Lo siento. | Du hast recht. Tut mir leid."
       - type: Schlag vor, dass ihr die Aufgaben künftig besser verteilt.
-        acc: ["repart"]
+        acc: ["repart\\w*"]
         model: Propongo que repartamos mejor las tareas.
         hint: verteilen = repartir
     test:
@@ -76,7 +76,7 @@ scenarios:
           - "Busco un puesto en lo que pueda tener más responsabilidad. | el puesto → en el que. | PRO"
       - say: "¿Cuáles son sus puntos fuertes? | Was sind Ihre Stärken?"
       - type: Nenn Teamarbeit und Organisation.
-        acc: ["equipo", "organiz"]
+        acc: ["equipo", "organiz\\w*"]
         model: Sé trabajar en equipo y soy muy organizado.
         hint: im Team = en equipo
       - say: "¿Y un punto débil? | Und eine Schwäche?"
@@ -113,7 +113,7 @@ scenarios:
     role:
       - say: "Gracias por venir. Quería hablar del rendimiento de Max. | Danke fürs Kommen. Ich wollte über Max' Leistungen sprechen."
       - type: Frag, ob es Probleme gibt.
-        acc: ["problema"]
+        acc: ["problema\\w*"]
         model: ¿Hay problemas?
         hint: Problem = el problema
       - say: "En inglés va bien, pero en lengua le cuesta. | In Englisch läuft es gut, aber in Sprache tut er sich schwer."

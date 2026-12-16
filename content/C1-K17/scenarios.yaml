@@ -18,7 +18,7 @@ scenarios:
     role:
       - say: "Ha recibido un requerimiento porque faltan documentos en su expediente. | Sie haben eine Aufforderung erhalten, weil Unterlagen in Ihrer Akte fehlen."
       - type: Frag, welche Unterlagen genau fehlen.
-        acc: ["documentos|documentacion", "falta"]
+        acc: ["documentos|documentacion", "falta\\w*"]
         model: ¿Qué documentos faltan exactamente?
         hint: fehlen = faltar
       - say: "El certificado de empadronamiento y una copia compulsada del pasaporte. | Die Meldebescheinigung und eine beglaubigte Kopie des Reisepasses."
@@ -33,7 +33,7 @@ scenarios:
         model: Quisiera solicitar una prórroga del plazo.
         hint: quisiera solicitar
       - type: Frag, ob du die Unterlagen elektronisch einreichen kannst.
-        acc: ["electronic|online|internet"]
+        acc: ["electronic\\w*|online\\w*|internet\\w*"]
         model: ¿Puedo presentar los documentos por vía electrónica?
         hint: elektronisch = por vía electrónica
       - say: "Sí, con su certificado digital. | Ja, mit Ihrem digitalen Zertifikat."
@@ -88,7 +88,7 @@ scenarios:
     test:
       - say: "¿Qué te parece el estudio? | Was hältst du von der Studie?"
       - type: Sag, dass die Ergebnisse interessant, aber nicht signifikant sind.
-        acc: ["resultados", "significativ"]
+        acc: ["resultados", "significativ\\w*"]
         model: Los resultados son interesantes, pero no son significativos.
       - type: Gib vorsichtig wieder, dass Kaffee laut Studie das Risiko senken würde.
         acc: ["segun", "reduciria"]

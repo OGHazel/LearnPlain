@@ -34,20 +34,20 @@
       {
        "s": "El vendedor me dijo que ___ cambiarlo.",
        "o": [
-        "podía",
-        "puedo"
+        "pueda",
+        "podía"
        ],
-       "a": 0,
-       "code": "TEM",
-       "why": "indirekte Rede in der Vergangenheit: puedo → podía."
+       "a": 1,
+       "code": "MOD",
+       "why": "decir (Information) + Indikativ: podía."
       },
       {
        "s": "¿Me lo ___ cambiar?",
        "o": [
-        "puede",
-        "pueden ustedes"
+        "pueden ustedes",
+        "puede"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "usted → puede."
       },
@@ -64,10 +64,10 @@
       {
        "s": "Lo compré hace una semana, ___ estoy dentro del plazo.",
        "o": [
-        "así que",
-        "aunque"
+        "aunque",
+        "así que"
        ],
-       "a": 0,
+       "a": 1,
        "code": "LEX",
        "why": "así que = also, deshalb."
       }
@@ -128,8 +128,8 @@
        "you": "type",
        "q": "Sag, dass du dieses Handy letzte Woche gekauft hast und es nicht funktioniert.",
        "acc": [
-        "compre",
-        "no funciona"
+        "(?<!\\w)(?:compre)(?!\\w)",
+        "(?<!\\w)(?:no funciona)(?!\\w)"
        ],
        "model": "Compré este móvil la semana pasada y no funciona.",
        "hint": "ich kaufte = compré"
@@ -143,7 +143,7 @@
        "you": "type",
        "q": "Sag ja und dass du ihn umtauschen möchtest.",
        "acc": [
-        "cambiar"
+        "(?<!\\w)(?:cambiar\\w*)(?!\\w)"
        ],
        "model": "Sí, aquí lo tiene. Quiero cambiarlo.",
        "hint": "umtauschen = cambiar"
@@ -158,8 +158,9 @@
        "q": "Verlange dein Geld zurück.",
        "o": [
         {
-         "t": "Entonces quiero que me devuelvan el dinero.",
-         "ok": true
+         "t": "Entonces quiero devolverme el dinero.",
+         "fb": "Die anderen sollen zahlen → que me devuelvan.",
+         "code": "ORD"
         },
         {
          "t": "Entonces quiero que me devuelven el dinero.",
@@ -167,9 +168,8 @@
          "code": "MOD"
         },
         {
-         "t": "Entonces quiero devolverme el dinero.",
-         "fb": "Die anderen sollen zahlen → que me devuelvan.",
-         "code": "ORD"
+         "t": "Entonces quiero que me devuelvan el dinero.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -183,8 +183,8 @@
        "you": "type",
        "q": "Sag, dass du ein Recht auf Rückerstattung hast und das Beschwerdeformular möchtest.",
        "acc": [
-        "derecho",
-        "reclamaciones"
+        "(?<!\\w)(?:derecho)(?!\\w)",
+        "(?<!\\w)(?:reclamaciones)(?!\\w)"
        ],
        "model": "Tengo derecho al reembolso. Quiero la hoja de reclamaciones.",
        "hint": "Recht = el derecho"
@@ -200,8 +200,8 @@
        "you": "type",
        "q": "Erklär, dass dir die Bestellung kaputt geliefert wurde.",
        "acc": [
-        "pedido",
-        "roto|defectuoso"
+        "(?<!\\w)(?:pedido)(?!\\w)",
+        "(?<!\\w)(?:roto|defectuoso)(?!\\w)"
        ],
        "model": "El pedido llegó roto.",
        "hint": ""
@@ -215,7 +215,7 @@
        "you": "type",
        "q": "Sag, vor drei Tagen.",
        "acc": [
-        "hace tres dias"
+        "(?<!\\w)(?:hace tres dias)(?!\\w)"
        ],
        "model": "Hace tres días.",
        "hint": ""
@@ -229,7 +229,7 @@
        "you": "type",
        "q": "Frag, ob du den Versand zahlen musst.",
        "acc": [
-        "pagar"
+        "(?<!\\w)(?:pagar)(?!\\w)"
        ],
        "model": "¿Tengo que pagar el envío?",
        "hint": ""
@@ -269,24 +269,24 @@
      "title": "Sprachmittel",
      "choice": [
       {
-       "s": "El ministro dijo que ___ la ley.",
+       "s": "Ayer el ministro anunció que la semana siguiente ___ la ley.",
        "o": [
-        "cambiarían",
-        "cambiarán ayer"
+        "cambiaron",
+        "cambiarían"
        ],
-       "a": 0,
+       "a": 1,
        "code": "TEM",
-       "why": "indirekte Rede, Vergangenheit: Futuro → Condicional."
+       "why": "Zukunft aus Sicht der Vergangenheit → Condicional."
       },
       {
        "s": "El presidente afirmó que la situación ___ mejorando.",
        "o": [
         "estaba",
-        "está ayer"
+        "esté"
        ],
        "a": 0,
-       "code": "TEM",
-       "why": "indirekte Rede: está → estaba."
+       "code": "MOD",
+       "why": "afirmar + Indikativ: estaba."
       },
       {
        "s": "No creo que la noticia ___ verdad.",
@@ -301,10 +301,10 @@
       {
        "s": "Según ___ periódico, hay elecciones en mayo.",
        "o": [
-        "el",
-        "la"
+        "la",
+        "el"
        ],
-       "a": 0,
+       "a": 1,
        "code": "GEN",
        "why": "el periódico."
       }
@@ -363,7 +363,7 @@
        "you": "type",
        "q": "Sag, dass du sie im Radio gehört hast.",
        "acc": [
-        "radio"
+        "(?<!\\w)(?:radio)(?!\\w)"
        ],
        "model": "Sí, las he escuchado en la radio.",
        "hint": "im Radio = en la radio"
@@ -378,6 +378,11 @@
        "q": "Gib wieder, dass die Wahlen im Mai stattfinden würden.",
        "o": [
         {
+         "t": "Dijeron que las elecciones sean en mayo.",
+         "fb": "Nach decir (Information) kein Subjuntivo.",
+         "code": "MOD"
+        },
+        {
          "t": "Dijeron que las elecciones serían en mayo.",
          "ok": true
         },
@@ -385,11 +390,6 @@
          "t": "Dijeron que las elecciones son en mayo ayer.",
          "fb": "indirekte Rede, Vergangenheit: serían.",
          "code": "TEM"
-        },
-        {
-         "t": "Dijeron que las elecciones sean en mayo.",
-         "fb": "Nach decir (Information) kein Subjuntivo.",
-         "code": "MOD"
         }
        ],
        "o_de": false
@@ -403,8 +403,8 @@
        "you": "type",
        "q": "Sag, dass du nicht glaubst, dass das stimmt.",
        "acc": [
-        "no creo que",
-        "sea"
+        "(?<!\\w)(?:no creo que)(?!\\w)",
+        "(?<!\\w)(?:sea)(?!\\w)"
        ],
        "model": "No creo que sea verdad. Puede ser un bulo.",
        "hint": "no creo que + sea"
@@ -413,7 +413,7 @@
        "you": "type",
        "q": "Frag, was die Quelle ist.",
        "acc": [
-        "fuente"
+        "(?<!\\w)(?:fuente)(?!\\w)"
        ],
        "model": "¿Cuál es la fuente?",
        "hint": "die Quelle = la fuente"
@@ -434,8 +434,8 @@
        "you": "type",
        "q": "Gib wieder, dass er mehr Busse versprochen hat.",
        "acc": [
-        "dijo que|ha dicho que",
-        "autobuses"
+        "(?<!\\w)(?:dijo que|ha dicho que)(?!\\w)",
+        "(?<!\\w)(?:autobuses)(?!\\w)"
        ],
        "model": "Dijo que habría más autobuses.",
        "hint": ""
@@ -449,8 +449,8 @@
        "you": "type",
        "q": "Sag, dass es aus einer verlässlichen Quelle kommt.",
        "acc": [
-        "fuente",
-        "fiable"
+        "(?<!\\w)(?:fuente)(?!\\w)",
+        "(?<!\\w)(?:fiable)(?!\\w)"
        ],
        "model": "Sí, es de una fuente fiable.",
        "hint": ""
@@ -502,30 +502,30 @@
       {
        "s": "En Alemania la Navidad se celebra ___ en España.",
        "o": [
-        "igual que",
-        "tan que"
+        "tan que",
+        "igual que"
        ],
-       "a": 0,
+       "a": 1,
        "code": "KON",
        "why": "genauso wie = igual que."
       },
       {
        "s": "Cuando era niño, siempre ___ el turrón.",
        "o": [
-        "comía",
-        "comí"
+        "comí",
+        "comía"
        ],
-       "a": 0,
+       "a": 1,
        "code": "TEM",
        "why": "Gewohnheit → Imperfecto."
       },
       {
        "s": "Ojalá ___ a ver las Fallas el año que viene.",
        "o": [
-        "podamos",
-        "podemos"
+        "podemos",
+        "podamos"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "ojalá + Subjuntivo."
       }
@@ -582,7 +582,7 @@
        "you": "type",
        "q": "Sag, dass du sie nur aus dem Fernsehen kennst.",
        "acc": [
-        "television|tele"
+        "(?<!\\w)(?:television|tele)(?!\\w)"
        ],
        "model": "Solo las conozco de la televisión.",
        "hint": "aus dem Fernsehen = de la televisión"
@@ -597,8 +597,9 @@
        "q": "Frag, warum man sie verbrennt.",
        "o": [
         {
-         "t": "¿Por qué se queman?",
-         "ok": true
+         "t": "¿Por qué queman se?",
+         "fb": "se steht vor dem Verb: se queman.",
+         "code": "ORD"
         },
         {
          "t": "¿Porque se queman?",
@@ -606,9 +607,8 @@
          "code": "ORT"
         },
         {
-         "t": "¿Por qué queman se?",
-         "fb": "se steht vor dem Verb: se queman.",
-         "code": "ORD"
+         "t": "¿Por qué se queman?",
+         "ok": true
         }
        ],
        "o_de": false
@@ -622,8 +622,8 @@
        "you": "type",
        "q": "Erzähl, dass man in Deutschland an Weihnachten einen Baum schmückt.",
        "acc": [
-        "arbol",
-        "navidad"
+        "(?<!\\w)(?:arbol)(?!\\w)",
+        "(?<!\\w)(?:navidad)(?!\\w)"
        ],
        "model": "En Alemania, en Navidad se decora un árbol.",
        "hint": "man schmückt = se decora"
@@ -632,7 +632,7 @@
        "you": "type",
        "q": "Sag, dass du hoffst, nächstes Jahr zu den Fallas zu kommen.",
        "acc": [
-        "ojala|espero"
+        "(?<!\\w)(?:ojala|espero)(?!\\w)"
        ],
        "model": "Ojalá pueda ver las Fallas el año que viene.",
        "hint": "ojalá + Subjuntivo"
@@ -653,7 +653,7 @@
        "you": "type",
        "q": "Sag, Weihnachten.",
        "acc": [
-        "navidad"
+        "(?<!\\w)(?:navidad)(?!\\w)"
        ],
        "model": "La Navidad.",
        "hint": ""
@@ -667,8 +667,8 @@
        "you": "type",
        "q": "Erzähl, dass ihr am Heiligabend zusammen esst.",
        "acc": [
-        "nochebuena",
-        "cenamos|comemos"
+        "(?<!\\w)(?:nochebuena)(?!\\w)",
+        "(?<!\\w)(?:cenamos|comemos)(?!\\w)"
        ],
        "model": "En Nochebuena cenamos toda la familia.",
        "hint": ""
@@ -710,20 +710,20 @@
       {
        "s": "Es necesario que ___ menos plástico.",
        "o": [
-        "usemos",
-        "usamos"
+        "usamos",
+        "usemos"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "es necesario que + Subjuntivo."
       },
       {
        "s": "Si todos usamos el transporte público, ___ menos contaminación.",
        "o": [
-        "habrá",
-        "haya"
+        "haya",
+        "habrá"
        ],
-       "a": 0,
+       "a": 1,
        "code": "TEM",
        "why": "realer Fall: si + Präsens → Futur."
       },
@@ -740,10 +740,10 @@
       {
        "s": "Creo que la energía solar ___ el futuro.",
        "o": [
-        "es",
-        "sea"
+        "sea",
+        "es"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "creo que + Indikativ."
       }
@@ -799,9 +799,9 @@
        "you": "type",
        "q": "Sag, dass du Papier, Glas und Plastik trennst.",
        "acc": [
-        "papel",
-        "vidrio",
-        "plastico"
+        "(?<!\\w)(?:papel)(?!\\w)",
+        "(?<!\\w)(?:vidrio)(?!\\w)",
+        "(?<!\\w)(?:plastico)(?!\\w)"
        ],
        "model": "Sí, separo el papel, el vidrio y el plástico.",
        "hint": "trennen = separar"
@@ -820,14 +820,14 @@
          "ok": true
         },
         {
-         "t": "Es importante que todos usamos más el transporte público.",
-         "fb": "es importante que + Subjuntivo: usemos.",
-         "code": "MOD"
-        },
-        {
          "t": "Es importante que todos usar más el transporte público.",
          "fb": "Nach que braucht es ein konjugiertes Verb.",
          "code": "PER"
+        },
+        {
+         "t": "Es importante que todos usamos más el transporte público.",
+         "fb": "es importante que + Subjuntivo: usemos.",
+         "code": "MOD"
         }
        ],
        "o_de": false
@@ -841,10 +841,10 @@
        "you": "type",
        "q": "Sag, dass die Stadt mehr Radwege bauen sollte.",
        "acc": [
-        "deberia",
-        "carril"
+        "(?<!\\w)(?:deberia)(?!\\w)",
+        "(?<!\\w)(?:carril|carriles)(?!\\w)"
        ],
-       "model": "El ayuntamiento debería construir más carril bici.",
+       "model": "El ayuntamiento debería construir más carriles bici.",
        "hint": "sollte = debería"
       }
      ]
@@ -863,8 +863,8 @@
        "you": "type",
        "q": "Sag, dass du kein Plastik kaufst und Taschen wiederverwendest.",
        "acc": [
-        "plastico",
-        "reutiliz"
+        "(?<!\\w)(?:plastico)(?!\\w)",
+        "(?<!\\w)(?:reutiliz\\w*)(?!\\w)"
        ],
        "model": "No compro plástico y reutilizo las bolsas.",
        "hint": ""
@@ -873,7 +873,7 @@
        "you": "type",
        "q": "Sag, dass Solarenergie die Zukunft ist.",
        "acc": [
-        "energia solar"
+        "(?<!\\w)(?:energia solar)(?!\\w)"
        ],
        "model": "Creo que la energía solar es el futuro.",
        "hint": ""
@@ -935,10 +935,10 @@
       {
        "s": "___ la pena ver el castillo.",
        "o": [
-        "Merece",
-        "Merecen"
+        "Merecen",
+        "Merece"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "merecer la pena = sich lohnen."
       },
@@ -1006,7 +1006,7 @@
        "you": "type",
        "q": "Sag, dass dein Freund kein Spanisch spricht und du übersetzt.",
        "acc": [
-        "traduzco|traduc|interprete"
+        "(?<!\\w)(?:traduzco|traduc|interprete)(?!\\w)"
        ],
        "model": "Mi amigo no habla español, yo traduzco.",
        "hint": "übersetzen = traducir"
@@ -1016,8 +1016,9 @@
        "q": "Dein Freund fragt, ob es Ermäßigung für Studenten gibt.",
        "o": [
         {
-         "t": "Mi amigo pregunta si hay descuento para estudiantes.",
-         "ok": true
+         "t": "Mi amigo pregunta si hay descuento por estudiantes.",
+         "fb": "für Studenten = para estudiantes.",
+         "code": "PP"
         },
         {
          "t": "Mi amigo pregunta que hay descuento para estudiantes.",
@@ -1025,9 +1026,8 @@
          "code": "ORD"
         },
         {
-         "t": "Mi amigo pregunta si hay descuento por estudiantes.",
-         "fb": "für Studenten = para estudiantes.",
-         "code": "PP"
+         "t": "Mi amigo pregunta si hay descuento para estudiantes.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -1041,7 +1041,7 @@
        "you": "type",
        "q": "Frag, was es sich lohnt anzusehen.",
        "acc": [
-        "merece la pena|vale la pena"
+        "(?<!\\w)(?:merece la pena|vale la pena)(?!\\w)"
        ],
        "model": "¿Qué merece la pena ver?",
        "hint": "sich lohnen = merecer la pena"
@@ -1055,7 +1055,7 @@
        "you": "type",
        "q": "Erklär deinem Freund auf Spanisch, dass die Altstadt ein Muss ist.",
        "acc": [
-        "imprescindible|tienes que ver"
+        "(?<!\\w)(?:imprescindible|tienes que ver)(?!\\w)"
        ],
        "model": "Dice que el casco antiguo es imprescindible.",
        "hint": "dice que …"
@@ -1076,7 +1076,7 @@
        "you": "type",
        "q": "Frag nach einem Stadtplan.",
        "acc": [
-        "plano"
+        "(?<!\\w)(?:plano)(?!\\w)"
        ],
        "model": "¿Tiene un plano de la ciudad?",
        "hint": ""
@@ -1090,8 +1090,8 @@
        "you": "type",
        "q": "Frag, ob die Führung auf Deutsch ist.",
        "acc": [
-        "visita",
-        "aleman"
+        "(?<!\\w)(?:visita)(?!\\w)",
+        "(?<!\\w)(?:aleman)(?!\\w)"
        ],
        "model": "¿La visita guiada es en alemán?",
        "hint": ""

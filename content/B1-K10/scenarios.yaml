@@ -8,7 +8,7 @@ scenarios:
       choice:
         - "Cuando llegué al aeropuerto, el vuelo ya ___. | había salido / salió | 0 | TEM | Vorvergangenheit → Pluscuamperfecto."
         - "Mi maleta no ___. | ha llegado / había llegar | 0 | TEM | Ergebnis jetzt → Perfecto."
-        - "Me dijeron que ___ una huelga. | había / hubo ayer | 0 | TEM | Hintergrund → Imperfecto/Pluscuamperfecto."
+        - "Me dijeron que ___ una huelga. | había / haya | 0 | MOD | decir (Information) + Indikativ: había."
         - "Quiero ___ el reembolso. | solicitar / solicito | 0 | PER | querer + Infinitiv."
       type:
         - "El vuelo fue ___. (gestrichen) | gestrichen | cancelado | LEX | cancelado = gestrichen"
@@ -39,7 +39,7 @@ scenarios:
         hint: Entschädigung = la indemnización
     test:
       - type: Sag, dass dein Flug gestrichen wurde.
-        acc: ["cancelad"]
+        acc: ["cancelad\\w*"]
         model: Mi vuelo ha sido cancelado.
       - say: "Sí, hay una huelga. | Ja, es gibt einen Streik."
       - type: Frag, wann der nächste Flug geht.
@@ -80,7 +80,7 @@ scenarios:
           - "Sí, estoy mucho el pie y no puedo andar. | Schmerzen → me duele. | LEX"
       - say: "Vamos a hacer una radiografía. ¿Es alérgico a un medicamento? | Wir machen ein Röntgenbild. Sind Sie gegen ein Medikament allergisch?"
       - type: Sag, dass du keine Allergien hast.
-        acc: ["no"]
+        acc: ["alergi\\w*|alergic\\w*", "no|ninguna"]
         model: No, no soy alérgico a nada.
         hint: gegen nichts = a nada
       - say: "¿Tiene seguro médico? | Haben Sie eine Krankenversicherung?"
@@ -99,7 +99,7 @@ scenarios:
         model: Me duele el brazo.
       - say: "Tiene una fractura. | Sie haben einen Bruch."
       - type: Frag, wann du nach Hause darfst.
-        acc: ["alta|casa"]
+        acc: ["cuando", "alta|casa"]
         model: ¿Cuándo me dan de alta?
 
   - n: 34
