@@ -1,0 +1,171 @@
+scenarios:
+  - n: 14
+    slug: bahn-bus
+    emoji: "🚆"
+    can: Ich kann Fahrkarten kaufen, nach Abfahrt und Gleis fragen und Durchsagen verstehen.
+    partner: "🧑 Taquillero"
+    practice:
+      choice:
+        - "Un billete ___ Madrid, por favor. | para / por | 0 | PP | Ziel → para."
+        - "¿De qué ___ sale el tren? | andén / anden | 0 | ORT | andén mit Akzent."
+        - "El tren ___ con diez minutos de retraso. | ha llegado / he llegado | 0 | PER | el tren (er) → ha llegado."
+        - "Ayer ___ el autobús de las ocho. | cogí / he cogido | 0 | TEM | ayer → Indefinido: cogí."
+      type:
+        - "Un billete de ida y ___. | zurück | vuelta | LEX | ida y vuelta = hin und zurück"
+        - "¿A qué hora ___ el próximo tren? | salir, 3. Person | sale | PER | salir: salgo, sales, sale …"
+      order:
+        - "¿A qué hora sale el próximo tren para Valencia? | Wann fährt der nächste Zug nach Valencia? | ORD | Fragewort – Verb – Subjekt."
+    role:
+      - say: "¡Buenos días! ¿Adónde va? | Guten Morgen! Wohin fahren Sie?"
+      - type: Sag, dass du eine Fahrkarte nach Madrid möchtest.
+        acc: ["billete", "madrid"]
+        model: Un billete para Madrid, por favor.
+        hint: die Fahrkarte = el billete, nach = para
+      - say: "¿Solo ida o ida y vuelta? | Nur hin oder hin und zurück?"
+      - choice: Du möchtest hin und zurück.
+        o:
+          - "+Ida y vuelta, por favor."
+          - "Ida y volver, por favor. | hin und zurück = ida y vuelta. | LEX"
+          - "Solo ida, por favor. | solo ida = nur hin. | LEX"
+      - say: "Son cuarenta y cinco euros. El tren sale a las diez y cuarto. | Das macht 45 Euro. Der Zug fährt um Viertel nach zehn."
+      - type: Frag, von welchem Gleis er abfährt.
+        acc: ["anden"]
+        model: ¿De qué andén sale?
+        hint: das Gleis = el andén
+      - say: "Del andén tres. | Von Gleis drei."
+      - say: "El tren con destino Madrid tiene un retraso de veinte minutos. | Der Zug nach Madrid hat zwanzig Minuten Verspätung."
+        who: "📢 Megafonía"
+      - choice: Was hast du gehört?
+        de: true
+        o:
+          - "+Der Zug hat 20 Minuten Verspätung."
+          - "Der Zug fällt aus. | retraso = Verspätung, nicht Ausfall. | LEX"
+          - "Der Zug fährt von Gleis 20. | veinte minutos = 20 Minuten. | LEX"
+    test:
+      - say: "¡Hola! ¿Qué desea? | Hallo! Was möchten Sie?"
+      - type: Kauf eine einfache Fahrkarte nach Valencia.
+        acc: ["billete", "ida"]
+        model: Un billete de ida para Valencia, por favor.
+      - say: "Muy bien. Son treinta euros. | Sehr gut. Dreißig Euro."
+      - type: Frag, wann der nächste Zug fährt.
+        acc: ["proximo", "tren|sale"]
+        model: ¿A qué hora sale el próximo tren?
+      - say: "A las once y media, del andén dos. | Um halb zwölf, von Gleis zwei."
+      - type: Frag, ob er direkt fährt.
+        acc: ["directo"]
+        model: ¿Es directo?
+      - say: "No, tiene que cambiar en Madrid. | Nein, Sie müssen in Madrid umsteigen."
+      - type: Bedanke dich.
+        acc: ["gracias"]
+        model: ¡Muchas gracias!
+
+  - n: 19
+    slug: wochenende
+    emoji: "🏖️"
+    can: Ich kann erzählen, was ich am Wochenende gemacht habe, und nachfragen.
+    partner: "👩 Lucía"
+    practice:
+      choice:
+        - "El sábado ___ a la playa. | fui / fue | 0 | PER | yo → fui."
+        - "Este fin de semana ___ mucho. | he descansado / descansaba | 0 | TEM | abgeschlossen, Zeitraum noch nicht vorbei → Perfecto."
+        - "Ayer ___ una película. | vimos / hemos visto | 0 | TEM | ayer → Indefinido."
+        - "¿Qué ___ el domingo? | hiciste / hizo | 0 | PER | tú → hiciste."
+      type:
+        - "El viernes ___ con unos amigos. (salir, yo) | salir, yo, Indefinido | salí | TEM | salir → salí"
+        - "¿Lo ___ bien? (pasar, tú) | pasar, tú, Indefinido | pasaste | PER | tú → -aste"
+      order:
+        - "El sábado fuimos a la playa y comimos arroz. | Am Samstag sind wir an den Strand gefahren und haben Reis gegessen. | ORD | Abgeschlossene Ereignisse → Indefinido."
+    role:
+      - say: "¡Hola, Jonas! ¿Qué tal el fin de semana? | Hallo Jonas! Wie war das Wochenende?"
+      - type: Sag, dass es sehr gut war.
+        acc: ["bien|genial"]
+        model: ¡Muy bien, gracias!
+        hint: gut = bien
+      - say: "¿Qué hiciste? | Was hast du gemacht?"
+      - choice: Am Samstag warst du am Strand.
+        o:
+          - "+El sábado fui a la playa."
+          - "El sábado fue a la playa. | fue = er/sie ging. Ich = fui. | PER"
+          - "El sábado voy a la playa. | voy = ich gehe (jetzt). Vergangenheit = fui. | TEM"
+      - say: "¡Qué bien! ¿Con quién? | Wie schön! Mit wem?"
+      - type: Sag, dass du mit Freunden dort warst.
+        acc: ["amigos"]
+        model: Con unos amigos.
+        hint: mit Freunden = con unos amigos
+      - say: "¿Y el domingo? | Und am Sonntag?"
+      - type: Sag, dass du am Sonntag zu Hause geblieben bist und dich ausgeruht hast.
+        acc: ["casa", "descans\\w*"]
+        model: El domingo me quedé en casa y descansé.
+        hint: ich blieb = me quedé, ich ruhte mich aus = descansé
+      - type: Frag zurück, was sie gemacht hat.
+        acc: ["y tu|hiciste"]
+        model: ¿Y tú? ¿Qué hiciste?
+        hint: was hast du gemacht = qué hiciste
+    test:
+      - say: "¿Qué tal el sábado? | Wie war der Samstag?"
+      - type: Sag, dass du ins Museum gegangen bist.
+        acc: ["fui", "museo"]
+        model: Fui al museo.
+      - say: "¿Te gustó? | Hat es dir gefallen?"
+      - type: Sag, dass es dir sehr gefallen hat.
+        acc: ["gusto"]
+        model: Sí, me gustó mucho.
+      - say: "¿Y por la noche? | Und abends?"
+      - type: Sag, dass du mit Ana zu Abend gegessen hast.
+        acc: ["cen\\w*", "ana"]
+        model: Cené con Ana.
+      - type: Frag, was sie am Wochenende gemacht hat.
+        acc: ["hiciste"]
+        model: ¿Y tú, qué hiciste?
+
+  - n: 23
+    slug: ausflug-wetter
+    emoji: "⛅"
+    can: Ich kann über das Wetter sprechen und einen Ausflug planen und davon erzählen.
+    partner: "👨 Pablo"
+    practice:
+      choice:
+        - "Hoy ___ mucho calor. | hace / hay | 0 | LEX | Wetter mit hacer: hace calor."
+        - "Ayer ___ todo el día. | llovió / llueve | 0 | TEM | ayer → llovió."
+        - "Mañana ___ sol. | va a hacer / hizo | 0 | TEM | Zukunft → va a hacer."
+        - "En la montaña ___ nieve. | hay / hace | 0 | LEX | Schnee liegt → hay nieve."
+      type:
+        - "¿Qué tiempo ___ hoy? | hacer | hace | LEX | ¿Qué tiempo hace? = Wie ist das Wetter?"
+        - "Hace ___ (es ist windig) | Wind | viento | LEX | hace viento = es ist windig"
+      order:
+        - "El domingo hizo sol y fuimos a la montaña. | Am Sonntag schien die Sonne und wir fuhren in die Berge. | ORD | Wetter und Ereignis in der Vergangenheit: Indefinido."
+    role:
+      - say: "¿Hacemos una excursión el sábado? | Machen wir am Samstag einen Ausflug?"
+      - type: Sag ja und frag, wie das Wetter wird.
+        acc: ["tiempo"]
+        model: ¡Sí! ¿Qué tiempo va a hacer?
+        hint: Wie wird das Wetter? = ¿Qué tiempo va a hacer?
+      - say: "Va a hacer sol, pero también viento. | Es wird sonnig, aber auch windig."
+      - choice: Schlag vor, eine Jacke mitzunehmen.
+        o:
+          - "+Entonces llevamos una chaqueta."
+          - "Entonces llevamos un chaqueta. | la chaqueta → una chaqueta. | GEN"
+          - "Entonces hace una chaqueta. | mitnehmen = llevar. | LEX"
+      - say: "Buena idea. ¿A la montaña o a la playa? | Gute Idee. In die Berge oder an den Strand?"
+      - type: Wähle die Berge, weil es windig ist.
+        acc: ["montana"]
+        model: A la montaña, porque hace viento.
+        hint: weil = porque
+      - say: "El lunes después... ¿Qué tal la excursión? | Am Montag danach … Wie war der Ausflug?"
+      - type: Sag, dass es super war, aber am Nachmittag geregnet hat.
+        acc: ["llovio"]
+        model: Fue genial, pero por la tarde llovió.
+        hint: es regnete = llovió
+    test:
+      - say: "¿Qué tiempo hace hoy en Valencia? | Wie ist das Wetter heute in Valencia?"
+      - type: Sag, dass es heiß und sonnig ist.
+        acc: ["calor", "sol"]
+        model: Hace calor y hace sol.
+      - say: "¿Y ayer? | Und gestern?"
+      - type: Sag, dass es gestern bewölkt war.
+        acc: ["nublado"]
+        model: Ayer estuvo nublado.
+      - say: "¿Adónde vas a ir el domingo? | Wohin fährst du am Sonntag?"
+      - type: Sag, dass du an den Strand fährst.
+        acc: ["playa"]
+        model: Voy a ir a la playa.

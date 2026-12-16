@@ -1,0 +1,142 @@
+scenarios:
+  - n: 55
+    slug: behoerdenschreiben
+    emoji: "🏛️"
+    can: Ich kann ein offizielles Schreiben verstehen, formell antworten und fehlende Unterlagen nachreichen.
+    partner: "👩 Funcionaria"
+    practice:
+      choice:
+        - "Le rogamos que ___ los documentos en un plazo de diez días. | aporte / aporta | 0 | MOD | rogar que + Subjuntivo."
+        - "En caso de que no ___ los documentos, se cerrará la solicitud. | presente / presenta | 0 | MOD | en caso de que + Subjuntivo."
+        - "Adjunto ___ copia compulsada del pasaporte. | la / el | 0 | GEN | la copia."
+        - "Por medio del presente escrito, ___ la renovación del permiso. | solicito / solicite | 0 | MOD | Antrag, Tatsache → Indikativ."
+      type:
+        - "Necesito el certificado de ___. (Meldebescheinigung) | Meldebescheinigung | empadronamiento | LEX | el certificado de empadronamiento"
+        - "Ha recibido un ___ oficial. (Aufforderung) | Aufforderung | requerimiento | LEX | el requerimiento oficial"
+      order:
+        - "Le rogamos que aporte los documentos en un plazo de diez días. | Wir bitten Sie, die Unterlagen innerhalb von zehn Tagen einzureichen. | ORD | rogar que + Subjuntivo."
+    role:
+      - say: "Ha recibido un requerimiento porque faltan documentos en su expediente. | Sie haben eine Aufforderung erhalten, weil Unterlagen in Ihrer Akte fehlen."
+      - type: Frag, welche Unterlagen genau fehlen.
+        acc: ["documentos|documentacion", "falta\\w*"]
+        model: ¿Qué documentos faltan exactamente?
+        hint: fehlen = faltar
+      - say: "El certificado de empadronamiento y una copia compulsada del pasaporte. | Die Meldebescheinigung und eine beglaubigte Kopie des Reisepasses."
+      - choice: Frag, was passiert, falls du sie nicht rechtzeitig einreichen kannst.
+        o:
+          - "+¿Qué pasa en caso de que no pueda presentarlos a tiempo?"
+          - "¿Qué pasa en caso de que no puedo presentarlos a tiempo? | en caso de que + Subjuntivo: pueda. | MOD"
+          - "¿Qué pasa en caso que no pueda presentarlos a tiempo? | en caso de que. | PRE"
+      - say: "Se cerraría su solicitud. Pero puede pedir una prórroga. | Ihr Antrag würde geschlossen. Aber Sie können eine Verlängerung beantragen."
+      - type: Sag, dass du eine Verlängerung der Frist beantragen möchtest.
+        acc: ["prorroga|ampliacion", "plazo"]
+        model: Quisiera solicitar una prórroga del plazo.
+        hint: quisiera solicitar
+      - type: Frag, ob du die Unterlagen elektronisch einreichen kannst.
+        acc: ["electronic\\w*|online\\w*|internet\\w*"]
+        model: ¿Puedo presentar los documentos por vía electrónica?
+        hint: elektronisch = por vía electrónica
+      - say: "Sí, con su certificado digital. | Ja, mit Ihrem digitalen Zertifikat."
+    test:
+      - type: Beginne ein formelles Schreiben, mit dem du die Verlängerung deiner Aufenthaltserlaubnis beantragst.
+        acc: ["solicito", "permiso de residencia"]
+        model: Por medio del presente escrito, solicito la renovación del permiso de residencia.
+      - type: Schreib, dass du eine beglaubigte Kopie beifügst.
+        acc: ["adjunto", "compulsada"]
+        model: Adjunto una copia compulsada del pasaporte.
+      - type: Bitte um eine Empfangsbestätigung.
+        acc: ["acuse de recibo"]
+        model: Les ruego que me manden un acuse de recibo.
+
+  - n: 57
+    slug: wissenschaft
+    emoji: "🔬"
+    can: Ich kann über wissenschaftliche Studien sprechen, Ergebnisse einordnen und Korrelation von Kausalität unterscheiden.
+    partner: "👨 Investigador"
+    practice:
+      choice:
+        - "Que haya correlación no significa que ___ causalidad. | haya / hay | 0 | MOD | Que + Subjuntivo als Subjekt; no significa que + Subjuntivo."
+        - "Los resultados ___ publicados el año pasado. | fueron / estuvieron | 0 | SE | Vorgangspassiv: ser + Partizip."
+        - "Según el estudio, el café ___ el riesgo. | reduciría / reduzca | 0 | MOD | vorsichtige Wiedergabe → Condicional."
+        - "Faltaba un grupo de ___. | control / controlo | 0 | LEX | el grupo de control."
+      type:
+        - "El ___ fue publicado en una revista. (Befund) | Befund | hallazgo | LEX | el hallazgo"
+        - "Es un dato ___. (statistisch) | statistisch | estadístico | LEX | estadístico"
+      order:
+        - "Que dos variables tengan correlación no implica una relación causal. | Dass zwei Variablen korrelieren, bedeutet keinen kausalen Zusammenhang. | ORD | Que + Subjuntivo am Satzanfang."
+    role:
+      - say: "Nuestro estudio muestra que las personas que beben café viven más. | Unsere Studie zeigt, dass Kaffeetrinker länger leben."
+      - type: Frag, wie viele Personen an der Studie teilgenommen haben.
+        acc: ["cuantas personas|cuantos"]
+        model: ¿Cuántas personas participaron en el estudio?
+        hint: teilnehmen = participar
+      - say: "Más de diez mil, durante veinte años. | Über zehntausend, zwanzig Jahre lang."
+      - choice: Wende ein, dass Korrelation keine Kausalität bedeutet.
+        o:
+          - "+Pero que haya correlación no significa que haya causalidad."
+          - "Pero que hay correlación no significa que hay causalidad. | Que am Satzanfang + Subjuntivo: haya. | MOD"
+          - "Pero que haya correlación no significa que sea causalidad de. | Ohne de; no significa que haya causalidad. | PRE"
+      - say: "Tiene razón, por eso hablamos de asociación. | Sie haben recht, deshalb sprechen wir von einem Zusammenhang."
+      - type: Frag, ob es eine Kontrollgruppe gab.
+        acc: ["grupo de control"]
+        model: ¿Hubo un grupo de control?
+        hint: Kontrollgruppe = grupo de control
+      - type: Frag, welche Methode sie verwendet haben.
+        acc: ["metodo|metodologia"]
+        model: ¿Qué metodología utilizaron?
+        hint: Methodik = la metodología
+    test:
+      - say: "¿Qué te parece el estudio? | Was hältst du von der Studie?"
+      - type: Sag, dass die Ergebnisse interessant, aber nicht signifikant sind.
+        acc: ["resultados", "significativ\\w*"]
+        model: Los resultados son interesantes, pero no son significativos.
+      - type: Gib vorsichtig wieder, dass Kaffee laut Studie das Risiko senken würde.
+        acc: ["segun", "reduciria"]
+        model: Según el estudio, el café reduciría el riesgo.
+
+  - n: 58
+    slug: steuern
+    emoji: "🧮"
+    can: Ich kann mit einer Steuerberaterin über die Steuererklärung sprechen und Abzüge klären.
+    partner: "👩 Asesora fiscal"
+    practice:
+      choice:
+        - "Le conviene que ___ la declaración conjunta. | haga / hace | 0 | MOD | convenir que + Subjuntivo."
+        - "Estos gastos son ___. | deducibles / deducible | 0 | KON | gastos → Plural."
+        - "Si hubiera guardado las facturas, ___ desgravar más. | habría podido / podía | 0 | MOD | irreale Vergangenheit."
+        - "La renta se presenta ___ Hacienda. | ante / delante | 0 | PRE | ante = vor (Behörde)."
+      type:
+        - "Tengo que hacer la declaración de la ___. (Einkommen) | Einkommen | renta | LEX | la declaración de la renta"
+        - "El IRPF es un impuesto ___. (progressiv) | progressiv | progresivo | KON | el impuesto → progresivo"
+      order:
+        - "Si hubiera guardado las facturas, habría podido desgravar más. | Hätte ich die Rechnungen aufbewahrt, hätte ich mehr absetzen können. | ORD | si + Plusc. Subj., Condicional compuesto."
+    role:
+      - say: "Vamos a preparar su declaración de la renta. ¿Ha trabajado todo el año en España? | Wir bereiten Ihre Einkommensteuererklärung vor. Haben Sie das ganze Jahr in Spanien gearbeitet?"
+      - type: Sag, dass du erst seit März in Spanien steuerpflichtig bist.
+        acc: ["marzo"]
+        model: Solo desde marzo. Antes trabajaba en Alemania.
+        hint: seit März = desde marzo
+      - say: "Entonces tenemos que revisar su residencia fiscal. | Dann müssen wir Ihre steuerliche Ansässigkeit prüfen."
+      - choice: Frag, ob du die Miete absetzen kannst.
+        o:
+          - "+¿Puedo desgravar el alquiler?"
+          - "¿Puedo desgravarme el alquiler a Hacienda? | Ohne Pronomen und Behörde: desgravar el alquiler. | PRO"
+          - "¿Puedo desgravando el alquiler? | poder + Infinitiv. | PER"
+      - say: "Solo si el contrato es anterior a dos mil quince. | Nur wenn der Vertrag vor zweitausendfünfzehn geschlossen wurde."
+      - type: Frag, welche Ausgaben noch absetzbar sind.
+        acc: ["gastos", "deducibles|desgrav"]
+        model: ¿Qué otros gastos son deducibles?
+        hint: absetzbar = deducible
+      - say: "Las donaciones a ONG y algunos seguros, por ejemplo. | Zum Beispiel Spenden an NGOs und einige Versicherungen."
+      - type: Sag, dass du hättest mehr sparen können, wenn du die Quittungen aufbewahrt hättest.
+        acc: ["si hubiera|si hubiese", "habria"]
+        model: Si hubiera guardado los recibos, habría podido ahorrar más.
+        hint: si + Pluscuamperfecto de subjuntivo
+    test:
+      - type: Frag, bis wann die Steuererklärung abgegeben werden muss.
+        acc: ["hasta cuando|plazo|cuando"]
+        model: ¿Hasta cuándo hay que presentar la declaración?
+      - say: "Hasta finales de junio. | Bis Ende Juni."
+      - type: Frag, ob es dir passt, eine gemeinsame Erklärung zu machen.
+        acc: ["conjunta"]
+        model: ¿Me conviene hacer la declaración conjunta?

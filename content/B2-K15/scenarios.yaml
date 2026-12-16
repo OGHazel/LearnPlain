@@ -1,0 +1,229 @@
+scenarios:
+  - n: 46
+    slug: nachbarversammlung
+    emoji: "🏘️"
+    can: Ich kann mich in einer Eigentümer- oder Bürgerversammlung zu Wort melden, argumentieren und abstimmen.
+    partner: "👨 Presidente de la comunidad"
+    practice:
+      choice:
+        - "Estoy en contra de que ___ el parque. | cierren / cierran | 0 | MOD | estar en contra de que + Subjuntivo."
+        - "Votaré a favor ___ se haga una zona verde. | siempre que / aunque | 0 | KON | Bedingung → siempre que."
+        - "La votación fue ___. | unánime / unánimes | 0 | KON | la votación → Singular: unánime."
+        - "Pido el turno ___ palabra. | de / a | 0 | PRE | el turno de palabra."
+      type:
+        - "Me ___ en esta votación. (enthalte mich) | enthalte mich | abstengo | PER | abstenerse → me abstengo"
+        - "Pedimos una ___ al ayuntamiento. (Zuschuss) | Zuschuss | subvención | LEX | la subvención"
+      order:
+        - "Estoy en contra de que se suban las cuotas. | Ich bin dagegen, dass die Beiträge erhöht werden. | ORD | estar en contra de que + Subjuntivo."
+    role:
+      - say: "El siguiente punto es la obra del patio. ¿Alguien quiere intervenir? | Nächster Punkt ist die Baustelle im Hof. Möchte jemand etwas sagen?"
+      - type: Melde dich zu Wort.
+        acc: ["palabra|quiero decir|me gustaria"]
+        model: Sí, pido el turno de palabra.
+        hint: Wortmeldung = el turno de palabra
+      - choice: Sag, dass du dagegen bist, dass die Beiträge erhöht werden.
+        o:
+          - "+Estoy en contra de que se suban las cuotas."
+          - "Estoy en contra de que se suben las cuotas. | en contra de que + Subjuntivo: suban. | MOD"
+          - "Estoy en contra que se suban las cuotas. | estar en contra de que. | PRE"
+      - say: "Pero la obra es necesaria. | Aber die Baustelle ist notwendig."
+      - type: Schlag vor, beim Rathaus einen Zuschuss zu beantragen.
+        acc: ["subvencion"]
+        model: Propongo que solicitemos una subvención al ayuntamiento.
+        hint: Zuschuss = la subvención
+      - say: "Buena idea. Pasamos a la votación. | Gute Idee. Wir kommen zur Abstimmung."
+      - type: Sag, dass du dafür stimmst, sofern der Zuschuss beantragt wird.
+        acc: ["a favor", "siempre que|si"]
+        model: Voto a favor siempre que solicitemos la subvención.
+        hint: siempre que + Subjuntivo
+    test:
+      - say: "¿Qué opina de la peatonalización de la calle? | Was halten Sie von der Fußgängerzone?"
+      - type: Sag, dass du dafür bist, weil es die Sicherheit verbessert.
+        acc: ["a favor", "seguridad"]
+        model: Estoy a favor porque mejora la seguridad.
+      - say: "¿Y los comercios? | Und die Geschäfte?"
+      - type: Räume ein, dass es ein Problem sein könnte, wenn es keine Parkplätze gibt.
+        acc: ["problema", "aparcamiento|aparcar"]
+        model: Puede ser un problema si no hay aparcamiento.
+
+  - n: 47
+    slug: serien
+    emoji: "🎬"
+    can: Ich kann über Serien und Filme sprechen, Handlung zusammenfassen und begründet empfehlen.
+    partner: "👩 Lucía"
+    practice:
+      choice:
+        - "Si hubieras visto el final, te ___ encantado. | habría / había | 0 | MOD | irreale Vergangenheit: habría + Partizip."
+        - "La serie trata ___ una familia en Madrid. | de / sobre de | 0 | PRE | tratar de = handeln von."
+        - "El protagonista ___ muy bien su papel. | interpreta / interpretan | 0 | KON | el protagonista → Singular."
+        - "Prefiero verla en versión ___. | original / originales | 0 | KON | la versión → Singular: original."
+      type:
+        - "No me cuentes el ___. (Ende) | Ende | desenlace / final | LEX | el desenlace"
+        - "¿Tiene ___ en alemán? (Untertitel) | Untertitel | subtítulos | LEX | los subtítulos"
+      order:
+        - "Te la recomiendo aunque el final es un poco triste. | Ich empfehle sie dir, obwohl das Ende etwas traurig ist. | ORD | aunque + Indikativ (Tatsache)."
+    role:
+      - say: "¿Has visto alguna serie buena este mes? | Hast du diesen Monat eine gute Serie gesehen?"
+      - type: Sag, dass du gerade eine Science-Fiction-Serie schaust.
+        acc: ["ciencia ficcion"]
+        model: Sí, estoy viendo una serie de ciencia ficción.
+        hint: estar + Gerundio
+      - say: "¿De qué trata? | Worum geht es?"
+      - type: Fass zusammen – es geht um eine Gruppe, die in der Zukunft lebt.
+        acc: ["trata de|va de", "futuro"]
+        model: Trata de un grupo que vive en el futuro.
+        hint: handeln von = tratar de
+      - choice: Sag, dass die Handlung spannend ist, auch wenn die erste Staffel langsam ist.
+        o:
+          - "+La trama es emocionante, aunque la primera temporada es lenta."
+          - "La trama es emocionante, aunque la primera temporada está lenta. | Eigenschaft → ser: es. | SE"
+          - "El trama es emocionante, aunque la primera temporada es lenta. | la trama (feminin). | GEN"
+      - say: "¡No me cuentes el final! | Erzähl mir nicht das Ende!"
+      - type: Beruhige sie und empfiehl sie ihr in Originalversion.
+        acc: ["version original"]
+        model: Tranquila. Te la recomiendo en versión original.
+        hint: Originalversion = versión original
+    test:
+      - say: "¿Qué tal la película de anoche? | Wie war der Film gestern Abend?"
+      - type: Sag, dass die Schauspieler gut waren, aber das Drehbuch schwach.
+        acc: ["guion"]
+        model: Los actores eran buenos, pero el guion era malo.
+      - type: Sag, dass sie ihr gefallen hätte, wenn sie mitgekommen wäre.
+        acc: ["si hubieras|si hubieses", "habria|hubiera"]
+        model: Si hubieras venido, te habría gustado.
+
+  - n: 49
+    slug: technik-support
+    emoji: "💻"
+    can: Ich kann ein technisches Problem genau beschreiben und Anweisungen der Hotline folgen.
+    partner: "👨 Soporte técnico"
+    practice:
+      choice:
+        - "El ordenador se ___ cada vez que abro el programa. | cuelga / colgamos | 0 | PER | el ordenador → 3. Person: cuelga (o → ue)."
+        - "Le recomiendo que ___ el equipo. | reinicie / reinicia | 0 | MOD | recomendar que + Subjuntivo."
+        - "¿Ha hecho una copia de ___? | seguridad / seguro | 0 | LEX | la copia de seguridad."
+        - "No puedo ___ sesión. | iniciar / empezar | 0 | LEX | iniciar sesión = sich anmelden."
+      type:
+        - "Me sale un ___ de error. (Meldung) | Meldung | mensaje | LEX | el mensaje de error"
+        - "Hay que ___ la aplicación. (deinstallieren) | deinstallieren | desinstalar | LEX | desinstalar"
+      order:
+        - "Desde la última actualización el ordenador se bloquea. | Seit dem letzten Update hängt sich der Computer auf. | ORD | desde + Zeitpunkt."
+    role:
+      - say: "Soporte técnico, ¿en qué puedo ayudarle? | Technischer Support, wie kann ich helfen?"
+      - type: Sag, dass sich dein Laptop seit dem Update ständig aufhängt.
+        acc: ["actualizacion", "bloquea|cuelga"]
+        model: Desde la actualización mi portátil se bloquea todo el rato.
+        hint: sich aufhängen = bloquearse
+      - say: "¿Le sale algún mensaje de error? | Erscheint eine Fehlermeldung?"
+      - choice: Sag, dass eine Meldung erscheint, dass der Speicher voll ist.
+        o:
+          - "+Sí, me sale un mensaje de que la memoria está llena."
+          - "Sí, me sale un mensaje de que la memoria es llena. | Zustand → estar: está. | SE"
+          - "Sí, me salgo un mensaje de que la memoria está llena. | salir wie gustar: me sale. | PRO"
+      - say: "Le recomiendo que haga una copia de seguridad y desinstale los programas que no usa. | Ich empfehle Ihnen ein Backup und die Deinstallation ungenutzter Programme."
+      - type: Frag, ob du dabei Daten verlieren kannst.
+        acc: ["perder", "datos"]
+        model: ¿Puedo perder datos?
+        hint: verlieren = perder
+      - say: "Si hace la copia antes, no. | Wenn Sie vorher das Backup machen, nicht."
+      - type: Frag, ob er per Fernzugriff helfen kann.
+        acc: ["acceso remoto"]
+        model: ¿Me puede ayudar por acceso remoto?
+        hint: Fernzugriff = acceso remoto
+    test:
+      - type: Sag, dass du dich nicht anmelden kannst.
+        acc: ["iniciar sesion"]
+        model: No puedo iniciar sesión.
+      - say: "¿Ha probado a reiniciar? | Haben Sie einen Neustart probiert?"
+      - type: Sag, dass du es zweimal neu gestartet hast und es immer noch nicht geht.
+        acc: ["reinici\\w*", "dos veces"]
+        model: Lo he reiniciado dos veces y sigue sin funcionar.
+
+  - n: 50
+    slug: umgangssprache
+    emoji: "😎"
+    can: Ich kann lockere Umgangssprache verstehen und unter Freunden passend reagieren.
+    partner: "👨 Pablo"
+    practice:
+      choice:
+        - "Este bar ___ mogollón. | mola / mole | 0 | PER | molar wie gustar: me mola, mola."
+        - "¿Vienes? – ¡Qué ___! Tengo que currar. | va / vas | 0 | LEX | ¡Qué va! = Ach was, nein!"
+        - "Paso ___ ir a la fiesta. | de / a | 0 | PRE | pasar de = keine Lust haben auf."
+        - "El concierto fue ___. | alucinante / alucinantes | 0 | KON | el concierto → Singular."
+      type:
+        - "Tengo un ___ de trabajo. (Haufen) | Haufen | montón | LEX | un montón = ein Haufen"
+        - "¿Quedamos para tomar una ___? (Bier, ugs.) | Bier | birra | REG | la birra = das Bier (ugs.)"
+      order:
+        - "Me mola mogollón este barrio. | Dieses Viertel gefällt mir total. | ORD | me mola + mogollón."
+    role:
+      - say: "¡Tío! ¿Qué pasa? ¿Te vienes esta noche? | Alter! Was geht? Kommst du heute Abend mit?"
+      - type: Frag locker, was geplant ist.
+        acc: ["que (hay|plan|planes|pasa|hacemos)"]
+        model: ¿Qué hay?
+        hint: ¿Qué hay? = Was ist los?
+      - say: "Hay un concierto en el barrio. Va a estar guay. | Es gibt ein Konzert im Viertel. Wird cool."
+      - choice: Sag umgangssprachlich, dass du total Lust hast.
+        o:
+          - "+¡Venga, me mola mogollón!"
+          - "¡Venga, me molo mogollón! | molar wie gustar: me mola. | PRO"
+          - "¡Venga, estoy molando mogollón! | molar wie gustar: me mola. | PER"
+      - say: "Pero cuidado, Ana dice que pasa de venir. | Aber Achtung, Ana sagt, sie hat keine Lust zu kommen."
+      - type: Frag, ob es Stress zwischen ihnen gibt.
+        acc: ["lio|movida|problema"]
+        model: ¿Hay algún lío entre vosotros?
+        hint: Stress, Durcheinander = el lío
+      - say: "¡Qué va! Solo tiene mucho curro. | Ach was! Sie hat nur viel Arbeit."
+    test:
+      - say: "¿Qué tal el concierto? | Wie war das Konzert?"
+      - type: Sag, dass es der Hammer war.
+        acc: ["alucinante|flipante|guay"]
+        model: Fue alucinante.
+      - say: "¿Vamos mañana a la playa? | Gehen wir morgen an den Strand?"
+      - type: Lehne locker ab – ach was, du musst arbeiten.
+        acc: ["que va", "curr\\w*|trabaj\\w*"]
+        model: ¡Qué va! Tengo que currar.
+
+  - n: 52
+    slug: streit-schlichten
+    emoji: "🕊️"
+    can: Ich kann zwischen Freunden vermitteln, Standpunkte wiedergeben und einen Kompromiss vorschlagen.
+    partner: "👩 Ana"
+    practice:
+      choice:
+        - "Entiendo que ___ enfadada, pero escúchalo. | estés / estás | 0 | MOD | entiendo que (Verständnis) + Subjuntivo."
+        - "Pablo dice que no ___ hacerte daño. | quería / quiera | 0 | TEM | indirekte Rede, Vergangenheit."
+        - "Ponte en su ___. | lugar / sitio de | 0 | LEX | ponerse en el lugar de alguien."
+        - "Sería bueno que ___ los dos. | hablarais / habláis | 0 | MOD | sería bueno que + Imperf. Subj."
+      type:
+        - "Desde su punto de ___, tiene razón. (Sicht) | Sicht | vista | LEX | el punto de vista"
+        - "No vale la pena guardar ___. (Groll) | Groll | rencor | LEX | guardar rencor"
+      order:
+        - "Sería mejor que lo hablarais tranquilamente. | Es wäre besser, wenn ihr in Ruhe darüber reden würdet. | ORD | sería mejor que + Imperf. Subj."
+    role:
+      - say: "No quiero volver a ver a Pablo. | Ich will Pablo nicht wiedersehen."
+      - type: Zeig Verständnis dafür, dass sie wütend ist.
+        acc: ["entiendo", "enfadada"]
+        model: Entiendo que estés enfadada.
+        hint: entiendo que + Subjuntivo
+      - choice: Gib wieder, dass Pablo gesagt hat, er wollte sie nicht verletzen.
+        o:
+          - "+Pablo me dijo que no quería hacerte daño."
+          - "Pablo me dijo que no quiere hacerte daño ayer. | indirekte Rede in der Vergangenheit: quería. | TEM"
+          - "Pablo me dijo que no quería hacerle daño a ti mismo. | dich verletzen = hacerte daño. | PRO"
+      - say: "Pues no lo parece. | Sieht aber nicht so aus."
+      - type: Bitte sie, sich in seine Lage zu versetzen.
+        acc: ["lugar"]
+        model: Intenta ponerte en su lugar.
+        hint: ponerse en el lugar de
+      - type: Schlag vor, dass ihr beide in Ruhe redet.
+        acc: ["hablarais|hableis|hablar"]
+        model: Sería bueno que hablarais los dos tranquilamente.
+        hint: sería bueno que + Imperf. Subj.
+    test:
+      - say: "¿Y qué hago si me pide perdón? | Und was mache ich, wenn er sich entschuldigt?"
+      - type: Rate ihr, ihm zu verzeihen.
+        acc: ["perdon\\w*"]
+        model: Yo que tú, lo perdonaría.
+      - type: Sag, dass es sich nicht lohnt, Groll zu hegen.
+        acc: ["rencor"]
+        model: No vale la pena guardar rencor.

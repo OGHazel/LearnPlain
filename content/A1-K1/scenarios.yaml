@@ -1,0 +1,209 @@
+scenarios:
+  - n: 1
+    slug: kennenlernen
+    emoji: "👋"
+    can: Ich kann mich vorstellen und sagen, woher ich komme, wo ich wohne und was ich mache.
+    partner: "👩 Lucía"
+    practice:
+      choice:
+        - "Me ___ Jonas. | llamo / tengo | 0 | LEX | Ich heiße … = me llamo."
+        - "___ de Alemania. | Soy / Es | 0 | PER | ich → soy, er/sie → es."
+        - "¿De dónde ___? | eres / es / soy | 0 | PER | tú → eres."
+        - "Vivo ___ Hamburgo. | en / de / a | 0 | PRE | wohnen in = vivir en."
+      type:
+        - "(yo) ___ en Valencia. | vivir | vivo | PER | yo → -o."
+        - "(yo) ___ alemán y un poco de español. | hablar | hablo | PER | yo → -o."
+        - "¿Cuántos años ___? | tener, tú | tienes | PER | tener: tengo, tienes, tiene …"
+      order:
+        - "Soy de Alemania y vivo en Hamburgo. | Ich komme aus Deutschland und wohne in Hamburg. | ORD | Herkunft mit ser, Wohnort mit vivir en."
+    role:
+      - say: "¡Hola! Me llamo Lucía. ¿Y tú? | Hallo! Ich heiße Lucía. Und du?"
+      - type: Sag deinen Namen.
+        acc: ["(me llamo|soy) \\w+"]
+        model: Me llamo Jonas.
+        hint: Ich heiße … = Me llamo …
+      - say: "¡Encantada! ¿De dónde eres? | Freut mich! Woher kommst du?"
+      - choice: Du kommst aus Deutschland.
+        o:
+          - "+Soy de Alemania."
+          - "Es de Alemania. | es = er/sie/Sie ist. Ich bin = soy. | PER"
+          - "Soy en Alemania. | Herkunft mit de: soy de … | PRE"
+      - say: "¿Y dónde vives? | Und wo wohnst du?"
+      - type: Sag, dass du in Hamburg wohnst.
+        acc: ["vivo en"]
+        model: Vivo en Hamburgo.
+        hint: Ich wohne in … = Vivo en …
+      - say: "¡Qué bien! Yo vivo en Valencia. ¿A qué te dedicas? | Wie schön! Ich wohne in Valencia. Was machst du beruflich?"
+      - choice: Du bist Ingenieur.
+        o:
+          - "+Soy ingeniero."
+          - "Es ingeniero. | es = er/sie ist. Ich bin = soy. | PER"
+          - "Soy un ingeniero. | Bei Berufen fällt un weg: soy ingeniero. | GEN"
+      - say: "¡Mucho gusto, Jonas! | Freut mich sehr, Jonas!"
+      - type: "Sag: Freut mich!"
+        acc: ["encantad\\w*|mucho gusto\\w*"]
+        model: ¡Encantado!
+        hint: encantado (Mann) / encantada (Frau) oder mucho gusto
+    test:
+      - say: "¡Buenas tardes! Soy Pablo. ¿Cómo te llamas? | Guten Tag! Ich bin Pablo. Wie heißt du?"
+        who: "👨 Pablo"
+      - type: Sag deinen Namen.
+        acc: ["(me llamo|soy) \\w+"]
+        model: Me llamo Jonas.
+      - say: "¿De dónde eres? | Woher kommst du?"
+        who: "👨 Pablo"
+      - type: Sag, woher du kommst.
+        acc: ["soy de"]
+        model: Soy de Alemania.
+      - say: "¿Y a qué te dedicas? | Und was machst du beruflich?"
+        who: "👨 Pablo"
+      - type: Sag, dass du Student bist.
+        acc: ["soy estudiante|estudio"]
+        model: Soy estudiante.
+      - say: "¿Cuántos años tienes? | Wie alt bist du?"
+        who: "👨 Pablo"
+      - type: Sag, dass du dreißig bist.
+        acc: ["tengo treinta"]
+        model: Tengo treinta años.
+      - say: "¡Encantado! | Freut mich!"
+        who: "👨 Pablo"
+      - type: Antworte höflich.
+        acc: ["encantad\\w*|mucho gusto\\w*"]
+        model: ¡Encantado!
+
+  - n: 2
+    slug: cafe
+    emoji: "☕"
+    can: Ich kann im Café bestellen, nachfragen und bezahlen.
+    partner: "🧑‍🍳 Camarero"
+    practice:
+      choice:
+        - "___ café con leche, por favor. | Un / Una | 0 | GEN | el café → un café."
+        - "Para mí, ___ tostada. | un / una | 1 | GEN | la tostada → una tostada."
+        - "Quiero ___ agua. | un / una | 0 | GEN | agua ist feminin, vor betontem a- steht aber un bzw. el: un agua."
+        - "¿___ es? – Son cuatro euros. | Cuánto / Qué | 0 | LEX | Nach dem Preis fragt man mit ¿Cuánto es?"
+      type:
+        - "___ un té, por favor. | querer, yo | quiero | PER | querer: quiero, quieres, quiere …"
+        - "La ___, por favor. | Rechnung | cuenta | LEX | la cuenta = die Rechnung"
+      order:
+        - "Un café con leche, por favor. | Einen Milchkaffee, bitte. | ORD | Bestellung zuerst, por favor ans Ende."
+    role:
+      - say: "¡Hola! ¿Qué quieres tomar? | Hallo! Was möchtest du trinken?"
+      - choice: Du möchtest einen Milchkaffee.
+        o:
+          - "+Un café con leche, por favor."
+          - "Una café con leche, por favor. | café ist maskulin → un café. | GEN"
+          - "Soy un café con leche. | „Soy“ heißt „ich bin“ – du bist kein Kaffee. | SE"
+      - say: "Muy bien. ¿Algo más? | Sehr gut. Sonst noch etwas?"
+      - type: Bestelle zusätzlich einen Toast.
+        acc: ["tostada"]
+        model: Sí, una tostada, por favor.
+        hint: la tostada → una tostada
+      - say: "¡Aquí tiene! Un café con leche y una tostada. | Bitte schön! Ein Milchkaffee und ein Toast."
+      - type: Du möchtest bezahlen. Bitte um die Rechnung.
+        acc: ["cuenta"]
+        model: La cuenta, por favor.
+        hint: Rechnung = la cuenta
+      - say: "Son cuatro euros. | Das macht vier Euro."
+      - choice: Wie viel zahlst du?
+        o:
+          - "+cuatro euros"
+          - "catorce euros | cuatro = vier, catorce = vierzehn. | LEX"
+          - "cuarenta euros | cuatro = vier, cuarenta = vierzig. | LEX"
+      - type: Frag, ob du mit Karte zahlen kannst.
+        acc: ["tarjeta"]
+        model: ¿Puedo pagar con tarjeta?
+        hint: mit Karte = con tarjeta
+      - say: "Sí, vale. | Ja, okay."
+      - type: Bedanke dich und verabschiede dich.
+        acc: ["gracias"]
+        model: ¡Gracias! ¡Adiós!
+        hint: danke = gracias, tschüss = adiós
+    test:
+      - say: "¡Buenos días! ¿Qué le pongo? | Guten Morgen! Was darf ich Ihnen bringen?"
+      - type: Bestelle einen Tee.
+        acc: ["(un|el|quiero|mi|para mi) te|te por favor"]
+        model: Un té, por favor.
+      - say: "Un té. ¿Algo más? | Einen Tee. Sonst noch etwas?"
+      - type: Bestelle für dich ein Wasser.
+        acc: ["agua"]
+        model: Para mí, un agua, por favor.
+      - say: "¿Con gas? | Mit Kohlensäure?"
+      - type: Sag nein, ohne Kohlensäure.
+        acc: ["no", "sin gas"]
+        model: No, sin gas, por favor.
+      - say: "Muy bien. | Sehr gut."
+      - type: Frag, was es kostet.
+        acc: ["cuanto"]
+        model: ¿Cuánto es?
+      - say: "Son tres euros. | Das macht drei Euro."
+      - type: Sag, dass du bar zahlst.
+        acc: ["efectivo"]
+        model: En efectivo, por favor.
+      - type: Bedanke dich.
+        acc: ["gracias"]
+        model: ¡Muchas gracias!
+
+  - n: 6
+    slug: verabredung
+    emoji: "💬"
+    can: Ich kann mich per Nachricht verabreden, Tag, Uhrzeit und Ort ausmachen und absagen.
+    partner: "📱 Ana"
+    practice:
+      choice:
+        - "¿Quedamos ___ sábado? | el / la | 0 | GEN | Wochentage sind maskulin: el sábado."
+        - "Nos vemos ___ las ocho. | a / en | 0 | PRE | Uhrzeit: a las ocho."
+        - "Son ___ cinco y media. | las / la | 0 | GEN | es la una, aber son las dos, las tres …"
+        - "El sábado no ___. | puedo / puede | 0 | PER | yo → puedo."
+      type:
+        - "¿Te ___ bien el viernes? | va / van | va | PER | ¿Te va bien …? = Passt es dir …?"
+        - "¿___ quedamos? – En la terraza. | wo? | dónde | LEX | dónde = wo"
+      order:
+        - "¿Quedamos el viernes a las siete? | Treffen wir uns am Freitag um sieben? | ORD | Tag mit el, Uhrzeit mit a las."
+    role:
+      - say: "¡Hola, Jonas! ¿Qué tal? | Hallo Jonas! Wie geht's?"
+      - type: Antworte, dass es dir gut geht.
+        acc: ["bien"]
+        model: ¡Muy bien! ¿Y tú?
+        hint: gut = bien
+      - say: "Bien, gracias. ¿Quedamos el sábado? | Gut, danke. Treffen wir uns am Samstag?"
+      - choice: Am Samstag kannst du nicht. Schlag Sonntag vor.
+        o:
+          - "+El sábado no puedo. ¿Y el domingo?"
+          - "La sábado no puedo. ¿Y la domingo? | Wochentage sind maskulin: el sábado, el domingo. | GEN"
+          - "El sábado no puede. ¿Y el domingo? | ich kann nicht = no puedo. | PER"
+      - say: "¡Perfecto! ¿A qué hora? | Perfekt! Um wie viel Uhr?"
+      - type: Schlag elf Uhr vormittags vor.
+        acc: ["a las once"]
+        model: A las once de la mañana.
+        hint: um elf = a las once
+      - say: "Vale. ¿Dónde quedamos? | Okay. Wo treffen wir uns?"
+      - type: Schlag die Terrasse des Cafés vor.
+        acc: ["terraza"]
+        model: En la terraza del café.
+        hint: auf der Terrasse = en la terraza
+      - say: "¡Vale! Nos vemos el domingo. | Okay! Wir sehen uns am Sonntag."
+      - type: Verabschiede dich bis Sonntag.
+        acc: ["hasta|nos vemos|adios"]
+        model: ¡Hasta el domingo!
+        hint: bis Sonntag = hasta el domingo
+    test:
+      - say: "¡Hola! ¿Te va bien quedar el viernes? | Hallo! Passt es dir, dich am Freitag zu treffen?"
+      - type: Sag, dass Freitag perfekt ist.
+        acc: ["perfecto|vale|si"]
+        model: ¡Sí, perfecto!
+      - say: "¿A qué hora? | Um wie viel Uhr?"
+      - type: Schlag halb acht abends vor.
+        acc: ["siete y media"]
+        model: A las siete y media de la tarde.
+      - say: "A las siete y media no puedo. ¿A las ocho? | Um halb acht kann ich nicht. Um acht?"
+      - type: Sag zu.
+        acc: ["vale|perfecto|si"]
+        model: ¡Vale, a las ocho!
+      - say: "¿Dónde quedamos? | Wo treffen wir uns?"
+      - type: Schlag die Terrasse des Cafés vor.
+        acc: ["terraza"]
+        model: En la terraza del café.
+      - type: Verabschiede dich.
+        acc: ["nos vemos|hasta|adios"]
+        model: ¡Nos vemos!

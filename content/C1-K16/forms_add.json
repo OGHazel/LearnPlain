@@ -1,1 +1,22 @@
-{}
+{
+ "mantener": [
+  "mantenga",
+  "mantengan"
+ ],
+ "reconocer": [
+  "reconozca",
+  "reconozcan"
+ ],
+ "hacer": [
+  "hecha",
+  "hechas"
+ ],
+ "aprobar": [
+  "aprobada",
+  "aprobadas"
+ ],
+ "dar": [
+  "dada",
+  "dadas"
+ ]
+}

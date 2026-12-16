@@ -1,0 +1,671 @@
+{
+ "cl": "B1-K11",
+ "scenarios": [
+  {
+   "id": "B1-K11-S30",
+   "n": 30,
+   "slug": "arbeitsalltag",
+   "cluster": "B1-K11",
+   "title": "Arbeitsalltag",
+   "emoji": "💼",
+   "can": "Ich kann über meinen Arbeitsalltag sprechen, Aufgaben abstimmen und um etwas bitten.",
+   "partner": "👩 Colega",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "proyecto",
+      "jornada_laboral",
+      "horario_flexible",
+      "flexible",
+      "teletrabajo",
+      "empleo",
+      "empleado",
+      "empresario",
+      "colega",
+      "equipo_de_trabajo"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Necesito que me ___ el informe hoy.",
+       "o": [
+        "mandes",
+        "mandas"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Bitte nach necesito que → Subjuntivo."
+      },
+      {
+       "s": "Es importante que ___ a tiempo.",
+       "o": [
+        "entregamos",
+        "entreguemos"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "es importante que + Subjuntivo."
+      },
+      {
+       "s": "Creo que el proyecto ___ bien.",
+       "o": [
+        "va",
+        "vaya"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "creo que + Indikativ."
+      },
+      {
+       "s": "Trabajo ___ casa los viernes.",
+       "o": [
+        "de",
+        "desde"
+       ],
+       "a": 1,
+       "code": "PRE",
+       "why": "von zu Hause = desde casa."
+      }
+     ],
+     "type": [
+      {
+       "s": "Quiero que ___ a la reunión. (venir, tú)",
+       "h": "venir, tú, Subjuntivo",
+       "a": [
+        "vengas"
+       ],
+       "code": "MOD",
+       "rule": "venir → venga → vengas"
+      },
+      {
+       "s": "Tengo mucho trabajo y no llego al ___ de entrega. (Frist)",
+       "h": "Frist",
+       "a": [
+        "plazo"
+       ],
+       "code": "LEX",
+       "rule": "el plazo de entrega = die Abgabefrist"
+      }
+     ],
+     "order": [
+      {
+       "es": "Necesito que me ayudes con el proyecto.",
+       "w": [
+        "necesito",
+        "que",
+        "me",
+        "ayudes",
+        "con",
+        "el",
+        "proyecto"
+       ],
+       "end": ".",
+       "de": "Ich brauche deine Hilfe beim Projekt.",
+       "code": "ORD",
+       "tip": "necesitar que + Subjuntivo."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Colega",
+       "es": "¡Buenos días, Jonas! ¿Qué tal el teletrabajo?",
+       "de": "Guten Morgen, Jonas! Wie läuft das Homeoffice?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es gut läuft, du aber sehr viel Arbeit hast.",
+       "acc": [
+        "(?<!\\w)(?:trabajo)(?!\\w)"
+       ],
+       "model": "Bien, pero tengo mucho trabajo.",
+       "hint": "viel Arbeit = mucho trabajo"
+      },
+      {
+       "who": "👩 Colega",
+       "es": "¿Necesitas ayuda?",
+       "de": "Brauchst du Hilfe?"
+      },
+      {
+       "you": "choice",
+       "q": "Bitte sie, dir die Verkaufszahlen zu schicken.",
+       "o": [
+        {
+         "t": "Sí, necesito que me mandes los datos de ventas.",
+         "ok": true
+        },
+        {
+         "t": "Sí, necesito mandarme los datos de ventas.",
+         "fb": "Jemand anderes soll es tun → que me mandes.",
+         "code": "ORD"
+        },
+        {
+         "t": "Sí, necesito que me mandas los datos de ventas.",
+         "fb": "necesito que + Subjuntivo: mandes.",
+         "code": "MOD"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Colega",
+       "es": "Vale, te los mando esta tarde.",
+       "de": "Okay, ich schicke sie dir heute Nachmittag."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es wichtig ist, dass ihr am Freitag liefert.",
+       "acc": [
+        "(?<!\\w)(?:importante)(?!\\w)",
+        "(?<!\\w)(?:entreguemos)(?!\\w)"
+       ],
+       "model": "Es importante que entreguemos el viernes.",
+       "hint": "es importante que + Subjuntivo"
+      },
+      {
+       "who": "👩 Colega",
+       "es": "Lo sé. ¿Hacemos horas extra?",
+       "de": "Ich weiß. Machen wir Überstunden?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du lieber morgen früher anfängst.",
+       "acc": [
+        "(?<!\\w)(?:prefiero|mejor)(?!\\w)",
+        "(?<!\\w)(?:temprano|antes)(?!\\w)"
+       ],
+       "model": "Prefiero empezar más temprano mañana.",
+       "hint": "ich ziehe vor = prefiero"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Colega",
+       "es": "¿Cómo es tu jornada laboral?",
+       "de": "Wie ist dein Arbeitstag?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du Gleitzeit hast und freitags von zu Hause arbeitest.",
+       "acc": [
+        "(?<!\\w)(?:flexible)(?!\\w)",
+        "(?<!\\w)(?:casa)(?!\\w)"
+       ],
+       "model": "Tengo horario flexible y los viernes trabajo desde casa.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Colega",
+       "es": "¡Qué bien!",
+       "de": "Wie schön!"
+      },
+      {
+       "you": "type",
+       "q": "Bitte deinen Chef, dass er dir mehr Zeit gibt.",
+       "acc": [
+        "(?<!\\w)(?:que me de|darme)(?!\\w)"
+       ],
+       "model": "Necesito que me dé más tiempo.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-K11-S31",
+   "n": 31,
+   "slug": "meeting",
+   "cluster": "B1-K11",
+   "title": "Meeting und Meinung",
+   "emoji": "🗣️",
+   "can": "Ich kann in einer Besprechung meine Meinung sagen, zustimmen und widersprechen.",
+   "partner": "👨 Jefe",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "propuesta",
+      "presupuesto_empresa",
+      "objetivo_empresa",
+      "estrategia",
+      "reducir",
+      "creo_que",
+      "no_creo_que",
+      "dudo_que",
+      "es_importante_que",
+      "ahorrar"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "No creo que ___ una buena idea.",
+       "o": [
+        "es",
+        "sea"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "no creo que + Subjuntivo."
+      },
+      {
+       "s": "Creo que ___ razón.",
+       "o": [
+        "tengas",
+        "tienes"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "creo que + Indikativ."
+      },
+      {
+       "s": "Dudo que el cliente ___.",
+       "o": [
+        "acepta",
+        "acepte"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "dudar que + Subjuntivo."
+      },
+      {
+       "s": "En mi ___, deberíamos reducir gastos.",
+       "o": [
+        "opinión",
+        "opinar"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "en mi opinión = meiner Meinung nach."
+      }
+     ],
+     "type": [
+      {
+       "s": "Es ___ que bajemos los precios. (nötig)",
+       "h": "nötig",
+       "a": [
+        "necesario"
+       ],
+       "code": "MOD",
+       "rule": "es necesario que + Subjuntivo"
+      },
+      {
+       "s": "Estoy de ___ contigo. (einverstanden)",
+       "h": "einverstanden",
+       "a": [
+        "acuerdo"
+       ],
+       "code": "LEX",
+       "rule": "estar de acuerdo = einverstanden sein"
+      }
+     ],
+     "order": [
+      {
+       "es": "No creo que sea el mejor momento.",
+       "w": [
+        "no",
+        "creo",
+        "que",
+        "sea",
+        "el",
+        "mejor",
+        "momento"
+       ],
+       "end": ".",
+       "de": "Ich glaube nicht, dass es der beste Moment ist.",
+       "code": "ORD",
+       "tip": "no creo que + Subjuntivo."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨 Jefe",
+       "es": "Propongo que bajemos el presupuesto del equipo de ventas. ¿Qué opináis?",
+       "de": "Ich schlage vor, das Budget des Vertriebsteams zu kürzen. Was meint ihr?"
+      },
+      {
+       "you": "choice",
+       "q": "Du bist anderer Meinung.",
+       "o": [
+        {
+         "t": "No estoy de acuerdo. No creo que sea una buena idea.",
+         "ok": true
+        },
+        {
+         "t": "No estoy de acuerdo. No creo que es una buena idea.",
+         "fb": "no creo que + Subjuntivo: sea.",
+         "code": "MOD"
+        },
+        {
+         "t": "No soy de acuerdo. No creo que sea una buena idea.",
+         "fb": "einverstanden sein = estar de acuerdo.",
+         "code": "SE"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Jefe",
+       "es": "¿Por qué?",
+       "de": "Warum?"
+      },
+      {
+       "you": "type",
+       "q": "Begründe, dass das Vertriebsteam neue Kunden bringt.",
+       "acc": [
+        "(?<!\\w)(?:clientes)(?!\\w)"
+       ],
+       "model": "Porque el equipo de ventas nos trae nuevos clientes.",
+       "hint": "Kunden = clientes"
+      },
+      {
+       "who": "👨 Jefe",
+       "es": "Pero necesitamos ahorrar.",
+       "de": "Aber wir müssen sparen."
+      },
+      {
+       "you": "type",
+       "q": "Schlag vor, dass ihr stattdessen die Reisekosten senkt.",
+       "acc": [
+        "(?<!\\w)(?:bajemos|reducir)(?!\\w)",
+        "(?<!\\w)(?:viajes|gastos)(?!\\w)"
+       ],
+       "model": "Propongo que bajemos los gastos de viajes.",
+       "hint": "proponer que + Subjuntivo"
+      },
+      {
+       "who": "👨 Jefe",
+       "es": "Es una buena propuesta.",
+       "de": "Das ist ein guter Vorschlag."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👨 Jefe",
+       "es": "¿Qué te parece la nueva estrategia?",
+       "de": "Was hältst du von der neuen Strategie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du sie gut findest.",
+       "acc": [
+        "(?<!\\w)(?:me parece)(?!\\w)"
+       ],
+       "model": "Me parece muy buena.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Jefe",
+       "es": "¿Crees que vamos a cumplir el objetivo?",
+       "de": "Glaubst du, dass wir das Ziel erreichen?"
+      },
+      {
+       "you": "type",
+       "q": "Zweifle daran.",
+       "acc": [
+        "(?<!\\w)(?:dudo que|no creo que)(?!\\w)"
+       ],
+       "model": "Dudo que lo cumplamos este año.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es wichtig ist, dass alle mitmachen.",
+       "acc": [
+        "(?<!\\w)(?:importante que)(?!\\w)"
+       ],
+       "model": "Es importante que todos ayuden.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B1-K11-S35",
+   "n": 35,
+   "slug": "rat-geben",
+   "cluster": "B1-K11",
+   "title": "Freunden Rat geben",
+   "emoji": "🤝",
+   "can": "Ich kann Freunden Ratschläge geben, Mitgefühl zeigen und Mut machen.",
+   "partner": "👨 Pablo",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "sincero",
+      "mentira",
+      "paciencia",
+      "yo_que_tu",
+      "deberias",
+      "por_que_no",
+      "no_te_preocupes",
+      "animo",
+      "cuenta_conmigo",
+      "consejo"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Yo que tú, ___ con ella.",
+       "o": [
+        "hablaría",
+        "hablaré"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Ratschlag → Condicional."
+      },
+      {
+       "s": "Deberías ___ más paciencia.",
+       "o": [
+        "tener",
+        "tienes"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "deber + Infinitiv."
+      },
+      {
+       "s": "Te aconsejo que ___ sincero.",
+       "o": [
+        "eres",
+        "seas"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "aconsejar que + Subjuntivo."
+      },
+      {
+       "s": "No te ___, todo va a salir bien.",
+       "o": [
+        "preocupas",
+        "preocupes"
+       ],
+       "a": 1,
+       "code": "MOD",
+       "why": "verneinter Imperativ tú → Subjuntivo."
+      }
+     ],
+     "type": [
+      {
+       "s": "¿Por qué no le ___ perdón? (pedir, tú)",
+       "h": "pedir, tú",
+       "a": [
+        "pides"
+       ],
+       "code": "PER",
+       "rule": "pedir: e → i"
+      },
+      {
+       "s": "¡___! Cuenta conmigo. (Kopf hoch)",
+       "h": "Kopf hoch",
+       "a": [
+        "ánimo"
+       ],
+       "code": "LEX",
+       "rule": "ánimo = Kopf hoch"
+      }
+     ],
+     "order": [
+      {
+       "es": "Yo que tú, hablaría con ella mañana.",
+       "w": [
+        "yo",
+        "que",
+        "tú",
+        "hablaría",
+        "con",
+        "ella",
+        "mañana"
+       ],
+       "end": ".",
+       "de": "An deiner Stelle würde ich morgen mit ihr reden.",
+       "code": "ORD",
+       "tip": "Yo que tú + Condicional."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨 Pablo",
+       "es": "Estoy muy mal. Me he peleado con Lucía.",
+       "de": "Mir geht's schlecht. Ich habe mich mit Lucía gestritten."
+      },
+      {
+       "you": "type",
+       "q": "Zeig Mitgefühl und frag, was passiert ist.",
+       "acc": [
+        "(?<!\\w)(?:que ha pasado|que paso)(?!\\w)"
+       ],
+       "model": "Lo siento mucho. ¿Qué ha pasado?",
+       "hint": "Was ist passiert? = ¿Qué ha pasado?"
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "Le dije una mentira y ahora no confía en mí.",
+       "de": "Ich habe sie angelogen und jetzt vertraut sie mir nicht."
+      },
+      {
+       "you": "choice",
+       "q": "Rate ihm, ehrlich zu sein.",
+       "o": [
+        {
+         "t": "Te aconsejo que eres sincero con ella.",
+         "fb": "aconsejar que + Subjuntivo: seas.",
+         "code": "MOD"
+        },
+        {
+         "t": "Te aconsejo que seas sincero con ella.",
+         "ok": true
+        },
+        {
+         "t": "Te aconsejo que estés sincero con ella.",
+         "fb": "Charakter → ser: seas.",
+         "code": "SE"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Y si no me perdona?",
+       "de": "Und wenn sie mir nicht verzeiht?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, an seiner Stelle würdest du sie um Verzeihung bitten.",
+       "acc": [
+        "(?<!\\w)(?:yo que tu|si yo fuera tu)(?!\\w)",
+        "(?<!\\w)(?:pediria)(?!\\w)"
+       ],
+       "model": "Yo que tú, le pediría perdón.",
+       "hint": "an deiner Stelle = yo que tú"
+      },
+      {
+       "you": "type",
+       "q": "Mach ihm Mut und sag, dass er auf dich zählen kann.",
+       "acc": [
+        "(?<!\\w)(?:cuenta conmigo|animo)(?!\\w)"
+       ],
+       "model": "¡Ánimo! Cuenta conmigo.",
+       "hint": "Kopf hoch = ánimo"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👨 Pablo",
+       "es": "No sé si aceptar el nuevo trabajo.",
+       "de": "Ich weiß nicht, ob ich die neue Stelle annehmen soll."
+      },
+      {
+       "you": "type",
+       "q": "Rate ihm, es zu tun.",
+       "acc": [
+        "(?<!\\w)(?:deberias|yo que tu|te aconsejo)(?!\\w)"
+       ],
+       "model": "Yo que tú, lo aceptaría.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "Pero tengo miedo.",
+       "de": "Aber ich habe Angst."
+      },
+      {
+       "you": "type",
+       "q": "Beruhige ihn.",
+       "acc": [
+        "(?<!\\w)(?:no te preocupes)(?!\\w)"
+       ],
+       "model": "No te preocupes, todo va a salir bien.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

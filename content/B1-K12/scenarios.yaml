@@ -1,0 +1,234 @@
+scenarios:
+  - n: 29
+    slug: reklamation
+    emoji: "🧾"
+    can: Ich kann ein fehlerhaftes Produkt reklamieren, meine Rechte nennen und eine Lösung aushandeln.
+    partner: "🧑 Encargado"
+    practice:
+      choice:
+        - "El vendedor me dijo que ___ cambiarlo. | podía / pueda | 0 | MOD | decir (Information) + Indikativ: podía."
+        - "¿Me lo ___ cambiar? | puede / pueden ustedes | 0 | PER | usted → puede."
+        - "Quiero que me ___ el dinero. | devuelvan / devuelven | 0 | MOD | querer que + Subjuntivo."
+        - "Lo compré hace una semana, ___ estoy dentro del plazo. | así que / aunque | 0 | LEX | así que = also, deshalb."
+      type:
+        - "El producto es ___. (fehlerhaft) | fehlerhaft | defectuoso | LEX | defectuoso = fehlerhaft"
+        - "Quiero la hoja de ___. (Beschwerdeformular) | Beschwerde | reclamaciones | LEX | la hoja de reclamaciones = das Beschwerdeformular"
+      order:
+        - "Se lo he dicho dos veces y no me lo han cambiado. | Ich habe es Ihnen zweimal gesagt und Sie haben es mir nicht umgetauscht. | ORD | Doppelte Pronomen vor dem Verb: se lo, me lo."
+    role:
+      - say: "Buenas tardes, ¿qué desea? | Guten Tag, was möchten Sie?"
+      - type: Sag, dass du dieses Handy letzte Woche gekauft hast und es nicht funktioniert.
+        acc: ["compre", "no funciona"]
+        model: Compré este móvil la semana pasada y no funciona.
+        hint: ich kaufte = compré
+      - say: "¿Tiene el ticket? | Haben Sie den Kassenbon?"
+      - type: Sag ja und dass du ihn umtauschen möchtest.
+        acc: ["cambiar\\w*"]
+        model: Sí, aquí lo tiene. Quiero cambiarlo.
+        hint: umtauschen = cambiar
+      - say: "Lo siento, de este modelo no nos quedan. | Tut mir leid, von diesem Modell haben wir keine mehr."
+      - choice: Verlange dein Geld zurück.
+        o:
+          - "+Entonces quiero que me devuelvan el dinero."
+          - "Entonces quiero que me devuelven el dinero. | querer que + Subjuntivo: devuelvan. | MOD"
+          - "Entonces quiero devolverme el dinero. | Die anderen sollen zahlen → que me devuelvan. | ORD"
+      - say: "Solo podemos darle un vale. | Wir können Ihnen nur einen Gutschein geben."
+      - type: Sag, dass du ein Recht auf Rückerstattung hast und das Beschwerdeformular möchtest.
+        acc: ["derecho", "reclamaciones"]
+        model: Tengo derecho al reembolso. Quiero la hoja de reclamaciones.
+        hint: Recht = el derecho
+    test:
+      - type: Erklär, dass dir die Bestellung kaputt geliefert wurde.
+        acc: ["pedido", "roto|defectuoso"]
+        model: El pedido llegó roto.
+      - say: "¿Cuándo lo recibió? | Wann haben Sie es erhalten?"
+      - type: Sag, vor drei Tagen.
+        acc: ["hace tres dias"]
+        model: Hace tres días.
+      - say: "Le enviamos uno nuevo. | Wir schicken Ihnen ein neues."
+      - type: Frag, ob du den Versand zahlen musst.
+        acc: ["pagar"]
+        model: ¿Tengo que pagar el envío?
+
+  - n: 36
+    slug: nachrichten
+    emoji: "📰"
+    can: Ich kann Nachrichten wiedergeben, sagen, was jemand gesagt hat, und Quellen einschätzen.
+    partner: "👩 Ana"
+    practice:
+      choice:
+        - "Ayer el ministro anunció que la semana siguiente ___ la ley. | cambiarían / cambiaron | 0 | TEM | Zukunft aus Sicht der Vergangenheit → Condicional."
+        - "El presidente afirmó que la situación ___ mejorando. | estaba / esté | 0 | MOD | afirmar + Indikativ: estaba."
+        - "No creo que la noticia ___ verdad. | sea / es | 0 | MOD | no creo que + Subjuntivo."
+        - "Según ___ periódico, hay elecciones en mayo. | el / la | 0 | GEN | el periódico."
+      type:
+        - "Eso es un ___. (Falschmeldung) | Falschmeldung | bulo | LEX | el bulo = die Falschmeldung"
+        - "¿Cuál es la ___ de la noticia? (Quelle) | Quelle | fuente | LEX | la fuente = die Quelle"
+      order:
+        - "El alcalde dijo que iban a construir un carril bici. | Der Bürgermeister sagte, sie würden einen Radweg bauen. | ORD | dijo que + iban a …"
+    role:
+      - say: "¿Has visto las noticias? | Hast du die Nachrichten gesehen?"
+      - type: Sag, dass du sie im Radio gehört hast.
+        acc: ["radio"]
+        model: Sí, las he escuchado en la radio.
+        hint: im Radio = en la radio
+      - say: "¿Qué dijeron sobre las elecciones? | Was haben sie über die Wahlen gesagt?"
+      - choice: Gib wieder, dass die Wahlen im Mai stattfinden würden.
+        o:
+          - "+Dijeron que las elecciones serían en mayo."
+          - "Dijeron que las elecciones son en mayo ayer. | indirekte Rede, Vergangenheit: serían. | TEM"
+          - "Dijeron que las elecciones sean en mayo. | Nach decir (Information) kein Subjuntivo. | MOD"
+      - say: "En una red social dicen que el presidente va a dimitir. | In einem sozialen Netzwerk heißt es, der Präsident tritt zurück."
+      - type: Sag, dass du nicht glaubst, dass das stimmt.
+        acc: ["no creo que", "sea"]
+        model: No creo que sea verdad. Puede ser un bulo.
+        hint: no creo que + sea
+      - type: Frag, was die Quelle ist.
+        acc: ["fuente"]
+        model: ¿Cuál es la fuente?
+        hint: die Quelle = la fuente
+    test:
+      - say: "¿Qué ha dicho el alcalde? | Was hat der Bürgermeister gesagt?"
+      - type: Gib wieder, dass er mehr Busse versprochen hat.
+        acc: ["dijo que|ha dicho que", "autobuses"]
+        model: Dijo que habría más autobuses.
+      - say: "¿Es fiable la noticia? | Ist die Nachricht verlässlich?"
+      - type: Sag, dass es aus einer verlässlichen Quelle kommt.
+        acc: ["fuente", "fiable"]
+        model: Sí, es de una fuente fiable.
+
+  - n: 37
+    slug: feste
+    emoji: "🎆"
+    can: Ich kann Feste und Traditionen beschreiben und vergleichen, wie man sie feiert.
+    partner: "👨 Pablo"
+    practice:
+      choice:
+        - "En las Fallas ___ figuras muy grandes. | se queman / queman se | 0 | ORD | unpersönlich mit se: se queman."
+        - "En Alemania la Navidad se celebra ___ en España. | igual que / tan que | 0 | KON | genauso wie = igual que."
+        - "Cuando era niño, siempre ___ el turrón. | comía / comí | 0 | TEM | Gewohnheit → Imperfecto."
+        - "Ojalá ___ a ver las Fallas el año que viene. | podamos / podemos | 0 | MOD | ojalá + Subjuntivo."
+      type:
+        - "En Nochevieja ___ doce uvas. (man isst) | man isst | se comen | ORD | unpersönlich: se comen"
+        - "La fiesta es muy ___. (typisch) | typisch | típica | KON | la fiesta → típica"
+      order:
+        - "En Valencia se celebran las Fallas en marzo. | In Valencia feiert man die Fallas im März. | ORD | Ort und Zeit können vorne stehen."
+    role:
+      - say: "¿Conoces las Fallas? | Kennst du die Fallas?"
+      - type: Sag, dass du sie nur aus dem Fernsehen kennst.
+        acc: ["television|tele"]
+        model: Solo las conozco de la televisión.
+        hint: aus dem Fernsehen = de la televisión
+      - say: "En marzo se queman figuras muy grandes en la calle. | Im März verbrennt man riesige Figuren auf der Straße."
+      - choice: Frag, warum man sie verbrennt.
+        o:
+          - "+¿Por qué se queman?"
+          - "¿Porque se queman? | Frage: por qué (getrennt, mit Akzent). | ORT"
+          - "¿Por qué queman se? | se steht vor dem Verb: se queman. | ORD"
+      - say: "Es una tradición muy antigua, para empezar la primavera. | Das ist eine sehr alte Tradition, um den Frühling zu beginnen."
+      - type: Erzähl, dass man in Deutschland an Weihnachten einen Baum schmückt.
+        acc: ["arbol", "navidad"]
+        model: En Alemania, en Navidad se decora un árbol.
+        hint: man schmückt = se decora
+      - type: Sag, dass du hoffst, nächstes Jahr zu den Fallas zu kommen.
+        acc: ["ojala|espero"]
+        model: Ojalá pueda ver las Fallas el año que viene.
+        hint: ojalá + Subjuntivo
+    test:
+      - say: "¿Qué fiesta te gusta más? | Welches Fest magst du am liebsten?"
+      - type: Sag, Weihnachten.
+        acc: ["navidad"]
+        model: La Navidad.
+      - say: "¿Cómo la celebráis en tu familia? | Wie feiert ihr es in deiner Familie?"
+      - type: Erzähl, dass ihr am Heiligabend zusammen esst.
+        acc: ["nochebuena", "cenamos|comemos"]
+        model: En Nochebuena cenamos toda la familia.
+
+  - n: 38
+    slug: umwelt
+    emoji: "♻️"
+    can: Ich kann über Umweltschutz im Alltag sprechen und Vorschläge machen.
+    partner: "👩 Lucía"
+    practice:
+      choice:
+        - "Es necesario que ___ menos plástico. | usemos / usamos | 0 | MOD | es necesario que + Subjuntivo."
+        - "Si todos usamos el transporte público, ___ menos contaminación. | habrá / haya | 0 | TEM | realer Fall: si + Präsens → Futur."
+        - "El vidrio se tira en ___ contenedor verde. | el / la | 0 | GEN | el contenedor."
+        - "Creo que la energía solar ___ el futuro. | es / sea | 0 | MOD | creo que + Indikativ."
+      type:
+        - "Hay que ___ las bolsas. (wiederverwenden) | wiederverwenden | reutilizar | LEX | reutilizar = wiederverwenden"
+        - "El cambio ___ es un problema grave. (Klima-) | Klima- | climático | LEX | el cambio climático"
+      order:
+        - "Es importante que todos reciclemos en casa. | Es ist wichtig, dass wir alle zu Hause recyceln. | ORD | es importante que + Subjuntivo."
+    role:
+      - say: "¿Tú reciclas en casa? | Recycelst du zu Hause?"
+      - type: Sag, dass du Papier, Glas und Plastik trennst.
+        acc: ["papel", "vidrio", "plastico"]
+        model: Sí, separo el papel, el vidrio y el plástico.
+        hint: trennen = separar
+      - say: "Yo intento usar menos el coche. | Ich versuche, weniger Auto zu fahren."
+      - choice: Sag, dass es wichtig ist, dass alle mehr den Nahverkehr nutzen.
+        o:
+          - "+Es importante que todos usemos más el transporte público."
+          - "Es importante que todos usamos más el transporte público. | es importante que + Subjuntivo: usemos. | MOD"
+          - "Es importante que todos usar más el transporte público. | Nach que braucht es ein konjugiertes Verb. | PER"
+      - say: "Sí, pero en mi barrio no hay carril bici. | Ja, aber in meinem Viertel gibt es keinen Radweg."
+      - type: Sag, dass die Stadt mehr Radwege bauen sollte.
+        acc: ["deberia", "carril|carriles"]
+        model: El ayuntamiento debería construir más carriles bici.
+        hint: sollte = debería
+    test:
+      - say: "¿Qué haces tú por el medio ambiente? | Was tust du für die Umwelt?"
+      - type: Sag, dass du kein Plastik kaufst und Taschen wiederverwendest.
+        acc: ["plastico", "reutiliz\\w*"]
+        model: No compro plástico y reutilizo las bolsas.
+      - type: Sag, dass Solarenergie die Zukunft ist.
+        acc: ["energia solar"]
+        model: Creo que la energía solar es el futuro.
+
+  - n: 40
+    slug: vermitteln-besuch
+    emoji: "🧳"
+    can: Ich kann für Besuch dolmetschen, Sehenswürdigkeiten empfehlen und Missverständnisse klären.
+    partner: "👨 Guía"
+    practice:
+      choice:
+        - "Mi amigo pregunta ___ hay descuento para estudiantes. | si / que | 0 | ORD | indirekte Ja-Nein-Frage: si."
+        - "Dice que le ___ la visita guiada. | interesa / interesan | 0 | PER | la visita → interesa."
+        - "___ la pena ver el castillo. | Merece / Merecen | 0 | PER | merecer la pena = sich lohnen."
+        - "O ___, la entrada es gratis los domingos. | sea / es | 0 | LEX | o sea = also, das heißt."
+      type:
+        - "¿Qué ___ decir esta palabra? (bedeuten) | bedeuten | quiere | LEX | querer decir = bedeuten"
+        - "Les recomiendo el casco ___. (Altstadt) | Altstadt | antiguo | LEX | el casco antiguo = die Altstadt"
+      order:
+        - "Mi amigo pregunta si la visita es en inglés. | Mein Freund fragt, ob die Führung auf Englisch ist. | ORD | preguntar si + Satz."
+    role:
+      - say: "Bienvenidos a la oficina de turismo. | Willkommen in der Touristeninformation."
+      - type: Sag, dass dein Freund kein Spanisch spricht und du übersetzt.
+        acc: ["traduzco|traduc|interprete"]
+        model: Mi amigo no habla español, yo traduzco.
+        hint: übersetzen = traducir
+      - choice: Dein Freund fragt, ob es Ermäßigung für Studenten gibt.
+        o:
+          - "+Mi amigo pregunta si hay descuento para estudiantes."
+          - "Mi amigo pregunta que hay descuento para estudiantes. | indirekte Ja-Nein-Frage: si. | ORD"
+          - "Mi amigo pregunta si hay descuento por estudiantes. | für Studenten = para estudiantes. | PP"
+      - say: "Sí, un veinte por ciento con el carné. | Ja, zwanzig Prozent mit Ausweis."
+      - type: Frag, was es sich lohnt anzusehen.
+        acc: ["merece la pena|vale la pena"]
+        model: ¿Qué merece la pena ver?
+        hint: sich lohnen = merecer la pena
+      - say: "El casco antiguo es imprescindible. | Die Altstadt muss man gesehen haben."
+      - type: Erklär deinem Freund auf Spanisch, dass die Altstadt ein Muss ist.
+        acc: ["imprescindible|tienes que ver"]
+        model: Dice que el casco antiguo es imprescindible.
+        hint: dice que …
+    test:
+      - say: "¿En qué les puedo ayudar? | Wie kann ich Ihnen helfen?"
+      - type: Frag nach einem Stadtplan.
+        acc: ["plano"]
+        model: ¿Tiene un plano de la ciudad?
+      - say: "Aquí tiene. | Bitte schön."
+      - type: Frag, ob die Führung auf Deutsch ist.
+        acc: ["visita", "aleman"]
+        model: ¿La visita guiada es en alemán?

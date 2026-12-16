@@ -1,0 +1,143 @@
+scenarios:
+  - n: 30
+    slug: arbeitsalltag
+    emoji: "💼"
+    can: Ich kann über meinen Arbeitsalltag sprechen, Aufgaben abstimmen und um etwas bitten.
+    partner: "👩 Colega"
+    practice:
+      choice:
+        - "Necesito que me ___ el informe hoy. | mandes / mandas | 0 | MOD | Bitte nach necesito que → Subjuntivo."
+        - "Es importante que ___ a tiempo. | entreguemos / entregamos | 0 | MOD | es importante que + Subjuntivo."
+        - "Creo que el proyecto ___ bien. | va / vaya | 0 | MOD | creo que + Indikativ."
+        - "Trabajo ___ casa los viernes. | desde / de | 0 | PRE | von zu Hause = desde casa."
+      type:
+        - "Quiero que ___ a la reunión. (venir, tú) | venir, tú, Subjuntivo | vengas | MOD | venir → venga → vengas"
+        - "Tengo mucho trabajo y no llego al ___ de entrega. (Frist) | Frist | plazo | LEX | el plazo de entrega = die Abgabefrist"
+      order:
+        - "Necesito que me ayudes con el proyecto. | Ich brauche deine Hilfe beim Projekt. | ORD | necesitar que + Subjuntivo."
+    role:
+      - say: "¡Buenos días, Jonas! ¿Qué tal el teletrabajo? | Guten Morgen, Jonas! Wie läuft das Homeoffice?"
+      - type: Sag, dass es gut läuft, du aber sehr viel Arbeit hast.
+        acc: ["trabajo"]
+        model: Bien, pero tengo mucho trabajo.
+        hint: viel Arbeit = mucho trabajo
+      - say: "¿Necesitas ayuda? | Brauchst du Hilfe?"
+      - choice: Bitte sie, dir die Verkaufszahlen zu schicken.
+        o:
+          - "+Sí, necesito que me mandes los datos de ventas."
+          - "Sí, necesito que me mandas los datos de ventas. | necesito que + Subjuntivo: mandes. | MOD"
+          - "Sí, necesito mandarme los datos de ventas. | Jemand anderes soll es tun → que me mandes. | ORD"
+      - say: "Vale, te los mando esta tarde. | Okay, ich schicke sie dir heute Nachmittag."
+      - type: Sag, dass es wichtig ist, dass ihr am Freitag liefert.
+        acc: ["importante", "entreguemos"]
+        model: Es importante que entreguemos el viernes.
+        hint: es importante que + Subjuntivo
+      - say: "Lo sé. ¿Hacemos horas extra? | Ich weiß. Machen wir Überstunden?"
+      - type: Sag, dass du lieber morgen früher anfängst.
+        acc: ["prefiero|mejor", "temprano|antes"]
+        model: Prefiero empezar más temprano mañana.
+        hint: ich ziehe vor = prefiero
+    test:
+      - say: "¿Cómo es tu jornada laboral? | Wie ist dein Arbeitstag?"
+      - type: Sag, dass du Gleitzeit hast und freitags von zu Hause arbeitest.
+        acc: ["flexible", "casa"]
+        model: Tengo horario flexible y los viernes trabajo desde casa.
+      - say: "¡Qué bien! | Wie schön!"
+      - type: Bitte deinen Chef, dass er dir mehr Zeit gibt.
+        acc: ["que me de|darme"]
+        model: Necesito que me dé más tiempo.
+        who: "👨 Jefe"
+
+  - n: 31
+    slug: meeting
+    emoji: "🗣️"
+    can: Ich kann in einer Besprechung meine Meinung sagen, zustimmen und widersprechen.
+    partner: "👨 Jefe"
+    practice:
+      choice:
+        - "No creo que ___ una buena idea. | sea / es | 0 | MOD | no creo que + Subjuntivo."
+        - "Creo que ___ razón. | tienes / tengas | 0 | MOD | creo que + Indikativ."
+        - "Dudo que el cliente ___. | acepte / acepta | 0 | MOD | dudar que + Subjuntivo."
+        - "En mi ___, deberíamos reducir gastos. | opinión / opinar | 0 | LEX | en mi opinión = meiner Meinung nach."
+      type:
+        - "Es ___ que bajemos los precios. (nötig) | nötig | necesario | MOD | es necesario que + Subjuntivo"
+        - "Estoy de ___ contigo. (einverstanden) | einverstanden | acuerdo | LEX | estar de acuerdo = einverstanden sein"
+      order:
+        - "No creo que sea el mejor momento. | Ich glaube nicht, dass es der beste Moment ist. | ORD | no creo que + Subjuntivo."
+    role:
+      - say: "Propongo que bajemos el presupuesto del equipo de ventas. ¿Qué opináis? | Ich schlage vor, das Budget des Vertriebsteams zu kürzen. Was meint ihr?"
+      - choice: Du bist anderer Meinung.
+        o:
+          - "+No estoy de acuerdo. No creo que sea una buena idea."
+          - "No estoy de acuerdo. No creo que es una buena idea. | no creo que + Subjuntivo: sea. | MOD"
+          - "No soy de acuerdo. No creo que sea una buena idea. | einverstanden sein = estar de acuerdo. | SE"
+      - say: "¿Por qué? | Warum?"
+      - type: Begründe, dass das Vertriebsteam neue Kunden bringt.
+        acc: ["clientes"]
+        model: Porque el equipo de ventas nos trae nuevos clientes.
+        hint: Kunden = clientes
+      - say: "Pero necesitamos ahorrar. | Aber wir müssen sparen."
+      - type: Schlag vor, dass ihr stattdessen die Reisekosten senkt.
+        acc: ["bajemos|reducir", "viajes|gastos"]
+        model: Propongo que bajemos los gastos de viajes.
+        hint: proponer que + Subjuntivo
+      - say: "Es una buena propuesta. | Das ist ein guter Vorschlag."
+    test:
+      - say: "¿Qué te parece la nueva estrategia? | Was hältst du von der neuen Strategie?"
+      - type: Sag, dass du sie gut findest.
+        acc: ["me parece"]
+        model: Me parece muy buena.
+      - say: "¿Crees que vamos a cumplir el objetivo? | Glaubst du, dass wir das Ziel erreichen?"
+      - type: Zweifle daran.
+        acc: ["dudo que|no creo que"]
+        model: Dudo que lo cumplamos este año.
+      - type: Sag, dass es wichtig ist, dass alle mitmachen.
+        acc: ["importante que"]
+        model: Es importante que todos ayuden.
+
+  - n: 35
+    slug: rat-geben
+    emoji: "🤝"
+    can: Ich kann Freunden Ratschläge geben, Mitgefühl zeigen und Mut machen.
+    partner: "👨 Pablo"
+    practice:
+      choice:
+        - "Yo que tú, ___ con ella. | hablaría / hablaré | 0 | MOD | Ratschlag → Condicional."
+        - "Deberías ___ más paciencia. | tener / tienes | 0 | PER | deber + Infinitiv."
+        - "Te aconsejo que ___ sincero. | seas / eres | 0 | MOD | aconsejar que + Subjuntivo."
+        - "No te ___, todo va a salir bien. | preocupes / preocupas | 0 | MOD | verneinter Imperativ tú → Subjuntivo."
+      type:
+        - "¿Por qué no le ___ perdón? (pedir, tú) | pedir, tú | pides | PER | pedir: e → i"
+        - "¡___! Cuenta conmigo. (Kopf hoch) | Kopf hoch | ánimo | LEX | ánimo = Kopf hoch"
+      order:
+        - "Yo que tú, hablaría con ella mañana. | An deiner Stelle würde ich morgen mit ihr reden. | ORD | Yo que tú + Condicional."
+    role:
+      - say: "Estoy muy mal. Me he peleado con Lucía. | Mir geht's schlecht. Ich habe mich mit Lucía gestritten."
+      - type: Zeig Mitgefühl und frag, was passiert ist.
+        acc: ["que ha pasado|que paso"]
+        model: Lo siento mucho. ¿Qué ha pasado?
+        hint: Was ist passiert? = ¿Qué ha pasado?
+      - say: "Le dije una mentira y ahora no confía en mí. | Ich habe sie angelogen und jetzt vertraut sie mir nicht."
+      - choice: Rate ihm, ehrlich zu sein.
+        o:
+          - "+Te aconsejo que seas sincero con ella."
+          - "Te aconsejo que eres sincero con ella. | aconsejar que + Subjuntivo: seas. | MOD"
+          - "Te aconsejo que estés sincero con ella. | Charakter → ser: seas. | SE"
+      - say: "¿Y si no me perdona? | Und wenn sie mir nicht verzeiht?"
+      - type: Sag, an seiner Stelle würdest du sie um Verzeihung bitten.
+        acc: ["yo que tu|si yo fuera tu", "pediria"]
+        model: Yo que tú, le pediría perdón.
+        hint: an deiner Stelle = yo que tú
+      - type: Mach ihm Mut und sag, dass er auf dich zählen kann.
+        acc: ["cuenta conmigo|animo"]
+        model: ¡Ánimo! Cuenta conmigo.
+        hint: Kopf hoch = ánimo
+    test:
+      - say: "No sé si aceptar el nuevo trabajo. | Ich weiß nicht, ob ich die neue Stelle annehmen soll."
+      - type: Rate ihm, es zu tun.
+        acc: ["deberias|yo que tu|te aconsejo"]
+        model: Yo que tú, lo aceptaría.
+      - say: "Pero tengo miedo. | Aber ich habe Angst."
+      - type: Beruhige ihn.
+        acc: ["no te preocupes"]
+        model: No te preocupes, todo va a salir bien.

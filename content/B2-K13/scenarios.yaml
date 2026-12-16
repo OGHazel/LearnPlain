@@ -1,0 +1,151 @@
+scenarios:
+  - n: 41
+    slug: mietvertrag
+    emoji: "📄"
+    can: Ich kann einen Mietvertrag besprechen, Klauseln hinterfragen und Bedingungen aushandeln.
+    partner: "👩 Agente inmobiliaria"
+    practice:
+      choice:
+        - "Si me ___ la renta, firmaría hoy mismo. | rebajaran / rebajan | 0 | MOD | irrealer Fall: si + Imperfecto de subjuntivo, dann Condicional."
+        - "Le pedí que ___ la cláusula. | cambiara / cambia | 0 | MOD | pedir que in der Vergangenheit → Imperfecto de subjuntivo."
+        - "El contrato se puede rescindir con dos meses de ___. | preaviso / plazo | 0 | LEX | el preaviso = die Kündigungsfrist."
+        - "Aceptaría la subida ___ incluyeran los suministros. | siempre que / siempre | 0 | KON | siempre que + Subjuntivo = sofern."
+      type:
+        - "Quería que el arrendador ___ la prórroga. (aceptar) | aceptar, Imperf. Subj. | aceptara / aceptase | MOD | aceptar → aceptara"
+        - "¿Hay ___ para negociar el precio? (Spielraum) | Spielraum | margen | LEX | el margen = der Spielraum"
+      order:
+        - "Si incluyeran los suministros, firmaría el contrato. | Wenn sie die Nebenkosten einschließen würden, würde ich unterschreiben. | ORD | si + Imperf. Subj., Condicional."
+    role:
+      - say: "Aquí tiene el contrato de arrendamiento. La renta es de mil euros. | Hier ist der Mietvertrag. Die Miete beträgt tausend Euro."
+      - type: Frag, ob die Nebenkosten inbegriffen sind.
+        acc: ["suministros", "inclu\\w*"]
+        model: ¿Los suministros están incluidos?
+        hint: inbegriffen = incluido
+      - say: "No, no están incluidos. Y la renta se actualiza cada año. | Nein, die zahlt man extra. Und die Miete wird jedes Jahr angepasst."
+      - choice: Sag, dass du unterschreiben würdest, wenn sie die Miete senken würden.
+        o:
+          - "+Si rebajaran la renta, firmaría el contrato."
+          - "Si rebajarían la renta, firmaría el contrato. | Nach si nie Condicional: rebajaran. | MOD"
+          - "Si rebajan la renta, firmaría el contrato. | irreal → Imperfecto de subjuntivo: rebajaran. | TEM"
+      - say: "Puedo hablar con el arrendador, pero no le gusta ceder. | Ich kann mit dem Vermieter sprechen, aber er gibt ungern nach."
+      - type: Schlag einen Kompromiss vor – du unterschreibst für drei Jahre, wenn er die Miete nicht erhöht.
+        acc: ["tres anos", "subida|suba|no sube"]
+        model: Firmo por tres años siempre que no haya subida de la renta.
+        hint: siempre que + Subjuntivo
+      - choice: Frag nach der Kündigungsfrist.
+        o:
+          - "+¿Cuánto preaviso hay que dar para rescindir el contrato?"
+          - "¿Cuánto preaviso hay que dar para rescindir del contrato? | rescindir + direktes Objekt, ohne de. | PRE"
+          - "¿Cuánta preaviso hay que dar para rescindir el contrato? | el preaviso → cuánto. | GEN"
+      - say: "Dos meses. Lo pone en la cláusula ocho. | Zwei Monate. Das steht in Klausel acht."
+    test:
+      - say: "¿Tiene dudas sobre el contrato? | Haben Sie Fragen zum Vertrag?"
+      - type: Frag, ob der Vertrag verlängert werden kann.
+        acc: ["prorrog\\w*|prorroga\\w*"]
+        model: ¿Se puede prorrogar el contrato?
+      - say: "Sí, se prorroga cada año. | Ja, er verlängert sich jährlich."
+      - type: Sag, dass du lieber einen Vertrag ohne Bürgschaft hättest.
+        acc: ["preferiria|me gustaria", "aval"]
+        model: Preferiría un contrato sin aval.
+      - type: Sag, dass du gefragt hattest, ob sie die Kaution senken könnten.
+        acc: ["pregunte|habia preguntado", "si podian|si pudieran"]
+        model: Pregunté si podían rebajar la fianza.
+
+  - n: 45
+    slug: facharzt
+    emoji: "🩺"
+    can: Ich kann beim Facharzt Beschwerden genau beschreiben und Diagnose und Behandlung verstehen.
+    partner: "👨‍⚕️ Traumatólogo"
+    practice:
+      choice:
+        - "El médico de cabecera me ___ al especialista. | derivó / derivé | 0 | PER | er → derivó."
+        - "Me dijo que ___ una resonancia. | me hiciera / me hago | 0 | MOD | Aufforderung in der Vergangenheit → Imperfecto de subjuntivo."
+        - "Llevo tres semanas ___ dolor. | con / de | 0 | PRE | llevar + Zeit + con."
+        - "Es una lesión ___, no aguda. | crónica / crónico | 0 | KON | la lesión → crónica."
+      type:
+        - "Me ha dado un ___. (Entzündungshemmer) | Entzündungshemmer | antiinflamatorio | LEX | el antiinflamatorio"
+        - "Estoy en la lista de ___. (Warteliste) | Warteliste | espera | LEX | la lista de espera"
+      order:
+        - "Me duele la rodilla desde que empecé a correr. | Mir tut das Knie weh, seit ich angefangen habe zu laufen. | ORD | desde que + Indefinido."
+    role:
+      - say: "Buenos días. Su médico de cabecera le ha derivado aquí. ¿Qué le pasa? | Guten Tag. Ihr Hausarzt hat Sie überwiesen. Was fehlt Ihnen?"
+      - type: Sag, dass dir seit einem Monat das Knie wehtut.
+        acc: ["rodilla", "mes"]
+        model: Me duele la rodilla desde hace un mes.
+        hint: seit einem Monat = desde hace un mes
+      - say: "¿Le duele más al subir escaleras? | Tut es beim Treppensteigen mehr weh?"
+      - choice: Sag, dass es vor allem nach dem Sport schlimmer wird.
+        o:
+          - "+Sí, sobre todo me duele más después de hacer deporte."
+          - "Sí, sobre todo me duele más después de hago deporte. | después de + Infinitiv. | PER"
+          - "Sí, sobre todo me duelo más después de hacer deporte. | doler wie gustar: me duele. | PRO"
+      - say: "Vamos a hacer una ecografía. Puede ser una inflamación. | Wir machen einen Ultraschall. Es kann eine Entzündung sein."
+      - type: Frag, ob es etwas Chronisches ist.
+        acc: ["cronic\\w*"]
+        model: ¿Es algo crónico?
+        hint: chronisch = crónico
+      - say: "No lo creo. Le recomiendo fisioterapia. | Glaube ich nicht. Ich empfehle Ihnen Physiotherapie."
+      - type: Frag, wie lange du keinen Sport machen darfst.
+        acc: ["cuanto tiempo", "deporte"]
+        model: ¿Cuánto tiempo no puedo hacer deporte?
+        hint: wie lange = cuánto tiempo
+    test:
+      - say: "¿Qué le ha dicho el especialista? | Was hat der Facharzt gesagt?"
+      - type: Gib wieder, dass er gesagt hat, du sollst zur Physiotherapie gehen.
+        acc: ["dijo que|me ha dicho que", "fisioterapia"]
+        model: Me dijo que fuera a fisioterapia.
+      - say: "¿Y te ha dado algo para el dolor? | Und hat er dir etwas gegen die Schmerzen gegeben?"
+      - type: Sag, dass er dir ein Schmerzmittel verschrieben hat.
+        acc: ["analgesico"]
+        model: Sí, me ha dado un analgésico.
+
+  - n: 51
+    slug: unfall-versicherung
+    emoji: "🚗"
+    can: Ich kann einen Unfall schildern, Schuldfragen klären und mit der Versicherung sprechen.
+    partner: "👩 Aseguradora"
+    practice:
+      choice:
+        - "El otro coche ___ cuando el semáforo estaba en rojo. | pasó / pasaba | 0 | TEM | einmalige Handlung → Indefinido; Hintergrund → Imperfecto."
+        - "Si hubiera frenado antes, no ___ chocado. | habría / había | 0 | MOD | irreale Vergangenheit: habría + Partizip."
+        - "El coche fue ___ por un perito. | revisado / revisar | 0 | KON | el coche → revisado."
+        - "Tengo un seguro a todo ___. | riesgo / riesgos | 0 | LEX | a todo riesgo = Vollkasko."
+      type:
+        - "Rellenamos el parte ___. (einvernehmlich) | einvernehmlich | amistoso | LEX | el parte amistoso = der Unfallbericht"
+        - "El otro conductor ___ la culpa. (hat zugegeben) | hat zugegeben | ha reconocido / reconoció | PER | reconocer la culpa"
+      order:
+        - "Si el otro conductor hubiera frenado, no habría pasado nada. | Wenn der andere Fahrer gebremst hätte, wäre nichts passiert. | ORD | si + Pluscuamperfecto de subj., Condicional compuesto."
+    role:
+      - say: "Atención al cliente, ¿en qué puedo ayudarle? | Kundenservice, wie kann ich helfen?"
+      - type: Sag, dass du einen Unfall hattest und ihn melden möchtest.
+        acc: ["accidente"]
+        model: He tenido un accidente y quiero dar el parte.
+        hint: einen Unfall haben = tener un accidente
+      - say: "¿Cómo ocurrió? | Wie ist es passiert?"
+      - choice: Beschreib, dass du an der Ampel standest und ein Auto hinten auffuhr.
+        o:
+          - "+Esperaba en el semáforo y un coche chocó contra mí."
+          - "Esperé en el semáforo y un coche chocaba contra mí. | Hintergrund → esperaba; Ereignis → chocó. | TEM"
+          - "Esperaba en el semáforo y un coche chocó con mí. | con + yo = conmigo; contra mí. | PRO"
+      - say: "¿Rellenaron el parte amistoso? | Haben Sie den Unfallbericht ausgefüllt?"
+      - type: Sag ja, und dass der andere Fahrer die Schuld anerkannt hat.
+        acc: ["culpa"]
+        model: Sí, y el otro conductor reconoció la culpa.
+        hint: Schuld = la culpa
+      - say: "Perfecto. Le enviaremos un perito. | Perfekt. Wir schicken Ihnen einen Gutachter."
+      - type: Frag, ob du einen Ersatzwagen bekommst.
+        acc: ["coche de sustitucion"]
+        model: ¿Me dan un coche de sustitución?
+        hint: Ersatzwagen = coche de sustitución
+    test:
+      - say: "¿Hubo heridos? | Gab es Verletzte?"
+      - type: Sag, dass es nur Sachschaden gab.
+        acc: ["dano|danos", "material\\w*"]
+        model: No, solo daños materiales.
+      - say: "¿Quién tuvo la culpa? | Wer war schuld?"
+      - type: Sag, dass der andere Fahrer bei Rot gefahren ist.
+        acc: ["rojo", "paso|se salto|cruzo"]
+        model: El otro conductor pasó en rojo.
+      - type: Sag, dass nichts passiert wäre, wenn er gebremst hätte.
+        acc: ["si hubiera|si hubiese", "habria"]
+        model: Si hubiera frenado, no habría pasado nada.

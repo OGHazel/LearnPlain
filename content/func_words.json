@@ -117,8 +117,21 @@
   "poco",
   "hay"
  ],
- "A2": [],
+ "A2": [
+  "alguno",
+  "alguna",
+  "algún",
+  "algunos",
+  "algunas",
+  "ninguno",
+  "ninguna",
+  "ningún"
+ ],
  "B1": [],
  "B2": [],
- "C1": []
+ "C1": [
+  "acá",
+  "allá",
+  "che"
+ ]
 }

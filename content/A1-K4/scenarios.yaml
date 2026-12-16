@@ -1,0 +1,260 @@
+scenarios:
+  - n: 3
+    slug: markt
+    emoji: "🛒"
+    can: Ich kann auf dem Markt Mengen bestellen, nach dem Preis fragen und bezahlen.
+    partner: "👨‍🌾 Vendedor"
+    practice:
+      choice:
+        - "Un kilo de ___, por favor. | manzanas / manzana | 0 | GEN | Bei Mengen steht der Plural: un kilo de manzanas."
+        - "___ kilo de tomates. | Medio / Media | 0 | GEN | el kilo → medio kilo."
+        - "¿Cuánto ___ las fresas? | cuestan / cuesta | 0 | PER | las fresas (Plural) → cuestan."
+        - "Me ___ las uvas. | gustan / gusta | 0 | PER | Was gefällt, bestimmt die Endung: las uvas → gustan."
+      type:
+        - "Una ___ de huevos. | Dutzend | docena | LEX | la docena = das Dutzend"
+        - "¿Me ___ medio kilo de queso? | geben, Sie | pone | LEX | ¿Me pone …? = Geben Sie mir …?"
+      order:
+        - "Póngame un kilo de patatas, por favor. | Geben Sie mir bitte ein Kilo Kartoffeln. | ORD | Póngame zuerst, dann die Menge."
+    role:
+      - say: "¡Buenos días! ¿Qué desea? | Guten Morgen! Was möchten Sie?"
+      - type: Bestelle ein Kilo Äpfel.
+        acc: ["kilo de manzanas"]
+        model: Un kilo de manzanas, por favor.
+        hint: un kilo de + Plural
+      - say: "Muy bien. ¿Algo más? | Sehr gut. Sonst noch etwas?"
+      - choice: Du möchtest noch Tomaten.
+        o:
+          - "+Y un kilo de tomates."
+          - "Y una kilo de tomates. | el kilo → un kilo. | GEN"
+          - "Y un kilo de tomate. | Bei Mengen steht der Plural: tomates. | GEN"
+      - say: "Aquí tiene. | Bitte schön."
+      - type: Frag, was es kostet.
+        acc: ["cuanto (es|cuesta)"]
+        model: ¿Cuánto es?
+        hint: Was macht das? = ¿Cuánto es?
+      - say: "Son cinco euros. | Das macht fünf Euro."
+      - choice: Wie viel zahlst du?
+        o:
+          - "+cinco euros"
+          - "quince euros | cinco = fünf, quince = fünfzehn. | LEX"
+          - "cincuenta euros | cinco = fünf, cincuenta = fünfzig. | LEX"
+      - type: Bedanke dich.
+        acc: ["gracias"]
+        model: ¡Gracias!
+        hint: gracias
+    test:
+      - say: "¡Hola! ¿Qué desea? | Hallo! Was möchten Sie?"
+        who: "👩‍🌾 Vendedora"
+      - type: Bestelle ein Kilo Tomaten.
+        acc: ["kilo de tomates"]
+        model: Un kilo de tomates, por favor.
+      - say: "¿Algo más? | Sonst noch etwas?"
+        who: "👩‍🌾 Vendedora"
+      - type: Frag, was die Äpfel kosten.
+        acc: ["cuanto (cuestan|cuesta|es|valen)", "manzanas"]
+        model: ¿Cuánto cuestan las manzanas?
+      - say: "Dos euros el kilo. | Zwei Euro das Kilo."
+        who: "👩‍🌾 Vendedora"
+      - type: Bestelle zwei Kilo Äpfel.
+        acc: ["dos kilos de manzanas"]
+        model: Dos kilos de manzanas, por favor.
+      - say: "Aquí tiene. Son seis euros. | Bitte schön. Das macht sechs Euro."
+        who: "👩‍🌾 Vendedora"
+      - type: Bedanke dich und verabschiede dich.
+        acc: ["gracias"]
+        model: ¡Gracias! ¡Adiós!
+
+  - n: 9
+    slug: kleidung
+    emoji: "👕"
+    can: Ich kann Kleidung kaufen, nach Größe und Farbe fragen und anprobieren.
+    partner: "👩 Dependienta"
+    practice:
+      choice:
+        - "Busco una camiseta ___. | negra / negro | 0 | KON | la camiseta → negra."
+        - "¿Tiene esta falda en ___ talla 38? | la / el | 0 | GEN | la talla."
+        - "Este pantalón me ___ grande. | queda / quedan | 0 | PER | el pantalón (Singular) → queda."
+        - "Las zapatillas me ___ bien. | quedan / queda | 0 | PER | las zapatillas (Plural) → quedan."
+      type:
+        - "¿Dónde está el ___? | Umkleide | probador | LEX | el probador = die Umkleidekabine"
+        - "¿Puedo ___ la chaqueta? | anprobieren | probarme | PRO | sich anprobieren = probarse: probarme."
+      order:
+        - "¿Tiene esta camisa en azul? | Haben Sie dieses Hemd in Blau? | ORD | Farbe mit en: en azul."
+    role:
+      - say: "¡Hola! ¿Qué busca? | Hallo! Was suchen Sie?"
+      - type: Sag, dass du ein T-Shirt suchst.
+        acc: ["camiseta"]
+        model: Sí, busco una camiseta.
+        hint: ich suche = busco
+      - say: "¿De qué color? | In welcher Farbe?"
+      - choice: Du möchtest ein weißes.
+        o:
+          - "+Blanca, por favor."
+          - "Blanco, por favor. | la camiseta → blanca. | KON"
+          - "Blancas, por favor. | Ein T-Shirt – Singular: blanca. | KON"
+      - say: "¿Qué talla? | Welche Größe?"
+      - type: Sag, dass du Größe 38 hast.
+        acc: ["talla"]
+        model: La talla treinta y ocho.
+        hint: die Größe = la talla
+      - say: "Aquí tiene. El probador está a la derecha. | Hier bitte. Die Umkleide ist rechts."
+      - say: "¿Qué tal? | Und?"
+      - type: Sag, dass es dir zu klein ist.
+        acc: ["pequena"]
+        model: Me queda pequeña.
+        hint: es ist mir zu klein = me queda pequeña
+      - say: "Aquí tiene la talla cuarenta. | Hier ist Größe 40."
+      - type: Sag, dass es gut passt und du es nimmst.
+        acc: ["queda bien|me queda", "llevo|compro"]
+        model: Me queda bien. Me lo llevo.
+        hint: passt gut = me queda bien
+      - say: "Muy bien. Son quince euros. Hoy hay un descuento del diez por ciento. | Sehr gut. Das macht fünfzehn Euro. Heute gibt es zehn Prozent Rabatt."
+      - type: Frag, ob du mit Karte zahlen kannst.
+        acc: ["tarjeta"]
+        model: ¿Puedo pagar con tarjeta?
+        hint: mit Karte = con tarjeta
+    test:
+      - say: "¡Buenas tardes! ¿Qué busca? | Guten Tag! Was suchen Sie?"
+      - type: Sag, dass du eine Jacke suchst.
+        acc: ["chaqueta"]
+        model: Busco una chaqueta.
+      - say: "¿Qué talla tiene? | Welche Größe haben Sie?"
+      - type: Sag, dass du Größe 40 hast.
+        acc: ["talla", "cuarenta"]
+        model: La talla cuarenta.
+      - say: "Tenemos esta chaqueta en negro y en marrón. | Wir haben diese Jacke in Schwarz und Braun."
+      - type: Sag, dass du die braune möchtest.
+        acc: ["marron"]
+        model: En marrón, por favor.
+      - say: "¿Qué tal le queda? | Wie passt sie Ihnen?"
+      - type: Sag, dass sie dir zu groß ist.
+        acc: ["grande"]
+        model: Me queda grande.
+      - type: Frag, ob es sie in Größe 38 gibt.
+        acc: ["talla"]
+        model: ¿Tiene la talla treinta y ocho?
+
+  - n: 11
+    slug: supermarkt
+    emoji: "🧺"
+    can: Ich kann im Supermarkt nach Produkten fragen und an der Kasse bezahlen.
+    partner: "🧑 Empleado"
+    practice:
+      choice:
+        - "¿Dónde puedo encontrar ___ leche? | la / el | 0 | GEN | la leche."
+        - "Un ___ de agua. | litro / kilo | 0 | LEX | Flüssigkeiten in Litern: un litro."
+        - "Las ofertas están en el ___ tres. | pasillo / producto | 0 | LEX | el pasillo = der Gang."
+        - "Un paquete ___ arroz. | de / con | 0 | PRE | Mengen mit de: un paquete de arroz."
+      type:
+        - "¿___ está el yogur? | wo? | dónde | LEX | dónde = wo"
+        - "Dos ___ de refresco. | Dosen | latas | LEX | la lata → dos latas."
+      order:
+        - "¿Dónde puedo encontrar el aceite? | Wo finde ich das Öl? | ORD | Dónde puedo encontrar … = wo finde ich …"
+    role:
+      - type: Frag den Mitarbeiter, wo du Butter findest.
+        acc: ["mantequilla"]
+        model: Perdone, ¿dónde puedo encontrar la mantequilla?
+        hint: die Butter = la mantequilla
+      - say: "En el pasillo cinco, al lado del queso. | In Gang fünf, neben dem Käse."
+      - choice: Wo ist die Butter?
+        o:
+          - "+en el pasillo cinco"
+          - "en el pasillo quince | cinco = fünf. | LEX"
+          - "al lado del pan | Er sagte: al lado del queso (neben dem Käse). | LEX"
+      - type: Frag, ob es Joghurt im Angebot gibt.
+        acc: ["yogur", "oferta"]
+        model: ¿Hay yogur en oferta?
+        hint: im Angebot = en oferta
+      - say: "Sí, los yogures están en oferta esta semana. | Ja, die Joghurts sind diese Woche im Angebot."
+      - say: "Son doce euros con cincuenta. ¿Necesita bolsa? | Das macht zwölf Euro fünfzig. Brauchen Sie eine Tüte?"
+        who: "👩 Cajera"
+      - type: Sag, dass du eine Tüte brauchst.
+        acc: ["bolsa"]
+        model: Sí, una bolsa, por favor.
+        hint: die Tüte = la bolsa
+      - type: Sag, dass du mit Karte zahlst.
+        acc: ["tarjeta"]
+        model: Con tarjeta, por favor.
+        hint: mit Karte = con tarjeta
+      - say: "¿Quiere el ticket? | Möchten Sie den Bon?"
+        who: "👩 Cajera"
+      - type: Sag ja, bitte.
+        acc: ["si"]
+        model: Sí, por favor.
+        hint: ja = sí
+    test:
+      - type: Frag, wo du Reis findest.
+        acc: ["arroz"]
+        model: ¿Dónde puedo encontrar el arroz?
+      - say: "En el pasillo dos. | In Gang zwei."
+      - type: Frag, wo die Tiefkühlprodukte sind.
+        acc: ["congelad\\w*"]
+        model: ¿Y los productos congelados?
+      - say: "Allí, a la izquierda. | Dort, links."
+      - say: "Son ocho euros. ¿Bolsa? | Das macht acht Euro. Tüte?"
+        who: "👩 Cajera"
+      - type: Sag, dass du keine Tüte brauchst und bar zahlst.
+        acc: ["no", "efectivo"]
+        model: No, gracias. Pago en efectivo.
+
+  - n: 12
+    slug: apotheke
+    emoji: "💊"
+    can: Ich kann in der Apotheke Beschwerden beschreiben und verstehen, wie ich ein Mittel nehme.
+    partner: "👩‍⚕️ Farmacéutica"
+    practice:
+      choice:
+        - "Me ___ la cabeza. | duele / duelen | 0 | PER | la cabeza (Singular) → duele."
+        - "Me ___ los pies. | duelen / duele | 0 | PER | los pies (Plural) → duelen."
+        - "Tengo dolor ___ garganta. | de / en | 0 | PRE | dolor de … = …schmerzen."
+        - "Tome una pastilla ___ veces al día. | dos / doce | 0 | LEX | dos veces al día = zweimal täglich."
+      type:
+        - "Tengo ___ y tos. | Fieber | fiebre | LEX | la fiebre = das Fieber"
+        - "¿Necesito ___? | Rezept | receta | LEX | la receta = das Rezept"
+      order:
+        - "Me duele la garganta y tengo tos. | Mir tut der Hals weh und ich habe Husten. | ORD | Me duele + Körperteil mit Artikel."
+    role:
+      - say: "¡Hola! ¿Qué necesita? | Hallo! Was brauchen Sie?"
+      - type: Sag, dass dir der Hals weh tut.
+        acc: ["me duele la garganta"]
+        model: Me duele la garganta.
+        hint: mir tut … weh = me duele …
+      - say: "¿Tiene fiebre? | Haben Sie Fieber?"
+      - choice: Du hast kein Fieber, aber Husten.
+        o:
+          - "+No, pero tengo tos."
+          - "No, pero estoy tos. | Husten haben = tener tos. | SE"
+          - "Sí, pero tengo tos. | Kein Fieber → no. | LEX"
+      - say: "Tome este jarabe dos veces al día, después de comer. | Nehmen Sie diesen Sirup zweimal täglich, nach dem Essen."
+      - choice: Wann nimmst du den Sirup?
+        de: true
+        o:
+          - "+zweimal täglich nach dem Essen"
+          - "zweimal täglich vor dem Essen | después de comer = nach dem Essen. | LEX"
+          - "zwölfmal täglich | dos = zwei. | LEX"
+      - type: Frag, ob du ein Rezept brauchst.
+        acc: ["receta"]
+        model: ¿Necesito receta?
+        hint: das Rezept = la receta
+      - say: "No, es sin receta. Son siete euros. | Nein, das ist rezeptfrei. Sieben Euro."
+      - type: Bedanke dich.
+        acc: ["gracias"]
+        model: ¡Muchas gracias!
+        hint: gracias
+    test:
+      - say: "¡Buenos días! ¿Qué necesita? | Guten Morgen! Was brauchen Sie?"
+      - type: Sag, dass du Kopfschmerzen hast.
+        acc: ["cabeza"]
+        model: Tengo dolor de cabeza.
+      - say: "¿Desde cuándo? | Seit wann?"
+      - type: Sag, seit heute Morgen.
+        acc: ["esta manana"]
+        model: Desde esta mañana.
+      - say: "Tome una pastilla cada ocho horas. | Nehmen Sie alle acht Stunden eine Tablette."
+      - type: Wiederhole zur Sicherheit.
+        acc: ["ocho horas"]
+        model: ¿Una pastilla cada ocho horas?
+      - say: "Sí, eso es. | Ja, genau."
+      - type: Frag, was es kostet.
+        acc: ["cuanto"]
+        model: ¿Cuánto es?
