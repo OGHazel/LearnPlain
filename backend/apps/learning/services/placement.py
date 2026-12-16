@@ -46,8 +46,8 @@ def place(user, answers: list) -> dict:
     first_wrong = next((i for i, (a, it) in enumerate(zip(answers, items)) if a != it["a"]), None)
     lessons = catalog.lessons()
     start = items[first_wrong]["lesson"] if first_wrong is not None else None
-    start_order = next((L["order"] for L in lessons if L["id"] == start), None)
-    skipped = [L for L in lessons if start_order is None or L["order"] < start_order]
+    start_order = next((L["seq"] for L in lessons if L["id"] == start), None)
+    skipped = [L for L in lessons if start_order is None or L["seq"] < start_order]
     day = clock.today()
     profile = LearnerProfile(user=user, placed_on=day)
     if start is None:

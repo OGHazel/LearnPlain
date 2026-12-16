@@ -20,6 +20,7 @@ def invalidate() -> None:
     _puzzles.cache_clear()
     _clusters.cache_clear()
     _lessons.cache_clear()
+    _forms.cache_clear()
 
 
 @lru_cache(maxsize=4)
@@ -50,7 +51,7 @@ def _clusters(ver: int) -> list:
 def _lessons(ver: int) -> dict:
     out = {"lesson": [], "check": {}, "placement": [p.data for p in PlacementItem.objects.all()]}
     for L in Lesson.objects.all():
-        d = {**L.data, "id": L.id, "cluster": L.cluster_id, "block": L.block, "order": L.order}
+        d = {**L.data, "id": L.id, "cluster": L.cluster_id, "block": L.block, "seq": L.order}   # seq: Kursreihenfolge ("order" sind Satzbau-Aufgaben)
         if L.kind == "check":
             out["check"][L.id] = d
         else:
@@ -77,6 +78,21 @@ def check(cid: str) -> dict | None:
 
 def checks() -> list:
     return list(_lessons(version())["check"].values())
+
+
+@lru_cache(maxsize=4)
+def _forms(ver: int) -> dict:
+    """Wortform (klein) -> Wort-IDs. Quelle: Grundform und die beim Bauen erzeugten Formen (extra.inflected)."""
+    out: dict[str, list[str]] = {}
+    for w in _words(ver).values():
+        bare = w["es"].lower().split(" ", 1)[1] if w["wt"] == "N" and " " in w["es"] else w["es"].lower()
+        for f in {w["es"].lower(), bare, *w["extra"].get("inflected", [])}:
+            out.setdefault(f, []).append(w["id"])
+    return out
+
+
+def is_word_form(form: str) -> bool:
+    return form.lower() in _forms(version())
 
 
 def words() -> dict:

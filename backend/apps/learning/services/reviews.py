@@ -16,6 +16,17 @@ def record(user, item_kind: str, item_id: str, grade: int, skill: str = RECOGNIZ
     return {"item_id": st.item_id, "due": st.due, "interval": st.interval}
 
 
+def record_if_exists(user, item_kind: str, item_id: str, grade: int, skill: str) -> bool:
+    """Wie record, aber nur für Karten, die schon in der Wiederholung sind (neue Wörter einer
+    Lektion kommen erst beim Abschluss dazu)."""
+    st = ReviewState.objects.filter(user=user, item_kind=item_kind, item_id=item_id, skill=skill).first()
+    if st is None:
+        return False
+    schedule(st, grade)
+    st.save()
+    return True
+
+
 def add_new(user, item_kind: str, item_id: str, skill: str, due) -> bool:
     """Legt einen Lernstand an, falls es ihn noch nicht gibt. Vorhandene bleiben unverändert."""
     _, created = ReviewState.objects.get_or_create(user=user, item_kind=item_kind, item_id=item_id, skill=skill,

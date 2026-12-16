@@ -14,3 +14,8 @@ class PlacementIn(Schema):
 class PlacementOut(Schema):
     start: str | None
     skipped: list[str]
+
+
+class AnswerIn(Schema):
+    index: int
+    answer: dict = {}
