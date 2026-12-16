@@ -187,3 +187,13 @@ def test_production_start_needs_secrets(tmp_path, key, ok):
     r = subprocess.run([sys.executable, "-c", "import django; django.setup()"], env=env,
                        capture_output=True, text=True, cwd=os.path.dirname(os.path.dirname(__file__)))
     assert (r.returncode == 0) == ok, r.stderr[-500:]
+
+
+def test_admin_login_page_is_locked_too(db):
+    User.objects.create_superuser("boss", password="richtiges-admin-pw-1")
+    c = Client()
+    for _ in range(5):
+        c.post("/admin/login/", {"username": "boss", "password": "falsch", "next": "/admin/"})
+    r = c.post("/admin/login/", {"username": "boss", "password": "richtiges-admin-pw-1", "next": "/admin/"})
+    assert r.status_code == 200          # Formular erneut, keine Weiterleitung in den Admin
+    assert "_auth_user_id" not in c.session

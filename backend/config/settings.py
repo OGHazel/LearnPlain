@@ -101,6 +101,7 @@ PLAYABLE_GAMES = ["artikel_swipe", "ff_falle", "satzpuzzle"]
 # ---- Konten: nur der Admin legt Nutzer an. Einladungen und Passwort-Links per SMTP.
 # Passwörter speichert PostgreSQL nur als Argon2-Hash. Ältere PBKDF2-Hashes bleiben gültig und
 # werden beim nächsten Login automatisch auf Argon2 umgestellt.
+AUTHENTICATION_BACKENDS = ["apps.accounts.services.lockout.LockoutModelBackend"]   # mit Login-Sperre
 PASSWORD_HASHERS = [
     "django.contrib.auth.hashers.Argon2PasswordHasher",
     "django.contrib.auth.hashers.PBKDF2PasswordHasher",

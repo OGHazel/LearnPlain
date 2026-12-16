@@ -29,8 +29,12 @@ class AdminTokenGenerator(PasswordResetTokenGenerator):
 admin_token_generator = AdminTokenGenerator()
 
 
+def _is_admin(user) -> bool:
+    return user.is_staff or user.is_superuser
+
+
 def _generator(user):
-    return admin_token_generator if user.is_staff or user.is_superuser else default_token_generator
+    return admin_token_generator if _is_admin(user) else default_token_generator
 
 
 def password_link(user) -> str:
@@ -48,7 +52,7 @@ def send_invite(user) -> str:
             + ("Für dich wurde ein Konto in der Spanisch-Lernapp angelegt.\n" if neu
                else "Für dein Konto wurde ein Link zum Zurücksetzen des Passworts erstellt.\n")
             + f"Benutzername: {user.username}\n\n"
-            f"Hier legst du dein Passwort fest (der Link gilt {'1 Stunde' if user.is_staff else '7 Tage'} und nur einmal):\n{link}\n\n"
+            f"Hier legst du dein Passwort fest (der Link gilt {'1 Stunde' if _is_admin(user) else '7 Tage'} und nur einmal):\n{link}\n\n"
             "¡Hasta pronto!")
     if user.email:
         send_mail(subject, body, settings.DEFAULT_FROM_EMAIL, [user.email])
