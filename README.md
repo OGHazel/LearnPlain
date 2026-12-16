@@ -34,13 +34,15 @@ NVIDIA Container Toolkit (unter Windows: Docker Desktop mit WSL2 und GPU-Unterst
 
 ```bash
 sh scripts/setup-secrets.sh   # legt secrets/ und .env an (keine Passwörter in der .env)
+                              # Windows: in Git Bash oder mit "wsl sh scripts/setup-secrets.sh"
 docker compose up -d --build
 docker compose logs backend | grep -A2 Einladungslink
 ```
 
 Den Einladungslink öffnen und dort das Admin-Passwort festlegen (mindestens 10 Zeichen). Danach
 mit `APP_USER` (Standard `admin`) anmelden: http://localhost:3000, Admin unter /admin/.
-Der Link gilt 7 Tage und nur einmal. Neuer Link, falls nötig:
+Der Link gilt 1 Stunde und nur einmal; solange kein Passwort gesetzt ist, steht nach jedem
+Neustart ein frischer Link im Log. Neuer Link, falls nötig:
 `docker compose exec backend python manage.py ensure_user --link`
 
 ### Geheimnisse und Passwörter
@@ -53,7 +55,11 @@ Der Link gilt 7 Tage und nur einmal. Neuer Link, falls nötig:
   Der Ordner ist nur für den Besitzer lesbar und steht nicht im Git. Im Container erscheinen sie
   unter `/run/secrets/`, nicht als Umgebungsvariable (also auch nicht in `docker inspect`).
   `setup-secrets.sh` erzeugt zufällige Werte und fragt das SMTP-Passwort verdeckt ab.
-- Ohne Secret Key startet das Backend im Betrieb (`DJANGO_DEBUG=0`) gar nicht erst.
+- Im Betrieb (`DJANGO_DEBUG=0`) startet das Backend nur, wenn Secret Key und DB-Passwort als
+  Secret vorhanden sind; es gibt keinen stillen Rückfall auf Standardwerte. Ohne Angabe ist
+  `DJANGO_DEBUG` an (Entwicklung).
+- **Login-Sperre:** nach 5 falschen Passwörtern ist der Benutzername 15 Minuten gesperrt.
+- **Links für Admin-Konten** gelten 1 Stunde, Einladungen für Lernende 7 Tage.
 - **Bestehende Installation umstellen:** `sh scripts/setup-secrets.sh` übernimmt DB-Passwort,
   Secret Key und SMTP-Passwort aus der alten `.env` nach `secrets/` (die vorhandene Datenbank
   kennt nur das alte Passwort) und löscht sie zusammen mit `APP_PASSWORD` aus der `.env`.
