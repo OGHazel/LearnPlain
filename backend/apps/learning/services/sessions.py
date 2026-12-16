@@ -3,14 +3,15 @@
 Jede Antwort wird sofort gespeichert. Die Sitzung lässt sich jederzeit fortsetzen.
 """
 import random
+from datetime import timedelta
 
 from django.db import transaction
 from django.utils import timezone
 
 from apps.content.services import catalog
 
-from ..models import Answer, ErrorLog, LearnerProfile, LearnSession
-from . import clock, planner, reviews, session_builder, tasks
+from ..models import Answer, DayLog, ErrorLog, LearnerProfile, LearnSession, LessonState
+from . import clock, planner, reviews, session_builder, tasks, vocab
 
 
 class NotPlaced(Exception):
@@ -26,7 +27,9 @@ class Conflict(Exception):
 
 
 ADAPT_MIN_ANSWERS = 4
-ADAPT_THRESHOLD = 0.7
+ADAPT_THRESHOLD = 0.7          # darunter: Zusatzaufgaben bzw. am Folgetag festigen
+CHECK_PASS = 0.85
+CHECK_DELAY_DAYS = 7
 
 
 def chapters(task_list) -> list[str]:
@@ -125,6 +128,38 @@ def answer(user, sid: int, index: int, value: dict) -> dict:
 
 
 def finish(user, s: LearnSession) -> dict:
+    """Abschluss (Vorbild: finishSession im Prototyp): Lernstand, Karten, Wörter, Lerntag."""
     s.finished_at = timezone.now()
-    st = s.stats
-    return {"pct": round(100 * st["right"] / st["total"]) if st["total"] else 0}
+    st, day = s.stats, clock.today()
+    profile = LearnerProfile.objects.select_for_update().get(user=user)
+    pct = st["right"] / st["total"] if st["total"] else 1.0
+    p_acc = st["p_right"] / st["p_total"] if st["p_total"] else 1.0
+    lesson = (catalog.lesson(s.lesson_id) or catalog.check(s.lesson_id)) if s.lesson_id else None
+    words = [w["id"] for t in s.tasks if t["type"] == "vintro" for w in t["item"]["words"]]
+    result = {"pct": round(100 * pct), "new_cards": 0, "can": None, "consolidate": False, "check": None}
+
+    DayLog.objects.get_or_create(user=user, day=day)
+    result["new_cards"] += vocab.add_words(user, words)
+    if s.kind == "lesson":
+        for i, _ in enumerate(lesson.get("srs", [])):
+            result["new_cards"] += reviews.add_new(user, "rule", f"{lesson['id']}:{i}", reviews.RULE, clock.day_offset(1))
+        LessonState.objects.update_or_create(user=user, lesson_id=lesson["id"],
+                                             defaults={"status": LessonState.LEARNED, "day": day})
+        result["can"] = lesson.get("can")
+        if planner.next_lesson(user) is None and not profile.check_passed:
+            profile.check_after = day + timedelta(days=CHECK_DELAY_DAYS)
+    if s.kind in ("lesson", "consolidate"):
+        profile.consolidate = s.lesson_id if p_acc < ADAPT_THRESHOLD else ""
+        result["consolidate"] = bool(profile.consolidate)
+    if s.kind == "check":
+        passed = pct >= CHECK_PASS
+        profile.check_passed = profile.check_passed or passed
+        if not passed:
+            profile.check_after = day + timedelta(days=CHECK_DELAY_DAYS)
+        result["check"] = {"passed": passed, "pct": result["pct"], "goal": round(100 * CHECK_PASS)}
+    profile.save()
+
+    top = max(st["errors"].items(), key=lambda kv: kv[1], default=None)
+    result["top_error"] = {"code": top[0], "label": tasks.CODES.get(top[0], top[0]), "count": top[1]} if top else None
+    result["due_tomorrow"] = reviews.due_until(user, clock.day_offset(2)).count()
+    return result
