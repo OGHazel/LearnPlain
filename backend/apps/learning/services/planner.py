@@ -18,6 +18,16 @@ def next_lesson(user) -> dict | None:
     return next((L for L in catalog.lessons() if L["id"] not in done), None)
 
 
+def lessons_with_status(user) -> list[dict]:
+    """Alle Lektionen für die Karte: learned, skipped, next (heute bzw. als Nächstes) oder open."""
+    states = dict(LessonState.objects.filter(user=user).values_list("lesson_id", "status"))
+    nxt = next_lesson(user)
+    return [{"id": L["id"], "title": L["title"], "emoji": L.get("emoji", ""), "cluster": L["cluster"],
+             "block": L["block"], "can": L.get("can", ""),
+             "status": states.get(L["id"]) or ("next" if nxt and L["id"] == nxt["id"] else "open")}
+            for L in catalog.lessons()]
+
+
 def due_today(user) -> int:
     return reviews.due_until(user, clock.day_offset(1)).count()
 

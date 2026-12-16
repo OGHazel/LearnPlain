@@ -13,6 +13,11 @@ def today(request):
     return planner.today(request.user)
 
 
+@router.get("/lessons")
+def lessons(request):
+    return planner.lessons_with_status(request.user)
+
+
 @router.get("/placement", response=list[PlacementQuestionOut])
 def placement_questions(request):
     return placement.questions()

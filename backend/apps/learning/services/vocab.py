@@ -28,10 +28,15 @@ def mc_item(wid: str, pool: list[str], rng) -> dict:
     words = catalog.words()
     w = words[wid]
     right = w["de"][0]
-    others = [words[i]["de"][0] for i in pool if i != wid and i in words]
-    others += [x["de"][0] for x in words.values() if x["cluster_id"] == w["cluster_id"] and x["wt"] == w["wt"]][:40]
-    distract = [d for d in dict.fromkeys(others) if d != right]
-    opts = [right] + rng.sample(distract, min(2, len(distract)))
+    # Ablenker zuerst aus den Wörtern derselben Sitzung (gleiche Wortart), sonst aus demselben Cluster
+    same = [words[i]["de"][0] for i in pool if i != wid and i in words and words[i]["wt"] == w["wt"]]
+    rest = [x["de"][0] for x in words.values() if x["cluster_id"] == w["cluster_id"] and x["wt"] == w["wt"] and x["kind"] == "core"]
+    distract = [d for d in dict.fromkeys(same) if d != right]
+    distract = rng.sample(distract, min(2, len(distract)))
+    if len(distract) < 2:
+        more = [d for d in dict.fromkeys(rest) if d != right and d not in distract]
+        distract += rng.sample(more, min(2 - len(distract), len(more)))
+    opts = [right] + distract
     rng.shuffle(opts)
     return {"id": wid, "es": w["es"], "emoji": w["emoji"], "o": opts, "a": opts.index(right)}
 

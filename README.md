@@ -107,13 +107,34 @@ Lernende sehen den Admin-Bereich nicht und kommen dort auch nicht hinein.
 ## Inhalte ändern
 
 ```bash
-# im content-Ordner: Wörter bauen, prüfen, Spiel-Pools neu berechnen
+# Wörter bauen, Formen für die Suche, Lektionen und Szenarien bauen, prüfen, Spiel-Pools neu berechnen
 python content/tools/build_words.py A1-K2
+python content/tools/build_forms.py          # forms.json: „tengo“ findet tener
+python content/tools/build_lessons.py        # <Cluster>/lessons.yaml und placement.yaml -> JSON
+python content/tools/build_scenarios.py A1-K1
 python content/tools/check_content.py
 python content/tools/build_games.py
 # in die Datenbank übernehmen
 docker compose exec backend python manage.py import_content
 ```
+
+Lektionen stehen in `content/<Cluster>/lessons.yaml`: Theorie als einfaches Markdown (**fett**,
+*kursiv*, Tabellen, `> Kontrast`), dazu Aufgaben (choice, type, order, mixed, read, write),
+Regelkarten (srs) und die Wörter, die die Lektion einführt. Der Checker lässt nur Wörter zu, die bis
+zu diesem Cluster bekannt sind oder in der Lektion selbst eingeführt werden.
+
+## Update auf eine neue Version
+
+Bei Änderungen am Datenmodell vorher ein Backup ziehen:
+
+```bash
+docker compose exec db pg_dump -U lernapp lernapp > backup.sql
+git pull
+docker compose up -d --build          # Migrationen und Inhalte laufen beim Start
+```
+
+Zurück: `main` des alten Stands auschecken, neu bauen und das Backup einspielen
+(`docker compose exec -T db psql -U lernapp lernapp < backup.sql` in eine leere Datenbank).
 
 ## Audio (einmal vorab rendern)
 
@@ -147,5 +168,10 @@ Schichtregeln im Frontend: `cd frontend && npm run check:arch`.
 
 ## Stand
 
-Spielbar: Artikel-Swipe, False-Friend-Falle, Satzpuzzle (alle drei Stufen).
+Täglich lernen wie im Prototyp: Einstufung, „Heute“ mit Tagesplan und Wochenziel, Tagessitzung
+(Aufwärmen, Neu, Üben, Anwenden, Nachprüfung) mit den 7 Lektionen für A1, Vokabeln getrennt nach
+Erkennen und Sagen, Vokabelheft mit Suche nach Formen, Weg mit Lektionsstand.
+Bewertet wird auf dem Server, jede Antwort ist sofort gespeichert.
+
+Freies Üben (über „Weg“): Artikel-Swipe, False-Friend-Falle, Satzpuzzle (alle drei Stufen).
 Neue Spiele: Anleitung in [ARCHITECTURE.md](ARCHITECTURE.md).

@@ -18,4 +18,4 @@ class Command(BaseCommand):
             raise CommandError(str(ex)) from ex
         self.stdout.write(self.style.SUCCESS(
             f"Import fertig: {s['clusters']} Cluster, {s['words']} Wörter, {s['texts']} Texte, "
-            f"{s['puzzles']} Puzzles, {s['slots']} Spiele"))
+            f"{s['puzzles']} Puzzles, {s['slots']} Spiele, {s['lessons']} Lektionen"))

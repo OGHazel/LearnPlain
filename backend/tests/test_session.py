@@ -69,7 +69,8 @@ def solve(client, sid, i):
     if t["type"] == "vflip":
         return answer(client, sid, i, {"knew": True})
     if t["type"] == "order":
-        answer(client, sid, i, {"tiles": it["w"]})
+        from apps.learning.services.tasks import tiles_of
+        answer(client, sid, i, {"tiles": tiles_of(it["w"])})
         return answer(client, sid, i, {"text": " ".join(it["w"])})
     if t["type"] == "read":
         for k, q in enumerate(it["q"]):
@@ -216,3 +217,20 @@ def test_malformed_answer_is_422(client, placed):
     i, s = skip_to(client, s, "choice")
     assert answer(client, s["id"], i, {"o": "abc"}).status_code == 422
     assert answer(client, s["id"], i, {"o": 99}).status_code == 422
+
+
+def test_order_tiles_do_not_give_away_the_solution(db):
+    from apps.learning.services import tasks
+    task = {"ch": "practice", "type": "order", "item": {"w": ["Mi", "hermano", "habla", "tres", "idiomas."], "de": "x", "code": "ORD"}}
+    tiles = tasks.public(task)["item"]["tiles"]
+    assert sorted(tiles) == sorted(["mi", "hermano", "habla", "tres", "idiomas"])
+    r = tasks.handle(task, {"tiles": ["mi", "hermano", "habla", "tres", "idiomas"]})
+    assert r["ok"] is True and r["done"] is False
+    r = tasks.handle(task, {"text": "Mi hermano habla tres idiomas."})
+    assert r["ok"] is True and r["done"] is True
+
+
+def test_order_tiles_keep_names_capitalized(db):
+    from apps.learning.services import tasks
+    task = {"ch": "practice", "type": "order", "item": {"w": ["¿Ana", "vive", "aquí?"], "de": "x", "code": "ORD"}}
+    assert sorted(tasks.public(task)["item"]["tiles"]) == sorted(["Ana", "vive", "aquí"])

@@ -14,6 +14,7 @@ Lösung und bleibt auf dem Server, `st` ist der Bearbeitungsstand (Versuche, Pha
   error_card  Regelkarte aus einem Tippfehler anlegen (ref der Aufgabe)
 """
 import random
+import re
 
 from apps.content.services import catalog
 
@@ -32,6 +33,19 @@ class BadAnswer(ValueError):
 
 # ---------- Ansicht für den Client ----------
 
+PUNCT = re.compile(r"^[¿¡\"“(]+|[.,;:!?\"”)…]+$")
+
+
+def tiles_of(words: list[str]) -> list[str]:
+    """Kacheln ohne Satzzeichen, erstes Wort klein (außer Namen): ¿…? und Großschreibung
+    sollen die Lösung nicht verraten."""
+    toks = [PUNCT.sub("", w) for w in words]
+    toks = [t for t in toks if t]
+    if toks and catalog.is_word_form(toks[0].lower()):
+        toks[0] = toks[0][0].lower() + toks[0][1:]
+    return toks
+
+
 def public(task: dict) -> dict:
     t, it = task["type"], dict(task["item"])
     for k in HIDDEN.get(t, ()):
@@ -41,7 +55,7 @@ def public(task: dict) -> dict:
     if t == "read":
         it["q"] = [{"q": q["q"], "o": q["o"]} for q in it["q"]]
     if t == "order":
-        tiles = list(it.pop("w"))
+        tiles = tiles_of(it.pop("w"))
         random.Random(" ".join(tiles)).shuffle(tiles)
         it["tiles"] = tiles
     if t in ("type", "review", "vtype", "vsyn"):
@@ -135,9 +149,10 @@ def h_order(task, it, st, ans, is_word):
     target = " ".join(it["w"])
     if st.get("phase") != "text":
         tiles = ans.get("tiles")
-        if not isinstance(tiles, list) or sorted(tiles) != sorted(it["w"]):
+        want = tiles_of(it["w"])
+        if not isinstance(tiles, list) or sorted(tiles) != sorted(want):
             raise BadAnswer("Bitte alle Kacheln verwenden")
-        if tiles == it["w"]:
+        if tiles == want:
             st["phase"] = "text"
             return _res(True, False, feedback={"why": it.get("tip", ""), "next": "Jetzt aus dem Gedächtnis tippen."})
         log = [it["code"]] if st["first"] else []
