@@ -1,0 +1,667 @@
+{
+ "cl": "C1-K17",
+ "scenarios": [
+  {
+   "id": "C1-K17-S55",
+   "n": 55,
+   "slug": "behoerdenschreiben",
+   "cluster": "C1-K17",
+   "title": "Behörden- und Anwaltspost",
+   "emoji": "🏛️",
+   "can": "Ich kann ein offizielles Schreiben verstehen, formell antworten und fehlende Unterlagen nachreichen.",
+   "partner": "👩 Funcionaria",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "escrito_k17",
+      "acuse_de_recibo",
+      "certificado_empadronamiento",
+      "permiso_de_residencia",
+      "copia_compulsada",
+      "requerimiento_oficial",
+      "oficio",
+      "instancia_solicitud",
+      "solicitante",
+      "interesado"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Le rogamos que ___ los documentos en un plazo de diez días.",
+       "o": [
+        "aporte",
+        "aporta"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "rogar que + Subjuntivo."
+      },
+      {
+       "s": "En caso de que no ___ los documentos, se cerrará la solicitud.",
+       "o": [
+        "presente",
+        "presenta"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "en caso de que + Subjuntivo."
+      },
+      {
+       "s": "Adjunto ___ copia compulsada del pasaporte.",
+       "o": [
+        "la",
+        "el"
+       ],
+       "a": 0,
+       "code": "GEN",
+       "why": "la copia."
+      },
+      {
+       "s": "Por medio del presente escrito, ___ la renovación del permiso.",
+       "o": [
+        "solicito",
+        "solicite"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Antrag, Tatsache → Indikativ."
+      }
+     ],
+     "type": [
+      {
+       "s": "Necesito el certificado de ___. (Meldebescheinigung)",
+       "h": "Meldebescheinigung",
+       "a": [
+        "empadronamiento"
+       ],
+       "code": "LEX",
+       "rule": "el certificado de empadronamiento"
+      },
+      {
+       "s": "Ha recibido un ___ oficial. (Aufforderung)",
+       "h": "Aufforderung",
+       "a": [
+        "requerimiento"
+       ],
+       "code": "LEX",
+       "rule": "el requerimiento oficial"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Le",
+        "rogamos",
+        "que",
+        "aporte",
+        "los",
+        "documentos",
+        "en",
+        "un",
+        "plazo",
+        "de",
+        "diez",
+        "días."
+       ],
+       "de": "Wir bitten Sie, die Unterlagen innerhalb von zehn Tagen einzureichen.",
+       "code": "ORD",
+       "tip": "rogar que + Subjuntivo."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Funcionaria",
+       "es": "Ha recibido un requerimiento porque faltan documentos en su expediente.",
+       "de": "Sie haben eine Aufforderung erhalten, weil Unterlagen in Ihrer Akte fehlen."
+      },
+      {
+       "you": "type",
+       "q": "Frag, welche Unterlagen genau fehlen.",
+       "acc": [
+        "documentos|documentacion",
+        "falta"
+       ],
+       "model": "¿Qué documentos faltan exactamente?",
+       "hint": "fehlen = faltar"
+      },
+      {
+       "who": "👩 Funcionaria",
+       "es": "El certificado de empadronamiento y una copia compulsada del pasaporte.",
+       "de": "Die Meldebescheinigung und eine beglaubigte Kopie des Reisepasses."
+      },
+      {
+       "you": "choice",
+       "q": "Frag, was passiert, falls du sie nicht rechtzeitig einreichen kannst.",
+       "o": [
+        {
+         "t": "¿Qué pasa en caso de que no pueda presentarlos a tiempo?",
+         "ok": true
+        },
+        {
+         "t": "¿Qué pasa en caso de que no puedo presentarlos a tiempo?",
+         "fb": "en caso de que + Subjuntivo: pueda.",
+         "code": "MOD"
+        },
+        {
+         "t": "¿Qué pasa en caso que no pueda presentarlos a tiempo?",
+         "fb": "en caso de que.",
+         "code": "PRE"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Funcionaria",
+       "es": "Se cerraría su solicitud. Pero puede pedir una prórroga.",
+       "de": "Ihr Antrag würde geschlossen. Aber Sie können eine Verlängerung beantragen."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du eine Verlängerung der Frist beantragen möchtest.",
+       "acc": [
+        "prorroga|ampliacion",
+        "plazo"
+       ],
+       "model": "Quisiera solicitar una prórroga del plazo.",
+       "hint": "quisiera solicitar"
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du die Unterlagen elektronisch einreichen kannst.",
+       "acc": [
+        "electronic|online|internet"
+       ],
+       "model": "¿Puedo presentar los documentos por vía electrónica?",
+       "hint": "elektronisch = por vía electrónica"
+      },
+      {
+       "who": "👩 Funcionaria",
+       "es": "Sí, con su certificado digital.",
+       "de": "Ja, mit Ihrem digitalen Zertifikat."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Beginne ein formelles Schreiben, mit dem du die Verlängerung deiner Aufenthaltserlaubnis beantragst.",
+       "acc": [
+        "solicito",
+        "permiso de residencia"
+       ],
+       "model": "Por medio del presente escrito, solicito la renovación del permiso de residencia.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Schreib, dass du eine beglaubigte Kopie beifügst.",
+       "acc": [
+        "adjunto",
+        "compulsada"
+       ],
+       "model": "Adjunto una copia compulsada del pasaporte.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Bitte um eine Empfangsbestätigung.",
+       "acc": [
+        "acuse de recibo"
+       ],
+       "model": "Les ruego que me manden un acuse de recibo.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-K17-S57",
+   "n": 57,
+   "slug": "wissenschaft",
+   "cluster": "C1-K17",
+   "title": "Wissenschaft erklären",
+   "emoji": "🔬",
+   "can": "Ich kann über wissenschaftliche Studien sprechen, Ergebnisse einordnen und Korrelation von Kausalität unterscheiden.",
+   "partner": "👨 Investigador",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "metodologia",
+      "correlacion",
+      "causalidad",
+      "relacion_causal",
+      "causal",
+      "grupo_de_control",
+      "muestra_laboratorio",
+      "investigacion",
+      "investigador",
+      "cientifico"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Que haya correlación no significa que ___ causalidad.",
+       "o": [
+        "haya",
+        "hay"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Que + Subjuntivo als Subjekt; no significa que + Subjuntivo."
+      },
+      {
+       "s": "Los resultados ___ publicados el año pasado.",
+       "o": [
+        "fueron",
+        "estuvieron"
+       ],
+       "a": 0,
+       "code": "SE",
+       "why": "Vorgangspassiv: ser + Partizip."
+      },
+      {
+       "s": "Según el estudio, el café ___ el riesgo.",
+       "o": [
+        "reduciría",
+        "reduzca"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "vorsichtige Wiedergabe → Condicional."
+      },
+      {
+       "s": "Faltaba un grupo de ___.",
+       "o": [
+        "control",
+        "controlo"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "el grupo de control."
+      }
+     ],
+     "type": [
+      {
+       "s": "El ___ fue publicado en una revista. (Befund)",
+       "h": "Befund",
+       "a": [
+        "hallazgo"
+       ],
+       "code": "LEX",
+       "rule": "el hallazgo"
+      },
+      {
+       "s": "Es un dato ___. (statistisch)",
+       "h": "statistisch",
+       "a": [
+        "estadístico"
+       ],
+       "code": "LEX",
+       "rule": "estadístico"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Que",
+        "dos",
+        "variables",
+        "tengan",
+        "correlación",
+        "no",
+        "implica",
+        "una",
+        "relación",
+        "causal."
+       ],
+       "de": "Dass zwei Variablen korrelieren, bedeutet keinen kausalen Zusammenhang.",
+       "code": "ORD",
+       "tip": "Que + Subjuntivo am Satzanfang."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨 Investigador",
+       "es": "Nuestro estudio muestra que las personas que beben café viven más.",
+       "de": "Unsere Studie zeigt, dass Kaffeetrinker länger leben."
+      },
+      {
+       "you": "type",
+       "q": "Frag, wie viele Personen an der Studie teilgenommen haben.",
+       "acc": [
+        "cuantas personas|cuantos"
+       ],
+       "model": "¿Cuántas personas participaron en el estudio?",
+       "hint": "teilnehmen = participar"
+      },
+      {
+       "who": "👨 Investigador",
+       "es": "Más de diez mil, durante veinte años.",
+       "de": "Über zehntausend, zwanzig Jahre lang."
+      },
+      {
+       "you": "choice",
+       "q": "Wende ein, dass Korrelation keine Kausalität bedeutet.",
+       "o": [
+        {
+         "t": "Pero que haya correlación no significa que haya causalidad.",
+         "ok": true
+        },
+        {
+         "t": "Pero que hay correlación no significa que hay causalidad.",
+         "fb": "Que am Satzanfang + Subjuntivo: haya.",
+         "code": "MOD"
+        },
+        {
+         "t": "Pero que haya correlación no significa que sea causalidad de.",
+         "fb": "Ohne de; no significa que haya causalidad.",
+         "code": "PRE"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Investigador",
+       "es": "Tiene razón, por eso hablamos de asociación.",
+       "de": "Sie haben recht, deshalb sprechen wir von einem Zusammenhang."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob es eine Kontrollgruppe gab.",
+       "acc": [
+        "grupo de control"
+       ],
+       "model": "¿Hubo un grupo de control?",
+       "hint": "Kontrollgruppe = grupo de control"
+      },
+      {
+       "you": "type",
+       "q": "Frag, welche Methode sie verwendet haben.",
+       "acc": [
+        "metodo|metodologia"
+       ],
+       "model": "¿Qué metodología utilizaron?",
+       "hint": "Methodik = la metodología"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👨 Investigador",
+       "es": "¿Qué te parece el estudio?",
+       "de": "Was hältst du von der Studie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass die Ergebnisse interessant, aber nicht signifikant sind.",
+       "acc": [
+        "resultados",
+        "significativ"
+       ],
+       "model": "Los resultados son interesantes, pero no son significativos.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Gib vorsichtig wieder, dass Kaffee laut Studie das Risiko senken würde.",
+       "acc": [
+        "segun",
+        "reduciria"
+       ],
+       "model": "Según el estudio, el café reduciría el riesgo.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-K17-S58",
+   "n": 58,
+   "slug": "steuern",
+   "cluster": "C1-K17",
+   "title": "Steuern und Finanzen",
+   "emoji": "🧮",
+   "can": "Ich kann mit einer Steuerberaterin über die Steuererklärung sprechen und Abzüge klären.",
+   "partner": "👩 Asesora fiscal",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "declaracion_de_la_renta",
+      "desgravar",
+      "hacienda",
+      "irpf",
+      "impuestos_pl",
+      "agencia_tributaria",
+      "tributario",
+      "tributo",
+      "progresivo",
+      "tipo_impositivo"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Le conviene que ___ la declaración conjunta.",
+       "o": [
+        "haga",
+        "hace"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "convenir que + Subjuntivo."
+      },
+      {
+       "s": "Estos gastos son ___.",
+       "o": [
+        "deducibles",
+        "deducible"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "gastos → Plural."
+      },
+      {
+       "s": "Si hubiera guardado las facturas, ___ desgravar más.",
+       "o": [
+        "habría podido",
+        "podía"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "irreale Vergangenheit."
+      },
+      {
+       "s": "La renta se presenta ___ Hacienda.",
+       "o": [
+        "ante",
+        "delante"
+       ],
+       "a": 0,
+       "code": "PRE",
+       "why": "ante = vor (Behörde)."
+      }
+     ],
+     "type": [
+      {
+       "s": "Tengo que hacer la declaración de la ___. (Einkommen)",
+       "h": "Einkommen",
+       "a": [
+        "renta"
+       ],
+       "code": "LEX",
+       "rule": "la declaración de la renta"
+      },
+      {
+       "s": "El IRPF es un impuesto ___. (progressiv)",
+       "h": "progressiv",
+       "a": [
+        "progresivo"
+       ],
+       "code": "KON",
+       "rule": "el impuesto → progresivo"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Si",
+        "hubiera",
+        "guardado",
+        "las",
+        "facturas,",
+        "habría",
+        "podido",
+        "desgravar",
+        "más."
+       ],
+       "de": "Hätte ich die Rechnungen aufbewahrt, hätte ich mehr absetzen können.",
+       "code": "ORD",
+       "tip": "si + Plusc. Subj., Condicional compuesto."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Asesora fiscal",
+       "es": "Vamos a preparar su declaración de la renta. ¿Ha trabajado todo el año en España?",
+       "de": "Wir bereiten Ihre Einkommensteuererklärung vor. Haben Sie das ganze Jahr in Spanien gearbeitet?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du erst seit März in Spanien steuerpflichtig bist.",
+       "acc": [
+        "marzo"
+       ],
+       "model": "Solo desde marzo. Antes trabajaba en Alemania.",
+       "hint": "seit März = desde marzo"
+      },
+      {
+       "who": "👩 Asesora fiscal",
+       "es": "Entonces tenemos que revisar su residencia fiscal.",
+       "de": "Dann müssen wir Ihre steuerliche Ansässigkeit prüfen."
+      },
+      {
+       "you": "choice",
+       "q": "Frag, ob du die Miete absetzen kannst.",
+       "o": [
+        {
+         "t": "¿Puedo desgravar el alquiler?",
+         "ok": true
+        },
+        {
+         "t": "¿Puedo desgravarme el alquiler a Hacienda?",
+         "fb": "Ohne Pronomen und Behörde: desgravar el alquiler.",
+         "code": "PRO"
+        },
+        {
+         "t": "¿Puedo desgravando el alquiler?",
+         "fb": "poder + Infinitiv.",
+         "code": "PER"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Asesora fiscal",
+       "es": "Solo si el contrato es anterior a dos mil quince.",
+       "de": "Nur wenn der Vertrag vor zweitausendfünfzehn geschlossen wurde."
+      },
+      {
+       "you": "type",
+       "q": "Frag, welche Ausgaben noch absetzbar sind.",
+       "acc": [
+        "gastos",
+        "deducibles|desgrav"
+       ],
+       "model": "¿Qué otros gastos son deducibles?",
+       "hint": "absetzbar = deducible"
+      },
+      {
+       "who": "👩 Asesora fiscal",
+       "es": "Las donaciones a ONG y algunos seguros, por ejemplo.",
+       "de": "Zum Beispiel Spenden an NGOs und einige Versicherungen."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du hättest mehr sparen können, wenn du die Quittungen aufbewahrt hättest.",
+       "acc": [
+        "si hubiera|si hubiese",
+        "habria"
+       ],
+       "model": "Si hubiera guardado los recibos, habría podido ahorrar más.",
+       "hint": "si + Pluscuamperfecto de subjuntivo"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Frag, bis wann die Steuererklärung abgegeben werden muss.",
+       "acc": [
+        "hasta cuando|plazo|cuando"
+       ],
+       "model": "¿Hasta cuándo hay que presentar la declaración?",
+       "hint": ""
+      },
+      {
+       "who": "👩 Asesora fiscal",
+       "es": "Hasta finales de junio.",
+       "de": "Bis Ende Juni."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob es dir passt, eine gemeinsame Erklärung zu machen.",
+       "acc": [
+        "conjunta"
+       ],
+       "model": "¿Me conviene hacer la declaración conjunta?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

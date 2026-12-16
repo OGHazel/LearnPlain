@@ -1,0 +1,937 @@
+{
+ "cl": "C1-K16",
+ "scenarios": [
+  {
+   "id": "C1-K16-S53",
+   "n": 53,
+   "slug": "gehaltsverhandlung",
+   "cluster": "C1-K16",
+   "title": "Gehalt und Vertrag verhandeln",
+   "emoji": "💶",
+   "can": "Ich kann ein Gehalt verhandeln, Argumente gewichten und Vertragsbedingungen präzise klären.",
+   "partner": "👩 Directora de RR. HH.",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "remuneracion",
+      "sueldo_base",
+      "antiguedad",
+      "objetivos_trabajo",
+      "parte_variable",
+      "retribucion_en_especie",
+      "seguro_medico",
+      "plan_de_pensiones",
+      "clausula_confidencialidad",
+      "confidencialidad"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Aceptaría la oferta siempre y cuando se ___ la parte variable.",
+       "o": [
+        "aumentara",
+        "aumentaba"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "siempre y cuando + Imperf. Subj. bei hypothetischer Bedingung."
+      },
+      {
+       "s": "De haberlo sabido, ___ otra cantidad.",
+       "o": [
+        "habría pedido",
+        "había pedido"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "de + Infinitiv compuesto = irreale Bedingung."
+      },
+      {
+       "s": "Dada mi ___, considero justo un aumento.",
+       "o": [
+        "antigüedad",
+        "antiguo"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "la antigüedad = die Betriebszugehörigkeit."
+      },
+      {
+       "s": "Me ofrecen un contrato ___, no temporal.",
+       "o": [
+        "indefinido",
+        "indefinida"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "el contrato → indefinido."
+      }
+     ],
+     "type": [
+      {
+       "s": "Además del sueldo base, hay un ___ por objetivos. (Anreiz)",
+       "h": "Anreiz",
+       "a": [
+        "incentivo"
+       ],
+       "code": "LEX",
+       "rule": "el incentivo"
+      },
+      {
+       "s": "La empresa ___ un seguro médico. (bietet an, Präs.)",
+       "h": "bietet an",
+       "a": [
+        "ofrece"
+       ],
+       "code": "PER",
+       "rule": "ofrecer → ofrece"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Teniendo",
+        "en",
+        "cuenta",
+        "mi",
+        "experiencia,",
+        "esperaría",
+        "una",
+        "remuneración",
+        "mayor."
+       ],
+       "de": "In Anbetracht meiner Erfahrung würde ich eine höhere Vergütung erwarten.",
+       "code": "ORD",
+       "tip": "Gerundio-Einschub am Satzanfang."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Directora de RR. HH.",
+       "es": "Le ofrecemos un sueldo base de cuarenta mil euros anuales.",
+       "de": "Wir bieten Ihnen ein Grundgehalt von vierzigtausend Euro im Jahr."
+      },
+      {
+       "you": "type",
+       "q": "Bedank dich und sag, dass du angesichts deiner Erfahrung mehr erwartet hättest.",
+       "acc": [
+        "experiencia",
+        "esperaba|habria esperado|esperaria"
+       ],
+       "model": "Gracias. Teniendo en cuenta mi experiencia, esperaba algo más.",
+       "hint": "teniendo en cuenta = in Anbetracht"
+      },
+      {
+       "who": "👩 Directora de RR. HH.",
+       "es": "Entiendo. ¿Qué cifra esperaba?",
+       "de": "Verstehe. An welche Summe hatten Sie gedacht?"
+      },
+      {
+       "you": "choice",
+       "q": "Nenn eine Summe, sofern der variable Anteil unverändert bleibt.",
+       "o": [
+        {
+         "t": "Unos cuarenta y cinco mil, siempre y cuando se mantenga la parte variable.",
+         "ok": true
+        },
+        {
+         "t": "Unos cuarenta y cinco mil, siempre y cuando se mantiene la parte variable.",
+         "fb": "siempre y cuando + Subjuntivo: mantenga.",
+         "code": "MOD"
+        },
+        {
+         "t": "Unos cuarenta y cinco mil, siempre y cuando se mantenga el parte variable.",
+         "fb": "la parte (Anteil) ist feminin.",
+         "code": "GEN"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Directora de RR. HH.",
+       "es": "El sueldo base no puedo subirlo tanto, pero podríamos mejorar los incentivos.",
+       "de": "Das Grundgehalt kann ich nicht so weit erhöhen, aber wir könnten die Anreize verbessern."
+      },
+      {
+       "you": "type",
+       "q": "Frag nach Leistungen außerhalb des Gehalts, etwa Krankenversicherung oder Betriebsrente.",
+       "acc": [
+        "seguro medico|plan de pensiones"
+       ],
+       "model": "¿Y qué hay de la retribución en especie, como el seguro médico o el plan de pensiones?",
+       "hint": "Sachleistungen = la retribución en especie"
+      },
+      {
+       "you": "choice",
+       "q": "Sag, dass du hättest zusagen können, wenn sie dir das früher angeboten hätten.",
+       "o": [
+        {
+         "t": "Si me lo hubieran ofrecido antes, habría aceptado sin dudarlo.",
+         "ok": true
+        },
+        {
+         "t": "Si me lo hubieran ofrecido antes, había aceptado sin dudarlo.",
+         "fb": "irreale Folge: habría aceptado.",
+         "code": "MOD"
+        },
+        {
+         "t": "Si me lo habrían ofrecido antes, habría aceptado sin dudarlo.",
+         "fb": "Nach si nie Condicional: hubieran.",
+         "code": "MOD"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Directora de RR. HH.",
+       "es": "Entonces lo dejamos en cuarenta y dos mil más el seguro médico.",
+       "de": "Dann einigen wir uns auf zweiundvierzigtausend plus Krankenversicherung."
+      },
+      {
+       "you": "type",
+       "q": "Nimm an und bitte darum, es schriftlich festzuhalten.",
+       "acc": [
+        "acepto|de acuerdo",
+        "por escrito"
+       ],
+       "model": "De acuerdo, acepto. ¿Me lo pueden enviar por escrito?",
+       "hint": "schriftlich = por escrito"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Directora de RR. HH.",
+       "es": "¿Tiene alguna pregunta sobre el contrato?",
+       "de": "Haben Sie Fragen zum Vertrag?"
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob es eine Verschwiegenheitsklausel gibt.",
+       "acc": [
+        "confidencialidad"
+       ],
+       "model": "¿Incluye una cláusula de confidencialidad?",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob der Vertrag unbefristet ist.",
+       "acc": [
+        "indefinido"
+       ],
+       "model": "¿El contrato es indefinido?",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du unter der Bedingung annimmst, dass die Betriebszugehörigkeit anerkannt wird.",
+       "acc": [
+        "siempre que|siempre y cuando|con tal de que",
+        "antiguedad"
+       ],
+       "model": "Acepto siempre y cuando se reconozca mi antigüedad.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-K16-S54",
+   "n": 54,
+   "slug": "praesentation",
+   "cluster": "C1-K16",
+   "title": "Präsentation halten",
+   "emoji": "🎤",
+   "can": "Ich kann einen Vortrag strukturiert halten, Übergänge setzen und auf Fragen aus dem Publikum eingehen.",
+   "partner": "👥 Público",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "ponencia",
+      "hilo_conductor",
+      "apartado_pres",
+      "pasar_a",
+      "retomar",
+      "cabe_destacar",
+      "a_continuacion",
+      "diapositiva",
+      "ponente",
+      "conferencia"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Cabe ___ que los datos son de este año.",
+       "o": [
+        "destacar",
+        "destacado"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "cabe destacar = hervorzuheben ist."
+      },
+      {
+       "s": "A continuación ___ al segundo apartado.",
+       "o": [
+        "paso",
+        "pase"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Ankündigung, Tatsache → Indikativ."
+      },
+      {
+       "s": "Como ya ___ al principio, el proyecto tiene tres fases.",
+       "o": [
+        "mencioné",
+        "mencionaba"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "abgeschlossene Handlung → Indefinido."
+      },
+      {
+       "s": "Por muy complejo que ___, el tema es esencial.",
+       "o": [
+        "parezca",
+        "parece"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "por muy … que + Subjuntivo."
+      }
+     ],
+     "type": [
+      {
+       "s": "Para ___, repasemos los puntos clave. (zusammenfassen)",
+       "h": "zusammenfassen",
+       "a": [
+        "recapitular"
+       ],
+       "code": "LEX",
+       "rule": "recapitular"
+      },
+      {
+       "s": "Me gustaría ___ la idea del principio. (wieder aufgreifen)",
+       "h": "wieder aufgreifen",
+       "a": [
+        "retomar"
+       ],
+       "code": "LEX",
+       "rule": "retomar"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Antes",
+        "de",
+        "pasar",
+        "a",
+        "las",
+        "conclusiones,",
+        "quisiera",
+        "retomar",
+        "una",
+        "idea."
+       ],
+       "de": "Bevor ich zu den Schlussfolgerungen komme, möchte ich eine Idee aufgreifen.",
+       "code": "ORD",
+       "tip": "quisiera = höfliches möchte."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👥 Público",
+       "es": "Puede empezar cuando quiera.",
+       "de": "Sie können anfangen, wann Sie möchten."
+      },
+      {
+       "you": "type",
+       "q": "Begrüß das Publikum und kündige an, dass dein Vortrag drei Teile hat.",
+       "acc": [
+        "tres",
+        "partes|apartados"
+       ],
+       "model": "Buenos días a todos. Mi ponencia tiene tres apartados.",
+       "hint": "Abschnitt = el apartado"
+      },
+      {
+       "you": "choice",
+       "q": "Leite zum zweiten Teil über.",
+       "o": [
+        {
+         "t": "Dicho esto, paso al segundo apartado.",
+         "ok": true
+        },
+        {
+         "t": "Dicho esto, pase al segundo apartado.",
+         "fb": "Ankündigung (Tatsache) → Indikativ: paso.",
+         "code": "MOD"
+        },
+        {
+         "t": "Dicho esto, paso a segundo apartado.",
+         "fb": "a + el = al.",
+         "code": "PRE"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "you": "type",
+       "q": "Betone, dass die Ergebnisse besonders hervorzuheben sind.",
+       "acc": [
+        "cabe destacar|destacar"
+       ],
+       "model": "Cabe destacar los resultados de este año.",
+       "hint": "cabe destacar"
+      },
+      {
+       "who": "👥 Público",
+       "es": "Perdone, ¿podría repetir la última cifra?",
+       "de": "Entschuldigung, könnten Sie die letzte Zahl wiederholen?"
+      },
+      {
+       "you": "type",
+       "q": "Antworte höflich und wiederhole, dass es ein Anstieg von zwanzig Prozent war.",
+       "acc": [
+        "veinte por ciento"
+       ],
+       "model": "Por supuesto. Fue un aumento del veinte por ciento.",
+       "hint": "Prozent = por ciento"
+      },
+      {
+       "you": "choice",
+       "q": "Fasse am Ende zusammen.",
+       "o": [
+        {
+         "t": "Para recapitular, quisiera destacar tres ideas.",
+         "ok": true
+        },
+        {
+         "t": "Para recapitular, quisiera destacando tres ideas.",
+         "fb": "quisiera + Infinitiv.",
+         "code": "PER"
+        },
+        {
+         "t": "Por recapitular, quisiera destacar tres ideas.",
+         "fb": "Zweck → para.",
+         "code": "PP"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👥 Público",
+       "es": "Muchas gracias por su ponencia.",
+       "de": "Vielen Dank für Ihren Vortrag."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👥 Público",
+       "es": "¿Cuál es el hilo conductor de su presentación?",
+       "de": "Was ist der rote Faden Ihres Vortrags?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass der rote Faden die Nachhaltigkeit ist.",
+       "acc": [
+        "hilo conductor|es la sostenibilidad",
+        "sostenibilidad"
+       ],
+       "model": "El hilo conductor es la sostenibilidad.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass das Thema wichtig ist, so komplex es auch scheinen mag.",
+       "acc": [
+        "por muy|aunque",
+        "parezca"
+       ],
+       "model": "Por muy complejo que parezca, el tema es esencial.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Kündige an, dass du zu den Schlussfolgerungen übergehst.",
+       "acc": [
+        "paso a|pasamos a",
+        "conclusiones"
+       ],
+       "model": "Paso a las conclusiones.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-K16-S61",
+   "n": 61,
+   "slug": "sitzung-protokoll",
+   "cluster": "C1-K16",
+   "title": "Sitzung protokollieren",
+   "emoji": "🗂️",
+   "can": "Ich kann eine formelle Sitzung leiten, Beschlüsse festhalten und ein Protokoll verlesen.",
+   "partner": "👨 Secretario",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "acta",
+      "sesion_reunion",
+      "tesorero",
+      "junta",
+      "junta_directiva",
+      "quorum",
+      "dar_lectura",
+      "lectura_del_acta",
+      "enmienda",
+      "vocal"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Se ___ el acta de la sesión anterior.",
+       "o": [
+        "aprueba",
+        "aprueban"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "se + Singular bei el acta."
+      },
+      {
+       "s": "Que conste en acta que el tesorero ___ ausente.",
+       "o": [
+        "estaba",
+        "era"
+       ],
+       "a": 0,
+       "code": "SE",
+       "why": "Abwesenheit = Zustand → estar."
+      },
+      {
+       "s": "Si no hay quórum, la sesión ___ aplazarse.",
+       "o": [
+        "deberá",
+        "debiera"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "formell, Zukunft: deberá."
+      },
+      {
+       "s": "Se acordó que la junta ___ en junio.",
+       "o": [
+        "se reuniera",
+        "se reúne"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Beschluss in der Vergangenheit + Subjuntivo."
+      }
+     ],
+     "type": [
+      {
+       "s": "Queda ___ constancia de la votación. (gemacht, f.)",
+       "h": "festgehalten",
+       "a": [
+        "hecha"
+       ],
+       "code": "KON",
+       "rule": "constancia → hecha"
+      },
+      {
+       "s": "Se propone una ___ al punto tres. (Änderungsantrag)",
+       "h": "Änderungsantrag",
+       "a": [
+        "enmienda"
+       ],
+       "code": "LEX",
+       "rule": "la enmienda"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Se",
+        "procede",
+        "a",
+        "dar",
+        "lectura",
+        "del",
+        "acta",
+        "de",
+        "la",
+        "sesión",
+        "anterior."
+       ],
+       "de": "Es wird das Protokoll der letzten Sitzung verlesen.",
+       "code": "ORD",
+       "tip": "se procede a + Infinitiv."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨 Secretario",
+       "es": "Somos ocho. ¿Hay quórum?",
+       "de": "Wir sind acht. Sind wir beschlussfähig?"
+      },
+      {
+       "you": "type",
+       "q": "Stell fest, dass Beschlussfähigkeit besteht, und eröffne die Sitzung.",
+       "acc": [
+        "quorum",
+        "sesion"
+       ],
+       "model": "Sí, hay quórum. Se abre la sesión.",
+       "hint": "se abre la sesión"
+      },
+      {
+       "you": "choice",
+       "q": "Lass das letzte Protokoll verlesen.",
+       "o": [
+        {
+         "t": "Se procede a dar lectura del acta anterior.",
+         "ok": true
+        },
+        {
+         "t": "Se procede a dar la lectura de la acta anterior.",
+         "fb": "el acta (feminin, aber el vor betontem a-).",
+         "code": "GEN"
+        },
+        {
+         "t": "Se procede dar lectura del acta anterior.",
+         "fb": "proceder a + Infinitiv.",
+         "code": "PRE"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Secretario",
+       "es": "La vocal propone una enmienda al punto tres.",
+       "de": "Die Beisitzerin schlägt eine Änderung zu Punkt drei vor."
+      },
+      {
+       "you": "type",
+       "q": "Lass über den Änderungsantrag abstimmen.",
+       "acc": [
+        "votacion|votamos|votar",
+        "enmienda"
+       ],
+       "model": "Sometemos la enmienda a votación.",
+       "hint": "zur Abstimmung stellen = someter a votación"
+      },
+      {
+       "who": "👨 Secretario",
+       "es": "Seis a favor, dos abstenciones.",
+       "de": "Sechs dafür, zwei Enthaltungen."
+      },
+      {
+       "you": "type",
+       "q": "Halte fest, dass der Antrag angenommen ist.",
+       "acc": [
+        "aprobad|aprueba"
+       ],
+       "model": "Queda aprobada la enmienda. Que conste en acta.",
+       "hint": "que conste en acta"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Lass festhalten, dass der Kassenwart abwesend war.",
+       "acc": [
+        "conste|constancia",
+        "tesorero"
+       ],
+       "model": "Que conste en acta que el tesorero estaba ausente.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Secretario",
+       "es": "¿Algo más?",
+       "de": "Noch etwas?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass beschlossen wurde, dass sich der Vorstand im Juni trifft.",
+       "acc": [
+        "acord",
+        "junio"
+       ],
+       "model": "Se acordó que la junta directiva se reuniera en junio.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "C1-K16-S62",
+   "n": 62,
+   "slug": "ehrenamt",
+   "cluster": "C1-K16",
+   "title": "Ehrenamt organisieren",
+   "emoji": "🤲",
+   "can": "Ich kann mich für ein Ehrenamt bewerben, meine Motivation erklären und über soziales Engagement diskutieren.",
+   "partner": "👩 Coordinadora",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "voluntariado",
+      "voluntario_b",
+      "asociacion_sin_animo_de_lucro",
+      "animo_de_lucro",
+      "integracion",
+      "reto",
+      "acogida",
+      "comedor_social",
+      "dedicar",
+      "satisfaccion"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Me hice voluntario para que otros ___ las oportunidades que yo tuve.",
+       "o": [
+        "tuvieran",
+        "tienen"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "para que in der Vergangenheit → Imperf. Subj."
+      },
+      {
+       "s": "No hay nada que me ___ más satisfacción.",
+       "o": [
+        "dé",
+        "da"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "verneinter Bezug + Subjuntivo."
+      },
+      {
+       "s": "Trabajamos ___ una asociación sin ánimo de lucro.",
+       "o": [
+        "con",
+        "por"
+       ],
+       "a": 0,
+       "code": "PRE",
+       "why": "mit einer Organisation zusammenarbeiten = con."
+      },
+      {
+       "s": "La acogida de refugiados es un ___ para todos.",
+       "o": [
+        "reto",
+        "retos"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "un → Singular: reto."
+      }
+     ],
+     "type": [
+      {
+       "s": "Ayudo en el banco de ___. (Lebensmittel)",
+       "h": "Lebensmittel",
+       "a": [
+        "alimentos"
+       ],
+       "code": "LEX",
+       "rule": "el banco de alimentos"
+      },
+      {
+       "s": "Es una persona muy ___. (solidarisch)",
+       "h": "solidarisch",
+       "a": [
+        "solidaria"
+       ],
+       "code": "KON",
+       "rule": "la persona → solidaria"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Me",
+        "gustaría",
+        "colaborar",
+        "para",
+        "que",
+        "la",
+        "integración",
+        "sea",
+        "más",
+        "fácil."
+       ],
+       "de": "Ich möchte mitarbeiten, damit die Integration leichter wird.",
+       "code": "ORD",
+       "tip": "para que + Subjuntivo."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Coordinadora",
+       "es": "¿Por qué quieres hacer voluntariado con nosotros?",
+       "de": "Warum möchtest du bei uns ehrenamtlich arbeiten?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du selbst als Ausländer Hilfe bekommen hast und etwas zurückgeben möchtest.",
+       "acc": [
+        "ayuda",
+        "devolver|dar"
+       ],
+       "model": "Cuando llegué como extranjero me ayudaron, y quiero devolver esa ayuda.",
+       "hint": "zurückgeben = devolver"
+      },
+      {
+       "you": "choice",
+       "q": "Sag, dass du helfen möchtest, damit Neuankömmlinge sich schneller integrieren.",
+       "o": [
+        {
+         "t": "Quiero ayudar para que los que acaban de llegar se integren más rápido.",
+         "ok": true
+        },
+        {
+         "t": "Quiero ayudar para que los que acaban de llegar se integran más rápido.",
+         "fb": "para que + Subjuntivo: se integren.",
+         "code": "MOD"
+        },
+        {
+         "t": "Quiero ayudar por que los que acaban de llegar se integren más rápido.",
+         "fb": "Zweck → para que.",
+         "code": "PP"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Coordinadora",
+       "es": "Tenemos un comedor social y clases de español. ¿Qué prefieres?",
+       "de": "Wir haben eine Tafel und Spanischkurse. Was ist dir lieber?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du lieber Kurse gibst, weil du weißt, wie schwer eine neue Sprache ist.",
+       "acc": [
+        "clases",
+        "dificil"
+       ],
+       "model": "Prefiero dar clases, porque sé lo difícil que es aprender un idioma nuevo.",
+       "hint": "wie schwer = lo difícil que"
+      },
+      {
+       "who": "👩 Coordinadora",
+       "es": "¿Cuántas horas podrías dedicar?",
+       "de": "Wie viele Stunden könntest du aufwenden?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, zwei Abende pro Woche.",
+       "acc": [
+        "dos",
+        "semana"
+       ],
+       "model": "Dos tardes a la semana.",
+       "hint": "pro Woche = a la semana"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Coordinadora",
+       "es": "¿Qué opinas del voluntariado?",
+       "de": "Was hältst du vom Ehrenamt?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es dir am meisten Zufriedenheit gibt.",
+       "acc": [
+        "satisfaccion"
+       ],
+       "model": "No hay nada que me dé más satisfacción.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass Integration eine Aufgabe der ganzen Gesellschaft ist.",
+       "acc": [
+        "integracion",
+        "sociedad"
+       ],
+       "model": "La integración es un reto de toda la sociedad.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
