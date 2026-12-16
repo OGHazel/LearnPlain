@@ -1,0 +1,46 @@
+"use client";
+import { useToday } from "@/controllers/useToday";
+import { CHAPTERS } from "@/models";
+import TabBar from "@/views/layout/TabBar";
+import { Failed, Loading } from "@/views/layout/Status";
+
+const WEEKDAYS = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
+
+export default function TodayView() {
+  const { data, error, reload } = useToday();
+  return (
+    <>
+      <main>
+        {error ? <Failed message={error} retry={reload} /> : !data ? <Loading /> : <>
+          <div className="muted small center">Tag {data.day_no} · Woche {Math.ceil(data.day_no / 7)}</div>
+          <div className="hero">
+            {data.done ? <>
+              <div className="ring" style={{ background: "conic-gradient(#2e7d32 100%, #e6e2da 0)" }}>
+                <div className="ring-inner"><div className="big">✅</div><div className="lbl" style={{ color: "#2e7d32" }}>Geschafft!</div></div>
+              </div>
+              <p>Für heute ist alles erledigt. ¡Muy bien!</p>
+              <p className="muted">Morgen fällig: {data.due_tomorrow} Karten</p>
+            </> : <>
+              <a className="ring" href="/lernen" aria-label="Heute lernen" style={{ background: "conic-gradient(#c0392b 100%, #e6e2da 0)" }}>
+                <div className="ring-inner"><div className="big">▶️</div><div className="lbl">Heute lernen</div><div className="muted small">ca. 15 Min</div></div>
+              </a>
+              <p><b>{data.plan.label}</b></p>
+              {data.plan.due > 0 && <p className="muted">{data.plan.due} Wiederholungen fällig</p>}
+              <div className="chapters-preview">
+                {data.plan.chapters.map(c => <div key={c}><span aria-hidden>{CHAPTERS[c].e}</span>{CHAPTERS[c].n}</div>)}
+              </div>
+            </>}
+          </div>
+          <div className="card">
+            <div className="row"><b className="grow">Wochenziel</b><span className="muted">{data.week.count} von {data.week.goal} {data.week.count >= data.week.goal ? "🎉" : "☀️"}</span></div>
+            <div className="week">
+              {data.week.days.map((d, k) => <div key={d.date}><span aria-hidden>{d.learned ? "☀️" : d.today ? "🔆" : "◽"}</span>
+                {WEEKDAYS[k]}<span className="sr-only">{d.learned ? " gelernt" : ""}</span></div>)}
+            </div>
+          </div>
+        </>}
+      </main>
+      <TabBar active="/" />
+    </>
+  );
+}

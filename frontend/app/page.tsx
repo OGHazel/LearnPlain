@@ -1,5 +1,3 @@
-import HomeView from "@/views/home/HomeView";
+import TodayView from "@/views/today/TodayView";
 
-export default function Page() {
-  return <HomeView />;
-}
+export default function Page() { return <TodayView />; }
