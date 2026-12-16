@@ -94,8 +94,9 @@
      ],
      "order": [
       {
+       "es": "¿A qué hora sale el próximo tren para Valencia?",
        "w": [
-        "¿A",
+        "A",
         "qué",
         "hora",
         "sale",
@@ -103,8 +104,9 @@
         "próximo",
         "tren",
         "para",
-        "Valencia?"
+        "Valencia"
        ],
+       "end": "?",
        "de": "Wann fährt der nächste Zug nach Valencia?",
        "code": "ORD",
        "tip": "Fragewort – Verb – Subjekt."
@@ -364,8 +366,9 @@
      ],
      "order": [
       {
+       "es": "El sábado fuimos a la playa y comimos arroz.",
        "w": [
-        "El",
+        "el",
         "sábado",
         "fuimos",
         "a",
@@ -373,8 +376,9 @@
         "playa",
         "y",
         "comimos",
-        "arroz."
+        "arroz"
        ],
+       "end": ".",
        "de": "Am Samstag sind wir an den Strand gefahren und haben Reis gegessen.",
        "code": "ORD",
        "tip": "Abgeschlossene Ereignisse → Indefinido."
@@ -621,8 +625,9 @@
      ],
      "order": [
       {
+       "es": "El domingo hizo sol y fuimos a la montaña.",
        "w": [
-        "El",
+        "el",
         "domingo",
         "hizo",
         "sol",
@@ -630,8 +635,9 @@
         "fuimos",
         "a",
         "la",
-        "montaña."
+        "montaña"
        ],
+       "end": ".",
        "de": "Am Sonntag schien die Sonne und wir fuhren in die Berge.",
        "code": "ORD",
        "tip": "Wetter und Ereignis in der Vergangenheit: Indefinido."

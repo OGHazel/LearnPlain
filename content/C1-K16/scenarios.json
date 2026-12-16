@@ -94,17 +94,19 @@
      ],
      "order": [
       {
+       "es": "Teniendo en cuenta mi experiencia, esperaría una remuneración mayor.",
        "w": [
-        "Teniendo",
+        "teniendo",
         "en",
         "cuenta",
         "mi",
-        "experiencia,",
+        "experiencia",
         "esperaría",
         "una",
         "remuneración",
-        "mayor."
+        "mayor"
        ],
+       "end": ".",
        "de": "In Anbetracht meiner Erfahrung würde ich eine höhere Vergütung erwarten.",
        "code": "ORD",
        "tip": "Gerundio-Einschub am Satzanfang."
@@ -344,18 +346,20 @@
      ],
      "order": [
       {
+       "es": "Antes de pasar a las conclusiones, quisiera retomar una idea.",
        "w": [
-        "Antes",
+        "antes",
         "de",
         "pasar",
         "a",
         "las",
-        "conclusiones,",
+        "conclusiones",
         "quisiera",
         "retomar",
         "una",
-        "idea."
+        "idea"
        ],
+       "end": ".",
        "de": "Bevor ich zu den Schlussfolgerungen komme, möchte ich eine Idee aufgreifen.",
        "code": "ORD",
        "tip": "quisiera = höfliches möchte."
@@ -591,8 +595,9 @@
      ],
      "order": [
       {
+       "es": "Se procede a dar lectura del acta de la sesión anterior.",
        "w": [
-        "Se",
+        "se",
         "procede",
         "a",
         "dar",
@@ -602,8 +607,9 @@
         "de",
         "la",
         "sesión",
-        "anterior."
+        "anterior"
        ],
+       "end": ".",
        "de": "Es wird das Protokoll der letzten Sitzung verlesen.",
        "code": "ORD",
        "tip": "se procede a + Infinitiv."
@@ -809,8 +815,9 @@
      ],
      "order": [
       {
+       "es": "Me gustaría colaborar para que la integración sea más fácil.",
        "w": [
-        "Me",
+        "me",
         "gustaría",
         "colaborar",
         "para",
@@ -819,8 +826,9 @@
         "integración",
         "sea",
         "más",
-        "fácil."
+        "fácil"
        ],
+       "end": ".",
        "de": "Ich möchte mitarbeiten, damit die Integration leichter wird.",
        "code": "ORD",
        "tip": "para que + Subjuntivo."

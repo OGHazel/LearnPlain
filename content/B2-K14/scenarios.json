@@ -94,19 +94,21 @@
      ],
      "order": [
       {
+       "es": "No es que no crea en ti, pero necesito más información.",
        "w": [
-        "No",
+        "no",
         "es",
         "que",
         "no",
         "crea",
         "en",
-        "ti,",
+        "ti",
         "pero",
         "necesito",
         "más",
-        "información."
+        "información"
        ],
+       "end": ".",
        "de": "Es ist nicht so, dass ich nicht an dich glaube, aber ich brauche mehr Informationen.",
        "code": "ORD",
        "tip": "no es que + Subjuntivo, pero …"
@@ -316,16 +318,18 @@
      ],
      "order": [
       {
+       "es": "Busco una empresa en la que pueda crecer.",
        "w": [
-        "Busco",
+        "busco",
         "una",
         "empresa",
         "en",
         "la",
         "que",
         "pueda",
-        "crecer."
+        "crecer"
        ],
+       "end": ".",
        "de": "Ich suche ein Unternehmen, in dem ich wachsen kann.",
        "code": "ORD",
        "tip": "en la que + Subjuntivo."
@@ -540,8 +544,9 @@
      ],
      "order": [
       {
+       "es": "Me preocupa que mi hijo no haga los deberes.",
        "w": [
-        "Me",
+        "me",
         "preocupa",
         "que",
         "mi",
@@ -549,8 +554,9 @@
         "no",
         "haga",
         "los",
-        "deberes."
+        "deberes"
        ],
+       "end": ".",
        "de": "Mich beunruhigt, dass mein Sohn die Hausaufgaben nicht macht.",
        "code": "ORD",
        "tip": "preocupar que + Subjuntivo."
@@ -754,8 +760,9 @@
      ],
      "order": [
       {
+       "es": "Exijo que me devuelvan el dinero en un plazo de catorce días.",
        "w": [
-        "Exijo",
+        "exijo",
         "que",
         "me",
         "devuelvan",
@@ -766,8 +773,9 @@
         "plazo",
         "de",
         "catorce",
-        "días."
+        "días"
        ],
+       "end": ".",
        "de": "Ich verlange, dass Sie mir das Geld innerhalb von vierzehn Tagen zurückzahlen.",
        "code": "ORD",
        "tip": "exigir que + Subjuntivo."

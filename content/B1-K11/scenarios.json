@@ -94,15 +94,17 @@
      ],
      "order": [
       {
+       "es": "Necesito que me ayudes con el proyecto.",
        "w": [
-        "Necesito",
+        "necesito",
         "que",
         "me",
         "ayudes",
         "con",
         "el",
-        "proyecto."
+        "proyecto"
        ],
+       "end": ".",
        "de": "Ich brauche deine Hilfe beim Projekt.",
        "code": "ORD",
        "tip": "necesitar que + Subjuntivo."
@@ -317,15 +319,17 @@
      ],
      "order": [
       {
+       "es": "No creo que sea el mejor momento.",
        "w": [
-        "No",
+        "no",
         "creo",
         "que",
         "sea",
         "el",
         "mejor",
-        "momento."
+        "momento"
        ],
+       "end": ".",
        "de": "Ich glaube nicht, dass es der beste Moment ist.",
        "code": "ORD",
        "tip": "no creo que + Subjuntivo."
@@ -538,15 +542,17 @@
      ],
      "order": [
       {
+       "es": "Yo que tú, hablaría con ella mañana.",
        "w": [
-        "Yo",
+        "yo",
         "que",
-        "tú,",
+        "tú",
         "hablaría",
         "con",
         "ella",
-        "mañana."
+        "mañana"
        ],
+       "end": ".",
        "de": "An deiner Stelle würde ich morgen mit ihr reden.",
        "code": "ORD",
        "tip": "Yo que tú + Condicional."

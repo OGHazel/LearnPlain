@@ -94,8 +94,9 @@
      ],
      "order": [
       {
+       "es": "Se lo he dicho dos veces y no me lo han cambiado.",
        "w": [
-        "Se",
+        "se",
         "lo",
         "he",
         "dicho",
@@ -106,8 +107,9 @@
         "me",
         "lo",
         "han",
-        "cambiado."
+        "cambiado"
        ],
+       "end": ".",
        "de": "Ich habe es Ihnen zweimal gesagt und Sie haben es mir nicht umgetauscht.",
        "code": "ORD",
        "tip": "Doppelte Pronomen vor dem Verb: se lo, me lo."
@@ -331,8 +333,9 @@
      ],
      "order": [
       {
+       "es": "El alcalde dijo que iban a construir un carril bici.",
        "w": [
-        "El",
+        "el",
         "alcalde",
         "dijo",
         "que",
@@ -341,8 +344,9 @@
         "construir",
         "un",
         "carril",
-        "bici."
+        "bici"
        ],
+       "end": ".",
        "de": "Der Bürgermeister sagte, sie würden einen Radweg bauen.",
        "code": "ORD",
        "tip": "dijo que + iban a …"
@@ -552,16 +556,18 @@
      ],
      "order": [
       {
+       "es": "En Valencia se celebran las Fallas en marzo.",
        "w": [
-        "En",
+        "en",
         "Valencia",
         "se",
         "celebran",
         "las",
         "Fallas",
         "en",
-        "marzo."
+        "marzo"
        ],
+       "end": ".",
        "de": "In Valencia feiert man die Fallas im März.",
        "code": "ORD",
        "tip": "Ort und Zeit können vorne stehen."
@@ -770,15 +776,17 @@
      ],
      "order": [
       {
+       "es": "Es importante que todos reciclemos en casa.",
        "w": [
-        "Es",
+        "es",
         "importante",
         "que",
         "todos",
         "reciclemos",
         "en",
-        "casa."
+        "casa"
        ],
+       "end": ".",
        "de": "Es ist wichtig, dass wir alle zu Hause recyceln.",
        "code": "ORD",
        "tip": "es importante que + Subjuntivo."
@@ -975,8 +983,9 @@
      ],
      "order": [
       {
+       "es": "Mi amigo pregunta si la visita es en inglés.",
        "w": [
-        "Mi",
+        "mi",
         "amigo",
         "pregunta",
         "si",
@@ -984,8 +993,9 @@
         "visita",
         "es",
         "en",
-        "inglés."
+        "inglés"
        ],
+       "end": ".",
        "de": "Mein Freund fragt, ob die Führung auf Englisch ist.",
        "code": "ORD",
        "tip": "preguntar si + Satz."

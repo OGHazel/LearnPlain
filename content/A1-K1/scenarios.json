@@ -105,15 +105,17 @@
      ],
      "order": [
       {
+       "es": "Soy de Alemania y vivo en Hamburgo.",
        "w": [
-        "Soy",
+        "soy",
         "de",
         "Alemania",
         "y",
         "vivo",
         "en",
-        "Hamburgo."
+        "Hamburgo"
        ],
+       "end": ".",
        "de": "Ich komme aus Deutschland und wohne in Hamburg.",
        "code": "ORD",
        "tip": "Herkunft mit ser, Wohnort mit vivir en."
@@ -393,14 +395,16 @@
      ],
      "order": [
       {
+       "es": "Un café con leche, por favor.",
        "w": [
-        "Un",
+        "un",
         "café",
         "con",
-        "leche,",
+        "leche",
         "por",
-        "favor."
+        "favor"
        ],
+       "end": ".",
        "de": "Einen Milchkaffee, bitte.",
        "code": "ORD",
        "tip": "Bestellung zuerst, por favor ans Ende."
@@ -699,14 +703,16 @@
      ],
      "order": [
       {
+       "es": "¿Quedamos el viernes a las siete?",
        "w": [
-        "¿Quedamos",
+        "quedamos",
         "el",
         "viernes",
         "a",
         "las",
-        "siete?"
+        "siete"
        ],
+       "end": "?",
        "de": "Treffen wir uns am Freitag um sieben?",
        "code": "ORD",
        "tip": "Tag mit el, Uhrzeit mit a las."

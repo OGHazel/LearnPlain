@@ -95,15 +95,17 @@
      ],
      "order": [
       {
+       "es": "Si incluyeran los suministros, firmaría el contrato.",
        "w": [
-        "Si",
+        "si",
         "incluyeran",
         "los",
-        "suministros,",
+        "suministros",
         "firmaría",
         "el",
-        "contrato."
+        "contrato"
        ],
+       "end": ".",
        "de": "Wenn sie die Nebenkosten einschließen würden, würde ich unterschreiben.",
        "code": "ORD",
        "tip": "si + Imperf. Subj., Condicional."
@@ -340,8 +342,9 @@
      ],
      "order": [
       {
+       "es": "Me duele la rodilla desde que empecé a correr.",
        "w": [
-        "Me",
+        "me",
         "duele",
         "la",
         "rodilla",
@@ -349,8 +352,9 @@
         "que",
         "empecé",
         "a",
-        "correr."
+        "correr"
        ],
+       "end": ".",
        "de": "Mir tut das Knie weh, seit ich angefangen habe zu laufen.",
        "code": "ORD",
        "tip": "desde que + Indefinido."
@@ -566,18 +570,20 @@
      ],
      "order": [
       {
+       "es": "Si el otro conductor hubiera frenado, no habría pasado nada.",
        "w": [
-        "Si",
+        "si",
         "el",
         "otro",
         "conductor",
         "hubiera",
-        "frenado,",
+        "frenado",
         "no",
         "habría",
         "pasado",
-        "nada."
+        "nada"
        ],
+       "end": ".",
        "de": "Wenn der andere Fahrer gebremst hätte, wäre nichts passiert.",
        "code": "ORD",
        "tip": "si + Pluscuamperfecto de subj., Condicional compuesto."

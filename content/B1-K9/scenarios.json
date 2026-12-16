@@ -94,14 +94,16 @@
      ],
      "order": [
       {
+       "es": "¿Podría decirme dónde tengo que firmar?",
        "w": [
-        "¿Podría",
+        "podría",
         "decirme",
         "dónde",
         "tengo",
         "que",
-        "firmar?"
+        "firmar"
        ],
+       "end": "?",
        "de": "Könnten Sie mir sagen, wo ich unterschreiben muss?",
        "code": "ORD",
        "tip": "Höfliche Frage mit Podría."
@@ -329,16 +331,18 @@
      ],
      "order": [
       {
+       "es": "Desde hace una semana no hay agua caliente.",
        "w": [
-        "Desde",
+        "desde",
         "hace",
         "una",
         "semana",
         "no",
         "hay",
         "agua",
-        "caliente."
+        "caliente"
        ],
+       "end": ".",
        "de": "Seit einer Woche gibt es kein warmes Wasser.",
        "code": "ORD",
        "tip": "Desde hace + Zeitraum."
@@ -575,15 +579,17 @@
      ],
      "order": [
       {
+       "es": "Me gustaría saber cuánto dura el curso.",
        "w": [
-        "Me",
+        "me",
         "gustaría",
         "saber",
         "cuánto",
         "dura",
         "el",
-        "curso."
+        "curso"
        ],
+       "end": ".",
        "de": "Ich würde gern wissen, wie lange der Kurs dauert.",
        "code": "ORD",
        "tip": "Indirekte Frage: Fragewort bleibt."

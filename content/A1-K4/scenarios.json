@@ -94,15 +94,17 @@
      ],
      "order": [
       {
+       "es": "Póngame un kilo de patatas, por favor.",
        "w": [
-        "Póngame",
+        "póngame",
         "un",
         "kilo",
         "de",
-        "patatas,",
+        "patatas",
         "por",
-        "favor."
+        "favor"
        ],
+       "end": ".",
        "de": "Geben Sie mir bitte ein Kilo Kartoffeln.",
        "code": "ORD",
        "tip": "Póngame zuerst, dann die Menge."
@@ -364,13 +366,15 @@
      ],
      "order": [
       {
+       "es": "¿Tiene esta camisa en azul?",
        "w": [
-        "¿Tiene",
+        "tiene",
         "esta",
         "camisa",
         "en",
-        "azul?"
+        "azul"
        ],
+       "end": "?",
        "de": "Haben Sie dieses Hemd in Blau?",
        "code": "ORD",
        "tip": "Farbe mit en: en azul."
@@ -654,13 +658,15 @@
      ],
      "order": [
       {
+       "es": "¿Dónde puedo encontrar el aceite?",
        "w": [
-        "¿Dónde",
+        "dónde",
         "puedo",
         "encontrar",
         "el",
-        "aceite?"
+        "aceite"
        ],
+       "end": "?",
        "de": "Wo finde ich das Öl?",
        "code": "ORD",
        "tip": "Dónde puedo encontrar … = wo finde ich …"
@@ -906,15 +912,17 @@
      ],
      "order": [
       {
+       "es": "Me duele la garganta y tengo tos.",
        "w": [
-        "Me",
+        "me",
         "duele",
         "la",
         "garganta",
         "y",
         "tengo",
-        "tos."
+        "tos"
        ],
+       "end": ".",
        "de": "Mir tut der Hals weh und ich habe Husten.",
        "code": "ORD",
        "tip": "Me duele + Körperteil mit Artikel."

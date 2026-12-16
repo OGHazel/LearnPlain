@@ -94,13 +94,15 @@
      ],
      "order": [
       {
+       "es": "¿Cuántos gigas tiene la tarifa?",
        "w": [
-        "¿Cuántos",
+        "cuántos",
         "gigas",
         "tiene",
         "la",
-        "tarifa?"
+        "tarifa"
        ],
+       "end": "?",
        "de": "Wie viele Gigabyte hat der Tarif?",
        "code": "ORD",
        "tip": "Fragewort zuerst."
@@ -338,14 +340,16 @@
      ],
      "order": [
       {
+       "es": "Quiero enviar este paquete a Alemania.",
        "w": [
-        "Quiero",
+        "quiero",
         "enviar",
         "este",
         "paquete",
         "a",
-        "Alemania."
+        "Alemania"
        ],
+       "end": ".",
        "de": "Ich möchte dieses Paket nach Deutschland schicken.",
        "code": "ORD",
        "tip": "Verb – Objekt – Ziel."
@@ -569,16 +573,18 @@
      ],
      "order": [
       {
+       "es": "Quiero cortarme el pelo un poco más corto.",
        "w": [
-        "Quiero",
+        "quiero",
         "cortarme",
         "el",
         "pelo",
         "un",
         "poco",
         "más",
-        "corto."
+        "corto"
        ],
+       "end": ".",
        "de": "Ich möchte mir die Haare etwas kürzer schneiden lassen.",
        "code": "ORD",
        "tip": "Pronomen am Infinitiv: cortarme."

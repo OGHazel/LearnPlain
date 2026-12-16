@@ -94,8 +94,9 @@
      ],
      "order": [
       {
+       "es": "Le rogamos que aporte los documentos en un plazo de diez días.",
        "w": [
-        "Le",
+        "le",
         "rogamos",
         "que",
         "aporte",
@@ -106,8 +107,9 @@
         "plazo",
         "de",
         "diez",
-        "días."
+        "días"
        ],
+       "end": ".",
        "de": "Wir bitten Sie, die Unterlagen innerhalb von zehn Tagen einzureichen.",
        "code": "ORD",
        "tip": "rogar que + Subjuntivo."
@@ -322,8 +324,9 @@
      ],
      "order": [
       {
+       "es": "Que dos variables tengan correlación no implica una relación causal.",
        "w": [
-        "Que",
+        "que",
         "dos",
         "variables",
         "tengan",
@@ -332,8 +335,9 @@
         "implica",
         "una",
         "relación",
-        "causal."
+        "causal"
        ],
+       "end": ".",
        "de": "Dass zwei Variablen korrelieren, bedeutet keinen kausalen Zusammenhang.",
        "code": "ORD",
        "tip": "Que + Subjuntivo am Satzanfang."
@@ -537,17 +541,19 @@
      ],
      "order": [
       {
+       "es": "Si hubiera guardado las facturas, habría podido desgravar más.",
        "w": [
-        "Si",
+        "si",
         "hubiera",
         "guardado",
         "las",
-        "facturas,",
+        "facturas",
         "habría",
         "podido",
         "desgravar",
-        "más."
+        "más"
        ],
+       "end": ".",
        "de": "Hätte ich die Rechnungen aufbewahrt, hätte ich mehr absetzen können.",
        "code": "ORD",
        "tip": "si + Plusc. Subj., Condicional compuesto."

@@ -94,16 +94,18 @@
      ],
      "order": [
       {
+       "es": "Este piso es más pequeño pero más barato.",
        "w": [
-        "Este",
+        "este",
         "piso",
         "es",
         "más",
         "pequeño",
         "pero",
         "más",
-        "barato."
+        "barato"
        ],
+       "end": ".",
        "de": "Diese Wohnung ist kleiner, aber billiger.",
        "code": "ORD",
        "tip": "más + Adjektiv."
@@ -329,9 +331,10 @@
      ],
      "order": [
       {
+       "es": "Lo siento, el sábado no puedo porque tengo que trabajar.",
        "w": [
-        "Lo",
-        "siento,",
+        "lo",
+        "siento",
         "el",
         "sábado",
         "no",
@@ -339,8 +342,9 @@
         "porque",
         "tengo",
         "que",
-        "trabajar."
+        "trabajar"
        ],
+       "end": ".",
        "de": "Tut mir leid, am Samstag kann ich nicht, weil ich arbeiten muss.",
        "code": "ORD",
        "tip": "Absage mit Grund: porque."
@@ -566,15 +570,17 @@
      ],
      "order": [
       {
+       "es": "Perdone, la música está un poco alta.",
        "w": [
-        "Perdone,",
+        "perdone",
         "la",
         "música",
         "está",
         "un",
         "poco",
-        "alta."
+        "alta"
        ],
+       "end": ".",
        "de": "Entschuldigung, die Musik ist etwas laut.",
        "code": "ORD",
        "tip": "Höflich mit perdone beginnen."
@@ -801,13 +807,15 @@
      ],
      "order": [
       {
+       "es": "¿Qué incluye la cuota mensual?",
        "w": [
-        "¿Qué",
+        "qué",
         "incluye",
         "la",
         "cuota",
-        "mensual?"
+        "mensual"
        ],
+       "end": "?",
        "de": "Was ist im Monatsbeitrag enthalten?",
        "code": "ORD",
        "tip": "Fragewort zuerst."

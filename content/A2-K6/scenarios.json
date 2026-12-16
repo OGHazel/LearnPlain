@@ -94,8 +94,9 @@
      ],
      "order": [
       {
+       "es": "De primero quiero la sopa y de segundo el pescado.",
        "w": [
-        "De",
+        "de",
         "primero",
         "quiero",
         "la",
@@ -104,8 +105,9 @@
         "de",
         "segundo",
         "el",
-        "pescado."
+        "pescado"
        ],
+       "end": ".",
        "de": "Als Vorspeise möchte ich die Suppe und als Hauptgang den Fisch.",
        "code": "ORD",
        "tip": "de primero / de segundo stehen vorne."
@@ -361,8 +363,9 @@
      ],
      "order": [
       {
+       "es": "Me duele la cabeza y tengo fiebre desde el lunes.",
        "w": [
-        "Me",
+        "me",
         "duele",
         "la",
         "cabeza",
@@ -371,8 +374,9 @@
         "fiebre",
         "desde",
         "el",
-        "lunes."
+        "lunes"
        ],
+       "end": ".",
        "de": "Ich habe Kopfschmerzen und seit Montag Fieber.",
        "code": "ORD",
        "tip": "Seit = desde."
@@ -626,8 +630,9 @@
      ],
      "order": [
       {
+       "es": "Primero corta la cebolla y luego pon el aceite.",
        "w": [
-        "Primero",
+        "primero",
         "corta",
         "la",
         "cebolla",
@@ -635,8 +640,9 @@
         "luego",
         "pon",
         "el",
-        "aceite."
+        "aceite"
        ],
+       "end": ".",
        "de": "Schneide zuerst die Zwiebel und gib dann das Öl hinein.",
        "code": "ORD",
        "tip": "Primero … luego … = zuerst … dann …"
@@ -874,15 +880,17 @@
      ],
      "order": [
       {
+       "es": "Cuando era pequeño vivía con mis abuelos.",
        "w": [
-        "Cuando",
+        "cuando",
         "era",
         "pequeño",
         "vivía",
         "con",
         "mis",
-        "abuelos."
+        "abuelos"
        ],
+       "end": ".",
        "de": "Als ich klein war, wohnte ich bei meinen Großeltern.",
        "code": "ORD",
        "tip": "Hintergrund im Imperfecto."

@@ -82,9 +82,33 @@ def item_type(s):
     return {"s": t, "h": h, "a": [x.strip() for x in ans.split(" / ")], "code": need_code(code, s), "rule": rule}
 
 
-def item_order(s):
+PUNCT = re.compile(r"^[¿¡\"“(]+|[.,;:!?\"”)…]+$")
+
+
+def names_until(cl):
+    """Eigennamen (texts.json) aller Cluster bis hier: bleiben in den Kacheln großgeschrieben."""
+    clusters = [c["id"] for c in json.load(open(ROOT / "clusters.json", encoding="utf-8"))["clusters"]]
+    out = set()
+    for c in clusters[: clusters.index(cl) + 1]:
+        p = ROOT / c / "texts.json"
+        if p.exists():
+            out |= set(json.load(open(p, encoding="utf-8")).get("names", []))
+    return out
+
+
+def tiles_of(sentence, names):
+    """Wie die Satzpuzzle-Spiele: ohne Satzzeichen, erstes Wort klein (außer Namen),
+    damit Großschreibung und ¿…? die Lösung nicht verraten."""
+    toks = [t for t in (PUNCT.sub("", x) for x in sentence.split()) if t]
+    if toks and toks[0] not in names and not toks[0].isupper() and len(toks[0]) > 1:
+        toks[0] = toks[0][0].lower() + toks[0][1:]
+    return toks
+
+
+def item_order(s, names):
     t, de, code, tip = split(s, 4)
-    return {"w": t.split(), "de": de, "code": need_code(code, s), "tip": tip}
+    end = t.strip()[-1] if t.strip()[-1:] in (".", "?", "!") else ""
+    return {"es": t, "w": tiles_of(t, names), "end": end, "de": de, "code": need_code(code, s), "tip": tip}
 
 
 def step(x, partner, key):
@@ -129,6 +153,7 @@ def build(cl):
     src = yaml.safe_load(open(ROOT / cl / "scenarios.yaml", encoding="utf-8"))
     titles = {s["n"]: s["title"] for c in json.load(open(ROOT / "clusters.json", encoding="utf-8"))["clusters"]
               if c["id"] == cl for s in c["scenarios"]}
+    names = names_until(cl)
     out = []
     for sc in src["scenarios"]:
         n, partner = sc["n"], sc.get("partner", "")
@@ -138,11 +163,11 @@ def build(cl):
         sid = f"{cl}-S{n}"
         practice = {"choice": [item_choice(x, f"{sid}-p{i}") for i, x in enumerate(pr.get("choice", []))],
                     "type": [item_type(x) for x in pr.get("type", [])],
-                    "order": [item_order(x) for x in pr.get("order", [])]}
+                    "order": [item_order(x, names) for x in pr.get("order", [])]}
         role = [step(x, partner, f"{sid}-r{i}") for i, x in enumerate(sc.get("role", []))]
         test = [step(x, partner, f"{sid}-t{i}") for i, x in enumerate(sc.get("test", []))]
         texts = [s.get("es", "") for s in role + test] + [s.get("model", "") for s in role + test] + \
-                [i["s"] for i in practice["choice"] + practice["type"]] + [" ".join(i["w"]) for i in practice["order"]]
+                [i["s"] for i in practice["choice"] + practice["type"]] + [i["es"] for i in practice["order"]]
         out.append({
             "id": f"{cl}-S{n}", "n": n, "slug": sc["slug"], "cluster": cl, "title": titles[n],
             "emoji": sc.get("emoji", ""), "can": sc["can"], "partner": partner,

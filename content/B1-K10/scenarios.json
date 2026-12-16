@@ -94,18 +94,20 @@
      ],
      "order": [
       {
+       "es": "Cuando llegué a la puerta de embarque, ya habían cerrado.",
        "w": [
-        "Cuando",
+        "cuando",
         "llegué",
         "a",
         "la",
         "puerta",
         "de",
-        "embarque,",
+        "embarque",
         "ya",
         "habían",
-        "cerrado."
+        "cerrado"
        ],
+       "end": ".",
        "de": "Als ich am Gate ankam, hatten sie schon geschlossen.",
        "code": "ORD",
        "tip": "Was vorher war → había/habían + Partizip."
@@ -328,14 +330,16 @@
      ],
      "order": [
       {
+       "es": "Me caí mientras bajaba la escalera.",
        "w": [
-        "Me",
+        "me",
         "caí",
         "mientras",
         "bajaba",
         "la",
-        "escalera."
+        "escalera"
        ],
+       "end": ".",
        "de": "Ich bin gestürzt, als ich die Treppe hinunterging.",
        "code": "ORD",
        "tip": "Handlung im Indefinido, Hintergrund im Imperfecto."
@@ -564,16 +568,18 @@
      ],
      "order": [
       {
+       "es": "¿Le puede decir que me devuelva la llamada?",
        "w": [
-        "¿Le",
+        "le",
         "puede",
         "decir",
         "que",
         "me",
         "devuelva",
         "la",
-        "llamada?"
+        "llamada"
        ],
+       "end": "?",
        "de": "Können Sie ihm ausrichten, dass er mich zurückruft?",
        "code": "ORD",
        "tip": "decir que + Subjuntivo."

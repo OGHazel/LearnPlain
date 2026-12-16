@@ -94,12 +94,14 @@
      ],
      "order": [
       {
+       "es": "¿Dónde está el ascensor?",
        "w": [
-        "¿Dónde",
+        "dónde",
         "está",
         "el",
-        "ascensor?"
+        "ascensor"
        ],
+       "end": "?",
        "de": "Wo ist der Aufzug?",
        "code": "ORD",
        "tip": "Fragewort – Verb – Subjekt."
@@ -353,15 +355,17 @@
      ],
      "order": [
       {
+       "es": "Perdone, ¿dónde está la parada del autobús?",
        "w": [
-        "Perdone,",
-        "¿dónde",
+        "perdone",
+        "dónde",
         "está",
         "la",
         "parada",
         "del",
-        "autobús?"
+        "autobús"
        ],
+       "end": "?",
        "de": "Entschuldigung, wo ist die Bushaltestelle?",
        "code": "ORD",
        "tip": "Perdone zuerst, dann die Frage."
@@ -614,16 +618,18 @@
      ],
      "order": [
       {
+       "es": "Por la tarde descanso y leo un poco.",
        "w": [
-        "Por",
+        "por",
         "la",
         "tarde",
         "descanso",
         "y",
         "leo",
         "un",
-        "poco."
+        "poco"
        ],
+       "end": ".",
        "de": "Am Nachmittag ruhe ich mich aus und lese ein bisschen.",
        "code": "ORD",
        "tip": "Zeitangabe am Anfang ist ganz normal."

@@ -305,7 +305,7 @@ for ci, c in enumerate(clusters):
                     spanish += [it["s"]] + it["a"]
                     if it.get("code") not in CODES: E(where, f"unbekannter Code {it.get('code')}")
                 for it in u.get("order", []):
-                    spanish.append(" ".join(it["w"]))
+                    spanish.append(it.get("es") or " ".join(it["w"]))
                     if it.get("code") not in CODES: E(where, f"unbekannter Code {it.get('code')}")
                 for st in u.get("steps", []):
                     if "es" in st: spanish.append(st["es"])

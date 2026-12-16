@@ -94,8 +94,9 @@
      ],
      "order": [
       {
+       "es": "Estoy en contra de que se suban las cuotas.",
        "w": [
-        "Estoy",
+        "estoy",
         "en",
         "contra",
         "de",
@@ -103,8 +104,9 @@
         "se",
         "suban",
         "las",
-        "cuotas."
+        "cuotas"
        ],
+       "end": ".",
        "de": "Ich bin dagegen, dass die Beiträge erhöht werden.",
        "code": "ORD",
        "tip": "estar en contra de que + Subjuntivo."
@@ -315,8 +317,9 @@
      ],
      "order": [
       {
+       "es": "Te la recomiendo aunque el final es un poco triste.",
        "w": [
-        "Te",
+        "te",
         "la",
         "recomiendo",
         "aunque",
@@ -325,8 +328,9 @@
         "es",
         "un",
         "poco",
-        "triste."
+        "triste"
        ],
+       "end": ".",
        "de": "Ich empfehle sie dir, obwohl das Ende etwas traurig ist.",
        "code": "ORD",
        "tip": "aunque + Indikativ (Tatsache)."
@@ -530,16 +534,18 @@
      ],
      "order": [
       {
+       "es": "Desde la última actualización el ordenador se bloquea.",
        "w": [
-        "Desde",
+        "desde",
         "la",
         "última",
         "actualización",
         "el",
         "ordenador",
         "se",
-        "bloquea."
+        "bloquea"
        ],
+       "end": ".",
        "de": "Seit dem letzten Update hängt sich der Computer auf.",
        "code": "ORD",
        "tip": "desde + Zeitpunkt."
@@ -749,13 +755,15 @@
      ],
      "order": [
       {
+       "es": "Me mola mogollón este barrio.",
        "w": [
-        "Me",
+        "me",
         "mola",
         "mogollón",
         "este",
-        "barrio."
+        "barrio"
        ],
+       "end": ".",
        "de": "Dieses Viertel gefällt mir total.",
        "code": "ORD",
        "tip": "me mola + mogollón."
@@ -959,14 +967,16 @@
      ],
      "order": [
       {
+       "es": "Sería mejor que lo hablarais tranquilamente.",
        "w": [
-        "Sería",
+        "sería",
         "mejor",
         "que",
         "lo",
         "hablarais",
-        "tranquilamente."
+        "tranquilamente"
        ],
+       "end": ".",
        "de": "Es wäre besser, wenn ihr in Ruhe darüber reden würdet.",
        "code": "ORD",
        "tip": "sería mejor que + Imperf. Subj."

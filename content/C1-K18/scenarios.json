@@ -94,18 +94,20 @@
      ],
      "order": [
       {
+       "es": "No se trata de prohibir, sino de educar en valores.",
        "w": [
-        "No",
+        "no",
         "se",
         "trata",
         "de",
-        "prohibir,",
+        "prohibir",
         "sino",
         "de",
         "educar",
         "en",
-        "valores."
+        "valores"
        ],
+       "end": ".",
        "de": "Es geht nicht darum zu verbieten, sondern zu Werten zu erziehen.",
        "code": "ORD",
        "tip": "no se trata de …, sino de …"
@@ -311,8 +313,9 @@
      ],
      "order": [
       {
+       "es": "Me sorprendió que en Argentina se usara vos en vez de tú.",
        "w": [
-        "Me",
+        "me",
         "sorprendió",
         "que",
         "en",
@@ -323,8 +326,9 @@
         "en",
         "vez",
         "de",
-        "tú."
+        "tú"
        ],
+       "end": ".",
        "de": "Mich überraschte, dass man in Argentinien vos statt tú benutzt.",
        "code": "ORD",
        "tip": "sorprender que + Imperf. Subj."
@@ -536,14 +540,16 @@
      ],
      "order": [
       {
+       "es": "Ojalá hubiera leído antes esta novela.",
        "w": [
-        "Ojalá",
+        "ojalá",
         "hubiera",
         "leído",
         "antes",
         "esta",
-        "novela."
+        "novela"
        ],
+       "end": ".",
        "de": "Hätte ich diesen Roman doch früher gelesen.",
        "code": "ORD",
        "tip": "ojalá + Plusc. Subj."

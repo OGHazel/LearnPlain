@@ -94,8 +94,9 @@
      ],
      "order": [
       {
+       "es": "Mi hermano es alto y tiene los ojos verdes.",
        "w": [
-        "Mi",
+        "mi",
         "hermano",
         "es",
         "alto",
@@ -103,8 +104,9 @@
         "tiene",
         "los",
         "ojos",
-        "verdes."
+        "verdes"
        ],
+       "end": ".",
        "de": "Mein Bruder ist groß und hat grüne Augen.",
        "code": "ORD",
        "tip": "Augenfarbe mit tener: tiene los ojos …"
@@ -363,8 +365,9 @@
      ],
      "order": [
       {
+       "es": "En mi piso hay dos dormitorios y un balcón.",
        "w": [
-        "En",
+        "en",
         "mi",
         "piso",
         "hay",
@@ -372,8 +375,9 @@
         "dormitorios",
         "y",
         "un",
-        "balcón."
+        "balcón"
        ],
+       "end": ".",
        "de": "In meiner Wohnung gibt es zwei Schlafzimmer und einen Balkon.",
        "code": "ORD",
        "tip": "Mit hay: was es gibt, folgt dem Verb."
