@@ -125,6 +125,14 @@ only = [a for a in sys.argv[1:] if not a.startswith("--")]
 strict = "--strict" in sys.argv
 
 
+CODES = json.load(open(os.path.join(ROOT, "codes.json"), encoding="utf-8"))
+
+
+def norm_sp(s):
+    s = "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", s)).strip()
+
+
 PUZ_LEN = {"A1": (3, 6), "A2": (4, 8), "B1": (6, 10), "B2": (8, 14), "C1": (10, 18)}
 CLIT = ["me", "te", "se", "lo", "la", "le", "nos", "os", "los", "las", "les"]
 def clitic_ok(t):
@@ -279,6 +287,53 @@ for ci, c in enumerate(clusters):
                     elif tr.lower() not in known: W(where, f"Falle „{tr}“ ist unbekannt")
             for x in tk:
                 for o in form_owner.get(x, ()): use[o] += 1
+    # Szenarien: nur bekannte Wörter, gültige Codes, Musterantwort passt auf die Erkennungsmuster
+    scs = load(os.path.join(folder, "scenarios.json"))
+    if scs:
+        have = set()
+        for sc in scs.get("scenarios", []):
+            have.add(sc.get("n"))
+            for u in sc.get("units", []):
+                where = f"{cid}/S{sc.get('n')}/{u.get('kind')}{'-test' if u.get('test') else ''}"
+                spanish = []
+                for it in u.get("choice", []):
+                    spanish += [it["s"]] + it["o"]
+                    if not 0 <= it.get("a", -1) < len(it["o"]): E(where, f"Lösung zeigt auf keine Option: {it['s']}")
+                    if it.get("code") not in CODES: E(where, f"unbekannter Code {it.get('code')}")
+                for it in u.get("type", []):
+                    spanish += [it["s"]] + it["a"]
+                    if it.get("code") not in CODES: E(where, f"unbekannter Code {it.get('code')}")
+                for it in u.get("order", []):
+                    spanish.append(" ".join(it["w"]))
+                    if it.get("code") not in CODES: E(where, f"unbekannter Code {it.get('code')}")
+                for st in u.get("steps", []):
+                    if "es" in st: spanish.append(st["es"])
+                    if st.get("you") == "choice":
+                        oks = [o for o in st["o"] if o.get("ok")]
+                        if len(oks) != 1: E(where, f"„{st['q']}“: genau eine richtige Option nötig")
+                        for o in st["o"]:
+                            if not st.get("o_de"): spanish.append(o["t"])
+                            if not o.get("ok") and o.get("code") not in CODES: E(where, f"unbekannter Code {o.get('code')}")
+                    if st.get("you") == "type":
+                        spanish.append(st["model"])
+                        nm = norm_sp(st["model"])
+                        for rx in st.get("acc", []):
+                            try:
+                                if not re.search(rx, nm): E(where, f"Muster /{rx}/ passt nicht auf die Musterantwort „{st['model']}“")
+                            except re.error as ex: E(where, f"Muster /{rx}/ ungültig: {ex}")
+                        if not st.get("acc"): E(where, f"„{st['q']}“: keine Erkennungsmuster (acc)")
+                        if u.get("test") and st.get("hint") and False: pass
+                    if u.get("test") and st.get("you") == "choice": W(where, "Generalprobe sollte nur freie Antworten haben")
+                if check:
+                    unk = set()
+                    for t in spanish:
+                        t = re.sub(r"\([^)]*\)", " ", t).replace("___", " ")
+                        unk |= {x for x in tokens(t) if x not in known and x not in names and not clitic_ok(x)}
+                    if unk: E(where, f"unbekannte Wörter: {', '.join(sorted(unk))}")
+                for t in spanish:
+                    for x in tokens(t):
+                        for o in form_owner.get(x, ()): use[o] += 1
+        if check and scen_ok - have: W(cid, f"Szenarien ohne Ausarbeitung: {sorted(scen_ok - have)}")
     if check:
         unused = [w["id"] for w in words if use[w["id"]] == 0]
         if unused: W(cid, f"{len(unused)} Wörter kommen in keinem Text vor (müssen dann in Aufgaben auftauchen): {', '.join(unused[:25])}{' …' if len(unused) > 25 else ''}")
