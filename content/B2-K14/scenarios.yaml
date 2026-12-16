@@ -1,0 +1,190 @@
+scenarios:
+  - n: 42
+    slug: konflikt-team
+    emoji: "⚡"
+    can: Ich kann einen Konflikt im Team ansprechen, Kritik sachlich äußern und eine Lösung vorschlagen.
+    partner: "👨 Colega"
+    practice:
+      choice:
+        - "Me molesta que siempre ___ tarde a las reuniones. | llegues / llegas | 0 | MOD | Gefühl + que → Subjuntivo."
+        - "No es que no ___ tu trabajo, pero… | valore / valoro | 0 | MOD | no es que + Subjuntivo."
+        - "Habría sido mejor que me lo ___ antes. | dijeras / dices | 0 | MOD | habría sido mejor que + Imperf. Subj."
+        - "Creo que hay un ___. | malentendido / malentendidos | 0 | LEX | el malentendido = das Missverständnis."
+      type:
+        - "Tenemos mucha ___ de trabajo. (Last) | Last | carga | LEX | la carga de trabajo = die Arbeitslast"
+        - "Te pido ___ si te he molestado. (Entschuldigung) | Entschuldigung | disculpas | LEX | pedir disculpas"
+      order:
+        - "No es que no crea en ti, pero necesito más información. | Es ist nicht so, dass ich nicht an dich glaube, aber ich brauche mehr Informationen. | ORD | no es que + Subjuntivo, pero …"
+    role:
+      - say: "¿Querías hablar conmigo? | Wolltest du mit mir reden?"
+      - type: Sag, dass du über den Bericht von gestern reden möchtest.
+        acc: ["informe"]
+        model: Sí, quería hablar del informe de ayer.
+        hint: der Bericht = el informe
+      - say: "¿Qué le pasa al informe? | Was ist mit dem Bericht?"
+      - choice: Sag sachlich, dass es dich stört, dass er ihn ohne deine Daten geschickt hat.
+        o:
+          - "+Me molesta que lo enviaras sin mis datos."
+          - "Me molesta que lo enviaste sin mis datos. | Gefühl + que → Subjuntivo: enviaras. | MOD"
+          - "Me molesto que lo enviaras sin mis datos. | molestar wie gustar: me molesta. | PRO"
+      - say: "Bueno, el jefe lo quería ya y tú no estabas. | Naja, der Chef wollte ihn sofort und du warst nicht da."
+      - type: Sag, dass es besser gewesen wäre, wenn er dich angerufen hätte.
+        acc: ["mejor", "llamado|llamaras|llamases"]
+        model: Habría sido mejor que me hubieras llamado.
+        hint: habría sido mejor que …
+      - say: "Tienes razón. Lo siento. | Du hast recht. Tut mir leid."
+      - type: Schlag vor, dass ihr die Aufgaben künftig besser verteilt.
+        acc: ["repart"]
+        model: Propongo que repartamos mejor las tareas.
+        hint: verteilen = repartir
+    test:
+      - say: "Te veo un poco tenso. ¿Todo bien? | Du wirkst angespannt. Alles gut?"
+      - type: Sag, dass du zu viel Arbeit hast und erschöpft bist.
+        acc: ["trabajo", "agotado|cansado"]
+        model: Tengo mucha carga de trabajo y estoy agotado.
+      - type: Sag, dass es nicht so ist, dass du nicht arbeiten willst, aber du Hilfe brauchst.
+        acc: ["no es que", "ayuda"]
+        model: No es que no quiera trabajar, pero necesito ayuda.
+
+  - n: 43
+    slug: vorstellungsgespraech
+    emoji: "👔"
+    can: Ich kann mich in einem Vorstellungsgespräch präsentieren, Stärken und Schwächen nennen und Fragen stellen.
+    partner: "👩 Entrevistadora"
+    practice:
+      choice:
+        - "Busco un puesto en el que ___ aprender. | pueda / puedo | 0 | MOD | Relativsatz mit gesuchtem Merkmal → Subjuntivo."
+        - "Llevo cinco años ___ en ventas. | trabajando / trabajar | 0 | PER | llevar + Zeit + Gerundio."
+        - "Mi punto ___ es la impaciencia. | débil / débiles | 0 | KON | Singular: débil."
+        - "Domino el inglés y ___ un nivel alto de español. | tengo / soy | 0 | SE | tener un nivel."
+      type:
+        - "Me gustaría ___ a este puesto. (mich bewerben) | mich bewerben | presentarme | LEX | presentarse a = sich bewerben"
+        - "Hice unas ___ en una empresa alemana. (Praktikum) | Praktikum | prácticas | LEX | las prácticas = das Praktikum"
+      order:
+        - "Busco una empresa en la que pueda crecer. | Ich suche ein Unternehmen, in dem ich wachsen kann. | ORD | en la que + Subjuntivo."
+    role:
+      - say: "Háblenos un poco de su trayectoria. | Erzählen Sie uns etwas über Ihren Werdegang."
+      - type: Sag, dass du seit fünf Jahren als Ingenieur arbeitest.
+        acc: ["ingeniero", "cinco anos"]
+        model: Llevo cinco años trabajando como ingeniero.
+        hint: llevar + Zeit + Gerundio
+      - say: "¿Por qué quiere cambiar de empresa? | Warum wollen Sie das Unternehmen wechseln?"
+      - choice: Sag, dass du eine Stelle suchst, in der du mehr Verantwortung übernehmen kannst.
+        o:
+          - "+Busco un puesto en el que pueda tener más responsabilidad."
+          - "Busco un puesto en el que puedo tener más responsabilidad. | gesuchtes Merkmal → Subjuntivo: pueda. | MOD"
+          - "Busco un puesto en lo que pueda tener más responsabilidad. | el puesto → en el que. | PRO"
+      - say: "¿Cuáles son sus puntos fuertes? | Was sind Ihre Stärken?"
+      - type: Nenn Teamarbeit und Organisation.
+        acc: ["equipo", "organiz"]
+        model: Sé trabajar en equipo y soy muy organizado.
+        hint: im Team = en equipo
+      - say: "¿Y un punto débil? | Und eine Schwäche?"
+      - type: Nenn Ungeduld als Schwäche und sag, dass du daran arbeitest.
+        acc: ["impaciencia"]
+        model: Mi punto débil es la impaciencia, pero estoy trabajando para mejorar.
+        hint: Ungeduld = la impaciencia
+    test:
+      - say: "¿Qué nivel de idiomas tiene? | Welches Sprachniveau haben Sie?"
+      - type: Sag, dass du Englisch fließend sprichst und gut Spanisch.
+        acc: ["ingles", "espanol"]
+        model: Domino el inglés y tengo un buen nivel de español.
+      - say: "¿Tiene preguntas para nosotros? | Haben Sie Fragen an uns?"
+      - type: Frag, wie das Team aussieht, in dem du arbeiten würdest.
+        acc: ["equipo"]
+        model: ¿Cómo es el equipo en el que trabajaría?
+
+  - n: 44
+    slug: elternabend
+    emoji: "🏫"
+    can: Ich kann mit Lehrkräften über die Leistungen eines Kindes sprechen und Unterstützung vereinbaren.
+    partner: "👩 Tutora"
+    practice:
+      choice:
+        - "Es necesario que Max ___ más en clase. | participe / participa | 0 | MOD | es necesario que + Subjuntivo."
+        - "Ha faltado a clase ___ estaba enfermo. | porque / por | 0 | KON | Grund mit Satz → porque."
+        - "Le sugiero que ___ menos actividades extraescolares. | haga / hace | 0 | MOD | sugerir que + Subjuntivo."
+        - "Sus calificaciones ___ mejorado. | han / ha | 0 | KON | las calificaciones → Plural: han."
+      type:
+        - "Tengo que ___ la falta de ayer. (entschuldigen) | entschuldigen | justificar | LEX | justificar la falta"
+        - "Pedimos una ___ con la tutora. (Sprechstunde) | Sprechstunde | tutoría | LEX | la tutoría"
+      order:
+        - "Me preocupa que mi hijo no haga los deberes. | Mich beunruhigt, dass mein Sohn die Hausaufgaben nicht macht. | ORD | preocupar que + Subjuntivo."
+    role:
+      - say: "Gracias por venir. Quería hablar del rendimiento de Max. | Danke fürs Kommen. Ich wollte über Max' Leistungen sprechen."
+      - type: Frag, ob es Probleme gibt.
+        acc: ["problema"]
+        model: ¿Hay problemas?
+        hint: Problem = el problema
+      - say: "En inglés va bien, pero en lengua le cuesta. | In Englisch läuft es gut, aber in Sprache tut er sich schwer."
+      - choice: Sag, dass es dich beunruhigt, dass er nicht genug liest.
+        o:
+          - "+Me preocupa que no lea lo suficiente."
+          - "Me preocupa que no lee lo suficiente. | Gefühl + que → Subjuntivo: lea. | MOD"
+          - "Me preocupo que no lea lo suficiente. | preocupar wie gustar: me preocupa. | PRO"
+      - say: "Le sugiero que lea veinte minutos cada día. | Ich schlage vor, dass er jeden Tag zwanzig Minuten liest."
+      - type: Frag, ob die Schule Nachhilfe anbietet.
+        acc: ["refuerzo|clases|apoyo"]
+        model: ¿El colegio ofrece clases de refuerzo?
+        hint: Nachhilfe = clases de refuerzo
+      - type: Sag, dass ihr zu Hause mit ihm lesen werdet.
+        acc: ["casa", "leer|leeremos"]
+        model: En casa vamos a leer con él.
+        hint: zu Hause = en casa
+    test:
+      - say: "Max faltó el lunes. | Max hat am Montag gefehlt."
+      - type: Sag, dass er krank war und du die Fehlzeit entschuldigen möchtest.
+        acc: ["enfermo", "justificar"]
+        model: Estaba enfermo. Quiero justificar la falta.
+      - type: Bitte um eine Sprechstunde nächste Woche.
+        acc: ["tutoria|reunion"]
+        model: ¿Podemos tener una tutoría la semana que viene?
+
+  - n: 48
+    slug: online-kauf
+    emoji: "📦"
+    can: Ich kann bei Online-Käufen meine Verbraucherrechte durchsetzen und mit dem Kundenservice verhandeln.
+    partner: "👨 Atención al cliente"
+    practice:
+      choice:
+        - "Según la ley, tengo catorce días para ___. | desistir / desisto | 0 | PER | para + Infinitiv."
+        - "Exijo que me ___ el importe. | devuelvan / devuelven | 0 | MOD | exigir que + Subjuntivo."
+        - "El paquete nunca ___ entregado. | fue / estuvo | 0 | SE | Passiv: ser + Partizip."
+        - "La publicidad era ___. | engañosa / engañoso | 0 | KON | la publicidad → engañosa."
+      type:
+        - "Tengo derecho de ___. (Widerruf) | Widerruf | desistimiento | LEX | el derecho de desistimiento"
+        - "Los gastos de ___ corren por su cuenta. (Versand) | Versand | envío | LEX | los gastos de envío"
+      order:
+        - "Exijo que me devuelvan el dinero en un plazo de catorce días. | Ich verlange, dass Sie mir das Geld innerhalb von vierzehn Tagen zurückzahlen. | ORD | exigir que + Subjuntivo."
+    role:
+      - say: "Servicio posventa, dígame. | Kundendienst, ich höre."
+      - type: Sag, dass du vor zwei Wochen etwas bestellt hast und es nie angekommen ist.
+        acc: ["hace dos semanas", "llego|llegado"]
+        model: Hice un pedido hace dos semanas y nunca llegó.
+        hint: es kam nie an = nunca llegó
+      - say: "Según el transportista, fue entregado el martes. | Laut Spediteur wurde es am Dienstag zugestellt."
+      - choice: Widersprich und verlange einen Lieferschein mit Unterschrift.
+        o:
+          - "+No es verdad. Exijo que me enseñen el albarán firmado."
+          - "No es verdad. Exijo que me enseñan el albarán firmado. | exigir que + Subjuntivo: enseñen. | MOD"
+          - "No es verdad. Exijo que me enseñen la albarán. | el albarán (maskulin). | GEN"
+      - say: "Lo comprobaremos. ¿Desea otro envío o el reembolso? | Wir prüfen das. Möchten Sie eine neue Sendung oder die Erstattung?"
+      - type: Sag, dass du lieber die Erstattung möchtest.
+        acc: ["reembolso"]
+        model: Prefiero el reembolso.
+        hint: lieber = prefiero
+      - type: Sag, dass du sonst eine Beschwerde einreichst.
+        acc: ["reclamacion"]
+        model: Si no, presentaré una reclamación.
+        hint: sonst = si no
+    test:
+      - type: Sag, dass das Produkt nicht der Beschreibung entspricht.
+        acc: ["descripcion"]
+        model: El producto no corresponde a la descripción.
+      - say: "¿Qué quiere hacer? | Was möchten Sie tun?"
+      - type: Sag, dass du vom Kauf zurücktreten willst.
+        acc: ["desistir|devolver"]
+        model: Quiero desistir de la compra.
+      - type: Frag, wer die Rücksendekosten zahlt.
+        acc: ["quien paga", "envio|devolucion"]
+        model: ¿Quién paga los gastos de envío de la devolución?
