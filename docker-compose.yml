@@ -1,7 +1,8 @@
 # Lernapp Spanisch: vier Dienste, kein Loadbalancer.
 #   db       PostgreSQL 16 (Daten + Django-Cache-Tabelle)
 #   backend  Django + Django Ninja (API, Admin, Import, Audio-Rendering)
-#   speech   Aussprache-Dienst (wav2vec2 auf der GPU)
+#   speech   Aussprache-Dienst (wav2vec2, Whisper), optional: nur mit --profile speech
+#            Standard CPU; mit NVIDIA-Karte zusätzlich -f docker-compose.gpu.yml
 #   frontend Next.js (einziger Port nach außen: 3000)
 services:
   db:
@@ -36,18 +37,12 @@ services:
 
   speech:
     build: ./speech
+    profiles: ["speech"]
     environment:
       PRON_MODEL: facebook/wav2vec2-xlsr-53-espeak-cv-ft
       HF_HOME: /models
     volumes:
       - hfcache:/models
-    deploy:
-      resources:
-        reservations:
-          devices:
-            - driver: nvidia
-              count: 1
-              capabilities: [gpu]
     restart: unless-stopped
 
   frontend:
