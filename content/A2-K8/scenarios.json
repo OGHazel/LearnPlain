@@ -44,10 +44,10 @@
       {
        "s": "La tarjeta SIM no funciona. ¿Puede comprobar___?",
        "o": [
-        "la",
-        "lo"
+        "lo",
+        "la"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PRO",
        "why": "la tarjeta → la."
       },
@@ -64,10 +64,10 @@
       {
        "s": "Es la tarifa ___ más me gusta.",
        "o": [
-        "que",
-        "quien"
+        "quien",
+        "que"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PRO",
        "why": "Relativsatz für Dinge: que."
       }
@@ -121,8 +121,8 @@
        "you": "type",
        "q": "Sag, dass du eine SIM-Karte mit Daten brauchst.",
        "acc": [
-        "sim",
-        "datos"
+        "(?<!\\w)(?:sim)(?!\\w)",
+        "(?<!\\w)(?:datos)(?!\\w)"
        ],
        "model": "Necesito una tarjeta SIM con datos.",
        "hint": "Daten = los datos"
@@ -136,7 +136,7 @@
        "you": "type",
        "q": "Frag, ob es ohne Vertragsbindung ist.",
        "acc": [
-        "permanencia"
+        "(?<!\\w)(?:permanencia)(?!\\w)"
        ],
        "model": "¿Es sin permanencia?",
        "hint": "ohne Bindung = sin permanencia"
@@ -151,10 +151,6 @@
        "q": "Du nimmst ihn.",
        "o": [
         {
-         "t": "Sí, la quiero.",
-         "ok": true
-        },
-        {
          "t": "Sí, lo quiero.",
          "fb": "la tarifa → la.",
          "code": "PRO"
@@ -163,6 +159,10 @@
          "t": "Sí, le quiero.",
          "fb": "Für Dinge: lo/la, nicht le.",
          "code": "PRO"
+        },
+        {
+         "t": "Sí, la quiero.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -176,7 +176,8 @@
        "you": "type",
        "q": "Erkläre, dass das Internet sehr langsam ist.",
        "acc": [
-        "lent"
+        "(?<!\\w)(?:internet)(?!\\w)",
+        "(?<!\\w)(?:lent\\w*)(?!\\w)"
        ],
        "model": "El internet va muy lento.",
        "hint": "langsam = lento"
@@ -190,7 +191,7 @@
        "you": "type",
        "q": "Gib es ihm.",
        "acc": [
-        "aqui"
+        "(?<!\\w)(?:aqui)(?!\\w)"
        ],
        "model": "Sí, aquí lo tiene.",
        "hint": "hier haben Sie es = aquí lo tiene"
@@ -206,7 +207,7 @@
        "you": "type",
        "q": "Sag, dass du den Tarif wechseln möchtest.",
        "acc": [
-        "tarifa"
+        "(?<!\\w)(?:tarifa)(?!\\w)"
        ],
        "model": "Quiero cambiar de tarifa.",
        "hint": ""
@@ -220,7 +221,7 @@
        "you": "type",
        "q": "Sag, dass du unbegrenzte Daten möchtest.",
        "acc": [
-        "ilimitad"
+        "(?<!\\w)(?:ilimitad\\w*)(?!\\w)"
        ],
        "model": "Datos ilimitados, por favor.",
        "hint": ""
@@ -234,7 +235,8 @@
        "you": "type",
        "q": "Frag, ob du jederzeit kündigen kannst.",
        "acc": [
-        "baja"
+        "(?<!\\w)(?:baja)(?!\\w)",
+        "(?<!\\w)(?:cuando|siempre)(?!\\w)"
        ],
        "model": "¿Puedo darme de baja cuando quiera?",
        "hint": ""
@@ -364,8 +366,8 @@
        "you": "type",
        "q": "Sag, dass du ein Paket nach Deutschland schicken willst.",
        "acc": [
-        "paquete",
-        "alemania"
+        "(?<!\\w)(?:paquete)(?!\\w)",
+        "(?<!\\w)(?:alemania)(?!\\w)"
        ],
        "model": "Quiero enviar un paquete a Alemania.",
        "hint": "schicken = enviar"
@@ -380,8 +382,9 @@
        "q": "Du möchtest es per Express schicken.",
        "o": [
         {
-         "t": "Urgente, por favor.",
-         "ok": true
+         "t": "Nacional, por favor.",
+         "fb": "nacional = Inland. Express = urgente.",
+         "code": "LEX"
         },
         {
          "t": "Internacional, por favor.",
@@ -389,9 +392,8 @@
          "code": "LEX"
         },
         {
-         "t": "Nacional, por favor.",
-         "fb": "nacional = Inland. Express = urgente.",
-         "code": "LEX"
+         "t": "Urgente, por favor.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -405,8 +407,8 @@
        "you": "type",
        "q": "Sag ja und frag, wann es ankommt.",
        "acc": [
-        "cuando",
-        "lleg"
+        "(?<!\\w)(?:cuando)(?!\\w)",
+        "(?<!\\w)(?:lleg\\w*)(?!\\w)"
        ],
        "model": "Sí. ¿Cuándo llega?",
        "hint": "Wann kommt es an? = ¿Cuándo llega?"
@@ -420,8 +422,8 @@
        "you": "type",
        "q": "Sag, dass du außerdem ein Paket abholen möchtest und den Abholschein hast.",
        "acc": [
-        "recoger",
-        "aviso"
+        "(?<!\\w)(?:recoger)(?!\\w)",
+        "(?<!\\w)(?:aviso)(?!\\w)"
        ],
        "model": "También quiero recoger un paquete. Aquí tengo el aviso.",
        "hint": "der Abholschein = el aviso"
@@ -437,7 +439,7 @@
        "you": "type",
        "q": "Sag, dass du einen Brief einschreiben lassen willst.",
        "acc": [
-        "certificad"
+        "(?<!\\w)(?:certificad\\w*)(?!\\w)"
        ],
        "model": "Quiero enviar una carta certificada.",
        "hint": ""
@@ -451,7 +453,7 @@
        "you": "type",
        "q": "Sag, nach Berlin.",
        "acc": [
-        "berlin"
+        "(?<!\\w)(?:berlin)(?!\\w)"
        ],
        "model": "A Berlín, en Alemania.",
        "hint": ""
@@ -465,7 +467,7 @@
        "you": "type",
        "q": "Frag, ob du mit Karte zahlen kannst.",
        "acc": [
-        "tarjeta"
+        "(?<!\\w)(?:tarjeta)(?!\\w)"
        ],
        "model": "¿Puedo pagar con tarjeta?",
        "hint": ""
@@ -507,10 +509,10 @@
       {
        "s": "Quiero ___ el pelo.",
        "o": [
-        "cortarme",
-        "cortar me"
+        "cortar me",
+        "cortarme"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PRO",
        "why": "sich die Haare schneiden lassen = cortarse el pelo."
       },
@@ -537,10 +539,10 @@
       {
        "s": "Lo quiero ___ en la foto.",
        "o": [
-        "como",
-        "que"
+        "que",
+        "como"
        ],
-       "a": 0,
+       "a": 1,
        "code": "KON",
        "why": "wie auf dem Foto = como en la foto."
       }
@@ -597,8 +599,8 @@
        "you": "type",
        "q": "Sag, dass du dir die Haare schneiden lassen möchtest.",
        "acc": [
-        "cortar",
-        "pelo"
+        "(?<!\\w)(?:cortar\\w*)(?!\\w)",
+        "(?<!\\w)(?:pelo)(?!\\w)"
        ],
        "model": "Quiero cortarme el pelo.",
        "hint": "cortarse el pelo"
@@ -613,8 +615,9 @@
        "q": "Etwas kürzer, an den Seiten.",
        "o": [
         {
-         "t": "Un poco más corto a los lados.",
-         "ok": true
+         "t": "Un poco más largo a los lados.",
+         "fb": "kürzer = más corto.",
+         "code": "LEX"
         },
         {
          "t": "Un poco más corta a los lados.",
@@ -622,9 +625,8 @@
          "code": "KON"
         },
         {
-         "t": "Un poco más largo a los lados.",
-         "fb": "kürzer = más corto.",
-         "code": "LEX"
+         "t": "Un poco más corto a los lados.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -638,7 +640,7 @@
        "you": "type",
        "q": "Sag, oben nur die Spitzen.",
        "acc": [
-        "puntas"
+        "(?<!\\w)(?:puntas)(?!\\w)"
        ],
        "model": "Arriba solo las puntas.",
        "hint": "die Spitzen = las puntas"
@@ -652,7 +654,7 @@
        "you": "type",
        "q": "Sag ja, bitte.",
        "acc": [
-        "si"
+        "(?<!\\w)(?:si)(?!\\w)"
        ],
        "model": "Sí, por favor.",
        "hint": "ja = sí"
@@ -668,7 +670,7 @@
        "you": "type",
        "q": "Sag, dass du einen Termin beim Friseur hast.",
        "acc": [
-        "cita"
+        "(?<!\\w)(?:cita)(?!\\w)"
        ],
        "model": "Hola, tengo cita a las cinco.",
        "hint": ""
@@ -682,7 +684,7 @@
        "you": "type",
        "q": "Sag, dass du es wie auf dem Foto möchtest.",
        "acc": [
-        "como en la foto"
+        "(?<!\\w)(?:como en la foto)(?!\\w)"
        ],
        "model": "Lo quiero como en la foto.",
        "hint": ""
@@ -696,7 +698,7 @@
        "you": "type",
        "q": "Sag nein, hinten gleich wie vorher.",
        "acc": [
-        "igual"
+        "(?<!\\w)(?:igual)(?!\\w)"
        ],
        "model": "No, atrás igual que antes.",
        "hint": ""

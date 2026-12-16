@@ -64,10 +64,10 @@
       {
        "s": "Tendrá que ___ este formulario.",
        "o": [
-        "rellenar",
-        "rellena"
+        "rellena",
+        "rellenar"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "tener que + Infinitiv."
       }
@@ -122,8 +122,8 @@
        "you": "type",
        "q": "Sag, dass du einen Termin um zehn hast, für die Anmeldung.",
        "acc": [
-        "cita",
-        "empadron"
+        "(?<!\\w)(?:cita)(?!\\w)",
+        "(?<!\\w)(?:empadron\\w*)(?!\\w)"
        ],
        "model": "Sí, tengo cita a las diez para el empadronamiento.",
        "hint": "die Anmeldung = el empadronamiento"
@@ -138,17 +138,17 @@
        "q": "Du hast den Pass, aber den Mietvertrag vergessen.",
        "o": [
         {
+         "t": "Tengo el pasaporte, pero olvidaba el contrato.",
+         "fb": "Einmaliges Vergessen → he olvidado.",
+         "code": "TEM"
+        },
+        {
          "t": "Tengo el pasaporte, pero he olvidado el contrato.",
          "ok": true
         },
         {
          "t": "Tengo el pasaporte, pero olvido el contrato.",
          "fb": "olvido = ich vergesse (Gegenwart). Passiert ist es schon → he olvidado.",
-         "code": "TEM"
-        },
-        {
-         "t": "Tengo el pasaporte, pero olvidaba el contrato.",
-         "fb": "Einmaliges Vergessen → he olvidado.",
          "code": "TEM"
         }
        ],
@@ -163,8 +163,8 @@
        "you": "type",
        "q": "Frag höflich, ob du ihn per E-Mail schicken könntest.",
        "acc": [
-        "podria",
-        "correo"
+        "(?<!\\w)(?:podria)(?!\\w)",
+        "(?<!\\w)(?:correo)(?!\\w)"
        ],
        "model": "¿Podría enviarlo por correo electrónico?",
        "hint": "könnte ich … = ¿podría …?"
@@ -178,7 +178,7 @@
        "you": "type",
        "q": "Frag, wann der nächste freie Termin ist.",
        "acc": [
-        "proxim|cuando"
+        "(?<!\\w)(?:proxim|cuando)(?!\\w)"
        ],
        "model": "¿Cuándo sería la próxima cita libre?",
        "hint": "der nächste = el próximo / la próxima"
@@ -199,7 +199,7 @@
        "you": "type",
        "q": "Sag, dass du die Bescheinigung abholen möchtest.",
        "acc": [
-        "certificado"
+        "(?<!\\w)(?:certificado)(?!\\w)"
        ],
        "model": "Vengo a recoger el certificado.",
        "hint": ""
@@ -213,7 +213,7 @@
        "you": "type",
        "q": "Frag, ob du sie auch online bekommen könntest.",
        "acc": [
-        "podria|internet|online"
+        "(?<!\\w)(?:podria|internet|online)(?!\\w)"
        ],
        "model": "¿Podría recibirlo por internet?",
        "hint": ""
@@ -227,7 +227,7 @@
        "you": "type",
        "q": "Bedanke dich höflich.",
        "acc": [
-        "gracias"
+        "(?<!\\w)(?:gracias)(?!\\w)"
        ],
        "model": "Muchas gracias por su ayuda.",
        "hint": ""
@@ -279,10 +279,10 @@
       {
        "s": "¿Podría venir ___ antes posible?",
        "o": [
-        "lo",
-        "el"
+        "el",
+        "lo"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PRO",
        "why": "so schnell wie möglich = lo antes posible."
       },
@@ -354,7 +354,7 @@
        "you": "type",
        "q": "Sag dem Vermieter, dass es seit drei Tagen kein warmes Wasser gibt.",
        "acc": [
-        "agua caliente"
+        "(?<!\\w)(?:agua caliente)(?!\\w)"
        ],
        "model": "Hola, desde hace tres días no hay agua caliente.",
        "hint": "warmes Wasser = agua caliente"
@@ -394,7 +394,7 @@
        "you": "type",
        "q": "Sag, dass es lieber so schnell wie möglich sein sollte, am besten morgen.",
        "acc": [
-        "lo antes posible|manana"
+        "(?<!\\w)(?:lo antes posible|manana)(?!\\w)"
        ],
        "model": "Lo antes posible, mañana si puede.",
        "hint": "so schnell wie möglich = lo antes posible"
@@ -408,8 +408,8 @@
        "you": "type",
        "q": "Frag, wer die Reparatur bezahlt.",
        "acc": [
-        "quien",
-        "pag"
+        "(?<!\\w)(?:quien)(?!\\w)",
+        "(?<!\\w)(?:pag\\w*)(?!\\w)"
        ],
        "model": "¿Quién paga la reparación?",
        "hint": "wer = quién"
@@ -430,7 +430,7 @@
        "you": "type",
        "q": "Melde, dass die Waschbecken-Abfluss verstopft ist.",
        "acc": [
-        "atascad"
+        "(?<!\\w)(?:atascad\\w*)(?!\\w)"
        ],
        "model": "El lavabo está atascado.",
        "hint": ""
@@ -444,7 +444,7 @@
        "you": "type",
        "q": "Sag, seit gestern.",
        "acc": [
-        "ayer"
+        "(?<!\\w)(?:ayer)(?!\\w)"
        ],
        "model": "Desde ayer.",
        "hint": ""
@@ -458,8 +458,8 @@
        "you": "type",
        "q": "Frag, wann er kommen wird.",
        "acc": [
-        "cuando",
-        "vendra|viene"
+        "(?<!\\w)(?:cuando)(?!\\w)",
+        "(?<!\\w)(?:vendra|viene)(?!\\w)"
        ],
        "model": "¿Cuándo vendrá?",
        "hint": ""
@@ -473,7 +473,7 @@
        "you": "type",
        "q": "Sag höflich, dass es dir lieber früher wäre.",
        "acc": [
-        "antes"
+        "(?<!\\w)(?:antes)(?!\\w)"
        ],
        "model": "¿Podría ser antes, por favor?",
        "hint": ""
@@ -604,8 +604,8 @@
        "you": "type",
        "q": "Sag, dass du gern Informationen über den Konversationskurs hättest.",
        "acc": [
-        "gustaria",
-        "informacion"
+        "(?<!\\w)(?:gustaria)(?!\\w)",
+        "(?<!\\w)(?:informacion)(?!\\w)"
        ],
        "model": "Me gustaría tener información sobre el curso de conversación.",
        "hint": "ich hätte gern = me gustaría"
@@ -619,7 +619,7 @@
        "you": "type",
        "q": "Frag, wie lange der Kurs dauert.",
        "acc": [
-        "dura"
+        "(?<!\\w)(?:cuanto (tiempo )?dura|duracion)(?!\\w)"
        ],
        "model": "¿Cuánto dura el curso?",
        "hint": "dauern = durar"
@@ -634,13 +634,13 @@
        "q": "Frag, ob man ein Zertifikat bekommt.",
        "o": [
         {
-         "t": "¿Recibiré un diploma si apruebo?",
-         "ok": true
-        },
-        {
          "t": "¿Recibiría un diploma si apruebo?",
          "fb": "realer Fall → Futuro: recibiré.",
          "code": "TEM"
+        },
+        {
+         "t": "¿Recibiré un diploma si apruebo?",
+         "ok": true
         },
         {
          "t": "¿Recibo un diploma si apruebe?",
@@ -659,7 +659,7 @@
        "you": "type",
        "q": "Sag, dass du dich anmelden möchtest.",
        "acc": [
-        "inscrib|matricul"
+        "(?<!\\w)(?:inscrib\\w*|matricul\\w*)(?!\\w)"
        ],
        "model": "Entonces quiero inscribirme.",
        "hint": "sich anmelden = inscribirse"
@@ -675,7 +675,7 @@
        "you": "type",
        "q": "Frag, ob es einen Intensivkurs im Sommer gibt.",
        "acc": [
-        "intensivo"
+        "(?<!\\w)(?:intensivo)(?!\\w)"
        ],
        "model": "¿Hay un curso intensivo en verano?",
        "hint": ""
@@ -689,7 +689,7 @@
        "you": "type",
        "q": "Frag nach dem Preis.",
        "acc": [
-        "cuanto|precio"
+        "(?<!\\w)(?:cuanto|precio)(?!\\w)"
        ],
        "model": "¿Cuánto cuesta?",
        "hint": ""
@@ -703,7 +703,7 @@
        "you": "type",
        "q": "Sag, dass du es dir überlegen wirst.",
        "acc": [
-        "pensar|pensare"
+        "(?<!\\w)(?:pensar|pensare)(?!\\w)"
        ],
        "model": "Lo pensaré, gracias.",
        "hint": ""

@@ -298,6 +298,7 @@ for ci, c in enumerate(clusters):
                 spanish = []
                 for it in u.get("choice", []):
                     spanish += [it["s"]] + it["o"]
+                    if len(set(it["o"])) != len(it["o"]): E(where, f"doppelte Option: {it['s']}")
                     if not 0 <= it.get("a", -1) < len(it["o"]): E(where, f"Lösung zeigt auf keine Option: {it['s']}")
                     if it.get("code") not in CODES: E(where, f"unbekannter Code {it.get('code')}")
                 for it in u.get("type", []):
@@ -322,7 +323,9 @@ for ci, c in enumerate(clusters):
                                 if not re.search(rx, nm): E(where, f"Muster /{rx}/ passt nicht auf die Musterantwort „{st['model']}“")
                             except re.error as ex: E(where, f"Muster /{rx}/ ungültig: {ex}")
                         if not st.get("acc"): E(where, f"„{st['q']}“: keine Erkennungsmuster (acc)")
-                        if u.get("test") and st.get("hint") and False: pass
+                        alts = [x for r in st.get("acc", []) for x in re.sub(r"^\(\?<!\\w\)\(\?:|\)\(\?!\\w\)$", "", r).split("|")]
+                        if len(st.get("acc", [])) == 1 and alts and max(len(x) for x in alts) <= 3 and len(nm.split()) > 3:
+                            W(where, f"„{st['q']}“: nur ein kurzes Erkennungsmuster für eine längere Antwort")
                     if u.get("test") and st.get("you") == "choice": W(where, "Generalprobe sollte nur freie Antworten haben")
                 if check:
                     unk = set()

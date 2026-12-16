@@ -34,10 +34,10 @@
       {
        "s": "Estoy en contra de que ___ el parque.",
        "o": [
-        "cierren",
-        "cierran"
+        "cierran",
+        "cierren"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "estar en contra de que + Subjuntivo."
       },
@@ -125,7 +125,7 @@
        "you": "type",
        "q": "Melde dich zu Wort.",
        "acc": [
-        "palabra|quiero decir|me gustaria"
+        "(?<!\\w)(?:palabra|quiero decir|me gustaria)(?!\\w)"
        ],
        "model": "Sí, pido el turno de palabra.",
        "hint": "Wortmeldung = el turno de palabra"
@@ -135,10 +135,6 @@
        "q": "Sag, dass du dagegen bist, dass die Beiträge erhöht werden.",
        "o": [
         {
-         "t": "Estoy en contra de que se suban las cuotas.",
-         "ok": true
-        },
-        {
          "t": "Estoy en contra de que se suben las cuotas.",
          "fb": "en contra de que + Subjuntivo: suban.",
          "code": "MOD"
@@ -147,6 +143,10 @@
          "t": "Estoy en contra que se suban las cuotas.",
          "fb": "estar en contra de que.",
          "code": "PRE"
+        },
+        {
+         "t": "Estoy en contra de que se suban las cuotas.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -160,7 +160,7 @@
        "you": "type",
        "q": "Schlag vor, beim Rathaus einen Zuschuss zu beantragen.",
        "acc": [
-        "subvencion"
+        "(?<!\\w)(?:subvencion)(?!\\w)"
        ],
        "model": "Propongo que solicitemos una subvención al ayuntamiento.",
        "hint": "Zuschuss = la subvención"
@@ -174,8 +174,8 @@
        "you": "type",
        "q": "Sag, dass du dafür stimmst, sofern der Zuschuss beantragt wird.",
        "acc": [
-        "a favor",
-        "siempre que|si"
+        "(?<!\\w)(?:a favor)(?!\\w)",
+        "(?<!\\w)(?:siempre que|si)(?!\\w)"
        ],
        "model": "Voto a favor siempre que solicitemos la subvención.",
        "hint": "siempre que + Subjuntivo"
@@ -196,8 +196,8 @@
        "you": "type",
        "q": "Sag, dass du dafür bist, weil es die Sicherheit verbessert.",
        "acc": [
-        "a favor",
-        "seguridad"
+        "(?<!\\w)(?:a favor)(?!\\w)",
+        "(?<!\\w)(?:seguridad)(?!\\w)"
        ],
        "model": "Estoy a favor porque mejora la seguridad.",
        "hint": ""
@@ -211,8 +211,8 @@
        "you": "type",
        "q": "Räume ein, dass es ein Problem sein könnte, wenn es keine Parkplätze gibt.",
        "acc": [
-        "problema",
-        "aparcamiento|aparcar"
+        "(?<!\\w)(?:problema)(?!\\w)",
+        "(?<!\\w)(?:aparcamiento|aparcar)(?!\\w)"
        ],
        "model": "Puede ser un problema si no hay aparcamiento.",
        "hint": ""
@@ -254,10 +254,10 @@
       {
        "s": "Si hubieras visto el final, te ___ encantado.",
        "o": [
-        "habría",
-        "había"
+        "había",
+        "habría"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "irreale Vergangenheit: habría + Partizip."
       },
@@ -274,10 +274,10 @@
       {
        "s": "El protagonista ___ muy bien su papel.",
        "o": [
-        "interpreta",
-        "interpretan"
+        "interpretan",
+        "interpreta"
        ],
-       "a": 0,
+       "a": 1,
        "code": "KON",
        "why": "el protagonista → Singular."
       },
@@ -347,7 +347,7 @@
        "you": "type",
        "q": "Sag, dass du gerade eine Science-Fiction-Serie schaust.",
        "acc": [
-        "ciencia ficcion"
+        "(?<!\\w)(?:ciencia ficcion)(?!\\w)"
        ],
        "model": "Sí, estoy viendo una serie de ciencia ficción.",
        "hint": "estar + Gerundio"
@@ -361,8 +361,8 @@
        "you": "type",
        "q": "Fass zusammen – es geht um eine Gruppe, die in der Zukunft lebt.",
        "acc": [
-        "trata de|va de",
-        "futuro"
+        "(?<!\\w)(?:trata de|va de)(?!\\w)",
+        "(?<!\\w)(?:futuro)(?!\\w)"
        ],
        "model": "Trata de un grupo que vive en el futuro.",
        "hint": "handeln von = tratar de"
@@ -372,8 +372,9 @@
        "q": "Sag, dass die Handlung spannend ist, auch wenn die erste Staffel langsam ist.",
        "o": [
         {
-         "t": "La trama es emocionante, aunque la primera temporada es lenta.",
-         "ok": true
+         "t": "El trama es emocionante, aunque la primera temporada es lenta.",
+         "fb": "la trama (feminin).",
+         "code": "GEN"
         },
         {
          "t": "La trama es emocionante, aunque la primera temporada está lenta.",
@@ -381,9 +382,8 @@
          "code": "SE"
         },
         {
-         "t": "El trama es emocionante, aunque la primera temporada es lenta.",
-         "fb": "la trama (feminin).",
-         "code": "GEN"
+         "t": "La trama es emocionante, aunque la primera temporada es lenta.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -397,7 +397,7 @@
        "you": "type",
        "q": "Beruhige sie und empfiehl sie ihr in Originalversion.",
        "acc": [
-        "version original"
+        "(?<!\\w)(?:version original)(?!\\w)"
        ],
        "model": "Tranquila. Te la recomiendo en versión original.",
        "hint": "Originalversion = versión original"
@@ -418,7 +418,7 @@
        "you": "type",
        "q": "Sag, dass die Schauspieler gut waren, aber das Drehbuch schwach.",
        "acc": [
-        "guion"
+        "(?<!\\w)(?:guion)(?!\\w)"
        ],
        "model": "Los actores eran buenos, pero el guion era malo.",
        "hint": ""
@@ -427,8 +427,8 @@
        "you": "type",
        "q": "Sag, dass sie ihr gefallen hätte, wenn sie mitgekommen wäre.",
        "acc": [
-        "si hubieras|si hubieses",
-        "habria|hubiera"
+        "(?<!\\w)(?:si hubieras|si hubieses)(?!\\w)",
+        "(?<!\\w)(?:habria|hubiera)(?!\\w)"
        ],
        "model": "Si hubieras venido, te habría gustado.",
        "hint": ""
@@ -480,10 +480,10 @@
       {
        "s": "Le recomiendo que ___ el equipo.",
        "o": [
-        "reinicie",
-        "reinicia"
+        "reinicia",
+        "reinicie"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "recomendar que + Subjuntivo."
       },
@@ -500,10 +500,10 @@
       {
        "s": "No puedo ___ sesión.",
        "o": [
-        "iniciar",
-        "empezar"
+        "empezar",
+        "iniciar"
        ],
-       "a": 0,
+       "a": 1,
        "code": "LEX",
        "why": "iniciar sesión = sich anmelden."
       }
@@ -560,8 +560,8 @@
        "you": "type",
        "q": "Sag, dass sich dein Laptop seit dem Update ständig aufhängt.",
        "acc": [
-        "actualizacion",
-        "bloquea|cuelga"
+        "(?<!\\w)(?:actualizacion)(?!\\w)",
+        "(?<!\\w)(?:bloquea|cuelga)(?!\\w)"
        ],
        "model": "Desde la actualización mi portátil se bloquea todo el rato.",
        "hint": "sich aufhängen = bloquearse"
@@ -576,8 +576,9 @@
        "q": "Sag, dass eine Meldung erscheint, dass der Speicher voll ist.",
        "o": [
         {
-         "t": "Sí, me sale un mensaje de que la memoria está llena.",
-         "ok": true
+         "t": "Sí, me salgo un mensaje de que la memoria está llena.",
+         "fb": "salir wie gustar: me sale.",
+         "code": "PRO"
         },
         {
          "t": "Sí, me sale un mensaje de que la memoria es llena.",
@@ -585,9 +586,8 @@
          "code": "SE"
         },
         {
-         "t": "Sí, me salgo un mensaje de que la memoria está llena.",
-         "fb": "salir wie gustar: me sale.",
-         "code": "PRO"
+         "t": "Sí, me sale un mensaje de que la memoria está llena.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -601,8 +601,8 @@
        "you": "type",
        "q": "Frag, ob du dabei Daten verlieren kannst.",
        "acc": [
-        "perder",
-        "datos"
+        "(?<!\\w)(?:perder)(?!\\w)",
+        "(?<!\\w)(?:datos)(?!\\w)"
        ],
        "model": "¿Puedo perder datos?",
        "hint": "verlieren = perder"
@@ -616,7 +616,7 @@
        "you": "type",
        "q": "Frag, ob er per Fernzugriff helfen kann.",
        "acc": [
-        "acceso remoto"
+        "(?<!\\w)(?:acceso remoto)(?!\\w)"
        ],
        "model": "¿Me puede ayudar por acceso remoto?",
        "hint": "Fernzugriff = acceso remoto"
@@ -632,7 +632,7 @@
        "you": "type",
        "q": "Sag, dass du dich nicht anmelden kannst.",
        "acc": [
-        "iniciar sesion"
+        "(?<!\\w)(?:iniciar sesion)(?!\\w)"
        ],
        "model": "No puedo iniciar sesión.",
        "hint": ""
@@ -646,8 +646,8 @@
        "you": "type",
        "q": "Sag, dass du es zweimal neu gestartet hast und es immer noch nicht geht.",
        "acc": [
-        "reinici",
-        "dos veces"
+        "(?<!\\w)(?:reinici\\w*)(?!\\w)",
+        "(?<!\\w)(?:dos veces)(?!\\w)"
        ],
        "model": "Lo he reiniciado dos veces y sigue sin funcionar.",
        "hint": ""
@@ -689,10 +689,10 @@
       {
        "s": "Este bar ___ mogollón.",
        "o": [
-        "mola",
-        "mole"
+        "mole",
+        "mola"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "molar wie gustar: me mola, mola."
       },
@@ -719,10 +719,10 @@
       {
        "s": "El concierto fue ___.",
        "o": [
-        "alucinante",
-        "alucinantes"
+        "alucinantes",
+        "alucinante"
        ],
-       "a": 0,
+       "a": 1,
        "code": "KON",
        "why": "el concierto → Singular."
       }
@@ -776,7 +776,7 @@
        "you": "type",
        "q": "Frag locker, was geplant ist.",
        "acc": [
-        "que"
+        "(?<!\\w)(?:que (hay|plan|planes|pasa|hacemos))(?!\\w)"
        ],
        "model": "¿Qué hay?",
        "hint": "¿Qué hay? = Was ist los?"
@@ -791,13 +791,13 @@
        "q": "Sag umgangssprachlich, dass du total Lust hast.",
        "o": [
         {
-         "t": "¡Venga, me mola mogollón!",
-         "ok": true
-        },
-        {
          "t": "¡Venga, me molo mogollón!",
          "fb": "molar wie gustar: me mola.",
          "code": "PRO"
+        },
+        {
+         "t": "¡Venga, me mola mogollón!",
+         "ok": true
         },
         {
          "t": "¡Venga, estoy molando mogollón!",
@@ -816,7 +816,7 @@
        "you": "type",
        "q": "Frag, ob es Stress zwischen ihnen gibt.",
        "acc": [
-        "lio|movida|problema"
+        "(?<!\\w)(?:lio|movida|problema)(?!\\w)"
        ],
        "model": "¿Hay algún lío entre vosotros?",
        "hint": "Stress, Durcheinander = el lío"
@@ -842,7 +842,7 @@
        "you": "type",
        "q": "Sag, dass es der Hammer war.",
        "acc": [
-        "alucinante|flipante|guay"
+        "(?<!\\w)(?:alucinante|flipante|guay)(?!\\w)"
        ],
        "model": "Fue alucinante.",
        "hint": ""
@@ -856,8 +856,8 @@
        "you": "type",
        "q": "Lehne locker ab – ach was, du musst arbeiten.",
        "acc": [
-        "que va",
-        "curr|trabaj"
+        "(?<!\\w)(?:que va)(?!\\w)",
+        "(?<!\\w)(?:curr\\w*|trabaj\\w*)(?!\\w)"
        ],
        "model": "¡Qué va! Tengo que currar.",
        "hint": ""
@@ -899,10 +899,10 @@
       {
        "s": "Entiendo que ___ enfadada, pero escúchalo.",
        "o": [
-        "estés",
-        "estás"
+        "estás",
+        "estés"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "entiendo que (Verständnis) + Subjuntivo."
       },
@@ -919,20 +919,20 @@
       {
        "s": "Ponte en su ___.",
        "o": [
-        "lugar",
-        "sitio de"
+        "sitio de",
+        "lugar"
        ],
-       "a": 0,
+       "a": 1,
        "code": "LEX",
        "why": "ponerse en el lugar de alguien."
       },
       {
        "s": "Sería bueno que ___ los dos.",
        "o": [
-        "hablarais",
-        "habláis"
+        "habláis",
+        "hablarais"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "sería bueno que + Imperf. Subj."
       }
@@ -987,8 +987,8 @@
        "you": "type",
        "q": "Zeig Verständnis dafür, dass sie wütend ist.",
        "acc": [
-        "entiendo",
-        "enfadada"
+        "(?<!\\w)(?:entiendo)(?!\\w)",
+        "(?<!\\w)(?:enfadada)(?!\\w)"
        ],
        "model": "Entiendo que estés enfadada.",
        "hint": "entiendo que + Subjuntivo"
@@ -1023,7 +1023,7 @@
        "you": "type",
        "q": "Bitte sie, sich in seine Lage zu versetzen.",
        "acc": [
-        "lugar"
+        "(?<!\\w)(?:lugar)(?!\\w)"
        ],
        "model": "Intenta ponerte en su lugar.",
        "hint": "ponerse en el lugar de"
@@ -1032,7 +1032,7 @@
        "you": "type",
        "q": "Schlag vor, dass ihr beide in Ruhe redet.",
        "acc": [
-        "hablarais|hableis|hablar"
+        "(?<!\\w)(?:hablarais|hableis|hablar)(?!\\w)"
        ],
        "model": "Sería bueno que hablarais los dos tranquilamente.",
        "hint": "sería bueno que + Imperf. Subj."
@@ -1053,7 +1053,7 @@
        "you": "type",
        "q": "Rate ihr, ihm zu verzeihen.",
        "acc": [
-        "perdon"
+        "(?<!\\w)(?:perdon\\w*)(?!\\w)"
        ],
        "model": "Yo que tú, lo perdonaría.",
        "hint": ""
@@ -1062,7 +1062,7 @@
        "you": "type",
        "q": "Sag, dass es sich nicht lohnt, Groll zu hegen.",
        "acc": [
-        "rencor"
+        "(?<!\\w)(?:rencor)(?!\\w)"
        ],
        "model": "No vale la pena guardar rencor.",
        "hint": ""

@@ -18,7 +18,7 @@ scenarios:
     role:
       - say: "Buenos días. ¿Tiene cita previa? | Guten Tag. Haben Sie einen Termin?"
       - type: Sag, dass du einen Termin um zehn hast, für die Anmeldung.
-        acc: ["cita", "empadron"]
+        acc: ["cita", "empadron\\w*"]
         model: Sí, tengo cita a las diez para el empadronamiento.
         hint: die Anmeldung = el empadronamiento
       - say: "Muy bien. ¿Tiene el pasaporte y el contrato de alquiler? | Sehr gut. Haben Sie den Pass und den Mietvertrag?"
@@ -85,13 +85,13 @@ scenarios:
         hint: so schnell wie möglich = lo antes posible
       - say: "El técnico pasará mañana a las nueve. | Der Techniker kommt morgen um neun vorbei."
       - type: Frag, wer die Reparatur bezahlt.
-        acc: ["quien", "pag"]
+        acc: ["quien", "pag\\w*"]
         model: ¿Quién paga la reparación?
         hint: wer = quién
       - say: "Yo me hago cargo, no se preocupe. | Ich übernehme das, keine Sorge."
     test:
       - type: Melde, dass die Waschbecken-Abfluss verstopft ist.
-        acc: ["atascad"]
+        acc: ["atascad\\w*"]
         model: El lavabo está atascado.
       - say: "¿Desde cuándo? | Seit wann?"
       - type: Sag, seit gestern.
@@ -130,7 +130,7 @@ scenarios:
         hint: ich hätte gern = me gustaría
       - say: "Hay un grupo de tarde, dos días a la semana. | Es gibt eine Nachmittagsgruppe, zwei Tage pro Woche."
       - type: Frag, wie lange der Kurs dauert.
-        acc: ["dura"]
+        acc: ["cuanto (tiempo )?dura|duracion"]
         model: ¿Cuánto dura el curso?
         hint: dauern = durar
       - say: "Tres meses. Al final hay un examen oral. | Drei Monate. Am Ende gibt es eine mündliche Prüfung."
@@ -141,7 +141,7 @@ scenarios:
           - "¿Recibo un diploma si apruebe? | Nach si steht hier Indikativ: si apruebo. | MOD"
       - say: "Sí, claro. | Ja, natürlich."
       - type: Sag, dass du dich anmelden möchtest.
-        acc: ["inscrib|matricul"]
+        acc: ["inscrib\\w*|matricul\\w*"]
         model: Entonces quiero inscribirme.
         hint: sich anmelden = inscribirse
     test:

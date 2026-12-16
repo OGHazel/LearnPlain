@@ -44,10 +44,10 @@
       {
        "s": "Mi maleta no ___.",
        "o": [
-        "ha llegado",
-        "había llegar"
+        "había llegar",
+        "ha llegado"
        ],
-       "a": 0,
+       "a": 1,
        "code": "TEM",
        "why": "Ergebnis jetzt → Perfecto."
       },
@@ -55,11 +55,11 @@
        "s": "Me dijeron que ___ una huelga.",
        "o": [
         "había",
-        "hubo ayer"
+        "haya"
        ],
        "a": 0,
-       "code": "TEM",
-       "why": "Hintergrund → Imperfecto/Pluscuamperfecto."
+       "code": "MOD",
+       "why": "decir (Information) + Indikativ: había."
       },
       {
        "s": "Quiero ___ el reembolso.",
@@ -126,8 +126,8 @@
        "you": "type",
        "q": "Erkläre, dass dein Gepäck nicht angekommen ist.",
        "acc": [
-        "maleta|equipaje",
-        "llegado"
+        "(?<!\\w)(?:maleta|equipaje)(?!\\w)",
+        "(?<!\\w)(?:llegado)(?!\\w)"
        ],
        "model": "Mi maleta no ha llegado.",
        "hint": "ist nicht angekommen = no ha llegado"
@@ -142,8 +142,9 @@
        "q": "Erzähl, dass du schon am Gepäckband gewartet hattest.",
        "o": [
         {
-         "t": "Ya había esperado una hora en la recogida de equipajes.",
-         "ok": true
+         "t": "Ya habías esperado una hora en la recogida de equipajes.",
+         "fb": "habías = du hattest. Ich = había.",
+         "code": "PER"
         },
         {
          "t": "Ya he esperado una hora en la recogida de equipajes ayer.",
@@ -151,9 +152,8 @@
          "code": "TEM"
         },
         {
-         "t": "Ya habías esperado una hora en la recogida de equipajes.",
-         "fb": "habías = du hattest. Ich = había.",
-         "code": "PER"
+         "t": "Ya había esperado una hora en la recogida de equipajes.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -167,7 +167,7 @@
        "you": "type",
        "q": "Frag, ob sie ihn ins Hotel bringen können.",
        "acc": [
-        "hotel"
+        "(?<!\\w)(?:hotel)(?!\\w)"
        ],
        "model": "¿Pueden llevarla a mi hotel?",
        "hint": "bringen = llevar"
@@ -181,7 +181,7 @@
        "you": "type",
        "q": "Frag, ob du eine Entschädigung bekommst.",
        "acc": [
-        "indemnizacion|reembolso"
+        "(?<!\\w)(?:indemnizacion|reembolso)(?!\\w)"
        ],
        "model": "¿Me van a pagar una indemnización?",
        "hint": "Entschädigung = la indemnización"
@@ -197,7 +197,7 @@
        "you": "type",
        "q": "Sag, dass dein Flug gestrichen wurde.",
        "acc": [
-        "cancelad"
+        "(?<!\\w)(?:cancelad\\w*)(?!\\w)"
        ],
        "model": "Mi vuelo ha sido cancelado.",
        "hint": ""
@@ -211,8 +211,8 @@
        "you": "type",
        "q": "Frag, wann der nächste Flug geht.",
        "acc": [
-        "proximo|siguiente",
-        "vuelo"
+        "(?<!\\w)(?:proximo|siguiente)(?!\\w)",
+        "(?<!\\w)(?:vuelo)(?!\\w)"
        ],
        "model": "¿Cuándo sale el próximo vuelo?",
        "hint": ""
@@ -226,7 +226,7 @@
        "you": "type",
        "q": "Frag, ob du das Geld zurückbekommen kannst.",
        "acc": [
-        "reembolso|devolver"
+        "(?<!\\w)(?:reembolso|devolver)(?!\\w)"
        ],
        "model": "¿Puedo pedir el reembolso?",
        "hint": ""
@@ -278,30 +278,30 @@
       {
        "s": "Cuando me caí, ___ mucho.",
        "o": [
-        "llovía",
-        "llovió"
+        "llovió",
+        "llovía"
        ],
-       "a": 0,
+       "a": 1,
        "code": "TEM",
        "why": "Hintergrund → Imperfecto."
       },
       {
        "s": "Tengo un seguro ___ viaje.",
        "o": [
-        "de",
-        "para"
+        "para",
+        "de"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PRE",
        "why": "Reiseversicherung = seguro de viaje."
       },
       {
        "s": "Soy ___ a los gatos.",
        "o": [
-        "alérgico",
-        "alérgica"
+        "alérgica",
+        "alérgico"
        ],
-       "a": 0,
+       "a": 1,
        "code": "KON",
        "why": "Jonas → alérgico."
       }
@@ -356,8 +356,8 @@
        "you": "type",
        "q": "Erzähl, dass du beim Treppe-Hinuntergehen gestürzt bist.",
        "acc": [
-        "cai",
-        "escalera"
+        "(?<!\\w)(?:cai)(?!\\w)",
+        "(?<!\\w)(?:escalera)(?!\\w)"
        ],
        "model": "Me caí cuando bajaba la escalera.",
        "hint": "ich bin gestürzt = me caí"
@@ -372,8 +372,9 @@
        "q": "Der Fuß tut sehr weh, du kannst nicht gehen.",
        "o": [
         {
-         "t": "Sí, me duele mucho el pie y no puedo andar.",
-         "ok": true
+         "t": "Sí, estoy mucho el pie y no puedo andar.",
+         "fb": "Schmerzen → me duele.",
+         "code": "LEX"
         },
         {
          "t": "Sí, me duelen mucho el pie y no puedo andar.",
@@ -381,9 +382,8 @@
          "code": "PER"
         },
         {
-         "t": "Sí, estoy mucho el pie y no puedo andar.",
-         "fb": "Schmerzen → me duele.",
-         "code": "LEX"
+         "t": "Sí, me duele mucho el pie y no puedo andar.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -397,7 +397,8 @@
        "you": "type",
        "q": "Sag, dass du keine Allergien hast.",
        "acc": [
-        "no"
+        "(?<!\\w)(?:alergi\\w*|alergic\\w*)(?!\\w)",
+        "(?<!\\w)(?:no|ninguna)(?!\\w)"
        ],
        "model": "No, no soy alérgico a nada.",
        "hint": "gegen nichts = a nada"
@@ -411,7 +412,7 @@
        "you": "type",
        "q": "Sag, dass du eine Reiseversicherung hast, und gib die Police.",
        "acc": [
-        "seguro de viaje"
+        "(?<!\\w)(?:seguro de viaje)(?!\\w)"
        ],
        "model": "Sí, tengo un seguro de viaje. Aquí tiene la póliza.",
        "hint": "die Police = la póliza"
@@ -432,7 +433,7 @@
        "you": "type",
        "q": "Sag, dass du einen Unfall mit dem Auto hattest.",
        "acc": [
-        "accidente"
+        "(?<!\\w)(?:accidente)(?!\\w)"
        ],
        "model": "He tenido un accidente con el coche.",
        "hint": ""
@@ -446,7 +447,7 @@
        "you": "type",
        "q": "Sag, dass dir der Arm wehtut.",
        "acc": [
-        "brazo"
+        "(?<!\\w)(?:brazo)(?!\\w)"
        ],
        "model": "Me duele el brazo.",
        "hint": ""
@@ -460,7 +461,8 @@
        "you": "type",
        "q": "Frag, wann du nach Hause darfst.",
        "acc": [
-        "alta|casa"
+        "(?<!\\w)(?:cuando)(?!\\w)",
+        "(?<!\\w)(?:alta|casa)(?!\\w)"
        ],
        "model": "¿Cuándo me dan de alta?",
        "hint": ""
@@ -532,10 +534,10 @@
       {
        "s": "Perdone, no se ___ bien.",
        "o": [
-        "oye",
-        "oyen"
+        "oyen",
+        "oye"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "Unpersönlich: no se oye."
       }
@@ -592,7 +594,7 @@
        "you": "type",
        "q": "Frag, ob du mit Frau García sprechen kannst.",
        "acc": [
-        "hablar con"
+        "(?<!\\w)(?:hablar con)(?!\\w)"
        ],
        "model": "Hola, ¿puedo hablar con la señora García?",
        "hint": "sprechen mit = hablar con"
@@ -606,7 +608,7 @@
        "you": "type",
        "q": "Sag deinen Namen.",
        "acc": [
-        "jonas"
+        "(?<!\\w)(?:jonas)(?!\\w)"
        ],
        "model": "De parte de Jonas.",
        "hint": "de parte de …"
@@ -616,13 +618,13 @@
        "q": "Bitte darum, dass sie dich zurückruft.",
        "o": [
         {
-         "t": "¿Puede decirle que me llame, por favor?",
-         "ok": true
-        },
-        {
          "t": "¿Puede decirle que me llama, por favor?",
          "fb": "Bitte → Subjuntivo: que me llame.",
          "code": "MOD"
+        },
+        {
+         "t": "¿Puede decirle que me llame, por favor?",
+         "ok": true
         },
         {
          "t": "¿Puede decirle me llamar, por favor?",
@@ -641,8 +643,8 @@
        "you": "type",
        "q": "Sag, dass du die Besprechung von morgen verschieben musst.",
        "acc": [
-        "aplazar|cambiar|mover",
-        "reunion"
+        "(?<!\\w)(?:aplazar|cambiar|mover)(?!\\w)",
+        "(?<!\\w)(?:reunion)(?!\\w)"
        ],
        "model": "Sí, tengo que aplazar la reunión de mañana.",
        "hint": "verschieben = aplazar"
@@ -668,7 +670,7 @@
        "you": "type",
        "q": "Sag, dass die Verbindung schlecht ist.",
        "acc": [
-        "oye|corta"
+        "(?<!\\w)(?:oye|corta)(?!\\w)"
        ],
        "model": "Perdone, no se oye bien.",
        "hint": ""
@@ -682,7 +684,7 @@
        "you": "type",
        "q": "Bitte, eine Nachricht für Herrn García zu hinterlassen.",
        "acc": [
-        "recado|mensaje"
+        "(?<!\\w)(?:recado|mensaje)(?!\\w)"
        ],
        "model": "Sí. ¿Puedo dejar un recado para el señor García?",
        "hint": ""
@@ -696,7 +698,7 @@
        "you": "type",
        "q": "Sag, dass du dich verspätest und um fünf kommst.",
        "acc": [
-        "tarde|cinco"
+        "(?<!\\w)(?:tarde|cinco)(?!\\w)"
        ],
        "model": "Que llego tarde, a las cinco.",
        "hint": ""

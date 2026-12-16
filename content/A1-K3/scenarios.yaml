@@ -57,7 +57,7 @@ scenarios:
         model: Vive con sus padres en Berlín.
       - say: "¿Os lleváis bien? | Versteht ihr euch gut?"
       - type: Sag, dass ihr euch sehr gut versteht.
-        acc: ["bien"]
+        acc: ["llevamos", "bien"]
         model: Sí, nos llevamos muy bien.
 
   - n: 8
@@ -100,7 +100,7 @@ scenarios:
         hint: teuer = caro, günstig = barato
       - say: "¿Vives solo? | Wohnst du allein?"
       - type: Sag, dass du die Wohnung mit einem Mitbewohner teilst.
-        acc: ["compart"]
+        acc: ["compart\\w*"]
         model: No, comparto el piso con un compañero.
         hint: teilen = compartir
     test:
@@ -114,7 +114,7 @@ scenarios:
         model: Es grande y cómodo.
       - say: "¿Qué hay en el salón? | Was gibt es im Wohnzimmer?"
       - type: Nenne zwei Möbel.
-        acc: ["hay"]
+        acc: ["(sofa|mesa|cama|silla|armario|estanteria|sillon|escritorio).*(sofa|mesa|cama|silla|armario|estanteria|sillon|escritorio)"]
         model: Hay un sofá y una mesa.
       - say: "¿Es ruidoso? | Ist es laut?"
       - type: Sag, dass es ruhig ist.

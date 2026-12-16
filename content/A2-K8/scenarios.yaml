@@ -35,7 +35,7 @@ scenarios:
       - say: "Una semana después… | Eine Woche später …"
         who: "🕙"
       - type: Erkläre, dass das Internet sehr langsam ist.
-        acc: ["lent"]
+        acc: ["internet", "lent\\w*"]
         model: El internet va muy lento.
         hint: langsam = lento
       - say: "¿Puede enseñarme el móvil? | Können Sie mir das Handy zeigen?"
@@ -49,11 +49,11 @@ scenarios:
         model: Quiero cambiar de tarifa.
       - say: "¿Cuántos datos necesita? | Wie viele Daten brauchen Sie?"
       - type: Sag, dass du unbegrenzte Daten möchtest.
-        acc: ["ilimitad"]
+        acc: ["ilimitad\\w*"]
         model: Datos ilimitados, por favor.
       - say: "Son treinta euros al mes. | Das sind 30 Euro im Monat."
       - type: Frag, ob du jederzeit kündigen kannst.
-        acc: ["baja"]
+        acc: ["baja", "cuando|siempre"]
         model: ¿Puedo darme de baja cuando quiera?
 
   - n: 18
@@ -87,7 +87,7 @@ scenarios:
           - "Nacional, por favor. | nacional = Inland. Express = urgente. | LEX"
       - say: "Son veinte euros. ¿Quiere seguimiento? | Das macht 20 Euro. Möchten Sie Sendungsverfolgung?"
       - type: Sag ja und frag, wann es ankommt.
-        acc: ["cuando", "lleg"]
+        acc: ["cuando", "lleg\\w*"]
         model: Sí. ¿Cuándo llega?
         hint: Wann kommt es an? = ¿Cuándo llega?
       - say: "En tres días. | In drei Tagen."
@@ -97,7 +97,7 @@ scenarios:
         hint: der Abholschein = el aviso
     test:
       - type: Sag, dass du einen Brief einschreiben lassen willst.
-        acc: ["certificad"]
+        acc: ["certificad\\w*"]
         model: Quiero enviar una carta certificada.
       - say: "¿A dónde? | Wohin?"
       - type: Sag, nach Berlin.
@@ -127,7 +127,7 @@ scenarios:
     role:
       - say: "¡Hola! ¿Qué te hacemos hoy? | Hallo! Was machen wir heute?"
       - type: Sag, dass du dir die Haare schneiden lassen möchtest.
-        acc: ["cortar", "pelo"]
+        acc: ["cortar\\w*", "pelo"]
         model: Quiero cortarme el pelo.
         hint: cortarse el pelo
       - say: "¿Cómo lo quieres? | Wie möchtest du es?"

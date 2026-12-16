@@ -44,20 +44,20 @@
       {
        "s": "De haberlo sabido, ___ otra cantidad.",
        "o": [
-        "habría pedido",
-        "había pedido"
+        "había pedido",
+        "habría pedido"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "de + Infinitiv compuesto = irreale Bedingung."
       },
       {
        "s": "Dada mi ___, considero justo un aumento.",
        "o": [
-        "antigüedad",
-        "antiguo"
+        "antiguo",
+        "antigüedad"
        ],
-       "a": 0,
+       "a": 1,
        "code": "LEX",
        "why": "la antigüedad = die Betriebszugehörigkeit."
       },
@@ -125,8 +125,8 @@
        "you": "type",
        "q": "Bedank dich und sag, dass du angesichts deiner Erfahrung mehr erwartet hättest.",
        "acc": [
-        "experiencia",
-        "esperaba|habria esperado|esperaria"
+        "(?<!\\w)(?:experiencia)(?!\\w)",
+        "(?<!\\w)(?:esperaba|habria esperado|esperaria)(?!\\w)"
        ],
        "model": "Gracias. Teniendo en cuenta mi experiencia, esperaba algo más.",
        "hint": "teniendo en cuenta = in Anbetracht"
@@ -141,8 +141,9 @@
        "q": "Nenn eine Summe, sofern der variable Anteil unverändert bleibt.",
        "o": [
         {
-         "t": "Unos cuarenta y cinco mil, siempre y cuando se mantenga la parte variable.",
-         "ok": true
+         "t": "Unos cuarenta y cinco mil, siempre y cuando se mantenga el parte variable.",
+         "fb": "la parte (Anteil) ist feminin.",
+         "code": "GEN"
         },
         {
          "t": "Unos cuarenta y cinco mil, siempre y cuando se mantiene la parte variable.",
@@ -150,9 +151,8 @@
          "code": "MOD"
         },
         {
-         "t": "Unos cuarenta y cinco mil, siempre y cuando se mantenga el parte variable.",
-         "fb": "la parte (Anteil) ist feminin.",
-         "code": "GEN"
+         "t": "Unos cuarenta y cinco mil, siempre y cuando se mantenga la parte variable.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -166,7 +166,7 @@
        "you": "type",
        "q": "Frag nach Leistungen außerhalb des Gehalts, etwa Krankenversicherung oder Betriebsrente.",
        "acc": [
-        "seguro medico|plan de pensiones"
+        "(?<!\\w)(?:seguro medico|plan de pensiones)(?!\\w)"
        ],
        "model": "¿Y qué hay de la retribución en especie, como el seguro médico o el plan de pensiones?",
        "hint": "Sachleistungen = la retribución en especie"
@@ -176,17 +176,17 @@
        "q": "Sag, dass du hättest zusagen können, wenn sie dir das früher angeboten hätten.",
        "o": [
         {
+         "t": "Si me lo habrían ofrecido antes, habría aceptado sin dudarlo.",
+         "fb": "Nach si nie Condicional: hubieran.",
+         "code": "MOD"
+        },
+        {
          "t": "Si me lo hubieran ofrecido antes, habría aceptado sin dudarlo.",
          "ok": true
         },
         {
          "t": "Si me lo hubieran ofrecido antes, había aceptado sin dudarlo.",
          "fb": "irreale Folge: habría aceptado.",
-         "code": "MOD"
-        },
-        {
-         "t": "Si me lo habrían ofrecido antes, habría aceptado sin dudarlo.",
-         "fb": "Nach si nie Condicional: hubieran.",
          "code": "MOD"
         }
        ],
@@ -201,8 +201,8 @@
        "you": "type",
        "q": "Nimm an und bitte darum, es schriftlich festzuhalten.",
        "acc": [
-        "acepto|de acuerdo",
-        "por escrito"
+        "(?<!\\w)(?:acepto|de acuerdo)(?!\\w)",
+        "(?<!\\w)(?:por escrito)(?!\\w)"
        ],
        "model": "De acuerdo, acepto. ¿Me lo pueden enviar por escrito?",
        "hint": "schriftlich = por escrito"
@@ -223,7 +223,7 @@
        "you": "type",
        "q": "Frag, ob es eine Verschwiegenheitsklausel gibt.",
        "acc": [
-        "confidencialidad"
+        "(?<!\\w)(?:confidencialidad)(?!\\w)"
        ],
        "model": "¿Incluye una cláusula de confidencialidad?",
        "hint": ""
@@ -232,7 +232,7 @@
        "you": "type",
        "q": "Frag, ob der Vertrag unbefristet ist.",
        "acc": [
-        "indefinido"
+        "(?<!\\w)(?:indefinido)(?!\\w)"
        ],
        "model": "¿El contrato es indefinido?",
        "hint": ""
@@ -241,8 +241,8 @@
        "you": "type",
        "q": "Sag, dass du unter der Bedingung annimmst, dass die Betriebszugehörigkeit anerkannt wird.",
        "acc": [
-        "siempre que|siempre y cuando|con tal de que",
-        "antiguedad"
+        "(?<!\\w)(?:siempre que|siempre y cuando|con tal de que)(?!\\w)",
+        "(?<!\\w)(?:antiguedad)(?!\\w)"
        ],
        "model": "Acepto siempre y cuando se reconozca mi antigüedad.",
        "hint": ""
@@ -294,12 +294,12 @@
       {
        "s": "A continuación ___ al segundo apartado.",
        "o": [
-        "paso",
-        "pase"
+        "pasando",
+        "paso"
        ],
-       "a": 0,
-       "code": "MOD",
-       "why": "Ankündigung, Tatsache → Indikativ."
+       "a": 1,
+       "code": "PER",
+       "why": "Es braucht ein konjugiertes Verb: paso."
       },
       {
        "s": "Como ya ___ al principio, el proyecto tiene tres fases.",
@@ -314,10 +314,10 @@
       {
        "s": "Por muy complejo que ___, el tema es esencial.",
        "o": [
-        "parezca",
-        "parece"
+        "parece",
+        "parezca"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "por muy … que + Subjuntivo."
       }
@@ -376,8 +376,8 @@
        "you": "type",
        "q": "Begrüß das Publikum und kündige an, dass dein Vortrag drei Teile hat.",
        "acc": [
-        "tres",
-        "partes|apartados"
+        "(?<!\\w)(?:tres)(?!\\w)",
+        "(?<!\\w)(?:partes|apartados)(?!\\w)"
        ],
        "model": "Buenos días a todos. Mi ponencia tiene tres apartados.",
        "hint": "Abschnitt = el apartado"
@@ -387,8 +387,9 @@
        "q": "Leite zum zweiten Teil über.",
        "o": [
         {
-         "t": "Dicho esto, paso al segundo apartado.",
-         "ok": true
+         "t": "Dicho esto, paso a segundo apartado.",
+         "fb": "a + el = al.",
+         "code": "PRE"
         },
         {
          "t": "Dicho esto, pase al segundo apartado.",
@@ -396,9 +397,8 @@
          "code": "MOD"
         },
         {
-         "t": "Dicho esto, paso a segundo apartado.",
-         "fb": "a + el = al.",
-         "code": "PRE"
+         "t": "Dicho esto, paso al segundo apartado.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -407,7 +407,7 @@
        "you": "type",
        "q": "Betone, dass die Ergebnisse besonders hervorzuheben sind.",
        "acc": [
-        "cabe destacar|destacar"
+        "(?<!\\w)(?:cabe destacar|destacar)(?!\\w)"
        ],
        "model": "Cabe destacar los resultados de este año.",
        "hint": "cabe destacar"
@@ -421,7 +421,7 @@
        "you": "type",
        "q": "Antworte höflich und wiederhole, dass es ein Anstieg von zwanzig Prozent war.",
        "acc": [
-        "veinte por ciento"
+        "(?<!\\w)(?:veinte por ciento)(?!\\w)"
        ],
        "model": "Por supuesto. Fue un aumento del veinte por ciento.",
        "hint": "Prozent = por ciento"
@@ -468,8 +468,8 @@
        "you": "type",
        "q": "Sag, dass der rote Faden die Nachhaltigkeit ist.",
        "acc": [
-        "hilo conductor|es la sostenibilidad",
-        "sostenibilidad"
+        "(?<!\\w)(?:hilo conductor|es la sostenibilidad)(?!\\w)",
+        "(?<!\\w)(?:sostenibilidad)(?!\\w)"
        ],
        "model": "El hilo conductor es la sostenibilidad.",
        "hint": ""
@@ -478,8 +478,8 @@
        "you": "type",
        "q": "Sag, dass das Thema wichtig ist, so komplex es auch scheinen mag.",
        "acc": [
-        "por muy|aunque",
-        "parezca"
+        "(?<!\\w)(?:por muy|aunque)(?!\\w)",
+        "(?<!\\w)(?:parezca)(?!\\w)"
        ],
        "model": "Por muy complejo que parezca, el tema es esencial.",
        "hint": ""
@@ -488,8 +488,8 @@
        "you": "type",
        "q": "Kündige an, dass du zu den Schlussfolgerungen übergehst.",
        "acc": [
-        "paso a|pasamos a",
-        "conclusiones"
+        "(?<!\\w)(?:paso a|pasamos a)(?!\\w)",
+        "(?<!\\w)(?:conclusiones)(?!\\w)"
        ],
        "model": "Paso a las conclusiones.",
        "hint": ""
@@ -549,35 +549,35 @@
        "why": "Abwesenheit = Zustand → estar."
       },
       {
-       "s": "Si no hay quórum, la sesión ___ aplazarse.",
+       "s": "Si no hubiera quórum, la sesión ___ que aplazarse.",
        "o": [
-        "deberá",
-        "debiera"
+        "tendrá",
+        "tendría"
        ],
-       "a": 0,
-       "code": "TEM",
-       "why": "formell, Zukunft: deberá."
+       "a": 1,
+       "code": "MOD",
+       "why": "irreale Bedingung → Condicional: tendría."
       },
       {
        "s": "Se acordó que la junta ___ en junio.",
        "o": [
-        "se reuniera",
-        "se reúne"
+        "se reúne",
+        "se reuniera"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "Beschluss in der Vergangenheit + Subjuntivo."
       }
      ],
      "type": [
       {
-       "s": "Queda ___ constancia de la votación. (gemacht, f.)",
-       "h": "festgehalten",
+       "s": "Que ___ en acta la votación. (festgehalten werden)",
+       "h": "constar, Subjuntivo",
        "a": [
-        "hecha"
+        "conste"
        ],
-       "code": "KON",
-       "rule": "constancia → hecha"
+       "code": "MOD",
+       "rule": "que + Subjuntivo: que conste en acta"
       },
       {
        "s": "Se propone una ___ al punto tres. (Änderungsantrag)",
@@ -624,8 +624,8 @@
        "you": "type",
        "q": "Stell fest, dass Beschlussfähigkeit besteht, und eröffne die Sitzung.",
        "acc": [
-        "quorum",
-        "sesion"
+        "(?<!\\w)(?:quorum)(?!\\w)",
+        "(?<!\\w)(?:sesion)(?!\\w)"
        ],
        "model": "Sí, hay quórum. Se abre la sesión.",
        "hint": "se abre la sesión"
@@ -635,8 +635,9 @@
        "q": "Lass das letzte Protokoll verlesen.",
        "o": [
         {
-         "t": "Se procede a dar lectura del acta anterior.",
-         "ok": true
+         "t": "Se procede dar lectura del acta anterior.",
+         "fb": "proceder a + Infinitiv.",
+         "code": "PRE"
         },
         {
          "t": "Se procede a dar la lectura de la acta anterior.",
@@ -644,9 +645,8 @@
          "code": "GEN"
         },
         {
-         "t": "Se procede dar lectura del acta anterior.",
-         "fb": "proceder a + Infinitiv.",
-         "code": "PRE"
+         "t": "Se procede a dar lectura del acta anterior.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -660,8 +660,8 @@
        "you": "type",
        "q": "Lass über den Änderungsantrag abstimmen.",
        "acc": [
-        "votacion|votamos|votar",
-        "enmienda"
+        "(?<!\\w)(?:votacion|votamos|votar)(?!\\w)",
+        "(?<!\\w)(?:enmienda)(?!\\w)"
        ],
        "model": "Sometemos la enmienda a votación.",
        "hint": "zur Abstimmung stellen = someter a votación"
@@ -675,7 +675,7 @@
        "you": "type",
        "q": "Halte fest, dass der Antrag angenommen ist.",
        "acc": [
-        "aprobad|aprueba"
+        "(?<!\\w)(?:aprobad\\w*|aprueba\\w*)(?!\\w)"
        ],
        "model": "Queda aprobada la enmienda. Que conste en acta.",
        "hint": "que conste en acta"
@@ -691,8 +691,8 @@
        "you": "type",
        "q": "Lass festhalten, dass der Kassenwart abwesend war.",
        "acc": [
-        "conste|constancia",
-        "tesorero"
+        "(?<!\\w)(?:conste|constancia)(?!\\w)",
+        "(?<!\\w)(?:tesorero)(?!\\w)"
        ],
        "model": "Que conste en acta que el tesorero estaba ausente.",
        "hint": ""
@@ -706,8 +706,8 @@
        "you": "type",
        "q": "Sag, dass beschlossen wurde, dass sich der Vorstand im Juni trifft.",
        "acc": [
-        "acord",
-        "junio"
+        "(?<!\\w)(?:acord\\w*)(?!\\w)",
+        "(?<!\\w)(?:junio)(?!\\w)"
        ],
        "model": "Se acordó que la junta directiva se reuniera en junio.",
        "hint": ""
@@ -759,20 +759,20 @@
       {
        "s": "No hay nada que me ___ más satisfacción.",
        "o": [
-        "dé",
-        "da"
+        "da",
+        "dé"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "verneinter Bezug + Subjuntivo."
       },
       {
        "s": "Trabajamos ___ una asociación sin ánimo de lucro.",
        "o": [
-        "con",
-        "por"
+        "por",
+        "con"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PRE",
        "why": "mit einer Organisation zusammenarbeiten = con."
       },
@@ -841,8 +841,8 @@
        "you": "type",
        "q": "Sag, dass du selbst als Ausländer Hilfe bekommen hast und etwas zurückgeben möchtest.",
        "acc": [
-        "ayuda",
-        "devolver|dar"
+        "(?<!\\w)(?:ayuda)(?!\\w)",
+        "(?<!\\w)(?:devolver|dar)(?!\\w)"
        ],
        "model": "Cuando llegué como extranjero me ayudaron, y quiero devolver esa ayuda.",
        "hint": "zurückgeben = devolver"
@@ -877,8 +877,8 @@
        "you": "type",
        "q": "Sag, dass du lieber Kurse gibst, weil du weißt, wie schwer eine neue Sprache ist.",
        "acc": [
-        "clases",
-        "dificil"
+        "(?<!\\w)(?:clases)(?!\\w)",
+        "(?<!\\w)(?:dificil)(?!\\w)"
        ],
        "model": "Prefiero dar clases, porque sé lo difícil que es aprender un idioma nuevo.",
        "hint": "wie schwer = lo difícil que"
@@ -892,8 +892,8 @@
        "you": "type",
        "q": "Sag, zwei Abende pro Woche.",
        "acc": [
-        "dos",
-        "semana"
+        "(?<!\\w)(?:dos)(?!\\w)",
+        "(?<!\\w)(?:semana)(?!\\w)"
        ],
        "model": "Dos tardes a la semana.",
        "hint": "pro Woche = a la semana"
@@ -914,7 +914,7 @@
        "you": "type",
        "q": "Sag, dass es dir am meisten Zufriedenheit gibt.",
        "acc": [
-        "satisfaccion"
+        "(?<!\\w)(?:satisfaccion)(?!\\w)"
        ],
        "model": "No hay nada que me dé más satisfacción.",
        "hint": ""
@@ -923,8 +923,8 @@
        "you": "type",
        "q": "Sag, dass Integration eine Aufgabe der ganzen Gesellschaft ist.",
        "acc": [
-        "integracion",
-        "sociedad"
+        "(?<!\\w)(?:integracion)(?!\\w)",
+        "(?<!\\w)(?:sociedad)(?!\\w)"
        ],
        "model": "La integración es un reto de toda la sociedad.",
        "hint": ""

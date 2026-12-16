@@ -44,30 +44,30 @@
       {
        "s": "No es que no ___ tu trabajo, pero…",
        "o": [
-        "valore",
-        "valoro"
+        "valoro",
+        "valore"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "no es que + Subjuntivo."
       },
       {
        "s": "Habría sido mejor que me lo ___ antes.",
        "o": [
-        "dijeras",
-        "dices"
+        "dices",
+        "dijeras"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "habría sido mejor que + Imperf. Subj."
       },
       {
        "s": "Creo que hay un ___.",
        "o": [
-        "malentendido",
-        "malentendidos"
+        "malentendidos",
+        "malentendido"
        ],
-       "a": 0,
+       "a": 1,
        "code": "LEX",
        "why": "el malentendido = das Missverständnis."
       }
@@ -127,7 +127,7 @@
        "you": "type",
        "q": "Sag, dass du über den Bericht von gestern reden möchtest.",
        "acc": [
-        "informe"
+        "(?<!\\w)(?:informe)(?!\\w)"
        ],
        "model": "Sí, quería hablar del informe de ayer.",
        "hint": "der Bericht = el informe"
@@ -167,8 +167,8 @@
        "you": "type",
        "q": "Sag, dass es besser gewesen wäre, wenn er dich angerufen hätte.",
        "acc": [
-        "mejor",
-        "llamado|llamaras|llamases"
+        "(?<!\\w)(?:mejor)(?!\\w)",
+        "(?<!\\w)(?:llamado|llamaras|llamases)(?!\\w)"
        ],
        "model": "Habría sido mejor que me hubieras llamado.",
        "hint": "habría sido mejor que …"
@@ -182,7 +182,7 @@
        "you": "type",
        "q": "Schlag vor, dass ihr die Aufgaben künftig besser verteilt.",
        "acc": [
-        "repart"
+        "(?<!\\w)(?:repart\\w*)(?!\\w)"
        ],
        "model": "Propongo que repartamos mejor las tareas.",
        "hint": "verteilen = repartir"
@@ -203,8 +203,8 @@
        "you": "type",
        "q": "Sag, dass du zu viel Arbeit hast und erschöpft bist.",
        "acc": [
-        "trabajo",
-        "agotado|cansado"
+        "(?<!\\w)(?:trabajo)(?!\\w)",
+        "(?<!\\w)(?:agotado|cansado)(?!\\w)"
        ],
        "model": "Tengo mucha carga de trabajo y estoy agotado.",
        "hint": ""
@@ -213,8 +213,8 @@
        "you": "type",
        "q": "Sag, dass es nicht so ist, dass du nicht arbeiten willst, aber du Hilfe brauchst.",
        "acc": [
-        "no es que",
-        "ayuda"
+        "(?<!\\w)(?:no es que)(?!\\w)",
+        "(?<!\\w)(?:ayuda)(?!\\w)"
        ],
        "model": "No es que no quiera trabajar, pero necesito ayuda.",
        "hint": ""
@@ -266,30 +266,30 @@
       {
        "s": "Llevo cinco años ___ en ventas.",
        "o": [
-        "trabajando",
-        "trabajar"
+        "trabajar",
+        "trabajando"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "llevar + Zeit + Gerundio."
       },
       {
        "s": "Mi punto ___ es la impaciencia.",
        "o": [
-        "débil",
-        "débiles"
+        "débiles",
+        "débil"
        ],
-       "a": 0,
+       "a": 1,
        "code": "KON",
        "why": "Singular: débil."
       },
       {
        "s": "Domino el inglés y ___ un nivel alto de español.",
        "o": [
-        "tengo",
-        "soy"
+        "soy",
+        "tengo"
        ],
-       "a": 0,
+       "a": 1,
        "code": "SE",
        "why": "tener un nivel."
       }
@@ -346,8 +346,8 @@
        "you": "type",
        "q": "Sag, dass du seit fünf Jahren als Ingenieur arbeitest.",
        "acc": [
-        "ingeniero",
-        "cinco anos"
+        "(?<!\\w)(?:ingeniero)(?!\\w)",
+        "(?<!\\w)(?:cinco anos)(?!\\w)"
        ],
        "model": "Llevo cinco años trabajando como ingeniero.",
        "hint": "llevar + Zeit + Gerundio"
@@ -366,14 +366,14 @@
          "ok": true
         },
         {
-         "t": "Busco un puesto en el que puedo tener más responsabilidad.",
-         "fb": "gesuchtes Merkmal → Subjuntivo: pueda.",
-         "code": "MOD"
-        },
-        {
          "t": "Busco un puesto en lo que pueda tener más responsabilidad.",
          "fb": "el puesto → en el que.",
          "code": "PRO"
+        },
+        {
+         "t": "Busco un puesto en el que puedo tener más responsabilidad.",
+         "fb": "gesuchtes Merkmal → Subjuntivo: pueda.",
+         "code": "MOD"
         }
        ],
        "o_de": false
@@ -387,8 +387,8 @@
        "you": "type",
        "q": "Nenn Teamarbeit und Organisation.",
        "acc": [
-        "equipo",
-        "organiz"
+        "(?<!\\w)(?:equipo)(?!\\w)",
+        "(?<!\\w)(?:organiz\\w*)(?!\\w)"
        ],
        "model": "Sé trabajar en equipo y soy muy organizado.",
        "hint": "im Team = en equipo"
@@ -402,7 +402,7 @@
        "you": "type",
        "q": "Nenn Ungeduld als Schwäche und sag, dass du daran arbeitest.",
        "acc": [
-        "impaciencia"
+        "(?<!\\w)(?:impaciencia)(?!\\w)"
        ],
        "model": "Mi punto débil es la impaciencia, pero estoy trabajando para mejorar.",
        "hint": "Ungeduld = la impaciencia"
@@ -423,8 +423,8 @@
        "you": "type",
        "q": "Sag, dass du Englisch fließend sprichst und gut Spanisch.",
        "acc": [
-        "ingles",
-        "espanol"
+        "(?<!\\w)(?:ingles)(?!\\w)",
+        "(?<!\\w)(?:espanol)(?!\\w)"
        ],
        "model": "Domino el inglés y tengo un buen nivel de español.",
        "hint": ""
@@ -438,7 +438,7 @@
        "you": "type",
        "q": "Frag, wie das Team aussieht, in dem du arbeiten würdest.",
        "acc": [
-        "equipo"
+        "(?<!\\w)(?:equipo)(?!\\w)"
        ],
        "model": "¿Cómo es el equipo en el que trabajaría?",
        "hint": ""
@@ -500,10 +500,10 @@
       {
        "s": "Le sugiero que ___ menos actividades extraescolares.",
        "o": [
-        "haga",
-        "hace"
+        "hace",
+        "haga"
        ],
-       "a": 0,
+       "a": 1,
        "code": "MOD",
        "why": "sugerir que + Subjuntivo."
       },
@@ -571,7 +571,7 @@
        "you": "type",
        "q": "Frag, ob es Probleme gibt.",
        "acc": [
-        "problema"
+        "(?<!\\w)(?:problema\\w*)(?!\\w)"
        ],
        "model": "¿Hay problemas?",
        "hint": "Problem = el problema"
@@ -586,8 +586,9 @@
        "q": "Sag, dass es dich beunruhigt, dass er nicht genug liest.",
        "o": [
         {
-         "t": "Me preocupa que no lea lo suficiente.",
-         "ok": true
+         "t": "Me preocupo que no lea lo suficiente.",
+         "fb": "preocupar wie gustar: me preocupa.",
+         "code": "PRO"
         },
         {
          "t": "Me preocupa que no lee lo suficiente.",
@@ -595,9 +596,8 @@
          "code": "MOD"
         },
         {
-         "t": "Me preocupo que no lea lo suficiente.",
-         "fb": "preocupar wie gustar: me preocupa.",
-         "code": "PRO"
+         "t": "Me preocupa que no lea lo suficiente.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -611,7 +611,7 @@
        "you": "type",
        "q": "Frag, ob die Schule Nachhilfe anbietet.",
        "acc": [
-        "refuerzo|clases|apoyo"
+        "(?<!\\w)(?:refuerzo|clases|apoyo)(?!\\w)"
        ],
        "model": "¿El colegio ofrece clases de refuerzo?",
        "hint": "Nachhilfe = clases de refuerzo"
@@ -620,8 +620,8 @@
        "you": "type",
        "q": "Sag, dass ihr zu Hause mit ihm lesen werdet.",
        "acc": [
-        "casa",
-        "leer|leeremos"
+        "(?<!\\w)(?:casa)(?!\\w)",
+        "(?<!\\w)(?:leer|leeremos)(?!\\w)"
        ],
        "model": "En casa vamos a leer con él.",
        "hint": "zu Hause = en casa"
@@ -642,8 +642,8 @@
        "you": "type",
        "q": "Sag, dass er krank war und du die Fehlzeit entschuldigen möchtest.",
        "acc": [
-        "enfermo",
-        "justificar"
+        "(?<!\\w)(?:enfermo)(?!\\w)",
+        "(?<!\\w)(?:justificar)(?!\\w)"
        ],
        "model": "Estaba enfermo. Quiero justificar la falta.",
        "hint": ""
@@ -652,7 +652,7 @@
        "you": "type",
        "q": "Bitte um eine Sprechstunde nächste Woche.",
        "acc": [
-        "tutoria|reunion"
+        "(?<!\\w)(?:tutoria|reunion)(?!\\w)"
        ],
        "model": "¿Podemos tener una tutoría la semana que viene?",
        "hint": ""
@@ -714,10 +714,10 @@
       {
        "s": "El paquete nunca ___ entregado.",
        "o": [
-        "fue",
-        "estuvo"
+        "estuvo",
+        "fue"
        ],
-       "a": 0,
+       "a": 1,
        "code": "SE",
        "why": "Passiv: ser + Partizip."
       },
@@ -788,8 +788,8 @@
        "you": "type",
        "q": "Sag, dass du vor zwei Wochen etwas bestellt hast und es nie angekommen ist.",
        "acc": [
-        "hace dos semanas",
-        "llego|llegado"
+        "(?<!\\w)(?:hace dos semanas)(?!\\w)",
+        "(?<!\\w)(?:llego|llegado)(?!\\w)"
        ],
        "model": "Hice un pedido hace dos semanas y nunca llegó.",
        "hint": "es kam nie an = nunca llegó"
@@ -804,6 +804,11 @@
        "q": "Widersprich und verlange einen Lieferschein mit Unterschrift.",
        "o": [
         {
+         "t": "No es verdad. Exijo que me enseñen la albarán.",
+         "fb": "el albarán (maskulin).",
+         "code": "GEN"
+        },
+        {
          "t": "No es verdad. Exijo que me enseñen el albarán firmado.",
          "ok": true
         },
@@ -811,11 +816,6 @@
          "t": "No es verdad. Exijo que me enseñan el albarán firmado.",
          "fb": "exigir que + Subjuntivo: enseñen.",
          "code": "MOD"
-        },
-        {
-         "t": "No es verdad. Exijo que me enseñen la albarán.",
-         "fb": "el albarán (maskulin).",
-         "code": "GEN"
         }
        ],
        "o_de": false
@@ -829,7 +829,7 @@
        "you": "type",
        "q": "Sag, dass du lieber die Erstattung möchtest.",
        "acc": [
-        "reembolso"
+        "(?<!\\w)(?:reembolso)(?!\\w)"
        ],
        "model": "Prefiero el reembolso.",
        "hint": "lieber = prefiero"
@@ -838,7 +838,7 @@
        "you": "type",
        "q": "Sag, dass du sonst eine Beschwerde einreichst.",
        "acc": [
-        "reclamacion"
+        "(?<!\\w)(?:reclamacion)(?!\\w)"
        ],
        "model": "Si no, presentaré una reclamación.",
        "hint": "sonst = si no"
@@ -854,7 +854,7 @@
        "you": "type",
        "q": "Sag, dass das Produkt nicht der Beschreibung entspricht.",
        "acc": [
-        "descripcion"
+        "(?<!\\w)(?:descripcion)(?!\\w)"
        ],
        "model": "El producto no corresponde a la descripción.",
        "hint": ""
@@ -868,7 +868,7 @@
        "you": "type",
        "q": "Sag, dass du vom Kauf zurücktreten willst.",
        "acc": [
-        "desistir|devolver"
+        "(?<!\\w)(?:desistir|devolver)(?!\\w)"
        ],
        "model": "Quiero desistir de la compra.",
        "hint": ""
@@ -877,8 +877,8 @@
        "you": "type",
        "q": "Frag, wer die Rücksendekosten zahlt.",
        "acc": [
-        "quien paga",
-        "envio|devolucion"
+        "(?<!\\w)(?:quien paga)(?!\\w)",
+        "(?<!\\w)(?:envio|devolucion)(?!\\w)"
        ],
        "model": "¿Quién paga los gastos de envío de la devolución?",
        "hint": ""

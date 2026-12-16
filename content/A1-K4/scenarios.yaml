@@ -51,7 +51,7 @@ scenarios:
       - say: "¿Algo más? | Sonst noch etwas?"
         who: "👩‍🌾 Vendedora"
       - type: Frag, was die Äpfel kosten.
-        acc: ["cuanto (cuestan|cuesta|es)"]
+        acc: ["cuanto (cuestan|cuesta|es|valen)", "manzanas"]
         model: ¿Cuánto cuestan las manzanas?
       - say: "Dos euros el kilo. | Zwei Euro das Kilo."
         who: "👩‍🌾 Vendedora"
@@ -105,10 +105,10 @@ scenarios:
         hint: es ist mir zu klein = me queda pequeña
       - say: "Aquí tiene la talla cuarenta. | Hier ist Größe 40."
       - type: Sag, dass es gut passt und du es nimmst.
-        acc: ["bien"]
-        model: Me queda bien. ¿Cuánto cuesta?
+        acc: ["queda bien|me queda", "llevo|compro"]
+        model: Me queda bien. Me lo llevo.
         hint: passt gut = me queda bien
-      - say: "Quince euros. Hoy hay un descuento del diez por ciento. | Fünfzehn Euro. Heute gibt es zehn Prozent Rabatt."
+      - say: "Muy bien. Son quince euros. Hoy hay un descuento del diez por ciento. | Sehr gut. Das macht fünfzehn Euro. Heute gibt es zehn Prozent Rabatt."
       - type: Frag, ob du mit Karte zahlen kannst.
         acc: ["tarjeta"]
         model: ¿Puedo pagar con tarjeta?
@@ -169,7 +169,7 @@ scenarios:
       - say: "Son doce euros con cincuenta. ¿Necesita bolsa? | Das macht zwölf Euro fünfzig. Brauchen Sie eine Tüte?"
         who: "👩 Cajera"
       - type: Sag, dass du eine Tüte brauchst.
-        acc: ["bolsa|si"]
+        acc: ["bolsa"]
         model: Sí, una bolsa, por favor.
         hint: die Tüte = la bolsa
       - type: Sag, dass du mit Karte zahlst.
@@ -188,7 +188,7 @@ scenarios:
         model: ¿Dónde puedo encontrar el arroz?
       - say: "En el pasillo dos. | In Gang zwei."
       - type: Frag, wo die Tiefkühlprodukte sind.
-        acc: ["congelad"]
+        acc: ["congelad\\w*"]
         model: ¿Y los productos congelados?
       - say: "Allí, a la izquierda. | Dort, links."
       - say: "Son ocho euros. ¿Bolsa? | Das macht acht Euro. Tüte?"

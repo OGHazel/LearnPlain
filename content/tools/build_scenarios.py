@@ -1,4 +1,4 @@
-"""<Cluster>/scenarios.yaml -> scenarios.json
+r"""<Cluster>/scenarios.yaml -> scenarios.json
 
 Aufbau eines Szenarios (YAML):
 
@@ -23,13 +23,19 @@ Schritte:
     model: Musterantwort
     hint: Tipp (nur im Rollenspiel sichtbar)
 
-Normalisiert = klein, ohne Akzente, ohne Satzzeichen. Die Wortliste der Einheit
+Normalisiert = klein, ohne Akzente, ohne Satzzeichen.
+Erkennungsmuster gelten für ganze Wörter: der Builder schreibt jedes Muster als
+(?<!\w)(?:muster)(?!\w). „no“ passt also nicht auf „bueno“. Wortanfänge mit \w* schreiben
+(„reinici\w*“). Die Optionen werden beim Bauen gemischt (fest pro Szenario, damit die
+Ausgabe stabil bleibt); im YAML steht die richtige Option der Übersicht halber vorne. Die Wortliste der Einheit
 „Wörter“ entsteht automatisch: Wörter mit diesem Szenario, die im Szenario vorkommen, zuerst.
 """
 import json
+import random
 import re
 import sys
 import unicodedata
+import zlib
 from pathlib import Path
 
 import yaml
@@ -44,25 +50,44 @@ def norm(s: str) -> str:
 
 def split(s, n):
     parts = [p.strip() for p in str(s).split(" | ")]
+    if len(parts) > n:
+        raise SystemExit(f"zu viele Felder (\" | \" im Text?): {s}")
     return parts + [""] * (n - len(parts))
 
 
-def item_choice(s):
+def need_code(code, where):
+    if not code:
+        raise SystemExit(f"Fehlercode fehlt: {where}")
+    return code
+
+
+def rng_for(key):
+    return random.Random(zlib.crc32(key.encode("utf-8")))
+
+
+def word_rx(rx):
+    return rf"(?<!\w)(?:{rx})(?!\w)"
+
+
+def item_choice(s, key):
     t, opts, a, code, why = split(s, 5)
-    return {"s": t, "o": [o.strip() for o in opts.split(" / ")], "a": int(a or 0), "code": code, "why": why}
+    o = [x.strip() for x in opts.split(" / ")]
+    right = o[int(a or 0)]
+    rng_for(key).shuffle(o)
+    return {"s": t, "o": o, "a": o.index(right), "code": need_code(code, s), "why": why}
 
 
 def item_type(s):
     t, h, ans, code, rule = split(s, 5)
-    return {"s": t, "h": h, "a": [x.strip() for x in ans.split(" / ")], "code": code, "rule": rule}
+    return {"s": t, "h": h, "a": [x.strip() for x in ans.split(" / ")], "code": need_code(code, s), "rule": rule}
 
 
 def item_order(s):
     t, de, code, tip = split(s, 4)
-    return {"w": t.split(), "de": de, "code": code, "tip": tip}
+    return {"w": t.split(), "de": de, "code": need_code(code, s), "tip": tip}
 
 
-def step(x, partner):
+def step(x, partner, key):
     if "say" in x:
         es, de = split(x["say"], 2)
         return {"who": x.get("who", partner), "es": es, "de": de}
@@ -73,10 +98,12 @@ def step(x, partner):
                 opts.append({"t": o[1:].strip(), "ok": True})
             else:
                 t, fb, code = split(o, 3)
-                opts.append({"t": t, "fb": fb, "code": code or "LEX"})
+                opts.append({"t": t, "fb": fb, "code": need_code(code, o)})
+        rng_for(key).shuffle(opts)
         return {"you": "choice", "q": x["choice"], "o": opts, "o_de": bool(x.get("de"))}
     if "type" in x:
-        return {"you": "type", "q": x["type"], "acc": list(x.get("acc", [])), "model": x["model"], "hint": x.get("hint", "")}
+        return {"you": "type", "q": x["type"], "acc": [word_rx(r) for r in x.get("acc", [])],
+                "model": x["model"], "hint": x.get("hint", "")}
     raise ValueError(f"unbekannter Schritt: {x}")
 
 
@@ -108,11 +135,12 @@ def build(cl):
         if n not in titles:
             raise SystemExit(f"{cl}: Szenario {n} gehört nicht zu diesem Cluster")
         pr = sc.get("practice", {})
-        practice = {"choice": [item_choice(x) for x in pr.get("choice", [])],
+        sid = f"{cl}-S{n}"
+        practice = {"choice": [item_choice(x, f"{sid}-p{i}") for i, x in enumerate(pr.get("choice", []))],
                     "type": [item_type(x) for x in pr.get("type", [])],
                     "order": [item_order(x) for x in pr.get("order", [])]}
-        role = [step(x, partner) for x in sc.get("role", [])]
-        test = [step(x, partner) for x in sc.get("test", [])]
+        role = [step(x, partner, f"{sid}-r{i}") for i, x in enumerate(sc.get("role", []))]
+        test = [step(x, partner, f"{sid}-t{i}") for i, x in enumerate(sc.get("test", []))]
         texts = [s.get("es", "") for s in role + test] + [s.get("model", "") for s in role + test] + \
                 [i["s"] for i in practice["choice"] + practice["type"]] + [" ".join(i["w"]) for i in practice["order"]]
         out.append({

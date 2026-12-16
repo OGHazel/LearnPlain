@@ -70,7 +70,7 @@ scenarios:
     role:
       - say: "¡Hola, Jonas! El sábado voy a hacer una fiesta en casa. ¿Quieres venir? | Hallo Jonas! Am Samstag mache ich eine Party bei mir. Willst du kommen?"
       - type: Sag begeistert zu.
-        acc: ["si"]
+        acc: ["si|claro|me encanta|genial|vale"]
         model: ¡Sí, me encanta la idea!
         hint: gern = sí, me encanta
       - type: Frag, was du mitbringen sollst.
@@ -92,11 +92,11 @@ scenarios:
     test:
       - say: "¿Vienes a cenar el jueves? | Kommst du am Donnerstag zum Abendessen?"
       - type: Sag ab, du bist gerade erst von einer Reise zurück und müde.
-        acc: ["cansad"]
+        acc: ["cansad\\w*"]
         model: Lo siento, acabo de volver de viaje y estoy muy cansado.
       - say: "¿Y la semana que viene? | Und nächste Woche?"
       - type: Sag zu und frag nach der Uhrzeit.
-        acc: ["hora"]
+        acc: ["a que hora|que hora|cuando"]
         model: ¡Sí! ¿A qué hora?
       - say: "A las nueve. | Um neun."
       - type: Bestätige.
@@ -179,7 +179,7 @@ scenarios:
     role:
       - say: "¡Hola! ¿En qué puedo ayudarte? | Hallo! Wie kann ich dir helfen?"
       - type: Sag, dass du dich anmelden möchtest.
-        acc: ["apunt"]
+        acc: ["apunt\\w*"]
         model: Quiero apuntarme al gimnasio.
         hint: sich anmelden = apuntarse
       - say: "La cuota mensual es de sesenta euros y la anual de seiscientos. | Der Monatsbeitrag ist 60 Euro und der Jahresbeitrag 600."
@@ -200,13 +200,13 @@ scenarios:
         hint: die Kurse = las clases
     test:
       - type: Sag, dass du dich anmelden möchtest.
-        acc: ["apunt"]
+        acc: ["apunt\\w*"]
         model: Hola, quiero apuntarme.
       - say: "Muy bien. ¿Mensual o anual? | Sehr gut. Monatlich oder jährlich?"
       - type: Frag, was billiger ist.
-        acc: ["mas barat"]
+        acc: ["mas barat\\w*"]
         model: ¿Qué es más barato?
       - say: "La anual. | Jährlich."
       - type: Frag nach den Öffnungszeiten.
-        acc: ["horario|hora"]
+        acc: ["horario|a que hora (abre|abren|cierra|cierran)"]
         model: ¿Cuál es el horario?

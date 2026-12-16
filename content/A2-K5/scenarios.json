@@ -54,20 +54,20 @@
       {
        "s": "El tren ___ con diez minutos de retraso.",
        "o": [
-        "ha llegado",
-        "he llegado"
+        "he llegado",
+        "ha llegado"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "el tren (er) → ha llegado."
       },
       {
        "s": "Ayer ___ el autobús de las ocho.",
        "o": [
-        "cogí",
-        "he cogido"
+        "he cogido",
+        "cogí"
        ],
-       "a": 0,
+       "a": 1,
        "code": "TEM",
        "why": "ayer → Indefinido: cogí."
       }
@@ -125,8 +125,8 @@
        "you": "type",
        "q": "Sag, dass du eine Fahrkarte nach Madrid möchtest.",
        "acc": [
-        "billete",
-        "madrid"
+        "(?<!\\w)(?:billete)(?!\\w)",
+        "(?<!\\w)(?:madrid)(?!\\w)"
        ],
        "model": "Un billete para Madrid, por favor.",
        "hint": "die Fahrkarte = el billete, nach = para"
@@ -141,8 +141,9 @@
        "q": "Du möchtest hin und zurück.",
        "o": [
         {
-         "t": "Ida y vuelta, por favor.",
-         "ok": true
+         "t": "Solo ida, por favor.",
+         "fb": "solo ida = nur hin.",
+         "code": "LEX"
         },
         {
          "t": "Ida y volver, por favor.",
@@ -150,9 +151,8 @@
          "code": "LEX"
         },
         {
-         "t": "Solo ida, por favor.",
-         "fb": "solo ida = nur hin.",
-         "code": "LEX"
+         "t": "Ida y vuelta, por favor.",
+         "ok": true
         }
        ],
        "o_de": false
@@ -166,7 +166,7 @@
        "you": "type",
        "q": "Frag, von welchem Gleis er abfährt.",
        "acc": [
-        "anden"
+        "(?<!\\w)(?:anden)(?!\\w)"
        ],
        "model": "¿De qué andén sale?",
        "hint": "das Gleis = el andén"
@@ -186,13 +186,13 @@
        "q": "Was hast du gehört?",
        "o": [
         {
-         "t": "Der Zug hat 20 Minuten Verspätung.",
-         "ok": true
-        },
-        {
          "t": "Der Zug fällt aus.",
          "fb": "retraso = Verspätung, nicht Ausfall.",
          "code": "LEX"
+        },
+        {
+         "t": "Der Zug hat 20 Minuten Verspätung.",
+         "ok": true
         },
         {
          "t": "Der Zug fährt von Gleis 20.",
@@ -218,8 +218,8 @@
        "you": "type",
        "q": "Kauf eine einfache Fahrkarte nach Valencia.",
        "acc": [
-        "billete",
-        "ida"
+        "(?<!\\w)(?:billete)(?!\\w)",
+        "(?<!\\w)(?:ida)(?!\\w)"
        ],
        "model": "Un billete de ida para Valencia, por favor.",
        "hint": ""
@@ -233,7 +233,8 @@
        "you": "type",
        "q": "Frag, wann der nächste Zug fährt.",
        "acc": [
-        "proximo|sale"
+        "(?<!\\w)(?:proximo)(?!\\w)",
+        "(?<!\\w)(?:tren|sale)(?!\\w)"
        ],
        "model": "¿A qué hora sale el próximo tren?",
        "hint": ""
@@ -247,7 +248,7 @@
        "you": "type",
        "q": "Frag, ob er direkt fährt.",
        "acc": [
-        "directo"
+        "(?<!\\w)(?:directo)(?!\\w)"
        ],
        "model": "¿Es directo?",
        "hint": ""
@@ -261,7 +262,7 @@
        "you": "type",
        "q": "Bedanke dich.",
        "acc": [
-        "gracias"
+        "(?<!\\w)(?:gracias)(?!\\w)"
        ],
        "model": "¡Muchas gracias!",
        "hint": ""
@@ -303,40 +304,40 @@
       {
        "s": "El sábado ___ a la playa.",
        "o": [
-        "fui",
-        "fue"
+        "fue",
+        "fui"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "yo → fui."
       },
       {
        "s": "Este fin de semana ___ mucho.",
        "o": [
-        "he descansado",
-        "descansé ayer"
+        "descansaba",
+        "he descansado"
        ],
-       "a": 0,
+       "a": 1,
        "code": "TEM",
-       "why": "este fin de semana → Perfecto."
+       "why": "abgeschlossen, Zeitraum noch nicht vorbei → Perfecto."
       },
       {
        "s": "Ayer ___ una película.",
        "o": [
-        "vimos",
-        "hemos visto"
+        "hemos visto",
+        "vimos"
        ],
-       "a": 0,
+       "a": 1,
        "code": "TEM",
        "why": "ayer → Indefinido."
       },
       {
        "s": "¿Qué ___ el domingo?",
        "o": [
-        "hiciste",
-        "hizo"
+        "hizo",
+        "hiciste"
        ],
-       "a": 0,
+       "a": 1,
        "code": "PER",
        "why": "tú → hiciste."
       }
@@ -394,7 +395,7 @@
        "you": "type",
        "q": "Sag, dass es sehr gut war.",
        "acc": [
-        "bien|genial"
+        "(?<!\\w)(?:bien|genial)(?!\\w)"
        ],
        "model": "¡Muy bien, gracias!",
        "hint": "gut = bien"
@@ -434,7 +435,7 @@
        "you": "type",
        "q": "Sag, dass du mit Freunden dort warst.",
        "acc": [
-        "amigos"
+        "(?<!\\w)(?:amigos)(?!\\w)"
        ],
        "model": "Con unos amigos.",
        "hint": "mit Freunden = con unos amigos"
@@ -448,8 +449,8 @@
        "you": "type",
        "q": "Sag, dass du am Sonntag zu Hause geblieben bist und dich ausgeruht hast.",
        "acc": [
-        "casa",
-        "descans"
+        "(?<!\\w)(?:casa)(?!\\w)",
+        "(?<!\\w)(?:descans\\w*)(?!\\w)"
        ],
        "model": "El domingo me quedé en casa y descansé.",
        "hint": "ich blieb = me quedé, ich ruhte mich aus = descansé"
@@ -458,7 +459,7 @@
        "you": "type",
        "q": "Frag zurück, was sie gemacht hat.",
        "acc": [
-        "y tu|hiciste"
+        "(?<!\\w)(?:y tu|hiciste)(?!\\w)"
        ],
        "model": "¿Y tú? ¿Qué hiciste?",
        "hint": "was hast du gemacht = qué hiciste"
@@ -479,8 +480,8 @@
        "you": "type",
        "q": "Sag, dass du ins Museum gegangen bist.",
        "acc": [
-        "fui",
-        "museo"
+        "(?<!\\w)(?:fui)(?!\\w)",
+        "(?<!\\w)(?:museo)(?!\\w)"
        ],
        "model": "Fui al museo.",
        "hint": ""
@@ -494,7 +495,7 @@
        "you": "type",
        "q": "Sag, dass es dir sehr gefallen hat.",
        "acc": [
-        "gusto"
+        "(?<!\\w)(?:gusto)(?!\\w)"
        ],
        "model": "Sí, me gustó mucho.",
        "hint": ""
@@ -508,8 +509,8 @@
        "you": "type",
        "q": "Sag, dass du mit Ana zu Abend gegessen hast.",
        "acc": [
-        "cen",
-        "ana"
+        "(?<!\\w)(?:cen\\w*)(?!\\w)",
+        "(?<!\\w)(?:ana)(?!\\w)"
        ],
        "model": "Cené con Ana.",
        "hint": ""
@@ -518,7 +519,7 @@
        "you": "type",
        "q": "Frag, was sie am Wochenende gemacht hat.",
        "acc": [
-        "hiciste"
+        "(?<!\\w)(?:hiciste)(?!\\w)"
        ],
        "model": "¿Y tú, qué hiciste?",
        "hint": ""
@@ -580,10 +581,10 @@
       {
        "s": "Mañana ___ sol.",
        "o": [
-        "va a hacer",
-        "hizo"
+        "hizo",
+        "va a hacer"
        ],
-       "a": 0,
+       "a": 1,
        "code": "TEM",
        "why": "Zukunft → va a hacer."
       },
@@ -651,7 +652,7 @@
        "you": "type",
        "q": "Sag ja und frag, wie das Wetter wird.",
        "acc": [
-        "tiempo"
+        "(?<!\\w)(?:tiempo)(?!\\w)"
        ],
        "model": "¡Sí! ¿Qué tiempo va a hacer?",
        "hint": "Wie wird das Wetter? = ¿Qué tiempo va a hacer?"
@@ -666,6 +667,11 @@
        "q": "Schlag vor, eine Jacke mitzunehmen.",
        "o": [
         {
+         "t": "Entonces hace una chaqueta.",
+         "fb": "mitnehmen = llevar.",
+         "code": "LEX"
+        },
+        {
          "t": "Entonces llevamos una chaqueta.",
          "ok": true
         },
@@ -673,11 +679,6 @@
          "t": "Entonces llevamos un chaqueta.",
          "fb": "la chaqueta → una chaqueta.",
          "code": "GEN"
-        },
-        {
-         "t": "Entonces hace una chaqueta.",
-         "fb": "mitnehmen = llevar.",
-         "code": "LEX"
         }
        ],
        "o_de": false
@@ -691,7 +692,7 @@
        "you": "type",
        "q": "Wähle die Berge, weil es windig ist.",
        "acc": [
-        "montana"
+        "(?<!\\w)(?:montana)(?!\\w)"
        ],
        "model": "A la montaña, porque hace viento.",
        "hint": "weil = porque"
@@ -705,7 +706,7 @@
        "you": "type",
        "q": "Sag, dass es super war, aber am Nachmittag geregnet hat.",
        "acc": [
-        "llovio"
+        "(?<!\\w)(?:llovio)(?!\\w)"
        ],
        "model": "Fue genial, pero por la tarde llovió.",
        "hint": "es regnete = llovió"
@@ -726,7 +727,8 @@
        "you": "type",
        "q": "Sag, dass es heiß und sonnig ist.",
        "acc": [
-        "calor|sol"
+        "(?<!\\w)(?:calor)(?!\\w)",
+        "(?<!\\w)(?:sol)(?!\\w)"
        ],
        "model": "Hace calor y hace sol.",
        "hint": ""
@@ -740,7 +742,7 @@
        "you": "type",
        "q": "Sag, dass es gestern bewölkt war.",
        "acc": [
-        "nublado"
+        "(?<!\\w)(?:nublado)(?!\\w)"
        ],
        "model": "Ayer estuvo nublado.",
        "hint": ""
@@ -754,7 +756,7 @@
        "you": "type",
        "q": "Sag, dass du an den Strand fährst.",
        "acc": [
-        "playa"
+        "(?<!\\w)(?:playa)(?!\\w)"
        ],
        "model": "Voy a ir a la playa.",
        "hint": ""

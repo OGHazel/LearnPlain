@@ -62,7 +62,7 @@ scenarios:
     practice:
       choice:
         - "Cabe ___ que los datos son de este año. | destacar / destacado | 0 | LEX | cabe destacar = hervorzuheben ist."
-        - "A continuación ___ al segundo apartado. | paso / pase | 0 | MOD | Ankündigung, Tatsache → Indikativ."
+        - "A continuación ___ al segundo apartado. | paso / pasando | 0 | PER | Es braucht ein konjugiertes Verb: paso."
         - "Como ya ___ al principio, el proyecto tiene tres fases. | mencioné / mencionaba | 0 | TEM | abgeschlossene Handlung → Indefinido."
         - "Por muy complejo que ___, el tema es esencial. | parezca / parece | 0 | MOD | por muy … que + Subjuntivo."
       type:
@@ -117,10 +117,10 @@ scenarios:
       choice:
         - "Se ___ el acta de la sesión anterior. | aprueba / aprueban | 0 | KON | se + Singular bei el acta."
         - "Que conste en acta que el tesorero ___ ausente. | estaba / era | 0 | SE | Abwesenheit = Zustand → estar."
-        - "Si no hay quórum, la sesión ___ aplazarse. | deberá / debiera | 0 | TEM | formell, Zukunft: deberá."
+        - "Si no hubiera quórum, la sesión ___ que aplazarse. | tendría / tendrá | 0 | MOD | irreale Bedingung → Condicional: tendría."
         - "Se acordó que la junta ___ en junio. | se reuniera / se reúne | 0 | MOD | Beschluss in der Vergangenheit + Subjuntivo."
       type:
-        - "Queda ___ constancia de la votación. (gemacht, f.) | festgehalten | hecha | KON | constancia → hecha"
+        - "Que ___ en acta la votación. (festgehalten werden) | constar, Subjuntivo | conste | MOD | que + Subjuntivo: que conste en acta"
         - "Se propone una ___ al punto tres. (Änderungsantrag) | Änderungsantrag | enmienda | LEX | la enmienda"
       order:
         - "Se procede a dar lectura del acta de la sesión anterior. | Es wird das Protokoll der letzten Sitzung verlesen. | ORD | se procede a + Infinitiv."
@@ -142,7 +142,7 @@ scenarios:
         hint: zur Abstimmung stellen = someter a votación
       - say: "Seis a favor, dos abstenciones. | Sechs dafür, zwei Enthaltungen."
       - type: Halte fest, dass der Antrag angenommen ist.
-        acc: ["aprobad|aprueba"]
+        acc: ["aprobad\\w*|aprueba\\w*"]
         model: Queda aprobada la enmienda. Que conste en acta.
         hint: que conste en acta
     test:
@@ -151,7 +151,7 @@ scenarios:
         model: Que conste en acta que el tesorero estaba ausente.
       - say: "¿Algo más? | Noch etwas?"
       - type: Sag, dass beschlossen wurde, dass sich der Vorstand im Juni trifft.
-        acc: ["acord", "junio"]
+        acc: ["acord\\w*", "junio"]
         model: Se acordó que la junta directiva se reuniera en junio.
 
   - n: 62
