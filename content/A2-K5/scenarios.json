@@ -1,0 +1,767 @@
+{
+ "cl": "A2-K5",
+ "scenarios": [
+  {
+   "id": "A2-K5-S14",
+   "n": 14,
+   "slug": "bahn-bus",
+   "cluster": "A2-K5",
+   "title": "Bahn und Bus",
+   "emoji": "🚆",
+   "can": "Ich kann Fahrkarten kaufen, nach Abfahrt und Gleis fragen und Durchsagen verstehen.",
+   "partner": "🧑 Taquillero",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "tren",
+      "billete",
+      "ida",
+      "vuelta",
+      "ida_y_vuelta",
+      "anden",
+      "retraso",
+      "destino",
+      "directo",
+      "cambiar"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Un billete ___ Madrid, por favor.",
+       "o": [
+        "para",
+        "por"
+       ],
+       "a": 0,
+       "code": "PP",
+       "why": "Ziel → para."
+      },
+      {
+       "s": "¿De qué ___ sale el tren?",
+       "o": [
+        "andén",
+        "anden"
+       ],
+       "a": 0,
+       "code": "ORT",
+       "why": "andén mit Akzent."
+      },
+      {
+       "s": "El tren ___ con diez minutos de retraso.",
+       "o": [
+        "ha llegado",
+        "he llegado"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "el tren (er) → ha llegado."
+      },
+      {
+       "s": "Ayer ___ el autobús de las ocho.",
+       "o": [
+        "cogí",
+        "he cogido"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "ayer → Indefinido: cogí."
+      }
+     ],
+     "type": [
+      {
+       "s": "Un billete de ida y ___.",
+       "h": "zurück",
+       "a": [
+        "vuelta"
+       ],
+       "code": "LEX",
+       "rule": "ida y vuelta = hin und zurück"
+      },
+      {
+       "s": "¿A qué hora ___ el próximo tren?",
+       "h": "salir, 3. Person",
+       "a": [
+        "sale"
+       ],
+       "code": "PER",
+       "rule": "salir: salgo, sales, sale …"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "¿A",
+        "qué",
+        "hora",
+        "sale",
+        "el",
+        "próximo",
+        "tren",
+        "para",
+        "Valencia?"
+       ],
+       "de": "Wann fährt der nächste Zug nach Valencia?",
+       "code": "ORD",
+       "tip": "Fragewort – Verb – Subjekt."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "🧑 Taquillero",
+       "es": "¡Buenos días! ¿Adónde va?",
+       "de": "Guten Morgen! Wohin fahren Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du eine Fahrkarte nach Madrid möchtest.",
+       "acc": [
+        "billete",
+        "madrid"
+       ],
+       "model": "Un billete para Madrid, por favor.",
+       "hint": "die Fahrkarte = el billete, nach = para"
+      },
+      {
+       "who": "🧑 Taquillero",
+       "es": "¿Solo ida o ida y vuelta?",
+       "de": "Nur hin oder hin und zurück?"
+      },
+      {
+       "you": "choice",
+       "q": "Du möchtest hin und zurück.",
+       "o": [
+        {
+         "t": "Ida y vuelta, por favor.",
+         "ok": true
+        },
+        {
+         "t": "Ida y volver, por favor.",
+         "fb": "hin und zurück = ida y vuelta.",
+         "code": "LEX"
+        },
+        {
+         "t": "Solo ida, por favor.",
+         "fb": "solo ida = nur hin.",
+         "code": "LEX"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "🧑 Taquillero",
+       "es": "Son cuarenta y cinco euros. El tren sale a las diez y cuarto.",
+       "de": "Das macht 45 Euro. Der Zug fährt um Viertel nach zehn."
+      },
+      {
+       "you": "type",
+       "q": "Frag, von welchem Gleis er abfährt.",
+       "acc": [
+        "anden"
+       ],
+       "model": "¿De qué andén sale?",
+       "hint": "das Gleis = el andén"
+      },
+      {
+       "who": "🧑 Taquillero",
+       "es": "Del andén tres.",
+       "de": "Von Gleis drei."
+      },
+      {
+       "who": "📢 Megafonía",
+       "es": "El tren con destino Madrid tiene un retraso de veinte minutos.",
+       "de": "Der Zug nach Madrid hat zwanzig Minuten Verspätung."
+      },
+      {
+       "you": "choice",
+       "q": "Was hast du gehört?",
+       "o": [
+        {
+         "t": "Der Zug hat 20 Minuten Verspätung.",
+         "ok": true
+        },
+        {
+         "t": "Der Zug fällt aus.",
+         "fb": "retraso = Verspätung, nicht Ausfall.",
+         "code": "LEX"
+        },
+        {
+         "t": "Der Zug fährt von Gleis 20.",
+         "fb": "veinte minutos = 20 Minuten.",
+         "code": "LEX"
+        }
+       ],
+       "o_de": true
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "🧑 Taquillero",
+       "es": "¡Hola! ¿Qué desea?",
+       "de": "Hallo! Was möchten Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Kauf eine einfache Fahrkarte nach Valencia.",
+       "acc": [
+        "billete",
+        "ida"
+       ],
+       "model": "Un billete de ida para Valencia, por favor.",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Taquillero",
+       "es": "Muy bien. Son treinta euros.",
+       "de": "Sehr gut. Dreißig Euro."
+      },
+      {
+       "you": "type",
+       "q": "Frag, wann der nächste Zug fährt.",
+       "acc": [
+        "proximo|sale"
+       ],
+       "model": "¿A qué hora sale el próximo tren?",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Taquillero",
+       "es": "A las once y media, del andén dos.",
+       "de": "Um halb zwölf, von Gleis zwei."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob er direkt fährt.",
+       "acc": [
+        "directo"
+       ],
+       "model": "¿Es directo?",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Taquillero",
+       "es": "No, tiene que cambiar en Madrid.",
+       "de": "Nein, Sie müssen in Madrid umsteigen."
+      },
+      {
+       "you": "type",
+       "q": "Bedanke dich.",
+       "acc": [
+        "gracias"
+       ],
+       "model": "¡Muchas gracias!",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2-K5-S19",
+   "n": 19,
+   "slug": "wochenende",
+   "cluster": "A2-K5",
+   "title": "Wochenende erzählen",
+   "emoji": "🏖️",
+   "can": "Ich kann erzählen, was ich am Wochenende gemacht habe, und nachfragen.",
+   "partner": "👩 Lucía",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "ayer",
+      "pelicula",
+      "pasar",
+      "playa",
+      "anoche",
+      "anteayer",
+      "semana_pasada",
+      "ano_pasado",
+      "pasado",
+      "hace_tiempo"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "El sábado ___ a la playa.",
+       "o": [
+        "fui",
+        "fue"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "yo → fui."
+      },
+      {
+       "s": "Este fin de semana ___ mucho.",
+       "o": [
+        "he descansado",
+        "descansé ayer"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "este fin de semana → Perfecto."
+      },
+      {
+       "s": "Ayer ___ una película.",
+       "o": [
+        "vimos",
+        "hemos visto"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "ayer → Indefinido."
+      },
+      {
+       "s": "¿Qué ___ el domingo?",
+       "o": [
+        "hiciste",
+        "hizo"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "tú → hiciste."
+      }
+     ],
+     "type": [
+      {
+       "s": "El viernes ___ con unos amigos. (salir, yo)",
+       "h": "salir, yo, Indefinido",
+       "a": [
+        "salí"
+       ],
+       "code": "TEM",
+       "rule": "salir → salí"
+      },
+      {
+       "s": "¿Lo ___ bien? (pasar, tú)",
+       "h": "pasar, tú, Indefinido",
+       "a": [
+        "pasaste"
+       ],
+       "code": "PER",
+       "rule": "tú → -aste"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "El",
+        "sábado",
+        "fuimos",
+        "a",
+        "la",
+        "playa",
+        "y",
+        "comimos",
+        "arroz."
+       ],
+       "de": "Am Samstag sind wir an den Strand gefahren und haben Reis gegessen.",
+       "code": "ORD",
+       "tip": "Abgeschlossene Ereignisse → Indefinido."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Lucía",
+       "es": "¡Hola, Jonas! ¿Qué tal el fin de semana?",
+       "de": "Hallo Jonas! Wie war das Wochenende?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es sehr gut war.",
+       "acc": [
+        "bien|genial"
+       ],
+       "model": "¡Muy bien, gracias!",
+       "hint": "gut = bien"
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Qué hiciste?",
+       "de": "Was hast du gemacht?"
+      },
+      {
+       "you": "choice",
+       "q": "Am Samstag warst du am Strand.",
+       "o": [
+        {
+         "t": "El sábado fui a la playa.",
+         "ok": true
+        },
+        {
+         "t": "El sábado fue a la playa.",
+         "fb": "fue = er/sie ging. Ich = fui.",
+         "code": "PER"
+        },
+        {
+         "t": "El sábado voy a la playa.",
+         "fb": "voy = ich gehe (jetzt). Vergangenheit = fui.",
+         "code": "TEM"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¡Qué bien! ¿Con quién?",
+       "de": "Wie schön! Mit wem?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du mit Freunden dort warst.",
+       "acc": [
+        "amigos"
+       ],
+       "model": "Con unos amigos.",
+       "hint": "mit Freunden = con unos amigos"
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Y el domingo?",
+       "de": "Und am Sonntag?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du am Sonntag zu Hause geblieben bist und dich ausgeruht hast.",
+       "acc": [
+        "casa",
+        "descans"
+       ],
+       "model": "El domingo me quedé en casa y descansé.",
+       "hint": "ich blieb = me quedé, ich ruhte mich aus = descansé"
+      },
+      {
+       "you": "type",
+       "q": "Frag zurück, was sie gemacht hat.",
+       "acc": [
+        "y tu|hiciste"
+       ],
+       "model": "¿Y tú? ¿Qué hiciste?",
+       "hint": "was hast du gemacht = qué hiciste"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Lucía",
+       "es": "¿Qué tal el sábado?",
+       "de": "Wie war der Samstag?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du ins Museum gegangen bist.",
+       "acc": [
+        "fui",
+        "museo"
+       ],
+       "model": "Fui al museo.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Te gustó?",
+       "de": "Hat es dir gefallen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es dir sehr gefallen hat.",
+       "acc": [
+        "gusto"
+       ],
+       "model": "Sí, me gustó mucho.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Lucía",
+       "es": "¿Y por la noche?",
+       "de": "Und abends?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du mit Ana zu Abend gegessen hast.",
+       "acc": [
+        "cen",
+        "ana"
+       ],
+       "model": "Cené con Ana.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Frag, was sie am Wochenende gemacht hat.",
+       "acc": [
+        "hiciste"
+       ],
+       "model": "¿Y tú, qué hiciste?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A2-K5-S23",
+   "n": 23,
+   "slug": "ausflug-wetter",
+   "cluster": "A2-K5",
+   "title": "Ausflug und Wetter",
+   "emoji": "⛅",
+   "can": "Ich kann über das Wetter sprechen und einen Ausflug planen und davon erzählen.",
+   "partner": "👨 Pablo",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "sol",
+      "viento",
+      "hace_sol",
+      "hace_calor",
+      "hace_viento",
+      "excursion",
+      "montana",
+      "playa",
+      "primavera",
+      "verano"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Hoy ___ mucho calor.",
+       "o": [
+        "hace",
+        "hay"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "Wetter mit hacer: hace calor."
+      },
+      {
+       "s": "Ayer ___ todo el día.",
+       "o": [
+        "llovió",
+        "llueve"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "ayer → llovió."
+      },
+      {
+       "s": "Mañana ___ sol.",
+       "o": [
+        "va a hacer",
+        "hizo"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "Zukunft → va a hacer."
+      },
+      {
+       "s": "En la montaña ___ nieve.",
+       "o": [
+        "hay",
+        "hace"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "Schnee liegt → hay nieve."
+      }
+     ],
+     "type": [
+      {
+       "s": "¿Qué tiempo ___ hoy?",
+       "h": "hacer",
+       "a": [
+        "hace"
+       ],
+       "code": "LEX",
+       "rule": "¿Qué tiempo hace? = Wie ist das Wetter?"
+      },
+      {
+       "s": "Hace ___ (es ist windig)",
+       "h": "Wind",
+       "a": [
+        "viento"
+       ],
+       "code": "LEX",
+       "rule": "hace viento = es ist windig"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "El",
+        "domingo",
+        "hizo",
+        "sol",
+        "y",
+        "fuimos",
+        "a",
+        "la",
+        "montaña."
+       ],
+       "de": "Am Sonntag schien die Sonne und wir fuhren in die Berge.",
+       "code": "ORD",
+       "tip": "Wetter und Ereignis in der Vergangenheit: Indefinido."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨 Pablo",
+       "es": "¿Hacemos una excursión el sábado?",
+       "de": "Machen wir am Samstag einen Ausflug?"
+      },
+      {
+       "you": "type",
+       "q": "Sag ja und frag, wie das Wetter wird.",
+       "acc": [
+        "tiempo"
+       ],
+       "model": "¡Sí! ¿Qué tiempo va a hacer?",
+       "hint": "Wie wird das Wetter? = ¿Qué tiempo va a hacer?"
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "Va a hacer sol, pero también viento.",
+       "de": "Es wird sonnig, aber auch windig."
+      },
+      {
+       "you": "choice",
+       "q": "Schlag vor, eine Jacke mitzunehmen.",
+       "o": [
+        {
+         "t": "Entonces llevamos una chaqueta.",
+         "ok": true
+        },
+        {
+         "t": "Entonces llevamos un chaqueta.",
+         "fb": "la chaqueta → una chaqueta.",
+         "code": "GEN"
+        },
+        {
+         "t": "Entonces hace una chaqueta.",
+         "fb": "mitnehmen = llevar.",
+         "code": "LEX"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "Buena idea. ¿A la montaña o a la playa?",
+       "de": "Gute Idee. In die Berge oder an den Strand?"
+      },
+      {
+       "you": "type",
+       "q": "Wähle die Berge, weil es windig ist.",
+       "acc": [
+        "montana"
+       ],
+       "model": "A la montaña, porque hace viento.",
+       "hint": "weil = porque"
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "El lunes después... ¿Qué tal la excursión?",
+       "de": "Am Montag danach … Wie war der Ausflug?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es super war, aber am Nachmittag geregnet hat.",
+       "acc": [
+        "llovio"
+       ],
+       "model": "Fue genial, pero por la tarde llovió.",
+       "hint": "es regnete = llovió"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👨 Pablo",
+       "es": "¿Qué tiempo hace hoy en Valencia?",
+       "de": "Wie ist das Wetter heute in Valencia?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es heiß und sonnig ist.",
+       "acc": [
+        "calor|sol"
+       ],
+       "model": "Hace calor y hace sol.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Y ayer?",
+       "de": "Und gestern?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es gestern bewölkt war.",
+       "acc": [
+        "nublado"
+       ],
+       "model": "Ayer estuvo nublado.",
+       "hint": ""
+      },
+      {
+       "who": "👨 Pablo",
+       "es": "¿Adónde vas a ir el domingo?",
+       "de": "Wohin fährst du am Sonntag?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du an den Strand fährst.",
+       "acc": [
+        "playa"
+       ],
+       "model": "Voy a ir a la playa.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
