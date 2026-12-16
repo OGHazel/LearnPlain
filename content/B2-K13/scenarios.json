@@ -1,0 +1,711 @@
+{
+ "cl": "B2-K13",
+ "scenarios": [
+  {
+   "id": "B2-K13-S41",
+   "n": 41,
+   "slug": "mietvertrag",
+   "cluster": "B2-K13",
+   "title": "Mietvertrag verhandeln",
+   "emoji": "📄",
+   "can": "Ich kann einen Mietvertrag besprechen, Klauseln hinterfragen und Bedingungen aushandeln.",
+   "partner": "👩 Agente inmobiliaria",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "arrendador",
+      "arrendamiento",
+      "clausula",
+      "prorroga",
+      "prorrogar",
+      "rescindir",
+      "aval",
+      "subida",
+      "renta",
+      "suministros"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Si me ___ la renta, firmaría hoy mismo.",
+       "o": [
+        "rebajaran",
+        "rebajan"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "irrealer Fall: si + Imperfecto de subjuntivo, dann Condicional."
+      },
+      {
+       "s": "Le pedí que ___ la cláusula.",
+       "o": [
+        "cambiara",
+        "cambia"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "pedir que in der Vergangenheit → Imperfecto de subjuntivo."
+      },
+      {
+       "s": "El contrato se puede rescindir con dos meses de ___.",
+       "o": [
+        "preaviso",
+        "plazo"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "el preaviso = die Kündigungsfrist."
+      },
+      {
+       "s": "Aceptaría la subida ___ incluyeran los suministros.",
+       "o": [
+        "siempre que",
+        "siempre"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "siempre que + Subjuntivo = sofern."
+      }
+     ],
+     "type": [
+      {
+       "s": "Quería que el arrendador ___ la prórroga. (aceptar)",
+       "h": "aceptar, Imperf. Subj.",
+       "a": [
+        "aceptara",
+        "aceptase"
+       ],
+       "code": "MOD",
+       "rule": "aceptar → aceptara"
+      },
+      {
+       "s": "¿Hay ___ para negociar el precio? (Spielraum)",
+       "h": "Spielraum",
+       "a": [
+        "margen"
+       ],
+       "code": "LEX",
+       "rule": "el margen = der Spielraum"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Si",
+        "incluyeran",
+        "los",
+        "suministros,",
+        "firmaría",
+        "el",
+        "contrato."
+       ],
+       "de": "Wenn sie die Nebenkosten einschließen würden, würde ich unterschreiben.",
+       "code": "ORD",
+       "tip": "si + Imperf. Subj., Condicional."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Agente inmobiliaria",
+       "es": "Aquí tiene el contrato de arrendamiento. La renta es de mil euros.",
+       "de": "Hier ist der Mietvertrag. Die Miete beträgt tausend Euro."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob die Nebenkosten inbegriffen sind.",
+       "acc": [
+        "suministros",
+        "inclu"
+       ],
+       "model": "¿Los suministros están incluidos?",
+       "hint": "inbegriffen = incluido"
+      },
+      {
+       "who": "👩 Agente inmobiliaria",
+       "es": "No, no están incluidos. Y la renta se actualiza cada año.",
+       "de": "Nein, die zahlt man extra. Und die Miete wird jedes Jahr angepasst."
+      },
+      {
+       "you": "choice",
+       "q": "Sag, dass du unterschreiben würdest, wenn sie die Miete senken würden.",
+       "o": [
+        {
+         "t": "Si rebajaran la renta, firmaría el contrato.",
+         "ok": true
+        },
+        {
+         "t": "Si rebajarían la renta, firmaría el contrato.",
+         "fb": "Nach si nie Condicional: rebajaran.",
+         "code": "MOD"
+        },
+        {
+         "t": "Si rebajan la renta, firmaría el contrato.",
+         "fb": "irreal → Imperfecto de subjuntivo: rebajaran.",
+         "code": "TEM"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Agente inmobiliaria",
+       "es": "Puedo hablar con el arrendador, pero no le gusta ceder.",
+       "de": "Ich kann mit dem Vermieter sprechen, aber er gibt ungern nach."
+      },
+      {
+       "you": "type",
+       "q": "Schlag einen Kompromiss vor – du unterschreibst für drei Jahre, wenn er die Miete nicht erhöht.",
+       "acc": [
+        "tres anos",
+        "subida|suba|no sube"
+       ],
+       "model": "Firmo por tres años siempre que no haya subida de la renta.",
+       "hint": "siempre que + Subjuntivo"
+      },
+      {
+       "you": "choice",
+       "q": "Frag nach der Kündigungsfrist.",
+       "o": [
+        {
+         "t": "¿Cuánto preaviso hay que dar para rescindir el contrato?",
+         "ok": true
+        },
+        {
+         "t": "¿Cuánto preaviso hay que dar para rescindir del contrato?",
+         "fb": "rescindir + direktes Objekt, ohne de.",
+         "code": "PRE"
+        },
+        {
+         "t": "¿Cuánta preaviso hay que dar para rescindir el contrato?",
+         "fb": "el preaviso → cuánto.",
+         "code": "GEN"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Agente inmobiliaria",
+       "es": "Dos meses. Lo pone en la cláusula ocho.",
+       "de": "Zwei Monate. Das steht in Klausel acht."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Agente inmobiliaria",
+       "es": "¿Tiene dudas sobre el contrato?",
+       "de": "Haben Sie Fragen zum Vertrag?"
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob der Vertrag verlängert werden kann.",
+       "acc": [
+        "prorrog|prorroga"
+       ],
+       "model": "¿Se puede prorrogar el contrato?",
+       "hint": ""
+      },
+      {
+       "who": "👩 Agente inmobiliaria",
+       "es": "Sí, se prorroga cada año.",
+       "de": "Ja, er verlängert sich jährlich."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du lieber einen Vertrag ohne Bürgschaft hättest.",
+       "acc": [
+        "preferiria|me gustaria",
+        "aval"
+       ],
+       "model": "Preferiría un contrato sin aval.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du gefragt hattest, ob sie die Kaution senken könnten.",
+       "acc": [
+        "pregunte|habia preguntado",
+        "si podian|si pudieran"
+       ],
+       "model": "Pregunté si podían rebajar la fianza.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2-K13-S45",
+   "n": 45,
+   "slug": "facharzt",
+   "cluster": "B2-K13",
+   "title": "Diagnose und Behandlung",
+   "emoji": "🩺",
+   "can": "Ich kann beim Facharzt Beschwerden genau beschreiben und Diagnose und Behandlung verstehen.",
+   "partner": "👨‍⚕️ Traumatólogo",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "ecografia",
+      "resonancia",
+      "especialista",
+      "medico_de_cabecera",
+      "cronico",
+      "analgesico",
+      "fisioterapia",
+      "inflamacion",
+      "diagnostico",
+      "diagnosticar"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "El médico de cabecera me ___ al especialista.",
+       "o": [
+        "derivó",
+        "derivé"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "er → derivó."
+      },
+      {
+       "s": "Me dijo que ___ una resonancia.",
+       "o": [
+        "me hiciera",
+        "me hago"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "Aufforderung in der Vergangenheit → Imperfecto de subjuntivo."
+      },
+      {
+       "s": "Llevo tres semanas ___ dolor.",
+       "o": [
+        "con",
+        "de"
+       ],
+       "a": 0,
+       "code": "PRE",
+       "why": "llevar + Zeit + con."
+      },
+      {
+       "s": "Es una lesión ___, no aguda.",
+       "o": [
+        "crónica",
+        "crónico"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "la lesión → crónica."
+      }
+     ],
+     "type": [
+      {
+       "s": "Me ha dado un ___. (Entzündungshemmer)",
+       "h": "Entzündungshemmer",
+       "a": [
+        "antiinflamatorio"
+       ],
+       "code": "LEX",
+       "rule": "el antiinflamatorio"
+      },
+      {
+       "s": "Estoy en la lista de ___. (Warteliste)",
+       "h": "Warteliste",
+       "a": [
+        "espera"
+       ],
+       "code": "LEX",
+       "rule": "la lista de espera"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Me",
+        "duele",
+        "la",
+        "rodilla",
+        "desde",
+        "que",
+        "empecé",
+        "a",
+        "correr."
+       ],
+       "de": "Mir tut das Knie weh, seit ich angefangen habe zu laufen.",
+       "code": "ORD",
+       "tip": "desde que + Indefinido."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨‍⚕️ Traumatólogo",
+       "es": "Buenos días. Su médico de cabecera le ha derivado aquí. ¿Qué le pasa?",
+       "de": "Guten Tag. Ihr Hausarzt hat Sie überwiesen. Was fehlt Ihnen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass dir seit einem Monat das Knie wehtut.",
+       "acc": [
+        "rodilla",
+        "mes"
+       ],
+       "model": "Me duele la rodilla desde hace un mes.",
+       "hint": "seit einem Monat = desde hace un mes"
+      },
+      {
+       "who": "👨‍⚕️ Traumatólogo",
+       "es": "¿Le duele más al subir escaleras?",
+       "de": "Tut es beim Treppensteigen mehr weh?"
+      },
+      {
+       "you": "choice",
+       "q": "Sag, dass es vor allem nach dem Sport schlimmer wird.",
+       "o": [
+        {
+         "t": "Sí, sobre todo me duele más después de hacer deporte.",
+         "ok": true
+        },
+        {
+         "t": "Sí, sobre todo me duele más después de hago deporte.",
+         "fb": "después de + Infinitiv.",
+         "code": "PER"
+        },
+        {
+         "t": "Sí, sobre todo me duelo más después de hacer deporte.",
+         "fb": "doler wie gustar: me duele.",
+         "code": "PRO"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨‍⚕️ Traumatólogo",
+       "es": "Vamos a hacer una ecografía. Puede ser una inflamación.",
+       "de": "Wir machen einen Ultraschall. Es kann eine Entzündung sein."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob es etwas Chronisches ist.",
+       "acc": [
+        "cronic"
+       ],
+       "model": "¿Es algo crónico?",
+       "hint": "chronisch = crónico"
+      },
+      {
+       "who": "👨‍⚕️ Traumatólogo",
+       "es": "No lo creo. Le recomiendo fisioterapia.",
+       "de": "Glaube ich nicht. Ich empfehle Ihnen Physiotherapie."
+      },
+      {
+       "you": "type",
+       "q": "Frag, wie lange du keinen Sport machen darfst.",
+       "acc": [
+        "cuanto tiempo",
+        "deporte"
+       ],
+       "model": "¿Cuánto tiempo no puedo hacer deporte?",
+       "hint": "wie lange = cuánto tiempo"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👨‍⚕️ Traumatólogo",
+       "es": "¿Qué le ha dicho el especialista?",
+       "de": "Was hat der Facharzt gesagt?"
+      },
+      {
+       "you": "type",
+       "q": "Gib wieder, dass er gesagt hat, du sollst zur Physiotherapie gehen.",
+       "acc": [
+        "dijo que|me ha dicho que",
+        "fisioterapia"
+       ],
+       "model": "Me dijo que fuera a fisioterapia.",
+       "hint": ""
+      },
+      {
+       "who": "👨‍⚕️ Traumatólogo",
+       "es": "¿Y te ha dado algo para el dolor?",
+       "de": "Und hat er dir etwas gegen die Schmerzen gegeben?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass er dir ein Schmerzmittel verschrieben hat.",
+       "acc": [
+        "analgesico"
+       ],
+       "model": "Sí, me ha dado un analgésico.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B2-K13-S51",
+   "n": 51,
+   "slug": "unfall-versicherung",
+   "cluster": "B2-K13",
+   "title": "Unfall und Versicherungsfall",
+   "emoji": "🚗",
+   "can": "Ich kann einen Unfall schildern, Schuldfragen klären und mit der Versicherung sprechen.",
+   "partner": "👩 Aseguradora",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "parte_amistoso",
+      "perito",
+      "coche_de_sustitucion",
+      "si_hubiera_frenado",
+      "atestado",
+      "responsable_k13",
+      "culpable",
+      "colision",
+      "chocar",
+      "choque"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "El otro coche ___ cuando el semáforo estaba en rojo.",
+       "o": [
+        "pasó",
+        "pasaba"
+       ],
+       "a": 0,
+       "code": "TEM",
+       "why": "einmalige Handlung → Indefinido; Hintergrund → Imperfecto."
+      },
+      {
+       "s": "Si hubiera frenado antes, no ___ chocado.",
+       "o": [
+        "habría",
+        "había"
+       ],
+       "a": 0,
+       "code": "MOD",
+       "why": "irreale Vergangenheit: habría + Partizip."
+      },
+      {
+       "s": "El coche fue ___ por un perito.",
+       "o": [
+        "revisado",
+        "revisar"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "el coche → revisado."
+      },
+      {
+       "s": "Tengo un seguro a todo ___.",
+       "o": [
+        "riesgo",
+        "riesgos"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "a todo riesgo = Vollkasko."
+      }
+     ],
+     "type": [
+      {
+       "s": "Rellenamos el parte ___. (einvernehmlich)",
+       "h": "einvernehmlich",
+       "a": [
+        "amistoso"
+       ],
+       "code": "LEX",
+       "rule": "el parte amistoso = der Unfallbericht"
+      },
+      {
+       "s": "El otro conductor ___ la culpa. (hat zugegeben)",
+       "h": "hat zugegeben",
+       "a": [
+        "ha reconocido",
+        "reconoció"
+       ],
+       "code": "PER",
+       "rule": "reconocer la culpa"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Si",
+        "el",
+        "otro",
+        "conductor",
+        "hubiera",
+        "frenado,",
+        "no",
+        "habría",
+        "pasado",
+        "nada."
+       ],
+       "de": "Wenn der andere Fahrer gebremst hätte, wäre nichts passiert.",
+       "code": "ORD",
+       "tip": "si + Pluscuamperfecto de subj., Condicional compuesto."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Aseguradora",
+       "es": "Atención al cliente, ¿en qué puedo ayudarle?",
+       "de": "Kundenservice, wie kann ich helfen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du einen Unfall hattest und ihn melden möchtest.",
+       "acc": [
+        "accidente"
+       ],
+       "model": "He tenido un accidente y quiero dar el parte.",
+       "hint": "einen Unfall haben = tener un accidente"
+      },
+      {
+       "who": "👩 Aseguradora",
+       "es": "¿Cómo ocurrió?",
+       "de": "Wie ist es passiert?"
+      },
+      {
+       "you": "choice",
+       "q": "Beschreib, dass du an der Ampel standest und ein Auto hinten auffuhr.",
+       "o": [
+        {
+         "t": "Esperaba en el semáforo y un coche chocó contra mí.",
+         "ok": true
+        },
+        {
+         "t": "Esperé en el semáforo y un coche chocaba contra mí.",
+         "fb": "Hintergrund → esperaba; Ereignis → chocó.",
+         "code": "TEM"
+        },
+        {
+         "t": "Esperaba en el semáforo y un coche chocó con mí.",
+         "fb": "con + yo = conmigo; contra mí.",
+         "code": "PRO"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Aseguradora",
+       "es": "¿Rellenaron el parte amistoso?",
+       "de": "Haben Sie den Unfallbericht ausgefüllt?"
+      },
+      {
+       "you": "type",
+       "q": "Sag ja, und dass der andere Fahrer die Schuld anerkannt hat.",
+       "acc": [
+        "culpa"
+       ],
+       "model": "Sí, y el otro conductor reconoció la culpa.",
+       "hint": "Schuld = la culpa"
+      },
+      {
+       "who": "👩 Aseguradora",
+       "es": "Perfecto. Le enviaremos un perito.",
+       "de": "Perfekt. Wir schicken Ihnen einen Gutachter."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du einen Ersatzwagen bekommst.",
+       "acc": [
+        "coche de sustitucion"
+       ],
+       "model": "¿Me dan un coche de sustitución?",
+       "hint": "Ersatzwagen = coche de sustitución"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Aseguradora",
+       "es": "¿Hubo heridos?",
+       "de": "Gab es Verletzte?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es nur Sachschaden gab.",
+       "acc": [
+        "dano|danos",
+        "material"
+       ],
+       "model": "No, solo daños materiales.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Aseguradora",
+       "es": "¿Quién tuvo la culpa?",
+       "de": "Wer war schuld?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass der andere Fahrer bei Rot gefahren ist.",
+       "acc": [
+        "rojo"
+       ],
+       "model": "El otro conductor pasó en rojo.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass nichts passiert wäre, wenn er gebremst hätte.",
+       "acc": [
+        "si hubiera|si hubiese",
+        "habria"
+       ],
+       "model": "Si hubiera frenado, no habría pasado nada.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
