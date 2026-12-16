@@ -140,7 +140,7 @@ mal | schlecht | Adv | 12 | Me siento muy mal. | Ich fühle mich sehr schlecht.
 mejor | besser | Adv | 12 | Hoy me siento mejor. | Heute fühle ich mich besser. | fm=mejores
 # ---- Heute und schon (Perfecto als Chunk)
 todavía | noch | Adv | 3,9,11 | Todavía no tengo hambre. | Ich habe noch keinen Hunger. | mn=todavía no = noch nicht; ya = schon.
-la hambre | der Hunger | N | 11 | Tengo hambre. | Ich habe Hunger. | id=hambre | mn=tener hambre: Hunger haben (el hambre, weil betontes a).
+el hambre | der Hunger | N | 11 | Tengo hambre. | Ich habe Hunger. | id=hambre | mn=tener hambre: Hunger haben (el hambre, weil betontes a).
 la sed | der Durst | N | 11 | Tengo sed. | Ich habe Durst. | id=sed
 esta mañana | heute Morgen | Ch | 3,9,11 | Esta mañana voy al mercado. | Heute Morgen gehe ich auf den Markt. | id=esta_manana
 esta tarde | heute Nachmittag | Ch | 9,12 | Esta tarde voy a la farmacia. | Heute Nachmittag gehe ich zur Apotheke. | id=esta_tarde

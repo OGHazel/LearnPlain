@@ -2819,12 +2819,12 @@
  },
  {
   "id": "hambre",
-  "es": "la hambre",
+  "es": "el hambre",
   "de": [
    "der Hunger"
   ],
   "wt": "N",
-  "g": "f",
+  "g": "m",
   "lvl": "A1",
   "cl": "A1-K4",
   "scen": [

@@ -1,0 +1,1084 @@
+{
+ "cl": "A1-K4",
+ "scenarios": [
+  {
+   "id": "A1-K4-S3",
+   "n": 3,
+   "slug": "markt",
+   "cluster": "A1-K4",
+   "title": "Auf dem Markt",
+   "emoji": "🛒",
+   "can": "Ich kann auf dem Markt Mengen bestellen, nach dem Preis fragen und bezahlen.",
+   "partner": "👨‍🌾 Vendedor",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "medio_kilo",
+      "que_desea",
+      "pongame",
+      "kilo",
+      "queso",
+      "mercado",
+      "fruta",
+      "verdura",
+      "manzana",
+      "pera"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Un kilo de ___, por favor.",
+       "o": [
+        "manzanas",
+        "manzana"
+       ],
+       "a": 0,
+       "code": "GEN",
+       "why": "Bei Mengen steht der Plural: un kilo de manzanas."
+      },
+      {
+       "s": "___ kilo de tomates.",
+       "o": [
+        "Medio",
+        "Media"
+       ],
+       "a": 0,
+       "code": "GEN",
+       "why": "el kilo → medio kilo."
+      },
+      {
+       "s": "¿Cuánto ___ las fresas?",
+       "o": [
+        "cuestan",
+        "cuesta"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "las fresas (Plural) → cuestan."
+      },
+      {
+       "s": "Me ___ las uvas.",
+       "o": [
+        "gustan",
+        "gusta"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "Was gefällt, bestimmt die Endung: las uvas → gustan."
+      }
+     ],
+     "type": [
+      {
+       "s": "Una ___ de huevos.",
+       "h": "Dutzend",
+       "a": [
+        "docena"
+       ],
+       "code": "LEX",
+       "rule": "la docena = das Dutzend"
+      },
+      {
+       "s": "¿Me ___ medio kilo de queso?",
+       "h": "geben, Sie",
+       "a": [
+        "pone"
+       ],
+       "code": "LEX",
+       "rule": "¿Me pone …? = Geben Sie mir …?"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Póngame",
+        "un",
+        "kilo",
+        "de",
+        "patatas,",
+        "por",
+        "favor."
+       ],
+       "de": "Geben Sie mir bitte ein Kilo Kartoffeln.",
+       "code": "ORD",
+       "tip": "Póngame zuerst, dann die Menge."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👨‍🌾 Vendedor",
+       "es": "¡Buenos días! ¿Qué desea?",
+       "de": "Guten Morgen! Was möchten Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Bestelle ein Kilo Äpfel.",
+       "acc": [
+        "kilo de manzanas"
+       ],
+       "model": "Un kilo de manzanas, por favor.",
+       "hint": "un kilo de + Plural"
+      },
+      {
+       "who": "👨‍🌾 Vendedor",
+       "es": "Muy bien. ¿Algo más?",
+       "de": "Sehr gut. Sonst noch etwas?"
+      },
+      {
+       "you": "choice",
+       "q": "Du möchtest noch Tomaten.",
+       "o": [
+        {
+         "t": "Y un kilo de tomates.",
+         "ok": true
+        },
+        {
+         "t": "Y una kilo de tomates.",
+         "fb": "el kilo → un kilo.",
+         "code": "GEN"
+        },
+        {
+         "t": "Y un kilo de tomate.",
+         "fb": "Bei Mengen steht der Plural: tomates.",
+         "code": "GEN"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👨‍🌾 Vendedor",
+       "es": "Aquí tiene.",
+       "de": "Bitte schön."
+      },
+      {
+       "you": "type",
+       "q": "Frag, was es kostet.",
+       "acc": [
+        "cuanto (es|cuesta)"
+       ],
+       "model": "¿Cuánto es?",
+       "hint": "Was macht das? = ¿Cuánto es?"
+      },
+      {
+       "who": "👨‍🌾 Vendedor",
+       "es": "Son cinco euros.",
+       "de": "Das macht fünf Euro."
+      },
+      {
+       "you": "choice",
+       "q": "Wie viel zahlst du?",
+       "o": [
+        {
+         "t": "cinco euros",
+         "ok": true
+        },
+        {
+         "t": "quince euros",
+         "fb": "cinco = fünf, quince = fünfzehn.",
+         "code": "LEX"
+        },
+        {
+         "t": "cincuenta euros",
+         "fb": "cinco = fünf, cincuenta = fünfzig.",
+         "code": "LEX"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "you": "type",
+       "q": "Bedanke dich.",
+       "acc": [
+        "gracias"
+       ],
+       "model": "¡Gracias!",
+       "hint": "gracias"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩‍🌾 Vendedora",
+       "es": "¡Hola! ¿Qué desea?",
+       "de": "Hallo! Was möchten Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Bestelle ein Kilo Tomaten.",
+       "acc": [
+        "kilo de tomates"
+       ],
+       "model": "Un kilo de tomates, por favor.",
+       "hint": ""
+      },
+      {
+       "who": "👩‍🌾 Vendedora",
+       "es": "¿Algo más?",
+       "de": "Sonst noch etwas?"
+      },
+      {
+       "you": "type",
+       "q": "Frag, was die Äpfel kosten.",
+       "acc": [
+        "cuanto (cuestan|cuesta|es)"
+       ],
+       "model": "¿Cuánto cuestan las manzanas?",
+       "hint": ""
+      },
+      {
+       "who": "👩‍🌾 Vendedora",
+       "es": "Dos euros el kilo.",
+       "de": "Zwei Euro das Kilo."
+      },
+      {
+       "you": "type",
+       "q": "Bestelle zwei Kilo Äpfel.",
+       "acc": [
+        "dos kilos de manzanas"
+       ],
+       "model": "Dos kilos de manzanas, por favor.",
+       "hint": ""
+      },
+      {
+       "who": "👩‍🌾 Vendedora",
+       "es": "Aquí tiene. Son seis euros.",
+       "de": "Bitte schön. Das macht sechs Euro."
+      },
+      {
+       "you": "type",
+       "q": "Bedanke dich und verabschiede dich.",
+       "acc": [
+        "gracias"
+       ],
+       "model": "¡Gracias! ¡Adiós!",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-K4-S9",
+   "n": 9,
+   "slug": "kleidung",
+   "cluster": "A1-K4",
+   "title": "Kleidung kaufen",
+   "emoji": "👕",
+   "can": "Ich kann Kleidung kaufen, nach Größe und Farbe fragen und anprobieren.",
+   "partner": "👩 Dependienta",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "color",
+      "marron",
+      "camiseta",
+      "camisa",
+      "pantalon",
+      "falda",
+      "chaqueta",
+      "zapatillas",
+      "talla",
+      "descuento"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Busco una camiseta ___.",
+       "o": [
+        "negra",
+        "negro"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "la camiseta → negra."
+      },
+      {
+       "s": "¿Tiene esta falda en ___ talla 38?",
+       "o": [
+        "la",
+        "el"
+       ],
+       "a": 0,
+       "code": "GEN",
+       "why": "la talla."
+      },
+      {
+       "s": "Este pantalón me ___ grande.",
+       "o": [
+        "queda",
+        "quedan"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "el pantalón (Singular) → queda."
+      },
+      {
+       "s": "Las zapatillas me ___ bien.",
+       "o": [
+        "quedan",
+        "queda"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "las zapatillas (Plural) → quedan."
+      }
+     ],
+     "type": [
+      {
+       "s": "¿Dónde está el ___?",
+       "h": "Umkleide",
+       "a": [
+        "probador"
+       ],
+       "code": "LEX",
+       "rule": "el probador = die Umkleidekabine"
+      },
+      {
+       "s": "¿Puedo ___ la chaqueta?",
+       "h": "anprobieren",
+       "a": [
+        "probarme"
+       ],
+       "code": "PRO",
+       "rule": "sich anprobieren = probarse: probarme."
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "¿Tiene",
+        "esta",
+        "camisa",
+        "en",
+        "azul?"
+       ],
+       "de": "Haben Sie dieses Hemd in Blau?",
+       "code": "ORD",
+       "tip": "Farbe mit en: en azul."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Dependienta",
+       "es": "¡Hola! ¿Qué busca?",
+       "de": "Hallo! Was suchen Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du ein T-Shirt suchst.",
+       "acc": [
+        "camiseta"
+       ],
+       "model": "Sí, busco una camiseta.",
+       "hint": "ich suche = busco"
+      },
+      {
+       "who": "👩 Dependienta",
+       "es": "¿De qué color?",
+       "de": "In welcher Farbe?"
+      },
+      {
+       "you": "choice",
+       "q": "Du möchtest ein weißes.",
+       "o": [
+        {
+         "t": "Blanca, por favor.",
+         "ok": true
+        },
+        {
+         "t": "Blanco, por favor.",
+         "fb": "la camiseta → blanca.",
+         "code": "KON"
+        },
+        {
+         "t": "Blancas, por favor.",
+         "fb": "Ein T-Shirt – Singular: blanca.",
+         "code": "KON"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Dependienta",
+       "es": "¿Qué talla?",
+       "de": "Welche Größe?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du Größe 38 hast.",
+       "acc": [
+        "talla"
+       ],
+       "model": "La talla treinta y ocho.",
+       "hint": "die Größe = la talla"
+      },
+      {
+       "who": "👩 Dependienta",
+       "es": "Aquí tiene. El probador está a la derecha.",
+       "de": "Hier bitte. Die Umkleide ist rechts."
+      },
+      {
+       "who": "👩 Dependienta",
+       "es": "¿Qué tal?",
+       "de": "Und?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es dir zu klein ist.",
+       "acc": [
+        "pequena"
+       ],
+       "model": "Me queda pequeña.",
+       "hint": "es ist mir zu klein = me queda pequeña"
+      },
+      {
+       "who": "👩 Dependienta",
+       "es": "Aquí tiene la talla cuarenta.",
+       "de": "Hier ist Größe 40."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass es gut passt und du es nimmst.",
+       "acc": [
+        "bien"
+       ],
+       "model": "Me queda bien. ¿Cuánto cuesta?",
+       "hint": "passt gut = me queda bien"
+      },
+      {
+       "who": "👩 Dependienta",
+       "es": "Quince euros. Hoy hay un descuento del diez por ciento.",
+       "de": "Fünfzehn Euro. Heute gibt es zehn Prozent Rabatt."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du mit Karte zahlen kannst.",
+       "acc": [
+        "tarjeta"
+       ],
+       "model": "¿Puedo pagar con tarjeta?",
+       "hint": "mit Karte = con tarjeta"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Dependienta",
+       "es": "¡Buenas tardes! ¿Qué busca?",
+       "de": "Guten Tag! Was suchen Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du eine Jacke suchst.",
+       "acc": [
+        "chaqueta"
+       ],
+       "model": "Busco una chaqueta.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Dependienta",
+       "es": "¿Qué talla tiene?",
+       "de": "Welche Größe haben Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du Größe 40 hast.",
+       "acc": [
+        "talla",
+        "cuarenta"
+       ],
+       "model": "La talla cuarenta.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Dependienta",
+       "es": "Tenemos esta chaqueta en negro y en marrón.",
+       "de": "Wir haben diese Jacke in Schwarz und Braun."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du die braune möchtest.",
+       "acc": [
+        "marron"
+       ],
+       "model": "En marrón, por favor.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Dependienta",
+       "es": "¿Qué tal le queda?",
+       "de": "Wie passt sie Ihnen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass sie dir zu groß ist.",
+       "acc": [
+        "grande"
+       ],
+       "model": "Me queda grande.",
+       "hint": ""
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob es sie in Größe 38 gibt.",
+       "acc": [
+        "talla"
+       ],
+       "model": "¿Tiene la talla treinta y ocho?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-K4-S11",
+   "n": 11,
+   "slug": "supermarkt",
+   "cluster": "A1-K4",
+   "title": "Supermarkt",
+   "emoji": "🧺",
+   "can": "Ich kann im Supermarkt nach Produkten fragen und an der Kasse bezahlen.",
+   "partner": "🧑 Empleado",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "arroz",
+      "yogur",
+      "mantequilla",
+      "refresco",
+      "paquete",
+      "pasillo",
+      "oferta",
+      "ticket",
+      "encontrar",
+      "donde_puedo_encontrar"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "¿Dónde puedo encontrar ___ leche?",
+       "o": [
+        "la",
+        "el"
+       ],
+       "a": 0,
+       "code": "GEN",
+       "why": "la leche."
+      },
+      {
+       "s": "Un ___ de agua.",
+       "o": [
+        "litro",
+        "kilo"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "Flüssigkeiten in Litern: un litro."
+      },
+      {
+       "s": "Las ofertas están en el ___ tres.",
+       "o": [
+        "pasillo",
+        "producto"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "el pasillo = der Gang."
+      },
+      {
+       "s": "Un paquete ___ arroz.",
+       "o": [
+        "de",
+        "con"
+       ],
+       "a": 0,
+       "code": "PRE",
+       "why": "Mengen mit de: un paquete de arroz."
+      }
+     ],
+     "type": [
+      {
+       "s": "¿___ está el yogur?",
+       "h": "wo?",
+       "a": [
+        "dónde"
+       ],
+       "code": "LEX",
+       "rule": "dónde = wo"
+      },
+      {
+       "s": "Dos ___ de refresco.",
+       "h": "Dosen",
+       "a": [
+        "latas"
+       ],
+       "code": "LEX",
+       "rule": "la lata → dos latas."
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "¿Dónde",
+        "puedo",
+        "encontrar",
+        "el",
+        "aceite?"
+       ],
+       "de": "Wo finde ich das Öl?",
+       "code": "ORD",
+       "tip": "Dónde puedo encontrar … = wo finde ich …"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Frag den Mitarbeiter, wo du Butter findest.",
+       "acc": [
+        "mantequilla"
+       ],
+       "model": "Perdone, ¿dónde puedo encontrar la mantequilla?",
+       "hint": "die Butter = la mantequilla"
+      },
+      {
+       "who": "🧑 Empleado",
+       "es": "En el pasillo cinco, al lado del queso.",
+       "de": "In Gang fünf, neben dem Käse."
+      },
+      {
+       "you": "choice",
+       "q": "Wo ist die Butter?",
+       "o": [
+        {
+         "t": "en el pasillo cinco",
+         "ok": true
+        },
+        {
+         "t": "en el pasillo quince",
+         "fb": "cinco = fünf.",
+         "code": "LEX"
+        },
+        {
+         "t": "al lado del pan",
+         "fb": "Er sagte: al lado del queso (neben dem Käse).",
+         "code": "LEX"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob es Joghurt im Angebot gibt.",
+       "acc": [
+        "yogur",
+        "oferta"
+       ],
+       "model": "¿Hay yogur en oferta?",
+       "hint": "im Angebot = en oferta"
+      },
+      {
+       "who": "🧑 Empleado",
+       "es": "Sí, los yogures están en oferta esta semana.",
+       "de": "Ja, die Joghurts sind diese Woche im Angebot."
+      },
+      {
+       "who": "👩 Cajera",
+       "es": "Son doce euros con cincuenta. ¿Necesita bolsa?",
+       "de": "Das macht zwölf Euro fünfzig. Brauchen Sie eine Tüte?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du eine Tüte brauchst.",
+       "acc": [
+        "bolsa|si"
+       ],
+       "model": "Sí, una bolsa, por favor.",
+       "hint": "die Tüte = la bolsa"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du mit Karte zahlst.",
+       "acc": [
+        "tarjeta"
+       ],
+       "model": "Con tarjeta, por favor.",
+       "hint": "mit Karte = con tarjeta"
+      },
+      {
+       "who": "👩 Cajera",
+       "es": "¿Quiere el ticket?",
+       "de": "Möchten Sie den Bon?"
+      },
+      {
+       "you": "type",
+       "q": "Sag ja, bitte.",
+       "acc": [
+        "si"
+       ],
+       "model": "Sí, por favor.",
+       "hint": "ja = sí"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Frag, wo du Reis findest.",
+       "acc": [
+        "arroz"
+       ],
+       "model": "¿Dónde puedo encontrar el arroz?",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Empleado",
+       "es": "En el pasillo dos.",
+       "de": "In Gang zwei."
+      },
+      {
+       "you": "type",
+       "q": "Frag, wo die Tiefkühlprodukte sind.",
+       "acc": [
+        "congelad"
+       ],
+       "model": "¿Y los productos congelados?",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Empleado",
+       "es": "Allí, a la izquierda.",
+       "de": "Dort, links."
+      },
+      {
+       "who": "👩 Cajera",
+       "es": "Son ocho euros. ¿Bolsa?",
+       "de": "Das macht acht Euro. Tüte?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du keine Tüte brauchst und bar zahlst.",
+       "acc": [
+        "no",
+        "efectivo"
+       ],
+       "model": "No, gracias. Pago en efectivo.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-K4-S12",
+   "n": 12,
+   "slug": "apotheke",
+   "cluster": "A1-K4",
+   "title": "Apotheke",
+   "emoji": "💊",
+   "can": "Ich kann in der Apotheke Beschwerden beschreiben und verstehen, wie ich ein Mittel nehme.",
+   "partner": "👩‍⚕️ Farmacéutica",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "pastilla",
+      "receta",
+      "jarabe",
+      "dolor",
+      "fiebre",
+      "tos",
+      "cabeza",
+      "garganta",
+      "me_duele",
+      "dolor_de_cabeza"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Me ___ la cabeza.",
+       "o": [
+        "duele",
+        "duelen"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "la cabeza (Singular) → duele."
+      },
+      {
+       "s": "Me ___ los pies.",
+       "o": [
+        "duelen",
+        "duele"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "los pies (Plural) → duelen."
+      },
+      {
+       "s": "Tengo dolor ___ garganta.",
+       "o": [
+        "de",
+        "en"
+       ],
+       "a": 0,
+       "code": "PRE",
+       "why": "dolor de … = …schmerzen."
+      },
+      {
+       "s": "Tome una pastilla ___ veces al día.",
+       "o": [
+        "dos",
+        "doce"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "dos veces al día = zweimal täglich."
+      }
+     ],
+     "type": [
+      {
+       "s": "Tengo ___ y tos.",
+       "h": "Fieber",
+       "a": [
+        "fiebre"
+       ],
+       "code": "LEX",
+       "rule": "la fiebre = das Fieber"
+      },
+      {
+       "s": "¿Necesito ___?",
+       "h": "Rezept",
+       "a": [
+        "receta"
+       ],
+       "code": "LEX",
+       "rule": "la receta = das Rezept"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Me",
+        "duele",
+        "la",
+        "garganta",
+        "y",
+        "tengo",
+        "tos."
+       ],
+       "de": "Mir tut der Hals weh und ich habe Husten.",
+       "code": "ORD",
+       "tip": "Me duele + Körperteil mit Artikel."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩‍⚕️ Farmacéutica",
+       "es": "¡Hola! ¿Qué necesita?",
+       "de": "Hallo! Was brauchen Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass dir der Hals weh tut.",
+       "acc": [
+        "me duele la garganta"
+       ],
+       "model": "Me duele la garganta.",
+       "hint": "mir tut … weh = me duele …"
+      },
+      {
+       "who": "👩‍⚕️ Farmacéutica",
+       "es": "¿Tiene fiebre?",
+       "de": "Haben Sie Fieber?"
+      },
+      {
+       "you": "choice",
+       "q": "Du hast kein Fieber, aber Husten.",
+       "o": [
+        {
+         "t": "No, pero tengo tos.",
+         "ok": true
+        },
+        {
+         "t": "No, pero estoy tos.",
+         "fb": "Husten haben = tener tos.",
+         "code": "SE"
+        },
+        {
+         "t": "Sí, pero tengo tos.",
+         "fb": "Kein Fieber → no.",
+         "code": "LEX"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩‍⚕️ Farmacéutica",
+       "es": "Tome este jarabe dos veces al día, después de comer.",
+       "de": "Nehmen Sie diesen Sirup zweimal täglich, nach dem Essen."
+      },
+      {
+       "you": "choice",
+       "q": "Wann nimmst du den Sirup?",
+       "o": [
+        {
+         "t": "zweimal täglich nach dem Essen",
+         "ok": true
+        },
+        {
+         "t": "zweimal täglich vor dem Essen",
+         "fb": "después de comer = nach dem Essen.",
+         "code": "LEX"
+        },
+        {
+         "t": "zwölfmal täglich",
+         "fb": "dos = zwei.",
+         "code": "LEX"
+        }
+       ],
+       "o_de": true
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob du ein Rezept brauchst.",
+       "acc": [
+        "receta"
+       ],
+       "model": "¿Necesito receta?",
+       "hint": "das Rezept = la receta"
+      },
+      {
+       "who": "👩‍⚕️ Farmacéutica",
+       "es": "No, es sin receta. Son siete euros.",
+       "de": "Nein, das ist rezeptfrei. Sieben Euro."
+      },
+      {
+       "you": "type",
+       "q": "Bedanke dich.",
+       "acc": [
+        "gracias"
+       ],
+       "model": "¡Muchas gracias!",
+       "hint": "gracias"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩‍⚕️ Farmacéutica",
+       "es": "¡Buenos días! ¿Qué necesita?",
+       "de": "Guten Morgen! Was brauchen Sie?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du Kopfschmerzen hast.",
+       "acc": [
+        "cabeza"
+       ],
+       "model": "Tengo dolor de cabeza.",
+       "hint": ""
+      },
+      {
+       "who": "👩‍⚕️ Farmacéutica",
+       "es": "¿Desde cuándo?",
+       "de": "Seit wann?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, seit heute Morgen.",
+       "acc": [
+        "esta manana"
+       ],
+       "model": "Desde esta mañana.",
+       "hint": ""
+      },
+      {
+       "who": "👩‍⚕️ Farmacéutica",
+       "es": "Tome una pastilla cada ocho horas.",
+       "de": "Nehmen Sie alle acht Stunden eine Tablette."
+      },
+      {
+       "you": "type",
+       "q": "Wiederhole zur Sicherheit.",
+       "acc": [
+        "ocho horas"
+       ],
+       "model": "¿Una pastilla cada ocho horas?",
+       "hint": ""
+      },
+      {
+       "who": "👩‍⚕️ Farmacéutica",
+       "es": "Sí, eso es.",
+       "de": "Ja, genau."
+      },
+      {
+       "you": "type",
+       "q": "Frag, was es kostet.",
+       "acc": [
+        "cuanto"
+       ],
+       "model": "¿Cuánto es?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

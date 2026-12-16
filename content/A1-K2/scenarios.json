@@ -1,0 +1,805 @@
+{
+ "cl": "A1-K2",
+ "scenarios": [
+  {
+   "id": "A1-K2-S4",
+   "n": 4,
+   "slug": "checkin",
+   "cluster": "A1-K2",
+   "title": "Check-in in der Ferienwohnung",
+   "emoji": "🔑",
+   "can": "Ich kann in der Ferienwohnung einchecken und nach WLAN, Schlüssel und Ausstattung fragen.",
+   "partner": "🧑 Anfitrión",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "llave",
+      "bano",
+      "toalla",
+      "ascensor",
+      "planta",
+      "maleta",
+      "dejar",
+      "reserva",
+      "pasaporte",
+      "wifi"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Tengo una ___ para dos noches.",
+       "o": [
+        "reserva",
+        "llave"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "la reserva = die Reservierung."
+      },
+      {
+       "s": "¿Cuál es la contraseña ___ wifi?",
+       "o": [
+        "del",
+        "de la"
+       ],
+       "a": 0,
+       "code": "GEN",
+       "why": "el wifi → del wifi."
+      },
+      {
+       "s": "El piso está en la ___ planta.",
+       "o": [
+        "tercera",
+        "tercero"
+       ],
+       "a": 0,
+       "code": "KON",
+       "why": "la planta ist feminin → tercera."
+      },
+      {
+       "s": "¿Dónde ___ el baño?",
+       "o": [
+        "está",
+        "es"
+       ],
+       "a": 0,
+       "code": "SE",
+       "why": "Ort → estar: ¿dónde está …?"
+      }
+     ],
+     "type": [
+      {
+       "s": "(yo) ___ una toalla más.",
+       "h": "necesitar",
+       "a": [
+        "necesito"
+       ],
+       "code": "PER",
+       "rule": "yo → -o."
+      },
+      {
+       "s": "¿A qué hora ___ la salida?",
+       "h": "ser, 3. Person",
+       "a": [
+        "es"
+       ],
+       "code": "PER",
+       "rule": "¿A qué hora es …? = Um wie viel Uhr ist …?"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "¿Dónde",
+        "está",
+        "el",
+        "ascensor?"
+       ],
+       "de": "Wo ist der Aufzug?",
+       "code": "ORD",
+       "tip": "Fragewort – Verb – Subjekt."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "🧑 Anfitrión",
+       "es": "¡Hola! ¿Eres Jonas?",
+       "de": "Hallo! Bist du Jonas?"
+      },
+      {
+       "you": "type",
+       "q": "Bestätige und sag, dass du eine Reservierung hast.",
+       "acc": [
+        "reserva"
+       ],
+       "model": "Sí, soy Jonas. Tengo una reserva.",
+       "hint": "Ich habe eine Reservierung = tengo una reserva"
+      },
+      {
+       "who": "🧑 Anfitrión",
+       "es": "¡Hola, Jonas! Necesito tu pasaporte, por favor.",
+       "de": "Hallo Jonas! Ich brauche deinen Pass, bitte."
+      },
+      {
+       "you": "choice",
+       "q": "Gib ihm den Pass.",
+       "o": [
+        {
+         "t": "Aquí tiene.",
+         "ok": true
+        },
+        {
+         "t": "Aquí tengo.",
+         "fb": "Beim Überreichen: aquí tiene.",
+         "code": "PER"
+        },
+        {
+         "t": "Aquí es.",
+         "fb": "Beim Überreichen: aquí tiene.",
+         "code": "SE"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "🧑 Anfitrión",
+       "es": "Gracias. El piso está en la segunda planta. Aquí tienes la llave.",
+       "de": "Danke. Die Wohnung ist im zweiten Stock. Hier ist der Schlüssel."
+      },
+      {
+       "you": "type",
+       "q": "Frag nach dem Passwort für das WLAN.",
+       "acc": [
+        "contrasena"
+       ],
+       "model": "¿Cuál es la contraseña del wifi?",
+       "hint": "das Passwort = la contraseña"
+      },
+      {
+       "who": "🧑 Anfitrión",
+       "es": "Está en la mesa, al lado de la llave.",
+       "de": "Es liegt auf dem Tisch, neben dem Schlüssel."
+      },
+      {
+       "you": "type",
+       "q": "Frag, um wie viel Uhr der Check-out ist.",
+       "acc": [
+        "salida"
+       ],
+       "model": "¿A qué hora es la salida?",
+       "hint": "der Check-out = la salida"
+      },
+      {
+       "who": "🧑 Anfitrión",
+       "es": "A las once. Puedes dejar la maleta aquí.",
+       "de": "Um elf. Du kannst den Koffer hier lassen."
+      },
+      {
+       "you": "type",
+       "q": "Bedanke dich.",
+       "acc": [
+        "gracias"
+       ],
+       "model": "¡Muchas gracias!",
+       "hint": "gracias"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "🧑 Anfitrión",
+       "es": "¡Hola! ¿Tienes una reserva?",
+       "de": "Hallo! Hast du eine Reservierung?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du für drei Nächte reserviert hast.",
+       "acc": [
+        "tres noches"
+       ],
+       "model": "Sí, tengo una reserva para tres noches.",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Anfitrión",
+       "es": "Perfecto. El piso está en la tercera planta.",
+       "de": "Perfekt. Die Wohnung ist im dritten Stock."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob es einen Aufzug gibt.",
+       "acc": [
+        "ascensor"
+       ],
+       "model": "¿Hay ascensor?",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Anfitrión",
+       "es": "Sí, a la derecha.",
+       "de": "Ja, rechts."
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du ein Handtuch mehr brauchst.",
+       "acc": [
+        "toalla"
+       ],
+       "model": "Necesito una toalla más, por favor.",
+       "hint": ""
+      },
+      {
+       "who": "🧑 Anfitrión",
+       "es": "Sí, aquí tienes.",
+       "de": "Ja, hier bitte."
+      },
+      {
+       "you": "type",
+       "q": "Frag nach dem WLAN-Passwort.",
+       "acc": [
+        "contrasena"
+       ],
+       "model": "¿Cuál es la contraseña del wifi?",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-K2-S5",
+   "n": 5,
+   "slug": "weg",
+   "cluster": "A1-K2",
+   "title": "Nach dem Weg fragen",
+   "emoji": "🧭",
+   "can": "Ich kann nach dem Weg fragen und eine einfache Wegbeschreibung verstehen.",
+   "partner": "👵 Señora",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "plaza",
+      "estacion",
+      "metro",
+      "autobus",
+      "parada",
+      "banco",
+      "farmacia",
+      "supermercado",
+      "museo",
+      "centro"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Perdone, ¿dónde ___ el museo?",
+       "o": [
+        "está",
+        "es"
+       ],
+       "a": 0,
+       "code": "SE",
+       "why": "Ort → estar."
+      },
+      {
+       "s": "Gire ___ la derecha.",
+       "o": [
+        "a",
+        "en"
+       ],
+       "a": 0,
+       "code": "PRE",
+       "why": "nach rechts = a la derecha."
+      },
+      {
+       "s": "La farmacia está ___ banco.",
+       "o": [
+        "al lado del",
+        "al lado de el"
+       ],
+       "a": 0,
+       "code": "GEN",
+       "why": "de + el = del."
+      },
+      {
+       "s": "¿Está ___? – No, cinco minutos a pie.",
+       "o": [
+        "lejos",
+        "cerca"
+       ],
+       "a": 0,
+       "code": "LEX",
+       "why": "lejos = weit, cerca = nah."
+      }
+     ],
+     "type": [
+      {
+       "s": "Siga todo ___.",
+       "h": "geradeaus",
+       "a": [
+        "recto"
+       ],
+       "code": "LEX",
+       "rule": "todo recto = immer geradeaus"
+      },
+      {
+       "s": "¿Cómo ___ a la estación?",
+       "h": "llegar, yo",
+       "a": [
+        "llego"
+       ],
+       "code": "PER",
+       "rule": "¿Cómo llego a …? = Wie komme ich zu …?"
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Perdone,",
+        "¿dónde",
+        "está",
+        "la",
+        "parada",
+        "del",
+        "autobús?"
+       ],
+       "de": "Entschuldigung, wo ist die Bushaltestelle?",
+       "code": "ORD",
+       "tip": "Perdone zuerst, dann die Frage."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Sprich die Frau an und frag, wo das Museum ist.",
+       "acc": [
+        "museo"
+       ],
+       "model": "Perdone, ¿dónde está el museo?",
+       "hint": "Entschuldigung = perdone"
+      },
+      {
+       "who": "👵 Señora",
+       "es": "El museo está en el centro.",
+       "de": "Das Museum ist im Zentrum."
+      },
+      {
+       "you": "type",
+       "q": "Frag, ob es weit ist.",
+       "acc": [
+        "lejos"
+       ],
+       "model": "¿Está lejos?",
+       "hint": "weit = lejos"
+      },
+      {
+       "who": "👵 Señora",
+       "es": "No, está cerca. Diez minutos a pie.",
+       "de": "Nein, es ist nah. Zehn Minuten zu Fuß."
+      },
+      {
+       "who": "👵 Señora",
+       "es": "Siga todo recto y en la plaza gire a la izquierda.",
+       "de": "Gehen Sie geradeaus und biegen Sie am Platz links ab."
+      },
+      {
+       "you": "choice",
+       "q": "Was musst du am Platz tun?",
+       "o": [
+        {
+         "t": "a la izquierda",
+         "ok": true
+        },
+        {
+         "t": "a la derecha",
+         "fb": "izquierda = links, derecha = rechts.",
+         "code": "LEX"
+        },
+        {
+         "t": "todo recto",
+         "fb": "Am Platz soll man abbiegen: a la izquierda.",
+         "code": "LEX"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "you": "type",
+       "q": "Bitte sie, langsamer zu sprechen.",
+       "acc": [
+        "despacio"
+       ],
+       "model": "¿Puede hablar más despacio, por favor?",
+       "hint": "langsamer sprechen = hablar más despacio"
+      },
+      {
+       "who": "👵 Señora",
+       "es": "Sí. Todo recto y en la plaza a la izquierda. El museo está enfrente del banco.",
+       "de": "Ja. Geradeaus und am Platz links. Das Museum ist gegenüber der Bank."
+      },
+      {
+       "you": "type",
+       "q": "Bedanke dich.",
+       "acc": [
+        "gracias"
+       ],
+       "model": "¡Muchas gracias!",
+       "hint": "gracias"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "you": "type",
+       "q": "Frag, wie du zum Bahnhof kommst.",
+       "acc": [
+        "estacion"
+       ],
+       "model": "Perdone, ¿cómo llego a la estación?",
+       "hint": ""
+      },
+      {
+       "who": "👵 Señora",
+       "es": "La estación está lejos. Coja el metro.",
+       "de": "Der Bahnhof ist weit. Nehmen Sie die U-Bahn."
+      },
+      {
+       "you": "type",
+       "q": "Frag, wo die U-Bahn ist.",
+       "acc": [
+        "metro"
+       ],
+       "model": "¿Dónde está el metro?",
+       "hint": ""
+      },
+      {
+       "who": "👵 Señora",
+       "es": "Allí, al lado del supermercado.",
+       "de": "Dort, neben dem Supermarkt."
+      },
+      {
+       "you": "type",
+       "q": "Wiederhole zur Sicherheit, wo die U-Bahn ist.",
+       "acc": [
+        "al lado del supermercado"
+       ],
+       "model": "¿Al lado del supermercado?",
+       "hint": ""
+      },
+      {
+       "who": "👵 Señora",
+       "es": "Sí, sí.",
+       "de": "Ja, ja."
+      },
+      {
+       "you": "type",
+       "q": "Bedanke dich und verabschiede dich.",
+       "acc": [
+        "gracias"
+       ],
+       "model": "¡Gracias! ¡Adiós!",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "A1-K2-S10",
+   "n": 10,
+   "slug": "mein-tag",
+   "cluster": "A1-K2",
+   "title": "Mein Tag",
+   "emoji": "🕗",
+   "can": "Ich kann erzählen, wie mein normaler Tag abläuft.",
+   "partner": "👩 Ana",
+   "units": [
+    {
+     "kind": "words",
+     "title": "Wörter",
+     "words": [
+      "casa",
+      "desayuno",
+      "siesta",
+      "oficina",
+      "hora_rutina",
+      "normalmente",
+      "nunca",
+      "temprano",
+      "tarde_adv",
+      "despues"
+     ]
+    },
+    {
+     "kind": "practice",
+     "title": "Sprachmittel",
+     "choice": [
+      {
+       "s": "Normalmente ___ a las siete.",
+       "o": [
+        "me levanto",
+        "levanto"
+       ],
+       "a": 0,
+       "code": "PRO",
+       "why": "sich aufstehen = levantarse: me levanto."
+      },
+      {
+       "s": "Por la mañana ___ café.",
+       "o": [
+        "tomo",
+        "toma"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "yo → -o."
+      },
+      {
+       "s": "Después ___ en la oficina.",
+       "o": [
+        "trabajo",
+        "trabaja"
+       ],
+       "a": 0,
+       "code": "PER",
+       "why": "yo → -o."
+      },
+      {
+       "s": "___ ceno tarde.",
+       "o": [
+        "Siempre",
+        "Nunca no"
+       ],
+       "a": 0,
+       "code": "ORD",
+       "why": "nunca braucht kein zweites no vor dem Verb."
+      }
+     ],
+     "type": [
+      {
+       "s": "(yo) ___ a las ocho.",
+       "h": "desayunar",
+       "a": [
+        "desayuno"
+       ],
+       "code": "PER",
+       "rule": "yo → -o."
+      },
+      {
+       "s": "(yo) ___ a casa a las seis.",
+       "h": "volver",
+       "a": [
+        "vuelvo"
+       ],
+       "code": "PER",
+       "rule": "volver: o → ue (vuelvo)."
+      },
+      {
+       "s": "(yo) ___ a las once.",
+       "h": "acostarse",
+       "a": [
+        "me acuesto"
+       ],
+       "code": "PER",
+       "rule": "acostarse: o → ue, mit me."
+      }
+     ],
+     "order": [
+      {
+       "w": [
+        "Por",
+        "la",
+        "tarde",
+        "descanso",
+        "y",
+        "leo",
+        "un",
+        "poco."
+       ],
+       "de": "Am Nachmittag ruhe ich mich aus und lese ein bisschen.",
+       "code": "ORD",
+       "tip": "Zeitangabe am Anfang ist ganz normal."
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Rollenspiel",
+     "test": false,
+     "steps": [
+      {
+       "who": "👩 Ana",
+       "es": "Jonas, ¿cómo es tu día normalmente?",
+       "de": "Jonas, wie sieht dein Tag normalerweise aus?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, wann du aufstehst (um sieben).",
+       "acc": [
+        "me levanto"
+       ],
+       "model": "Me levanto a las siete.",
+       "hint": "ich stehe auf = me levanto"
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¡Qué temprano! ¿Y desayunas?",
+       "de": "So früh! Und frühstückst du?"
+      },
+      {
+       "you": "choice",
+       "q": "Du frühstückst immer Kaffee mit Toast.",
+       "o": [
+        {
+         "t": "Sí, siempre desayuno café con tostada.",
+         "ok": true
+        },
+        {
+         "t": "Sí, siempre desayuna café con tostada.",
+         "fb": "desayuna = er/sie frühstückt. Ich = desayuno.",
+         "code": "PER"
+        },
+        {
+         "t": "Sí, nunca desayuno café con tostada.",
+         "fb": "nunca = nie. Immer = siempre.",
+         "code": "LEX"
+        }
+       ],
+       "o_de": false
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¿Y a qué hora empiezas a trabajar?",
+       "de": "Und um wie viel Uhr fängst du an zu arbeiten?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du um neun anfängst.",
+       "acc": [
+        "a las nueve"
+       ],
+       "model": "Empiezo a las nueve.",
+       "hint": "ich fange an = empiezo"
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¿Comes en la oficina?",
+       "de": "Isst du im Büro?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du zu Hause isst und danach Siesta machst.",
+       "acc": [
+        "casa",
+        "siesta"
+       ],
+       "model": "No, como en casa y después hago la siesta.",
+       "hint": "zu Hause = en casa, danach = después"
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¡Qué bien! ¿Y por la noche?",
+       "de": "Wie schön! Und abends?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du spät zu Abend isst und liest.",
+       "acc": [
+        "ceno",
+        "leo"
+       ],
+       "model": "Ceno tarde y leo un poco.",
+       "hint": "ich esse zu Abend = ceno, ich lese = leo"
+      }
+     ]
+    },
+    {
+     "kind": "role",
+     "title": "Generalprobe – ohne Hilfen",
+     "test": true,
+     "steps": [
+      {
+       "who": "👩 Ana",
+       "es": "¿A qué hora te levantas?",
+       "de": "Um wie viel Uhr stehst du auf?"
+      },
+      {
+       "you": "type",
+       "q": "Antworte (um halb acht).",
+       "acc": [
+        "siete y media"
+       ],
+       "model": "Me levanto a las siete y media.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¿Y luego?",
+       "de": "Und dann?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du duschst und frühstückst.",
+       "acc": [
+        "ducho",
+        "desayuno"
+       ],
+       "model": "Me ducho y desayuno.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¿Dónde trabajas?",
+       "de": "Wo arbeitest du?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du in einem Büro im Zentrum arbeitest.",
+       "acc": [
+        "oficina"
+       ],
+       "model": "Trabajo en una oficina en el centro.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¿Y a qué hora vuelves a casa?",
+       "de": "Und wann kommst du nach Hause?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du um sechs zurückkommst.",
+       "acc": [
+        "a las seis"
+       ],
+       "model": "Vuelvo a las seis.",
+       "hint": ""
+      },
+      {
+       "who": "👩 Ana",
+       "es": "¿Y te acuestas tarde?",
+       "de": "Und gehst du spät schlafen?"
+      },
+      {
+       "you": "type",
+       "q": "Sag, dass du nie spät schlafen gehst.",
+       "acc": [
+        "nunca"
+       ],
+       "model": "No, nunca me acuesto tarde.",
+       "hint": ""
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
