@@ -31,15 +31,14 @@ Ausgabe stabil bleibt); im YAML steht die richtige Option der Übersicht halber 
 „Wörter“ entsteht automatisch: Wörter mit diesem Szenario, die im Szenario vorkommen, zuerst.
 """
 
-import json
 import random
 import re
 import sys
 import unicodedata
 import zlib
 from pathlib import Path
+from fileio import read_json, read_yaml, write_json  # tools/ liegt beim Aufruf im Suchpfad
 
-import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -88,12 +87,12 @@ PUNCT = re.compile(r"^[¿¡\"“(]+|[.,;:!?\"”)…]+$")
 
 def names_until(cl):
     """Eigennamen (texts.json) aller Cluster bis hier: bleiben in den Kacheln großgeschrieben."""
-    clusters = [c["id"] for c in json.load(open(ROOT / "clusters.json", encoding="utf-8"))["clusters"]]
+    clusters = [c["id"] for c in read_json(ROOT / "clusters.json")["clusters"]]
     out = set()
     for c in clusters[: clusters.index(cl) + 1]:
         p = ROOT / c / "texts.json"
         if p.exists():
-            out |= set(json.load(open(p, encoding="utf-8")).get("names", []))
+            out |= set(read_json(p).get("names", []))
     return out
 
 
@@ -139,12 +138,12 @@ def step(x, partner, key):
 
 def words_for(cl, n, texts):
     """Wörter dieses Szenarios (aus allen Clustern bis hier), die im Szenario vorkommen, zuerst."""
-    clusters = [c["id"] for c in json.load(open(ROOT / "clusters.json", encoding="utf-8"))["clusters"]]
+    clusters = [c["id"] for c in read_json(ROOT / "clusters.json")["clusters"]]
     pool = []
     for c in clusters[: clusters.index(cl) + 1]:
         p = ROOT / c / "words.json"
         if p.exists():
-            pool += [w for w in json.load(open(p, encoding="utf-8")) if n in w.get("scen", [])]
+            pool += [w for w in read_json(p) if n in w.get("scen", [])]
     blob = " " + norm(" ".join(texts)) + " "
 
     def used(w):
@@ -158,10 +157,10 @@ def words_for(cl, n, texts):
 
 
 def build(cl):
-    src = yaml.safe_load(open(ROOT / cl / "scenarios.yaml", encoding="utf-8"))
+    src = read_yaml(ROOT / cl / "scenarios.yaml")
     titles = {
         s["n"]: s["title"]
-        for c in json.load(open(ROOT / "clusters.json", encoding="utf-8"))["clusters"]
+        for c in read_json(ROOT / "clusters.json")["clusters"]
         if c["id"] == cl
         for s in c["scenarios"]
     }
@@ -204,12 +203,7 @@ def build(cl):
                 ],
             }
         )
-    json.dump(
-        {"cl": cl, "scenarios": out},
-        open(ROOT / cl / "scenarios.json", "w", encoding="utf-8"),
-        ensure_ascii=False,
-        indent=1,
-    )
+    write_json(ROOT / cl / "scenarios.json", {"cl": cl, "scenarios": out}, indent=1)
     print(f"{cl}: {len(out)} Szenarien")
 
 

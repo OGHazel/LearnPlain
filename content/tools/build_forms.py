@@ -11,16 +11,17 @@ import os
 import sys
 
 from forms import word_forms
+from fileio import read_json, write_json  # tools/ liegt beim Aufruf im Suchpfad
 
 ROOT = os.environ.get("CONTENT_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def build() -> dict:
     out = {}
-    for c in json.load(open(os.path.join(ROOT, "clusters.json"), encoding="utf-8"))["clusters"]:
+    for c in read_json(os.path.join(ROOT, "clusters.json"))["clusters"]:
         path = os.path.join(ROOT, c["id"], "words.json")
         if os.path.exists(path):
-            for w in json.load(open(path, encoding="utf-8")):
+            for w in read_json(path):
                 out[w["id"]] = sorted(word_forms(w))
     return out
 
@@ -30,10 +31,5 @@ if __name__ == "__main__":
     if "--stdout" in sys.argv:
         print(json.dumps(data, ensure_ascii=False))
     else:
-        json.dump(
-            data,
-            open(os.path.join(ROOT, "forms.json"), "w", encoding="utf-8"),
-            ensure_ascii=False,
-            separators=(",", ":"),
-        )
+        write_json(os.path.join(ROOT, "forms.json"), data, compact=True)
         print(f"forms.json: {len(data)} Wörter, {sum(map(len, data.values()))} Formen")

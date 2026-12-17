@@ -1,5 +1,5 @@
 # Erzeugt games.json (Spielplan). Einmalig/bei Planänderung ausführen.
-import json
+from fileio import write_json  # tools/ liegt beim Aufruf im Suchpfad
 
 LV = ["A1", "A2", "B1", "B2", "C1"]
 
@@ -342,7 +342,8 @@ triggers = {
         "me parece que",
     ],
 }
-json.dump(
+write_json(
+    "games.json",
     dict(
         version=1,
         tiers=tiers,
@@ -352,8 +353,6 @@ json.dump(
         minimal_pairs=minimal_pairs,
         triggers=triggers,
     ),
-    open("games.json", "w", encoding="utf-8"),
-    ensure_ascii=False,
     indent=1,
 )
 print("games.json geschrieben")

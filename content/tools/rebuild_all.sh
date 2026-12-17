@@ -3,7 +3,7 @@
 # Die CI prüft danach mit `git diff --exit-code`, dass nichts Erzeugtes vergessen wurde.
 set -e
 cd "$(dirname "$0")/.."
-CLUSTERS=$(python3 -c "import json; print(' '.join(c['id'] for c in json.load(open('clusters.json'))['clusters']))")
+CLUSTERS=$(python3 -c "import json, pathlib; print(' '.join(c['id'] for c in json.loads(pathlib.Path('clusters.json').read_text(encoding='utf-8'))['clusters']))")
 for cl in $CLUSTERS; do
   [ -f "$cl/words.txt" ] && python3 tools/build_words.py "$cl" >/dev/null
   [ -f "$cl/puzzles.txt" ] && python3 tools/build_puzzles.py "$cl" >/dev/null

@@ -12,6 +12,7 @@ Warnung = ansehen; oft gewollt (z. B. ein Wort aus dem Glossar).
 
 import json, os, re, sys, unicodedata
 from collections import Counter
+from fileio import read_json  # tools/ liegt beim Aufruf im Suchpfad
 
 ROOT = os.environ.get("CONTENT_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
@@ -86,7 +87,7 @@ only = [a for a in sys.argv[1:] if not a.startswith("--")]
 strict = "--strict" in sys.argv
 
 
-CODES = json.load(open(os.path.join(ROOT, "codes.json"), encoding="utf-8"))
+CODES = read_json(os.path.join(ROOT, "codes.json"))
 
 
 def norm_sp(s):
