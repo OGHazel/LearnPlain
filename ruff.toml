@@ -7,7 +7,7 @@ target-version = "py314"
 extend-exclude = ["**/migrations/**"]
 
 [lint]
-select = ["E9", "F", "B", "S"]
+select = ["E9", "F", "B", "S", "SIM115"]   # SIM115: Dateien nur mit „with“ öffnen (sonst bleiben sie offen)
 ignore = [
   "B008",   # FastAPI/Ninja: File(...)/Query(...) als Standardwert ist dort so vorgesehen
   "B905",   # zip() ohne strict: an den Stellen gleich lange Listen

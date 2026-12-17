@@ -5,7 +5,8 @@ Art: N V Adj Adv Ch(=Chunk) Num Pr(=Präp) Kj(=Konj) Pn(=Pron) Int(=Interj) FW
 Optionen (durch | getrennt): t (=topic) | pl=.. | f=.. | g=f | vt=e→ie | fm=a,b,c | e=🙂 | mn=.. | ff=.. | syn=.. | id=.. | na (ohne Artikel)
 Nomen: Genus kommt aus dem Artikel (el/la)."""
 
-import sys, os, re, json, unicodedata
+import sys, os, re, unicodedata
+from fileio import read_json, read_lines, write_json  # tools/ liegt beim Aufruf im Suchpfad
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WT = {
@@ -31,20 +32,20 @@ def slug(s):
 
 
 cid = sys.argv[1]
-cl = next(c for c in json.load(open(os.path.join(ROOT, "clusters.json")))["clusters"] if c["id"] == cid)
+cl = next(c for c in read_json(os.path.join(ROOT, "clusters.json"))["clusters"] if c["id"] == cid)
 # bereits vergebene ids/Einträge aus anderen Clustern
 used_ids, used_es = set(), set()
-for c in json.load(open(os.path.join(ROOT, "clusters.json")))["clusters"]:
+for c in read_json(os.path.join(ROOT, "clusters.json"))["clusters"]:
     if c["id"] == cid:
         continue
     f = os.path.join(ROOT, c["id"], "words.json")
     if os.path.exists(f):
-        for w in json.load(open(f, encoding="utf-8")):
+        for w in read_json(f):
             used_ids.add(w["id"])
             used_es.add((w["es"].lower(), w["wt"]))
 out, bad, skipped = [], 0, []
 
-for n, line in enumerate(open(os.path.join(ROOT, cid, "words.txt"), encoding="utf-8"), 1):
+for n, line in enumerate(read_lines(os.path.join(ROOT, cid, "words.txt")), 1):
     line = line.strip()
     if not line or line.startswith("#"):
         continue
@@ -118,7 +119,7 @@ for n, line in enumerate(open(os.path.join(ROOT, cid, "words.txt"), encoding="ut
     if any(x["id"] == w["id"] for x in out):
         w["id"] += "_b"
     out.append(w)
-json.dump(out, open(os.path.join(ROOT, cid, "words.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+write_json(os.path.join(ROOT, cid, "words.json"), out, indent=1)
 if skipped:
     print("übersprungen (schon in früherem Cluster):", ", ".join(skipped))
 print(cid, len(out), "Einträge", "(Formatfehler: %d)" % bad if bad else "")

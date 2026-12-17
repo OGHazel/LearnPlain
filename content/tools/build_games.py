@@ -1,12 +1,13 @@
 # Baut aus games.json + words.json je Cluster die Spiel-Pools (games/<Cluster>.json)
 # und meldet, wo Inhalte fehlen.  Aufruf: python tools/build_games.py
-import json, os, re, unicodedata
+import os, re, unicodedata
+from fileio import read_json, write_json  # tools/ liegt beim Aufruf im Suchpfad
 
-G = json.load(open("games.json", encoding="utf-8"))
-CL = [c["id"] for c in json.load(open("clusters.json", encoding="utf-8"))["clusters"]]
-LVL = {c["id"]: c["level"] for c in json.load(open("clusters.json", encoding="utf-8"))["clusters"]}
-W = {c: json.load(open(f"{c}/words.json", encoding="utf-8")) for c in CL}
-T = {c: json.load(open(f"{c}/texts.json", encoding="utf-8")).get("texts", []) for c in CL}
+G = read_json("games.json")
+CL = [c["id"] for c in read_json("clusters.json")["clusters"]]
+LVL = {c["id"]: c["level"] for c in read_json("clusters.json")["clusters"]}
+W = {c: read_json(f"{c}/words.json") for c in CL}
+T = {c: read_json(f"{c}/texts.json").get("texts", []) for c in CL}
 GAME = {g["id"]: g for g in G["games"]}
 EL_FEM = {
     "agua",
@@ -47,7 +48,7 @@ def toks(s):
 def sentences(c):
     out = [(w["id"], w["ex"][0]) for w in W[c] if w.get("ex")]
     if os.path.exists(f"{c}/puzzles.json"):
-        out += [(p["id"], p["es"]) for p in json.load(open(f"{c}/puzzles.json", encoding="utf-8"))["items"]]
+        out += [(p["id"], p["es"]) for p in read_json(f"{c}/puzzles.json")["items"]]
     for t in T[c]:
         for i, s in enumerate(re.split(r"(?<=[.!?])\s+", t.get("es", ""))):
             if len(toks(s)) >= 3:
@@ -83,7 +84,7 @@ def pool(game, ws, c, slot):
         traps = slot.get("traps", [])
         hit = [i for cc in ws for i, s in sentences(cc) if traps and set(traps) & set(toks(s))]
         if os.path.exists(f"{c}/puzzles.json"):  # eigene Puzzles bringen ihre Fallen selbst mit
-            hit += [p["id"] for p in json.load(open(f"{c}/puzzles.json", encoding="utf-8"))["items"] if p["traps"]]
+            hit += [p["id"] for p in read_json(f"{c}/puzzles.json")["items"] if p["traps"]]
         return out, hit
     if game == "konj_slot":
         v = [w["id"] for w in ws if w["wt"] == "V"]
@@ -144,6 +145,6 @@ for i, c in enumerate(CL):
         entry["warn"] = warn
         out["slots"].append(entry)
         report.append((c, g, f"{n1}/{n3}", "; ".join(warn) or "ok"))
-    json.dump(out, open(f"games/{c}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    write_json(f"games/{c}.json", out, indent=1)
 for r in report:
     print(f"{r[0]:7} {r[1]:15} {r[2]:>10}  {r[3]}")

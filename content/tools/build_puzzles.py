@@ -1,9 +1,10 @@
 # <Cluster>/puzzles.txt -> puzzles.json.  Zeile: scen | Satz es | Satz de | Fallen (kommagetrennt)
-import json, sys
+import sys
+from fileio import read_lines, write_json  # tools/ liegt beim Aufruf im Suchpfad
 
 for cl in sys.argv[1:]:
     items = []
-    for ln in open(f"{cl}/puzzles.txt", encoding="utf-8"):
+    for ln in read_lines(f"{cl}/puzzles.txt"):
         ln = ln.strip()
         if not ln or ln.startswith("#"):
             continue
@@ -17,7 +18,5 @@ for cl in sys.argv[1:]:
                 "traps": [t.strip() for t in p[3].split(",")] if len(p) > 3 and p[3] else [],
             }
         )
-    json.dump(
-        {"cl": cl, "items": items}, open(f"{cl}/puzzles.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1
-    )
+    write_json(f"{cl}/puzzles.json", {"cl": cl, "items": items}, indent=1)
     print(cl, len(items), "Puzzles")

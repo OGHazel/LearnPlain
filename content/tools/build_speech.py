@@ -1,14 +1,13 @@
 """speech.yaml -> speech.json (Laute und Minimalpaare). Aufruf: python tools/build_speech.py"""
 
-import json
 import os
 
-import yaml
+from fileio import read_yaml, write_json  # tools/ liegt beim Aufruf im Suchpfad
 
 ROOT = os.environ.get("CONTENT_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 if __name__ == "__main__":
-    doc = yaml.safe_load(open(os.path.join(ROOT, "speech.yaml"), encoding="utf-8"))
+    doc = read_yaml(os.path.join(ROOT, "speech.yaml"))
     pairs = [
         {
             "id": f"P{k + 1}",
@@ -19,5 +18,5 @@ if __name__ == "__main__":
         for k, p in enumerate(doc["pairs"])
     ]
     out = {"sounds": doc["sounds"], "pairs": pairs}
-    json.dump(out, open(os.path.join(ROOT, "speech.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    write_json(os.path.join(ROOT, "speech.json"), out, indent=1)
     print(f"Sprechen: {len(doc['sounds'])} Laute, {len(pairs)} Minimalpaare")

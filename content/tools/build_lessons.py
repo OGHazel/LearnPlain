@@ -9,12 +9,11 @@ Die Theorie ist einfaches Markdown: Absätze, **fett**, *kursiv*, Tabellen (| a 
 Kontrast-Kästen (> …). Sie wird hier in Blöcke zerlegt, damit die App nie HTML rendern muss.
 """
 
-import json
 import os
 import re
 import sys
 
-import yaml
+from fileio import read_json, read_yaml, write_json  # tools/ liegt beim Aufruf im Suchpfad
 
 ROOT = os.environ.get("CONTENT_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INLINE = re.compile(r"\*\*(.+?)\*\*|\*(.+?)\*")
@@ -54,29 +53,29 @@ def theory_blocks(md):
 
 
 def clusters():
-    return [c["id"] for c in json.load(open(os.path.join(ROOT, "clusters.json"), encoding="utf-8"))["clusters"]]
+    return [c["id"] for c in read_json(os.path.join(ROOT, "clusters.json"))["clusters"]]
 
 
 def build_cluster(cl):
     src = os.path.join(ROOT, cl, "lessons.yaml")
-    doc = yaml.safe_load(open(src, encoding="utf-8")) or {}
+    doc = read_yaml(src) or {}
     out = {"cl": cl, "lessons": []}
     for L in doc.get("lessons", []):
         out["lessons"].append({**L, "cluster": cl, "theory": theory_blocks(L.get("theory", ""))})
     if doc.get("check"):
         out["check"] = {**doc["check"], "cluster": cl}
-    json.dump(out, open(os.path.join(ROOT, cl, "lessons.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    write_json(os.path.join(ROOT, cl, "lessons.json"), out, indent=1)
     print(f"{cl}: {len(out['lessons'])} Lektionen" + (" + Nachprüfung" if "check" in out else ""))
 
 
 def build_placement():
     src = os.path.join(ROOT, "placement.yaml")
-    doc = yaml.safe_load(open(src, encoding="utf-8"))
+    doc = read_yaml(src)
     per = {}
     for it in doc["items"]:  # stabile IDs je Lektion: L01-1, L01-2 …
         per[it["lesson"]] = per.get(it["lesson"], 0) + 1
         it["id"] = f"{it['lesson']}-{per[it['lesson']]}"
-    json.dump(doc, open(os.path.join(ROOT, "placement.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    write_json(os.path.join(ROOT, "placement.json"), doc, indent=1)
     print(f"Einstufung: {len(doc['items'])} Fragen")
 
 
