@@ -29,3 +29,15 @@ def client(db):
     assert post(c, "/api/auth/login", {"username": "max", "password": "geheim"}).status_code == 200
     c.defaults["HTTP_X_CSRFTOKEN"] = c.cookies["csrftoken"].value
     return c
+
+
+def pytest_sessionfinish(session, exitstatus):
+    """Pflicht-Tests: Ein übersprungener Test ist ein Fehlschlag. Sonst wird unbemerkt grün,
+    was gar nicht geprüft hat (z. B. fehlende Abhängigkeit, vergessenes skip)."""
+    reporter = session.config.pluginmanager.get_plugin("terminalreporter")
+    skipped = len(reporter.stats.get("skipped", [])) if reporter else 0
+    if skipped and exitstatus == 0:
+        if reporter:
+            reporter.write_line(f"FEHLER: {skipped} Test(s) übersprungen – Pflicht-Tests dürfen nicht überspringen.",
+                                red=True)
+        session.exitstatus = 1
