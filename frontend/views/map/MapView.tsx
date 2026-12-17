@@ -1,13 +1,16 @@
 "use client";
-// Weg: Stationen = Cluster mit ihren Lektionen; Szenarien noch gesperrt; freies Üben mit den Spielen.
+// Weg: Stationen = Cluster mit ihren Lektionen und Szenarien; freies Üben mit den Spielen.
 import { useLessonMap } from "@/controllers/useLessonMap";
+import { useScenarios } from "@/controllers/useScenarios";
 import TabBar from "@/views/layout/TabBar";
 import { Failed, Loading } from "@/views/layout/Status";
+import ScenarioSheet from "./ScenarioSheet";
 
 const MARK = { learned: "✅", skipped: "⏭️", next: "▶️", open: "◽" } as const;
 
 export default function MapView() {
   const m = useLessonMap();
+  const sc = useScenarios();
   return (
     <>
       <main>
@@ -25,7 +28,13 @@ export default function MapView() {
                     {ls.length > 0 && <div className="lessons small">{ls.map(l => <div key={l.id}>{MARK[l.status]} {l.title}
                       {l.status === "next" && <b> – als Nächstes</b>}</div>)}</div>}
                     {ls.length === 0 && <div className="muted small">Lektionen folgen</div>}
-                    <div className="muted small" style={{ marginTop: 4 }}>🔒 Szenarien: {c.scenarios.map(s => s.title).join(" · ")}</div>
+                    <div className="scenarios">
+                      {sc.ofCluster(c.id).map(s => (
+                        <button key={s.id} className="scn" onClick={() => sc.show(s.id)}>
+                          <span aria-hidden>{s.emoji}</span> {s.title}
+                          <span className="muted small"> · {s.done ? "✅ geschafft" : s.unit > 0 ? `${s.unit}/${s.units.length}` : s.words.miss ? `${s.words.miss} Wörter fehlen` : "bereit"}</span>
+                        </button>))}
+                    </div>
                     <a className="linkbtn small" href={`/cluster/${c.id}`}>Freies Üben →</a>
                   </div>
                 </div>
@@ -33,7 +42,9 @@ export default function MapView() {
             })}
           </section>
         ))}
+        {sc.error && <Failed message={sc.error} retry={sc.reload} />}
       </main>
+      {sc.open && <ScenarioSheet s={sc.open} close={sc.close} />}
       <TabBar active="/weg" />
     </>
   );

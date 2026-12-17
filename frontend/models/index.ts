@@ -27,21 +27,47 @@ export type Attempt = { item_id: string; correct: boolean; answer?: string; ms?:
 export type RoundResult = { correct: number; total: number; best: number; wrong: string[] };
 
 // ---------- Lernen: Einstufung, Tagesplan, Sitzung, Vokabelheft ----------
-export type Chapter = "warm" | "neu" | "practice" | "apply" | "check";
+export type Chapter = "warm" | "neu" | "practice" | "apply" | "check" | "role";
 export const CHAPTERS: Record<Chapter, { e: string; n: string }> = {
   warm: { e: "🔁", n: "Aufwärmen" }, neu: { e: "💡", n: "Neu" }, practice: { e: "✍️", n: "Üben" },
-  apply: { e: "📖", n: "Anwenden" }, check: { e: "🎯", n: "Prüfung" },
+  apply: { e: "📖", n: "Anwenden" }, check: { e: "🎯", n: "Prüfung" }, role: { e: "🎭", n: "Rollenspiel" },
 };
 
-export type PlacementQuestion = { s: string; o: string[] };
-export type PlacementResult = { start: string | null; skipped: string[] };
+export type PlacementQuestion = { id: string; s: string; o: string[] };
+export type PlacementMode = "quick" | "open";
+export type PlacementResult = { start: string | null; recognized: string[] };
 
 export type LessonRef = { id: string; title: string; emoji: string };
-export type Plan = { kind: "lesson" | "consolidate" | "review" | "check"; label: string; due: number; new_words: number; chapters: Chapter[]; lesson: LessonRef | null };
+export type Plan = { kind: "lesson" | "consolidate" | "review" | "check" | "entry"; label: string; due: number; new_words: number; chapters: Chapter[]; lesson: LessonRef | null };
 export type WeekDay = { date: string; learned: boolean; today: boolean };
 export type Today =
   | { needs_placement: true }
-  | { needs_placement: false; day_no: number; done: boolean; plan: Plan; due_tomorrow: number; week: { goal: number; count: number; days: WeekDay[] } };
+  | { needs_placement: false; day_no: number; done: boolean; plan: Plan; due_tomorrow: number; week: { goal: number; count: number; days: WeekDay[] };
+      scenario: CurrentScenario | null };
+
+// Szenarien: Bereitschaft der Wörter (fehlt / zu üben / sitzt) und Fortschritt in Einheiten
+export type ScenarioWords = { ok: number; prac: number; miss: number; total: number };
+export type ScenarioSummary = { id: string; title: string; emoji: string; level: string; cluster: string; can: string;
+  units: string[]; unit: number; done: boolean; words: ScenarioWords };
+export type ScenarioDetail = ScenarioSummary & { missing: { id: string; es: string; de: string }[] };
+export type CurrentScenario = { id: string; title: string; emoji: string; unit: number; units: number; next: string };
+export type SessionKind = "daily" | "scenario" | "prep" | "repair";
+
+// Fortschrittsseite
+export type Merk = { f?: string; b?: string } | string | null;
+export type Overview = {
+  can: { text: string; source: "lesson" | "scenario" | "check"; placed: boolean; emoji?: string }[];
+  cheat: { id: string; title: string; emoji: string; merk: Merk }[];
+  memory: { neu: number; waechst: number; sitzt: number; fest: number; total: number };
+  sites: { code: string; label: string; count: number }[];
+  sound_sites: { id: string; e?: string; t?: string; tip?: string; n: number; ok: number; rate: number }[];
+  numbers: { days: number; rate: number | null; speed: number | null };
+};
+export type SpeedRound = { id: number; seconds: number; items: { s: string; o: string[] }[] };
+export type SpeedResult = { correct: number; total: number; per_min: number; prev: number | null };
+export type SimDay = { day: number; date: string; rest: boolean; kind?: string; label?: string; old?: number; neu?: number;
+  events?: string[]; lesson?: string | null };
+export type Simulation = { days: SimDay[]; memory: Overview["memory"] };
 
 export type LessonStatus = LessonRef & { cluster: string; block: number; can: string; status: "learned" | "skipped" | "next" | "open" };
 
@@ -53,13 +79,23 @@ export type WordCard = { id: string; es: string; de: string[]; wt: string; emoji
 export type Help = { first: string; len: number };
 export type TaskItem = Record<string, any>;
 export type LearnTask = { ch: Chapter; type: string; item: TaskItem; test?: boolean; info?: string; again?: boolean; repeat?: boolean };
-export type LearnSessionData = { id: number; kind: Plan["kind"]; pos: number; finished: boolean; lesson: LessonRef | null; chapters: Chapter[]; tasks: LearnTask[] };
+export type LearnSessionData = { id: number; kind: Plan["kind"] | "scenario" | "prep" | "repair"; pos: number;
+  repair?: { code: string; label: string } | null;
+  scenario: { id: string; title: string; unit?: number; units?: number } | null; finished: boolean; lesson: LessonRef | null; chapters: Chapter[]; tasks: LearnTask[] };
 
 export type Feedback = { exact?: string; why?: string; hint?: string; rule?: string; accent?: boolean; near?: boolean; note?: string;
-  ask_reason?: boolean; next?: string; answer?: number; checks?: { ok: boolean; label: string }[]; model?: string; codes?: string[] };
+  ask_reason?: boolean; next?: string; answer?: number; checks?: { ok: boolean; label: string }[]; model?: string; codes?: string[];
+  fb?: string; step_done?: boolean; next_step?: number | null;
+  // Sprechen: Punkte, Wörter mit Ampel, Laut-Hinweise des Aussprache-Dienstes; Gehörtes
+  score?: number; words?: { w: string; score: number; status: "g" | "y" | "r" }[];
+  issues?: { id: string; word: string; g: string; exp: string; got: string }[]; heard?: string | null; unsure?: boolean };
 export type SessionResult = { pct: number; new_cards: number; can: string | null; consolidate: boolean; due_tomorrow: number;
-  check: { passed: boolean; pct: number; goal: number } | null; top_error: { code: string; label: string; count: number } | null };
-export type AnswerResult = { ok: boolean | null; done: boolean; feedback: Feedback; next: number; inserted: number; finished: boolean; result: SessionResult | null };
+  check: { passed: boolean; pct: number; goal: number } | null;
+  entry?: { lesson: string; passed: boolean; right: number; total: number };
+  scenario?: { id: string; unit: number; units: number; done: boolean }; top_error: { code: string; label: string; count: number } | null };
+export type RepeatOffer = { lesson: string; title: string; wrong: number; total: number };
+export type AnswerResult = { ok: boolean | null; done: boolean; feedback: Feedback; next: number; inserted: number; finished: boolean;
+  result: SessionResult | null; offer?: RepeatOffer | null };
 
 export type Memory = { interval: number; reps: number; due: string } | null;
 export type VocabEntry = { id: string; es: string; de: string[]; wt: string; emoji: string; recognize: Memory; produce: Memory };

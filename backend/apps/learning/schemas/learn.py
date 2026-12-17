@@ -1,21 +1,37 @@
 """Formate für Einstufung, Tagesplan und Sitzungen."""
+from typing import Annotated, Literal
+
+from pydantic import Field
 from ninja import Schema
 
 
 class PlacementQuestionOut(Schema):
+    id: str
     s: str
     o: list[str]
 
 
 class PlacementIn(Schema):
-    answers: list[int | None]
+    mode: Literal["quick", "open"] = "quick"
+    answers: dict[Annotated[str, Field(max_length=16)], int | None] = Field(max_length=200)
 
 
 class PlacementOut(Schema):
+    recognized: list[str]
     start: str | None
-    skipped: list[str]
 
 
 class AnswerIn(Schema):
     index: int
     answer: dict = {}
+
+
+class StartIn(Schema):
+    kind: Literal["daily", "scenario", "prep", "repair"] = "daily"
+    scenario: str = Field("", max_length=24)
+    code: str = Field("", max_length=8)
+    speak: bool = False   # Mikrofon an: Sprech-Aufgaben; aus: Diktat statt Nachsprechen
+
+
+class SpeedIn(Schema):
+    answers: list[int | None] = Field(max_length=60)

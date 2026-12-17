@@ -35,6 +35,7 @@ INSTALLED_APPS = [
     "apps.games",
     "apps.progress",
     "apps.story",
+    "apps.speech",
 ]
 
 MIDDLEWARE = [

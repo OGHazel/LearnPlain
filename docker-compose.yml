@@ -28,6 +28,8 @@ services:
       POSTGRES_HOST: db
       CONTENT_DIR: /content
       AUDIO_DIR: /audio
+      # Aussprache-Dienst (Profil speech): nur das Backend spricht mit ihm, mit Login und Größenlimit
+      SPEECH_URL: http://speech:8001
     secrets:
       - postgres_password
       - django_secret_key
@@ -62,7 +64,6 @@ services:
     build: ./frontend
     environment:
       BACKEND_URL: http://backend:8000
-      SPEECH_URL: http://speech:8001
     # Einziger Port nach außen. Ändern über APP_PORT in der .env (Backend und Speech sind
     # nur im internen Docker-Netz erreichbar, ihre Ports spielen nach außen keine Rolle).
     ports:

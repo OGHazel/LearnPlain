@@ -5,7 +5,8 @@ import { ERROR_CODES } from "@/models";
 
 export type TaskProps = {
   item: Record<string, any>; test?: boolean; last: AnswerResult | null; busy: boolean;
-  send: (v: Record<string, unknown>) => Promise<AnswerResult | null>; cont: () => void; speak: (t: string, url?: string | null) => void;
+  send: (v: Record<string, unknown> | Blob) => Promise<AnswerResult | null>; cont: () => void; speak: (t: string, url?: string | null) => void;
+  way?: "server" | "browser" | "none";
 };
 
 const ACCENTS = ["á", "é", "í", "ó", "ú", "ñ", "ü", "¿", "¡"];

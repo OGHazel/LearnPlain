@@ -8,8 +8,10 @@ class LearnSession(models.Model):
     Bearbeitungsstand je Aufgabe; an den Client gehen die Aufgaben ohne Lösungen."""
     user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="learn_sessions")
     day = models.DateField()
-    kind = models.CharField(max_length=12)            # lesson, consolidate, review, check
+    kind = models.CharField(max_length=12)            # lesson, consolidate, review, check, entry, scenario, prep
     lesson_id = models.CharField(max_length=16, blank=True)
+    scenario_id = models.CharField(max_length=24, blank=True)
+    unit = models.PositiveSmallIntegerField(null=True, blank=True)   # Einheit des Szenarios
     tasks = models.JSONField(default=list)
     pos = models.PositiveIntegerField(default=0)
     stats = models.JSONField(default=dict)
@@ -38,3 +40,15 @@ class ErrorLog(models.Model):
 
     class Meta:
         indexes = [models.Index(fields=["user", "day"])]
+
+
+class SpeedRun(models.Model):
+    """Tempo-Runde (45 s): Aufgaben mit Lösungen bleiben hier, bewertet wird beim Abschluss."""
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="speed_runs")
+    day = models.DateField()
+    items = models.JSONField(default=list)
+    correct = models.PositiveSmallIntegerField(default=0)
+    total = models.PositiveSmallIntegerField(default=0)
+    per_min = models.PositiveSmallIntegerField(default=0)
+    created = models.DateTimeField(auto_now_add=True)
+    finished_at = models.DateTimeField(null=True, blank=True)

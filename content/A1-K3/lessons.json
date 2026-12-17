@@ -7,6 +7,11 @@
    "title": "ser und estar",
    "emoji": "⚖️",
    "can": "Ich kann mich vorstellen und sagen, wo ich bin und wie es mir geht.",
+   "parrot": [
+    "Estoy cansado, pero estoy contento. | Ich bin müde, aber zufrieden.",
+    "La cena está en la mesa. | Das Abendessen steht auf dem Tisch.",
+    "Carmen es de Madrid. | Carmen ist aus Madrid."
+   ],
    "merk": {
     "f": "ser = 🧬 was / wer · 🌍 woher  |  estar = ⏳ wie gerade · 📍 wo",
     "b": "Wie ich mich fühl' und wo ich bin, da gehört estar hin."
@@ -553,6 +558,11 @@
    "title": "Fragen und Verneinung",
    "emoji": "❓",
    "can": "Ich kann Fragen stellen und etwas verneinen.",
+   "parrot": [
+    "¿Dónde está la estación? | Wo ist der Bahnhof?",
+    "No, no tengo perro. | Nein, ich habe keinen Hund.",
+    "¿Cuántos años tienes? | Wie alt bist du?"
+   ],
    "merk": {
     "f": "no + Verb · ¿Fragewort + Verb …?",
     "b": "„no“ ist der Türsteher 🚪 direkt vor dem Verb. Fragewörter tragen immer einen Hut: qué, dónde, cómo."

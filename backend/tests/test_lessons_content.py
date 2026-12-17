@@ -90,6 +90,16 @@ def test_checker_placement_needs_known_lesson(content_copy):
     assert "Einstufung: Lektion L99 gibt es nicht" in run_checker(content_copy)
 
 
+def test_checker_placement_needs_question_per_lesson(content_copy):
+    p = content_copy / "placement.yaml"
+    doc = yaml.safe_load(p.read_text(encoding="utf-8"))
+    doc["items"] = [it for it in doc["items"] if it["lesson"] != "L04"]
+    p.write_text(yaml.safe_dump(doc, allow_unicode=True), encoding="utf-8")
+    subprocess.run([sys.executable, str(TOOLS / "build_lessons.py"), "--placement"], env={"CONTENT_ROOT": str(content_copy)},
+                   check=True, capture_output=True)
+    assert "Einstufung: keine Frage für Lektion L04" in run_checker(content_copy)
+
+
 # ---------- Import ----------
 
 def test_lessons_imported_in_course_order(db):
@@ -104,6 +114,8 @@ def test_lessons_imported_in_course_order(db):
 
 def test_placement_and_check_imported(db):
     items = catalog.placement()
-    assert len(items) == 7 and [x["lesson"] for x in items] == [f"L{i:02d}" for i in range(1, 8)]
+    # drei Fragen je Lektion, mit stabilen IDs
+    assert [x["lesson"] for x in items] == [f"L{i:02d}" for i in range(1, 8) for _ in range(3)]
+    assert [x["id"] for x in items[:4]] == ["L01-1", "L01-2", "L01-3", "L02-1"]
     chk = catalog.check("C01")
     assert chk["covers"] == [f"L{i:02d}" for i in range(1, 8)] and chk["choice"] and chk["write"]["req"]

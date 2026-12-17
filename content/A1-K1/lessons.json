@@ -7,6 +7,11 @@
    "title": "Artikel und Genus",
    "emoji": "🏷️",
    "can": "Ich kann sagen, was es in meiner Straße gibt.",
+   "parrot": [
+    "La ciudad es grande. | Die Stadt ist groß.",
+    "Hay un coche en la calle. | Auf der Straße steht ein Auto.",
+    "Hola, ¿qué tal? | Hallo, wie geht's?"
+   ],
    "merk": {
     "f": "-o, -l, -r → meist el · -a, -ción, -dad → meist la",
     "b": "Am Tag (el día) hatte ich ein Problem (el problema) mit der Hand (la mano) – die drei Ausnahmen in einem Satz."
@@ -541,6 +546,11 @@
    "title": "Plural und Adjektive",
    "emoji": "🎨",
    "can": "Ich kann Dinge mit Farbe und Größe beschreiben – auch im Plural.",
+   "parrot": [
+    "Los coches rojos son grandes. | Die roten Autos sind groß.",
+    "Las mesas son pequeñas. | Die Tische sind klein.",
+    "Una ciudad muy bonita. | Eine sehr schöne Stadt."
+   ],
    "merk": {
     "f": "Nomen + Adjektiv: gleiches Genus, gleiche Zahl · Vokal + s, Konsonant + es",
     "b": "Das Adjektiv ist der Schatten des Nomens 👥: Es läuft hinterher und zieht sich genauso an."

@@ -8,7 +8,30 @@
    ],
    "a": 0,
    "code": "GEN",
-   "lesson": "L01"
+   "lesson": "L01",
+   "id": "L01-1"
+  },
+  {
+   "s": "Hay ___ mano en la mesa.",
+   "o": [
+    "un",
+    "una"
+   ],
+   "a": 1,
+   "code": "GEN",
+   "lesson": "L01",
+   "id": "L01-2"
+  },
+  {
+   "s": "___ ciudad es bonita.",
+   "o": [
+    "El",
+    "La"
+   ],
+   "a": 1,
+   "code": "GEN",
+   "lesson": "L01",
+   "id": "L01-3"
   },
   {
    "s": "Las casas son ___.",
@@ -18,7 +41,30 @@
    ],
    "a": 1,
    "code": "KON",
-   "lesson": "L02"
+   "lesson": "L02",
+   "id": "L02-1"
+  },
+  {
+   "s": "Los coches ___ son caros.",
+   "o": [
+    "rojos",
+    "rojas"
+   ],
+   "a": 0,
+   "code": "KON",
+   "lesson": "L02",
+   "id": "L02-2"
+  },
+  {
+   "s": "Las mesas son ___.",
+   "o": [
+    "grandes",
+    "grandas"
+   ],
+   "a": 0,
+   "code": "KON",
+   "lesson": "L02",
+   "id": "L02-3"
   },
   {
    "s": "(nosotros) ___ en Berlín.",
@@ -28,7 +74,30 @@
    ],
    "a": 0,
    "code": "PER",
-   "lesson": "L03"
+   "lesson": "L03",
+   "id": "L03-1"
+  },
+  {
+   "s": "(tú) ___ mucho.",
+   "o": [
+    "hablas",
+    "habla"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L03",
+   "id": "L03-2"
+  },
+  {
+   "s": "(ellos) ___ alemán.",
+   "o": [
+    "estudian",
+    "estudias"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L03",
+   "id": "L03-3"
   },
   {
    "s": "(ellos) ___ en Madrid.",
@@ -38,7 +107,30 @@
    ],
    "a": 0,
    "code": "PER",
-   "lesson": "L04"
+   "lesson": "L04",
+   "id": "L04-1"
+  },
+  {
+   "s": "(yo) ___ agua.",
+   "o": [
+    "bebo",
+    "bebe"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L04",
+   "id": "L04-2"
+  },
+  {
+   "s": "(nosotros) ___ a las dos.",
+   "o": [
+    "comemos",
+    "comimos"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L04",
+   "id": "L04-3"
   },
   {
    "s": "La sopa ___ fría.",
@@ -48,7 +140,30 @@
    ],
    "a": 1,
    "code": "SE",
-   "lesson": "L05"
+   "lesson": "L05",
+   "id": "L05-1"
+  },
+  {
+   "s": "(yo) ___ de Berlín.",
+   "o": [
+    "Soy",
+    "Estoy"
+   ],
+   "a": 0,
+   "code": "SE",
+   "lesson": "L05",
+   "id": "L05-2"
+  },
+  {
+   "s": "Ana ___ en casa.",
+   "o": [
+    "es",
+    "está"
+   ],
+   "a": 1,
+   "code": "SE",
+   "lesson": "L05",
+   "id": "L05-3"
   },
   {
    "s": "___ vives? – En Hamburgo.",
@@ -58,7 +173,30 @@
    ],
    "a": 0,
    "code": "LEX",
-   "lesson": "L06"
+   "lesson": "L06",
+   "id": "L06-1"
+  },
+  {
+   "s": "___ estás? – Bien, gracias.",
+   "o": [
+    "¿Cómo",
+    "¿Quién"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L06",
+   "id": "L06-2"
+  },
+  {
+   "s": "(yo) ___ trabajo hoy.",
+   "o": [
+    "No",
+    "Ni"
+   ],
+   "a": 0,
+   "code": "ORD",
+   "lesson": "L06",
+   "id": "L06-3"
   },
   {
    "s": "Me ___ los perros.",
@@ -68,7 +206,30 @@
    ],
    "a": 1,
    "code": "PER",
-   "lesson": "L07"
+   "lesson": "L07",
+   "id": "L07-1"
+  },
+  {
+   "s": "¿Te ___ bailar?",
+   "o": [
+    "gusta",
+    "gustas"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L07",
+   "id": "L07-2"
+  },
+  {
+   "s": "Nos ___ los museos.",
+   "o": [
+    "gusta",
+    "gustan"
+   ],
+   "a": 1,
+   "code": "PER",
+   "lesson": "L07",
+   "id": "L07-3"
   }
  ]
 }

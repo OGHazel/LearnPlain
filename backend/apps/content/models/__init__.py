@@ -8,7 +8,8 @@ from .cluster import Cluster, ContentImport
 from .game import GameSlot, GameType
 from .lesson import Lesson, PlacementItem
 from .puzzle import Puzzle
+from .scenario import Scenario, SpeechSet
 from .text import Text
 from .word import Word
 
-__all__ = ["AudioClip", "Cluster", "ContentImport", "GameSlot", "GameType", "Lesson", "PlacementItem", "Puzzle", "Text", "Word"]
+__all__ = ["AudioClip", "Cluster", "ContentImport", "GameSlot", "GameType", "Lesson", "PlacementItem", "Puzzle", "Scenario", "SpeechSet", "Text", "Word"]

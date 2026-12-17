@@ -5,6 +5,11 @@ lessons:
   title: Präsens der -ar-Verben
   emoji: 🗣️
   can: Ich kann erzählen, was ich an einem normalen Tag mache.
+  # Nachsprechen (Papagei) bzw. Diktat, wenn gerade nicht gesprochen wird: "Spanisch | Deutsch"
+  parrot:
+    - "Trabajo en Valencia. | Ich arbeite in Valencia."
+    - "Hablamos español. | Wir sprechen Spanisch."
+    - "¿Cocinas en casa? | Kochst du zu Hause?"
   merk:
     f: '-ar: o · as · a · amos · áis · an'
     b: Die Endung ist das Pronomen – darum fällt „yo“ weg.
@@ -288,6 +293,11 @@ lessons:
   title: Präsens der -er- und -ir-Verben
   emoji: 📗
   can: Ich kann sagen, was ich esse und trinke und wo ich wohne.
+  # Nachsprechen (Papagei) bzw. Diktat, wenn gerade nicht gesprochen wird: "Spanisch | Deutsch"
+  parrot:
+    - "Vivo en un piso pequeño. | Ich wohne in einer kleinen Wohnung."
+    - "Bebemos agua y comemos en casa. | Wir trinken Wasser und essen zu Hause."
+    - "Mi amigo come mucho. | Mein Freund isst viel."
   merk:
     f: '-er: o · es · e · emos · éis · en-ir: o · es · e · imos · ís · en'
     b: -er und -ir sind Zwillinge 👯 – nur bei nosotros und vosotros verschieden.

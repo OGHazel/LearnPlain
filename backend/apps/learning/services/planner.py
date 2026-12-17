@@ -4,13 +4,13 @@ from datetime import timedelta
 from apps.content.services import catalog
 
 from ..models import DayLog, LearnerProfile, LessonState
-from . import clock, reviews, vocab
+from . import clock, reviews, scenarios, vocab
 
 MAX_DUE_FOR_NEW = 45     # mehr fällige Karten: heute kein neuer Stoff
 NEW_WORDS_PER_DAY = 8
 WEEK_GOAL = 5
 CHAPTERS = {"lesson": ["neu", "practice", "apply"], "consolidate": ["practice", "apply"],
-            "review": ["practice", "apply"], "check": ["check"]}
+            "review": ["practice", "apply"], "check": ["check"], "entry": ["check"]}
 
 
 def next_lesson(user) -> dict | None:
@@ -45,16 +45,19 @@ def plan(user, profile) -> dict:
         kind, lesson = "lesson", nxt
     if kind == "check" and lesson is None:
         kind = "review"
+    if kind == "lesson" and profile.tested is not None and lesson["id"] not in profile.tested:
+        kind = "entry"   # nie geprüft: erst kurz testen, ob die Lektion schon sitzt
     new_words = min(NEW_WORDS_PER_DAY, len(vocab.pending_words(user, lesson, catalog.lessons()))) if kind == "lesson" else 0
     label = {
         "lesson": lambda: f"{lesson.get('emoji', '')} {lesson['title']} · {new_words} neue Wörter",
         "consolidate": lambda: f"🔧 Festigen: {lesson['title']}",
         "check": lambda: f"🎯 {lesson['title']}",
+        "entry": lambda: f"🔎 Kurzer Check: {lesson['title']} – kannst du das schon?",
         "review": lambda: "🔁 Viele Wiederholungen – heute kein neuer Stoff" if due > MAX_DUE_FOR_NEW
         else "🔁 Wiederholen und festigen",
     }[kind]()
     return {"kind": kind, "label": label.strip(), "due": due, "new_words": new_words,
-            "chapters": (["warm"] if due else []) + CHAPTERS[kind],
+            "chapters": (["warm"] if due and kind != "entry" else []) + CHAPTERS[kind],
             "lesson": {"id": lesson["id"], "title": lesson["title"], "emoji": lesson.get("emoji", "")} if lesson else None}
 
 
@@ -79,4 +82,5 @@ def today(user) -> dict:
         "week": week(user),
         "plan": plan(user, profile),
         "due_tomorrow": reviews.due_until(user, clock.day_offset(2)).count(),
+        "scenario": scenarios.current(user),
     }

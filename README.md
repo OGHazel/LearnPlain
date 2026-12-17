@@ -5,10 +5,11 @@ Lokale Lernapp (A1–C1) für einen Lerner bzw. eine Handvoll Nutzer auf einem P
 ## Aufbau
 
 ```
-frontend  Next.js     Port 3000 (APP_PORT), einziger Einstieg. Leitet /api, /audio, /admin an Django,
-                      /speech an den Aussprache-Dienst weiter (alles ein Origin).
+frontend  Next.js     Port 3000 (APP_PORT), einziger Einstieg. Leitet /api, /audio, /admin an Django
+                      weiter (alles ein Origin). Den Aussprache-Dienst erreicht nur das Backend.
 backend   Django      Modularer Monolith mit Django Ninja (API) und Django-Admin.
                       Jedes Modul in models/ schemas/ services/ controllers/ gegliedert.
+  apps/speech         Weiterleitung an den Aussprache-Dienst: nur mit Login, Aufnahmen bis 2 MB
   apps/accounts       Konten: ein Admin, Lernende nur per Admin/Datenbank, Einladung per SMTP
   apps/content        Inhalte (Import aus content/), Prozess-Cache, Audio-Rendering
   apps/learning       Wiederholungsplan (vereinfachtes SM-2, später gegen FSRS tauschbar)
@@ -168,7 +169,8 @@ python manage.py migrate && python manage.py createcachetable
 python manage.py import_content && python manage.py ensure_user   # gibt den Admin-Link aus
 python manage.py runserver 8000
 cd ../frontend && npm install && npm run dev          # http://localhost:3000
-python ../speech/pron_server.py --port 8001           # optional, braucht PyTorch
+python ../speech/pron_server.py --port 8001           # optional, braucht PyTorch;
+                                                      # Backend dann mit SPEECH_URL=http://localhost:8001
 ```
 
 Tests: `cd backend && pytest` (braucht Postgres; legt eine eigene Testdatenbank an),
@@ -176,10 +178,22 @@ Schichtregeln im Frontend: `cd frontend && npm run check:arch`.
 
 ## Stand
 
-Täglich lernen wie im Prototyp: Einstufung, „Heute“ mit Tagesplan und Wochenziel, Tagessitzung
-(Aufwärmen, Neu, Üben, Anwenden, Nachprüfung) mit den 7 Lektionen für A1, Vokabeln getrennt nach
-Erkennen und Sagen, Vokabelheft mit Suche nach Formen, Weg mit Lektionsstand.
-Bewertet wird auf dem Server, jede Antwort ist sofort gespeichert.
+Täglich lernen wie im Prototyp: „Heute“ mit Tagesplan und Wochenziel, Tagessitzung (Aufwärmen, Neu, Üben,
+Anwenden, Nachprüfung) mit den 7 Lektionen für A1, Vokabeln getrennt nach Erkennen und Sagen, Vokabelheft
+mit Suche nach Formen. Bewertet wird auf dem Server, jede Antwort ist sofort gespeichert.
+
+- **Einstufung im Schnelldurchlauf:** 15 Fragen ab Lektion 1, jede Lektion wird einzeln entschieden.
+  Lektionen ohne Frage bekommen einen Einstiegs-Check, wenn sie dran sind (4 von 5 = überspringen).
+  Der Test lässt sich unter „Fortschritt“ mit allen offenen Fragen wiederholen.
+- **Nachschub:** Ein Fehler beim Wiederholen lädt 5 Aufgaben zur selben Lektion nach; ab 3 falschen
+  bietet die App an, die Lektion als nächste Tageslektion zu wiederholen.
+- **Szenarien:** alle 62 spielbar (Wörter, Sprachmittel, Rollenspiel, Generalprobe ohne Hilfen), mit
+  Wort-Bereitschaft und „Erst Wörter üben“. Laufendes Szenario als zweiter Knopf auf „Heute“.
+- **Fortschritt:** Kann-Sätze, Spickzettel, Gedächtnis-Stufen, Baustellen mit 5-Minuten-Reparatur,
+  Laut-Baustellen, Tempo-Runde (45 s), Zeitraffer des echten Planers (rechnet auf einer Kopie).
+- **Sprechen:** Nachsprechen, Minimalpaar-Duell, Wort sagen, Rollenspiel per Stimme. Mit Aussprache-Dienst
+  bewertet der Server die Aufnahme; ohne ihn hilft die Spracherkennung des Browsers, ohne Mikrofon
+  gibt es ein Diktat. Schalter auf „Heute“.
 
 Freies Üben (über „Weg“): Artikel-Swipe, False-Friend-Falle, Satzpuzzle (alle drei Stufen).
 Neue Spiele: Anleitung in [ARCHITECTURE.md](ARCHITECTURE.md).

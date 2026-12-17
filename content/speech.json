@@ -1,0 +1,215 @@
+{
+ "sounds": {
+  "rr": {
+   "e": "🌀",
+   "t": "gerolltes rr",
+   "tip": "Zungenspitze locker hinter den oberen Zähnen flattern lassen – wie ein Motorrad: „brrr“. Auch r am Wortanfang wird gerollt."
+  },
+  "r": {
+   "e": "👅",
+   "t": "Zungen-r statt Rachen-R",
+   "tip": "Ein einfaches r ist ein einziger kurzer Schlag der Zungenspitze, fast wie ein schnelles d. Nicht hinten im Rachen."
+  },
+  "j": {
+   "e": "🔥",
+   "t": "j / ge / gi wie „ach“",
+   "tip": "Kräftig hinten im Rachen wie in „Bach“ – nicht wie deutsches j oder h."
+  },
+  "vok": {
+   "e": "🅰️",
+   "t": "reine Vokale",
+   "tip": "Jeden Vokal kurz und klar sprechen, auch am Wortende – kein „ə“ wie in „Tasche“, e nicht wie i."
+  },
+  "nn": {
+   "e": "〰️",
+   "t": "ñ",
+   "tip": "ñ klingt wie „nj“ in „Champagner“."
+  },
+  "h": {
+   "e": "🤫",
+   "t": "stummes h",
+   "tip": "Das h wird nie gesprochen: hola klingt wie „ola“."
+  },
+  "z": {
+   "e": "🦷",
+   "t": "z / ce / ci",
+   "tip": "In Spanien wie englisches „th“ (Zunge zwischen die Zähne), in Lateinamerika wie scharfes s – aber nie „ts“ wie deutsches z."
+  },
+  "s": {
+   "e": "🐍",
+   "t": "scharfes s",
+   "tip": "Spanisches s ist scharf wie in „Fuß“ – nie summend wie in „Sonne“, nie „sch“."
+  },
+  "v": {
+   "e": "🅱️",
+   "t": "v wie b",
+   "tip": "v klingt wie ein weiches b – nie wie deutsches f oder w."
+  },
+  "qu": {
+   "e": "🔇",
+   "t": "qu / gu: u stumm",
+   "tip": "In que/qui und gue/gui ist das u stumm: queso = „keso“."
+  },
+  "ch": {
+   "e": "🚂",
+   "t": "ch = tsch",
+   "tip": "ch immer wie „tsch“ in „Matsch“."
+  }
+ },
+ "pairs": [
+  {
+   "id": "P1",
+   "s": "rr",
+   "a": {
+    "es": "pero",
+    "de": "aber",
+    "e": "🤷"
+   },
+   "b": {
+    "es": "perro",
+    "de": "Hund",
+    "e": "🐕"
+   }
+  },
+  {
+   "id": "P2",
+   "s": "rr",
+   "a": {
+    "es": "caro",
+    "de": "teuer",
+    "e": "💶"
+   },
+   "b": {
+    "es": "carro",
+    "de": "Wagen",
+    "e": "🚗"
+   }
+  },
+  {
+   "id": "P3",
+   "s": "rr",
+   "a": {
+    "es": "cero",
+    "de": null,
+    "e": "0️⃣"
+   },
+   "b": {
+    "es": "cerro",
+    "de": "Hügel",
+    "e": "⛰️"
+   }
+  },
+  {
+   "id": "P4",
+   "s": "r",
+   "a": {
+    "es": "pelo",
+    "de": "Haar",
+    "e": "💇"
+   },
+   "b": {
+    "es": "pero",
+    "de": "aber",
+    "e": "🤷"
+   }
+  },
+  {
+   "id": "P5",
+   "s": "vok",
+   "a": {
+    "es": "mesa",
+    "de": "Tisch",
+    "e": "🪑"
+   },
+   "b": {
+    "es": "misa",
+    "de": "Messe",
+    "e": "⛪"
+   }
+  },
+  {
+   "id": "P6",
+   "s": "vok",
+   "a": {
+    "es": "peso",
+    "de": "Gewicht",
+    "e": "⚖️"
+   },
+   "b": {
+    "es": "piso",
+    "de": "Wohnung",
+    "e": "🏢"
+   }
+  },
+  {
+   "id": "P7",
+   "s": "vok",
+   "a": {
+    "es": "casa",
+    "de": "Haus",
+    "e": "🏠"
+   },
+   "b": {
+    "es": "cosa",
+    "de": "Sache",
+    "e": "📦"
+   }
+  },
+  {
+   "id": "P8",
+   "s": "j",
+   "a": {
+    "es": "gota",
+    "de": "Tropfen",
+    "e": "💧"
+   },
+   "b": {
+    "es": "jota",
+    "de": "der Buchstabe J",
+    "e": "🔤"
+   }
+  },
+  {
+   "id": "P9",
+   "s": "j",
+   "a": {
+    "es": "higo",
+    "de": "Feige",
+    "e": "🍈"
+   },
+   "b": {
+    "es": "hijo",
+    "de": "Sohn",
+    "e": "👦"
+   }
+  },
+  {
+   "id": "P10",
+   "s": "nn",
+   "a": {
+    "es": "pena",
+    "de": "Kummer",
+    "e": "😢"
+   },
+   "b": {
+    "es": "peña",
+    "de": "Felsen",
+    "e": "🪨"
+   }
+  },
+  {
+   "id": "P11",
+   "s": "nn",
+   "a": {
+    "es": "cana",
+    "de": "graues Haar",
+    "e": "👴"
+   },
+   "b": {
+    "es": "caña",
+    "de": "kleines Bier",
+    "e": "🍺"
+   }
+  }
+ ]
+}
