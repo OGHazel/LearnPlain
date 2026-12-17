@@ -24,8 +24,8 @@ CODES = {"GEN": "Genus und Artikel", "KON": "Adjektiv-Anpassung", "PER": "Verben
          "MOD": "Modus", "SE": "ser oder estar", "PP": "por oder para", "PRE": "Präpositionen", "PRO": "Pronomen",
          "ORD": "Wortstellung", "LEX": "Wortschatz / Fragewörter", "REG": "Register", "ORT": "Akzente und Schreibung"}
 HIDDEN = {"choice": {"a", "ra", "why"}, "notice": set(), "type": {"a", "accent", "rule"}, "review": {"a", "accent"},
-          "write": {"model"}, "vmc": {"a"}, "vtype": {"a", "accent"}, "vsyn": {"a", "accent"},
-          "pair": {"target"}, "vsay": {"es", "ex"}}
+          "write": {"model"}, "vmc": {"a"}, "vtype": {"a", "accent", "es", "id"}, "vsyn": {"a", "accent"},
+          "pair": {"target"}, "vsay": {"a", "accent", "es", "ex", "id"}}   # id ist der spanische Wortstamm
 
 
 class BadAnswer(ValueError):

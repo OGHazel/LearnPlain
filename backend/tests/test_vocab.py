@@ -60,7 +60,7 @@ def test_type_word_wrong_article_is_gen(client, placed):
     prod = due_word(placed, "mesa", "produce")
     s = start(client)
     i = find(s, "vtype")
-    assert s["tasks"][i]["item"]["de"] and "es" in s["tasks"][i]["item"]
+    assert s["tasks"][i]["item"]["de"] and "es" not in s["tasks"][i]["item"]   # Lösung bleibt auf dem Server
     for k in range(i):
         solve(client, s["id"], k)
     r = answer(client, s["id"], i, {"text": "el mesa"}).json()
