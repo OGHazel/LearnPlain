@@ -8,7 +8,7 @@ from django.contrib.auth import get_user_model
 
 from apps.content.services import catalog
 from apps.learning.models import DayLog, LearnerProfile, LearnSession, LessonState, ReviewState
-from apps.learning.services import clock, placement, sessions
+from apps.learning.services import clock, sessions
 
 from .conftest import post
 from .test_session import answer, server_task, solve
@@ -23,10 +23,12 @@ def fixed_day(monkeypatch):
 
 @pytest.fixture
 def placed_two(client, monkeypatch):
-    """Schnelldurchlauf mit nur 2 Fragen (L01, L02), beide richtig: L03 wurde nie gefragt."""
-    monkeypatch.setattr(placement, "QUICK_COUNT", 2)
+    """Schnelldurchlauf nur über L01 und L02, alles richtig: L03 wurde nie gefragt.
+    (Aufgabe 9: früher über QUICK_COUNT=2; seit die Fragen gestreut werden, träfe das L01 und L07.)"""
+    alle = catalog.placement()
+    monkeypatch.setattr(catalog, "placement", lambda: [it for it in alle if it["lesson"] in ("L01", "L02")])
     qs = client.get("/api/learning/placement").json()
-    sol = {it["id"]: it for it in catalog.placement()}
+    sol = {it["id"]: it for it in alle}
     r = post(client, "/api/learning/placement", {"answers": {q["id"]: sol[q["id"]]["a"] for q in qs}})
     assert r.json() == {"recognized": ["L01", "L02"], "start": "L03"}
     return get_user_model().objects.get(username="max")

@@ -1,5 +1,5 @@
 """Einstufung im Schnelldurchlauf: 15 ausgewählte Fragen ab Lektion 1, gleichmäßig über die
-Lektionen verteilt. Jede Lektion wird für sich entschieden: alle gestellten Fragen richtig = erkannt
+Lektionen verteilt (bei mehr als 15 Lektionen je eine aus 15 gestreuten Lektionen). Jede Lektion wird für sich entschieden: alle gestellten Fragen richtig = erkannt
 (gilt als übersprungen, ihre Regelkarten kommen ab morgen verteilt in die Wiederholung). Alles andere
 bleibt offen und wird geprüft, wenn es dran ist. Der Test lässt sich später mit allen Fragen der noch
 offenen Lektionen wiederholen. Wörter erkannter Lektionen werden nicht angelegt: sie kommen über spätere
@@ -31,11 +31,17 @@ QUICK_COUNT = 15
 
 
 def _quick_items() -> list[dict]:
-    """Reihum je Lektion die nächste Frage, bis 15 erreicht sind; Ausgabe in Lektionsreihenfolge."""
+    """Bis 15 Lektionen: reihum je Lektion die nächste Frage, bis 15 erreicht sind. Mehr Lektionen:
+    je eine Frage aus 15 gleichmäßig verteilten Lektionen, die erste und die letzte dabei, damit auch
+    Fortgeschrittene erkannt werden. Ausgabe in Lektionsreihenfolge."""
     per: dict[str, list] = {}
     for it in catalog.placement():
         per.setdefault(it["lesson"], []).append(it)
     order = [L["id"] for L in catalog.lessons() if L["id"] in per]
+    if len(order) > QUICK_COUNT:
+        step = (len(order) - 1) / (QUICK_COUNT - 1)
+        order = [order[round(k * step)] for k in range(QUICK_COUNT)]
+        per = {lid: per[lid][:1] for lid in order}
     picked: list[dict] = []
     for k in range(max((len(v) for v in per.values()), default=0)):
         for lid in order:

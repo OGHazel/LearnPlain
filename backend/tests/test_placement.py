@@ -63,6 +63,37 @@ def test_quick_run_asks_15_questions_from_lesson_1_on(client):
     assert set(per) == {L["id"] for L in catalog.lessons()} and max(per.values()) - min(per.values()) <= 1
 
 
+def fake_catalog(monkeypatch, n_lessons):
+    lessons = [{"id": f"L{k:02d}", "seq": k} for k in range(1, n_lessons + 1)]
+    items = [
+        {"id": f"L{k:02d}-{j}", "lesson": f"L{k:02d}", "s": "x", "o": ["a", "b"], "a": 0}
+        for k in range(1, n_lessons + 1)
+        for j in range(1, 4)
+    ]
+    monkeypatch.setattr(catalog, "lessons", lambda: lessons)
+    monkeypatch.setattr(catalog, "placement", lambda: items)
+
+
+def test_quick_run_spreads_over_all_lessons_when_there_are_more_than_15(db, monkeypatch):
+    """Aufgabe 9: Bei 37 Lektionen fragte der Schnelldurchlauf nur L01–L15 ab, alles ab B1 blieb
+    unerreichbar. Jetzt je eine Frage aus 15 gleichmäßig verteilten Lektionen, erste und letzte dabei."""
+    fake_catalog(monkeypatch, 37)
+    picked = placement.items(None, "quick")
+    lessons = [it["lesson"] for it in picked]
+    assert len(picked) == 15 and len(set(lessons)) == 15
+    assert lessons[0] == "L01" and lessons[-1] == "L37" and lessons == sorted(lessons)
+    gaps = [int(b[1:]) - int(a[1:]) for a, b in zip(lessons, lessons[1:], strict=False)]
+    assert max(gaps) - min(gaps) <= 1  # gleichmäßig
+
+
+def test_quick_run_with_few_lessons_still_asks_several_per_lesson(db, monkeypatch):
+    fake_catalog(monkeypatch, 5)
+    per: dict[str, int] = {}
+    for it in placement.items(None, "quick"):
+        per[it["lesson"]] = per.get(it["lesson"], 0) + 1
+    assert per == {f"L{k:02d}": 3 for k in range(1, 6)}
+
+
 def test_each_lesson_is_decided_on_its_own(client):
     qs = quick(client)
     r = post(client, "/api/learning/placement", {"answers": answer(qs, wrong_lessons=["L03"], skip_lessons=["L05"])})
