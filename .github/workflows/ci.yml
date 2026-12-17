@@ -14,7 +14,8 @@ on:
 
 concurrency:
   group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  # Nur PR-Läufe abbrechen, wenn neue Commits kommen; auf main bekommt jeder Commit sein Ergebnis
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 permissions:
   contents: read
