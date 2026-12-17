@@ -26,7 +26,9 @@ export default function MapView() {
                   <div className="info">
                     <div className="nm">{c.title}</div>
                     {ls.length > 0 && <div className="lessons small">{ls.map(l => <div key={l.id}>{MARK[l.status]} {l.title}
-                      {l.status === "next" && <b> – als Nächstes</b>}</div>)}</div>}
+                      {l.status === "next" && <b> – als Nächstes</b>}
+                      {(l.status === "next" || l.status === "open") &&
+                        <a className="linkbtn" href={`/lernen?art=pick&lektion=${l.id}`}> · Jetzt lernen</a>}</div>)}</div>}
                     {ls.length === 0 && <div className="muted small">Lektionen folgen</div>}
                     <div className="scenarios">
                       {sc.ofCluster(c.id).map(s => (

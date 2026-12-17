@@ -185,6 +185,8 @@ mit Suche nach Formen. Bewertet wird auf dem Server, jede Antwort ist sofort ges
 - **Einstufung im Schnelldurchlauf:** 15 Fragen ab Lektion 1, jede Lektion wird einzeln entschieden.
   Lektionen ohne Frage bekommen einen Einstiegs-Check, wenn sie dran sind (4 von 5 = überspringen).
   Der Test lässt sich unter „Fortschritt“ mit allen offenen Fragen wiederholen.
+- **Tempo:** spätestens alle 3 Tage eine neue Lektion, auch bei vielen fälligen Karten. Offene Lektionen
+  lassen sich auf dem Weg selbst wählen („Jetzt lernen“, zusätzlich zur Tagessitzung).
 - **Nachschub:** Ein Fehler beim Wiederholen lädt 5 Aufgaben zur selben Lektion nach; ab 3 falschen
   bietet die App an, die Lektion als nächste Tageslektion zu wiederholen.
 - **Szenarien:** alle 62 spielbar (Wörter, Sprachmittel, Rollenspiel, Generalprobe ohne Hilfen), mit

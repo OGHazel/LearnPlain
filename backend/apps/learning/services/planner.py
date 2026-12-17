@@ -6,7 +6,8 @@ from apps.content.services import catalog
 from ..models import DayLog, LearnerProfile, LessonState
 from . import clock, reviews, scenarios, vocab
 
-MAX_DUE_FOR_NEW = 45     # mehr fällige Karten: heute kein neuer Stoff
+MAX_DUE_FOR_NEW = 45     # mehr fällige Karten: heute kein neuer Stoff …
+MAX_DAYS_WITHOUT_NEW = 3  # … außer die letzte neue Lektion ist so lange her: dann trotzdem Neues
 NEW_WORDS_PER_DAY = 8
 WEEK_GOAL = 5
 CHAPTERS = {"lesson": ["neu", "practice", "apply"], "consolidate": ["practice", "apply"],
@@ -28,6 +29,13 @@ def lessons_with_status(user) -> list[dict]:
             for L in catalog.lessons()]
 
 
+def days_since_new(user, profile) -> int:
+    """Tage seit der letzten wirklich gelernten Lektion (eingestufte zählen nicht), sonst seit der Einstufung."""
+    last = (LessonState.objects.filter(user=user, status=LessonState.LEARNED).order_by("-day")
+            .values_list("day", flat=True).first()) or profile.placed_on
+    return (clock.today() - last).days
+
+
 def due_today(user) -> int:
     return reviews.due_until(user, clock.day_offset(1)).count()
 
@@ -41,7 +49,7 @@ def plan(user, profile) -> dict:
         kind, lesson = "check", catalog.checks()[0] if catalog.checks() else None
     elif profile.consolidate and catalog.lesson(profile.consolidate):
         kind, lesson = "consolidate", catalog.lesson(profile.consolidate)
-    elif nxt is not None and due <= MAX_DUE_FOR_NEW:
+    elif nxt is not None and (due <= MAX_DUE_FOR_NEW or days_since_new(user, profile) >= MAX_DAYS_WITHOUT_NEW):
         kind, lesson = "lesson", nxt
     if kind == "check" and lesson is None:
         kind = "review"

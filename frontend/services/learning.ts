@@ -7,8 +7,8 @@ export const placementQuestions = (mode: PlacementMode) => request<PlacementQues
 export const place = (mode: PlacementMode, answers: Record<string, number | null>) =>
   request<PlacementResult>("/learning/placement", { method: "POST", body: { mode, answers } });
 export const repeatLesson = (id: string) => request<{ next: string | null }>(`/learning/lessons/${id}/repeat`, { method: "POST" });
-export const startSession = (kind: SessionKind = "daily", scenario = "", code = "", speak = false) =>
-  request<LearnSessionData>("/learning/sessions", { method: "POST", body: { kind, scenario, code, speak } });
+export const startSession = (kind: SessionKind = "daily", scenario = "", code = "", speak = false, lesson = "") =>
+  request<LearnSessionData>("/learning/sessions", { method: "POST", body: { kind, scenario, code, speak, lesson } });
 export function answerSpeech(id: number, index: number, wav: Blob) {
   const f = new FormData();
   f.append("index", String(index));
