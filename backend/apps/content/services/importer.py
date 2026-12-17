@@ -69,7 +69,7 @@ def import_all(root: Path, warn=print) -> dict:
     games = _read(root / "games.json")
     forms = _read(root / "forms.json") if (root / "forms.json").exists() else {}
     stats = {"clusters": 0, "words": 0, "texts": 0, "puzzles": 0, "slots": 0, "lessons": 0, "scenarios": 0}
-    keep = {"cl": [], "w": [], "t": [], "p": [], "l": [], "s": []}
+    keep: dict[str, list[str]] = {"cl": [], "w": [], "t": [], "p": [], "l": [], "s": []}
 
     for order, c in enumerate(clusters):
         Cluster.objects.update_or_create(

@@ -26,6 +26,23 @@ jobs:
       - name: Formatierung (ruff format)
         run: ruff format --check --diff backend content/tools speech
 
+  mypy:
+    name: Backend (mypy)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      # mypy nur in der CI: Entwicklungswerkzeug, nicht im Image
+      - run: pip install -r backend/requirements.txt mypy
+      - name: Typprüfung
+        working-directory: backend
+        run: mypy apps config
+
   audit-python:
     name: Abhängigkeiten Python (pip-audit)
     runs-on: ubuntu-latest

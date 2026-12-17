@@ -5,6 +5,7 @@ Jede Antwort wird sofort gespeichert. Die Sitzung lässt sich jederzeit fortsetz
 
 import random
 from datetime import timedelta
+from typing import Any
 
 from django.db import transaction
 from django.utils import timezone
@@ -96,7 +97,7 @@ def start(
         unit = scenarios.unit_to_play(user, sc) if kind == "scenario" else None
         built = (
             session_builder.scenario_tasks(user, sc, unit, rng)
-            if kind == "scenario"
+            if unit is not None
             else session_builder.prep_tasks(user, sc, rng)
         )
         return LearnSession.objects.create(
@@ -115,7 +116,7 @@ def start(
             return open_
         if LessonState.objects.filter(user=user, lesson_id=lesson_id).exists():
             raise Conflict("Diese Lektion hast du schon. Wiederholen geht über „Lektion wiederholen“.")
-        plan = {"kind": "lesson", "lesson": {"id": lesson_id}, "chapters": planner.CHAPTERS["lesson"]}
+        plan: dict[str, Any] = {"kind": "lesson", "lesson": {"id": lesson_id}, "chapters": planner.CHAPTERS["lesson"]}
         return LearnSession.objects.create(
             user=user,
             day=day,
@@ -190,7 +191,7 @@ def _maybe_adapt(s: LearnSession) -> int:
     ):
         return 0
     st["adapted"] = True
-    extra = session_builder.easier_tasks(catalog.lesson(s.lesson_id), random.Random(s.id))
+    extra = session_builder.easier_tasks(catalog.need_lesson(s.lesson_id), random.Random(s.id))
     s.tasks[s.pos : s.pos] = extra
     return len(extra)
 
@@ -291,7 +292,7 @@ def _finish_entry(user, s: LearnSession, profile: LearnerProfile, result: dict) 
     st = s.stats
     passed = st["right"] >= ENTRY_PASS
     if passed:
-        skip_lessons(user, [catalog.lesson(s.lesson_id)], clock.today())
+        skip_lessons(user, [catalog.need_lesson(s.lesson_id)], clock.today())
     profile.tested = sorted(set(profile.tested or []) | {s.lesson_id})
     profile.save()
     result["entry"] = {"lesson": s.lesson_id, "passed": passed, "right": st["right"], "total": st["total"]}
@@ -310,7 +311,7 @@ def _followup(user, s: LearnSession, index: int, task: dict, res: dict) -> int:
     if not LessonState.objects.filter(user=user, lesson_id=lk).exists():
         return 0
     extra = session_builder.followup_tasks(
-        catalog.lesson(lk), task["item"].get("code"), task["ch"], random.Random(f"{s.id}:{lk}"), skip=task["item"]
+        catalog.need_lesson(lk), task["item"].get("code"), task["ch"], random.Random(f"{s.id}:{lk}"), skip=task["item"]
     )
     if not extra:
         return 0
@@ -328,7 +329,7 @@ def _count_followup(s: LearnSession, task: dict, res: dict) -> dict | None:
     if f["right"] + f["wrong"] < f["total"] or f["wrong"] < FOLLOWUP_FAIL:
         return None
     s.stats.setdefault("offers", []).append(lk)
-    return {"lesson": lk, "title": catalog.lesson(lk)["title"], "wrong": f["wrong"], "total": f["total"]}
+    return {"lesson": lk, "title": catalog.need_lesson(lk)["title"], "wrong": f["wrong"], "total": f["total"]}
 
 
 @transaction.atomic
@@ -358,18 +359,18 @@ def finish(user, s: LearnSession) -> dict:
     p_acc = st["p_right"] / st["p_total"] if st["p_total"] else 1.0
     lesson = (catalog.lesson(s.lesson_id) or catalog.check(s.lesson_id)) if s.lesson_id else None
     words = [w["id"] for t in s.tasks if t["type"] == "vintro" for w in t["item"]["words"]]
-    result = {"pct": round(100 * pct), "new_cards": 0, "can": None, "consolidate": False, "check": None}
+    result: dict[str, Any] = {"pct": round(100 * pct), "new_cards": 0, "can": None, "consolidate": False, "check": None}
 
     if s.kind == "entry":
         return _finish_entry(user, s, profile, result)
     if s.kind == "scenario":
-        sc = catalog.scenario(s.scenario_id)
-        result["scenario"] = scenarios.advance(user, sc, s.unit)
+        sc = catalog.need_scenario(s.scenario_id)
+        result["scenario"] = scenarios.advance(user, sc, s.unit or 0)
         if result["scenario"]["done"]:
             result["can"] = sc.get("can")
     DayLog.objects.get_or_create(user=user, day=day)
     result["new_cards"] += vocab.add_words(user, words)
-    if s.kind in ("lesson", "pick"):
+    if s.kind in ("lesson", "pick") and lesson:
         for i, _ in enumerate(lesson.get("srs", [])):
             result["new_cards"] += reviews.add_new(
                 user, "rule", f"{lesson['id']}:{i}", reviews.RULE, clock.day_offset(1)
