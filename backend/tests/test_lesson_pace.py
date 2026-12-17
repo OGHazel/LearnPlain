@@ -118,3 +118,13 @@ def test_pick_rejects_done_or_unknown_lessons(client, user):
     learned(user, "L01", 1)
     assert post(client, "/api/learning/sessions", {"kind": "pick", "lesson": "L01"}).status_code == 409
     assert post(client, "/api/learning/sessions", {"kind": "pick", "lesson": "L99"}).status_code == 404
+
+
+def test_pick_of_lesson_with_open_daily_session_resumes_it(client, user):
+    """Regression (Review): „Jetzt lernen“ bei der angefangenen Tageslektion baute eine zweite Sitzung."""
+    daily = post(client, "/api/learning/sessions").json()
+    assert daily["kind"] == "lesson"
+    solve(client, daily["id"], 0)
+    pick = post(client, "/api/learning/sessions", {"kind": "pick", "lesson": daily["lesson"]["id"]}).json()
+    assert pick["id"] == daily["id"] and pick["pos"] == 1
+    assert LearnSession.objects.filter(user=user, finished_at__isnull=True).count() == 1
