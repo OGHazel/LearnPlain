@@ -1,13 +1,13 @@
 """Gespielte Runden und einzelne Antworten."""
+
 from django.conf import settings
 from django.db import models
-
 
 
 class GameSession(models.Model):
     user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="game_sessions")
     slot = models.ForeignKey("content.GameSlot", on_delete=models.SET_NULL, null=True)
-    game = models.CharField(max_length=32)          # bleibt erhalten, auch wenn Slots neu importiert werden
+    game = models.CharField(max_length=32)  # bleibt erhalten, auch wenn Slots neu importiert werden
     cluster = models.CharField(max_length=16)
     tier = models.PositiveSmallIntegerField()
     started = models.DateTimeField(auto_now_add=True)
@@ -15,7 +15,7 @@ class GameSession(models.Model):
     total = models.PositiveSmallIntegerField(default=0)
     correct = models.PositiveSmallIntegerField(default=0)
     duration_ms = models.PositiveIntegerField(default=0)
-    items = models.JSONField(default=list)          # ausgelieferte IDs: nur diese nimmt finish an
+    items = models.JSONField(default=list)  # ausgelieferte IDs: nur diese nimmt finish an
 
     class Meta:
         indexes = [models.Index(fields=["user", "cluster", "game"])]

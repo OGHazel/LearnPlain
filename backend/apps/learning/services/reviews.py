@@ -1,4 +1,5 @@
 """Lernstände lesen und schreiben. Andere Module nutzen nur diese Funktionen."""
+
 from django.db.models import Max
 from django.utils import timezone
 
@@ -29,8 +30,9 @@ def record_if_exists(user, item_kind: str, item_id: str, grade: int, skill: str)
 
 def add_new(user, item_kind: str, item_id: str, skill: str, due) -> bool:
     """Legt einen Lernstand an, falls es ihn noch nicht gibt. Vorhandene bleiben unverändert."""
-    _, created = ReviewState.objects.get_or_create(user=user, item_kind=item_kind, item_id=item_id, skill=skill,
-                                                   defaults={"due": due})
+    _, created = ReviewState.objects.get_or_create(
+        user=user, item_kind=item_kind, item_id=item_id, skill=skill, defaults={"due": due}
+    )
     return created
 
 
@@ -55,7 +57,9 @@ def due_count(user) -> int:
 
 def word_intervals(user) -> dict[str, float]:
     """item_id -> Intervall in Tagen, für alle gesehenen Wörter."""
-    return dict(ReviewState.objects.filter(user=user, item_kind="word", skill=RECOGNIZE).values_list("item_id", "interval"))
+    return dict(
+        ReviewState.objects.filter(user=user, item_kind="word", skill=RECOGNIZE).values_list("item_id", "interval")
+    )
 
 
 def is_mastered(interval: float) -> bool:

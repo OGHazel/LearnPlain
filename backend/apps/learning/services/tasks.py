@@ -13,6 +13,7 @@ Lösung und bleibt auf dem Server, `st` ist der Bearbeitungsstand (Versuche, Pha
   again     Aufgabe am Kapitelende wiederholen
   error_card  Regelkarte aus einem Tippfehler anlegen (ref der Aufgabe)
 """
+
 import random
 import re
 
@@ -20,12 +21,33 @@ from apps.content.services import catalog
 
 from . import grading
 
-CODES = {"GEN": "Genus und Artikel", "KON": "Adjektiv-Anpassung", "PER": "Verbendung / Person", "TEM": "Zeitform",
-         "MOD": "Modus", "SE": "ser oder estar", "PP": "por oder para", "PRE": "Präpositionen", "PRO": "Pronomen",
-         "ORD": "Wortstellung", "LEX": "Wortschatz / Fragewörter", "REG": "Register", "ORT": "Akzente und Schreibung"}
-HIDDEN = {"choice": {"a", "ra", "why"}, "notice": set(), "type": {"a", "accent", "rule"}, "review": {"a", "accent"},
-          "write": {"model"}, "vmc": {"a"}, "vtype": {"a", "accent", "es", "id"}, "vsyn": {"a", "accent"},
-          "pair": {"target"}, "vsay": {"a", "accent", "es", "ex", "id"}}   # id ist der spanische Wortstamm
+CODES = {
+    "GEN": "Genus und Artikel",
+    "KON": "Adjektiv-Anpassung",
+    "PER": "Verbendung / Person",
+    "TEM": "Zeitform",
+    "MOD": "Modus",
+    "SE": "ser oder estar",
+    "PP": "por oder para",
+    "PRE": "Präpositionen",
+    "PRO": "Pronomen",
+    "ORD": "Wortstellung",
+    "LEX": "Wortschatz / Fragewörter",
+    "REG": "Register",
+    "ORT": "Akzente und Schreibung",
+}
+HIDDEN = {
+    "choice": {"a", "ra", "why"},
+    "notice": set(),
+    "type": {"a", "accent", "rule"},
+    "review": {"a", "accent"},
+    "write": {"model"},
+    "vmc": {"a"},
+    "vtype": {"a", "accent", "es", "id"},
+    "vsyn": {"a", "accent"},
+    "pair": {"target"},
+    "vsay": {"a", "accent", "es", "ex", "id"},
+}  # id ist der spanische Wortstamm
 
 
 class BadAnswer(ValueError):
@@ -59,18 +81,18 @@ def public(task: dict) -> dict:
         tiles = tiles_of(it.pop("w"))
         random.Random(" ".join(tiles)).shuffle(tiles)
         it["tiles"] = tiles
-    if t in ("type", "review", "vtype", "vsyn") and not task.get("test"):   # Prüfung: ohne Hilfen
+    if t in ("type", "review", "vtype", "vsyn") and not task.get("test"):  # Prüfung: ohne Hilfen
         exact = task["item"].get("accent") or task["item"]["a"][0]
         it["help"] = {"first": exact.lstrip("¿¡-")[:1], "len": len(exact)}
     if t == "choice" and task.get("st", {}).get("phase") == "r":
-        it["phase"] = "r"   # Begründung ist dran (wichtig nach Neuladen)
+        it["phase"] = "r"  # Begründung ist dran (wichtig nach Neuladen)
     if t == "pair":
         it["say"] = task["item"][task["item"]["target"]]["es"]
     if t == "role":
         it["steps"] = [_role_public(x, task.get("test")) for x in it["steps"]]
         yours = [k for k, x in enumerate(task["item"]["steps"]) if "you" in x]
         done = task.get("st", {}).get("at", 0)
-        it["at"] = yours[done] if done < len(yours) else None   # Schritt, der gerade dran ist (nach Neuladen)
+        it["at"] = yours[done] if done < len(yours) else None  # Schritt, der gerade dran ist (nach Neuladen)
     out = {"ch": task["ch"], "type": t, "item": it}
     for k in ("test", "info", "again", "repeat"):
         if task.get(k):
@@ -80,10 +102,10 @@ def public(task: dict) -> dict:
 
 def _role_public(step: dict, test: bool) -> dict:
     if "you" not in step:
-        return dict(step)   # Satz des Gegenübers: Spanisch und Deutsch
+        return dict(step)  # Satz des Gegenübers: Spanisch und Deutsch
     out = {"you": step["you"], "q": step["q"]}
     if test:
-        out["you"] = "type"   # Generalprobe: immer frei antworten, ohne Auswahl und Tipps
+        out["you"] = "type"  # Generalprobe: immer frei antworten, ohne Auswahl und Tipps
         return out
     if step["you"] == "choice":
         out["o"] = [o["t"] for o in step["o"]]
@@ -95,6 +117,7 @@ def _role_public(step: dict, test: bool) -> dict:
 
 
 # ---------- Hilfen ----------
+
 
 def _idx(ans: dict, key: str, n: int) -> int:
     v = ans.get(key)
@@ -123,6 +146,7 @@ def _res(ok, done, count=None, log=(), feedback=None, **kw):
 
 # ---------- Bewertung je Typ ----------
 
+
 def handle(task: dict, ans: dict, is_word=lambda w: False) -> dict:
     st = task.setdefault("st", {"tries": 0, "first": True})
     return HANDLERS[task["type"]](task, task["item"], st, ans, is_word)
@@ -146,8 +170,12 @@ def h_choice(task, it, st, ans, is_word):
         if _idx(ans, "r", len(it["r"])) == it["ra"]:
             return _res(True, True, [first], feedback={"why": it["r"][it["ra"]]})
         st["first"] = False
-        return _res(False, False, log=[it["code"]] if first else [],
-                    feedback={"hint": "Die Form stimmt, die Begründung noch nicht."})
+        return _res(
+            False,
+            False,
+            log=[it["code"]] if first else [],
+            feedback={"hint": "Die Form stimmt, die Begründung noch nicht."},
+        )
     k = _idx(ans, "o", len(it["o"]))
     if k == it["a"]:
         if it.get("r"):
@@ -171,8 +199,13 @@ def h_type(task, it, st, ans, is_word):
         return _res(False, True, [False], [it["code"]], feedback={"exact": r["exact"]})
     st["tries"] += 1
     if st["tries"] == 1:
-        return _res(False, False, log=[it["code"]], error_card=bool(task.get("ref")),
-                    feedback={"hint": f"{it['code']} · {CODES.get(it['code'], '')} – schau da noch einmal hin."})
+        return _res(
+            False,
+            False,
+            log=[it["code"]],
+            error_card=bool(task.get("ref")),
+            feedback={"hint": f"{it['code']} · {CODES.get(it['code'], '')} – schau da noch einmal hin."},
+        )
     if st["tries"] == 2:
         return _res(False, False, feedback={"rule": it.get("rule", "")})
     return _res(False, True, [False], feedback={"exact": r["exact"], "rule": it.get("rule", "")})
@@ -216,7 +249,9 @@ def h_write(task, it, st, ans, is_word):
             raise BadAnswer("Bitte etwas mehr schreiben")
         checks = grading.writing_checks(it, text)
         st.update(phase="self", passed=all(c["ok"] for c in checks), text=text)
-        return _res(st["passed"], False, feedback={"checks": checks, "model": it["model"], "codes": it.get("codes", [])})
+        return _res(
+            st["passed"], False, feedback={"checks": checks, "model": it["model"], "codes": it.get("codes", [])}
+        )
     codes = _strings(ans, "self")
     if not set(codes) <= set(it.get("codes", [])):
         raise BadAnswer("Ungültige Selbstkorrektur")
@@ -228,8 +263,9 @@ def h_review(task, it, st, ans, is_word):
     srs = [] if task.get("again") else [("rule", it["card"], "rule", (1 if r["accent"] else 2) if r["ok"] else 0)]
     if r["ok"]:
         return _res(True, True, [True], ["ORT"] if r["accent"] else [], feedback=r, srs=srs)
-    return _res(False, True, [False], [it["code"]], feedback={"exact": r["exact"]}, srs=srs,
-                again=not task.get("again"))
+    return _res(
+        False, True, [False], [it["code"]], feedback={"exact": r["exact"]}, srs=srs, again=not task.get("again")
+    )
 
 
 def h_vmc(task, it, st, ans, is_word):
@@ -253,7 +289,9 @@ def h_vtype(task, it, st, ans, is_word):
     srs = [("word", it["id"], "produce", grade)]
     if r["ok"]:
         return _res(True, True, [True], ["ORT"] if r["accent"] else [], feedback=r, srs=srs)
-    return _res(False, True, [False], [_vocab_code(it, _text(ans), r["exact"])], feedback={"exact": r["exact"]}, srs=srs)
+    return _res(
+        False, True, [False], [_vocab_code(it, _text(ans), r["exact"])], feedback={"exact": r["exact"]}, srs=srs
+    )
 
 
 def _vocab_code(it, raw, exact) -> str:
@@ -303,15 +341,19 @@ def h_role(task, it, st, ans, is_word):
     first_try = st["tries"] == 0
     if step["you"] == "choice" and not test:
         o = step["o"][_idx(ans, "o", len(step["o"]))]
-        if not o.get("ok"):   # falsche Option: Rückmeldung, nochmal wählen
+        if not o.get("ok"):  # falsche Option: Rückmeldung, nochmal wählen
             st["tries"] += 1
-            return _res(False, False, log=[o.get("code") or "LEX"] if first_try else [],
-                        feedback={"fb": o.get("fb", ""), "step_done": False})
+            return _res(
+                False,
+                False,
+                log=[o.get("code") or "LEX"] if first_try else [],
+                feedback={"fb": o.get("fb", ""), "step_done": False},
+            )
         hit, log = True, []
     else:
         hit = _role_hit(step, _text(ans))
         log = []
-        if not hit and not test and st["tries"] + 1 < ROLE_TRIES:   # Rollenspiel: zweiter Versuch mit Tipp
+        if not hit and not test and st["tries"] + 1 < ROLE_TRIES:  # Rollenspiel: zweiter Versuch mit Tipp
             st["tries"] += 1
             return _res(False, False, log=["LEX"], feedback={"hint": step.get("hint", ""), "step_done": False})
         if not hit and (test or first_try):
@@ -320,17 +362,22 @@ def h_role(task, it, st, ans, is_word):
     st["at"] += 1
     st["tries"] = 0
     done = st["at"] >= len(yours)
-    return _res(hit, done, [hit and first_try], log, feedback={**fb, "step_done": True,
-                                                                "next_step": None if done else yours[st["at"]]})
+    return _res(
+        hit,
+        done,
+        [hit and first_try],
+        log,
+        feedback={**fb, "step_done": True, "next_step": None if done else yours[st["at"]]},
+    )
 
 
 # ---------- Sprechen ----------
 # Prüfergebnisse des Aussprache-Dienstes kommen nur über sessions.answer_speech (Schlüssel mit „_“);
 # ohne Dienst schickt der Client ein Transkript der Browser-Spracherkennung.
 
-PARROT_PASS = 70        # Punkte von 100
+PARROT_PASS = 70  # Punkte von 100
 PARROT_TRIES = 3
-TRANSCRIPT_PASS = 0.8   # Anteil der Wörter, die im Transkript vorkommen müssen
+TRANSCRIPT_PASS = 0.8  # Anteil der Wörter, die im Transkript vorkommen müssen
 SAY_TRIES = 2
 
 
@@ -355,7 +402,12 @@ def h_parrot(task, it, st, ans, is_word):
         ok = a.get("score", 0) >= PARROT_PASS
         issues = {x.get("id") for x in a.get("issues", [])}
         sounds = {sid: sid not in issues for sid in a.get("checked", [])}
-        fb = {"score": a.get("score", 0), "words": a.get("words", []), "issues": a.get("issues", []), "notes": a.get("notes", [])}
+        fb = {
+            "score": a.get("score", 0),
+            "words": a.get("words", []),
+            "issues": a.get("issues", []),
+            "notes": a.get("notes", []),
+        }
     elif t is not None:
         ok, sounds, fb = _words_hit(it["es"], t) >= TRANSCRIPT_PASS, {}, {"heard": t}
     else:
@@ -380,8 +432,13 @@ def h_pair(task, it, st, ans, is_word):
     first = st["tries"] == 0
     st["tries"] += 1
     done = ok or st["tries"] >= SAY_TRIES
-    return _res(ok, done, [ok and first] if done else [], feedback={"heard": heard, "unsure": heard is None},
-                sounds={it["s"]: ok})
+    return _res(
+        ok,
+        done,
+        [ok and first] if done else [],
+        feedback={"heard": heard, "unsure": heard is None},
+        sounds={it["s"]: ok},
+    )
 
 
 def h_vsay(task, it, st, ans, is_word):
@@ -395,8 +452,13 @@ def h_vsay(task, it, st, ans, is_word):
     ok = bool(r["ok"])
     done = ok or st["tries"] >= SAY_TRIES
     grade = 2 if ok and first else 1 if ok else 0
-    return _res(ok, done, [ok and first] if done else [], feedback={"heard": text, "exact": it["es"]},
-                srs=[("word", it["id"], "produce", grade)] if done else [])
+    return _res(
+        ok,
+        done,
+        [ok and first] if done else [],
+        feedback={"heard": text, "exact": it["es"]},
+        srs=[("word", it["id"], "produce", grade)] if done else [],
+    )
 
 
 def h_dict(task, it, st, ans, is_word):
@@ -405,12 +467,30 @@ def h_dict(task, it, st, ans, is_word):
     return _res(r["ok"], True, [r["ok"]], feedback={"exact": it["es"], "accent": r.get("accent")})
 
 
-HANDLERS = {"parrot": h_parrot, "pair": h_pair, "vsay": h_vsay, "dict": h_dict, "role": h_role, "theory": h_ack, "vintro": h_ack, "notice": h_notice, "choice": h_choice, "type": h_type,
-            "order": h_order, "read": h_read, "write": h_write, "review": h_review, "vmc": h_vmc,
-            "vflip": h_vflip, "vtype": h_vtype, "vsyn": h_vsyn}
+HANDLERS = {
+    "parrot": h_parrot,
+    "pair": h_pair,
+    "vsay": h_vsay,
+    "dict": h_dict,
+    "role": h_role,
+    "theory": h_ack,
+    "vintro": h_ack,
+    "notice": h_notice,
+    "choice": h_choice,
+    "type": h_type,
+    "order": h_order,
+    "read": h_read,
+    "write": h_write,
+    "review": h_review,
+    "vmc": h_vmc,
+    "vflip": h_vflip,
+    "vtype": h_vtype,
+    "vsyn": h_vsyn,
+}
 
 
 # ---------- Inhalte für Aufgaben ----------
+
 
 def word_item(wid: str) -> dict | None:
     w = catalog.words().get(wid)
@@ -429,9 +509,16 @@ def card_item(card: str) -> dict | None:
         if len(parts) == 3:
             x = lesson[parts[1]][int(parts[2])]
             p = x["s"] + (f" ({x['h']})" if x.get("h") else "")
-            return {"p": p, "a": x["a"], "accent": x.get("accent"), "code": x["code"], "card": card, "src": "deinen Fehlern"}
+            return {
+                "p": p,
+                "a": x["a"],
+                "accent": x.get("accent"),
+                "code": x["code"],
+                "card": card,
+                "src": "deinen Fehlern",
+            }
         x = lesson["srs"][int(parts[1])]
-    except (KeyError, IndexError, ValueError):
+    except KeyError, IndexError, ValueError:
         return None
     if x.get("vars"):
         return {"vars": x["vars"], "code": x["code"], "card": card, "src": lesson["id"]}

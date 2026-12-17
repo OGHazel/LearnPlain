@@ -1,4 +1,5 @@
 """Szenarien: Liste mit Fortschritt und Wort-Bereitschaft, Einzelansicht mit fehlenden Wörtern."""
+
 from ninja import Router
 from ninja.errors import HttpError
 

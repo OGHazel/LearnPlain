@@ -1,4 +1,5 @@
 """Ein- und Ausgabeformate der Spiel-API."""
+
 from typing import Any
 
 from ninja import Schema
@@ -8,7 +9,7 @@ from pydantic import Field
 class AttemptIn(Schema):
     item_id: str = Field(max_length=80)
     correct: bool
-    answer: str = Field("", max_length=2000)     # gespeichert werden die ersten 300 Zeichen
+    answer: str = Field("", max_length=2000)  # gespeichert werden die ersten 300 Zeichen
     ms: int = Field(0, ge=0, le=3_600_000)
 
 
@@ -25,7 +26,7 @@ class RoundOut(Schema):
     tier: int
     implemented: bool
     params: dict[str, Any]
-    items: list[dict[str, Any]]   # Aufbau je Spiel siehe services/round_builder.py
+    items: list[dict[str, Any]]  # Aufbau je Spiel siehe services/round_builder.py
 
 
 class FinishOut(Schema):

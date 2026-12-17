@@ -3,6 +3,7 @@
 Stufen: 1 = nur neue Wörter des Clusters, 2 = 70 % neu + 30 % Wiederholung,
 3 = Boss (Fallen, alles Bekannte). Fällige Wiederholungen werden bevorzugt eingemischt.
 """
+
 import random
 import re
 
@@ -36,14 +37,15 @@ def pick(slot, tier: int, user, count: int, rng: random.Random) -> list[str]:
         return chosen[:count]
     else:
         cand = own or allp
-        if slot["game"] == "satzpuzzle":   # eigene Puzzles vor kurzen Beispielsätzen
+        if slot["game"] == "satzpuzzle":  # eigene Puzzles vor kurzen Beispielsätzen
             own_p = [x for x in cand if x.startswith(f"{slot['cluster_id']}-P")]
             if len(own_p) >= 5:
                 cand = own_p
     if tier == 3:  # Fallen zuerst, dann auffüllen
         traps = [x for x in pool.get("3", []) if x in cand]
         rest = [x for x in cand if x not in set(traps)]
-        rng.shuffle(traps); rng.shuffle(rest)
+        rng.shuffle(traps)
+        rng.shuffle(rest)
         return (traps + rest)[:count]
     return rng.sample(cand, min(len(cand), count))
 
@@ -52,8 +54,13 @@ def article_item(w):
     m = re.match(r"^(el|la|los|las) (.+)$", w["es"])
     if not m or w["gender"] not in ("m", "f"):
         return None
-    return {"id": w["id"], "word": m.group(2), "article": "el" if w["gender"] == "m" else "la",
-            "de": w["de"][0] if w["de"] else "", "emoji": w["emoji"]}
+    return {
+        "id": w["id"],
+        "word": m.group(2),
+        "article": "el" if w["gender"] == "m" else "la",
+        "de": w["de"][0] if w["de"] else "",
+        "emoji": w["emoji"],
+    }
 
 
 FF_FALSE = re.compile(r"Nicht (?:nur )?„([^“]+)“")
@@ -67,8 +74,14 @@ def ff_item(w, all_words, rng):
         others = [x for x in all_words if x["ff"] and x["id"] != w["id"] and x["de"] and x["wt"] == w["wt"]]
         wrong = rng.choice(others)["de"][0] if others else None
     correct = wrong is None or rng.random() < 0.5
-    return {"id": w["id"], "es": w["es"], "claim": truth if correct else wrong, "correct": correct,
-            "truth": truth, "explain": w["ff"]}
+    return {
+        "id": w["id"],
+        "es": w["es"],
+        "claim": truth if correct else wrong,
+        "correct": correct,
+        "truth": truth,
+        "explain": w["ff"],
+    }
 
 
 def tiles_of(sentence: str):
@@ -87,7 +100,7 @@ def puzzle_item(item_id, slot, words, puzzles, rng, n_traps):
         w = words[item_id]
         es, de, traps = w["ex_es"], w["ex_de"], []
     else:
-        return None   # Textsätze haben (noch) keine Einzelübersetzung
+        return None  # Textsätze haben (noch) keine Einzelübersetzung
     sol = tiles_of(es)
     lower = {t.lower() for t in sol}
     if not traps:
@@ -108,7 +121,7 @@ def build(slot: dict, tier: int, user, seed=None) -> list[dict]:
     game = slot["game"]
     count = slot["params"].get("items") or DEFAULT_COUNT.get(game, 10)
     words, puzzles = catalog.words(), catalog.puzzles()
-    ids = pick(slot, tier, user, count * 2, rng)   # doppelt ziehen, weil manche Einträge herausfallen
+    ids = pick(slot, tier, user, count * 2, rng)  # doppelt ziehen, weil manche Einträge herausfallen
     items = []
     for i in ids:
         if game == "artikel_swipe":

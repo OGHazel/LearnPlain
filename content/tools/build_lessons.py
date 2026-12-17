@@ -8,6 +8,7 @@
 Die Theorie ist einfaches Markdown: Absätze, **fett**, *kursiv*, Tabellen (| a | b |) und
 Kontrast-Kästen (> …). Sie wird hier in Blöcke zerlegt, damit die App nie HTML rendern muss.
 """
+
 import json
 import os
 import re
@@ -24,7 +25,7 @@ def inline(text):
     out, pos = [], 0
     for m in INLINE.finditer(text):
         if m.start() > pos:
-            out.append(["", text[pos:m.start()]])
+            out.append(["", text[pos : m.start()]])
         out.append(["b", m.group(1)] if m.group(1) is not None else ["i", m.group(2)])
         pos = m.end()
     if pos < len(text):
@@ -72,7 +73,7 @@ def build_placement():
     src = os.path.join(ROOT, "placement.yaml")
     doc = yaml.safe_load(open(src, encoding="utf-8"))
     per = {}
-    for it in doc["items"]:   # stabile IDs je Lektion: L01-1, L01-2 …
+    for it in doc["items"]:  # stabile IDs je Lektion: L01-1, L01-2 …
         per[it["lesson"]] = per.get(it["lesson"], 0) + 1
         it["id"] = f"{it['lesson']}-{per[it['lesson']]}"
     json.dump(doc, open(os.path.join(ROOT, "placement.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)

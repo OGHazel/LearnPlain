@@ -1,4 +1,5 @@
 """Sprechen: Aussprache prüfen, Minimalpaar, freie Erkennung. Nur angemeldet, über den Backend-Proxy."""
+
 import urllib.error
 
 from ninja import File, Form, Router, UploadedFile

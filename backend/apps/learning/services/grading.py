@@ -4,6 +4,7 @@ Getippte Antworten: Groß-/Kleinschreibung, Satzzeichen am Rand und fehlende Akz
 kein Fehler (Akzente geben aber einen Hinweis). Kleine Tippfehler werden toleriert, solange
 die Eingabe keine andere echte Wortform ist (z. B. „hablo“ statt „habla“).
 """
+
 import re
 import unicodedata
 

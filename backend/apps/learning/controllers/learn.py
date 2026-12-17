@@ -1,4 +1,5 @@
 """Einstufung und Tagesplan."""
+
 from typing import Literal
 
 from ninja import Router

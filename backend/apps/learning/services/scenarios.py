@@ -3,6 +3,7 @@
 Bereitschaft wie im Prototyp: ein Wort „fehlt“ ohne Karte, ist „zu üben“, solange eine seiner Karten
 (Erkennen oder Sagen) ein Intervall unter READY_DAYS hat, und „sitzt“ ab READY_DAYS.
 """
+
 from apps.content.services import catalog
 
 from ..models import ReviewState, ScenarioState
@@ -19,7 +20,8 @@ def words_of(sc: dict) -> list[str]:
 def word_state(user, ids: list[str]) -> dict[str, str]:
     worst: dict[str, float] = {}
     for wid, interval in ReviewState.objects.filter(user=user, item_kind="word", item_id__in=ids).values_list(
-            "item_id", "interval"):
+        "item_id", "interval"
+    ):
         worst[wid] = min(interval, worst.get(wid, interval))
     return {w: ("miss" if w not in worst else "ok" if worst[w] >= READY_DAYS else "prac") for w in ids}
 
@@ -37,9 +39,18 @@ def _states(user) -> dict[str, ScenarioState]:
 
 
 def _summary(sc: dict, st: ScenarioState | None, words: dict) -> dict:
-    return {"id": sc["id"], "title": sc["title"], "emoji": sc.get("emoji", ""), "level": sc["level"],
-            "cluster": sc["cluster"], "can": sc.get("can", ""), "units": [u["title"] for u in sc["units"]],
-            "unit": st.unit if st else 0, "done": bool(st and st.done_on), "words": words}
+    return {
+        "id": sc["id"],
+        "title": sc["title"],
+        "emoji": sc.get("emoji", ""),
+        "level": sc["level"],
+        "cluster": sc["cluster"],
+        "can": sc.get("can", ""),
+        "units": [u["title"] for u in sc["units"]],
+        "unit": st.unit if st else 0,
+        "done": bool(st and st.done_on),
+        "words": words,
+    }
 
 
 def list_for(user) -> list[dict]:
@@ -63,7 +74,9 @@ def detail(user, sid: str) -> dict | None:
         return None
     states = word_state(user, words_of(sc))
     words = catalog.words()
-    missing = [{"id": w, "es": words[w]["es"], "de": words[w]["de"]} for w, v in states.items() if v == "miss" and w in words]
+    missing = [
+        {"id": w, "es": words[w]["es"], "de": words[w]["de"]} for w, v in states.items() if v == "miss" and w in words
+    ]
     return {**_summary(sc, _states(user).get(sid), readiness(user, sc)), "missing": missing}
 
 
@@ -73,8 +86,14 @@ def current(user) -> dict | None:
     sc = catalog.scenario(st.scenario_id) if st else None
     if not sc:
         return None
-    return {"id": sc["id"], "title": sc["title"], "emoji": sc.get("emoji", ""), "unit": st.unit,
-            "units": len(sc["units"]), "next": sc["units"][st.unit]["title"]}
+    return {
+        "id": sc["id"],
+        "title": sc["title"],
+        "emoji": sc.get("emoji", ""),
+        "unit": st.unit,
+        "units": len(sc["units"]),
+        "next": sc["units"][st.unit]["title"],
+    }
 
 
 def unit_to_play(user, sc: dict) -> int:

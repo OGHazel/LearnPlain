@@ -1,4 +1,5 @@
 """Gemeinsame Fixtures: echte Postgres-Testdatenbank mit dem echten content-Ordner."""
+
 import json
 
 import pytest

@@ -3,6 +3,7 @@
 Jeder Clip bekommt einen Hash aus Engine, Stimme und Text als Dateinamen. Bereits gerenderte
 Hashes werden übersprungen; ein zweiter Lauf erzeugt nur Neues oder Geändertes.
 """
+
 import hashlib
 import re
 import time
@@ -62,9 +63,16 @@ def render(root: Path, engine: str, voice: str | None = None, only=KINDS, limit:
             rate = done / (time.time() - t0)
             log(f"  {done}/{len(todo)} · {rate:.1f} Clips/s · noch ~{(len(todo) - done) / rate / 60:.0f} min")
 
-    rows = [AudioClip(item_kind=k, item_id=i, text=t, voice=f"{engine}:{voice}", hash=h,
-                      file=f"{h[:2]}/{existing[h].name}") for k, i, t, h in queue if h in existing]
-    AudioClip.objects.bulk_create(rows, update_conflicts=True, unique_fields=["item_kind", "item_id"],
-                                  update_fields=["text", "voice", "hash", "file"])
+    rows = [
+        AudioClip(item_kind=k, item_id=i, text=t, voice=f"{engine}:{voice}", hash=h, file=f"{h[:2]}/{existing[h].name}")
+        for k, i, t, h in queue
+        if h in existing
+    ]
+    AudioClip.objects.bulk_create(
+        rows,
+        update_conflicts=True,
+        unique_fields=["item_kind", "item_id"],
+        update_fields=["text", "voice", "hash", "file"],
+    )
     audio.bump()
     return {"rendered": done, "assigned": len(rows), "seconds": round(time.time() - t0)}

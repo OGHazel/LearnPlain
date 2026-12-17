@@ -1,5 +1,6 @@
 """Tempo des Neustoffs: spätestens alle 3 Tage eine neue Lektion, auch wenn viele Karten fällig sind.
 Zusätzlich kann man eine offene Lektion selbst wählen (Zusatzsitzung, blockiert die Tagessitzung nicht)."""
+
 from datetime import date, timedelta
 
 import pytest
@@ -31,8 +32,9 @@ def learned(user, lid, days_ago):
 
 
 def many_due(user, n=60):
-    ReviewState.objects.bulk_create([ReviewState(user=user, item_kind="word", item_id=f"w{k}", due=clock.start_of(DAY))
-                                     for k in range(n)])
+    ReviewState.objects.bulk_create(
+        [ReviewState(user=user, item_kind="word", item_id=f"w{k}", due=clock.start_of(DAY)) for k in range(n)]
+    )
 
 
 def plan(client):
@@ -40,6 +42,7 @@ def plan(client):
 
 
 # ---------- spätestens alle 3 Tage ----------
+
 
 def test_many_due_and_last_lesson_two_days_ago_means_review(client, user):
     learned(user, "L01", 2)
@@ -52,14 +55,14 @@ def test_three_days_without_new_lesson_brings_one_despite_backlog(client, user):
     many_due(user)
     p = plan(client)
     assert p["kind"] == "lesson" and p["lesson"]["id"] == "L02"
-    assert "warm" in p["chapters"]   # die fälligen Karten laufen trotzdem mit
+    assert "warm" in p["chapters"]  # die fälligen Karten laufen trotzdem mit
 
 
 def test_skipped_lessons_do_not_count_as_new(client, user):
     """Eingestufte Lektionen sind kein Neustoff: es zählt die letzte wirklich gelernte (sonst der Einstufungstag)."""
     LessonState.objects.create(user=user, lesson_id="L01", status=LessonState.SKIPPED, day=DAY)
     many_due(user)
-    assert plan(client)["kind"] == "lesson"   # Einstufung vor 20 Tagen, seitdem nichts Neues
+    assert plan(client)["kind"] == "lesson"  # Einstufung vor 20 Tagen, seitdem nichts Neues
 
 
 @pytest.mark.parametrize("seed", range(8))
@@ -67,6 +70,7 @@ def test_simulation_brings_new_lesson_at_least_every_three_learning_days(client,
     """Fester Startwert, damit der Test nicht vom Zufall abhängt. Gezählt wird in Lerntagen: Am Pausentag
     lernt niemand, die fällige Lektion kommt dann am nächsten Lerntag."""
     from apps.learning.services import simulation
+
     learned(user, "L01", 1)
     rows = [r for r in simulation.simulate(user, 21, seed=seed)["days"] if not r["rest"]]
     lesson_idx = [k for k, r in enumerate(rows) if r.get("kind") == "lesson"]
@@ -75,6 +79,7 @@ def test_simulation_brings_new_lesson_at_least_every_three_learning_days(client,
 
 
 # ---------- Lektion selbst wählen ----------
+
 
 def test_pick_open_lesson_as_extra_session(client, user):
     learned(user, "L01", 1)
@@ -100,7 +105,7 @@ def test_picked_lesson_counts_for_the_three_day_rule(client, user):
     i = s["pos"]
     while not solve(client, s["id"], i).json()["finished"]:
         i = LearnSession.objects.get(id=s["id"]).pos
-    assert plan(client)["kind"] == "review"   # heute schon Neues gelernt
+    assert plan(client)["kind"] == "review"  # heute schon Neues gelernt
 
 
 def test_pick_resumes_open_session(client, user):

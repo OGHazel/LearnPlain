@@ -5,6 +5,7 @@ im Vokabelheft auch nach „tengo“ oder „mesas“ suchen kann.
   python tools/build_forms.py            # schreibt forms.json
   python tools/build_forms.py --stdout   # nur ausgeben (für Tests)
 """
+
 import json
 import os
 import sys
@@ -29,5 +30,10 @@ if __name__ == "__main__":
     if "--stdout" in sys.argv:
         print(json.dumps(data, ensure_ascii=False))
     else:
-        json.dump(data, open(os.path.join(ROOT, "forms.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+        json.dump(
+            data,
+            open(os.path.join(ROOT, "forms.json"), "w", encoding="utf-8"),
+            ensure_ascii=False,
+            separators=(",", ":"),
+        )
         print(f"forms.json: {len(data)} Wörter, {sum(map(len, data.values()))} Formen")

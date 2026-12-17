@@ -1,6 +1,7 @@
 """Zeitraffer (Vorbild: simulatePlan im Prototyp): der echte Planer über mehrere Tage, mit einem simulierten
 Lerner, der meistens richtig antwortet. Alles läuft in einer Transaktion, die am Ende zurückgerollt wird:
 Die echten Daten bleiben unverändert, auch wenn unterwegs Karten, Lektionen und Lerntage entstehen."""
+
 import random
 from datetime import timedelta
 
@@ -12,7 +13,7 @@ from ..models import DayLog, LearnerProfile, LessonState
 from . import clock, insights, planner, reviews, session_builder, srs, vocab
 
 MAX_DAYS = 42
-REVIEWS_PER_DAY = session_builder.MAX_WARM   # so viele fällige Karten nimmt auch eine echte Sitzung
+REVIEWS_PER_DAY = session_builder.MAX_WARM  # so viele fällige Karten nimmt auch eine echte Sitzung
 
 
 class _Rollback(Exception):
@@ -44,8 +45,9 @@ def _lesson_day(user, profile, lesson, day, rng, row) -> None:
     vocab.add_words(user, words)
     for i, _ in enumerate(lesson.get("srs", [])):
         reviews.add_new(user, "rule", f"{lesson['id']}:{i}", reviews.RULE, clock.day_offset(1))
-    LessonState.objects.update_or_create(user=user, lesson_id=lesson["id"],
-                                         defaults={"status": LessonState.LEARNED, "day": day})
+    LessonState.objects.update_or_create(
+        user=user, lesson_id=lesson["id"], defaults={"status": LessonState.LEARNED, "day": day}
+    )
     acc = 0.62 + rng.random() * 0.35
     profile.consolidate = lesson["id"] if acc < 0.7 else ""
     row["neu"] += len(words) + len(lesson.get("choice", [])) + len(lesson.get("type", [])) + 2
@@ -71,8 +73,17 @@ def simulate(user, days: int, seed=None) -> dict:
                     continue
                 with clock.simulated(day):
                     plan = planner.plan(user, profile)
-                    row = {"day": n, "date": day.isoformat(), "rest": False, "kind": plan["kind"], "label": plan["label"],
-                           "old": 0, "neu": 0, "events": [], "lesson": None}
+                    row = {
+                        "day": n,
+                        "date": day.isoformat(),
+                        "rest": False,
+                        "kind": plan["kind"],
+                        "label": plan["label"],
+                        "old": 0,
+                        "neu": 0,
+                        "events": [],
+                        "lesson": None,
+                    }
                     row["old"], grown = _review_day(user, day, rng)
                     if plan["kind"] in ("lesson", "entry") and plan["lesson"]:
                         _lesson_day(user, profile, catalog.lesson(plan["lesson"]["id"]), day, rng, row)
@@ -85,9 +96,11 @@ def simulate(user, days: int, seed=None) -> dict:
                         profile.check_passed = profile.check_passed or passed
                         if not passed:
                             profile.check_after = day + timedelta(days=7)
-                        row["events"].append("🎯 Nachprüfung " + ("bestanden 🏅" if passed else "knapp verfehlt → in 7 Tagen erneut"))
+                        row["events"].append(
+                            "🎯 Nachprüfung " + ("bestanden 🏅" if passed else "knapp verfehlt → in 7 Tagen erneut")
+                        )
                     else:
-                        row["events"].append(plan["label"])   # sagt auch, wenn zu viele Karten fällig sind
+                        row["events"].append(plan["label"])  # sagt auch, wenn zu viele Karten fällig sind
                     if grown:
                         row["events"].append(f"🌱→🌳 {grown} Karte(n) gewachsen – nächste Wiederholung erst in 7 Tagen")
                     profile.save()

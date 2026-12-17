@@ -1,5 +1,6 @@
 """Auswertungen des Lernstands für die Fortschrittsseite (gelesen vom Modul progress):
 Kann-Sätze, Spickzettel, Gedächtnis-Stufen, Baustellen und Zahlen."""
+
 from datetime import timedelta
 
 from django.db.models import Count
@@ -10,8 +11,8 @@ from ..models import SoundStat, DayLog, ErrorLog, LearnerProfile, LearnSession, 
 from . import clock, tasks
 
 SITE_DAYS = 14
-SITE_MIN = 2          # ab so vielen Fehlern in 14 Tagen gilt ein Fehlercode als Baustelle
-STAGES = [("neu", 2), ("waechst", 7), ("sitzt", 21), ("fest", None)]   # Intervall in Tagen, obere Grenze
+SITE_MIN = 2  # ab so vielen Fehlern in 14 Tagen gilt ein Fehlercode als Baustelle
+STAGES = [("neu", 2), ("waechst", 7), ("sitzt", 21), ("fest", None)]  # Intervall in Tagen, obere Grenze
 
 
 def done_lessons(user) -> list[dict]:
@@ -20,8 +21,11 @@ def done_lessons(user) -> list[dict]:
 
 
 def can(user) -> list[dict]:
-    out = [{"text": L["can"], "source": "lesson", "placed": L["status"] == LessonState.SKIPPED}
-           for L in done_lessons(user) if L.get("can")]
+    out = [
+        {"text": L["can"], "source": "lesson", "placed": L["status"] == LessonState.SKIPPED}
+        for L in done_lessons(user)
+        if L.get("can")
+    ]
     p = LearnerProfile.objects.filter(user=user).first()
     if p and p.check_passed:
         out.append({"text": "Nachprüfung der Lektionen bestanden", "source": "check", "placed": False})
@@ -33,8 +37,11 @@ def can(user) -> list[dict]:
 
 
 def cheat(user) -> list[dict]:
-    return [{"id": L["id"], "title": L["title"], "emoji": L.get("emoji", ""), "merk": L.get("merk")}
-            for L in done_lessons(user) if L.get("merk")]
+    return [
+        {"id": L["id"], "title": L["title"], "emoji": L.get("emoji", ""), "merk": L.get("merk")}
+        for L in done_lessons(user)
+        if L.get("merk")
+    ]
 
 
 def memory(user) -> dict:
@@ -47,8 +54,13 @@ def memory(user) -> dict:
 
 def sites(user) -> list[dict]:
     since = clock.today() - timedelta(days=SITE_DAYS)
-    rows = (ErrorLog.objects.filter(user=user, day__gte=since).values("code").annotate(n=Count("id"))
-            .filter(n__gte=SITE_MIN).order_by("-n", "code"))
+    rows = (
+        ErrorLog.objects.filter(user=user, day__gte=since)
+        .values("code")
+        .annotate(n=Count("id"))
+        .filter(n__gte=SITE_MIN)
+        .order_by("-n", "code")
+    )
     return [{"code": r["code"], "label": tasks.CODES.get(r["code"], r["code"]), "count": r["n"]} for r in rows[:5]]
 
 
@@ -57,8 +69,11 @@ def numbers(user, last_speed: int | None) -> dict:
     for st in LearnSession.objects.filter(user=user).values_list("stats", flat=True):
         right += (st or {}).get("right", 0)
         total += (st or {}).get("total", 0)
-    return {"days": DayLog.objects.filter(user=user).count(), "rate": round(100 * right / total) if total else None,
-            "speed": last_speed}
+    return {
+        "days": DayLog.objects.filter(user=user).count(),
+        "rate": round(100 * right / total) if total else None,
+        "speed": last_speed,
+    }
 
 
 SOUND_SITE_MIN = 3
@@ -70,4 +85,6 @@ def sound_sites(user) -> list[dict]:
     sounds = catalog.speech().get("sounds", {})
     rows = [x for x in SoundStat.objects.filter(user=user, n__gte=SOUND_SITE_MIN) if x.ok / x.n < SOUND_SITE_RATE]
     rows.sort(key=lambda x: x.ok / x.n)
-    return [{"id": x.sound, **sounds.get(x.sound, {}), "n": x.n, "ok": x.ok, "rate": round(100 * x.ok / x.n)} for x in rows]
+    return [
+        {"id": x.sound, **sounds.get(x.sound, {}), "n": x.n, "ok": x.ok, "rate": round(100 * x.ok / x.n)} for x in rows
+    ]

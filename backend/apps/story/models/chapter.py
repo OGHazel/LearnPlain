@@ -1,5 +1,6 @@
 """Story-Modul (Platzhalter). Kapitel und Dialogbäume werden später gemeinsam geplant
 und dann hier bzw. im content-Ordner gepflegt."""
+
 from django.db import models
 
 from apps.content.models import Cluster

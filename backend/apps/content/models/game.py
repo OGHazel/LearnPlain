@@ -19,14 +19,15 @@ class GameType(models.Model):
 
 class GameSlot(models.Model):
     """Ein Spiel in einem Cluster, mit Fokus, Stufen und vorberechnetem Inhaltspool."""
+
     cluster = models.ForeignKey(Cluster, on_delete=models.CASCADE, related_name="slots")
     order = models.PositiveSmallIntegerField()
     game = models.ForeignKey(GameType, on_delete=models.PROTECT)
     focus = models.CharField(max_length=120)
     tiers = models.JSONField(default=list)
     params = models.JSONField(default=dict)
-    pool = models.JSONField(default=dict)    # {"1": [ids], "2": [...], "3": [...]}
-    extra = models.JSONField(default=dict)   # traps, scen, tenses, trap_sentences
+    pool = models.JSONField(default=dict)  # {"1": [ids], "2": [...], "3": [...]}
+    extra = models.JSONField(default=dict)  # traps, scen, tenses, trap_sentences
 
     class Meta:
         ordering = ["cluster__order", "order"]

@@ -1,4 +1,5 @@
 """Vokabeln: Erkennen und Sagen getrennt, Synonyme, Suche nach Formen, Vokabelheft."""
+
 import json
 import subprocess
 import sys
@@ -32,8 +33,9 @@ def placed(client):
 
 
 def due_word(user, wid, skill, reps=0):
-    return ReviewState.objects.create(user=user, item_kind="word", item_id=wid, skill=skill, reps=reps, interval=3,
-                                      due=clock.start_of(MONDAY))
+    return ReviewState.objects.create(
+        user=user, item_kind="word", item_id=wid, skill=skill, reps=reps, interval=3, due=clock.start_of(MONDAY)
+    )
 
 
 def find(s, typ):
@@ -42,8 +44,9 @@ def find(s, typ):
 
 def test_flip_changes_only_recognize(client, placed):
     rec = due_word(placed, "mesa", "recognize")
-    ReviewState.objects.create(user=placed, item_kind="word", item_id="mesa", skill="produce",
-                               due=clock.start_of(MONDAY + timedelta(days=9)))
+    ReviewState.objects.create(
+        user=placed, item_kind="word", item_id="mesa", skill="produce", due=clock.start_of(MONDAY + timedelta(days=9))
+    )
     s = start(client)
     i = find(s, "vflip")
     assert s["tasks"][i]["item"]["es"] == "la mesa" and s["pos"] == 0
@@ -60,7 +63,7 @@ def test_type_word_wrong_article_is_gen(client, placed):
     prod = due_word(placed, "mesa", "produce")
     s = start(client)
     i = find(s, "vtype")
-    assert s["tasks"][i]["item"]["de"] and "es" not in s["tasks"][i]["item"]   # Lösung bleibt auf dem Server
+    assert s["tasks"][i]["item"]["de"] and "es" not in s["tasks"][i]["item"]  # Lösung bleibt auf dem Server
     for k in range(i):
         solve(client, s["id"], k)
     r = answer(client, s["id"], i, {"text": "el mesa"}).json()
@@ -72,9 +75,16 @@ def test_type_word_wrong_article_is_gen(client, placed):
 
 def test_synonym_task_for_well_known_word(client, placed):
     w = catalog.words()["zumo"]
-    ReviewState.objects.create(user=placed, item_kind="word", item_id="zumo", skill="produce", reps=3, interval=8,
-                               due=clock.start_of(MONDAY + timedelta(days=5)))
-    due_word(placed, "mesa", "recognize")        # damit es ein Aufwärmen gibt
+    ReviewState.objects.create(
+        user=placed,
+        item_kind="word",
+        item_id="zumo",
+        skill="produce",
+        reps=3,
+        interval=8,
+        due=clock.start_of(MONDAY + timedelta(days=5)),
+    )
+    due_word(placed, "mesa", "recognize")  # damit es ein Aufwärmen gibt
     s = start(client)
     i = find(s, "vsyn")
     assert s["tasks"][i]["item"]["es"] == w["es"]
@@ -89,9 +99,15 @@ def test_game_answers_still_count_as_recognize(client, placed):
 
 # ---------- Suche nach Formen ----------
 
+
 def test_build_forms_contains_conjugations():
-    out = subprocess.run([sys.executable, str(TOOLS / "build_forms.py"), "--stdout"], capture_output=True, text=True,
-                         env={"CONTENT_ROOT": str(CONTENT)}, check=True).stdout
+    out = subprocess.run(
+        [sys.executable, str(TOOLS / "build_forms.py"), "--stdout"],
+        capture_output=True,
+        text=True,
+        env={"CONTENT_ROOT": str(CONTENT)},
+        check=True,
+    ).stdout
     forms = json.loads(out)
     assert "tengo" in forms["tener"] and "mesas" in forms["mesa"]
 
@@ -107,6 +123,7 @@ def test_search_too_short(client):
 
 
 # ---------- Vokabelheft ----------
+
 
 def test_notebook_shows_own_words_with_memory(client, placed):
     due_word(placed, "mesa", "recognize")
@@ -130,6 +147,7 @@ def test_notebook_needs_login(db):
 def test_games_only_get_words_due_for_recognition(client, placed):
     """Regression (Review PR #9): kein Wort doppelt, nur Erkennen zählt für Spiele."""
     from apps.learning.services import reviews
+
     for skill in ("recognize", "produce"):
         due_word(placed, "mesa", skill)
     due_word(placed, "hablar", "produce")

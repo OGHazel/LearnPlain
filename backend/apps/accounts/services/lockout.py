@@ -5,6 +5,7 @@ sitzt im Authentifizierungs-Backend und gilt damit für JEDEN Login: API (/api/a
 und Django-Admin (/admin/login). Gezählt wird pro Benutzername, weil hinter dem Next-Proxy
 alle Anfragen von derselben Adresse kommen.
 """
+
 from django.contrib.auth.backends import ModelBackend
 from django.core.cache import cache
 from django.core.exceptions import PermissionDenied
@@ -36,7 +37,7 @@ class LockoutModelBackend(ModelBackend):
         if username is None:
             username = kwargs.get("username")
         if username is not None and is_locked(username):
-            raise PermissionDenied   # Django bricht die Anmeldung ab und meldet „fehlgeschlagen“
+            raise PermissionDenied  # Django bricht die Anmeldung ab und meldet „fehlgeschlagen“
         user = super().authenticate(request, username=username, password=password, **kwargs)
         if username is not None:
             clear(username) if user else record_failure(username)

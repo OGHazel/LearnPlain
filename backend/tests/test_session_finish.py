@@ -1,4 +1,5 @@
 """Abschluss einer Sitzung: Lektion gelernt, Karten und Wörter angelegt, Lerntag, Festigen, Nachprüfung."""
+
 from datetime import date, timedelta
 
 import pytest
@@ -58,8 +59,12 @@ def test_finishing_lesson_one(client, placed):
     rules = ReviewState.objects.filter(user=placed, item_kind="rule", item_id__regex=r"^L01:\d+$")
     assert rules.count() == n_srs and all(clock.local_date(x.due) == MONDAY + timedelta(days=1) for x in rules)
     w0 = intro[0]["id"]
-    assert clock.local_date(ReviewState.objects.get(user=placed, item_id=w0, skill="produce").due) == MONDAY + timedelta(days=1)
-    assert clock.local_date(ReviewState.objects.get(user=placed, item_id=w0, skill="recognize").due) == MONDAY + timedelta(days=2)
+    assert clock.local_date(
+        ReviewState.objects.get(user=placed, item_id=w0, skill="produce").due
+    ) == MONDAY + timedelta(days=1)
+    assert clock.local_date(
+        ReviewState.objects.get(user=placed, item_id=w0, skill="recognize").due
+    ) == MONDAY + timedelta(days=2)
     assert DayLog.objects.filter(user=placed, day=MONDAY).exists()
     assert LearnSession.objects.get(id=s["id"]).finished_at is not None
     assert client.get("/api/learning/today").json()["done"] is True

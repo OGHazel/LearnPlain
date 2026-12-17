@@ -22,6 +22,7 @@ Vom Handy aus braucht der Browser HTTPS, z. B. mit mkcert:
   mkcert 192.168.178.20 localhost
   python pron_server.py --host 0.0.0.0 --ssl-cert 192.168.178.20+1.pem --ssl-key 192.168.178.20+1-key.pem
 """
+
 import argparse
 import io
 import json
@@ -61,33 +62,61 @@ def g2p_word(word):
         return ch in VOWELS or ch in ACCENTED or ch == "ü"
 
     while i < n:
-        c, c2, nx = w[i], w[i:i + 2], at(i + 1)
+        c, c2, nx = w[i], w[i : i + 2], at(i + 1)
         if c2 == "ch":
-            out.append({"g": "ch", "ph": "tʃ"}); i += 2; continue
+            out.append({"g": "ch", "ph": "tʃ"})
+            i += 2
+            continue
         if c2 == "ll":
-            out.append({"g": "ll", "ph": "ʝ"}); i += 2; continue
+            out.append({"g": "ll", "ph": "ʝ"})
+            i += 2
+            continue
         if c2 == "rr":
-            out.append({"g": "rr", "ph": "r"}); i += 2; continue
+            out.append({"g": "rr", "ph": "r"})
+            i += 2
+            continue
         if c2 in ("qu", "gu") and at(i + 2) in FRONT and at(i + 2):
-            out.append({"g": c2, "ph": "k" if c == "q" else "g"}); i += 2; continue
+            out.append({"g": c2, "ph": "k" if c == "q" else "g"})
+            i += 2
+            continue
         if c2 == "gü":
-            out.append({"g": "g", "ph": "g"}); out.append({"g": "ü", "ph": "w"}); i += 2; continue
+            out.append({"g": "g", "ph": "g"})
+            out.append({"g": "ü", "ph": "w"})
+            i += 2
+            continue
         if c == "c":
-            out.append({"g": "c", "ph": "θ" if nx and nx in FRONT else "k"}); i += 1; continue
+            out.append({"g": "c", "ph": "θ" if nx and nx in FRONT else "k"})
+            i += 1
+            continue
         if c == "g":
-            out.append({"g": "g", "ph": "x" if nx and nx in FRONT else "g"}); i += 1; continue
+            out.append({"g": "g", "ph": "x" if nx and nx in FRONT else "g"})
+            i += 1
+            continue
         if c == "z":
-            out.append({"g": "z", "ph": "θ"}); i += 1; continue
+            out.append({"g": "z", "ph": "θ"})
+            i += 1
+            continue
         if c == "j":
-            out.append({"g": "j", "ph": "x"}); i += 1; continue
+            out.append({"g": "j", "ph": "x"})
+            i += 1
+            continue
         if c == "h":
-            out.append({"g": "h", "ph": None}); i += 1; continue
+            out.append({"g": "h", "ph": None})
+            i += 1
+            continue
         if c == "v":
-            out.append({"g": "v", "ph": "b"}); i += 1; continue
+            out.append({"g": "v", "ph": "b"})
+            i += 1
+            continue
         if c == "ñ":
-            out.append({"g": "ñ", "ph": "ɲ"}); i += 1; continue
+            out.append({"g": "ñ", "ph": "ɲ"})
+            i += 1
+            continue
         if c == "x":
-            out.append({"g": "x", "ph": "k"}); out.append({"g": "", "ph": "s"}); i += 1; continue
+            out.append({"g": "x", "ph": "k"})
+            out.append({"g": "", "ph": "s"})
+            i += 1
+            continue
         if c == "y":
             if n == 1:
                 out.append({"g": "y", "ph": "i"})
@@ -95,12 +124,17 @@ def g2p_word(word):
                 out.append({"g": "y", "ph": "j"})
             else:
                 out.append({"g": "y", "ph": "ʝ"})
-            i += 1; continue
+            i += 1
+            continue
         if c == "r":
             trill = i == 0 or at(i - 1) in ("n", "l", "s")
-            out.append({"g": "r", "ph": "r" if trill else "ɾ"}); i += 1; continue
+            out.append({"g": "r", "ph": "r" if trill else "ɾ"})
+            i += 1
+            continue
         if c in ACCENTED:
-            out.append({"g": c, "ph": ACCENTED[c], "st": True}); i += 1; continue
+            out.append({"g": c, "ph": ACCENTED[c], "st": True})
+            i += 1
+            continue
         if c in ("i", "u"):
             glide = (is_vowel(at(i - 1)) and at(i - 1) not in ("i", "u")) or (is_vowel(nx) and nx not in ("i", "u"))
             if c == "u" and glide and is_vowel(nx):
@@ -109,14 +143,22 @@ def g2p_word(word):
                 out.append({"g": c, "ph": "j"})
             else:
                 out.append({"g": c, "ph": c})
-            i += 1; continue
+            i += 1
+            continue
         if c in "aeo":
-            out.append({"g": c, "ph": c}); i += 1; continue
+            out.append({"g": c, "ph": c})
+            i += 1
+            continue
         if c == "w":
-            out.append({"g": "w", "ph": "w"}); i += 1; continue
+            out.append({"g": "w", "ph": "w"})
+            i += 1
+            continue
         if c in "bdfklmnpst":
-            out.append({"g": c, "ph": c}); i += 1; continue
-        out.append({"g": c, "ph": None}); i += 1  # unbekannt: anzeigen, nicht prüfen
+            out.append({"g": c, "ph": c})
+            i += 1
+            continue
+        out.append({"g": c, "ph": None})
+        i += 1  # unbekannt: anzeigen, nicht prüfen
     return out
 
 
@@ -132,16 +174,25 @@ def g2p_text(text):
         # Buchstaben der Originalschreibung (mit Großbuchstaben) wieder zuordnen
         orig, pos = m.group(0), 0
         for s in segs:
-            s["show"] = orig[pos:pos + len(s["g"])]
+            s["show"] = orig[pos : pos + len(s["g"])]
             pos += len(s["g"])
         hpre = False
         for si, s in enumerate(segs):
             if s["ph"] is None:
                 hpre = s["g"] == "h"
                 continue
-            nxt = next((t["ph"] for t in segs[si + 1:] if t["ph"]), None)
-            expected.append({"ph": s["ph"], "wi": wi, "si": si, "hpre": hpre, "g": s["g"], "next": nxt,
-                             "first": not any(e["wi"] == wi for e in expected)})
+            nxt = next((t["ph"] for t in segs[si + 1 :] if t["ph"]), None)
+            expected.append(
+                {
+                    "ph": s["ph"],
+                    "wi": wi,
+                    "si": si,
+                    "hpre": hpre,
+                    "g": s["g"],
+                    "next": nxt,
+                    "first": not any(e["wi"] == wi for e in expected),
+                }
+            )
             hpre = False
         words.append({"w": orig, "segs": segs})
     return words, expected
@@ -161,10 +212,43 @@ def ipa_of(expected):
 # 2. Modell-Laute vereinheitlichen
 # =====================================================================
 CANON = set("a e i o u ə p b t d k g f θ s z x h tʃ ts ʃ m n ɲ l ʝ j w ɾ r R ɹ ç y ø".split())
-TOKMAP = {"β": "b", "v": "b", "ð": "d", "ɣ": "g", "ɡ": "g", "ŋ": "n", "ɱ": "m", "ʎ": "ʝ", "ɟʝ": "ʝ", "ɟ": "ʝ",
-          "dʒ": "ʝ", "ʒ": "ʝ", "χ": "x", "ɛ": "e", "ɔ": "o", "ɑ": "a", "æ": "a", "ä": "a", "ɪ": "i", "ʊ": "u",
-          "ɨ": "i", "ɐ": "ə", "ɜ": "ə", "ʁ": "R", "ʀ": "R", "ʋ": "b", "œ": "ø", "ʏ": "y", "ɒ": "o", "ɯ": "u",
-          "ɫ": "l", "ɾ̃": "ɾ", "c": "k", "q": "k", "ʔ": ""}
+TOKMAP = {
+    "β": "b",
+    "v": "b",
+    "ð": "d",
+    "ɣ": "g",
+    "ɡ": "g",
+    "ŋ": "n",
+    "ɱ": "m",
+    "ʎ": "ʝ",
+    "ɟʝ": "ʝ",
+    "ɟ": "ʝ",
+    "dʒ": "ʝ",
+    "ʒ": "ʝ",
+    "χ": "x",
+    "ɛ": "e",
+    "ɔ": "o",
+    "ɑ": "a",
+    "æ": "a",
+    "ä": "a",
+    "ɪ": "i",
+    "ʊ": "u",
+    "ɨ": "i",
+    "ɐ": "ə",
+    "ɜ": "ə",
+    "ʁ": "R",
+    "ʀ": "R",
+    "ʋ": "b",
+    "œ": "ø",
+    "ʏ": "y",
+    "ɒ": "o",
+    "ɯ": "u",
+    "ɫ": "l",
+    "ɾ̃": "ɾ",
+    "c": "k",
+    "q": "k",
+    "ʔ": "",
+}
 DROP_CHARS = set("ˈˌːˑʰʲʷ˞ʼ͡‿")
 MULTI = ["tʃ", "ts", "ɟʝ", "dʒ"]
 
@@ -193,9 +277,32 @@ def norm_token(tok):
 # 3. Abgleich erwartet <-> gehört und Bewertung
 # =====================================================================
 V = set("aeiouə")
-CLOSE = [{"θ", "s"}, {"i", "j"}, {"u", "w"}, {"x", "h"}, {"x", "ç"}, {"r", "ɾ"}, {"ʝ", "j"}, {"s", "z"},
-         {"ɲ", "n"}, {"tʃ", "ʃ"}, {"θ", "ts"}, {"e", "ə"}, {"a", "ə"}, {"o", "ə"}, {"ɾ", "R"}, {"r", "R"},
-         {"ɾ", "ɹ"}, {"r", "ɹ"}, {"ɾ", "l"}, {"ɾ", "d"}, {"e", "i"}, {"o", "u"}, {"b", "f"}, {"x", "k"}]
+CLOSE = [
+    {"θ", "s"},
+    {"i", "j"},
+    {"u", "w"},
+    {"x", "h"},
+    {"x", "ç"},
+    {"r", "ɾ"},
+    {"ʝ", "j"},
+    {"s", "z"},
+    {"ɲ", "n"},
+    {"tʃ", "ʃ"},
+    {"θ", "ts"},
+    {"e", "ə"},
+    {"a", "ə"},
+    {"o", "ə"},
+    {"ɾ", "R"},
+    {"r", "R"},
+    {"ɾ", "ɹ"},
+    {"r", "ɹ"},
+    {"ɾ", "l"},
+    {"ɾ", "d"},
+    {"e", "i"},
+    {"o", "u"},
+    {"b", "f"},
+    {"x", "k"},
+]
 CLOSE = [frozenset(c) for c in CLOSE]
 
 
@@ -223,11 +330,15 @@ def align(exp, got):
     i, j, path = n, m, []
     while i > 0 or j > 0:
         if i > 0 and j > 0 and abs(D[i, j] - (D[i - 1, j - 1] + sub_cost(exp[i - 1], got[j - 1]))) < 1e-9:
-            path.append((i - 1, j - 1)); i -= 1; j -= 1
+            path.append((i - 1, j - 1))
+            i -= 1
+            j -= 1
         elif i > 0 and abs(D[i, j] - (D[i - 1, j] + 1.0)) < 1e-9:
-            path.append((i - 1, None)); i -= 1
+            path.append((i - 1, None))
+            i -= 1
         else:
-            path.append((None, j - 1)); j -= 1
+            path.append((None, j - 1))
+            j -= 1
     return path[::-1]
 
 
@@ -296,8 +407,18 @@ def assess_phones(text, heard):
         if k < len(expected) and expected[k]["hpre"] and g in ("h", "x", "ç"):
             h_marks.append((expected[k]["wi"], expected[k]["si"] - 1))
         elif 0 < k <= len(expected) and expected[k - 1]["g"] in ("qu", "gu") and g in ("w", "u"):
-            res[k - 1] = {"score": min(res[k - 1]["score"], 0.4), "issue": "qu", "got": (res[k - 1]["got"] or "") + "w", "note": None}
-        elif 0 < k and g == "ə" and (k == len(expected) or expected[k]["wi"] != expected[k - 1]["wi"]) and expected[k - 1]["ph"] not in V:
+            res[k - 1] = {
+                "score": min(res[k - 1]["score"], 0.4),
+                "issue": "qu",
+                "got": (res[k - 1]["got"] or "") + "w",
+                "note": None,
+            }
+        elif (
+            0 < k
+            and g == "ə"
+            and (k == len(expected) or expected[k]["wi"] != expected[k - 1]["wi"])
+            and expected[k - 1]["ph"] not in V
+        ):
             pass  # angehängtes Schwa nach Konsonant: tolerieren
     # Rückgabe pro Wort / Segment
     checked = {"vok"}
@@ -318,7 +439,9 @@ def assess_phones(text, heard):
         r = res[k]
         seg.update({"exp": e["ph"], "got": r["got"], "score": r["score"], "issue": r["issue"], "note": r["note"]})
         if r["issue"] and r["issue"] != "sub":
-            issues.append({"id": r["issue"], "word": words[e["wi"]]["w"], "g": seg["show"], "exp": e["ph"], "got": r["got"]})
+            issues.append(
+                {"id": r["issue"], "word": words[e["wi"]]["w"], "g": seg["show"], "exp": e["ph"], "got": r["got"]}
+            )
         elif r["issue"] == "sub":
             issues.append({"id": "sub", "word": words[e["wi"]]["w"], "g": seg["show"], "exp": e["ph"], "got": r["got"]})
     for wi, si in h_marks:
@@ -329,14 +452,36 @@ def assess_phones(text, heard):
     for w in words:
         scored = [s["score"] for s in w["segs"] if "score" in s]
         ws = float(np.mean(scored)) if scored else 1.0
-        out_words.append({"w": w["w"], "score": round(ws, 2), "status": "g" if ws >= 0.85 else "y" if ws >= 0.55 else "r",
-                          "segs": [{"g": s["show"], "exp": s.get("exp"), "got": s.get("got"), "ok": s.get("score", 1) >= 0.85,
-                                    "issue": s.get("issue"), "note": s.get("note")} for s in w["segs"]]})
+        out_words.append(
+            {
+                "w": w["w"],
+                "score": round(ws, 2),
+                "status": "g" if ws >= 0.85 else "y" if ws >= 0.55 else "r",
+                "segs": [
+                    {
+                        "g": s["show"],
+                        "exp": s.get("exp"),
+                        "got": s.get("got"),
+                        "ok": s.get("score", 1) >= 0.85,
+                        "issue": s.get("issue"),
+                        "note": s.get("note"),
+                    }
+                    for s in w["segs"]
+                ],
+            }
+        )
     allsc = [r["score"] for r in res] + [0.3] * len(h_marks)
     score = round(100 * float(np.mean(allsc))) if allsc else 0
     notes = sorted({r["note"] for r in res if r["note"]})
-    return {"score": score, "expected": ipa_of(expected), "heard": "".join(heard), "words": out_words,
-            "issues": issues, "checked": sorted(checked - {"aus"}), "notes": notes}
+    return {
+        "score": score,
+        "expected": ipa_of(expected),
+        "heard": "".join(heard),
+        "words": out_words,
+        "issues": issues,
+        "checked": sorted(checked - {"aus"}),
+        "notes": notes,
+    }
 
 
 # =====================================================================
@@ -350,6 +495,7 @@ class PhoneModel:
         import torch
         from huggingface_hub import hf_hub_download
         from transformers import Wav2Vec2FeatureExtractor, Wav2Vec2ForCTC
+
         self.torch = torch
         self.device = device
         self.fe = Wav2Vec2FeatureExtractor.from_pretrained(MODEL_ID)
@@ -400,8 +546,15 @@ class PhoneModel:
 
     def ctc_cost(self, lp, ids):
         t = self.torch
-        loss = t.nn.functional.ctc_loss(lp.unsqueeze(1), t.tensor([ids]), t.tensor([lp.shape[0]]), t.tensor([len(ids)]),
-                                        blank=self.blank, reduction="sum", zero_infinity=True)
+        loss = t.nn.functional.ctc_loss(
+            lp.unsqueeze(1),
+            t.tensor([ids]),
+            t.tensor([lp.shape[0]]),
+            t.tensor([len(ids)]),
+            blank=self.blank,
+            reduction="sum",
+            zero_infinity=True,
+        )
         return float(loss) / max(1, len(ids))
 
 
@@ -422,13 +575,21 @@ def read_wav(data):
     thr = max(0.01, env.max() * 0.08) if len(env) else 0
     idx = np.where(env > thr)[0]
     if len(idx):
-        a = a[max(0, idx[0] - 2400): idx[-1] + 2400]
-    if len(a) < SR * 0.25 or np.sqrt(np.mean(a ** 2)) < 0.003:
+        a = a[max(0, idx[0] - 2400) : idx[-1] + 2400]
+    if len(a) < SR * 0.25 or np.sqrt(np.mean(a**2)) < 0.003:
         raise ValueError("Ich habe nichts gehört – bitte etwas lauter oder näher am Mikrofon sprechen.")
     return a
 
 
-STATE = {"model": None, "status": "lädt", "error": None, "stt": None, "stt_status": "aus", "device": "cpu", "lock": threading.Lock()}
+STATE = {
+    "model": None,
+    "status": "lädt",
+    "error": None,
+    "stt": None,
+    "stt_status": "aus",
+    "device": "cpu",
+    "lock": threading.Lock(),
+}
 
 
 def load_model(device):
@@ -446,6 +607,7 @@ def get_stt(size):
     if STATE["stt"] is None and STATE["stt_status"] not in ("fehlt", "fehler"):
         try:
             from faster_whisper import WhisperModel
+
             dev = STATE["device"]
             STATE["stt"] = WhisperModel(size, device=dev, compute_type="float16" if dev == "cuda" else "int8")
             STATE["stt_status"] = "bereit"
@@ -477,15 +639,26 @@ def run_pair(a, b, audio):
         ca, cb = m.ctc_cost(lp, ia), m.ctc_cost(lp, ib)
         method = "ctc"
     else:
+
         def dist(exp):
-            return sum(sub_cost(exp[i], phones[j]) if i is not None and j is not None else 1.0 for i, j in align(exp, phones))
+            return sum(
+                sub_cost(exp[i], phones[j]) if i is not None and j is not None else 1.0 for i, j in align(exp, phones)
+            )
+
         ca, cb = dist(pa), dist(pb)
         method = "abgleich"
     diff = cb - ca
     conf = float(1 / (1 + np.exp(-abs(diff) * 3)))
     pick = None if abs(diff) < 0.05 else ("a" if diff > 0 else "b")
-    return {"pick": pick, "conf": round(conf, 2), "heard": "".join(phones), "raw": " ".join(raw), "method": method,
-            "a": ipa_of(g2p_text(a)[1]), "b": ipa_of(g2p_text(b)[1])}
+    return {
+        "pick": pick,
+        "conf": round(conf, 2),
+        "heard": "".join(phones),
+        "raw": " ".join(raw),
+        "method": method,
+        "a": ipa_of(g2p_text(a)[1]),
+        "b": ipa_of(g2p_text(b)[1]),
+    }
 
 
 # =====================================================================
@@ -501,7 +674,10 @@ def make_app(args):
 
     def need_model():
         if STATE["status"] != "bereit":
-            raise HTTPException(503, "Das Lautmodell lädt noch." if STATE["status"] == "lädt" else f"Lautmodell-Fehler: {STATE['error']}")
+            raise HTTPException(
+                503,
+                "Das Lautmodell lädt noch." if STATE["status"] == "lädt" else f"Lautmodell-Fehler: {STATE['error']}",
+            )
 
     async def audio_of(f):
         try:
@@ -511,8 +687,13 @@ def make_app(args):
 
     @app.get("/api/health")
     def health():
-        return {"ok": True, "phon": STATE["status"], "model": MODEL_ID, "device": STATE["device"],
-                "stt": not args.no_stt and STATE["stt_status"] != "fehlt"}
+        return {
+            "ok": True,
+            "phon": STATE["status"],
+            "model": MODEL_ID,
+            "device": STATE["device"],
+            "stt": not args.no_stt and STATE["stt_status"] != "fehlt",
+        }
 
     @app.post("/api/assess")
     async def assess(text: str = Form(...), audio: UploadFile = File(...)):
@@ -577,6 +758,7 @@ def main():
 
     try:
         import torch
+
         STATE["device"] = "cuda" if torch.cuda.is_available() and not args.cpu else "cpu"
     except ImportError:
         sys.exit("PyTorch fehlt: pip install torch (siehe Kopf dieser Datei).")
@@ -587,21 +769,33 @@ def main():
             sys.exit(1)
         with open(args.test[0], "rb") as f:
             res = run_assess(args.test[1], read_wav(f.read()))
-        print(f"\nErwartet: [{res['expected']}]\nGehört:   [{res['heard']}]   (Modell: {res['raw']})\nPunkte:   {res['score']} / 100\n")
+        print(
+            f"\nErwartet: [{res['expected']}]\nGehört:   [{res['heard']}]   (Modell: {res['raw']})\nPunkte:   {res['score']} / 100\n"
+        )
         for w in res["words"]:
             mark = {"g": "🟢", "y": "🟡", "r": "🔴"}[w["status"]]
-            detail = " ".join(f"{s['g']}" if s["ok"] else f"[{s['g']}: {s['exp']}→{s['got'] or '–'}]" for s in w["segs"] if s["g"])
+            detail = " ".join(
+                f"{s['g']}" if s["ok"] else f"[{s['g']}: {s['exp']}→{s['got'] or '–'}]" for s in w["segs"] if s["g"]
+            )
             print(f"  {mark} {w['w']:<12} {detail}")
         if res["issues"]:
             print("\nBaustellen:", ", ".join(f"{i['id']} in „{i['word']}“" for i in res["issues"]))
         return
 
     import uvicorn
+
     threading.Thread(target=load_model, args=(STATE["device"],), daemon=True).start()
     scheme = "https" if args.ssl_cert else "http"
     local = args.host in ("127.0.0.1", "0.0.0.0")  # noqa: S104 (nur Anzeige)
     print(f"🎧 Spanisch-App: {scheme}://{'localhost' if local else args.host}:{args.port}", flush=True)
-    uvicorn.run(make_app(args), host=args.host, port=args.port, ssl_certfile=args.ssl_cert, ssl_keyfile=args.ssl_key, log_level="warning")
+    uvicorn.run(
+        make_app(args),
+        host=args.host,
+        port=args.port,
+        ssl_certfile=args.ssl_cert,
+        ssl_keyfile=args.ssl_key,
+        log_level="warning",
+    )
 
 
 if __name__ == "__main__":

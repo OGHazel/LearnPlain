@@ -1,4 +1,5 @@
 """Ausgabeformate der Fortschritts-API."""
+
 from ninja import Schema
 
 

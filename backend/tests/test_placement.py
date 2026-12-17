@@ -1,5 +1,6 @@
 """Einstufung im Schnelldurchlauf: 15 ausgewählte Fragen ab Lektion 1, jede Lektion wird einzeln
 entschieden. Der Test lässt sich später mit allen offenen Fragen wiederholen."""
+
 from datetime import date, timedelta
 
 import pytest
@@ -11,7 +12,7 @@ from apps.learning.services import clock, placement
 
 from .conftest import post
 
-DAY = date(2026, 3, 2)   # ein Montag
+DAY = date(2026, 3, 2)  # ein Montag
 
 
 @pytest.fixture(autouse=True)
@@ -33,7 +34,9 @@ def answer(qs, wrong_lessons=(), skip_lessons=()):
     out = {}
     for q in qs:
         it = sol[q["id"]]
-        out[q["id"]] = None if it["lesson"] in skip_lessons else (1 - it["a"] if it["lesson"] in wrong_lessons else it["a"])
+        out[q["id"]] = (
+            None if it["lesson"] in skip_lessons else (1 - it["a"] if it["lesson"] in wrong_lessons else it["a"])
+        )
     return out
 
 
@@ -84,6 +87,7 @@ def test_each_lesson_is_decided_on_its_own(client):
 def test_advanced_learner_gets_new_lesson_every_day(client, monkeypatch):
     """Regression (Review PR #9): Einstieg bei L07 darf keine Wiederholungslawine auslösen."""
     from .test_session import solve
+
     state = {"d": DAY}
     monkeypatch.setattr(clock, "today", lambda: state["d"])
     post(client, "/api/learning/placement", {"answers": answer(quick(client), wrong_lessons=["L07"])})
@@ -117,8 +121,7 @@ def test_all_correct_recognizes_everything_and_schedules_check(client):
 
 def test_nothing_known_starts_at_lesson_1(client):
     qs = quick(client)
-    body = post(client, "/api/learning/placement",
-                {"answers": {q["id"]: None for q in qs}}).json()
+    body = post(client, "/api/learning/placement", {"answers": {q["id"]: None for q in qs}}).json()
     assert body == {"recognized": [], "start": "L01"}
     assert not ReviewState.objects.filter(user=user()).exists()
 
@@ -178,4 +181,5 @@ def test_unknown_mode(client):
 
 def test_placement_needs_login(db):
     from django.test import Client
+
     assert Client().get("/api/learning/placement").status_code == 401

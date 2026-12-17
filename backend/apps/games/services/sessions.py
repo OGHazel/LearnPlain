@@ -1,4 +1,5 @@
 """Spielsitzungen: Runde starten, Ergebnis speichern, Statistiken."""
+
 from django.db import transaction
 from django.db.models import Count, Max
 from django.utils import timezone
@@ -28,9 +29,15 @@ def start_round(user, slot_id: int, tier: int) -> dict:
     if not round_builder.is_playable(slot["game"]):
         return {**base, "session_id": None, "implemented": False, "items": []}
     items = round_builder.build(slot, tier, user)
-    s = GameSession.objects.create(user=user, slot_id=slot["id"], game=slot["game"],
-                                   cluster=slot["cluster_id"], tier=tier, total=len(items),
-                                   items=[it["id"] for it in items])
+    s = GameSession.objects.create(
+        user=user,
+        slot_id=slot["id"],
+        game=slot["game"],
+        cluster=slot["cluster_id"],
+        tier=tier,
+        total=len(items),
+        items=[it["id"] for it in items],
+    )
     return {**base, "session_id": s.id, "implemented": True, "items": items}
 
 
@@ -43,13 +50,23 @@ def finish(user, session_id: int, attempts: list[dict], duration_ms: int) -> dic
     if s.finished:
         return {"correct": s.correct, "total": s.total, "best": s.correct, "wrong": []}
     ids = [a["item_id"] for a in attempts]
-    allowed = set(s.items) if s.items else None          # ältere Sitzungen ohne gespeicherte IDs
+    allowed = set(s.items) if s.items else None  # ältere Sitzungen ohne gespeicherte IDs
     if allowed is not None and not set(ids) <= allowed:
         raise Invalid("Antworten zu Aufgaben, die nicht in dieser Runde waren")
     if len(ids) != len(set(ids)) or (allowed is not None and len(ids) > len(allowed)):
         raise Invalid("Jede Aufgabe darf nur einmal beantwortet werden")
-    Attempt.objects.bulk_create([Attempt(session=s, item_id=a["item_id"], correct=a["correct"],
-                                         answer=a.get("answer", "")[:300], ms=a.get("ms", 0)) for a in attempts])
+    Attempt.objects.bulk_create(
+        [
+            Attempt(
+                session=s,
+                item_id=a["item_id"],
+                correct=a["correct"],
+                answer=a.get("answer", "")[:300],
+                ms=a.get("ms", 0),
+            )
+            for a in attempts
+        ]
+    )
     kind = round_builder.ITEM_KIND.get(s.game, "word")
     for a in attempts:
         reviews.record(user, kind, a["item_id"], 2 if a["correct"] else 0)
@@ -58,10 +75,18 @@ def finish(user, session_id: int, attempts: list[dict], duration_ms: int) -> dic
     s.duration_ms = duration_ms
     s.finished = timezone.now()
     s.save()
-    best = GameSession.objects.filter(user=user, game=s.game, cluster=s.cluster, tier=s.tier,
-                                      finished__isnull=False).aggregate(m=Max("correct"))["m"] or 0
-    return {"correct": s.correct, "total": s.total, "best": best,
-            "wrong": [a["item_id"] for a in attempts if not a["correct"]]}
+    best = (
+        GameSession.objects.filter(
+            user=user, game=s.game, cluster=s.cluster, tier=s.tier, finished__isnull=False
+        ).aggregate(m=Max("correct"))["m"]
+        or 0
+    )
+    return {
+        "correct": s.correct,
+        "total": s.total,
+        "best": best,
+        "wrong": [a["item_id"] for a in attempts if not a["correct"]],
+    }
 
 
 def rounds_per_cluster(user) -> dict[str, int]:

@@ -1,4 +1,5 @@
 """Sicherheit: Argon2-Hashes, Admin ohne Passwort in der Umgebung, Geheimnisse aus Dateien."""
+
 import json
 import re
 
@@ -28,12 +29,17 @@ def test_passwords_are_argon2_in_postgres(db):
 
 def test_old_pbkdf2_hash_is_upgraded_on_login(db):
     from django.contrib.auth.hashers import make_password
+
     u = User.objects.create(username="alt", password=make_password("altes-passwort-123", hasher="pbkdf2_sha256"))
     assert stored_hash("alt").startswith("pbkdf2_sha256$")
     c = Client()
     c.get("/api/auth/csrf")
-    r = c.post("/api/auth/login", json.dumps({"username": "alt", "password": "altes-passwort-123"}),
-               content_type="application/json", HTTP_X_CSRFTOKEN=c.cookies["csrftoken"].value)
+    r = c.post(
+        "/api/auth/login",
+        json.dumps({"username": "alt", "password": "altes-passwort-123"}),
+        content_type="application/json",
+        HTTP_X_CSRFTOKEN=c.cookies["csrftoken"].value,
+    )
     assert r.status_code == 200
     assert stored_hash(u.username).startswith("argon2$")
 
@@ -52,16 +58,24 @@ def test_admin_bootstrap_without_password(db, monkeypatch, capsys):
     c = Client()
     c.get("/api/auth/csrf")
     hdr = {"HTTP_X_CSRFTOKEN": c.cookies["csrftoken"].value}
-    r = c.post("/api/auth/set-password", json.dumps({"uid": uid, "token": token, "password": "mein-admin-pw-2026"}),
-               content_type="application/json", **hdr)
+    r = c.post(
+        "/api/auth/set-password",
+        json.dumps({"uid": uid, "token": token, "password": "mein-admin-pw-2026"}),
+        content_type="application/json",
+        **hdr,
+    )
     assert r.status_code == 200, r.content
     admin.refresh_from_db()
     assert admin.check_password("mein-admin-pw-2026")
     assert stored_hash("chefin").startswith("argon2$")
 
     # Link ist verbraucht, und ein eingerichteter Admin bekommt beim Neustart keinen neuen
-    r = c.post("/api/auth/set-password", json.dumps({"uid": uid, "token": token, "password": "noch-ein-pw-2026"}),
-               content_type="application/json", **hdr)
+    r = c.post(
+        "/api/auth/set-password",
+        json.dumps({"uid": uid, "token": token, "password": "noch-ein-pw-2026"}),
+        content_type="application/json",
+        **hdr,
+    )
     assert r.status_code >= 400
     call_command("ensure_user")
     assert "uid=" not in capsys.readouterr().out
@@ -87,6 +101,7 @@ def test_secret_from_file_wins(tmp_path, monkeypatch):
 
 def test_secret_from_docker_secrets_dir(tmp_path, monkeypatch):
     import config.secrets as s
+
     (tmp_path / "django_secret_key").write_text("k" * 50)
     monkeypatch.setattr(s, "SECRETS_DIR", tmp_path)
     monkeypatch.delenv("DJANGO_SECRET_KEY", raising=False)
@@ -97,8 +112,12 @@ def test_secret_from_docker_secrets_dir(tmp_path, monkeypatch):
 def login(c, username, password):
     if "csrftoken" not in c.cookies:
         c.get("/api/auth/csrf")
-    return c.post("/api/auth/login", json.dumps({"username": username, "password": password}),
-                  content_type="application/json", HTTP_X_CSRFTOKEN=c.cookies["csrftoken"].value)
+    return c.post(
+        "/api/auth/login",
+        json.dumps({"username": username, "password": password}),
+        content_type="application/json",
+        HTTP_X_CSRFTOKEN=c.cookies["csrftoken"].value,
+    )
 
 
 def test_login_locked_after_five_failures(db):
@@ -123,6 +142,7 @@ def test_successful_login_resets_counter(db):
 
 def test_admin_link_expires_after_one_hour(db, monkeypatch, capsys):
     from apps.accounts.services import invitations
+
     monkeypatch.setenv("APP_USER", "chefin")
     call_command("ensure_user")
     uid, token = re.search(r"uid=([\w-]+)&token=([\w-]+)", capsys.readouterr().out).groups()
@@ -136,8 +156,10 @@ def test_admin_link_expires_after_one_hour(db, monkeypatch, capsys):
 def test_learner_link_still_valid_after_one_hour(db, monkeypatch):
     import datetime
     from apps.accounts.services import invitations
+
     u = User.objects.create(username="lea")
-    u.set_unusable_password(); u.save()
+    u.set_unusable_password()
+    u.save()
     uid, token = re.search(r"uid=([\w-]+)&token=([\w-]+)", invitations.password_link(u)).groups()
     gen = invitations.default_token_generator
     later = gen._now() + datetime.timedelta(days=2)
@@ -147,6 +169,7 @@ def test_learner_link_still_valid_after_one_hour(db, monkeypatch):
 
 def test_ensure_user_refuses_learner_account(db, monkeypatch):
     from django.core.management.base import CommandError
+
     User.objects.create_user("admin", password="lernenden-passwort-1")
     monkeypatch.setenv("APP_USER", "admin")
     with pytest.raises(CommandError):
@@ -164,12 +187,13 @@ def test_create_learner_asks_password_hidden(db, monkeypatch):
 def test_required_secret_missing_raises(tmp_path, monkeypatch):
     import config.secrets as s
     from django.core.exceptions import ImproperlyConfigured
+
     monkeypatch.setattr(s, "SECRETS_DIR", tmp_path)
     monkeypatch.delenv("POSTGRES_PASSWORD", raising=False)
     monkeypatch.delenv("POSTGRES_PASSWORD_FILE", raising=False)
     with pytest.raises(ImproperlyConfigured):
         s.read_secret("POSTGRES_PASSWORD", "lernapp", required=True)
-    (tmp_path / "postgres_password").write_text("")          # leere Datei zählt nicht
+    (tmp_path / "postgres_password").write_text("")  # leere Datei zählt nicht
     with pytest.raises(ImproperlyConfigured):
         s.read_secret("POSTGRES_PASSWORD", "lernapp", required=True)
 
@@ -179,13 +203,19 @@ def test_production_start_needs_secrets(tmp_path, key, ok):
     import os
     import subprocess
     import sys
+
     env = {k: v for k, v in os.environ.items() if not k.startswith(("DJANGO_SECRET_KEY", "POSTGRES_PASSWORD"))}
     env.update(DJANGO_DEBUG="0", SECRETS_DIR=str(tmp_path), DJANGO_SETTINGS_MODULE="config.settings")
     (tmp_path / "postgres_password").write_text("db-pw")
     if key:
         (tmp_path / "django_secret_key").write_text(key)
-    r = subprocess.run([sys.executable, "-c", "import django; django.setup()"], env=env,
-                       capture_output=True, text=True, cwd=os.path.dirname(os.path.dirname(__file__)))
+    r = subprocess.run(
+        [sys.executable, "-c", "import django; django.setup()"],
+        env=env,
+        capture_output=True,
+        text=True,
+        cwd=os.path.dirname(os.path.dirname(__file__)),
+    )
     assert (r.returncode == 0) == ok, r.stderr[-500:]
 
 
@@ -195,5 +225,5 @@ def test_admin_login_page_is_locked_too(db):
     for _ in range(5):
         c.post("/admin/login/", {"username": "boss", "password": "falsch", "next": "/admin/"})
     r = c.post("/admin/login/", {"username": "boss", "password": "richtiges-admin-pw-1", "next": "/admin/"})
-    assert r.status_code == 200          # Formular erneut, keine Weiterleitung in den Admin
+    assert r.status_code == 200  # Formular erneut, keine Weiterleitung in den Admin
     assert "_auth_user_id" not in c.session

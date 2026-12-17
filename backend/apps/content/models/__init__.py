@@ -3,6 +3,7 @@
 Quelle der Wahrheit sind die JSON-Dateien im content-Ordner; diese Tabellen
 befüllt `services.importer` (aufgerufen von `manage.py import_content`).
 """
+
 from .audio import AudioClip
 from .cluster import Cluster, ContentImport
 from .game import GameSlot, GameType
@@ -12,4 +13,17 @@ from .scenario import Scenario, SpeechSet
 from .text import Text
 from .word import Word
 
-__all__ = ["AudioClip", "Cluster", "ContentImport", "GameSlot", "GameType", "Lesson", "PlacementItem", "Puzzle", "Scenario", "SpeechSet", "Text", "Word"]
+__all__ = [
+    "AudioClip",
+    "Cluster",
+    "ContentImport",
+    "GameSlot",
+    "GameType",
+    "Lesson",
+    "PlacementItem",
+    "Puzzle",
+    "Scenario",
+    "SpeechSet",
+    "Text",
+    "Word",
+]

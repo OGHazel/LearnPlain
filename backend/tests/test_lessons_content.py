@@ -1,4 +1,5 @@
 """Lektionen und Einstufung als Inhalt: Builder, Checker und Import."""
+
 import importlib.util
 import shutil
 import subprocess
@@ -24,12 +25,14 @@ def load_tool(name):
 
 # ---------- Theorie: Markdown -> Blöcke ----------
 
+
 def test_theory_markdown_to_blocks():
     b = load_tool("build_lessons")
     blocks = b.theory_blocks(
         "**Fett** und *kursiv* <script>x</script>\n\n"
         "| | m | f |\n|---|---|---|\n| bestimmt | el | la |\n\n"
-        "> **Kontrast:** anders")
+        "> **Kontrast:** anders"
+    )
     assert blocks[0] == {"t": "p", "c": [["b", "Fett"], ["", " und "], ["i", "kursiv"], ["", " <script>x</script>"]]}
     assert blocks[1]["t"] == "table" and blocks[1]["head"] == [[], [["", "m"]], [["", "f"]]]
     assert blocks[1]["rows"] == [[[["", "bestimmt"]], [["", "el"]], [["", "la"]]]]
@@ -37,6 +40,7 @@ def test_theory_markdown_to_blocks():
 
 
 # ---------- Checker ----------
+
 
 @pytest.fixture
 def content_copy(tmp_path):
@@ -46,8 +50,12 @@ def content_copy(tmp_path):
 
 
 def run_checker(root, cluster="A1-K1"):
-    r = subprocess.run([sys.executable, str(TOOLS / "check_content.py"), cluster],
-                       env={"CONTENT_ROOT": str(root), "PATH": "/usr/bin:/bin"}, capture_output=True, text=True)
+    r = subprocess.run(
+        [sys.executable, str(TOOLS / "check_content.py"), cluster],
+        env={"CONTENT_ROOT": str(root), "PATH": "/usr/bin:/bin"},
+        capture_output=True,
+        text=True,
+    )
     return r.stdout + r.stderr
 
 
@@ -56,8 +64,12 @@ def edit_lesson(root, change, cluster="A1-K1"):
     doc = yaml.safe_load(p.read_text(encoding="utf-8"))
     change(doc["lessons"][0])
     p.write_text(yaml.safe_dump(doc, allow_unicode=True, sort_keys=False), encoding="utf-8")
-    subprocess.run([sys.executable, str(TOOLS / "build_lessons.py"), cluster], env={"CONTENT_ROOT": str(root)}, check=True,
-                   capture_output=True)
+    subprocess.run(
+        [sys.executable, str(TOOLS / "build_lessons.py"), cluster],
+        env={"CONTENT_ROOT": str(root)},
+        check=True,
+        capture_output=True,
+    )
 
 
 def test_real_lessons_have_no_errors():
@@ -67,13 +79,16 @@ def test_real_lessons_have_no_errors():
         assert run_checker(CONTENT, cl).splitlines()[-1].startswith("0 Fehler")
 
 
-@pytest.mark.parametrize("change,message", [
-    (lambda L: L["choice"][0].update(s="mesa ___ grande y xilofón"), "unbekannte Wörter: xilofón"),
-    (lambda L: L["choice"][0].update(code="XYZ"), "unbekannter Code XYZ"),
-    (lambda L: L["choice"][0].update(a=5), "Lösung zeigt auf keine Option"),
-    (lambda L: L["write"]["req"][0].update(re=r"\bnunca\b"), "passt nicht auf die Musterlösung"),
-    (lambda L: L["words"].append("gibtsnicht"), "unbekannte Wort-ID gibtsnicht"),
-])
+@pytest.mark.parametrize(
+    "change,message",
+    [
+        (lambda L: L["choice"][0].update(s="mesa ___ grande y xilofón"), "unbekannte Wörter: xilofón"),
+        (lambda L: L["choice"][0].update(code="XYZ"), "unbekannter Code XYZ"),
+        (lambda L: L["choice"][0].update(a=5), "Lösung zeigt auf keine Option"),
+        (lambda L: L["write"]["req"][0].update(re=r"\bnunca\b"), "passt nicht auf die Musterlösung"),
+        (lambda L: L["words"].append("gibtsnicht"), "unbekannte Wort-ID gibtsnicht"),
+    ],
+)
 def test_checker_finds_lesson_errors(content_copy, change, message):
     edit_lesson(content_copy, change)
     out = run_checker(content_copy)
@@ -85,8 +100,12 @@ def test_checker_placement_needs_known_lesson(content_copy):
     doc = yaml.safe_load(p.read_text(encoding="utf-8"))
     doc["items"][0]["lesson"] = "L99"
     p.write_text(yaml.safe_dump(doc, allow_unicode=True), encoding="utf-8")
-    subprocess.run([sys.executable, str(TOOLS / "build_lessons.py"), "--placement"], env={"CONTENT_ROOT": str(content_copy)},
-                   check=True, capture_output=True)
+    subprocess.run(
+        [sys.executable, str(TOOLS / "build_lessons.py"), "--placement"],
+        env={"CONTENT_ROOT": str(content_copy)},
+        check=True,
+        capture_output=True,
+    )
     assert "Einstufung: Lektion L99 gibt es nicht" in run_checker(content_copy)
 
 
@@ -95,18 +114,30 @@ def test_checker_placement_needs_question_per_lesson(content_copy):
     doc = yaml.safe_load(p.read_text(encoding="utf-8"))
     doc["items"] = [it for it in doc["items"] if it["lesson"] != "L04"]
     p.write_text(yaml.safe_dump(doc, allow_unicode=True), encoding="utf-8")
-    subprocess.run([sys.executable, str(TOOLS / "build_lessons.py"), "--placement"], env={"CONTENT_ROOT": str(content_copy)},
-                   check=True, capture_output=True)
+    subprocess.run(
+        [sys.executable, str(TOOLS / "build_lessons.py"), "--placement"],
+        env={"CONTENT_ROOT": str(content_copy)},
+        check=True,
+        capture_output=True,
+    )
     assert "Einstufung: keine Frage für Lektion L04" in run_checker(content_copy)
 
 
 # ---------- Import ----------
 
+
 def test_lessons_imported_in_course_order(db):
     ls = catalog.lessons()
     assert [x["id"] for x in ls] == [f"L{i:02d}" for i in range(1, 8)]
     assert [(x["cluster"], x["block"]) for x in ls] == [
-        ("A1-K1", 0), ("A1-K1", 0), ("A1-K2", 0), ("A1-K2", 1), ("A1-K3", 0), ("A1-K3", 1), ("A1-K4", 0)]
+        ("A1-K1", 0),
+        ("A1-K1", 0),
+        ("A1-K2", 0),
+        ("A1-K2", 1),
+        ("A1-K3", 0),
+        ("A1-K3", 1),
+        ("A1-K4", 0),
+    ]
     l1 = catalog.lesson("L01")
     assert l1["title"] == "Artikel und Genus" and l1["choice"] and l1["theory"][0]["t"] in ("p", "table", "note")
     assert all(w in catalog.words() for w in l1["words"])

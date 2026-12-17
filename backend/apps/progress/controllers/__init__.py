@@ -1,4 +1,5 @@
 """Controller-Schicht des Fortschrittsmoduls."""
+
 from ninja import Router
 
 from ..schemas import SummaryOut

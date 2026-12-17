@@ -1,4 +1,5 @@
 """Konten: keine Selbstregistrierung, Einladung per Mail, Link nur einmal gültig, Admin nur für Staff."""
+
 import json
 import re
 
@@ -35,8 +36,10 @@ def test_no_signup_endpoint(db):
 
 
 def test_admin_invite_flow(admin_client):
-    r = admin_client.post("/admin/auth/user/add/", {"username": "anna", "email": "anna@example.org",
-                                                    "first_name": "Anna", "send_invite": "on"})
+    r = admin_client.post(
+        "/admin/auth/user/add/",
+        {"username": "anna", "email": "anna@example.org", "first_name": "Anna", "send_invite": "on"},
+    )
     assert r.status_code == 302, r.content[:500]
     anna = User.objects.get(username="anna")
     assert not anna.has_usable_password() and not anna.is_staff

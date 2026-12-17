@@ -27,6 +27,6 @@ Spanisch-Lern-App für deutschsprachige Lernende. Sprache in Code-Kommentaren, C
 - Tests: `cd backend && python -m pytest -q` (braucht PostgreSQL)
 - Upgrade: `cd backend && python -m pytest -q -m migrations` (eigener Job, baut das Schema um)
 - Frontend: `cd frontend && npm test` (Vitest, eigener Job ohne Python und Datenbank)
-- QA: `ruff check backend content/tools speech`, `pip-audit` und `npm audit` (getrennte Jobs), Inhalts-Checker und Neubau, `npm run typecheck`, `npm run check:arch`, `npm run build`
+- QA: `ruff check` und `ruff format --check` (backend content/tools speech), `pip-audit` und `npm audit` (getrennte Jobs), Inhalts-Checker und Neubau, `npm run typecheck`, `npm run check:arch`, `npm run build`
 - CodeQL: statische Sicherheitsanalyse für Python, TypeScript und Workflows
 - Dependabot: monatlich ein gebündelter PR je Bereich, keine Major-Sprünge

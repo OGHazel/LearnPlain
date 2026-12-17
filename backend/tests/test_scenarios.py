@@ -1,6 +1,7 @@
 """Szenarien: alle 62 importiert und frei startbar. Jede Einheit ist eine Sitzung (Wörter, Sprachmittel,
 Rollenspiel, Generalprobe). Das Rollenspiel bewertet der Server: Erkennungsmuster auf die normalisierte
 Antwort, im Rollenspiel zwei Versuche mit Tipp, in der Generalprobe einer ohne Hilfen."""
+
 from datetime import date
 
 import pytest
@@ -78,21 +79,32 @@ def finish_all(client, s):
 
 # ---------- Import und Liste ----------
 
+
 def test_all_62_scenarios_imported(db):
     scs = catalog.scenarios()
     assert len(scs) == 62 and len({s["id"] for s in scs}) == 62
     cafe = catalog.scenario(CAFE)
-    assert cafe["title"] == "Im Café bestellen" and [u["kind"] for u in cafe["units"]] == ["words", "practice", "role", "role"]
+    assert cafe["title"] == "Im Café bestellen" and [u["kind"] for u in cafe["units"]] == [
+        "words",
+        "practice",
+        "role",
+        "role",
+    ]
     assert cafe["units"][3]["test"] is True
 
 
 def test_list_shows_progress_and_word_readiness(client, user):
     lst = client.get("/api/learning/scenarios").json()
-    assert len(lst) == 62 and [x["level"] for x in lst] == sorted([x["level"] for x in lst], key=["A1", "A2", "B1", "B2", "C1"].index)
+    assert len(lst) == 62 and [x["level"] for x in lst] == sorted(
+        [x["level"] for x in lst], key=["A1", "A2", "B1", "B2", "C1"].index
+    )
     cafe = next(x for x in lst if x["id"] == CAFE)
     n = len(catalog.scenario(CAFE)["units"][0]["words"])
-    assert cafe["unit"] == 0 and cafe["done"] is False and cafe["units"] == ["Wörter", "Sprachmittel", "Rollenspiel",
-                                                                              "Generalprobe – ohne Hilfen"]
+    assert (
+        cafe["unit"] == 0
+        and cafe["done"] is False
+        and cafe["units"] == ["Wörter", "Sprachmittel", "Rollenspiel", "Generalprobe – ohne Hilfen"]
+    )
     assert cafe["words"] == {"ok": 0, "prac": 0, "miss": n, "total": n}
     vocab.add_words(user, catalog.scenario(CAFE)["units"][0]["words"][:3])
     cafe = client.get(f"/api/learning/scenarios/{CAFE}").json()
@@ -107,9 +119,15 @@ def test_unknown_scenario_404(client, user):
 
 # ---------- Sitzungen ----------
 
+
 def test_words_unit_introduces_the_scenario_words(client, user):
     s = start(client)
-    assert s["kind"] == "scenario" and s["scenario"] == {"id": CAFE, "unit": 0, "units": 4, "title": "Im Café bestellen"}
+    assert s["kind"] == "scenario" and s["scenario"] == {
+        "id": CAFE,
+        "unit": 0,
+        "units": 4,
+        "title": "Im Café bestellen",
+    }
     intro = [t for t in s["tasks"] if t["type"] == "vintro"]
     assert intro and {w["id"] for w in intro[0]["item"]["words"]} <= set(catalog.scenario(CAFE)["units"][0]["words"])
 
@@ -142,6 +160,7 @@ def test_scenario_session_counts_as_learning_day(client, user):
 
 
 # ---------- Rollenspiel ----------
+
 
 def test_role_reaches_client_without_solutions(client, user):
     at_unit(user, 2)
@@ -218,6 +237,7 @@ def test_role_wrong_step_order_rejected(client, user):
 
 # ---------- Vorbereitung ----------
 
+
 def test_prep_session_practices_missing_words(client, user):
     s = start(client, kind="prep")
     assert s["kind"] == "prep"
@@ -236,8 +256,14 @@ def test_today_offers_the_current_scenario(client, user):
     assert client.get("/api/learning/today").json()["scenario"] is None
     finish_all(client, start(client))
     sc = client.get("/api/learning/today").json()["scenario"]
-    assert sc == {"id": CAFE, "title": "Im Café bestellen", "emoji": catalog.scenario(CAFE)["emoji"], "unit": 1,
-                  "units": 4, "next": "Sprachmittel"}
+    assert sc == {
+        "id": CAFE,
+        "title": "Im Café bestellen",
+        "emoji": catalog.scenario(CAFE)["emoji"],
+        "unit": 1,
+        "units": 4,
+        "next": "Sprachmittel",
+    }
 
 
 def test_role_progress_survives_reload(client, user):

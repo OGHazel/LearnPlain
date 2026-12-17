@@ -1,4 +1,5 @@
 """Controller-Schicht des Lernmoduls."""
+
 from ninja import Router
 
 from .learn import router as learn

@@ -1,5 +1,6 @@
 """Aussprache-Dienst nur über das Backend: mit Login, Größenlimit und sauberer Meldung, wenn der Dienst fehlt.
 Der Dienst selbst wird hier simuliert (keine Modelle in den Tests)."""
+
 import io
 import urllib.error
 
@@ -18,12 +19,13 @@ def sent(monkeypatch):
     def fake(path, fields, files):
         calls.append({"path": path, "fields": fields, "files": {k: v[1] for k, v in files.items()}})
         return {"ok": True, "path": path}
+
     monkeypatch.setattr(proxy, "_send", fake)
     return calls
 
 
 def upload(client, url, data):
-    return client.post(url, data)   # multipart wie im Browser (FormData), CSRF-Header sitzt im Client
+    return client.post(url, data)  # multipart wie im Browser (FormData), CSRF-Header sitzt im Client
 
 
 def audio(size=len(WAV)):
@@ -47,6 +49,7 @@ def test_pair_and_stt_forward(client, sent):
 
 def test_needs_login(db, sent):
     from django.test import Client
+
     r = Client().post("/api/speech/assess", {"text": "hola", "audio": audio()})
     assert r.status_code == 401 and not sent
 
@@ -64,6 +67,7 @@ def test_long_text_rejected(client, sent):
 def test_service_down_gives_503(client, monkeypatch):
     def down(*_):
         raise urllib.error.URLError("connection refused")
+
     monkeypatch.setattr(proxy, "_send", down)
     r = upload(client, "/api/speech/stt", {"audio": audio()})
     assert r.status_code == 503 and "Sprachdienst" in r.json()["detail"]
@@ -72,6 +76,7 @@ def test_service_down_gives_503(client, monkeypatch):
 def test_service_error_is_passed_on_readably(client, monkeypatch):
     def busy(*_):
         raise proxy.ServiceError(503, "Das Lautmodell lädt noch.")
+
     monkeypatch.setattr(proxy, "_send", busy)
     r = upload(client, "/api/speech/assess", {"text": "hola", "audio": audio()})
     assert r.status_code == 503 and r.json()["detail"] == "Das Lautmodell lädt noch."
@@ -83,6 +88,7 @@ def test_health_reports_availability(client, monkeypatch):
 
     def down(path):
         raise urllib.error.URLError("weg")
+
     monkeypatch.setattr(proxy, "_get", down)
     assert client.get("/api/speech/health").json() == {"available": False, "assess": False, "stt": False}
 
@@ -100,7 +106,8 @@ def test_multipart_really_arrives(monkeypatch):
         def do_POST(self):
             body = self.rfile.read(int(self.headers["Content-Length"]))
             msg = email.parser.BytesParser().parsebytes(
-                f"Content-Type: {self.headers['Content-Type']}\r\n\r\n".encode() + body)
+                f"Content-Type: {self.headers['Content-Type']}\r\n\r\n".encode() + body
+            )
             for part in msg.get_payload():
                 got[part.get_param("name", header="content-disposition")] = part.get_payload(decode=True)
             out = _json.dumps({"ok": True}).encode()
