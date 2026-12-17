@@ -4,6 +4,7 @@ Lektionen verteilt. Jede Lektion wird für sich entschieden: alle gestellten Fra
 bleibt offen und wird geprüft, wenn es dran ist. Der Test lässt sich später mit allen Fragen der noch
 offenen Lektionen wiederholen. Wörter erkannter Lektionen werden nicht angelegt: sie kommen über spätere
 Lektionen und Spiele, sonst blockiert eine Wiederholungslawine den Neustoff."""
+
 from datetime import timedelta
 
 from django.db import transaction
@@ -68,8 +69,9 @@ def is_placed(user) -> bool:
 def skip_lessons(user, lessons: list[dict], day) -> None:
     n = 0
     for lesson in lessons:
-        LessonState.objects.get_or_create(user=user, lesson_id=lesson["id"],
-                                          defaults={"status": LessonState.SKIPPED, "day": day})
+        LessonState.objects.get_or_create(
+            user=user, lesson_id=lesson["id"], defaults={"status": LessonState.SKIPPED, "day": day}
+        )
         for i, _ in enumerate(lesson.get("srs", [])):
             reviews.add_new(user, "rule", f"{lesson['id']}:{i}", reviews.RULE, clock.day_offset(1 + n // RULES_PER_DAY))
             n += 1

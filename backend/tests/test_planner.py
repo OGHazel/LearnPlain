@@ -1,4 +1,5 @@
 """Tagesplan: Lektion, Festigen, Wiederholung, Nachprüfung und Wochenziel."""
+
 from datetime import date, timedelta
 
 import pytest
@@ -36,8 +37,12 @@ def learn(user, lid, on):
 
 
 def make_due(user, n, kind="rule"):
-    ReviewState.objects.bulk_create([ReviewState(user=user, item_kind=kind, item_id=f"X:{i}", skill="rule",
-                                                 due=clock.start_of(clock.today())) for i in range(n)])
+    ReviewState.objects.bulk_create(
+        [
+            ReviewState(user=user, item_kind=kind, item_id=f"X:{i}", skill="rule", due=clock.start_of(clock.today()))
+            for i in range(n)
+        ]
+    )
 
 
 def test_first_lesson_without_warmup(client, placed):
@@ -72,10 +77,12 @@ def test_too_many_due_cards_only_review(client, placed):
 
 
 def test_cards_due_later_today_count_but_tomorrow_not(client, placed):
-    ReviewState.objects.create(user=placed, item_kind="word", item_id="mesa", skill="produce",
-                               due=clock.start_of(MONDAY) + timedelta(hours=23))
-    ReviewState.objects.create(user=placed, item_kind="word", item_id="mesa", skill="recognize",
-                               due=clock.start_of(MONDAY + timedelta(days=1)))
+    ReviewState.objects.create(
+        user=placed, item_kind="word", item_id="mesa", skill="produce", due=clock.start_of(MONDAY) + timedelta(hours=23)
+    )
+    ReviewState.objects.create(
+        user=placed, item_kind="word", item_id="mesa", skill="recognize", due=clock.start_of(MONDAY + timedelta(days=1))
+    )
     t = today(client)
     assert t["plan"]["due"] == 1 and t["due_tomorrow"] == 2
 
@@ -109,10 +116,10 @@ def test_check_not_yet_due(client, placed):
 
 
 def test_week_goal_counts_monday_to_sunday(client, placed, day):
-    DayLog.objects.create(user=placed, day=MONDAY - timedelta(days=1))   # Sonntag der Vorwoche
+    DayLog.objects.create(user=placed, day=MONDAY - timedelta(days=1))  # Sonntag der Vorwoche
     DayLog.objects.create(user=placed, day=MONDAY)
     DayLog.objects.create(user=placed, day=MONDAY + timedelta(days=2))
-    day["d"] = MONDAY + timedelta(days=3)                                  # Donnerstag
+    day["d"] = MONDAY + timedelta(days=3)  # Donnerstag
     w = today(client)["week"]
     assert w["goal"] == 5 and w["count"] == 2
     assert [d["learned"] for d in w["days"]] == [True, False, True, False, False, False, False]

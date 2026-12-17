@@ -1,5 +1,6 @@
 """Tempo-Runde: 45 Sekunden schnelle Auswahl-Aufgaben aus gelernten Lektionen. Die Zeit misst der Client,
 die Lösungen bleiben auf dem Server; Ergebnis als richtige Antworten pro Minute."""
+
 import random
 
 from django.db import transaction

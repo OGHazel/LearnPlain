@@ -1,4 +1,5 @@
 """Anmelden, Abmelden, Passwort über Einladungslink setzen."""
+
 from django.contrib.auth import authenticate, login, logout
 from django.contrib.auth.password_validation import validate_password
 from django.core.exceptions import ValidationError
@@ -22,7 +23,7 @@ def csrf_token(request) -> str:
 def sign_in(request, username: str, password: str) -> dict:
     if lockout.is_locked(username):
         raise TooManyAttempts("Zu viele Fehlversuche. Bitte in 15 Minuten erneut versuchen.")
-    user = authenticate(request, username=username, password=password)   # zählt Fehlversuche
+    user = authenticate(request, username=username, password=password)  # zählt Fehlversuche
     if not user:
         raise AuthError("Benutzername oder Passwort falsch")
     login(request, user)

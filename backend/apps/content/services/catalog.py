@@ -4,6 +4,7 @@ Inhalte ändern sich nur beim Import. Nach dem ersten Zugriff liegen sie im Spei
 der Cache-Schlüssel enthält die Importversion, ein neuer Import macht ihn ungültig.
 Rückgabewerte sind einfache Dicts, damit andere Module keine Models brauchen.
 """
+
 import unicodedata
 from functools import lru_cache
 
@@ -42,12 +43,28 @@ def _clusters(ver: int) -> list:
     playable = set(settings.PLAYABLE_GAMES)
     out = []
     for c in Cluster.objects.prefetch_related("slots__game"):
-        out.append({
-            "id": c.id, "level": c.level, "title": c.title, "blocks": c.blocks, "scenarios": c.scenarios,
-            "word_count": c.words.count(),
-            "slots": [{"id": s.id, "game": s.game_id, "name": s.game.name, "focus": s.focus, "tiers": s.tiers,
-                       "auto": s.game.auto, "ready": s.game_id in playable and bool(s.pool)} for s in c.slots.all()],
-        })
+        out.append(
+            {
+                "id": c.id,
+                "level": c.level,
+                "title": c.title,
+                "blocks": c.blocks,
+                "scenarios": c.scenarios,
+                "word_count": c.words.count(),
+                "slots": [
+                    {
+                        "id": s.id,
+                        "game": s.game_id,
+                        "name": s.game.name,
+                        "focus": s.focus,
+                        "tiers": s.tiers,
+                        "auto": s.game.auto,
+                        "ready": s.game_id in playable and bool(s.pool),
+                    }
+                    for s in c.slots.all()
+                ],
+            }
+        )
     return out
 
 
@@ -55,7 +72,13 @@ def _clusters(ver: int) -> list:
 def _lessons(ver: int) -> dict:
     out = {"lesson": [], "check": {}, "placement": [p.data for p in PlacementItem.objects.all()]}
     for L in Lesson.objects.all():
-        d = {**L.data, "id": L.id, "cluster": L.cluster_id, "block": L.block, "seq": L.order}   # seq: Kursreihenfolge ("order" sind Satzbau-Aufgaben)
+        d = {
+            **L.data,
+            "id": L.id,
+            "cluster": L.cluster_id,
+            "block": L.block,
+            "seq": L.order,
+        }  # seq: Kursreihenfolge ("order" sind Satzbau-Aufgaben)
         if L.kind == "check":
             out["check"][L.id] = d
         else:
@@ -75,8 +98,10 @@ def lesson(lid: str) -> dict | None:
 @lru_cache(maxsize=4)
 def _scenarios(ver: int) -> list:
     levels = {c.id: c.level for c in Cluster.objects.all()}
-    return [{**sc.data, "id": sc.id, "cluster": sc.cluster_id, "level": levels.get(sc.cluster_id, ""), "seq": sc.order}
-            for sc in Scenario.objects.all()]
+    return [
+        {**sc.data, "id": sc.id, "cluster": sc.cluster_id, "level": levels.get(sc.cluster_id, ""), "seq": sc.order}
+        for sc in Scenario.objects.all()
+    ]
 
 
 def scenarios() -> list:
@@ -146,8 +171,11 @@ def search(q: str, limit: int = 20) -> list[str]:
     ids = list(_forms(ver).get(q, [])) + list(_forms_plain(ver).get(_plain(q), []))
     if len(ids) < limit:
         p = _plain(q)
-        ids += [w["id"] for w in _words(ver).values() if _plain(w["es"]).split(" ")[-1].startswith(p)
-                or _plain(w["es"]).startswith(p)]
+        ids += [
+            w["id"]
+            for w in _words(ver).values()
+            if _plain(w["es"]).split(" ")[-1].startswith(p) or _plain(w["es"]).startswith(p)
+        ]
     return list(dict.fromkeys(ids))[:limit]
 
 
@@ -172,5 +200,14 @@ def slot(slot_id: int) -> dict | None:
     s = GameSlot.objects.select_related("game").filter(id=slot_id).first()
     if not s:
         return None
-    return {"id": s.id, "cluster_id": s.cluster_id, "game": s.game_id, "name": s.game.name, "focus": s.focus,
-            "tiers": s.tiers, "params": s.params, "pool": s.pool, "extra": s.extra}
+    return {
+        "id": s.id,
+        "cluster_id": s.cluster_id,
+        "game": s.game_id,
+        "name": s.game.name,
+        "focus": s.focus,
+        "tiers": s.tiers,
+        "params": s.params,
+        "pool": s.pool,
+        "extra": s.extra,
+    }

@@ -2,6 +2,7 @@
 
 Bewusst klein gehalten; kann später durch FSRS ersetzt werden, ohne die Schnittstelle zu ändern.
 """
+
 from datetime import timedelta
 
 from django.utils import timezone

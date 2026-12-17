@@ -1,4 +1,5 @@
 """Tagessitzung: starten oder fortsetzen, ansehen, Antwort geben."""
+
 import urllib.error
 
 from ninja import File, Form, Router, UploadedFile
@@ -14,7 +15,9 @@ router = Router(tags=["learning"])
 def start(request, data: StartIn | None = None):
     data = data or StartIn()
     try:
-        return sessions.public(sessions.start(request.user, data.kind, data.scenario, data.code, data.speak, data.lesson))
+        return sessions.public(
+            sessions.start(request.user, data.kind, data.scenario, data.code, data.speak, data.lesson)
+        )
     except LookupError as ex:
         raise HttpError(404, "Nicht gefunden.") from ex
     except ValueError as ex:
@@ -51,6 +54,7 @@ def answer(request, sid: int, data: AnswerIn):
 def speech_answer(request, sid: int, index: Form[int], audio: File[UploadedFile]):
     """Aufnahme zu Papagei, Minimalpaar oder Wort sagen; bewertet auf dem Server über den Aussprache-Dienst."""
     from apps.speech.services import proxy
+
     try:
         return sessions.answer_speech(request.user, sid, index, audio)
     except LookupError as ex:

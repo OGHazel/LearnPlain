@@ -1,4 +1,5 @@
 """Zentrale API. Jedes Modul bringt seine Controller als Router mit; hier werden sie nur eingehängt."""
+
 from ninja import NinjaAPI
 from ninja.security import django_auth
 

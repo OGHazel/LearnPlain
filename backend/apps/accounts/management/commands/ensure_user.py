@@ -7,6 +7,7 @@ noch kein Passwort hat, steht bei jedem Start ein frischer Link im Log.
 Neuen Link erzwingen (z. B. Passwort vergessen):
     docker compose exec backend python manage.py ensure_user --link
 """
+
 import os
 
 from django.contrib.auth import get_user_model
@@ -19,8 +20,9 @@ class Command(BaseCommand):
     help = "Admin-Konto ohne Passwort anlegen und Einmal-Link zum Passwortsetzen ausgeben"
 
     def add_arguments(self, parser):
-        parser.add_argument("--link", action="store_true",
-                            help="Auch dann einen Link ausgeben, wenn schon ein Passwort gesetzt ist")
+        parser.add_argument(
+            "--link", action="store_true", help="Auch dann einen Link ausgeben, wenn schon ein Passwort gesetzt ist"
+        )
 
     def handle(self, *args, link=False, **opts):
         name = os.environ.get("APP_USER") or "admin"
@@ -41,4 +43,5 @@ class Command(BaseCommand):
             "\n==== Einladungslink für das Admin-Konto ====\n"
             f"{invitations.password_link(user)}\n"
             f"Benutzername: {name}. Gilt 1 Stunde und nur bis das Passwort gesetzt ist.\n"
-            "============================================\n")
+            "============================================\n"
+        )

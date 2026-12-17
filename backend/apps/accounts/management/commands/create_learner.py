@@ -6,6 +6,7 @@
 Passwörter werden nie als Argument übergeben (sie landen sonst in der Shell-History und in
 der Prozessliste) und nur als Argon2-Hash gespeichert.
 """
+
 from getpass import getpass
 
 from django.contrib.auth import get_user_model

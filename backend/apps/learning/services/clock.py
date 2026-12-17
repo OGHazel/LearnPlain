@@ -1,5 +1,6 @@
 """Heute und jetzt an einer Stelle, damit Tests die Zeit steuern können.
 Ein Lerntag ist der Kalendertag in settings.TIME_ZONE (Europe/Berlin)."""
+
 from contextlib import contextmanager
 from contextvars import ContextVar
 from datetime import date, datetime, time, timedelta

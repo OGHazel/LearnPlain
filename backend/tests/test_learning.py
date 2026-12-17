@@ -11,12 +11,21 @@ from .conftest import post
 
 def test_srs_schedule():
     class S:  # minimaler Zustand ohne Datenbank
-        reps = lapses = 0; interval = 0.0; ease = 2.5; due = None; last_grade = None
+        reps = lapses = 0
+        interval = 0.0
+        ease = 2.5
+        due = None
+        last_grade = None
+
     s, now = S(), timezone.now()
-    schedule(s, 2, now); assert s.interval == 1
-    schedule(s, 2, now); assert s.interval == 3
-    schedule(s, 2, now); assert s.interval == 7.5
-    schedule(s, 0, now); assert s.interval == 0 and s.lapses == 1 and s.due - now == timedelta(minutes=10)
+    schedule(s, 2, now)
+    assert s.interval == 1
+    schedule(s, 2, now)
+    assert s.interval == 3
+    schedule(s, 2, now)
+    assert s.interval == 7.5
+    schedule(s, 0, now)
+    assert s.interval == 0 and s.lapses == 1 and s.due - now == timedelta(minutes=10)
 
 
 def test_review_endpoint(client):

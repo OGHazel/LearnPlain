@@ -1,4 +1,5 @@
 """Wörter im Vokabelheft: getrennt geplant für Erkennen und Selbst-Sagen."""
+
 import re
 from collections import Counter
 from datetime import timedelta
@@ -14,13 +15,29 @@ def task_item(wid: str) -> dict | None:
     w = catalog.words().get(wid)
     if not w:
         return None
-    return {"id": wid, "es": w["es"], "de": w["de"], "wt": w["wt"], "emoji": w["emoji"], "a": [w["es"]], "accent": w["es"]}
+    return {
+        "id": wid,
+        "es": w["es"],
+        "de": w["de"],
+        "wt": w["wt"],
+        "emoji": w["emoji"],
+        "a": [w["es"]],
+        "accent": w["es"],
+    }
 
 
 def intro_item(wid: str) -> dict:
     w = catalog.words()[wid]
-    return {"id": wid, "es": w["es"], "de": w["de"], "wt": w["wt"], "emoji": w["emoji"], "mn": w["mn"],
-            "ex": [w["ex_es"], w["ex_de"]], "audio": audio.url("word", wid)}
+    return {
+        "id": wid,
+        "es": w["es"],
+        "de": w["de"],
+        "wt": w["wt"],
+        "emoji": w["emoji"],
+        "mn": w["mn"],
+        "ex": [w["ex_es"], w["ex_de"]],
+        "audio": audio.url("word", wid),
+    }
 
 
 def mc_item(wid: str, pool: list[str], rng) -> dict:
@@ -30,7 +47,11 @@ def mc_item(wid: str, pool: list[str], rng) -> dict:
     right = w["de"][0]
     # Ablenker zuerst aus den Wörtern derselben Sitzung (gleiche Wortart), sonst aus demselben Cluster
     same = [words[i]["de"][0] for i in pool if i != wid and i in words and words[i]["wt"] == w["wt"]]
-    rest = [x["de"][0] for x in words.values() if x["cluster_id"] == w["cluster_id"] and x["wt"] == w["wt"] and x["kind"] == "core"]
+    rest = [
+        x["de"][0]
+        for x in words.values()
+        if x["cluster_id"] == w["cluster_id"] and x["wt"] == w["wt"] and x["kind"] == "core"
+    ]
     distract = [d for d in dict.fromkeys(same) if d != right]
     distract = rng.sample(distract, min(2, len(distract)))
     if len(distract) < 2:
@@ -41,7 +62,7 @@ def mc_item(wid: str, pool: list[str], rng) -> dict:
     return {"id": wid, "es": w["es"], "emoji": w["emoji"], "o": opts, "a": opts.index(right)}
 
 
-SYN_MIN_REPS = 2   # Synonym erst, wenn das Wort selbst schon zweimal sicher gesagt wurde
+SYN_MIN_REPS = 2  # Synonym erst, wenn das Wort selbst schon zweimal sicher gesagt wurde
 
 
 def syn_item(wid: str) -> dict | None:
@@ -56,8 +77,9 @@ def syn_item(wid: str) -> dict | None:
 
 def syn_candidates(user) -> list[str]:
     words = catalog.words()
-    ids = ReviewState.objects.filter(user=user, item_kind="word", skill=reviews.PRODUCE,
-                                     reps__gte=SYN_MIN_REPS).values_list("item_id", flat=True)
+    ids = ReviewState.objects.filter(
+        user=user, item_kind="word", skill=reviews.PRODUCE, reps__gte=SYN_MIN_REPS
+    ).values_list("item_id", flat=True)
     return sorted(i for i in ids if words.get(i, {}).get("extra", {}).get("syn"))
 
 
@@ -66,16 +88,28 @@ def notebook(user, wt: str | None = None, q: str | None = None) -> list[dict]:
     words = catalog.words()
     per: dict[str, dict] = {}
     for st in ReviewState.objects.filter(user=user, item_kind="word").order_by("item_id"):
-        per.setdefault(st.item_id, {})[st.skill] = {"interval": st.interval, "reps": st.reps,
-                                                   "due": clock.local_date(st.due).isoformat()}
+        per.setdefault(st.item_id, {})[st.skill] = {
+            "interval": st.interval,
+            "reps": st.reps,
+            "due": clock.local_date(st.due).isoformat(),
+        }
     allowed = set(catalog.search(q, limit=500)) if q else None
     out = []
     for wid, skills in per.items():
         w = words.get(wid)
         if not w or (wt and w["wt"] != wt) or (allowed is not None and wid not in allowed):
             continue
-        out.append({"id": wid, "es": w["es"], "de": w["de"], "wt": w["wt"], "emoji": w["emoji"],
-                    "recognize": skills.get(reviews.RECOGNIZE), "produce": skills.get(reviews.PRODUCE)})
+        out.append(
+            {
+                "id": wid,
+                "es": w["es"],
+                "de": w["de"],
+                "wt": w["wt"],
+                "emoji": w["emoji"],
+                "recognize": skills.get(reviews.RECOGNIZE),
+                "produce": skills.get(reviews.PRODUCE),
+            }
+        )
     return sorted(out, key=lambda x: x["es"].split(" ")[-1])
 
 

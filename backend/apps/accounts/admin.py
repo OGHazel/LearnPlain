@@ -11,6 +11,7 @@ admin.site.unregister(User)
 
 class LearnerCreationForm(forms.ModelForm):
     """Neues Konto ohne Passwort: der Nutzer setzt es selbst über den Einladungslink."""
+
     send_invite = forms.BooleanField(label="Einladung per E-Mail senden", required=False, initial=True)
 
     class Meta:
@@ -47,8 +48,11 @@ class UserAdmin(BaseUserAdmin):
         if invitations.smtp_configured() and user.email:
             self.message_user(request, f"Link an {user.email} geschickt.")
         else:
-            self.message_user(request, f"Kein SMTP eingerichtet. Link für {user.username} (7 Tage gültig): {link}",
-                              level=messages.WARNING)
+            self.message_user(
+                request,
+                f"Kein SMTP eingerichtet. Link für {user.username} (7 Tage gültig): {link}",
+                level=messages.WARNING,
+            )
 
     def save_model(self, request, obj, form, change):
         super().save_model(request, obj, form, change)

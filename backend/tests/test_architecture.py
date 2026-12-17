@@ -7,6 +7,7 @@ Regeln (Details in ARCHITECTURE.md):
   services/     nutzen eigene models; andere Module nur über deren services
   alles außer services/, admin.py, migrations/ fasst keine models anderer Module an
 """
+
 import ast
 from pathlib import Path
 

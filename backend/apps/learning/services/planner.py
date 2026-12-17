@@ -1,4 +1,5 @@
 """Tagesplan: was heute dran ist (Vorbild: planToday im Prototyp)."""
+
 from datetime import timedelta
 
 from apps.content.services import catalog
@@ -6,12 +7,17 @@ from apps.content.services import catalog
 from ..models import DayLog, LearnerProfile, LessonState
 from . import clock, reviews, scenarios, vocab
 
-MAX_DUE_FOR_NEW = 45     # mehr fällige Karten: heute kein neuer Stoff …
+MAX_DUE_FOR_NEW = 45  # mehr fällige Karten: heute kein neuer Stoff …
 MAX_DAYS_WITHOUT_NEW = 3  # … außer die letzte neue Lektion ist so lange her: dann trotzdem Neues
 NEW_WORDS_PER_DAY = 8
 WEEK_GOAL = 5
-CHAPTERS = {"lesson": ["neu", "practice", "apply"], "consolidate": ["practice", "apply"],
-            "review": ["practice", "apply"], "check": ["check"], "entry": ["check"]}
+CHAPTERS = {
+    "lesson": ["neu", "practice", "apply"],
+    "consolidate": ["practice", "apply"],
+    "review": ["practice", "apply"],
+    "check": ["check"],
+    "entry": ["check"],
+}
 
 
 def next_lesson(user) -> dict | None:
@@ -23,16 +29,28 @@ def lessons_with_status(user) -> list[dict]:
     """Alle Lektionen für die Karte: learned, skipped, next (heute bzw. als Nächstes) oder open."""
     states = dict(LessonState.objects.filter(user=user).values_list("lesson_id", "status"))
     nxt = next_lesson(user)
-    return [{"id": L["id"], "title": L["title"], "emoji": L.get("emoji", ""), "cluster": L["cluster"],
-             "block": L["block"], "can": L.get("can", ""),
-             "status": states.get(L["id"]) or ("next" if nxt and L["id"] == nxt["id"] else "open")}
-            for L in catalog.lessons()]
+    return [
+        {
+            "id": L["id"],
+            "title": L["title"],
+            "emoji": L.get("emoji", ""),
+            "cluster": L["cluster"],
+            "block": L["block"],
+            "can": L.get("can", ""),
+            "status": states.get(L["id"]) or ("next" if nxt and L["id"] == nxt["id"] else "open"),
+        }
+        for L in catalog.lessons()
+    ]
 
 
 def days_since_new(user, profile) -> int:
     """Tage seit der letzten wirklich gelernten Lektion (eingestufte zählen nicht), sonst seit der Einstufung."""
-    last = (LessonState.objects.filter(user=user, status=LessonState.LEARNED).order_by("-day")
-            .values_list("day", flat=True).first()) or profile.placed_on
+    last = (
+        LessonState.objects.filter(user=user, status=LessonState.LEARNED)
+        .order_by("-day")
+        .values_list("day", flat=True)
+        .first()
+    ) or profile.placed_on
     return (clock.today() - last).days
 
 
@@ -54,19 +72,29 @@ def plan(user, profile) -> dict:
     if kind == "check" and lesson is None:
         kind = "review"
     if kind == "lesson" and profile.tested is not None and lesson["id"] not in profile.tested:
-        kind = "entry"   # nie geprüft: erst kurz testen, ob die Lektion schon sitzt
-    new_words = min(NEW_WORDS_PER_DAY, len(vocab.pending_words(user, lesson, catalog.lessons()))) if kind == "lesson" else 0
+        kind = "entry"  # nie geprüft: erst kurz testen, ob die Lektion schon sitzt
+    new_words = (
+        min(NEW_WORDS_PER_DAY, len(vocab.pending_words(user, lesson, catalog.lessons()))) if kind == "lesson" else 0
+    )
     label = {
         "lesson": lambda: f"{lesson.get('emoji', '')} {lesson['title']} · {new_words} neue Wörter",
         "consolidate": lambda: f"🔧 Festigen: {lesson['title']}",
         "check": lambda: f"🎯 {lesson['title']}",
         "entry": lambda: f"🔎 Kurzer Check: {lesson['title']} – kannst du das schon?",
-        "review": lambda: "🔁 Viele Wiederholungen – heute kein neuer Stoff" if due > MAX_DUE_FOR_NEW
-        else "🔁 Wiederholen und festigen",
+        "review": lambda: (
+            "🔁 Viele Wiederholungen – heute kein neuer Stoff"
+            if due > MAX_DUE_FOR_NEW
+            else "🔁 Wiederholen und festigen"
+        ),
     }[kind]()
-    return {"kind": kind, "label": label.strip(), "due": due, "new_words": new_words,
-            "chapters": (["warm"] if due and kind != "entry" else []) + CHAPTERS[kind],
-            "lesson": {"id": lesson["id"], "title": lesson["title"], "emoji": lesson.get("emoji", "")} if lesson else None}
+    return {
+        "kind": kind,
+        "label": label.strip(),
+        "due": due,
+        "new_words": new_words,
+        "chapters": (["warm"] if due and kind != "entry" else []) + CHAPTERS[kind],
+        "lesson": {"id": lesson["id"], "title": lesson["title"], "emoji": lesson.get("emoji", "")} if lesson else None,
+    }
 
 
 def week(user) -> dict:
@@ -74,8 +102,11 @@ def week(user) -> dict:
     monday = t - timedelta(days=t.weekday())
     days = [monday + timedelta(days=k) for k in range(7)]
     learned = set(DayLog.objects.filter(user=user, day__in=days).values_list("day", flat=True))
-    return {"goal": WEEK_GOAL, "count": len(learned),
-            "days": [{"date": d.isoformat(), "learned": d in learned, "today": d == t} for d in days]}
+    return {
+        "goal": WEEK_GOAL,
+        "count": len(learned),
+        "days": [{"date": d.isoformat(), "learned": d in learned, "today": d == t} for d in days],
+    }
 
 
 def today(user) -> dict:

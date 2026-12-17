@@ -1,5 +1,6 @@
 """Einstiegs-Check: Lektionen, zu denen in der Einstufung keine Frage kam, werden geprüft, wenn sie
 dran sind. 4 von 5 richtig = erkannt und übersprungen, sonst wird die Lektion normal gelernt."""
+
 from datetime import date
 
 import pytest
@@ -80,7 +81,7 @@ def test_three_of_five_means_learning_the_lesson(client, placed_two):
     assert not LessonState.objects.filter(user=placed_two, lesson_id="L03").exists()
     p = plan(client)
     assert p["kind"] == "lesson" and p["lesson"]["id"] == "L03"
-    s = post(client, "/api/learning/sessions").json()   # gleicher Tag: Lektion startet trotzdem
+    s = post(client, "/api/learning/sessions").json()  # gleicher Tag: Lektion startet trotzdem
     assert s["kind"] == "lesson" and s["lesson"]["id"] == "L03"
 
 

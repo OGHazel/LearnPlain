@@ -1,4 +1,5 @@
 """Inhalte aus dem content-Ordner importieren (Logik: services.importer)."""
+
 from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
 
@@ -16,6 +17,9 @@ class Command(BaseCommand):
             s = import_all(opts["dir"], warn=self.stderr.write)
         except ImportError_ as ex:
             raise CommandError(str(ex)) from ex
-        self.stdout.write(self.style.SUCCESS(
-            f"Import fertig: {s['clusters']} Cluster, {s['words']} Wörter, {s['texts']} Texte, "
-            f"{s['puzzles']} Puzzles, {s['slots']} Spiele, {s['lessons']} Lektionen"))
+        self.stdout.write(
+            self.style.SUCCESS(
+                f"Import fertig: {s['clusters']} Cluster, {s['words']} Wörter, {s['texts']} Texte, "
+                f"{s['puzzles']} Puzzles, {s['slots']} Spiele, {s['lessons']} Lektionen"
+            )
+        )

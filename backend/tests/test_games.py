@@ -6,8 +6,10 @@ from apps.learning.models import ReviewState
 from .conftest import post
 
 
-@pytest.mark.parametrize("game,cluster", [("artikel_swipe", "A1-K1"), ("ff_falle", "A1-K3"),
-                                          ("satzpuzzle", "A1-K3"), ("satzpuzzle", "C1-K17")])
+@pytest.mark.parametrize(
+    "game,cluster",
+    [("artikel_swipe", "A1-K1"), ("ff_falle", "A1-K3"), ("satzpuzzle", "A1-K3"), ("satzpuzzle", "C1-K17")],
+)
 def test_round_and_finish(client, game, cluster):
     slot = GameSlot.objects.filter(game_id=game, cluster_id=cluster).first()
     r = post(client, f"/api/games/slots/{slot.id}/round?tier={slot.tiers[0]}").json()
@@ -44,24 +46,32 @@ def test_progress_cache_updates(client):
     before = client.get("/api/progress/summary").json()
     slot = GameSlot.objects.filter(game_id="artikel_swipe", cluster_id="A1-K1").first()
     r = post(client, f"/api/games/slots/{slot.id}/round?tier=1").json()
-    post(client, f"/api/games/sessions/{r['session_id']}/finish", {"attempts": [{"item_id": r["items"][0]["id"], "correct": True}]})
+    post(
+        client,
+        f"/api/games/sessions/{r['session_id']}/finish",
+        {"attempts": [{"item_id": r["items"][0]["id"], "correct": True}]},
+    )
     after = client.get("/api/progress/summary").json()
-    a1 = lambda s: next(c for c in s["clusters"] if c["id"] == "A1-K1")   # noqa: E731
+    a1 = lambda s: next(c for c in s["clusters"] if c["id"] == "A1-K1")  # noqa: E731
     assert a1(after)["rounds"] == a1(before)["rounds"] + 1
 
 
 # ---------- Regressionen aus dem Review von PR #1 ----------
+
 
 def new_round(client, game="artikel_swipe", cluster="A1-K1"):
     slot = GameSlot.objects.filter(game_id=game, cluster_id=cluster).first()
     return post(client, f"/api/games/slots/{slot.id}/round?tier=1").json()
 
 
-@pytest.mark.parametrize("attempt", [
-    {"item_id": "erfunden-1", "correct": True},          # nicht in der Runde ausgeliefert
-    {"item_id": "x" * 200, "correct": True},             # zu lang
-    {"item_id": "mesa", "correct": True, "ms": -5},       # negative Zeit
-])
+@pytest.mark.parametrize(
+    "attempt",
+    [
+        {"item_id": "erfunden-1", "correct": True},  # nicht in der Runde ausgeliefert
+        {"item_id": "x" * 200, "correct": True},  # zu lang
+        {"item_id": "mesa", "correct": True, "ms": -5},  # negative Zeit
+    ],
+)
 def test_finish_rejects_foreign_or_invalid_attempts(client, attempt):
     r = new_round(client)
     res = post(client, f"/api/games/sessions/{r['session_id']}/finish", {"attempts": [attempt]})
@@ -83,14 +93,18 @@ def test_finish_twice_counts_once(client):
     assert post(client, url, {"attempts": attempts}).status_code == 200
     assert post(client, url, {"attempts": attempts}).status_code == 200
     from apps.games.models import Attempt
+
     assert Attempt.objects.count() == 3
     assert all(s.reps == 1 for s in ReviewState.objects.all())
 
 
-@pytest.mark.parametrize("body", [
-    {"item_kind": "k" * 40, "item_id": "mesa", "grade": 2},
-    {"item_kind": "word", "item_id": "x" * 200, "grade": 2},
-    {"item_kind": "word", "item_id": "mesa", "grade": 9},
-])
+@pytest.mark.parametrize(
+    "body",
+    [
+        {"item_kind": "k" * 40, "item_id": "mesa", "grade": 2},
+        {"item_kind": "word", "item_id": "x" * 200, "grade": 2},
+        {"item_kind": "word", "item_id": "mesa", "grade": 9},
+    ],
+)
 def test_review_endpoint_validates_input(client, body):
     assert post(client, "/api/learning/review", body).status_code == 422

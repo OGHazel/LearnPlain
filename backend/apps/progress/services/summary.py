@@ -1,5 +1,6 @@
 """Fortschritt pro Cluster. Liegt im Postgres-Cache; der Schlüssel enthält den letzten
 Lernstand und die letzte Runde, wird also automatisch ungültig, sobald sich etwas ändert."""
+
 from django.core.cache import cache
 
 from apps.content.services import catalog
@@ -26,8 +27,17 @@ def summary(user) -> dict:
         d["seen"] += 1
         d["mastered"] += reviews.is_mastered(interval)
     rounds = sessions.rounds_per_cluster(user)
-    out = {"due": reviews.due_count(user), "clusters": [
-        {"id": c["id"], "words": c["word_count"], **per.get(c["id"], {"seen": 0, "mastered": 0}),
-         "rounds": rounds.get(c["id"], 0)} for c in catalog.clusters()]}
+    out = {
+        "due": reviews.due_count(user),
+        "clusters": [
+            {
+                "id": c["id"],
+                "words": c["word_count"],
+                **per.get(c["id"], {"seen": 0, "mastered": 0}),
+                "rounds": rounds.get(c["id"], 0),
+            }
+            for c in catalog.clusters()
+        ],
+    }
     cache.set(key, out, 3600)
     return out

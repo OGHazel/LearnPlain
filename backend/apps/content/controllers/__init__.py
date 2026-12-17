@@ -1,5 +1,6 @@
 """Controller-Schicht: nimmt HTTP-Anfragen an, ruft Services auf, gibt Schemas zurück.
 Kein Datenbankzugriff hier."""
+
 from ninja import Router
 
 from .clusters import router as clusters_router

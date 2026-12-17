@@ -30,6 +30,7 @@ Erkennungsmuster gelten für ganze Wörter: der Builder schreibt jedes Muster al
 Ausgabe stabil bleibt); im YAML steht die richtige Option der Übersicht halber vorne. Die Wortliste der Einheit
 „Wörter“ entsteht automatisch: Wörter mit diesem Szenario, die im Szenario vorkommen, zuerst.
 """
+
 import json
 import random
 import re
@@ -51,7 +52,7 @@ def norm(s: str) -> str:
 def split(s, n):
     parts = [p.strip() for p in str(s).split(" | ")]
     if len(parts) > n:
-        raise SystemExit(f"zu viele Felder (\" | \" im Text?): {s}")
+        raise SystemExit(f'zu viele Felder (" | " im Text?): {s}')
     return parts + [""] * (n - len(parts))
 
 
@@ -126,8 +127,13 @@ def step(x, partner, key):
         rng_for(key).shuffle(opts)
         return {"you": "choice", "q": x["choice"], "o": opts, "o_de": bool(x.get("de"))}
     if "type" in x:
-        return {"you": "type", "q": x["type"], "acc": [word_rx(r) for r in x.get("acc", [])],
-                "model": x["model"], "hint": x.get("hint", "")}
+        return {
+            "you": "type",
+            "q": x["type"],
+            "acc": [word_rx(r) for r in x.get("acc", [])],
+            "model": x["model"],
+            "hint": x.get("hint", ""),
+        }
     raise ValueError(f"unbekannter Schritt: {x}")
 
 
@@ -140,10 +146,12 @@ def words_for(cl, n, texts):
         if p.exists():
             pool += [w for w in json.load(open(p, encoding="utf-8")) if n in w.get("scen", [])]
     blob = " " + norm(" ".join(texts)) + " "
+
     def used(w):
         core = norm(re.sub(r"\([^)]*\)", "", w["es"]))
         core = re.sub(r"^(el|la|los|las) ", "", core)
         return f" {core} " in blob
+
     # zuerst Wörter, die im Szenario vorkommen; davon die spezifischen (wenige Szenarien) vorne
     pool.sort(key=lambda w: (not used(w), len(w.get("scen", [])), w.get("kind") != "core"))
     return [w["id"] for w in pool[:10]]
@@ -151,8 +159,12 @@ def words_for(cl, n, texts):
 
 def build(cl):
     src = yaml.safe_load(open(ROOT / cl / "scenarios.yaml", encoding="utf-8"))
-    titles = {s["n"]: s["title"] for c in json.load(open(ROOT / "clusters.json", encoding="utf-8"))["clusters"]
-              if c["id"] == cl for s in c["scenarios"]}
+    titles = {
+        s["n"]: s["title"]
+        for c in json.load(open(ROOT / "clusters.json", encoding="utf-8"))["clusters"]
+        if c["id"] == cl
+        for s in c["scenarios"]
+    }
     names = names_until(cl)
     out = []
     for sc in src["scenarios"]:
@@ -161,25 +173,43 @@ def build(cl):
             raise SystemExit(f"{cl}: Szenario {n} gehört nicht zu diesem Cluster")
         pr = sc.get("practice", {})
         sid = f"{cl}-S{n}"
-        practice = {"choice": [item_choice(x, f"{sid}-p{i}") for i, x in enumerate(pr.get("choice", []))],
-                    "type": [item_type(x) for x in pr.get("type", [])],
-                    "order": [item_order(x, names) for x in pr.get("order", [])]}
+        practice = {
+            "choice": [item_choice(x, f"{sid}-p{i}") for i, x in enumerate(pr.get("choice", []))],
+            "type": [item_type(x) for x in pr.get("type", [])],
+            "order": [item_order(x, names) for x in pr.get("order", [])],
+        }
         role = [step(x, partner, f"{sid}-r{i}") for i, x in enumerate(sc.get("role", []))]
         test = [step(x, partner, f"{sid}-t{i}") for i, x in enumerate(sc.get("test", []))]
-        texts = [s.get("es", "") for s in role + test] + [s.get("model", "") for s in role + test] + \
-                [i["s"] for i in practice["choice"] + practice["type"]] + [i["es"] for i in practice["order"]]
-        out.append({
-            "id": f"{cl}-S{n}", "n": n, "slug": sc["slug"], "cluster": cl, "title": titles[n],
-            "emoji": sc.get("emoji", ""), "can": sc["can"], "partner": partner,
-            "units": [
-                {"kind": "words", "title": "Wörter", "words": words_for(cl, n, texts)},
-                {"kind": "practice", "title": sc.get("practice_title", "Sprachmittel"), **practice},
-                {"kind": "role", "title": "Rollenspiel", "test": False, "steps": role},
-                {"kind": "role", "title": "Generalprobe – ohne Hilfen", "test": True, "steps": test},
-            ],
-        })
-    json.dump({"cl": cl, "scenarios": out}, open(ROOT / cl / "scenarios.json", "w", encoding="utf-8"),
-              ensure_ascii=False, indent=1)
+        texts = (
+            [s.get("es", "") for s in role + test]
+            + [s.get("model", "") for s in role + test]
+            + [i["s"] for i in practice["choice"] + practice["type"]]
+            + [i["es"] for i in practice["order"]]
+        )
+        out.append(
+            {
+                "id": f"{cl}-S{n}",
+                "n": n,
+                "slug": sc["slug"],
+                "cluster": cl,
+                "title": titles[n],
+                "emoji": sc.get("emoji", ""),
+                "can": sc["can"],
+                "partner": partner,
+                "units": [
+                    {"kind": "words", "title": "Wörter", "words": words_for(cl, n, texts)},
+                    {"kind": "practice", "title": sc.get("practice_title", "Sprachmittel"), **practice},
+                    {"kind": "role", "title": "Rollenspiel", "test": False, "steps": role},
+                    {"kind": "role", "title": "Generalprobe – ohne Hilfen", "test": True, "steps": test},
+                ],
+            }
+        )
+    json.dump(
+        {"cl": cl, "scenarios": out},
+        open(ROOT / cl / "scenarios.json", "w", encoding="utf-8"),
+        ensure_ascii=False,
+        indent=1,
+    )
     print(f"{cl}: {len(out)} Szenarien")
 
 

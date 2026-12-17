@@ -14,7 +14,9 @@ def test_login_required(db):
 
 def test_wrong_password(db):
     get_user_model().objects.create_user("max", password="geheim")
-    r = Client().post("/api/auth/login", json.dumps({"username": "max", "password": "x"}), content_type="application/json")
+    r = Client().post(
+        "/api/auth/login", json.dumps({"username": "max", "password": "x"}), content_type="application/json"
+    )
     assert r.status_code == 401
 
 
@@ -38,6 +40,6 @@ def test_render_audio_dummy(client, tmp_path, settings):
     settings.AUDIO_DIR = tmp_path
     call_command("render_audio", engine="dummy", only="word", limit=5, verbosity=0)
     assert len(list(tmp_path.glob("*/*"))) == 5 and AudioClip.objects.count() == 5
-    call_command("render_audio", engine="dummy", only="word", limit=5, verbosity=0)   # zweiter Lauf: nur Neues
+    call_command("render_audio", engine="dummy", only="word", limit=5, verbosity=0)  # zweiter Lauf: nur Neues
     assert len(list(tmp_path.glob("*/*"))) == 10
     assert audio.url("word", AudioClip.objects.first().item_id).startswith("/audio/")

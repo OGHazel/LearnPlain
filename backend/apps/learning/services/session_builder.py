@@ -3,6 +3,7 @@
 Kapitel: warm (fällige Wiederholungen) · neu (Wörter, Erklärung, Beobachten, Verstehen) ·
 practice (Tippen, Satzbau, Gemischtes mit Altem, Wörter) · apply (Lesen, Schreiben) · check.
 """
+
 import math
 import random
 
@@ -33,7 +34,7 @@ def warm_tasks(user, rng) -> list[dict]:
         it = tasks.card_item(st.item_id)
         if not it:
             continue
-        if it.get("vars"):   # Karte mit Varianten: jedes Mal ein anderer Satz zur gleichen Regel
+        if it.get("vars"):  # Karte mit Varianten: jedes Mal ein anderer Satz zur gleichen Regel
             p, a = it["vars"][st.reps % len(it["vars"])]
             it = {**{k: v for k, v in it.items() if k != "vars"}, "p": p, "a": [a], "accent": a}
         out.append(_t("warm", "review", it, lk=st.item_id.split(":")[0]))
@@ -43,7 +44,7 @@ def warm_tasks(user, rng) -> list[dict]:
         if w:
             words.append(_t("warm", "vflip" if st.skill == reviews.RECOGNIZE else "vtype", w, review=True))
     rng.shuffle(words)
-    out += words[:max(0, MAX_WARM - len(out))]
+    out += words[: max(0, MAX_WARM - len(out))]
     syn = vocab.syn_candidates(user)
     if syn:
         out.append(_t("warm", "vsyn", vocab.syn_item(rng.choice(syn))))
@@ -58,7 +59,9 @@ def old_items(user, lesson: dict, rng) -> list[dict]:
     for L in done_lessons(user):
         if L["seq"] >= lesson["seq"]:
             continue
-        items += [("choice", x, L["id"]) for x in L.get("mixed", []) + [c for c in L.get("choice", []) if len(c["o"]) <= 3]]
+        items += [
+            ("choice", x, L["id"]) for x in L.get("mixed", []) + [c for c in L.get("choice", []) if len(c["o"]) <= 3]
+        ]
         items += [("type", x, L["id"]) for x in L.get("type", [])]
     rng.shuffle(items)
     items.sort(key=lambda x: x[1].get("code") not in top)
@@ -68,7 +71,7 @@ def old_items(user, lesson: dict, rng) -> list[dict]:
 def mixed(user, lesson, rng) -> list[dict]:
     cur = [("choice", x, None) for x in lesson.get("mixed", [])]
     rng.shuffle(cur)
-    old = old_items(user, lesson, rng)[:max(2, math.ceil(len(cur) * 0.8))]
+    old = old_items(user, lesson, rng)[: max(2, math.ceil(len(cur) * 0.8))]
     out = []
     while cur or old:
         if cur:
@@ -103,6 +106,7 @@ def _parrot_pool(user, lesson: dict | None) -> list[dict]:
 
 def _weak_sounds(user) -> list[str]:
     from .insights import sound_sites
+
     return [x["id"] for x in sound_sites(user)]
 
 
@@ -130,14 +134,18 @@ def build(user, plan: dict, speak: bool = False) -> list[dict]:
     rng = random.Random(f"{user.id}:{clock.today()}:{plan['kind']}")
     out = warm_tasks(user, rng) if "warm" in plan["chapters"] else []
     kind = plan["kind"]
-    lesson = (catalog.check if kind == "check" else catalog.lesson)(plan["lesson"]["id"]) if plan.get("lesson") else None
+    lesson = (
+        (catalog.check if kind == "check" else catalog.lesson)(plan["lesson"]["id"]) if plan.get("lesson") else None
+    )
     lid = lesson["id"] if lesson else ""
 
     if kind == "lesson":
         words = vocab.pending_words(user, lesson, catalog.lessons())[:NEW_WORDS]
         w_neu, w_practice = word_tasks(user, words, rng)
         out += w_neu
-        out.append(_t("neu", "theory", {"title": lesson["title"], "blocks": lesson["theory"], "merk": lesson.get("merk")}))
+        out.append(
+            _t("neu", "theory", {"title": lesson["title"], "blocks": lesson["theory"], "merk": lesson.get("merk")})
+        )
         out.append(_t("neu", "notice", lesson["notice"]))
         out += [_t("neu", "choice", x) for x in lesson.get("choice", [])]
         out += [_t("practice", "type", x, ref=f"{lid}:type:{i}") for i, x in enumerate(lesson.get("type", []))]
@@ -168,7 +176,11 @@ def build(user, plan: dict, speak: bool = False) -> list[dict]:
         out += ch + ty + [_t("check", "write", lesson["write"])]
     else:
         done = done_lessons(user)
-        pool = [(x, L["id"]) for L in done for x in L.get("mixed", []) + [c for c in L.get("choice", []) if len(c["o"]) <= 3]]
+        pool = [
+            (x, L["id"])
+            for L in done
+            for x in L.get("mixed", []) + [c for c in L.get("choice", []) if len(c["o"]) <= 3]
+        ]
         top = vocab.top_codes(user)
         rng.shuffle(pool)
         pool.sort(key=lambda x: x[0].get("code") not in top)
@@ -190,7 +202,7 @@ def _insert_after(out: list[dict], ch: str, extra: list[dict]) -> list[dict]:
     if last is None:
         order = ["warm", "neu", "practice", "apply", "check"]
         last = max((k for k, t in enumerate(out) if order.index(t["ch"]) < order.index(ch)), default=-1)
-    return out[:last + 1] + extra + out[last + 1:]
+    return out[: last + 1] + extra + out[last + 1 :]
 
 
 WARM_IN_SCENARIO = 6
@@ -207,21 +219,28 @@ def scenario_tasks(user, sc: dict, unit: int, rng) -> list[dict]:
         new = [w for w in u.get("words", []) if w not in known]
         w_neu, w_practice = word_tasks(user, new, rng)
         out += w_neu + w_practice
-        if not new:   # alles schon bekannt: nur abrufen
+        if not new:  # alles schon bekannt: nur abrufen
             out += [_t("practice", "vtype", w) for w in (vocab.task_item(i) for i in u.get("words", [])) if w]
     elif u["kind"] == "practice":
         out += [_t("practice", "choice", x) for x in u.get("choice", [])]
         out += [_t("practice", "type", x) for x in u.get("type", [])]
         out += [_t("practice", "order", x) for x in u.get("order", [])]
     else:
-        out.append(_t("role", "role", {"steps": u["steps"], "partner": sc.get("partner", ""), "title": u["title"]},
-                      **({"test": True} if u.get("test") else {})))
+        out.append(
+            _t(
+                "role",
+                "role",
+                {"steps": u["steps"], "partner": sc.get("partner", ""), "title": u["title"]},
+                **({"test": True} if u.get("test") else {}),
+            )
+        )
     return out
 
 
 def prep_tasks(user, sc: dict, rng) -> list[dict]:
     """„Erst Wörter üben“: fehlende Wörter einführen, schon gesehene noch einmal abrufen."""
     from .scenarios import word_state, words_of
+
     states = word_state(user, words_of(sc))
     miss = [w for w, v in states.items() if v == "miss"][:PREP_NEW]
     prac = [w for w, v in states.items() if v == "prac"][:PREP_PRACTICE]
@@ -230,7 +249,7 @@ def prep_tasks(user, sc: dict, rng) -> list[dict]:
     return w_neu + w_practice + again
 
 
-REPAIR_TASKS = 10   # etwa 5 Minuten
+REPAIR_TASKS = 10  # etwa 5 Minuten
 
 
 def repair_tasks(user, code: str, rng) -> list[dict]:
@@ -254,7 +273,7 @@ def entry_tasks(lesson: dict, rng) -> list[dict]:
     rng.shuffle(ch)
     rng.shuffle(ty)
     picked = [("type", x) for x in ty[:2]]
-    picked += [("choice", x) for x in ch[:ENTRY_TASKS - len(picked)]]
+    picked += [("choice", x) for x in ch[: ENTRY_TASKS - len(picked)]]
     rng.shuffle(picked)
     return [_t("check", typ, x, test=True) for typ, x in picked]
 

@@ -15,3 +15,7 @@ ignore = [
 [lint.per-file-ignores]
 "backend/tests/**" = ["S101", "S105", "S106", "S603", "S607", "B017"]   # Tests: assert, Test-Passwörter, Unterprozesse
 "content/tools/**" = ["S603", "S607"]
+
+[format]
+# ruff format ist Pflicht (QA-Job „Python (ruff)“): einheitlich formatiert, keine Stil-Diskussionen im Review
+quote-style = "double"

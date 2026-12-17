@@ -1,9 +1,10 @@
 """Audio für alle Inhalte vorab rendern (Logik: services.audio_renderer).
 
-    python manage.py render_audio                  # alles mit TTS_ENGINE aus der .env
-    python manage.py render_audio --only word      # nur Wörter
-    python manage.py render_audio --engine dummy   # Testtöne statt Sprache
+python manage.py render_audio                  # alles mit TTS_ENGINE aus der .env
+python manage.py render_audio --only word      # nur Wörter
+python manage.py render_audio --engine dummy   # Testtöne statt Sprache
 """
+
 from django.conf import settings
 from django.core.management.base import BaseCommand
 
@@ -22,5 +23,8 @@ class Command(BaseCommand):
 
     def handle(self, *args, **o):
         s = render(settings.AUDIO_DIR, o["engine"], o["voice"], o["only"].split(","), o["limit"], log=self.stdout.write)
-        self.stdout.write(self.style.SUCCESS(
-            f"Fertig: {s['rendered']} neu gerendert in {s['seconds']} s, {s['assigned']} Clips zugeordnet"))
+        self.stdout.write(
+            self.style.SUCCESS(
+                f"Fertig: {s['rendered']} neu gerendert in {s['seconds']} s, {s['assigned']} Clips zugeordnet"
+            )
+        )

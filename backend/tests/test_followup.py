@@ -1,6 +1,7 @@
 """Nachschub: Ein Fehler in der Wiederholung (Stoff einer abgehakten Lektion) lädt 5 Prüfaufgaben zur
 selben Lektion nach, gleicher Fehlercode zuerst. Sind davon mindestens 3 falsch, bietet die App an, die
 Lektion zu wiederholen. „Ja“ macht sie zur nächsten Tageslektion, auch wenn sie abgehakt war."""
+
 from datetime import date
 
 import pytest
@@ -48,13 +49,13 @@ def test_wrong_review_loads_five_tasks_of_that_lesson(client, learned_l01):
     assert r["ok"] is False
     fu = followups(s["id"])
     assert len(fu) == sessions.FOLLOWUP_TASKS and r["inserted"] >= sessions.FOLLOWUP_TASKS
-    assert [k for k, _ in fu] == list(range(1, 1 + sessions.FOLLOWUP_TASKS))   # direkt im Anschluss
+    assert [k for k, _ in fu] == list(range(1, 1 + sessions.FOLLOWUP_TASKS))  # direkt im Anschluss
     l01 = catalog.lesson("L01")
     pool = l01.get("choice", []) + l01.get("mixed", []) + l01.get("type", [])
     assert all(t["followup"] == "L01" and t.get("test") and t["item"] in pool for _, t in fu)
     code = catalog.lesson("L01")["srs"][0].get("code")
     if code and any(x.get("code") == code for x in pool):
-        assert fu[0][1]["item"]["code"] == code   # gleicher Fehlercode zuerst
+        assert fu[0][1]["item"]["code"] == code  # gleicher Fehlercode zuerst
     # der Client sieht keine Lösungen, aber einen Hinweis, worum es geht
     pub = client.get(f"/api/learning/sessions/{s['id']}").json()["tasks"][1]
     assert "a" not in pub["item"] and pub.get("info")
@@ -67,8 +68,12 @@ def test_three_wrong_offers_to_repeat_the_lesson(client, learned_l01):
     r = None
     for n, k in enumerate(fu):
         r = (wrong if n < 3 else solve)(client, s["id"], k).json()
-    assert r["offer"] == {"lesson": "L01", "title": catalog.lesson("L01")["title"], "wrong": 3,
-                          "total": sessions.FOLLOWUP_TASKS}
+    assert r["offer"] == {
+        "lesson": "L01",
+        "title": catalog.lesson("L01")["title"],
+        "wrong": 3,
+        "total": sessions.FOLLOWUP_TASKS,
+    }
 
 
 def test_two_wrong_offers_nothing(client, learned_l01):
@@ -117,4 +122,5 @@ def test_repeat_only_for_done_lessons(client, learned_l01):
 
 def test_repeat_needs_login(db):
     from django.test import Client
+
     assert Client().post("/api/learning/lessons/L01/repeat").status_code in (401, 403)

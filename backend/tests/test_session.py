@@ -1,4 +1,5 @@
 """Tagessitzung: Aufbau, Fortsetzen, Antworten auf dem Server, Wiederholen falscher Aufgaben, 70-%-Regel."""
+
 from datetime import date, timedelta
 
 import pytest
@@ -70,6 +71,7 @@ def solve(client, sid, i):
         return answer(client, sid, i, {"knew": True})
     if t["type"] == "order":
         from apps.learning.services.tasks import tiles_of
+
         answer(client, sid, i, {"tiles": tiles_of(it["w"])})
         return answer(client, sid, i, {"text": " ".join(it["w"])})
     if t["type"] == "read":
@@ -79,7 +81,7 @@ def solve(client, sid, i):
     if t["type"] == "write":
         answer(client, sid, i, {"text": it["model"]})
         return answer(client, sid, i, {"self": []})
-    if t["type"] in ("parrot", "vsay"):   # Browser-Spracherkennung als Weg ohne Aussprache-Dienst
+    if t["type"] in ("parrot", "vsay"):  # Browser-Spracherkennung als Weg ohne Aussprache-Dienst
         return answer(client, sid, i, {"transcript": it["es"]})
     if t["type"] == "pair":
         return answer(client, sid, i, {"transcript": it[it["target"]]["es"]})
@@ -89,6 +91,7 @@ def solve(client, sid, i):
 
 
 # ---------- Aufbau ----------
+
 
 def test_lesson_session_structure(client, placed):
     s = start(client)
@@ -130,6 +133,7 @@ def test_warmup_with_due_rule_cards(client, placed):
 
 # ---------- Antworten ----------
 
+
 def test_choice_wrong_logs_code_and_stays(client, placed):
     s = start(client)
     i, s = skip_to(client, s, "choice")
@@ -139,7 +143,7 @@ def test_choice_wrong_logs_code_and_stays(client, placed):
     assert ErrorLog.objects.filter(user=placed, code=it["code"]).count() == 1
     r = answer(client, s["id"], i, {"o": it["a"]}).json()
     assert r["ok"] is True and r["done"] is True and r["next"] == i + 1
-    assert ErrorLog.objects.filter(user=placed).count() == 1   # zweiter Versuch loggt nicht nochmal
+    assert ErrorLog.objects.filter(user=placed).count() == 1  # zweiter Versuch loggt nicht nochmal
 
 
 def test_type_hint_ladder(client, placed):
@@ -159,6 +163,7 @@ def test_accent_only_counts_as_correct_with_hint(client, placed):
     it = server_task(s["id"], i)["item"]
     exact = it.get("accent") or it["a"][0]
     import unicodedata
+
     no_acc = "".join(c for c in unicodedata.normalize("NFD", exact) if unicodedata.category(c) != "Mn")
     r = answer(client, s["id"], i, {"text": no_acc}).json()
     assert r["ok"] is True and r["done"] is True
@@ -201,6 +206,7 @@ def test_low_practice_score_adds_easier_tasks(client, placed):
 
 # ---------- Zugriff und Reihenfolge ----------
 
+
 def test_foreign_session_is_404(client, placed):
     s = start(client)
     other = get_user_model().objects.create_user("eva", password="geheim-geheim")
@@ -208,8 +214,12 @@ def test_foreign_session_is_404(client, placed):
     c.force_login(other)
     c.get("/api/auth/csrf")
     assert c.get(f"/api/learning/sessions/{s['id']}").status_code == 404
-    r = c.post(f"/api/learning/sessions/{s['id']}/answers", '{"index": 0, "answer": {}}',
-               content_type="application/json", HTTP_X_CSRFTOKEN=c.cookies["csrftoken"].value)
+    r = c.post(
+        f"/api/learning/sessions/{s['id']}/answers",
+        '{"index": 0, "answer": {}}',
+        content_type="application/json",
+        HTTP_X_CSRFTOKEN=c.cookies["csrftoken"].value,
+    )
     assert r.status_code == 404
 
 
@@ -227,7 +237,12 @@ def test_malformed_answer_is_422(client, placed):
 
 def test_order_tiles_do_not_give_away_the_solution(db):
     from apps.learning.services import tasks
-    task = {"ch": "practice", "type": "order", "item": {"w": ["Mi", "hermano", "habla", "tres", "idiomas."], "de": "x", "code": "ORD"}}
+
+    task = {
+        "ch": "practice",
+        "type": "order",
+        "item": {"w": ["Mi", "hermano", "habla", "tres", "idiomas."], "de": "x", "code": "ORD"},
+    }
     tiles = tasks.public(task)["item"]["tiles"]
     assert sorted(tiles) == sorted(["mi", "hermano", "habla", "tres", "idiomas"])
     r = tasks.handle(task, {"tiles": ["mi", "hermano", "habla", "tres", "idiomas"]})
@@ -238,18 +253,26 @@ def test_order_tiles_do_not_give_away_the_solution(db):
 
 def test_order_tiles_keep_names_capitalized(db):
     from apps.learning.services import tasks
+
     task = {"ch": "practice", "type": "order", "item": {"w": ["¿Ana", "vive", "aquí?"], "de": "x", "code": "ORD"}}
     assert sorted(tasks.public(task)["item"]["tiles"]) == sorted(["Ana", "vive", "aquí"])
 
 
 def test_no_typing_help_in_check_mode(db):
     from apps.learning.services import tasks
-    task = {"ch": "check", "type": "type", "test": True, "item": {"s": "___ libro", "a": ["el"], "code": "GEN", "rule": "r"}}
+
+    task = {
+        "ch": "check",
+        "type": "type",
+        "test": True,
+        "item": {"s": "___ libro", "a": ["el"], "code": "GEN", "rule": "r"},
+    }
     assert "help" not in tasks.public(task)["item"]
     assert tasks.public({**task, "test": False})["item"]["help"] == {"first": "e", "len": 2}
 
 
 # ---------- Regressionen aus dem Review von PR #9 ----------
+
 
 def test_session_continues_after_midnight(client, placed, monkeypatch):
     state = {"d": MONDAY}
@@ -263,14 +286,31 @@ def test_session_continues_after_midnight(client, placed, monkeypatch):
     assert LearnSession.objects.filter(user=placed).count() == 1
 
 
-@pytest.mark.parametrize("task,value", [
-    ({"ch": "practice", "type": "order", "item": {"w": ["la", "casa"], "de": "", "code": "ORD"}}, {"tiles": [1, "a"]}),
-    ({"ch": "practice", "type": "order", "item": {"w": ["la", "casa"], "de": "", "code": "ORD"}}, {"tiles": "la casa"}),
-    ({"ch": "apply", "type": "write", "item": {"minSent": 1, "req": [], "model": "Hola.", "codes": ["GEN"]},
-      "st": {"tries": 0, "first": True, "phase": "self", "passed": True}}, {"self": [{"x": 1}]}),
-])
+@pytest.mark.parametrize(
+    "task,value",
+    [
+        (
+            {"ch": "practice", "type": "order", "item": {"w": ["la", "casa"], "de": "", "code": "ORD"}},
+            {"tiles": [1, "a"]},
+        ),
+        (
+            {"ch": "practice", "type": "order", "item": {"w": ["la", "casa"], "de": "", "code": "ORD"}},
+            {"tiles": "la casa"},
+        ),
+        (
+            {
+                "ch": "apply",
+                "type": "write",
+                "item": {"minSent": 1, "req": [], "model": "Hola.", "codes": ["GEN"]},
+                "st": {"tries": 0, "first": True, "phase": "self", "passed": True},
+            },
+            {"self": [{"x": 1}]},
+        ),
+    ],
+)
 def test_wrong_answer_types_are_rejected(db, task, value):
     from apps.learning.services import tasks
+
     with pytest.raises(tasks.BadAnswer):
         tasks.handle(task, value)
 

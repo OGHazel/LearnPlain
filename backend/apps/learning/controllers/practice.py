@@ -1,4 +1,5 @@
 """Zusatzübungen neben der Tagessitzung: Tempo-Runde und Zeitraffer des Plans."""
+
 from ninja import Query, Router
 from ninja.errors import HttpError
 

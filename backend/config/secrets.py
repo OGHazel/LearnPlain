@@ -9,6 +9,7 @@ Reihenfolge für read_secret("POSTGRES_PASSWORD"):
 Im Betrieb (docker compose) kommen alle Geheimnisse als Docker Secrets aus dem Ordner
 secrets/ (angelegt von scripts/setup-secrets.sh). In der .env stehen keine Passwörter.
 """
+
 import os
 from pathlib import Path
 
@@ -26,7 +27,7 @@ def read_secret(name: str, default: str = "", required: bool = False) -> str:
     for p in candidates:
         try:
             value = p.read_text(encoding="utf-8").strip()
-        except (FileNotFoundError, IsADirectoryError, PermissionError):
+        except FileNotFoundError, IsADirectoryError, PermissionError:
             continue
         if value:
             return value
@@ -35,5 +36,6 @@ def read_secret(name: str, default: str = "", required: bool = False) -> str:
         return value
     if required:
         raise ImproperlyConfigured(
-            f"Geheimnis {name} fehlt: scripts/setup-secrets.sh ausführen (legt secrets/{name.lower()} an).")
+            f"Geheimnis {name} fehlt: scripts/setup-secrets.sh ausführen (legt secrets/{name.lower()} an)."
+        )
     return default

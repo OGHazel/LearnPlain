@@ -3,6 +3,7 @@ from django.db import models
 
 class ContentImport(models.Model):
     """Ein Importlauf. Die neueste ID ist die Inhaltsversion für den Cache."""
+
     created = models.DateTimeField(auto_now_add=True)
     stats = models.JSONField(default=dict)
 

@@ -23,6 +23,8 @@ jobs:
       - uses: astral-sh/ruff-action@v3
         with:
           args: check --output-format github backend content/tools speech
+      - name: Formatierung (ruff format)
+        run: ruff format --check --diff backend content/tools speech
 
   audit-python:
     name: Abhängigkeiten Python (pip-audit)

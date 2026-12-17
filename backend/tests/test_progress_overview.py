@@ -1,13 +1,13 @@
 """Fortschritt (Kann-Sätze, Spickzettel, Gedächtnis-Stufen, Baustellen), Reparatur-Sitzung, Tempo-Runde
 und Zeitraffer des echten Planers auf einer Kopie."""
+
 from datetime import date, timedelta
 
 import pytest
 from django.contrib.auth import get_user_model
 
 from apps.content.services import catalog
-from apps.learning.models import (DayLog, ErrorLog, LearnerProfile, LearnSession, LessonState, ReviewState,
-                                  ScenarioState)
+from apps.learning.models import DayLog, ErrorLog, LearnerProfile, LearnSession, LessonState, ReviewState, ScenarioState
 from apps.learning.services import clock, reviews, speed
 
 from .conftest import post
@@ -44,6 +44,7 @@ def errors(user, code, n, days_ago=1):
 
 # ---------- Übersicht ----------
 
+
 def test_can_statements_from_lessons_and_scenarios(client, user):
     ScenarioState.objects.create(user=user, scenario_id="A1-K1-S2", unit=4, done_on=DAY)
     can = overview(client)["can"]
@@ -68,7 +69,7 @@ def test_memory_stages_by_interval(client, user):
 def test_sites_from_last_14_days(client, user):
     errors(user, "SE", 3)
     errors(user, "GEN", 1)
-    errors(user, "PER", 5, days_ago=20)   # zu alt
+    errors(user, "PER", 5, days_ago=20)  # zu alt
     sites = overview(client)["sites"]
     assert sites == [{"code": "SE", "label": "ser oder estar", "count": 3}]
 
@@ -82,6 +83,7 @@ def test_numbers(client, user):
 
 
 # ---------- Reparatur ----------
+
 
 def test_repair_session_practices_one_code_from_done_lessons(client, user):
     errors(user, "GEN", 3)
@@ -108,6 +110,7 @@ def test_repair_unknown_code_422(client, user):
 
 
 # ---------- Tempo-Runde ----------
+
 
 def test_speed_round_grades_on_server(client, user):
     r = post(client, "/api/learning/speed")
@@ -143,11 +146,15 @@ def test_speed_answers_validated(client, user):
 
 # ---------- Zeitraffer ----------
 
+
 def snapshot(user):
-    return (sorted(ReviewState.objects.filter(user=user).values_list("item_id", "skill", "interval", "due")),
-            sorted(LessonState.objects.filter(user=user).values_list("lesson_id", "status")),
-            DayLog.objects.filter(user=user).count(), LearnerProfile.objects.get(user=user).consolidate,
-            LearnSession.objects.filter(user=user).count())
+    return (
+        sorted(ReviewState.objects.filter(user=user).values_list("item_id", "skill", "interval", "due")),
+        sorted(LessonState.objects.filter(user=user).values_list("lesson_id", "status")),
+        DayLog.objects.filter(user=user).count(),
+        LearnerProfile.objects.get(user=user).consolidate,
+        LearnSession.objects.filter(user=user).count(),
+    )
 
 
 def test_simulation_runs_real_planner_and_changes_nothing(client, user):
@@ -160,7 +167,7 @@ def test_simulation_runs_real_planner_and_changes_nothing(client, user):
     assert len(rows) == 21 and [x["day"] for x in rows] == list(range(1, 22))
     assert all(x["rest"] for x in rows if x["day"] % 7 == 0)
     learned = [x for x in rows if x.get("kind") == "lesson"]
-    assert learned and learned[0]["lesson"] == "L04"   # nächste offene Lektion nach L01–L03
+    assert learned and learned[0]["lesson"] == "L04"  # nächste offene Lektion nach L01–L03
     assert set(sim["memory"]) == {"neu", "waechst", "sitzt", "fest", "total"}
     assert snapshot(user) == before
 
@@ -174,7 +181,8 @@ def test_speed_counts_the_real_time(client, user):
     from django.utils import timezone
 
     from apps.learning.models import SpeedRun
+
     rd = post(client, "/api/learning/speed").json()
     SpeedRun.objects.filter(id=rd["id"]).update(created=timezone.now() - timedelta(seconds=90))
     res = post(client, f"/api/learning/speed/{rd['id']}", {"answers": speed.solutions(rd["id"])[:12]}).json()
-    assert res["correct"] == 12 and res["per_min"] == 8   # 12 richtige in 90 s, nicht in 45 s
+    assert res["correct"] == 12 and res["per_min"] == 8  # 12 richtige in 90 s, nicht in 45 s

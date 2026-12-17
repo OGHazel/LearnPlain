@@ -1,4 +1,5 @@
 """Ein- und Ausgabeformate der Konten-API."""
+
 from ninja import Schema
 
 
