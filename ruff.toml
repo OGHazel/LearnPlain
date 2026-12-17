@@ -1,5 +1,7 @@
 # Python-Prüfung für Backend, Inhaltswerkzeuge und Aussprache-Dienst (läuft in .github/workflows/qa.yml).
 # Bewusst schlank: echte Fehler (F, E9), typische Bugs (B) und Sicherheitsmuster (S).
+# Feste Version: Formatierung und Regeln ändern sich zwischen Versionen (CI nutzt dieselbe)
+required-version = "==0.17.7"
 line-length = 120
 target-version = "py314"
 extend-exclude = ["**/migrations/**"]

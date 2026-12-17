@@ -38,6 +38,7 @@ def pytest_sessionfinish(session, exitstatus):
     skipped = len(reporter.stats.get("skipped", [])) if reporter else 0
     if skipped and exitstatus == 0:
         if reporter:
-            reporter.write_line(f"FEHLER: {skipped} Test(s) übersprungen – Pflicht-Tests dürfen nicht überspringen.",
-                                red=True)
+            reporter.write_line(
+                f"FEHLER: {skipped} Test(s) übersprungen – Pflicht-Tests dürfen nicht überspringen.", red=True
+            )
         session.exitstatus = 1

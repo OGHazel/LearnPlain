@@ -136,6 +136,7 @@ jobs:
         with: { ref: "${{ env.SHA }}" }
       - uses: astral-sh/ruff-action@v3
         with:
+          version: "0.17.7"   # wie required-version in ruff.toml, nicht „neueste“
           args: check --output-format github backend content/tools speech
       - name: Formatierung (ruff format)
         run: ruff format --check --diff backend content/tools speech
