@@ -188,3 +188,13 @@ def test_sound_sites_in_overview(client, user):
     SoundStat.objects.create(user=user, sound="j", n=2, ok=0)    # zu wenig Versuche
     sites = client.get("/api/progress/overview").json()["sound_sites"]
     assert [x["id"] for x in sites] == ["rr"] and sites[0]["tip"] and sites[0]["rate"] == 40
+
+
+def test_word_tasks_do_not_reveal_the_answer(client, user):
+    """Regression (Review Aufgabe 5): „Wort sagen“ schickte a/accent/id mit, „Wort eintippen“ die ID."""
+    from apps.learning.services import vocab
+    from apps.learning.services.tasks import public
+    for typ in ("vsay", "vtype"):
+        it = public({"ch": "warm", "type": typ, "item": vocab.task_item("por_favor")})["item"]
+        assert not {"a", "accent", "es", "id"} & set(it), (typ, it)
+        assert it["de"]
