@@ -111,8 +111,9 @@ def start(user, kind: str = "daily", scenario_id: str = "", code: str = "", spea
                                            stats=_fresh_stats())
     if kind != "daily":
         raise ValueError(f"Unbekannte Art: {kind}")
+    # Tagessitzung oder Einstiegs-Check (beides startet über den Tagesplan) fortsetzen
     open_ = LearnSession.objects.filter(user=user, finished_at__isnull=True).exclude(
-        kind__in=EXTRA).order_by("-id").first()
+        kind__in=[k for k in EXTRA if k != "entry"]).order_by("-id").first()
     if open_:
         return open_
     # Ein Einstiegs-Check oder ein Szenario zählt nicht als Tagessitzung
