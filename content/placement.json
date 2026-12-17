@@ -1,0 +1,74 @@
+{
+ "items": [
+  {
+   "s": "___ problema es grande.",
+   "o": [
+    "El",
+    "La"
+   ],
+   "a": 0,
+   "code": "GEN",
+   "lesson": "L01"
+  },
+  {
+   "s": "Las casas son ___.",
+   "o": [
+    "blancos",
+    "blancas"
+   ],
+   "a": 1,
+   "code": "KON",
+   "lesson": "L02"
+  },
+  {
+   "s": "(nosotros) ___ en Berlín.",
+   "o": [
+    "trabajamos",
+    "trabajan"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L03"
+  },
+  {
+   "s": "(ellos) ___ en Madrid.",
+   "o": [
+    "viven",
+    "vivan"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L04"
+  },
+  {
+   "s": "La sopa ___ fría.",
+   "o": [
+    "es",
+    "está"
+   ],
+   "a": 1,
+   "code": "SE",
+   "lesson": "L05"
+  },
+  {
+   "s": "___ vives? – En Hamburgo.",
+   "o": [
+    "¿Dónde",
+    "¿Cuándo"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L06"
+  },
+  {
+   "s": "Me ___ los perros.",
+   "o": [
+    "gusta",
+    "gustan"
+   ],
+   "a": 1,
+   "code": "PER",
+   "lesson": "L07"
+  }
+ ]
+}

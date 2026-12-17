@@ -1,11 +1,14 @@
 "use client";
 import { useHome } from "@/controllers/useHome";
+import TabBar from "@/views/layout/TabBar";
 
+// Fortschritt je Cluster (Kann-Sätze, Baustellen und Gedächtnis-Stufen folgen mit PR C).
 export default function HomeView() {
   const { clusters, progress, levels, progressOf } = useHome();
   return (
+    <>
     <main>
-      <h1>¡Hola!</h1>
+      <h1>Fortschritt</h1>
       <p className="muted">{progress ? `${progress.due} Wiederholungen fällig` : "…"}</p>
       {levels.map(lv => (
         <section key={lv}>
@@ -23,5 +26,7 @@ export default function HomeView() {
         </section>
       ))}
     </main>
+    <TabBar active="/fortschritt" />
+    </>
   );
 }

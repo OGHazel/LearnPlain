@@ -7,7 +7,7 @@ from pathlib import Path
 
 from django.db import transaction
 
-from ..models import Cluster, ContentImport, GameSlot, GameType, Puzzle, Text, Word
+from ..models import Cluster, ContentImport, GameSlot, GameType, Lesson, PlacementItem, Puzzle, Text, Word
 from . import catalog
 
 WORD_FIELDS = {"id", "es", "de", "wt", "g", "kind", "scen", "ex", "ff", "mn", "e", "cl", "lvl"}
@@ -23,12 +23,15 @@ def _read(path: Path):
         return json.load(fh)
 
 
-def _word(w: dict, cid: str, order: int) -> Word:
+def _word(w: dict, cid: str, order: int, forms: dict) -> Word:
     ex = w.get("ex") or ["", ""]
+    extra = {k: v for k, v in w.items() if k not in WORD_FIELDS}
+    if w["id"] in forms:
+        extra["inflected"] = forms[w["id"]]   # alle Formen, für die Suche (tools/build_forms.py)
     return Word(id=w["id"], cluster_id=cid, order=order, es=w["es"], de=w.get("de", []), wt=w["wt"],
                 gender=w.get("g", "") if w["wt"] == "N" else "", kind=w.get("kind", "core"),
                 scen=w.get("scen", []), ex_es=ex[0], ex_de=ex[1], ff=w.get("ff", ""), mn=w.get("mn", ""),
-                emoji=w.get("e", ""), extra={k: v for k, v in w.items() if k not in WORD_FIELDS})
+                emoji=w.get("e", ""), extra=extra)
 
 
 @transaction.atomic
@@ -38,8 +41,9 @@ def import_all(root: Path, warn=print) -> dict:
         raise ImportError_(f"Kein content-Ordner unter {root}")
     clusters = _read(root / "clusters.json")["clusters"]
     games = _read(root / "games.json")
-    stats = {"clusters": 0, "words": 0, "texts": 0, "puzzles": 0, "slots": 0}
-    keep = {"cl": [], "w": [], "t": [], "p": []}
+    forms = _read(root / "forms.json") if (root / "forms.json").exists() else {}
+    stats = {"clusters": 0, "words": 0, "texts": 0, "puzzles": 0, "slots": 0, "lessons": 0}
+    keep = {"cl": [], "w": [], "t": [], "p": [], "l": []}
 
     for order, c in enumerate(clusters):
         Cluster.objects.update_or_create(id=c["id"], defaults=dict(
@@ -49,7 +53,7 @@ def import_all(root: Path, warn=print) -> dict:
         folder = root / c["id"]
 
         words = _read(folder / "words.json") if (folder / "words.json").exists() else []
-        objs = [_word(w, c["id"], i) for i, w in enumerate(words)]
+        objs = [_word(w, c["id"], i, forms) for i, w in enumerate(words)]
         Word.objects.bulk_create(objs, update_conflicts=True, unique_fields=["id"], update_fields=[
             "cluster", "order", "es", "de", "wt", "gender", "kind", "scen", "ex_es", "ex_de", "ff", "mn", "emoji", "extra"])
         keep["w"] += [o.id for o in objs]
@@ -68,6 +72,20 @@ def import_all(root: Path, warn=print) -> dict:
                     cluster_id=c["id"], scen=p["scen"], es=p["es"], de=p["de"], traps=p.get("traps", [])))
                 keep["p"].append(p["id"])
                 stats["puzzles"] += 1
+
+        if (folder / "lessons.json").exists():
+            les = _read(folder / "lessons.json")
+            for L in les.get("lessons", []) + ([{**les["check"], "kind": "check"}] if les.get("check") else []):
+                Lesson.objects.update_or_create(id=L["id"], defaults=dict(
+                    cluster_id=c["id"], order=len(keep["l"]), kind=L.get("kind", "lesson"), block=L.get("block"),
+                    title=L["title"], data=L))
+                keep["l"].append(L["id"])
+                stats["lessons"] += 1
+
+    PlacementItem.objects.all().delete()   # abgeleitet, einfach neu anlegen
+    if (root / "placement.json").exists():
+        PlacementItem.objects.bulk_create(
+            [PlacementItem(order=i, data=it) for i, it in enumerate(_read(root / "placement.json")["items"])])
 
     for g in games["games"]:
         GameType.objects.update_or_create(id=g["id"], defaults=dict(
@@ -89,6 +107,7 @@ def import_all(root: Path, warn=print) -> dict:
     Word.objects.exclude(id__in=keep["w"]).delete()
     Text.objects.exclude(id__in=keep["t"]).delete()
     Puzzle.objects.exclude(id__in=keep["p"]).delete()
+    Lesson.objects.exclude(id__in=keep["l"]).delete()
     Cluster.objects.exclude(id__in=keep["cl"]).delete()
     stats["clusters"] = len(keep["cl"])
     ContentImport.objects.create(stats=stats)

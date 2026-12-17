@@ -4,11 +4,12 @@ Inhalte ändern sich nur beim Import. Nach dem ersten Zugriff liegen sie im Spei
 der Cache-Schlüssel enthält die Importversion, ein neuer Import macht ihn ungültig.
 Rückgabewerte sind einfache Dicts, damit andere Module keine Models brauchen.
 """
+import unicodedata
 from functools import lru_cache
 
 from django.conf import settings
 
-from ..models import Cluster, ContentImport, GameSlot, Puzzle, Word
+from ..models import Cluster, ContentImport, GameSlot, Lesson, PlacementItem, Puzzle, Word
 
 
 def version() -> int:
@@ -19,6 +20,9 @@ def invalidate() -> None:
     _words.cache_clear()
     _puzzles.cache_clear()
     _clusters.cache_clear()
+    _lessons.cache_clear()
+    _forms.cache_clear()
+    _forms_plain.cache_clear()
 
 
 @lru_cache(maxsize=4)
@@ -43,6 +47,79 @@ def _clusters(ver: int) -> list:
                        "auto": s.game.auto, "ready": s.game_id in playable and bool(s.pool)} for s in c.slots.all()],
         })
     return out
+
+
+@lru_cache(maxsize=4)
+def _lessons(ver: int) -> dict:
+    out = {"lesson": [], "check": {}, "placement": [p.data for p in PlacementItem.objects.all()]}
+    for L in Lesson.objects.all():
+        d = {**L.data, "id": L.id, "cluster": L.cluster_id, "block": L.block, "seq": L.order}   # seq: Kursreihenfolge ("order" sind Satzbau-Aufgaben)
+        if L.kind == "check":
+            out["check"][L.id] = d
+        else:
+            out["lesson"].append(d)
+    return out
+
+
+def lessons() -> list:
+    """Alle Lektionen in Kursreihenfolge."""
+    return _lessons(version())["lesson"]
+
+
+def lesson(lid: str) -> dict | None:
+    return next((x for x in lessons() if x["id"] == lid), None)
+
+
+def placement() -> list:
+    return _lessons(version())["placement"]
+
+
+def check(cid: str) -> dict | None:
+    return _lessons(version())["check"].get(cid)
+
+
+def checks() -> list:
+    return list(_lessons(version())["check"].values())
+
+
+@lru_cache(maxsize=4)
+def _forms(ver: int) -> dict:
+    """Wortform (klein) -> Wort-IDs. Quelle: Grundform und die beim Bauen erzeugten Formen (extra.inflected)."""
+    out: dict[str, list[str]] = {}
+    for w in _words(ver).values():
+        bare = w["es"].lower().split(" ", 1)[1] if w["wt"] == "N" and " " in w["es"] else w["es"].lower()
+        for f in {w["es"].lower(), bare, *w["extra"].get("inflected", [])}:
+            out.setdefault(f, []).append(w["id"])
+    return out
+
+
+def is_word_form(form: str) -> bool:
+    return form.lower() in _forms(version())
+
+
+def _plain(s: str) -> str:
+    return "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
+
+
+@lru_cache(maxsize=4)
+def _forms_plain(ver: int) -> dict:
+    out: dict[str, list[str]] = {}
+    for f, ids in _forms(ver).items():
+        out.setdefault(_plain(f), []).extend(ids)
+    return out
+
+
+def search(q: str, limit: int = 20) -> list[str]:
+    """Wort-IDs zu einer Eingabe: exakte Form (auch konjugiert oder im Plural), dann ohne Akzente,
+    dann Wörter, deren Grundform so beginnt."""
+    q = q.strip().lower()
+    ver = version()
+    ids = list(_forms(ver).get(q, [])) + list(_forms_plain(ver).get(_plain(q), []))
+    if len(ids) < limit:
+        p = _plain(q)
+        ids += [w["id"] for w in _words(ver).values() if _plain(w["es"]).split(" ")[-1].startswith(p)
+                or _plain(w["es"]).startswith(p)]
+    return list(dict.fromkeys(ids))[:limit]
 
 
 def words() -> dict:

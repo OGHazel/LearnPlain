@@ -48,3 +48,49 @@ def test_progress_cache_updates(client):
     after = client.get("/api/progress/summary").json()
     a1 = lambda s: next(c for c in s["clusters"] if c["id"] == "A1-K1")   # noqa: E731
     assert a1(after)["rounds"] == a1(before)["rounds"] + 1
+
+
+# ---------- Regressionen aus dem Review von PR #1 ----------
+
+def new_round(client, game="artikel_swipe", cluster="A1-K1"):
+    slot = GameSlot.objects.filter(game_id=game, cluster_id=cluster).first()
+    return post(client, f"/api/games/slots/{slot.id}/round?tier=1").json()
+
+
+@pytest.mark.parametrize("attempt", [
+    {"item_id": "erfunden-1", "correct": True},          # nicht in der Runde ausgeliefert
+    {"item_id": "x" * 200, "correct": True},             # zu lang
+    {"item_id": "mesa", "correct": True, "ms": -5},       # negative Zeit
+])
+def test_finish_rejects_foreign_or_invalid_attempts(client, attempt):
+    r = new_round(client)
+    res = post(client, f"/api/games/sessions/{r['session_id']}/finish", {"attempts": [attempt]})
+    assert res.status_code == 422
+    assert not ReviewState.objects.exists()
+
+
+def test_finish_rejects_more_attempts_than_items(client):
+    r = new_round(client)
+    attempts = [{"item_id": x["id"], "correct": True} for x in r["items"]] * 2
+    res = post(client, f"/api/games/sessions/{r['session_id']}/finish", {"attempts": attempts})
+    assert res.status_code == 422
+
+
+def test_finish_twice_counts_once(client):
+    r = new_round(client)
+    attempts = [{"item_id": x["id"], "correct": True} for x in r["items"][:3]]
+    url = f"/api/games/sessions/{r['session_id']}/finish"
+    assert post(client, url, {"attempts": attempts}).status_code == 200
+    assert post(client, url, {"attempts": attempts}).status_code == 200
+    from apps.games.models import Attempt
+    assert Attempt.objects.count() == 3
+    assert all(s.reps == 1 for s in ReviewState.objects.all())
+
+
+@pytest.mark.parametrize("body", [
+    {"item_kind": "k" * 40, "item_id": "mesa", "grade": 2},
+    {"item_kind": "word", "item_id": "x" * 200, "grade": 2},
+    {"item_kind": "word", "item_id": "mesa", "grade": 9},
+])
+def test_review_endpoint_validates_input(client, body):
+    assert post(client, "/api/learning/review", body).status_code == 422

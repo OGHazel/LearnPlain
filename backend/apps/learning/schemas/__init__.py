@@ -1,22 +1,5 @@
 """Ein- und Ausgabeformate der Lern-API."""
-from datetime import datetime
+from .learn import AnswerIn, PlacementIn, PlacementOut, PlacementQuestionOut
+from .reviews import DueWordOut, ReviewIn, ReviewOut
 
-from ninja import Schema
-
-
-class ReviewIn(Schema):
-    item_kind: str = "word"
-    item_id: str
-    grade: int
-
-
-class ReviewOut(Schema):
-    item_id: str
-    due: datetime
-    interval: float
-
-
-class DueWordOut(Schema):
-    id: str
-    es: str
-    de: list[str]
+__all__ = ["AnswerIn", "DueWordOut", "PlacementIn", "PlacementOut", "PlacementQuestionOut", "ReviewIn", "ReviewOut"]

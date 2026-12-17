@@ -12,7 +12,7 @@ Warnung = ansehen; oft gewollt (z. B. ein Wort aus dem Glossar).
 import json, os, re, sys, unicodedata
 from collections import Counter
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.environ.get("CONTENT_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
 WT = {"N", "V", "Adj", "Adv", "Chunk", "Num", "FW", "Konj", "Präp", "Pron", "Interj"}
 KIND = {"core", "topic"}
@@ -27,90 +27,7 @@ err, warn = [], []
 def E(where, msg): err.append(f"FEHLER  {where}: {msg}")
 def W(where, msg): warn.append(f"Warnung {where}: {msg}")
 
-def strip_acc(s):
-    return "".join(c for c in unicodedata.normalize("NFD", s) if unicodedata.category(c) != "Mn")
-
-TOKEN = re.compile(r"[^\W\d_]+", re.UNICODE)
-def tokens(s): return [t.lower() for t in TOKEN.findall(s)]
-
-# ---------------- Formen erzeugen ----------------
-END = {
- "ar": {"pres": ["o", "as", "a", "amos", "áis", "an"], "indef": ["é", "aste", "ó", "amos", "asteis", "aron"], "imperf": ["aba", "abas", "aba", "ábamos", "abais", "aban"],
-        "subj": ["e", "es", "e", "emos", "éis", "en"], "subjimp": ["ara", "aras", "ara", "áramos", "arais", "aran"], "imp": ["a", "e", "ad", "en"], "part": ["ado", "ando"]},
- "er": {"pres": ["o", "es", "e", "emos", "éis", "en"], "indef": ["í", "iste", "ió", "imos", "isteis", "ieron"], "imperf": ["ía", "ías", "ía", "íamos", "íais", "ían"],
-        "subj": ["a", "as", "a", "amos", "áis", "an"], "subjimp": ["iera", "ieras", "iera", "iéramos", "ierais", "ieran"], "imp": ["e", "a", "ed", "an"], "part": ["ido", "iendo"]},
- "ir": {"pres": ["o", "es", "e", "imos", "ís", "en"], "indef": ["í", "iste", "ió", "imos", "isteis", "ieron"], "imperf": ["ía", "ías", "ía", "íamos", "íais", "ían"],
-        "subj": ["a", "as", "a", "amos", "áis", "an"], "subjimp": ["iera", "ieras", "iera", "iéramos", "ierais", "ieran"], "imp": ["e", "a", "id", "an"], "part": ["ido", "iendo"]},
-}
-FUT = ["é", "ás", "á", "emos", "éis", "án"]
-COND = ["ía", "ías", "ía", "íamos", "íais", "ían"]
-
-def stem_change(stem, vt):
-    m = {"e→ie": ("e", "ie"), "o→ue": ("o", "ue"), "e→i": ("e", "i"), "u→ue": ("u", "ue")}.get(vt)
-    if not m: return stem
-    i = stem.rfind(m[0])
-    return stem if i < 0 else stem[:i] + m[1] + stem[i + 1:]
-
-
-def orth(stem, e, end):
-    """Rechtschreibwechsel vor Endungen mit e/é (-ar) bzw. o/a (-er/-ir)."""
-    if end == "ar" and e[:1] in ("e", "é"):
-        if stem.endswith("g"): return stem + "u" + e
-        if stem.endswith("c"): return stem[:-1] + "qu" + e
-        if stem.endswith("z"): return stem[:-1] + "c" + e
-        if stem.endswith("gu"): return stem[:-1] + "ü" + e
-    if end in ("er", "ir") and e[:1] in ("o", "a", "á"):
-        if stem.endswith("g") and not stem.endswith("gu"): return stem[:-1] + "j" + e
-        if stem.endswith("gu"): return stem[:-1] + e
-        if stem.endswith("c") and len(stem) > 1 and stem[-2] not in "aeiouáéíóú": return stem[:-1] + "z" + e
-    return stem + e
-
-def verb_forms(v):
-    inf = v["es"].split(" ")[0]
-    out = {inf}
-    refl = inf.endswith("se")
-    if refl: inf = inf[:-2]; out.add(inf)
-    end, stem = inf[-2:], inf[:-2]
-    if end not in END: return out | set(v.get("forms", []))
-    vt = v.get("vt")
-    for tense, ends in END[end].items():
-        for k, e in enumerate(ends):
-            s = stem
-            if vt in ("e→ie", "o→ue", "u→ue", "e→i") and tense in ("pres", "subj", "imp") and not (tense in ("pres", "subj") and k in (3, 4)) and not (tense == "imp" and k == 2):
-                s = stem_change(stem, vt)
-            out.add(orth(s, e, end))
-    for e in FUT: out.add(inf + e)
-    for e in COND: out.add(inf + e)
-    out |= set(f.lower() for f in v.get("forms", []))
-    return out
-
-def bare(es):
-    return re.sub(r"^(el|la|los|las) ", "", es)
-
-def word_forms(w):
-    wt, es = w["wt"], w["es"].lower()
-    f = set()
-    if wt == "V": return verb_forms(w)
-    if wt == "N":
-        b = bare(es); f.add(b)
-        pl = w.get("pl")
-        f.add(bare(pl.lower()) if pl else (b + "s" if re.search(r"[aeiouáéó]$", b) else b + "es"))
-        if w.get("f"): fb = bare(w["f"].lower()); f |= {fb, fb + "s"}
-    elif wt == "Adj":
-        b = es; f.add(b)
-        if b.endswith("o"): s = b[:-1]; f |= {s + "a", s + "os", s + "as"}
-        elif re.search(r"[eí]$", b): f.add(b + "s")
-        else: f |= {b + "es"}
-        if w.get("f"): fb = w["f"].lower(); f |= {fb, fb + "s"}
-        # Akzentverlust im Plural: alemán → alemanes
-        f |= {strip_acc(x) for x in list(f) if x.endswith(("es", "as", "a"))} - {strip_acc(b)} if re.search(r"[áéíóú]n$", b) else set()
-    else:
-        f.add(es)
-        if w.get("f"): f.add(w["f"].lower())
-    f |= set(x.lower() for x in w.get("forms", []))
-    toks = set()
-    for x in f: toks |= set(tokens(x))
-    return toks
+from forms import bare, strip_acc, tokens, word_forms  # tools/ liegt beim Aufruf im Suchpfad
 
 # ---------------- Laden ----------------
 def load(path):
@@ -152,6 +69,52 @@ seen_ids, seen_es = {}, {}
 form_owner = {}          # Wortform -> ids (für Wiederholungszählung)
 multi = {}               # mehrteilige Einträge -> Phrasen
 summary = []
+
+
+lesson_ids = set()
+# alle Wörter aller Cluster: Lektionen dürfen Wörter späterer Cluster einführen (über "words")
+all_ids = {w["id"]: w for c_ in clusters for w in (load(os.path.join(ROOT, c_["id"], "words.json")) or [])}
+
+
+def check_lesson(L, where, n_blocks):
+    """Prüft eine Lektion (oder Nachprüfung) und gibt alle spanischen Texte zurück."""
+    sp = []
+    def code(c):
+        if c not in CODES: E(where, f"unbekannter Code {c}")
+    def opt(it, a="a", o="o"):
+        if not 0 <= it.get(a, -1) < len(it.get(o, [])): E(where, f"Lösung zeigt auf keine Option: {it.get('s') or it.get('q')}")
+    if "block" in L and not 0 <= L["block"] < n_blocks: E(where, f"Block {L['block']} gibt es in diesem Cluster nicht")
+    for wid in L.get("words", []):
+        if wid not in all_ids: E(where, f"unbekannte Wort-ID {wid}")
+    for it in L.get("choice", []) + L.get("mixed", []):
+        code(it.get("code")); opt(it)
+        if it.get("r"): opt(it, "ra", "r")
+        # nur der Satz mit der richtigen Option zählt: falsche Optionen sind oft absichtlich falsche Formen
+        if 0 <= it.get("a", -1) < len(it.get("o", [])) and not it.get("de"): sp.append(it["s"].replace("___", it["o"][it["a"]]))
+    for it in L.get("type", []):
+        code(it.get("code")); sp.append(it["s"].replace("___", it["a"][0])); sp += it["a"]
+    for it in L.get("order", []):
+        code(it.get("code")); sp.append(" ".join(it["w"]))
+    for it in L.get("srs", []):
+        code(it.get("code")); sp += [v[1] for v in it.get("vars", [])] + it.get("a", [])
+    n = L.get("notice")
+    if n:
+        sp.append(n["text"]); opt(n["q"])
+    r = L.get("read")
+    if r:
+        sp += [r["text"]] + [q["q"] for q in r["q"]] + [q["o"][q["a"]] for q in r["q"] if 0 <= q.get("a", -1) < len(q["o"])]
+        for q in r["q"]: opt(q)
+    w = L.get("write")
+    if w:
+        sp.append(w["model"])
+        for c in w.get("codes", []): code(c)
+        for q in w.get("req", []):
+            try:
+                hits = len(re.findall(q["re"], w["model"], re.I))
+            except re.error as ex:
+                E(where, f"Pflichtmuster /{q['re']}/ ungültig: {ex}"); continue
+            if (hits > 0 if q.get("neg") else hits < q.get("min", 1)): E(where, f"Pflichtmuster „{q['label']}“ /{q['re']}/ passt nicht auf die Musterlösung")
+    return sp
 
 for c in clusters:
     cid, lvl = c["id"], c["level"]
@@ -337,6 +300,22 @@ for c in clusters:
                     for x in tokens(t):
                         for o in form_owner.get(x, ()): use[o] += 1
         if check and scen_ok - have: W(cid, f"Szenarien ohne Ausarbeitung: {sorted(scen_ok - have)}")
+    # Lektionen: bekannte Wörter, gültige Codes und Lösungen, Pflichtmuster passen auf die Musterlösung
+    les = load(os.path.join(folder, "lessons.json"))
+    for L in (les or {}).get("lessons", []) + ([les["check"]] if les and les.get("check") else []):
+        lesson_ids.add(L["id"])
+        if not check: continue
+        where = f"{cid}/{L['id']}"
+        spanish = check_lesson(L, where, len(c.get("blocks", [])))
+        own = set().union(*[word_forms(all_ids[i]) for i in L.get("words", []) if i in all_ids]) | {n.lower() for n in L.get("names", [])}
+        unk = set()
+        for t in spanish:
+            t = re.sub(r"\([^)]*\)", " ", t).replace("___", " ")
+            unk |= {x for x in tokens(t) if x not in known and x not in names and x not in own and not clitic_ok(x)}
+        if unk: E(where, f"unbekannte Wörter: {', '.join(sorted(unk))}")
+        for t in spanish:
+            for x in tokens(t):
+                for o in form_owner.get(x, ()): use[o] += 1
     if check:
         unused = [w["id"] for w in words if use[w["id"]] == 0]
         if unused: W(cid, f"{len(unused)} Wörter kommen in keinem Text vor (müssen dann in Aufgaben auftauchen): {', '.join(unused[:25])}{' …' if len(unused) > 25 else ''}")
@@ -349,6 +328,12 @@ for c in clusters:
         miss = sorted(scen_ok - cov_s)
         if miss: W(cid, f"Szenarien ohne Texte: {miss}")
         summary.append(f"{cid:8} {len(words):4} Wörter (core {kinds['core']}, topic {kinds['topic']}) · {nt} Texte")
+
+pl = load(os.path.join(ROOT, "placement.json"))
+for it in (pl or {}).get("items", []):
+    if it.get("lesson") not in lesson_ids: E("placement", f"Einstufung: Lektion {it.get('lesson')} gibt es nicht")
+    if it.get("code") not in CODES: E("placement", f"unbekannter Code {it.get('code')}")
+    if not 0 <= it.get("a", -1) < len(it.get("o", [])): E("placement", f"Lösung zeigt auf keine Option: {it.get('s')}")
 
 print("\n".join(summary))
 print()

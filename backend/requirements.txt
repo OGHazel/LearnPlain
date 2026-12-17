@@ -5,6 +5,9 @@ psycopg[binary]>=3.2
 gunicorn>=23
 pytest>=8
 pytest-django>=4.9
+# Tests bauen Lektionen aus YAML (content/tools/build_lessons.py)
+pyyaml>=6
+pyyaml>=6  # Tests der Inhaltswerkzeuge
 # Sprachausgabe (CPU) für render_audio
 piper-tts>=1.2
 # Kokoro optional (braucht PyTorch): pip install kokoro soundfile

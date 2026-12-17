@@ -2,18 +2,19 @@
 from typing import Any
 
 from ninja import Schema
+from pydantic import Field
 
 
 class AttemptIn(Schema):
-    item_id: str
+    item_id: str = Field(max_length=80)
     correct: bool
-    answer: str = ""
-    ms: int = 0
+    answer: str = Field("", max_length=2000)     # gespeichert werden die ersten 300 Zeichen
+    ms: int = Field(0, ge=0, le=3_600_000)
 
 
 class FinishIn(Schema):
-    attempts: list[AttemptIn]
-    duration_ms: int = 0
+    attempts: list[AttemptIn] = Field(max_length=200)
+    duration_ms: int = Field(0, ge=0, le=86_400_000)
 
 
 class RoundOut(Schema):

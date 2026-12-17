@@ -1,0 +1,542 @@
+# Lektionen dieses Clusters. Bauen: python tools/build_lessons.py A1-K3
+lessons:
+- id: L05
+  block: 0
+  title: ser und estar
+  emoji: ⚖️
+  can: Ich kann mich vorstellen und sagen, wo ich bin und wie es mir geht.
+  merk:
+    f: ser = 🧬 was / wer · 🌍 woher  |  estar = ⏳ wie gerade · 📍 wo
+    b: Wie ich mich fühl' und wo ich bin, da gehört estar hin.
+  words:
+  - ser
+  - estar
+  - cansado
+  - contento
+  - cerca
+  - bar
+  - beso
+  - enfermo
+  - playa
+  - sopa
+  theory: |
+    | Person | ser | estar |
+    |---|---|---|
+    | yo | soy | estoy |
+    | tú | eres | estás |
+    | él / ella / usted | es | está |
+    | nosotros | somos | estamos |
+    | ellos / ustedes | son | están |
+
+    **ser – was oder wer etwas ist:** Identität, Herkunft, Beruf, Eigenschaft. *Soy Tom. Soy de Hamburgo. La casa es grande.*
+
+    **estar – wo oder wie etwas gerade ist:** Ort, Zustand. *Estoy en Valencia. Estoy cansado. La sopa está fría.*
+
+    > **Kontrast zum Deutschen:** Deutsch hat nur „sein“. Frag dich jedes Mal: dauerhafte Eigenschaft oder Ort / momentaner Zustand?
+  notice:
+    text: Soy Tom y soy de Hamburgo. Ahora estoy en Valencia. La ciudad es muy bonita. Hoy estoy un poco cansado, pero estoy contento.
+    targets:
+    - soy
+    - estoy
+    - es
+    q:
+      q: Warum heißt es „estoy en Valencia“?
+      o:
+      - Ort → estar
+      - Herkunft → estar
+      - Eigenschaft → estar
+      a: 0
+      why: Wo jemand ist → estar. Woher jemand kommt → ser (soy de Hamburgo).
+  choice:
+  - s: Estoy cansado.
+    q: Was drückt der Satz aus?
+    o:
+    - 🧬 Eigenschaft / Identität
+    - ⏳ Zustand
+    - 📍 Ort
+    - 🌍 Herkunft
+    a: 1
+    code: SE
+    why: Müdigkeit ist ein momentaner Zustand → estar.
+  - s: Es alto.
+    q: Was drückt der Satz aus?
+    o:
+    - 🧬 Eigenschaft / Identität
+    - ⏳ Zustand
+    - 📍 Ort
+    - 🌍 Herkunft
+    a: 0
+    code: SE
+    why: Größe ist eine Eigenschaft → ser.
+  - s: Está en casa.
+    q: Was drückt der Satz aus?
+    o:
+    - 🧬 Eigenschaft / Identität
+    - ⏳ Zustand
+    - 📍 Ort
+    - 🌍 Herkunft
+    a: 2
+    code: SE
+    why: Ort → estar.
+  - s: Soy de Berlín.
+    q: Was drückt der Satz aus?
+    o:
+    - 🧬 Eigenschaft / Identität
+    - ⏳ Zustand
+    - 📍 Ort
+    - 🌍 Herkunft
+    a: 3
+    code: SE
+    why: Herkunft → ser de.
+  type:
+  - s: Yo ___ alemán.
+    h: ser
+    a:
+    - soy
+    code: SE
+    rule: 'ser: soy, eres, es, somos, son.'
+  - s: Nosotros ___ en el bar.
+    h: estar
+    a:
+    - estamos
+    code: SE
+    rule: 'estar: estoy, estás, está, estamos, están.'
+  - s: Tú ___ muy simpático.
+    h: ser
+    a:
+    - eres
+    code: SE
+    rule: ser, tú → eres.
+  - s: Ellos ___ cansados.
+    h: estar
+    a:
+    - están
+    accent: están
+    code: SE
+    rule: estar, ellos → están (mit Akzent).
+  - s: La sopa ___ fría.
+    h: ser oder estar?
+    a:
+    - está
+    accent: está
+    code: SE
+    rule: 'Zustand → estar: la sopa está fría.'
+  mixed:
+  - s: La casa ___ grande.
+    o:
+    - es
+    - está
+    a: 0
+    r:
+    - 🧬 Eigenschaft
+    - ⏳ Zustand
+    - 📍 Ort
+    - 🌍 Herkunft
+    ra: 0
+    code: SE
+  - s: Mi madre ___ en el trabajo.
+    o:
+    - es
+    - está
+    a: 1
+    r:
+    - 🧬 Eigenschaft
+    - ⏳ Zustand
+    - 📍 Ort
+    - 🌍 Herkunft
+    ra: 2
+    code: SE
+  - s: Hoy (yo) ___ enfermo.
+    o:
+    - soy
+    - estoy
+    a: 1
+    r:
+    - 🧬 Eigenschaft
+    - ⏳ Zustand
+    - 📍 Ort
+    - 🌍 Herkunft
+    ra: 1
+    code: SE
+  - s: Ana ___ de Madrid.
+    o:
+    - es
+    - está
+    a: 0
+    r:
+    - 🧬 Eigenschaft
+    - ⏳ Zustand
+    - 📍 Ort
+    - 🌍 Herkunft
+    ra: 3
+    code: SE
+  - s: Mis amigos ___ mucho.
+    o:
+    - trabaja
+    - trabajan
+    a: 1
+    code: PER
+    why: mis amigos → -an.
+  read:
+    title: Un mensaje de Carmen
+    text: ¡Hola, Tom! Estoy en Barcelona con mi hermana. La ciudad es muy bonita y la gente es muy simpática. Hoy estamos un poco cansadas porque caminamos mucho. El hotel está cerca de la playa. ¡Besos!
+    q:
+    - q: ¿Dónde está Carmen?
+      o:
+      - en Madrid
+      - en Barcelona
+      - en Hamburgo
+      a: 1
+    - q: ¿Por qué están cansadas?
+      o:
+      - porque caminan mucho
+      - porque trabajan
+      - porque el hotel es malo
+      a: 0
+  write:
+    prompt: 'Stell dich vor: Wer bist du, woher kommst du, wo bist du gerade, wie geht es dir heute? 4–5 Sätze.'
+    minSent: 4
+    req:
+    - label: ser benutzt
+      re: \b(soy|eres|es|somos|son)\b
+    - label: estar benutzt
+      re: \b(estoy|estás|está|estamos|están|esta|estas|estan)\b
+    model: Soy Tom y soy de Hamburgo. Soy ingeniero. Ahora estoy en casa. Hoy estoy muy contento porque es viernes.
+    codes:
+    - SE
+    - KON
+    - PER
+    - ORT
+  srs:
+  - p: Ich bin müde. (m) → ?
+    a:
+    - estoy cansado
+    code: SE
+  - p: Das Haus ist groß. → ?
+    a:
+    - la casa es grande
+    code: SE
+  - p: Wir sind in Valencia. → ?
+    a:
+    - estamos en valencia
+    code: SE
+  - p: (yo) ser → ?
+    a:
+    - soy
+    code: SE
+  - p: (ellos) estar → ?
+    a:
+    - están
+    accent: están
+    code: SE
+  - vars:
+    - - La sopa ___ fría.
+      - está
+    - - Madrid ___ en España.
+      - está
+    - - Mi padre ___ médico.
+      - es
+    - - Hoy ___ cansado. (yo)
+      - estoy
+    code: SE
+  fast:
+  - - La sopa ___ fría.
+    - - es
+      - está
+    - 1
+  - - Madrid ___ en España.
+    - - es
+      - está
+    - 1
+  - - Mi padre ___ médico.
+    - - es
+      - está
+    - 0
+  - - Hoy ___ cansado.
+    - - soy
+      - estoy
+    - 1
+  - - ___ de Berlín.
+    - - Soy
+      - Estoy
+    - 0
+  names:
+  - Barcelona
+  - Carmen
+  - Tom
+- id: L06
+  block: 1
+  title: Fragen und Verneinung
+  emoji: ❓
+  can: Ich kann Fragen stellen und etwas verneinen.
+  merk:
+    f: no + Verb · ¿Fragewort + Verb …?
+    b: '„no“ ist der Türsteher 🚪 direkt vor dem Verb. Fragewörter tragen immer einen Hut: qué, dónde, cómo.'
+  words:
+  - nunca
+  - arquitectura
+  - comprar
+  - donde_rel
+  - medicina
+  - pan
+  - problema
+  - quien_rel
+  - universidad
+  theory: |
+    **Verneinung:** „no“ steht direkt vor dem Verb: *No trabajo los domingos.*
+
+    **Fragen:** umgedrehtes Fragezeichen vorne, Fragewort zuerst: *¿Dónde vives?* Ja/Nein-Fragen oft ohne Umstellung: *¿Hablas inglés?*
+
+    | Fragewort | Bedeutung |
+    |---|---|
+    | ¿qué? | was? |
+    | ¿quién? | wer? |
+    | ¿dónde? | wo? |
+    | ¿cuándo? | wann? |
+    | ¿cómo? | wie? |
+    | ¿por qué? | warum? – Antwort: porque … |
+
+    > **Kontrast zum Deutschen:** „Ich arbeite *nicht*“ – das „nicht“ steht hinter dem Verb. Spanisch: *No* trabajo – davor. Fragewörter tragen immer einen Akzent.
+  notice:
+    text: —¿Dónde trabajas? —No trabajo, estudio. —¿Qué estudias? —Estudio arquitectura. —¿Y por qué estudias en Valencia? —Porque la universidad es muy buena.
+    targets:
+    - dónde
+    - 'no'
+    - qué
+    - porque
+    q:
+      q: '„por qué“ oder „porque“: Was steht in der Antwort?'
+      o:
+      - porque (zusammen, ohne Akzent)
+      - por qué (getrennt, mit Akzent)
+      a: 0
+      why: 'Frage: ¿por qué? Antwort: porque.'
+  choice:
+  - s: ¿Dónde vives?
+    q: Welche Antwort passt?
+    o:
+    - En Berlín.
+    - A las ocho.
+    - Muy bien.
+    a: 0
+    code: LEX
+    why: dónde = wo.
+  - s: ¿Cuándo trabajas?
+    q: Welche Antwort passt?
+    o:
+    - En casa.
+    - Los lunes.
+    - Porque sí.
+    a: 1
+    code: LEX
+    why: cuándo = wann.
+  - s: ¿Cómo estás?
+    q: Welche Antwort passt?
+    o:
+    - Bien, gracias.
+    - En Madrid.
+    - Es Ana.
+    a: 0
+    code: LEX
+    why: cómo = wie.
+  - s: ¿Quién es?
+    q: Welche Antwort passt?
+    o:
+    - Es mi hermana.
+    - Es grande.
+    - Mañana.
+    a: 0
+    code: LEX
+    why: quién = wer.
+  - s: ¿Por qué estudias español?
+    q: Welche Antwort passt?
+    o:
+    - Porque me gusta.
+    - Por la mañana.
+    - Con Ana.
+    a: 0
+    code: LEX
+    why: por qué → porque.
+  type:
+  - s: ¿___ vives? – En Hamburgo.
+    h: Fragewort
+    a:
+    - dónde
+    - donde
+    accent: dónde
+    code: LEX
+    rule: Ort → dónde (mit Akzent).
+  - s: ¿___ te llamas? – Me llamo Ana.
+    h: Fragewort
+    a:
+    - cómo
+    - como
+    accent: cómo
+    code: LEX
+    rule: Wie heißt du? → ¿Cómo te llamas?
+  - s: Yo ___ hablo alemán.
+    h: Verneinung
+    a:
+    - 'no'
+    code: ORD
+    rule: no steht direkt vor dem Verb.
+  - s: ¿___ es? – Es mi profesor.
+    h: Fragewort
+    a:
+    - quién
+    - quien
+    accent: quién
+    code: LEX
+    rule: Person → quién.
+  - s: ¿___ estudias? – Medicina.
+    h: Fragewort
+    a:
+    - qué
+    - que
+    accent: qué
+    code: LEX
+    rule: Sache → qué.
+  order:
+  - w:
+    - 'No'
+    - trabajo
+    - los
+    - domingos.
+    de: Ich arbeite sonntags nicht.
+    code: ORD
+    tip: „no“ direkt vor das Verb.
+  - w:
+    - ¿Dónde
+    - vive
+    - tu
+    - hermana?
+    de: Wo wohnt deine Schwester?
+    code: ORD
+    tip: Fragewort – Verb – Subjekt.
+  - w:
+    - ¿Por
+    - qué
+    - 'no'
+    - estudias
+    - hoy?
+    de: Warum lernst du heute nicht?
+    code: ORD
+    tip: Fragewort zuerst, dann no + Verb.
+  mixed:
+  - s: ¿Dónde ___ tus padres?
+    o:
+    - está
+    - están
+    a: 1
+    code: PER
+    why: tus padres = ellos → están.
+  - s: No ___ cansada.
+    o:
+    - soy
+    - estoy
+    a: 1
+    code: SE
+    why: Zustand → estar.
+  - s: ¿Qué ___ (tú)?
+    o:
+    - estudias
+    - estudia
+    a: 0
+    code: PER
+    why: tú → -as.
+  - s: Las chicas son ___.
+    o:
+    - simpáticos
+    - simpáticas
+    a: 1
+    code: KON
+    why: las chicas → feminin Plural.
+  - s: Hay ___ problema.
+    o:
+    - un
+    - una
+    a: 0
+    code: GEN
+    why: el problema → un problema.
+  read:
+    title: El chat del piso
+    text: 'Marta: ¿Quién compra el pan hoy? Luis: Yo no, hoy trabajo hasta las nueve. Marta: ¿Y tú, Ana? Ana: Vale, compro el pan. ¿Cuándo cenamos? Marta: A las diez, como siempre.'
+    q:
+    - q: ¿Por qué Luis no compra el pan?
+      o:
+      - porque trabaja hasta las nueve
+      - porque no tiene dinero
+      - porque cena
+      a: 0
+    - q: ¿Quién compra el pan?
+      o:
+      - Marta
+      - Luis
+      - Ana
+      a: 2
+  write:
+    prompt: Du triffst eine neue Mitbewohnerin. Schreibe 4 Fragen an sie und beantworte jede Frage für dich selbst. Mindestens eine Antwort ist verneint.
+    minSent: 6
+    req:
+    - label: mindestens 3 Fragen mit ¿
+      re: ¿
+      min: 3
+    - label: Verneinung mit „no“
+      re: \bno\b
+    - label: Fragewort mit Akzent
+      re: (dónde|qué|cómo|cuándo|quién|por qué)
+    model: ¿Cómo te llamas? Me llamo Tom. ¿De dónde eres? Soy de Hamburgo. ¿Dónde trabajas? Trabajo en una oficina. ¿Hablas alemán? No, no hablo alemán.
+    codes:
+    - ORD
+    - LEX
+    - ORT
+    - PER
+  srs:
+  - p: Wo wohnst du? → ?
+    a:
+    - ¿dónde vives?
+    accent: dónde vives
+    code: LEX
+  - p: Ich arbeite nicht. → ?
+    a:
+    - no trabajo
+    code: ORD
+  - p: warum? → ?
+    a:
+    - por qué
+    accent: por qué
+    code: LEX
+  - p: Wer ist das? → ?
+    a:
+    - ¿quién es?
+    accent: quién es
+    code: LEX
+  - vars:
+    - - ___ trabajo hoy. (Verneinung)
+      - 'no'
+    - - ¿___ vives? (wo?)
+      - dónde
+    - - ¿___ estás? (wie?)
+      - cómo
+    code: LEX
+  fast:
+  - - ___ vives? – En Berlín.
+    - - ¿Dónde
+      - ¿Cuándo
+    - 0
+  - - ___ estás? – Bien.
+    - - ¿Cómo
+      - ¿Qué
+    - 0
+  - - ___ trabajo hoy.
+    - - 'No'
+      - Nada
+    - 0
+  - - ¿___ estudias? – Porque me gusta.
+    - - Por qué
+      - Porque
+    - 0
+  names:
+  - Luis
+  - Marta
+  - Tom
