@@ -210,12 +210,18 @@ DERIVE = (
 )
 
 
+# einsilbige Formen bekommen mit Vorsilbe einen Akzent (vio → previó)
+MIT_VORSILBE = {"vi": "ví", "vio": "vió"}
+
+
 def _base(inf):
     """(Vorsilbe, Grundverb) für unregelmäßige Verben und ihre Ableitungen, sonst (None, None)."""
     if inf in IRR or inf in PART:
         return "", inf
     for b in sorted(DERIVE, key=len, reverse=True):
         if inf.endswith(b) and len(inf) > len(b):
+            if b == "ver" and inf[: -len(b)] != "pre":  # mover, llover, atreverse sind keine Ableitungen von ver
+                continue
             return inf[: -len(b)], b
     return None, None
 
@@ -269,7 +275,7 @@ def verb_forms(v):
     vowel = end in ("er", "ir") and stem[-1:] in "aeo"  # leer, creer, caer; -uir hat eigene Regel unten
     for tense, ends in END[end].items():
         if tense in irr:
-            out |= {pre + f for f in irr[tense]}
+            out |= {pre + (MIT_VORSILBE.get(f, f) if pre else f) for f in irr[tense]}
             continue
         for k, e in enumerate(ends):
             s = stem
@@ -292,7 +298,10 @@ def verb_forms(v):
             if vowel and tense == "part" and k == 0:
                 e = "ído"
             out.add(orth(s, e, end))
-    if inf.endswith(("cer", "cir")) and stem[-2:-1] in ("a", "e", "o", "u") and not irr and base is None:
+    if inf.endswith("cer") and vt and not irr:  # cocer, torcer: cuezo, cueza, cozamos
+        st = stem_change(stem, vt)[:-1] + "z"
+        out |= {st + e for e in ("o", "a", "as", "an")} | {stem[:-1] + "z" + e for e in ("amos", "áis")}
+    elif inf.endswith(("cer", "cir")) and stem[-2:-1] in ("a", "e", "o", "u") and not irr and base is None:
         st = stem[:-1] + "zc"  # ofrecer → ofrezco, ofrezca; conocer, parecer, producir
         out |= {st + e for e in ("o", "a", "as", "amos", "áis", "an")}
     if inf.endswith("ducir"):  # conducir → conduje, condujeron

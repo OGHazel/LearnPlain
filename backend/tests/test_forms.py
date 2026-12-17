@@ -77,3 +77,18 @@ def test_zc_verbs():
     assert {"ofrezco", "ofrezca", "ofrezcan"} <= verb("ofrecer")
     assert {"conozco", "conozcamos"} <= verb("conocer") and {"produzco", "produzca"} <= verb("producir")
     assert "hazca" not in verb("hacer")
+
+
+def test_verbs_ending_in_ver_are_not_derived_from_ver():
+    """Review Aufgabe 10: mover, remover, promover, llover, atreverse wurden als Ableitungen von ver behandelt."""
+    assert {"movió", "movía", "movido", "mueva"} <= verb("mover", vt="o→ue")
+    assert {"removió", "removía"} <= verb("remover", vt="o→ue") and "llovido" in verb("llover", vt="o→ue")
+    assert {"atrevió", "atrevía"} <= verb("atreverse")
+    assert not {"movea", "moveía", "movisto"} & verb("mover", vt="o→ue")
+
+
+def test_prever_and_cocer():
+    assert {"previó", "prevea", "previsto"} <= verb("prever") and "previo" not in verb("prever")
+    assert {"cuezo", "cueza", "cozamos"} <= verb("cocer", vt="o→ue") and not {"cozco", "cozca"} & verb(
+        "cocer", vt="o→ue"
+    )
