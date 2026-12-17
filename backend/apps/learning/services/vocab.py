@@ -68,8 +68,8 @@ SYN_MIN_REPS = 2  # Synonym erst, wenn das Wort selbst schon zweimal sicher gesa
 def syn_item(wid: str) -> dict | None:
     """Anderes Wort für ein gut bekanntes Wort (z. B. el zumo -> el jugo)."""
     w = catalog.words().get(wid)
-    syn = (w or {}).get("extra", {}).get("syn")
-    if not syn:
+    syn = w.get("extra", {}).get("syn") if w else None
+    if not w or not syn:
         return None
     clean = re.sub(r"\s*\(.*?\)", "", syn).strip()
     return {"id": wid, "es": w["es"], "de": w["de"], "a": [clean], "accent": clean, "note": syn}

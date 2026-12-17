@@ -7,6 +7,7 @@ Rückgabewerte sind einfache Dicts, damit andere Module keine Models brauchen.
 
 import unicodedata
 from functools import lru_cache
+from typing import Any
 
 from django.conf import settings
 
@@ -70,7 +71,7 @@ def _clusters(ver: int) -> list:
 
 @lru_cache(maxsize=4)
 def _lessons(ver: int) -> dict:
-    out = {"lesson": [], "check": {}, "placement": [p.data for p in PlacementItem.objects.all()]}
+    out: dict[str, Any] = {"lesson": [], "check": {}, "placement": [p.data for p in PlacementItem.objects.all()]}
     for L in Lesson.objects.all():
         d = {
             **L.data,
@@ -122,6 +123,22 @@ def _speech(ver: int) -> dict:
 def speech() -> dict:
     """Laute (Tipps für Laut-Baustellen) und Minimalpaare."""
     return _speech(version())
+
+
+def need_lesson(lid: str) -> dict:
+    """Lektion, die es geben muss (aus gespeicherten Sitzungen oder Lernständen). Fehlt sie nach einem
+    Inhaltsimport, kommt LookupError statt eines TypeError tief im Code."""
+    L = lesson(lid)
+    if L is None:
+        raise LookupError(f"Lektion {lid} gibt es nicht (mehr)")
+    return L
+
+
+def need_scenario(sid: str) -> dict:
+    sc = scenario(sid)
+    if sc is None:
+        raise LookupError(f"Szenario {sid} gibt es nicht (mehr)")
+    return sc
 
 
 def placement() -> list:

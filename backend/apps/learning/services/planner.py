@@ -1,6 +1,7 @@
 """Tagesplan: was heute dran ist (Vorbild: planToday im Prototyp)."""
 
 from datetime import timedelta
+from typing import Any
 
 from apps.content.services import catalog
 
@@ -58,29 +59,33 @@ def due_today(user) -> int:
     return reviews.due_until(user, clock.day_offset(1)).count()
 
 
-def plan(user, profile) -> dict:
+def plan(user, profile) -> dict[str, Any]:
     """Art der heutigen Sitzung mit Kapiteln; Grundlage für Anzeige und Sitzungsaufbau."""
     due = due_today(user)
     nxt = next_lesson(user)
-    kind, lesson = "review", None
+    kind: str = "review"
+    lesson: dict | None = None
     if nxt is None and not profile.check_passed and profile.check_after and clock.today() >= profile.check_after:
         kind, lesson = "check", catalog.checks()[0] if catalog.checks() else None
     elif profile.consolidate and catalog.lesson(profile.consolidate):
         kind, lesson = "consolidate", catalog.lesson(profile.consolidate)
     elif nxt is not None and (due <= MAX_DUE_FOR_NEW or days_since_new(user, profile) >= MAX_DAYS_WITHOUT_NEW):
         kind, lesson = "lesson", nxt
-    if kind == "check" and lesson is None:
+    if lesson is None:  # z. B. keine Nachprüfung im Inhalt: dann Wiederholung
         kind = "review"
-    if kind == "lesson" and profile.tested is not None and lesson["id"] not in profile.tested:
+    if kind == "lesson" and lesson and profile.tested is not None and lesson["id"] not in profile.tested:
         kind = "entry"  # nie geprüft: erst kurz testen, ob die Lektion schon sitzt
     new_words = (
-        min(NEW_WORDS_PER_DAY, len(vocab.pending_words(user, lesson, catalog.lessons()))) if kind == "lesson" else 0
+        min(NEW_WORDS_PER_DAY, len(vocab.pending_words(user, lesson, catalog.lessons())))
+        if kind == "lesson" and lesson
+        else 0
     )
+    title, emoji = (lesson["title"], lesson.get("emoji", "")) if lesson else ("", "")
     label = {
-        "lesson": lambda: f"{lesson.get('emoji', '')} {lesson['title']} · {new_words} neue Wörter",
-        "consolidate": lambda: f"🔧 Festigen: {lesson['title']}",
-        "check": lambda: f"🎯 {lesson['title']}",
-        "entry": lambda: f"🔎 Kurzer Check: {lesson['title']} – kannst du das schon?",
+        "lesson": lambda: f"{emoji} {title} · {new_words} neue Wörter",
+        "consolidate": lambda: f"🔧 Festigen: {title}",
+        "check": lambda: f"🎯 {title}",
+        "entry": lambda: f"🔎 Kurzer Check: {title} – kannst du das schon?",
         "review": lambda: (
             "🔁 Viele Wiederholungen – heute kein neuer Stoff"
             if due > MAX_DUE_FOR_NEW

@@ -50,18 +50,19 @@ def render(root: Path, engine: str, voice: str | None = None, only=KINDS, limit:
     todo = {h: text for _, _, text, h in queue if h not in existing}
     if limit:
         todo = dict(list(todo.items())[:limit])
-    tts = ENGINES[engine](voice) if todo else None
     t0, done = time.time(), 0
-    for h, text in todo.items():
-        sub = root / h[:2]
-        sub.mkdir(exist_ok=True)
-        wav, opus = sub / f"{h}.wav", sub / f"{h}.opus"
-        tts.render(text, wav)
-        existing[h] = opus if to_opus(wav, opus) else wav
-        done += 1
-        if done % 200 == 0:
-            rate = done / (time.time() - t0)
-            log(f"  {done}/{len(todo)} · {rate:.1f} Clips/s · noch ~{(len(todo) - done) / rate / 60:.0f} min")
+    if todo:  # Engine nur laden, wenn es etwas zu rendern gibt (Piper braucht ein paar Sekunden)
+        tts = ENGINES[engine](voice)
+        for h, text in todo.items():
+            sub = root / h[:2]
+            sub.mkdir(exist_ok=True)
+            wav, opus = sub / f"{h}.wav", sub / f"{h}.opus"
+            tts.render(text, wav)
+            existing[h] = opus if to_opus(wav, opus) else wav
+            done += 1
+            if done % 200 == 0:
+                rate = done / (time.time() - t0)
+                log(f"  {done}/{len(todo)} · {rate:.1f} Clips/s · noch ~{(len(todo) - done) / rate / 60:.0f} min")
 
     rows = [
         AudioClip(item_kind=k, item_id=i, text=t, voice=f"{engine}:{voice}", hash=h, file=f"{h[:2]}/{existing[h].name}")

@@ -89,7 +89,7 @@ def public(task: dict) -> dict:
     if t == "pair":
         it["say"] = task["item"][task["item"]["target"]]["es"]
     if t == "role":
-        it["steps"] = [_role_public(x, task.get("test")) for x in it["steps"]]
+        it["steps"] = [_role_public(x, bool(task.get("test"))) for x in it["steps"]]
         yours = [k for k, x in enumerate(task["item"]["steps"]) if "you" in x]
         done = task.get("st", {}).get("at", 0)
         it["at"] = yours[done] if done < len(yours) else None  # Schritt, der gerade dran ist (nach Neuladen)
@@ -128,7 +128,7 @@ def _idx(ans: dict, key: str, n: int) -> int:
 
 def _text(ans: dict) -> str:
     v = ans.get("text")
-    if not isinstance(v, str) or not grading.norm(v) or len(v) > 4000:   # auch „¿?“ ist keine Antwort
+    if not isinstance(v, str) or not grading.norm(v) or len(v) > 4000:  # auch „¿?“ ist keine Antwort
         raise BadAnswer("Bitte eine Antwort eingeben")
     return v
 
@@ -339,6 +339,7 @@ def h_role(task, it, st, ans, is_word):
         raise BadAnswer("Dieser Schritt ist gerade nicht dran")
     step, test = steps[k], bool(task.get("test"))
     first_try = st["tries"] == 0
+    log: list[str] = []
     if step["you"] == "choice" and not test:
         o = step["o"][_idx(ans, "o", len(step["o"]))]
         if not o.get("ok"):  # falsche Option: Rückmeldung, nochmal wählen
@@ -349,10 +350,9 @@ def h_role(task, it, st, ans, is_word):
                 log=[o.get("code") or "LEX"] if first_try else [],
                 feedback={"fb": o.get("fb", ""), "step_done": False},
             )
-        hit, log = True, []
+        hit = True
     else:
         hit = _role_hit(step, _text(ans))
-        log = []
         if not hit and not test and st["tries"] + 1 < ROLE_TRIES:  # Rollenspiel: zweiter Versuch mit Tipp
             st["tries"] += 1
             return _res(False, False, log=["LEX"], feedback={"hint": step.get("hint", ""), "step_done": False})

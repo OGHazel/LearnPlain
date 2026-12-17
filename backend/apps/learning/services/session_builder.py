@@ -52,7 +52,7 @@ def warm_tasks(user, rng) -> list[dict]:
     return out
 
 
-def old_items(user, lesson: dict, rng) -> list[dict]:
+def old_items(user, lesson: dict, rng) -> list[tuple[str, dict, str | None]]:
     """Material aus früheren Lektionen für die gemischte Phase, häufige Fehlercodes zuerst."""
     top = vocab.top_codes(user)
     items = []
@@ -69,10 +69,10 @@ def old_items(user, lesson: dict, rng) -> list[dict]:
 
 
 def mixed(user, lesson, rng) -> list[dict]:
-    cur = [("choice", x, None) for x in lesson.get("mixed", [])]
+    cur: list[tuple[str, dict, str | None]] = [("choice", x, None) for x in lesson.get("mixed", [])]
     rng.shuffle(cur)
     old = old_items(user, lesson, rng)[: max(2, math.ceil(len(cur) * 0.8))]
-    out = []
+    out: list[tuple[str, dict, str | None]] = []
     while cur or old:
         if cur:
             out.append(cur.pop(0))
@@ -138,8 +138,10 @@ def build(user, plan: dict, speak: bool = False) -> list[dict]:
         (catalog.check if kind == "check" else catalog.lesson)(plan["lesson"]["id"]) if plan.get("lesson") else None
     )
     lid = lesson["id"] if lesson else ""
+    if lesson is None and kind in ("lesson", "consolidate", "entry", "check"):
+        raise LookupError(f"Für „{kind}“ fehlt die Lektion im Plan")
 
-    if kind == "lesson":
+    if kind == "lesson" and lesson:
         words = vocab.pending_words(user, lesson, catalog.lessons())[:NEW_WORDS]
         w_neu, w_practice = word_tasks(user, words, rng)
         out += w_neu
@@ -158,7 +160,7 @@ def build(user, plan: dict, speak: bool = False) -> list[dict]:
                 out.append(w_practice.pop(0))
         out.append(_t("apply", "read", lesson["read"]))
         out.append(_t("apply", "write", lesson["write"]))
-    elif kind == "consolidate":
+    elif kind == "consolidate" and lesson:
         words = vocab.pending_words(user, lesson, catalog.lessons())[:4]
         w_neu, w_practice = word_tasks(user, words, rng, intro=False)
         out += w_neu
@@ -166,9 +168,9 @@ def build(user, plan: dict, speak: bool = False) -> list[dict]:
         rng.shuffle(types)
         out += types + mixed(user, lesson, rng) + w_practice
         out.append(_t("apply", "write", lesson["write"], repeat=True))
-    elif kind == "entry":
+    elif kind == "entry" and lesson:
         out += entry_tasks(lesson, rng)
-    elif kind == "check":
+    elif kind == "check" and lesson:
         ch = [_t("check", "choice", x, test=True) for x in lesson["choice"]]
         ty = [_t("check", "type", x, test=True) for x in lesson["type"]]
         rng.shuffle(ch)
