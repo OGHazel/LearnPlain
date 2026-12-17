@@ -227,6 +227,8 @@ def scenario_tasks(user, sc: dict, unit: int, rng) -> list[dict]:
         out += [_t("practice", "choice", x) for x in u.get("choice", [])]
         out += [_t("practice", "type", x) for x in u.get("type", [])]
         out += [_t("practice", "order", x) for x in u.get("order", [])]
+    elif u["kind"] == "read":
+        out.append(_t("apply", "read", u["item"]))
     else:
         out.append(
             _t(

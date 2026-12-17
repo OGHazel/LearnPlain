@@ -1,5 +1,5 @@
 """Szenarien: alle 62 importiert und frei startbar. Jede Einheit ist eine Sitzung (Wörter, Sprachmittel,
-Rollenspiel, Generalprobe). Das Rollenspiel bewertet der Server: Erkennungsmuster auf die normalisierte
+Rollenspiel, Generalprobe, mit Lesetext zuletzt Lesen). Das Rollenspiel bewertet der Server: Erkennungsmuster auf die normalisierte
 Antwort, im Rollenspiel zwei Versuche mit Tipp, in der Generalprobe einer ohne Hilfen."""
 
 from datetime import date
@@ -84,11 +84,14 @@ def test_all_62_scenarios_imported(db):
     scs = catalog.scenarios()
     assert len(scs) == 62 and len({s["id"] for s in scs}) == 62
     cafe = catalog.scenario(CAFE)
+    # Aufgabe 9: Szenarien mit Lesetext bekommen „Lesen“ als fünfte Einheit (hinten, damit
+    # vorhandene Spielstände ihre Stelle behalten); das Café hat einen Lesetext
     assert cafe["title"] == "Im Café bestellen" and [u["kind"] for u in cafe["units"]] == [
         "words",
         "practice",
         "role",
         "role",
+        "read",
     ]
     assert cafe["units"][3]["test"] is True
 
@@ -103,7 +106,7 @@ def test_list_shows_progress_and_word_readiness(client, user):
     assert (
         cafe["unit"] == 0
         and cafe["done"] is False
-        and cafe["units"] == ["Wörter", "Sprachmittel", "Rollenspiel", "Generalprobe – ohne Hilfen"]
+        and cafe["units"] == ["Wörter", "Sprachmittel", "Rollenspiel", "Generalprobe – ohne Hilfen", "Lesen"]
     )
     assert cafe["words"] == {"ok": 0, "prac": 0, "miss": n, "total": n}
     vocab.add_words(user, catalog.scenario(CAFE)["units"][0]["words"][:3])
@@ -125,7 +128,7 @@ def test_words_unit_introduces_the_scenario_words(client, user):
     assert s["kind"] == "scenario" and s["scenario"] == {
         "id": CAFE,
         "unit": 0,
-        "units": 4,
+        "units": 5,  # mit Lesen (Aufgabe 9)
         "title": "Im Café bestellen",
     }
     intro = [t for t in s["tasks"] if t["type"] == "vintro"]
@@ -141,12 +144,13 @@ def test_scenario_does_not_block_the_daily_session(client, user):
     assert s2["kind"] == "scenario"
 
 
-def test_four_sessions_complete_the_scenario(client, user):
-    for k in range(4):
+def test_all_units_complete_the_scenario(client, user):
+    # Aufgabe 9: fünf Einheiten statt vier (Lesen am Ende), fertig erst nach der letzten
+    for k in range(5):
         s = start(client)
         assert s["scenario"]["unit"] == k
         res = finish_all(client, s)
-        assert res["scenario"]["done"] is (k == 3)
+        assert res["scenario"]["done"] is (k == 4)
     assert res["can"] == catalog.scenario(CAFE)["can"]
     st = ScenarioState.objects.get(user=user, scenario_id=CAFE)
     assert st.done_on == DAY
@@ -261,7 +265,7 @@ def test_today_offers_the_current_scenario(client, user):
         "title": "Im Café bestellen",
         "emoji": catalog.scenario(CAFE)["emoji"],
         "unit": 1,
-        "units": 4,
+        "units": 5,  # mit Lesen (Aufgabe 9)
         "next": "Sprachmittel",
     }
 
@@ -275,3 +279,45 @@ def test_role_progress_survives_reload(client, user):
     answer(client, s["id"], i, {"step": ks[0], **right(steps[ks[0]])})
     again = client.get(f"/api/learning/sessions/{s['id']}").json()["tasks"][i]["item"]
     assert again["at"] == ks[1]
+
+
+# ---------- Lesen (Aufgabe 9) ----------
+
+NO_TEXT = "A1-K2-S4"  # Szenario ohne Lesetext
+
+
+def test_scenario_without_text_keeps_four_units(db):
+    assert [u["kind"] for u in catalog.scenario(NO_TEXT)["units"]] == ["words", "practice", "role", "role"]
+
+
+def test_reading_unit_hides_solutions_and_is_graded_on_server(client, user):
+    at_unit(user, 4)
+    s = start(client)
+    k, t = next((k, t) for k, t in enumerate(s["tasks"]) if t["type"] == "read")
+    assert t["item"]["text"] and t["item"]["title"] and "gloss" in t["item"]  # Glossar darf leer sein
+    assert all(set(q) == {"q", "o"} for q in t["item"]["q"])  # keine Lösung im Client
+    q = LearnSession.objects.get(id=s["id"]).tasks[k]["item"]["q"]
+    wrong = answer(client, s["id"], k, {"q": 0, "o": (q[0]["a"] + 1) % len(q[0]["o"])}).json()
+    assert wrong["ok"] is False and wrong["feedback"]["answer"] == q[0]["a"]
+    assert ErrorLog.objects.filter(user=user, code="LEX").exists()
+
+
+def test_reading_completes_the_scenario(client, user):
+    at_unit(user, 4)
+    res = finish_all(client, start(client))
+    assert res["scenario"] == {"id": CAFE, "unit": 4, "units": 5, "done": True}
+    assert ScenarioState.objects.get(user=user, scenario_id=CAFE).done_on == DAY
+
+
+def test_progress_from_four_units_survives_the_new_unit(client, user):
+    """Spielstände von vor Aufgabe 9 (4 Einheiten): Geschafftes bleibt geschafft, Angefangenes an seiner Stelle."""
+    old_day = date(2026, 2, 1)
+    ScenarioState.objects.create(user=user, scenario_id=CAFE, unit=4, done_on=old_day)
+    ScenarioState.objects.create(user=user, scenario_id="A1-K1-S1", unit=3)
+    rows = {x["id"]: x for x in client.get("/api/learning/scenarios").json()}
+    assert rows[CAFE]["done"] is True and rows["A1-K1-S1"]["done"] is False
+    # das geschaffte Café bietet die neue Einheit an, ohne den Abschluss zu verlieren
+    assert start(client)["scenario"]["unit"] == 4
+    assert ScenarioState.objects.get(user=user, scenario_id=CAFE).done_on == old_day
+    # das angefangene Szenario geht mit der Generalprobe weiter
+    assert start(client, sid="A1-K1-S1")["scenario"]["unit"] == 3

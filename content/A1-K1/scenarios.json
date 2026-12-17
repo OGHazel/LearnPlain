@@ -299,6 +299,51 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Ficha de inscripción",
+      "text": "Escuela de idiomas Mercat – Ficha de inscripción\nNombre: Lucía\nApellidos: García López\nEdad: 29 años\nNacionalidad: española\nCiudad: Valencia\nProfesión: profesora de inglés\nTeléfono: 612 45 78 90\nSobre mí: Hola, me llamo Lucía. Soy de Valencia y vivo en Ruzafa. Soy profesora de inglés. Hablo español, inglés y un poco de alemán. Quiero estudiar alemán los martes y los jueves por la tarde.",
+      "gloss": {
+       "escuela de idiomas": "Sprachschule",
+       "ficha de inscripción": "Anmeldeformular",
+       "apellidos": "Nachnamen",
+       "nacionalidad": "Nationalität",
+       "profesión": "Beruf",
+       "sobre mí": "über mich"
+      },
+      "q": [
+       {
+        "q": "¿Cuántos años tiene Lucía?",
+        "o": [
+         "19",
+         "29",
+         "39"
+        ],
+        "a": 1
+       },
+       {
+        "q": "¿Qué es Lucía?",
+        "o": [
+         "Camarera",
+         "Médica",
+         "Profesora"
+        ],
+        "a": 2
+       },
+       {
+        "q": "¿Qué quiere estudiar Lucía?",
+        "o": [
+         "Alemán",
+         "Inglés",
+         "Español"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -607,6 +652,44 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Café Mercat – Carta",
+      "text": "Café Mercat – Carta\nCafé solo: 1,20 €\nCortado: 1,40 €\nCafé con leche: 1,50 €\nTé: 1,50 €\nAgua: 1,00 € · Agua con gas: 1,20 €\nZumo de naranja: 2,80 €\nCaña: 2,00 € · Vino tinto o blanco: 2,50 €\nTostada con tomate: 2,20 €\nCruasán: 1,60 €\nBocadillo de tortilla: 3,50 €\nCafé para llevar: + 0,20 €. ¡Puedes pagar con tarjeta!",
+      "gloss": {},
+      "q": [
+       {
+        "q": "¿Cuánto cuesta un cortado?",
+        "o": [
+         "1,20 €",
+         "1,40 €",
+         "1,50 €"
+        ],
+        "a": 1
+       },
+       {
+        "q": "¿Qué cuesta 2,80 €?",
+        "o": [
+         "El zumo de naranja",
+         "La caña",
+         "El bocadillo"
+        ],
+        "a": 0
+       },
+       {
+        "q": "Un café con leche para llevar cuesta …",
+        "o": [
+         "1,50 €",
+         "1,70 €",
+         "1,20 €"
+        ],
+        "a": 1
+       }
+      ]
+     }
     }
    ]
   },
@@ -879,6 +962,44 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Chat con Ana",
+      "text": "Ana: ¡Hola, Jonas! ¿Qué tal?\nJonas: Hola, Ana. Muy bien, ¿y tú?\nAna: Bien. ¿Quedamos el sábado?\nJonas: El sábado no puedo, lo siento. ¿El domingo?\nAna: Vale. ¿A qué hora te va bien?\nJonas: A las once de la mañana.\nAna: Perfecto. ¿Dónde quedamos?\nJonas: En el Café Mercat, en la terraza.\nAna: ¡Vale! Hasta el domingo.",
+      "gloss": {},
+      "q": [
+       {
+        "q": "¿Qué día quedan?",
+        "o": [
+         "El sábado",
+         "El domingo",
+         "El lunes"
+        ],
+        "a": 1
+       },
+       {
+        "q": "¿A qué hora?",
+        "o": [
+         "A las 11:00",
+         "A las 13:00",
+         "A las 23:00"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Dónde quedan?",
+        "o": [
+         "En el café de Pablo",
+         "En la terraza del Café Mercat",
+         "En la ciudad"
+        ],
+        "a": 1
+       }
+      ]
+     }
     }
    ]
   }

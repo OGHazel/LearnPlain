@@ -29,6 +29,7 @@ Erkennungsmuster gelten für ganze Wörter: der Builder schreibt jedes Muster al
 („reinici\w*“). Die Optionen werden beim Bauen gemischt (fest pro Szenario, damit die
 Ausgabe stabil bleibt); im YAML steht die richtige Option der Übersicht halber vorne. Die Wortliste der Einheit
 „Wörter“ entsteht automatisch: Wörter mit diesem Szenario, die im Szenario vorkommen, zuerst.
+Hat das Szenario einen Lesetext (texts.json, kind read), wird er als letzte Einheit „Lesen“ angehängt.
 """
 
 import random
@@ -156,6 +157,19 @@ def words_for(cl, n, texts):
     return [w["id"] for w in pool[:10]]
 
 
+def reading(cl, n):
+    """Lesetext des Szenarios (texts.json, kind read) als letzte Einheit. Hinten, damit vorhandene
+    Spielstände ihre Stelle behalten; ohne Text bleibt es bei vier Einheiten."""
+    p = ROOT / cl / "texts.json"
+    texts = read_json(p).get("texts", []) if p.exists() else []
+    t = next((x for x in texts if x.get("scen") == n and x.get("kind") == "read"), None)
+    if not t:
+        return []
+    q = [{"q": x["q"], "o": x["o"], "a": x["a"]} for x in t.get("questions", [])]
+    item = {"title": t["title"], "text": t["es"], "gloss": t.get("gloss", {}), "q": q}
+    return [{"kind": "read", "title": "Lesen", "item": item}]
+
+
 def build(cl):
     src = read_yaml(ROOT / cl / "scenarios.yaml")
     titles = {
@@ -200,7 +214,8 @@ def build(cl):
                     {"kind": "practice", "title": sc.get("practice_title", "Sprachmittel"), **practice},
                     {"kind": "role", "title": "Rollenspiel", "test": False, "steps": role},
                     {"kind": "role", "title": "Generalprobe – ohne Hilfen", "test": True, "steps": test},
-                ],
+                ]
+                + reading(cl, n),
             }
         )
     write_json(ROOT / cl / "scenarios.json", {"cl": cl, "scenarios": out}, indent=1)
