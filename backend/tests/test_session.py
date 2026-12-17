@@ -328,3 +328,12 @@ def test_reason_phase_survives_reload(client, placed):
     answer(client, s["id"], i, {"o": tasks[i]["item"]["a"]})
     pub = client.get(f"/api/learning/sessions/{s['id']}").json()["tasks"][i]["item"]
     assert pub["phase"] == "r" and pub["r"]
+
+
+def test_answer_of_only_punctuation_is_422_not_500(client, placed):
+    """Regression (gefunden von mypy): „¿?“ ist nicht leer, wird normalisiert aber zu nichts -> vorher 500."""
+    s = start(client)
+    i, s = skip_to(client, s, "type")
+    r = answer(client, s["id"], i, {"text": "¿?"})
+    assert r.status_code == 422
+    assert LearnSession.objects.get(id=s["id"]).pos == i   # kein Versuch verbraucht

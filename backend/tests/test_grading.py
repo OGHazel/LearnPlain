@@ -29,7 +29,9 @@ def test_real_other_form_is_not_a_typo():
 
 
 def test_empty_answer():
-    assert grading.check_text("   ", ["la"], None) is None
+    """Leer (auch nur Leerzeichen oder Satzzeichen) ist falsch, nie None (None führte zu Serverfehler 500)."""
+    for raw in ("   ", "¿?", ""):
+        assert grading.check_text(raw, ["la"], None)["ok"] is False
 
 
 def test_requirements_of_writing():

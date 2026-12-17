@@ -28,12 +28,12 @@ def levenshtein(a: str, b: str) -> int:
     return prev[-1]
 
 
-def check_text(raw: str, accepted: list[str], accent: str | None = None, is_word=lambda w: False) -> dict | None:
-    """None bei leerer Eingabe. Sonst ok, accent (Akzent/Tippfehler-Hinweis), near (Tippfehler), exact."""
+def check_text(raw: str, accepted: list[str], accent: str | None = None, is_word=lambda w: False) -> dict:
+    """ok, accent (Akzent/Tippfehler-Hinweis), near (Tippfehler), exact. Leere Eingabe ist einfach falsch."""
     v = norm(raw or "")
-    if not v:
-        return None
     exact = accent or accepted[0]
+    if not v:
+        return {"ok": False, "accent": False, "near": False, "exact": exact}
     ok = [norm(a) for a in accepted]
     if v in ok:
         return {"ok": True, "accent": bool(accent) and v != norm(exact), "near": False, "exact": exact}
