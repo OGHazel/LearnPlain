@@ -13,7 +13,7 @@ env = os.environ.get
 # DEBUG ist ohne Angabe an (Entwicklung). Im Betrieb DJANGO_DEBUG=0 setzen: dann müssen
 # Secret Key und DB-Passwort als Secret vorhanden sein, sonst startet das Backend nicht.
 DEBUG = env("DJANGO_DEBUG", "1") == "1"
-DEV_SECRET_KEY = "nur-fuer-entwicklung"
+DEV_SECRET_KEY = "nur-fuer-entwicklung"  # noqa: S105 (nur Entwicklung; im Betrieb verhindert die Sperre unten den Start)
 SECRET_KEY = read_secret("DJANGO_SECRET_KEY", DEV_SECRET_KEY, required=not DEBUG)
 if not DEBUG and len(SECRET_KEY) < 40:
     raise ImproperlyConfigured(
