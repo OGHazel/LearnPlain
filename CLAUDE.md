@@ -16,6 +16,12 @@ Spanisch-Lern-App für deutschsprachige Lernende. Sprache in Code-Kommentaren, C
 - `DJANGO_DEBUG=1` ist im Entwicklungsmodus gewollt und kein Finding.
 - Commits ohne Co-Author- oder Session-Zeilen.
 
+## Aufgaben und Commits
+- Jeder Plan und jede neue Aufgabe bekommt die nächste fortlaufende Aufgabennummer.
+- Ein Commit je Aufgabe: `Added Feature <Nr>`. Weitere Arbeit vor dem Review wird in diesen Commit eingearbeitet.
+- Nach einem nicht bestandenen Code Review (auch rote CI): genau ein Commit `Changes after CR <Nr>`.
+- Vergeben: 1 Windows-Setup (#8) · 2 Täglich lernen (#9) · 3 CI (#10) · 4 Update Next 16/TS 7/Node 24/Python 3.14 (#25) · nächste: 5
+
 ## Prüfungen (laufen in GitHub Actions)
 - Tests: `cd backend && python -m pytest -q` (braucht PostgreSQL)
 - QA: `ruff check backend content/tools speech`, `pip-audit` und `npm audit`, Inhalts-Checker und Neubau, `npm run typecheck`, `npm run check:arch`, `npm run build`
