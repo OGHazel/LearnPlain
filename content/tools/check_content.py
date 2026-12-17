@@ -10,7 +10,7 @@ Fehler  = muss behoben werden (Exit-Code 1).
 Warnung = ansehen; oft gewollt (z. B. ein Wort aus dem Glossar).
 """
 import json, os, re, sys, unicodedata
-from collections import Counter, defaultdict
+from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
@@ -153,7 +153,7 @@ form_owner = {}          # Wortform -> ids (für Wiederholungszählung)
 multi = {}               # mehrteilige Einträge -> Phrasen
 summary = []
 
-for ci, c in enumerate(clusters):
+for c in clusters:
     cid, lvl = c["id"], c["level"]
     for L in LEVELS[:LEVELS.index(lvl) + 1]:
         known |= set(x.lower() for x in func.get(L, []))
@@ -180,7 +180,7 @@ for ci, c in enumerate(clusters):
         if not check: pass
         else:
             if w.get("wt") not in WT: E(where, f"unbekannte Wortart '{w.get('wt')}'")
-            if w.get("kind") not in KIND: E(where, f"kind muss core oder topic sein")
+            if w.get("kind") not in KIND: E(where, "kind muss core oder topic sein")
             if w.get("lvl") != lvl: E(where, f"Stufe {w.get('lvl')} passt nicht zum Cluster ({lvl})")
             if w.get("cl") != cid: E(where, f"cl '{w.get('cl')}' passt nicht zum Ordner")
             bad = set(w.get("scen", [])) - scen_ok

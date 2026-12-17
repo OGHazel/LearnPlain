@@ -34,7 +34,8 @@ def targets(only: set[str]):
 
 
 def clip_hash(engine: str, voice: str, text: str) -> str:
-    return hashlib.sha1(f"{engine}|{voice}|{text}|{VERSION}".encode()).hexdigest()[:24]
+    # nur Dateiname aus dem Inhalt, keine Sicherheitsfunktion
+    return hashlib.sha1(f"{engine}|{voice}|{text}|{VERSION}".encode(), usedforsecurity=False).hexdigest()[:24]
 
 
 def render(root: Path, engine: str, voice: str | None = None, only=KINDS, limit: int = 0, log=print) -> dict:
