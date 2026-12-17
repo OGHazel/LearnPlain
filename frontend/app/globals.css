@@ -68,7 +68,8 @@ input:focus, textarea:focus { outline:none; border-color:var(--accent); }
 .fb.ok { background:var(--ok-bg); border:1px solid var(--ok); }
 .fb.hint { background:var(--hint-bg); border:1px solid var(--hint); }
 .fb.bad { background:var(--bad-bg); border:1px solid var(--bad); }
-.textbox { background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px; font-size:18px; line-height:1.9; }
+.textbox { background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px; font-size:18px; line-height:1.9; white-space:pre-line; }
+.gloss { margin:8px 0; font-size:15px; } .gloss dl { display:grid; grid-template-columns:auto 1fr; gap:2px 12px; margin:6px 0 0; } .gloss dl div { display:contents; } .gloss dd { margin:0; color:var(--muted, #666); }
 .w { padding:2px 3px; border-radius:4px; cursor:pointer; background:none; border:none; font-size:inherit; }
 .w.found { background:var(--ok-bg); } .w.miss { background:var(--bad-bg); } .w.reveal { background:#ffd6a5; }
 .tiles { display:flex; flex-wrap:wrap; gap:7px; min-height:52px; padding:8px; border:1px dashed #bbb; border-radius:10px; background:#fff; margin:8px 0; }

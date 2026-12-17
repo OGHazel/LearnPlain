@@ -85,6 +85,11 @@ export function ReadTask(p: TaskProps) {
     <div>
       <h2>{it.title}</h2>
       <div className="textbox" lang="es">{it.text}</div>
+      {it.gloss && Object.keys(it.gloss).length > 0 && <details className="gloss">
+        <summary>Wörter im Text</summary>
+        <dl>{Object.entries(it.gloss as Record<string, string>).map(([es, de]) =>
+          <div key={es}><dt lang="es">{es}</dt><dd>{de}</dd></div>)}</dl>
+      </details>}
       {cur && <>
         <div className="question">{q.qi + 1}/{it.q.length}: {cur.q}</div>
         {cur.o.map((o: string, k: number) => <button key={k} disabled={q.picked !== null}
