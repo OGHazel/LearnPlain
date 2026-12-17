@@ -6,5 +6,5 @@ gunicorn>=23
 pytest>=8
 pytest-django>=4.9
 # Sprachausgabe (CPU) für render_audio
-piper-tts>=1.2
+piper-tts>=1.9.1
 # Kokoro optional (braucht PyTorch): pip install kokoro soundfile
