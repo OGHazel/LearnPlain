@@ -1,5 +1,4 @@
 """TTS-Engines für das Vorab-Rendering. Jede Engine schreibt eine WAV-Datei."""
-import io
 import math
 import shutil
 import struct
@@ -32,7 +31,7 @@ class PiperEngine(Engine):
         self.bin = shutil.which("piper") or "piper"
 
     def render(self, text, out_wav):
-        subprocess.run([self.bin, "--model", str(self.model), "--output_file", str(out_wav)],
+        subprocess.run([self.bin, "--model", str(self.model), "--output_file", str(out_wav)],  # noqa: S603 (feste Argumente, Text über stdin)
                        input=text.encode("utf-8"), check=True, capture_output=True)
 
 
@@ -58,7 +57,6 @@ class DummyEngine(Engine):
 
     def render(self, text, out_wav):
         rate, secs = 16000, min(2.0, 0.2 + 0.05 * len(text))
-        buf = io.BytesIO()
         with wave.open(str(out_wav), "wb") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(rate)
             w.writeframes(b"".join(struct.pack("<h", int(3000 * math.sin(2 * math.pi * 440 * i / rate)))
@@ -73,7 +71,8 @@ def to_opus(wav: Path, opus: Path) -> bool:
     """WAV nach Opus (24 kbit/s, Sprache). Ohne ffmpeg bleibt es bei WAV."""
     if not shutil.which("ffmpeg"):
         return False
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-c:a", "libopus", "-b:a", "24k",
+    # feste Argumente, ffmpeg wurde oben im PATH gefunden
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-c:a", "libopus", "-b:a", "24k",  # noqa: S603, S607
                     "-application", "voip", str(opus)], check=True)
     wav.unlink()
     return True

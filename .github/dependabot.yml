@@ -1,0 +1,17 @@
+# Wöchentliche Update-PRs für Abhängigkeiten, gebündelt je Bereich statt einzeln.
+version: 2
+updates:
+  - package-ecosystem: pip
+    directories: ["/backend", "/speech"]
+    schedule: { interval: weekly, day: monday }
+    groups: { python: { patterns: ["*"], update-types: [minor, patch] } }
+  - package-ecosystem: npm
+    directory: /frontend
+    schedule: { interval: weekly, day: monday }
+    groups: { npm: { patterns: ["*"], update-types: [minor, patch] } }
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: monthly }
+  - package-ecosystem: docker
+    directories: ["/backend", "/frontend", "/speech"]
+    schedule: { interval: monthly }

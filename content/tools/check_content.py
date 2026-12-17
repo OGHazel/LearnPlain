@@ -10,7 +10,7 @@ Fehler  = muss behoben werden (Exit-Code 1).
 Warnung = ansehen; oft gewollt (z. B. ein Wort aus dem Glossar).
 """
 import json, os, re, sys, unicodedata
-from collections import Counter, defaultdict
+from collections import Counter
 
 ROOT = os.environ.get("CONTENT_ROOT") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
@@ -116,7 +116,7 @@ def check_lesson(L, where, n_blocks):
             if (hits > 0 if q.get("neg") else hits < q.get("min", 1)): E(where, f"Pflichtmuster „{q['label']}“ /{q['re']}/ passt nicht auf die Musterlösung")
     return sp
 
-for ci, c in enumerate(clusters):
+for c in clusters:
     cid, lvl = c["id"], c["level"]
     for L in LEVELS[:LEVELS.index(lvl) + 1]:
         known |= set(x.lower() for x in func.get(L, []))
@@ -143,7 +143,7 @@ for ci, c in enumerate(clusters):
         if not check: pass
         else:
             if w.get("wt") not in WT: E(where, f"unbekannte Wortart '{w.get('wt')}'")
-            if w.get("kind") not in KIND: E(where, f"kind muss core oder topic sein")
+            if w.get("kind") not in KIND: E(where, "kind muss core oder topic sein")
             if w.get("lvl") != lvl: E(where, f"Stufe {w.get('lvl')} passt nicht zum Cluster ({lvl})")
             if w.get("cl") != cid: E(where, f"cl '{w.get('cl')}' passt nicht zum Ordner")
             bad = set(w.get("scen", [])) - scen_ok
@@ -330,7 +330,7 @@ for ci, c in enumerate(clusters):
         summary.append(f"{cid:8} {len(words):4} Wörter (core {kinds['core']}, topic {kinds['topic']}) · {nt} Texte")
 
 pl = load(os.path.join(ROOT, "placement.json"))
-for i, it in enumerate((pl or {}).get("items", [])):
+for it in (pl or {}).get("items", []):
     if it.get("lesson") not in lesson_ids: E("placement", f"Einstufung: Lektion {it.get('lesson')} gibt es nicht")
     if it.get("code") not in CODES: E("placement", f"unbekannter Code {it.get('code')}")
     if not 0 <= it.get("a", -1) < len(it.get("o", [])): E("placement", f"Lösung zeigt auf keine Option: {it.get('s')}")

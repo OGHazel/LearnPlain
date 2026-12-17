@@ -1,6 +1,5 @@
 """Lektionen und Einstufung als Inhalt: Builder, Checker und Import."""
 import importlib.util
-import json
 import shutil
 import subprocess
 import sys
