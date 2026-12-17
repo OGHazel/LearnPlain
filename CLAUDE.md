@@ -19,14 +19,18 @@ Spanisch-Lern-App für deutschsprachige Lernende. Sprache in Code-Kommentaren, C
 
 ## Aufgaben und Commits
 - Jeder Plan und jede neue Aufgabe bekommt die nächste fortlaufende Aufgabennummer.
-- Ein Commit je Aufgabe: `Added Feature <Nr>`. Weitere Arbeit vor dem Review wird in diesen Commit eingearbeitet.
-- Nach einem nicht bestandenen Code Review (auch rote CI): genau ein Commit `Changes after CR <Nr>`.
-- Vergeben: 1 Windows-Setup (#8) · 2 Täglich lernen (#9) · 3 CI (#10) · 4 Update Next 16/TS 7/Node 24/Python 3.14 (#25) · 5 Einstufung neu, Nachschub, Szenarien, Fortschritt, Sprechen (#27) · 6 Testlücken (#26) · 7 Neustoff spätestens alle 3 Tage, Lektion selbst wählen · nächste: 8
+- Aussagekräftige Commits statt eines einzigen: je in sich geschlossener Änderung ein Commit, Betreff
+  `Aufgabe <Nr>: <was sich ändert>`, im Text kurz warum. Reine Formatierung oder Umbenennung als eigener Commit.
+- Korrekturen nach einem Code Review oder roter CI: `Changes after CR <Nr>: <was>`, auch hier je Befund ein Commit.
+- Gemergt wird per Rebase, damit die Commits auf `main` erhalten bleiben (Regelset: nur Rebase, lineare Historie).
+- Vergeben: 1 Windows-Setup (#8) · 2 Täglich lernen (#9) · 3 CI (#10) · 4 Update Next 16/TS 7/Node 24/Python 3.14 (#25) · 5 Einstufung neu, Nachschub, Szenarien, Fortschritt, Sprechen (#27) · 6 Testlücken (#26) · 7 Neustoff spätestens alle 3 Tage, Lektion selbst wählen (#28) · 8 CI: mypy, ruff format, Pflicht-Tests, Reports, ein Workflow (#28) · nächste: 9
 
-## Prüfungen (laufen in GitHub Actions)
+## Prüfungen (`.github/workflows/ci.yml`)
+Ein Workflow, alle Jobs prüfen dieselbe SHA. Pflicht im Regelset ist nur der Abschluss-Job „Alle Prüfungen“,
+der rot wird, sobald ein Job nicht grün ist. JUnit-Reports und Coverage hängen als Artefakte am Lauf.
 - Tests: `cd backend && python -m pytest -q` (braucht PostgreSQL). Pflicht-Tests: `--strict-markers`, ein übersprungener Test lässt den Lauf scheitern (Backend: conftest, Frontend: `scripts/check-tests.mjs`)
 - Upgrade: `cd backend && python -m pytest -q -m migrations` (eigener Job, baut das Schema um)
 - Frontend: `cd frontend && npm test` (Vitest, eigener Job ohne Python und Datenbank)
 - QA: `ruff check` und `ruff format --check` (backend content/tools speech), `cd backend && mypy apps config`, `pip-audit` und `npm audit` (getrennte Jobs), Inhalts-Checker und Neubau, `npm run typecheck`, `npm run check:arch`, `npm run build`
-- CodeQL: statische Sicherheitsanalyse für Python, TypeScript und Workflows
+- CodeQL: statische Sicherheitsanalyse für Python, TypeScript und Workflows (auch wöchentlich)
 - Dependabot: monatlich ein gebündelter PR je Bereich, keine Major-Sprünge
