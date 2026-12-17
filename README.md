@@ -5,7 +5,7 @@ Lokale Lernapp (A1–C1) für einen Lerner bzw. eine Handvoll Nutzer auf einem P
 ## Aufbau
 
 ```
-frontend  Next.js     Port 3000, einziger Einstieg. Leitet /api, /audio, /admin an Django,
+frontend  Next.js     Port 3000 (APP_PORT), einziger Einstieg. Leitet /api, /audio, /admin an Django,
                       /speech an den Aussprache-Dienst weiter (alles ein Origin).
 backend   Django      Modularer Monolith mit Django Ninja (API) und Django-Admin.
                       Jedes Modul in models/ schemas/ services/ controllers/ gegliedert.
@@ -32,11 +32,19 @@ Schichten, Regeln und "neues Spiel hinzufügen": siehe [ARCHITECTURE.md](ARCHITE
 Voraussetzung: Git und Docker mit Compose (Windows: Docker Desktop mit WSL2). Eine Grafikkarte
 braucht die App nicht.
 
+Linux / macOS:
 ```bash
 sh scripts/setup-secrets.sh   # legt secrets/ und .env an (keine Passwörter in der .env)
-                              # Windows: in Git Bash oder mit "wsl sh scripts/setup-secrets.sh"
 docker compose up -d --build
 docker compose logs backend | grep -A2 Einladungslink
+```
+
+Windows (PowerShell im Projektordner, nur Docker Desktop nötig; das Skript läuft in einem
+kurzlebigen Container und schreibt nach `secrets/` und `.env` im Projektordner):
+```powershell
+docker run --rm -it -v "${PWD}:/app" -w /app python:3.13-slim sh -c "tr -d '\r' < scripts/setup-secrets.sh > /tmp/s.sh && PROJECT_DIR=/app sh /tmp/s.sh"
+docker compose up -d --build
+docker compose logs backend | Select-String -Context 0,2 Einladungslink
 ```
 
 Das startet Datenbank, Backend und Frontend. Den Einladungslink öffnen und dort das

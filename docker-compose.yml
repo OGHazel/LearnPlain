@@ -39,6 +39,13 @@ services:
     depends_on:
       db:
         condition: service_healthy
+    # Bereit erst, wenn Migrationen und Import durch sind und gunicorn antwortet
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/api/auth/csrf', timeout=3)"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
     restart: unless-stopped
 
   speech:
@@ -56,10 +63,13 @@ services:
     environment:
       BACKEND_URL: http://backend:8000
       SPEECH_URL: http://speech:8001
+    # Einziger Port nach außen. Ändern über APP_PORT in der .env (Backend und Speech sind
+    # nur im internen Docker-Netz erreichbar, ihre Ports spielen nach außen keine Rolle).
     ports:
-      - "3000:3000"
+      - "${APP_PORT:-3000}:3000"
     depends_on:
-      - backend
+      backend:
+        condition: service_healthy
     restart: unless-stopped
 
 # Geheimnisse liegen als Dateien in secrets/ (nicht im Git, nicht in der .env).
