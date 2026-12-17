@@ -10,3 +10,5 @@ voices/*
 !voices/.gitkeep
 secrets/
 .env.bak*
+reports/
+.coverage

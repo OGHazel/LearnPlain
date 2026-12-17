@@ -1,0 +1,276 @@
+# Alle Prüfungen in einem Workflow: Jeder Job eines Laufs prüft garantiert denselben Commit (github.sha),
+# unabhängig voneinander, sodass ein Fehlschlag die anderen Ergebnisse nicht verdeckt. Der Job
+# „Alle Prüfungen“ fasst zusammen und ist die eine Pflicht-Prüfung im Regelset für main.
+# Test-Reports (JUnit-XML) und Coverage liegen als Artefakte am Lauf, benannt mit der SHA.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "17 4 * * 1"   # montags: CodeQL mit neuen Regeln auch ohne Codeänderung
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  SHA: ${{ github.sha }}
+
+jobs:
+  # ---------- Tests ----------
+
+  backend:
+    name: Backend (pytest)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: lernapp
+          POSTGRES_USER: lernapp
+          POSTGRES_PASSWORD: lernapp   # nur für diesen Testcontainer
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U lernapp" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      POSTGRES_HOST: localhost
+      POSTGRES_PASSWORD: lernapp
+      DJANGO_DEBUG: "1"
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: "${{ env.SHA }}" }
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: pip install -r backend/requirements.txt
+      - name: pytest (Pflicht-Tests, JUnit, Coverage)
+        working-directory: backend
+        run: >-
+          python -m pytest -q --junitxml=../reports/backend-junit.xml
+          --cov=apps --cov-report=xml:../reports/backend-coverage.xml --cov-report=term:skip-covered
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: backend-tests-${{ env.SHA }}
+          path: reports/
+          if-no-files-found: ignore
+
+  upgrade:
+    name: Migrationen (Upgrade mit Bestandsdaten)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: lernapp
+          POSTGRES_USER: lernapp
+          POSTGRES_PASSWORD: lernapp   # nur für diesen Testcontainer
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U lernapp" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      POSTGRES_HOST: localhost
+      POSTGRES_PASSWORD: lernapp
+      DJANGO_DEBUG: "1"
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: "${{ env.SHA }}" }
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: pip install -r backend/requirements.txt
+      - name: Alten Stand befüllen, migrieren, prüfen
+        working-directory: backend
+        run: python -m pytest -q -m migrations --junitxml=../reports/upgrade-junit.xml
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: upgrade-tests-${{ env.SHA }}
+          path: reports/
+          if-no-files-found: ignore
+
+  frontend-tests:
+    name: Frontend (Vitest)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: "${{ env.SHA }}" }
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm test -- --reporter=default --reporter=junit --outputFile.junit=../reports/frontend-junit.xml
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: frontend-tests-${{ env.SHA }}
+          path: reports/
+          if-no-files-found: ignore
+
+  # ---------- QA ----------
+
+  python-lint:
+    name: Python (ruff)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: "${{ env.SHA }}" }
+      - uses: astral-sh/ruff-action@v3
+        with:
+          args: check --output-format github backend content/tools speech
+      - name: Formatierung (ruff format)
+        run: ruff format --check --diff backend content/tools speech
+
+  mypy:
+    name: Backend (mypy)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: "${{ env.SHA }}" }
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      # mypy nur in der CI: Entwicklungswerkzeug, nicht im Image
+      - run: pip install -r backend/requirements.txt mypy
+      - name: Typprüfung
+        working-directory: backend
+        run: mypy apps config
+
+  audit-python:
+    name: Abhängigkeiten Python (pip-audit)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: "${{ env.SHA }}" }
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - run: pip install pip-audit
+      - name: Backend und Aussprache-Dienst
+        run: pip-audit -r backend/requirements.txt -r speech/requirements.txt
+
+  audit-npm:
+    name: Abhängigkeiten npm (npm audit)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: "${{ env.SHA }}" }
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+      - name: nur Laufzeit-Pakete
+        run: npm audit --omit=dev --audit-level=high
+
+  content:
+    name: Inhalte (Checker und Neubau)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: "${{ env.SHA }}" }
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+      - run: pip install pyyaml
+      - name: Checker (0 Fehler)
+        run: python content/tools/check_content.py
+      - name: Erzeugte Dateien aktuell
+        run: |
+          sh content/tools/rebuild_all.sh
+          if ! git diff --quiet -- content; then
+            git diff --stat -- content
+            echo "::error::Erzeugte Inhaltsdateien sind veraltet: sh content/tools/rebuild_all.sh ausführen und committen"
+            exit 1
+          fi
+
+  frontend:
+    name: Frontend (Typen, Schichten, Build)
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: "${{ env.SHA }}" }
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run check:arch
+      - run: npm run build
+
+  codeql:
+    name: CodeQL (${{ matrix.language }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      security-events: write
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [python, javascript-typescript, actions]
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: "${{ env.SHA }}" }
+      - uses: github/codeql-action/init@v4
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: none
+          queries: security-and-quality
+      - uses: github/codeql-action/analyze@v4
+        with:
+          category: /language:${{ matrix.language }}
+
+  # ---------- Zusammenfassung ----------
+
+  all:
+    name: Alle Prüfungen
+    if: always()
+    needs: [backend, upgrade, frontend-tests, python-lint, mypy, audit-python, audit-npm, content, frontend, codeql]
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Ergebnis aller Jobs für ${{ env.SHA }}
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+        run: |
+          echo "Geprüfter Commit: $SHA"
+          python3 - <<'PY'
+          import json, os, sys
+          results = json.loads(os.environ["RESULTS"])
+          for job, r in sorted(results.items()):
+              print(("✓ " if r["result"] == "success" else "✗ ") + job + ": " + r["result"])
+          sys.exit(0 if all(r["result"] == "success" for r in results.values()) else 1)
+          PY
