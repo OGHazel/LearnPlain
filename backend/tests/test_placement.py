@@ -6,7 +6,7 @@ from django.contrib.auth import get_user_model
 
 from apps.content.services import catalog
 from apps.learning.models import LessonState, ReviewState
-from apps.learning.services import clock
+from apps.learning.services import clock, placement
 
 from .conftest import post
 
@@ -51,10 +51,32 @@ def test_first_wrong_at_question_3_starts_with_l03(client):
     rules = ReviewState.objects.filter(user=user(), item_kind="rule")
     n_srs = len(catalog.lesson("L01")["srs"]) + len(catalog.lesson("L02")["srs"])
     assert rules.count() == n_srs and {r.item_id.split(":")[0] for r in rules} == {"L01", "L02"}
-    assert all(clock.local_date(r.due) == DAY + timedelta(days=1) for r in rules)
-    words = set(ReviewState.objects.filter(user=user(), item_kind="word").values_list("item_id", flat=True))
-    assert set(catalog.lesson("L01")["words"]) <= words
+    # Review: Regelkarten verteilt (höchstens RULES_PER_DAY pro Tag ab morgen), keine Wörter auf einmal
+    per_day = {}
+    for r in rules:
+        d = clock.local_date(r.due)
+        per_day[d] = per_day.get(d, 0) + 1
+    assert min(per_day) == DAY + timedelta(days=1) and max(per_day.values()) <= placement.RULES_PER_DAY
+    assert not ReviewState.objects.filter(user=user(), item_kind="word").exists()
     assert client.get("/api/learning/today").json()["needs_placement"] is False
+
+
+def test_advanced_learner_gets_new_lesson_every_day(client, monkeypatch):
+    """Regression (Review PR #9): Start bei L07 darf keine Wiederholungslawine auslösen."""
+    from .test_session import solve
+    state = {"d": DAY}
+    monkeypatch.setattr(clock, "today", lambda: state["d"])
+    post(client, "/api/learning/placement", {"answers": answers_with_first_wrong(6)})
+    for k in range(1, 4):
+        state["d"] = DAY + timedelta(days=k)
+        plan = client.get("/api/learning/today").json()["plan"]
+        assert plan["kind"] in ("lesson", "review") and plan["due"] <= 45
+        if k == 1:
+            assert plan["kind"] == "lesson" and plan["lesson"]["id"] == "L07"
+        s = post(client, "/api/learning/sessions").json()
+        i = s["pos"]
+        while not (r := solve(client, s["id"], i).json())["finished"]:
+            i = r["next"]
 
 
 def test_all_correct_skips_everything(client):

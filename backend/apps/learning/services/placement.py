@@ -1,5 +1,7 @@
 """Einstufung: Die erste falsche Antwort bestimmt die Startlektion. Alles davor gilt als
-übersprungen; die Regelkarten kommen ab morgen zur Kontrolle in die Wiederholung."""
+übersprungen; die Regelkarten kommen ab morgen zur Kontrolle in die Wiederholung, verteilt auf
+mehrere Tage. Wörter übersprungener Lektionen werden nicht angelegt: sie kommen über spätere
+Lektionen (liegengebliebene Wörter) und Spiele, sonst blockiert eine Wiederholungslawine den Neustoff."""
 from datetime import timedelta
 
 from django.db import transaction
@@ -7,7 +9,7 @@ from django.db import transaction
 from apps.content.services import catalog
 
 from ..models import LearnerProfile, LessonState
-from . import clock, reviews, vocab
+from . import clock, reviews
 
 
 class AlreadyPlaced(Exception):
@@ -15,6 +17,7 @@ class AlreadyPlaced(Exception):
 
 
 CHECK_DELAY_DAYS = 7
+RULES_PER_DAY = 6
 
 
 def questions() -> list[dict]:
@@ -25,12 +28,14 @@ def is_placed(user) -> bool:
     return LearnerProfile.objects.filter(user=user).exists()
 
 
-def skip_lesson(user, lesson: dict, day) -> None:
-    LessonState.objects.get_or_create(user=user, lesson_id=lesson["id"],
-                                      defaults={"status": LessonState.SKIPPED, "day": day})
-    for i, _ in enumerate(lesson.get("srs", [])):
-        reviews.add_new(user, "rule", f"{lesson['id']}:{i}", reviews.RULE, clock.day_offset(1))
-    vocab.add_words(user, lesson.get("words", []))
+def skip_lessons(user, lessons: list[dict], day) -> None:
+    n = 0
+    for lesson in lessons:
+        LessonState.objects.get_or_create(user=user, lesson_id=lesson["id"],
+                                          defaults={"status": LessonState.SKIPPED, "day": day})
+        for i, _ in enumerate(lesson.get("srs", [])):
+            reviews.add_new(user, "rule", f"{lesson['id']}:{i}", reviews.RULE, clock.day_offset(1 + n // RULES_PER_DAY))
+            n += 1
 
 
 @transaction.atomic
@@ -53,6 +58,5 @@ def place(user, answers: list) -> dict:
     if start is None:
         profile.check_after = day + timedelta(days=CHECK_DELAY_DAYS)
     profile.save()
-    for L in skipped:
-        skip_lesson(user, L, day)
+    skip_lessons(user, skipped, day)
     return {"start": start, "skipped": [L["id"] for L in skipped]}
