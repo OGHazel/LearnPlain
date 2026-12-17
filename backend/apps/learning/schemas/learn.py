@@ -27,7 +27,8 @@ class AnswerIn(Schema):
 
 
 class StartIn(Schema):
-    kind: Literal["daily", "scenario", "prep", "repair"] = "daily"
+    kind: Literal["daily", "scenario", "prep", "repair", "pick"] = "daily"
+    lesson: str = Field("", max_length=16)   # pick: selbst gewählte offene Lektion
     scenario: str = Field("", max_length=24)
     code: str = Field("", max_length=8)
     speak: bool = False   # Mikrofon an: Sprech-Aufgaben; aus: Diktat statt Nachsprechen

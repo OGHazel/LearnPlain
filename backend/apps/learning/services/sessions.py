@@ -27,7 +27,7 @@ class Conflict(Exception):
 
 
 DAILY = ("lesson", "consolidate", "review", "check")   # Tagessitzung: höchstens eine pro Tag
-EXTRA = ("entry", "scenario", "prep", "repair")        # zusätzlich möglich, zählen nicht als Tagessitzung
+EXTRA = ("entry", "scenario", "prep", "repair", "pick")   # zusätzlich möglich, zählen nicht als Tagessitzung
 REPAIR_MIN = 3
 
 
@@ -61,7 +61,8 @@ def get(user, sid: int) -> LearnSession | None:
 
 
 @transaction.atomic
-def start(user, kind: str = "daily", scenario_id: str = "", code: str = "", speak: bool = False) -> LearnSession:
+def start(user, kind: str = "daily", scenario_id: str = "", code: str = "", speak: bool = False,
+          lesson_id: str = "") -> LearnSession:
     """Tagessitzung (Plan von heute) oder Szenario-Einheit bzw. Wort-Vorbereitung für ein Szenario.
     Eine angefangene Sitzung derselben Art wird fortgesetzt, auch über Mitternacht."""
     profile = LearnerProfile.objects.select_for_update().filter(user=user).first()
@@ -82,6 +83,19 @@ def start(user, kind: str = "daily", scenario_id: str = "", code: str = "", spea
             else session_builder.prep_tasks(user, sc, rng)
         return LearnSession.objects.create(user=user, day=day, kind=kind, scenario_id=sc["id"], unit=unit, tasks=built,
                                            stats=_fresh_stats())
+    if kind == "pick":   # Lektion selbst gewählt: wie eine Tageslektion, aber als Zusatzsitzung
+        lesson = catalog.lesson(lesson_id)
+        if lesson is None:
+            raise LookupError()
+        open_ = LearnSession.objects.filter(user=user, finished_at__isnull=True, kind="pick",
+                                            lesson_id=lesson_id).order_by("-id").first()
+        if open_:
+            return open_
+        if LessonState.objects.filter(user=user, lesson_id=lesson_id).exists():
+            raise Conflict("Diese Lektion hast du schon. Wiederholen geht über „Lektion wiederholen“.")
+        plan = {"kind": "lesson", "lesson": {"id": lesson_id}, "chapters": planner.CHAPTERS["lesson"]}
+        return LearnSession.objects.create(user=user, day=day, kind="pick", lesson_id=lesson_id,
+                                           tasks=session_builder.build(user, plan, speak), stats=_fresh_stats())
     if kind == "repair":
         if code not in tasks.CODES:
             raise ValueError(f"Unbekannter Fehlercode: {code}")
@@ -295,7 +309,7 @@ def finish(user, s: LearnSession) -> dict:
             result["can"] = sc.get("can")
     DayLog.objects.get_or_create(user=user, day=day)
     result["new_cards"] += vocab.add_words(user, words)
-    if s.kind == "lesson":
+    if s.kind in ("lesson", "pick"):
         for i, _ in enumerate(lesson.get("srs", [])):
             result["new_cards"] += reviews.add_new(user, "rule", f"{lesson['id']}:{i}", reviews.RULE, clock.day_offset(1))
         LessonState.objects.update_or_create(user=user, lesson_id=lesson["id"],
@@ -303,7 +317,7 @@ def finish(user, s: LearnSession) -> dict:
         result["can"] = lesson.get("can")
         if planner.next_lesson(user) is None and not profile.check_passed:
             profile.check_after = day + timedelta(days=CHECK_DELAY_DAYS)
-    if s.kind in ("lesson", "consolidate"):
+    if s.kind in ("lesson", "pick", "consolidate"):
         profile.consolidate = s.lesson_id if p_acc < ADAPT_THRESHOLD else ""
         result["consolidate"] = bool(profile.consolidate)
     if s.kind == "check":

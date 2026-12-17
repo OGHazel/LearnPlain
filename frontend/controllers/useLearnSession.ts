@@ -8,7 +8,7 @@ import { speechWay, type SpeechWay } from "./useSpeaking";
 
 const AUTO_NEXT_MS = 900;
 
-export function useLearnSession(kind: SessionKind = "daily", scenario = "", code = "") {
+export function useLearnSession(kind: SessionKind = "daily", scenario = "", code = "", lesson = "") {
   const [session, setSession] = useState<LearnSessionData | null>(null);
   const [last, setLast] = useState<AnswerResult | null>(null);
   const [result, setResult] = useState<SessionResult | null>(null);
@@ -22,11 +22,11 @@ export function useLearnSession(kind: SessionKind = "daily", scenario = "", code
 
   const load = useCallback(() => {
     setError("");
-    speechWay().then(w => { setWay(w); return learning.startSession(kind, scenario, code, w !== "none"); }).then(setSession).catch(e => {
+    speechWay().then(w => { setWay(w); return learning.startSession(kind, scenario, code, w !== "none", lesson); }).then(setSession).catch(e => {
       if (e.status === 409) { window.location.href = "/"; return; }
       setError(e.message);
     });
-  }, [kind, scenario, code]);
+  }, [kind, scenario, code, lesson]);
   useEffect(() => { load(); return () => { if (timer.current) clearTimeout(timer.current); }; }, [load]);
 
   const cont = useCallback(async () => {

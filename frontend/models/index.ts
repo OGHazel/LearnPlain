@@ -51,7 +51,7 @@ export type ScenarioSummary = { id: string; title: string; emoji: string; level:
   units: string[]; unit: number; done: boolean; words: ScenarioWords };
 export type ScenarioDetail = ScenarioSummary & { missing: { id: string; es: string; de: string }[] };
 export type CurrentScenario = { id: string; title: string; emoji: string; unit: number; units: number; next: string };
-export type SessionKind = "daily" | "scenario" | "prep" | "repair";
+export type SessionKind = "daily" | "scenario" | "prep" | "repair" | "pick";
 
 // Fortschrittsseite
 export type Merk = { f?: string; b?: string } | string | null;
@@ -79,7 +79,7 @@ export type WordCard = { id: string; es: string; de: string[]; wt: string; emoji
 export type Help = { first: string; len: number };
 export type TaskItem = Record<string, any>;
 export type LearnTask = { ch: Chapter; type: string; item: TaskItem; test?: boolean; info?: string; again?: boolean; repeat?: boolean };
-export type LearnSessionData = { id: number; kind: Plan["kind"] | "scenario" | "prep" | "repair"; pos: number;
+export type LearnSessionData = { id: number; kind: Plan["kind"] | "scenario" | "prep" | "repair" | "pick"; pos: number;
   repair?: { code: string; label: string } | null;
   scenario: { id: string; title: string; unit?: number; units?: number } | null; finished: boolean; lesson: LessonRef | null; chapters: Chapter[]; tasks: LearnTask[] };
 
