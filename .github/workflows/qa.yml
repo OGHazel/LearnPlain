@@ -41,9 +41,7 @@ jobs:
         run: pip-audit -r backend/requirements.txt -r speech/requirements.txt
       - name: npm (nur Laufzeit-Pakete)
         working-directory: frontend
-        # critical statt high: Next 15 bringt ein PostCSS mit bekannter Lücke mit, die nur beim Build
-        # über eigenes CSS greift. Behoben erst in Next 16, das Upgrade kommt in einem eigenen PR.
-        run: npm audit --omit=dev --audit-level=critical
+        run: npm audit --omit=dev --audit-level=high
 
   content:
     name: Inhalte (Checker und Neubau)

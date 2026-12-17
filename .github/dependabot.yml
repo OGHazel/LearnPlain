@@ -1,17 +1,32 @@
-# Wöchentliche Update-PRs für Abhängigkeiten, gebündelt je Bereich statt einzeln.
+# Update-PRs ohne Flut: höchstens ein gebündelter PR je Bereich und Termin.
+# Große Sprünge (Major-Versionen, neue Python-/Node-Images) kommen nicht automatisch,
+# die planen wir als eigenen PR (wie Next 16). Sicherheitslücken meldet zusätzlich pip-audit/npm audit in der QA.
+# Python fehlt bewusst: requirements.txt nennt nur Mindestversionen, das Image installiert ohnehin die neueste.
 version: 2
 updates:
-  - package-ecosystem: pip
-    directories: ["/backend", "/speech"]
-    schedule: { interval: weekly, day: monday }
-    groups: { python: { patterns: ["*"], update-types: [minor, patch] } }
   - package-ecosystem: npm
     directory: /frontend
-    schedule: { interval: weekly, day: monday }
-    groups: { npm: { patterns: ["*"], update-types: [minor, patch] } }
+    schedule: { interval: monthly }
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      npm: { patterns: ["*"] }
+
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: monthly }
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
+    groups:
+      actions: { patterns: ["*"] }
+
   - package-ecosystem: docker
     directories: ["/backend", "/frontend", "/speech"]
     schedule: { interval: monthly }
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major", "version-update:semver-minor"]
+    groups:
+      docker: { patterns: ["*"] }
