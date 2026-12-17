@@ -15,6 +15,7 @@ class GameSession(models.Model):
     total = models.PositiveSmallIntegerField(default=0)
     correct = models.PositiveSmallIntegerField(default=0)
     duration_ms = models.PositiveIntegerField(default=0)
+    items = models.JSONField(default=list)          # ausgelieferte IDs: nur diese nimmt finish an
 
     class Meta:
         indexes = [models.Index(fields=["user", "cluster", "game"])]

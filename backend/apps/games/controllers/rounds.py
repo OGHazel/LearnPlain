@@ -21,3 +21,5 @@ def finish(request, sid: int, data: FinishIn):
         return sessions.finish(request.user, sid, [a.dict() for a in data.attempts], data.duration_ms)
     except sessions.NotFound as ex:
         raise HttpError(404, str(ex)) from ex
+    except sessions.Invalid as ex:
+        raise HttpError(422, str(ex)) from ex
