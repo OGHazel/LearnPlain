@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - uses: astral-sh/ruff-action@v3
         with:
           args: check --output-format github backend content/tools speech
@@ -29,31 +29,29 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
-          python-version: "3.13"
-      - uses: actions/setup-node@v6
+          python-version: "3.14"
+      - uses: actions/setup-node@v7
         with:
-          node-version: "22"
+          node-version: "24"
       - run: pip install pip-audit
       - name: Python (Backend und Aussprache-Dienst)
         run: pip-audit -r backend/requirements.txt -r speech/requirements.txt
       - name: npm (nur Laufzeit-Pakete)
         working-directory: frontend
-        # critical statt high: Next 15 bringt ein PostCSS mit bekannter Lücke mit, die nur beim Build
-        # über eigenes CSS greift. Behoben erst in Next 16, das Upgrade kommt in einem eigenen PR.
-        run: npm audit --omit=dev --audit-level=critical
+        run: npm audit --omit=dev --audit-level=high
 
   content:
     name: Inhalte (Checker und Neubau)
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
-          python-version: "3.13"
+          python-version: "3.14"
       - run: pip install pyyaml
       - name: Checker (0 Fehler)
         run: python content/tools/check_content.py
@@ -74,10 +72,10 @@ jobs:
       run:
         working-directory: frontend
     steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-node@v6
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: "22"
+          node-version: "24"
           cache: npm
           cache-dependency-path: frontend/package-lock.json
       - run: npm ci
