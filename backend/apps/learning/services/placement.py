@@ -1,5 +1,6 @@
 """Einstufung im Schnelldurchlauf: 15 ausgewählte Fragen ab Lektion 1, gleichmäßig über die
-Lektionen verteilt (bei mehr als 15 Lektionen je eine aus 15 gestreuten Lektionen). Jede Lektion wird für sich entschieden: alle gestellten Fragen richtig = erkannt
+Lektionen verteilt (bei mehr als 15 Lektionen je eine aus 15 gestreuten Lektionen; dann gilt als
+erkannt, was bis zur ersten falschen Antwort richtig war). Jede Lektion wird für sich entschieden: alle gestellten Fragen richtig = erkannt
 (gilt als übersprungen, ihre Regelkarten kommen ab morgen verteilt in die Wiederholung). Alles andere
 bleibt offen und wird geprüft, wenn es dran ist. Der Test lässt sich später mit allen Fragen der noch
 offenen Lektionen wiederholen. Wörter erkannter Lektionen werden nicht angelegt: sie kommen über spätere
@@ -30,6 +31,11 @@ RULES_PER_DAY = 6
 QUICK_COUNT = 15
 
 
+def _spread() -> bool:
+    """Mehr Lektionen mit Einstufungsfragen als Fragen im Schnelldurchlauf: dann wird gestreut."""
+    return len({it["lesson"] for it in catalog.placement()}) > QUICK_COUNT
+
+
 def _quick_items() -> list[dict]:
     """Bis 15 Lektionen: reihum je Lektion die nächste Frage, bis 15 erreicht sind. Mehr Lektionen:
     je eine Frage aus 15 gleichmäßig verteilten Lektionen, die erste und die letzte dabei, damit auch
@@ -38,7 +44,7 @@ def _quick_items() -> list[dict]:
     for it in catalog.placement():
         per.setdefault(it["lesson"], []).append(it)
     order = [L["id"] for L in catalog.lessons() if L["id"] in per]
-    if len(order) > QUICK_COUNT:
+    if _spread():
         step = (len(order) - 1) / (QUICK_COUNT - 1)
         order = [order[round(k * step)] for k in range(QUICK_COUNT)]
         per = {lid: per[lid][:1] for lid in order}
@@ -98,6 +104,13 @@ def place(user, answers: dict, mode: str = "quick") -> dict:
     ok: dict[str, bool] = {}
     for it in asked:
         ok[it["lesson"]] = ok.get(it["lesson"], True) and answers[it["id"]] == it["a"]
+    if mode == "quick" and _spread():
+        # gestreut entscheidet je Lektion nur eine Frage: erkannt wird bis zum ersten Fehler, damit ein
+        # Glückstreffer weit hinten keine Lektionen überspringt (Regel des Prototyps)
+        seen_wrong = False
+        for it in asked:
+            seen_wrong = seen_wrong or not ok[it["lesson"]]
+            ok[it["lesson"]] = ok[it["lesson"]] and not seen_wrong
     lessons = catalog.lessons()
     recognized = [L for L in lessons if ok.get(L["id"])]
     day = clock.today()

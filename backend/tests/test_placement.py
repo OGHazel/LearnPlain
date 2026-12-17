@@ -86,6 +86,20 @@ def test_quick_run_spreads_over_all_lessons_when_there_are_more_than_15(db, monk
     assert max(gaps) - min(gaps) <= 1  # gleichmäßig
 
 
+def test_spread_run_recognizes_only_up_to_the_first_mistake(client, monkeypatch):
+    """Review Aufgabe 9: Gestreut entscheidet eine Frage mit oft zwei Optionen über eine Lektion; ein
+    Glückstreffer bei L37 hinter einem Fehler bei L08 darf L37 nicht überspringen."""
+    fake_catalog(monkeypatch, 37)
+    qs = quick(client)
+    asked = [q["id"].split("-")[0] for q in qs]
+    wrong = asked[3]
+    r = post(
+        client, "/api/learning/placement", {"answers": {q["id"]: (1 if q["id"].startswith(wrong) else 0) for q in qs}}
+    )
+    assert r.status_code == 200, r.content
+    assert r.json()["recognized"] == asked[:3]
+
+
 def test_quick_run_with_few_lessons_still_asks_several_per_lesson(db, monkeypatch):
     fake_catalog(monkeypatch, 5)
     per: dict[str, int] = {}
