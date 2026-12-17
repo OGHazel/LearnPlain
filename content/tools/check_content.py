@@ -320,6 +320,14 @@ for c in clusters:
                                 E(where, f"Musterlösung „{ln.get('model')}“ passt nicht zu accept '{a}'")
                         except re.error as ex:
                             E(where, f"accept '{a}' ist kein gültiger regulärer Ausdruck: {ex}")
+            if check and kind == "read":  # wird als Einheit „Lesen“ im Szenario gezeigt
+                if not t.get("questions"):
+                    E(where, "Lesetext ohne Fragen")
+                for q in t.get("questions", []):
+                    if len(set(q.get("o", []))) != len(q.get("o", [])):
+                        E(where, f"doppelte Option: {q.get('q')}")
+                    if not 0 <= q.get("a", -1) < len(q.get("o", [])):
+                        E(where, f"Lösung zeigt auf keine Option: {q.get('q')}")
             if check and kind in ("listen", "role"):
                 for who in {ln.get("who") for ln in t.get("lines", []) if ln.get("who")}:
                     if who not in t.get("voices", {}):
