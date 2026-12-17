@@ -7,7 +7,7 @@ from pathlib import Path
 
 from django.db import transaction
 
-from ..models import Cluster, ContentImport, GameSlot, GameType, Lesson, PlacementItem, Puzzle, Text, Word
+from ..models import Cluster, ContentImport, GameSlot, GameType, Lesson, PlacementItem, Puzzle, Scenario, SpeechSet, Text, Word
 from . import catalog
 
 WORD_FIELDS = {"id", "es", "de", "wt", "g", "kind", "scen", "ex", "ff", "mn", "e", "cl", "lvl"}
@@ -42,8 +42,8 @@ def import_all(root: Path, warn=print) -> dict:
     clusters = _read(root / "clusters.json")["clusters"]
     games = _read(root / "games.json")
     forms = _read(root / "forms.json") if (root / "forms.json").exists() else {}
-    stats = {"clusters": 0, "words": 0, "texts": 0, "puzzles": 0, "slots": 0, "lessons": 0}
-    keep = {"cl": [], "w": [], "t": [], "p": [], "l": []}
+    stats = {"clusters": 0, "words": 0, "texts": 0, "puzzles": 0, "slots": 0, "lessons": 0, "scenarios": 0}
+    keep = {"cl": [], "w": [], "t": [], "p": [], "l": [], "s": []}
 
     for order, c in enumerate(clusters):
         Cluster.objects.update_or_create(id=c["id"], defaults=dict(
@@ -82,10 +82,20 @@ def import_all(root: Path, warn=print) -> dict:
                 keep["l"].append(L["id"])
                 stats["lessons"] += 1
 
+        if (folder / "scenarios.json").exists():
+            for sc in _read(folder / "scenarios.json").get("scenarios", []):
+                Scenario.objects.update_or_create(id=sc["id"], defaults=dict(
+                    cluster_id=c["id"], order=len(keep["s"]), title=sc["title"], data=sc))
+                keep["s"].append(sc["id"])
+                stats["scenarios"] += 1
+
     PlacementItem.objects.all().delete()   # abgeleitet, einfach neu anlegen
     if (root / "placement.json").exists():
         PlacementItem.objects.bulk_create(
             [PlacementItem(order=i, data=it) for i, it in enumerate(_read(root / "placement.json")["items"])])
+
+    if (root / "speech.json").exists():
+        SpeechSet.objects.update_or_create(id="default", defaults={"data": _read(root / "speech.json")})
 
     for g in games["games"]:
         GameType.objects.update_or_create(id=g["id"], defaults=dict(
@@ -108,6 +118,7 @@ def import_all(root: Path, warn=print) -> dict:
     Text.objects.exclude(id__in=keep["t"]).delete()
     Puzzle.objects.exclude(id__in=keep["p"]).delete()
     Lesson.objects.exclude(id__in=keep["l"]).delete()
+    Scenario.objects.exclude(id__in=keep["s"]).delete()
     Cluster.objects.exclude(id__in=keep["cl"]).delete()
     stats["clusters"] = len(keep["cl"])
     ContentImport.objects.create(stats=stats)

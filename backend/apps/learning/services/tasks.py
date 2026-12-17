@@ -24,7 +24,8 @@ CODES = {"GEN": "Genus und Artikel", "KON": "Adjektiv-Anpassung", "PER": "Verben
          "MOD": "Modus", "SE": "ser oder estar", "PP": "por oder para", "PRE": "Präpositionen", "PRO": "Pronomen",
          "ORD": "Wortstellung", "LEX": "Wortschatz / Fragewörter", "REG": "Register", "ORT": "Akzente und Schreibung"}
 HIDDEN = {"choice": {"a", "ra", "why"}, "notice": set(), "type": {"a", "accent", "rule"}, "review": {"a", "accent"},
-          "write": {"model"}, "vmc": {"a"}, "vtype": {"a", "accent"}, "vsyn": {"a", "accent"}}
+          "write": {"model"}, "vmc": {"a"}, "vtype": {"a", "accent"}, "vsyn": {"a", "accent"},
+          "pair": {"target"}, "vsay": {"es", "ex"}}
 
 
 class BadAnswer(ValueError):
@@ -61,10 +62,35 @@ def public(task: dict) -> dict:
     if t in ("type", "review", "vtype", "vsyn") and not task.get("test"):   # Prüfung: ohne Hilfen
         exact = task["item"].get("accent") or task["item"]["a"][0]
         it["help"] = {"first": exact.lstrip("¿¡-")[:1], "len": len(exact)}
+    if t == "choice" and task.get("st", {}).get("phase") == "r":
+        it["phase"] = "r"   # Begründung ist dran (wichtig nach Neuladen)
+    if t == "pair":
+        it["say"] = task["item"][task["item"]["target"]]["es"]
+    if t == "role":
+        it["steps"] = [_role_public(x, task.get("test")) for x in it["steps"]]
+        yours = [k for k, x in enumerate(task["item"]["steps"]) if "you" in x]
+        done = task.get("st", {}).get("at", 0)
+        it["at"] = yours[done] if done < len(yours) else None   # Schritt, der gerade dran ist (nach Neuladen)
     out = {"ch": task["ch"], "type": t, "item": it}
     for k in ("test", "info", "again", "repeat"):
         if task.get(k):
             out[k] = task[k]
+    return out
+
+
+def _role_public(step: dict, test: bool) -> dict:
+    if "you" not in step:
+        return dict(step)   # Satz des Gegenübers: Spanisch und Deutsch
+    out = {"you": step["you"], "q": step["q"]}
+    if test:
+        out["you"] = "type"   # Generalprobe: immer frei antworten, ohne Auswahl und Tipps
+        return out
+    if step["you"] == "choice":
+        out["o"] = [o["t"] for o in step["o"]]
+        if step.get("o_de"):
+            out["o_de"] = step["o_de"]
+    elif step.get("hint"):
+        out["hint"] = step["hint"]
     return out
 
 
@@ -244,7 +270,142 @@ def h_vsyn(task, it, st, ans, is_word):
     return _res(False, True, [False], ["LEX"], feedback={"exact": r["exact"], "note": it.get("note", "")})
 
 
-HANDLERS = {"theory": h_ack, "vintro": h_ack, "notice": h_notice, "choice": h_choice, "type": h_type,
+ROLE_TRIES = 2
+
+
+def role_norm(text: str) -> str:
+    """Klein, ohne Akzente, ohne Satzzeichen, einfache Leerzeichen (wie die Erkennungsmuster)."""
+    t = grading.strip_accents(text.lower())
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s]", " ", t)).strip()
+
+
+def _role_hit(step: dict, text: str) -> bool:
+    n = role_norm(text)
+    if step["you"] == "type":
+        return all(re.search(p, n) for p in step["acc"])
+    right = role_norm(next(o["t"] for o in step["o"] if o.get("ok")))
+    return bool(re.search(rf"(?<!\w){re.escape(right)}(?!\w)", n))
+
+
+def _role_model(step: dict) -> str:
+    return step.get("model") or next(o["t"] for o in step["o"] if o.get("ok"))
+
+
+def h_role(task, it, st, ans, is_word):
+    """Rollenspiel Schritt für Schritt. Antwort: {"step": k, "text": "…"} oder {"step": k, "o": i}."""
+    steps = it["steps"]
+    yours = [k for k, x in enumerate(steps) if "you" in x]
+    st.setdefault("at", 0)
+    k = ans.get("step")
+    if st["at"] >= len(yours) or k != yours[st["at"]]:
+        raise BadAnswer("Dieser Schritt ist gerade nicht dran")
+    step, test = steps[k], bool(task.get("test"))
+    first_try = st["tries"] == 0
+    if step["you"] == "choice" and not test:
+        o = step["o"][_idx(ans, "o", len(step["o"]))]
+        if not o.get("ok"):   # falsche Option: Rückmeldung, nochmal wählen
+            st["tries"] += 1
+            return _res(False, False, log=[o.get("code") or "LEX"] if first_try else [],
+                        feedback={"fb": o.get("fb", ""), "step_done": False})
+        hit, log = True, []
+    else:
+        hit = _role_hit(step, _text(ans))
+        log = []
+        if not hit and not test and st["tries"] + 1 < ROLE_TRIES:   # Rollenspiel: zweiter Versuch mit Tipp
+            st["tries"] += 1
+            return _res(False, False, log=["LEX"], feedback={"hint": step.get("hint", ""), "step_done": False})
+        if not hit and (test or first_try):
+            log = ["LEX"]
+    fb = {"model": _role_model(step)}
+    st["at"] += 1
+    st["tries"] = 0
+    done = st["at"] >= len(yours)
+    return _res(hit, done, [hit and first_try], log, feedback={**fb, "step_done": True,
+                                                                "next_step": None if done else yours[st["at"]]})
+
+
+# ---------- Sprechen ----------
+# Prüfergebnisse des Aussprache-Dienstes kommen nur über sessions.answer_speech (Schlüssel mit „_“);
+# ohne Dienst schickt der Client ein Transkript der Browser-Spracherkennung.
+
+PARROT_PASS = 70        # Punkte von 100
+PARROT_TRIES = 3
+TRANSCRIPT_PASS = 0.8   # Anteil der Wörter, die im Transkript vorkommen müssen
+SAY_TRIES = 2
+
+
+def _transcript(ans: dict) -> str | None:
+    v = ans.get("transcript")
+    if v is None:
+        return None
+    if not isinstance(v, str) or len(v) > 500:
+        raise BadAnswer("Transkript fehlt oder ist zu lang")
+    return v
+
+
+def _words_hit(target: str, heard: str) -> float:
+    want = role_norm(target).split()
+    got = set(role_norm(heard).split())
+    return sum(w in got for w in want) / max(1, len(want))
+
+
+def h_parrot(task, it, st, ans, is_word):
+    a, t = ans.get("_assess"), _transcript(ans)
+    if a is not None:
+        ok = a.get("score", 0) >= PARROT_PASS
+        issues = {x.get("id") for x in a.get("issues", [])}
+        sounds = {sid: sid not in issues for sid in a.get("checked", [])}
+        fb = {"score": a.get("score", 0), "words": a.get("words", []), "issues": a.get("issues", []), "notes": a.get("notes", [])}
+    elif t is not None:
+        ok, sounds, fb = _words_hit(it["es"], t) >= TRANSCRIPT_PASS, {}, {"heard": t}
+    else:
+        raise BadAnswer("Aufnahme oder Transkript fehlt")
+    first = st["tries"] == 0
+    st["tries"] += 1
+    done = ok or st["tries"] >= PARROT_TRIES
+    return _res(ok, done, [ok and first] if done else [], feedback={**fb, "exact": it["es"]}, sounds=sounds)
+
+
+def h_pair(task, it, st, ans, is_word):
+    p, t = ans.get("_pair"), _transcript(ans)
+    if p is not None:
+        pick = p.get("pick")
+        heard = it[pick]["es"] if pick in ("a", "b") else None
+    elif t is not None:
+        n = role_norm(t).split()
+        heard = next((it[k]["es"] for k in ("a", "b") if role_norm(it[k]["es"]) in n), None)
+    else:
+        raise BadAnswer("Aufnahme oder Transkript fehlt")
+    ok = heard == it[it["target"]]["es"]
+    first = st["tries"] == 0
+    st["tries"] += 1
+    done = ok or st["tries"] >= SAY_TRIES
+    return _res(ok, done, [ok and first] if done else [], feedback={"heard": heard, "unsure": heard is None},
+                sounds={it["s"]: ok})
+
+
+def h_vsay(task, it, st, ans, is_word):
+    s_ = ans.get("_stt")
+    text = s_.get("text", "") if s_ is not None else _transcript(ans)
+    if text is None:
+        raise BadAnswer("Aufnahme oder Transkript fehlt")
+    r = grading.check_text(text, [it["es"]], None, is_word) or {"ok": False}
+    first = st["tries"] == 0
+    st["tries"] += 1
+    ok = bool(r["ok"])
+    done = ok or st["tries"] >= SAY_TRIES
+    grade = 2 if ok and first else 1 if ok else 0
+    return _res(ok, done, [ok and first] if done else [], feedback={"heard": text, "exact": it["es"]},
+                srs=[("word", it["id"], "produce", grade)] if done else [])
+
+
+def h_dict(task, it, st, ans, is_word):
+    """Diktat (ohne Mikrofon statt Papagei): hören und tippen, bewertet wie Eintippen mit einem Versuch."""
+    r = grading.check_text(_text(ans), [it["es"]], None, is_word)
+    return _res(r["ok"], True, [r["ok"]], feedback={"exact": it["es"], "accent": r.get("accent")})
+
+
+HANDLERS = {"parrot": h_parrot, "pair": h_pair, "vsay": h_vsay, "dict": h_dict, "role": h_role, "theory": h_ack, "vintro": h_ack, "notice": h_notice, "choice": h_choice, "type": h_type,
             "order": h_order, "read": h_read, "write": h_write, "review": h_review, "vmc": h_vmc,
             "vflip": h_vflip, "vtype": h_vtype, "vsyn": h_vsyn}
 

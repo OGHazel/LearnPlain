@@ -1,10 +1,27 @@
-# Einstufung (A1): eine Frage je Lektion. Die erste falsche Antwort bestimmt die Startlektion.
+# Einstufung (A1): drei Fragen je Lektion, in Lektionsreihenfolge.
+# Der Schnelldurchlauf stellt 15 davon, gleichmäßig über die Lektionen verteilt; jede Lektion wird
+# einzeln entschieden (alle gestellten Fragen richtig = erkannt). Der Test mit allen offenen Fragen
+# lässt sich in der App wiederholen. Die IDs (L01-1 …) vergibt der Builder.
 # Bauen: python tools/build_lessons.py --placement
 items:
 - {s: "___ problema es grande.", o: [El, La], a: 0, code: GEN, lesson: L01}
+- {s: "Hay ___ mano en la mesa.", o: [un, una], a: 1, code: GEN, lesson: L01}
+- {s: "___ ciudad es bonita.", o: [El, La], a: 1, code: GEN, lesson: L01}
 - {s: "Las casas son ___.", o: [blancos, blancas], a: 1, code: KON, lesson: L02}
+- {s: "Los coches ___ son caros.", o: [rojos, rojas], a: 0, code: KON, lesson: L02}
+- {s: "Las mesas son ___.", o: [grandes, grandas], a: 0, code: KON, lesson: L02}
 - {s: "(nosotros) ___ en Berlín.", o: [trabajamos, trabajan], a: 0, code: PER, lesson: L03}
+- {s: "(tú) ___ mucho.", o: [hablas, habla], a: 0, code: PER, lesson: L03}
+- {s: "(ellos) ___ alemán.", o: [estudian, estudias], a: 0, code: PER, lesson: L03}
 - {s: "(ellos) ___ en Madrid.", o: [viven, vivan], a: 0, code: PER, lesson: L04}
+- {s: "(yo) ___ agua.", o: [bebo, bebe], a: 0, code: PER, lesson: L04}
+- {s: "(nosotros) ___ a las dos.", o: [comemos, comimos], a: 0, code: TEM, lesson: L04}
 - {s: "La sopa ___ fría.", o: [es, está], a: 1, code: SE, lesson: L05}
+- {s: "(yo) ___ de Berlín.", o: [Soy, Estoy], a: 0, code: SE, lesson: L05}
+- {s: "Ana ___ en casa.", o: [es, está], a: 1, code: SE, lesson: L05}
 - {s: "___ vives? – En Hamburgo.", o: ["¿Dónde", "¿Cuándo"], a: 0, code: LEX, lesson: L06}
+- {s: "___ estás? – Bien, gracias.", o: ["¿Cómo", "¿Quién"], a: 0, code: LEX, lesson: L06}
+- {s: "(yo) ___ trabajo hoy.", o: ["No", "Ni"], a: 0, code: ORD, lesson: L06}
 - {s: "Me ___ los perros.", o: [gusta, gustan], a: 1, code: PER, lesson: L07}
+- {s: "¿Te ___ bailar?", o: [gusta, gustas], a: 0, code: PER, lesson: L07}
+- {s: "Nos ___ los museos.", o: [gusta, gustan], a: 1, code: PER, lesson: L07}

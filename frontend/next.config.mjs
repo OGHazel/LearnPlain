@@ -1,7 +1,6 @@
-// Das Frontend ist der einzige Einstiegspunkt: /api und /audio gehen an Django,
-// /speech an den Aussprache-Dienst. So bleibt alles auf einem Origin (Cookies, Mikrofon).
+// Das Frontend ist der einzige Einstiegspunkt: /api und /audio gehen an Django. Der Aussprache-Dienst
+// ist nur über /api/speech erreichbar (Login und Größenlimit im Backend). Alles auf einem Origin.
 const BACKEND = process.env.BACKEND_URL || "http://localhost:8000";
-const SPEECH = process.env.SPEECH_URL || "http://localhost:8001";
 
 /** @type {import('next').NextConfig} */
 export default {
@@ -16,7 +15,6 @@ export default {
       { source: "/admin/:path+/", destination: `${BACKEND}/admin/:path+/` },
       { source: "/admin/:path*", destination: `${BACKEND}/admin/:path*` },
       { source: "/django-static/:path*", destination: `${BACKEND}/django-static/:path*` },
-      { source: "/speech/:path*", destination: `${SPEECH}/api/:path*` },
     ];
   },
 };

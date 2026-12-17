@@ -11,5 +11,6 @@ for cl in $CLUSTERS; do
 done
 [ -f tools/build_lessons.py ] && python3 tools/build_lessons.py >/dev/null
 [ -f tools/build_forms.py ] && python3 tools/build_forms.py >/dev/null
+[ -f speech.yaml ] && python3 tools/build_speech.py >/dev/null
 python3 tools/build_games.py >/dev/null
 echo "Inhalte neu gebaut"

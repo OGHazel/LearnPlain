@@ -1,4 +1,5 @@
 "use client";
+import { useSpeakingSwitch } from "@/controllers/useSpeaking";
 import { useToday } from "@/controllers/useToday";
 import { CHAPTERS } from "@/models";
 import TabBar from "@/views/layout/TabBar";
@@ -8,6 +9,7 @@ const WEEKDAYS = ["Mo", "Di", "Mi", "Do", "Fr", "Sa", "So"];
 
 export default function TodayView() {
   const { data, error, reload } = useToday();
+  const mic = useSpeakingSwitch();
   return (
     <>
       <main>
@@ -31,6 +33,12 @@ export default function TodayView() {
               </div>
             </>}
           </div>
+          <button className="linkbtn small" onClick={mic.toggle} aria-pressed={mic.on}>
+            {mic.on ? "🎤 Sprechen ist an – tippen, um ohne Mikrofon zu lernen" : "🔇 Ohne Mikrofon – tippen, um Sprechen einzuschalten"}</button>
+          {data.scenario && <a className="card scn-next" href={`/lernen?art=scenario&szenario=${encodeURIComponent(data.scenario.id)}`}>
+            <span aria-hidden>{data.scenario.emoji}</span> Weiter mit <b>{data.scenario.title}</b>
+            <div className="muted small">Einheit {data.scenario.unit + 1} von {data.scenario.units}: {data.scenario.next}</div>
+          </a>}
           <div className="card">
             <div className="row"><b className="grow">Wochenziel</b><span className="muted">{data.week.count} von {data.week.goal} {data.week.count >= data.week.goal ? "🎉" : "☀️"}</span></div>
             <div className="week">

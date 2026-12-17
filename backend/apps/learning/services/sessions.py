@@ -10,8 +10,8 @@ from django.utils import timezone
 
 from apps.content.services import catalog
 
-from ..models import Answer, DayLog, ErrorLog, LearnerProfile, LearnSession, LessonState
-from . import clock, planner, reviews, session_builder, tasks, vocab
+from ..models import Answer, DayLog, ErrorLog, LearnerProfile, LearnSession, LessonState, SoundStat
+from . import clock, planner, reviews, scenarios, session_builder, tasks, vocab
 
 
 class NotPlaced(Exception):
@@ -26,10 +26,19 @@ class Conflict(Exception):
     pass
 
 
+DAILY = ("lesson", "consolidate", "review", "check")   # Tagessitzung: höchstens eine pro Tag
+EXTRA = ("entry", "scenario", "prep", "repair")        # zusätzlich möglich, zählen nicht als Tagessitzung
+REPAIR_MIN = 3
+
+
 ADAPT_MIN_ANSWERS = 4
 ADAPT_THRESHOLD = 0.7          # darunter: Zusatzaufgaben bzw. am Folgetag festigen
 CHECK_PASS = 0.85
 CHECK_DELAY_DAYS = 7
+ENTRY_TASKS = session_builder.ENTRY_TASKS
+ENTRY_PASS = 4                 # von 5 richtig: Lektion gilt als erkannt
+FOLLOWUP_TASKS = session_builder.FOLLOWUP_TASKS
+FOLLOWUP_FAIL = 3              # so viele falsche im Nachschub: Lektion wiederholen anbieten
 
 
 def chapters(task_list) -> list[str]:
@@ -37,8 +46,12 @@ def chapters(task_list) -> list[str]:
 
 
 def public(s: LearnSession) -> dict:
-    lesson = (catalog.lesson(s.lesson_id) or catalog.check(s.lesson_id)) if s.lesson_id else None
+    lesson = (catalog.lesson(s.lesson_id) or catalog.check(s.lesson_id)) if s.lesson_id and s.kind != "repair" else None
+    sc = catalog.scenario(s.scenario_id) if s.scenario_id else None
     return {"id": s.id, "kind": s.kind, "pos": s.pos, "finished": s.finished_at is not None,
+            "scenario": {"id": sc["id"], "title": sc["title"], "unit": s.unit, "units": len(sc["units"])}
+            if sc and s.kind == "scenario" else ({"id": sc["id"], "title": sc["title"]} if sc else None),
+            "repair": {"code": s.lesson_id, "label": tasks.CODES.get(s.lesson_id, s.lesson_id)} if s.kind == "repair" else None,
             "lesson": {"id": lesson["id"], "title": lesson["title"], "emoji": lesson.get("emoji", "")} if lesson else None,
             "chapters": chapters(s.tasks), "tasks": [tasks.public(t) for t in s.tasks], "stats": s.stats}
 
@@ -48,22 +61,57 @@ def get(user, sid: int) -> LearnSession | None:
 
 
 @transaction.atomic
-def start(user) -> LearnSession:
+def start(user, kind: str = "daily", scenario_id: str = "", code: str = "", speak: bool = False) -> LearnSession:
+    """Tagessitzung (Plan von heute) oder Szenario-Einheit bzw. Wort-Vorbereitung für ein Szenario.
+    Eine angefangene Sitzung derselben Art wird fortgesetzt, auch über Mitternacht."""
     profile = LearnerProfile.objects.select_for_update().filter(user=user).first()
     if profile is None:
         raise NotPlaced()
     day = clock.today()
-    # Offene Sitzung fortsetzen, auch wenn sie gestern begonnen wurde (Lernen über Mitternacht)
-    open_ = LearnSession.objects.filter(user=user, finished_at__isnull=True).order_by("-id").first()
+    if kind in ("scenario", "prep"):
+        sc = catalog.scenario(scenario_id)
+        if sc is None:
+            raise LookupError()
+        open_ = LearnSession.objects.filter(user=user, finished_at__isnull=True, kind=kind,
+                                            scenario_id=sc["id"]).order_by("-id").first()
+        if open_:
+            return open_
+        rng = random.Random(f"{user.id}:{day}:{kind}:{sc['id']}")
+        unit = scenarios.unit_to_play(user, sc) if kind == "scenario" else None
+        built = session_builder.scenario_tasks(user, sc, unit, rng) if kind == "scenario" \
+            else session_builder.prep_tasks(user, sc, rng)
+        return LearnSession.objects.create(user=user, day=day, kind=kind, scenario_id=sc["id"], unit=unit, tasks=built,
+                                           stats=_fresh_stats())
+    if kind == "repair":
+        if code not in tasks.CODES:
+            raise ValueError(f"Unbekannter Fehlercode: {code}")
+        open_ = LearnSession.objects.filter(user=user, finished_at__isnull=True, kind="repair",
+                                            lesson_id=code).order_by("-id").first()
+        if open_:
+            return open_
+        built = session_builder.repair_tasks(user, code, random.Random(f"{user.id}:{day}:repair:{code}"))
+        if len(built) < REPAIR_MIN:
+            raise Conflict("Für diese Baustelle gibt es noch zu wenig Übungsstoff aus deinen Lektionen.")
+        # Fehlercode steht in lesson_id (kein eigenes Feld nötig)
+        return LearnSession.objects.create(user=user, day=day, kind="repair", lesson_id=code, tasks=built,
+                                           stats=_fresh_stats())
+    if kind != "daily":
+        raise ValueError(f"Unbekannte Art: {kind}")
+    open_ = LearnSession.objects.filter(user=user, finished_at__isnull=True).exclude(
+        kind__in=EXTRA).order_by("-id").first()
     if open_:
         return open_
-    if LearnSession.objects.filter(user=user, day=day).exists():
+    # Ein Einstiegs-Check oder ein Szenario zählt nicht als Tagessitzung
+    if LearnSession.objects.filter(user=user, day=day, kind__in=DAILY).exists():
         raise AlreadyDone()
     plan = planner.plan(user, profile)
     return LearnSession.objects.create(
         user=user, day=day, kind=plan["kind"], lesson_id=plan["lesson"]["id"] if plan["lesson"] else "",
-        tasks=session_builder.build(user, plan),
-        stats={"right": 0, "total": 0, "p_right": 0, "p_total": 0, "adapted": False, "errors": {}})
+        tasks=session_builder.build(user, plan, speak), stats=_fresh_stats())
+
+
+def _fresh_stats() -> dict:
+    return {"right": 0, "total": 0, "p_right": 0, "p_total": 0, "adapted": False, "errors": {}}
 
 
 def _insert_again(s: LearnSession, task: dict) -> None:
@@ -85,8 +133,41 @@ def _maybe_adapt(s: LearnSession) -> int:
     return len(extra)
 
 
+SPEECH_PATHS = {"parrot": "/api/assess", "pair": "/api/pair", "vsay": "/api/stt"}
+SPEECH_KEYS = {"parrot": "_assess", "pair": "_pair", "vsay": "_stt"}
+
+
+def answer_speech(user, sid: int, index: int, audio) -> dict:
+    """Aufnahme zu einer Sprech-Aufgabe: Der Server fragt den Aussprache-Dienst mit dem Text aus der
+    Aufgabe und bewertet das Ergebnis selbst. Fehler des Dienstes verbrauchen keinen Versuch."""
+    from apps.speech.services import proxy
+    s = LearnSession.objects.filter(user=user, id=sid).first()
+    if s is None:
+        raise LookupError()
+    if s.finished_at is not None or index != s.pos or index >= len(s.tasks):
+        raise Conflict(f"Als Nächstes ist Aufgabe {s.pos} dran.")
+    task = s.tasks[index]
+    if task["type"] not in SPEECH_PATHS:
+        raise tasks.BadAnswer("Diese Aufgabe nimmt keine Aufnahme an")
+    it = task["item"]
+    fields = {"parrot": lambda: {"text": it["es"]}, "pair": lambda: {"a": it["a"]["es"], "b": it["b"]["es"]},
+              "vsay": lambda: {}}[task["type"]]()
+    result = proxy.forward(SPEECH_PATHS[task["type"]], fields, audio)   # Netzwerk ohne Sperre auf der Sitzung
+    return answer(user, sid, index, {SPEECH_KEYS[task["type"]]: result}, trusted=True)
+
+
+def _count_sounds(user, sounds: dict) -> None:
+    for sid, ok in sounds.items():
+        st, _ = SoundStat.objects.select_for_update().get_or_create(user=user, sound=sid[:8])
+        st.n += 1
+        st.ok += bool(ok)
+        st.save()
+
+
 @transaction.atomic
-def answer(user, sid: int, index: int, value: dict) -> dict:
+def answer(user, sid: int, index: int, value: dict, trusted: bool = False) -> dict:
+    if not trusted:   # Prüfergebnisse des Aussprache-Dienstes setzt nur der Server (answer_speech)
+        value = {k: v for k, v in value.items() if not str(k).startswith("_")}
     s = LearnSession.objects.select_for_update().filter(user=user, id=sid).first()
     if s is None:
         raise LookupError()
@@ -109,15 +190,19 @@ def answer(user, sid: int, index: int, value: dict) -> dict:
             s.stats["p_right"] += bool(ok)
     for kind, item_id, skill, grade in res.get("srs", []):
         reviews.record_if_exists(user, kind, item_id, grade, skill)
+    if res.get("sounds"):
+        _count_sounds(user, res["sounds"])
     if res.get("error_card"):
         reviews.add_new(user, "rule", task["ref"], reviews.RULE, clock.day_offset(1))
     Answer.objects.create(session=s, index=index, task_type=task["type"], given=value, ok=res["ok"])
 
-    inserted = 0
+    inserted = _followup(user, s, index, task, res)
+    offer = _count_followup(s, task, res)
     if res.get("again"):
         _insert_again(s, task)
         inserted += 1
-    out = {"ok": res["ok"], "done": res["done"], "feedback": res["feedback"], "finished": False, "result": None}
+    out = {"ok": res["ok"], "done": res["done"], "feedback": res["feedback"], "finished": False, "result": None,
+           "offer": offer}
     if res["done"]:
         s.pos += 1
         inserted += _maybe_adapt(s)
@@ -126,6 +211,68 @@ def answer(user, sid: int, index: int, value: dict) -> dict:
         out["finished"] = True
     s.save()
     return {**out, "next": s.pos, "inserted": inserted}
+
+
+def _finish_entry(user, s: LearnSession, profile: LearnerProfile, result: dict) -> dict:
+    from .placement import skip_lessons
+    st = s.stats
+    passed = st["right"] >= ENTRY_PASS
+    if passed:
+        skip_lessons(user, [catalog.lesson(s.lesson_id)], clock.today())
+    profile.tested = sorted(set(profile.tested or []) | {s.lesson_id})
+    profile.save()
+    result["entry"] = {"lesson": s.lesson_id, "passed": passed, "right": st["right"], "total": st["total"]}
+    result["top_error"] = None
+    result["due_tomorrow"] = reviews.due_until(user, clock.day_offset(2)).count()
+    return result
+
+
+def _followup(user, s: LearnSession, index: int, task: dict, res: dict) -> int:
+    """Fehler bei Stoff einer abgehakten Lektion: 5 Prüfaufgaben derselben Lektion direkt dahinter."""
+    lk = task.get("lk")
+    failed = bool(res["log"]) or (res["done"] and res["count"] and not all(res["count"]))
+    fus = s.stats.setdefault("followups", {})
+    if not failed or not lk or task.get("followup") or lk in fus:
+        return 0
+    if not LessonState.objects.filter(user=user, lesson_id=lk).exists():
+        return 0
+    extra = session_builder.followup_tasks(catalog.lesson(lk), task["item"].get("code"), task["ch"],
+                                           random.Random(f"{s.id}:{lk}"), skip=task["item"])
+    if not extra:
+        return 0
+    s.tasks[index + 1:index + 1] = extra
+    fus[lk] = {"right": 0, "wrong": 0, "total": len(extra)}
+    return len(extra)
+
+
+def _count_followup(s: LearnSession, task: dict, res: dict) -> dict | None:
+    lk = task.get("followup")
+    if not lk or not res["done"]:
+        return None
+    f = s.stats["followups"][lk]
+    f["right" if (all(res["count"]) if res["count"] else res["ok"]) else "wrong"] += 1
+    if f["right"] + f["wrong"] < f["total"] or f["wrong"] < FOLLOWUP_FAIL:
+        return None
+    s.stats.setdefault("offers", []).append(lk)
+    return {"lesson": lk, "title": catalog.lesson(lk)["title"], "wrong": f["wrong"], "total": f["total"]}
+
+
+@transaction.atomic
+def repeat_lesson(user, lesson_id: str) -> dict:
+    """„Ja, wiederholen“: Die Lektion gilt wieder als offen und kommt als nächste Tageslektion."""
+    if not catalog.lesson(lesson_id):
+        raise LookupError()
+    profile = LearnerProfile.objects.select_for_update().filter(user=user).first()
+    deleted, _ = LessonState.objects.filter(user=user, lesson_id=lesson_id).delete()
+    if not deleted or profile is None:
+        raise Conflict("Diese Lektion ist noch gar nicht abgehakt.")
+    if profile.tested is not None:   # schon geprüft: kein Einstiegs-Check davor
+        profile.tested = sorted(set(profile.tested) | {lesson_id})
+    if profile.consolidate == lesson_id:
+        profile.consolidate = ""
+    profile.save()
+    nxt = planner.next_lesson(user)
+    return {"next": nxt["id"] if nxt else None}
 
 
 def finish(user, s: LearnSession) -> dict:
@@ -139,6 +286,13 @@ def finish(user, s: LearnSession) -> dict:
     words = [w["id"] for t in s.tasks if t["type"] == "vintro" for w in t["item"]["words"]]
     result = {"pct": round(100 * pct), "new_cards": 0, "can": None, "consolidate": False, "check": None}
 
+    if s.kind == "entry":
+        return _finish_entry(user, s, profile, result)
+    if s.kind == "scenario":
+        sc = catalog.scenario(s.scenario_id)
+        result["scenario"] = scenarios.advance(user, sc, s.unit)
+        if result["scenario"]["done"]:
+            result["can"] = sc.get("can")
     DayLog.objects.get_or_create(user=user, day=day)
     result["new_cards"] += vocab.add_words(user, words)
     if s.kind == "lesson":

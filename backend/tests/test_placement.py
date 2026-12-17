@@ -1,4 +1,5 @@
-"""Einstufung: die erste falsche Antwort bestimmt die Startlektion."""
+"""Einstufung im Schnelldurchlauf: 15 ausgewählte Fragen ab Lektion 1, jede Lektion wird einzeln
+entschieden. Der Test lässt sich später mit allen offenen Fragen wiederholen."""
 from datetime import date, timedelta
 
 import pytest
@@ -18,40 +19,59 @@ def fixed_day(monkeypatch):
     monkeypatch.setattr(clock, "today", lambda: DAY)
 
 
-def answers_with_first_wrong(i):
-    """Richtige Antworten bis Frage i, dort falsch, danach egal (None = weiß nicht)."""
-    items = catalog.placement()
-    out = [it["a"] for it in items]
-    if i is not None:
-        out[i] = 1 - items[i]["a"]
-        out[i + 1:] = [None] * (len(items) - i - 1)
+def user():
+    return get_user_model().objects.get(username="max")
+
+
+def solutions():
+    return {it["id"]: it for it in catalog.placement()}
+
+
+def answer(qs, wrong_lessons=(), skip_lessons=()):
+    """Antworten auf die gestellten Fragen: richtig, außer in wrong_lessons (falsch) bzw. skip_lessons (weiß nicht)."""
+    sol = solutions()
+    out = {}
+    for q in qs:
+        it = sol[q["id"]]
+        out[q["id"]] = None if it["lesson"] in skip_lessons else (1 - it["a"] if it["lesson"] in wrong_lessons else it["a"])
     return out
 
 
-def user():
-    return get_user_model().objects.get(username="max")
+def quick(client):
+    return client.get("/api/learning/placement").json()
 
 
 def test_new_user_needs_placement(client):
     assert client.get("/api/learning/today").json()["needs_placement"] is True
 
 
-def test_questions_without_solution(client):
-    qs = client.get("/api/learning/placement").json()
-    assert len(qs) == 7 and qs[0]["s"] and qs[0]["o"]
+def test_quick_run_asks_15_questions_from_lesson_1_on(client):
+    qs = quick(client)
+    assert len(qs) == placement.QUICK_COUNT == 15
+    assert all(q["id"] and q["s"] and q["o"] for q in qs)
     assert all("a" not in q and "lesson" not in q for q in qs)
+    sol = solutions()
+    seqs = [catalog.lesson(sol[q["id"]]["lesson"])["seq"] for q in qs]
+    assert seqs == sorted(seqs) and sol[qs[0]["id"]]["lesson"] == "L01"
+    # gleichmäßig verteilt: jede Lektion kommt vor, keine mehr als einmal öfter als eine andere
+    per = {}
+    for q in qs:
+        per[sol[q["id"]]["lesson"]] = per.get(sol[q["id"]]["lesson"], 0) + 1
+    assert set(per) == {L["id"] for L in catalog.lessons()} and max(per.values()) - min(per.values()) <= 1
 
 
-def test_first_wrong_at_question_3_starts_with_l03(client):
-    r = post(client, "/api/learning/placement", {"answers": answers_with_first_wrong(2)})
+def test_each_lesson_is_decided_on_its_own(client):
+    qs = quick(client)
+    r = post(client, "/api/learning/placement", {"answers": answer(qs, wrong_lessons=["L03"], skip_lessons=["L05"])})
     assert r.status_code == 200, r.content
-    assert r.json()["start"] == "L03" and r.json()["skipped"] == ["L01", "L02"]
+    body = r.json()
+    assert body["recognized"] == ["L01", "L02", "L04", "L06", "L07"]
+    assert body["start"] == "L03"
     states = dict(LessonState.objects.filter(user=user()).values_list("lesson_id", "status"))
-    assert states == {"L01": "skipped", "L02": "skipped"}
+    assert states == {k: "skipped" for k in body["recognized"]}
+    # Regelkarten erkannter Lektionen kommen verteilt ab morgen in die Wiederholung, keine Wörter
     rules = ReviewState.objects.filter(user=user(), item_kind="rule")
-    n_srs = len(catalog.lesson("L01")["srs"]) + len(catalog.lesson("L02")["srs"])
-    assert rules.count() == n_srs and {r.item_id.split(":")[0] for r in rules} == {"L01", "L02"}
-    # Review: Regelkarten verteilt (höchstens RULES_PER_DAY pro Tag ab morgen), keine Wörter auf einmal
+    assert {r.item_id.split(":")[0] for r in rules} == set(body["recognized"])
     per_day = {}
     for r in rules:
         d = clock.local_date(r.due)
@@ -62,11 +82,11 @@ def test_first_wrong_at_question_3_starts_with_l03(client):
 
 
 def test_advanced_learner_gets_new_lesson_every_day(client, monkeypatch):
-    """Regression (Review PR #9): Start bei L07 darf keine Wiederholungslawine auslösen."""
+    """Regression (Review PR #9): Einstieg bei L07 darf keine Wiederholungslawine auslösen."""
     from .test_session import solve
     state = {"d": DAY}
     monkeypatch.setattr(clock, "today", lambda: state["d"])
-    post(client, "/api/learning/placement", {"answers": answers_with_first_wrong(6)})
+    post(client, "/api/learning/placement", {"answers": answer(quick(client), wrong_lessons=["L07"])})
     for k in range(1, 4):
         state["d"] = DAY + timedelta(days=k)
         plan = client.get("/api/learning/today").json()["plan"]
@@ -79,30 +99,81 @@ def test_advanced_learner_gets_new_lesson_every_day(client, monkeypatch):
             i = r["next"]
 
 
-def test_all_correct_skips_everything(client):
-    r = post(client, "/api/learning/placement", {"answers": answers_with_first_wrong(None)})
-    assert r.json()["start"] is None and len(r.json()["skipped"]) == 7
+def test_one_wrong_answer_keeps_the_lesson_open(client):
+    qs = quick(client)
+    sol = solutions()
+    a = answer(qs)
+    first_l01 = next(q["id"] for q in qs if sol[q["id"]]["lesson"] == "L01")
+    a[first_l01] = 1 - sol[first_l01]["a"]
+    body = post(client, "/api/learning/placement", {"answers": a}).json()
+    assert "L01" not in body["recognized"] and body["start"] == "L01"
 
 
-def test_first_answer_wrong_starts_at_beginning(client):
-    r = post(client, "/api/learning/placement", {"answers": answers_with_first_wrong(0)})
-    assert r.json() == {"start": "L01", "skipped": []}
+def test_all_correct_recognizes_everything_and_schedules_check(client):
+    body = post(client, "/api/learning/placement", {"answers": answer(quick(client))}).json()
+    assert body["start"] is None and len(body["recognized"]) == len(catalog.lessons())
+    assert user().learner.check_after == DAY + timedelta(days=placement.CHECK_DELAY_DAYS)
+
+
+def test_nothing_known_starts_at_lesson_1(client):
+    qs = quick(client)
+    body = post(client, "/api/learning/placement",
+                {"answers": {q["id"]: None for q in qs}}).json()
+    assert body == {"recognized": [], "start": "L01"}
     assert not ReviewState.objects.filter(user=user()).exists()
 
 
-def test_wrong_number_of_answers(client):
-    assert post(client, "/api/learning/placement", {"answers": [0, 1]}).status_code == 422
-
-
-def test_answer_out_of_range(client):
-    a = answers_with_first_wrong(0)
-    a[0] = 7
+def test_answers_must_match_the_asked_questions(client):
+    qs = quick(client)
+    a = answer(qs)
+    a.pop(qs[0]["id"])
+    assert post(client, "/api/learning/placement", {"answers": a}).status_code == 422
+    a = answer(qs)
+    a["L01-99"] = 0
     assert post(client, "/api/learning/placement", {"answers": a}).status_code == 422
 
 
-def test_second_placement_rejected(client):
-    assert post(client, "/api/learning/placement", {"answers": answers_with_first_wrong(0)}).status_code == 200
-    assert post(client, "/api/learning/placement", {"answers": answers_with_first_wrong(3)}).status_code == 409
+def test_answer_out_of_range(client):
+    qs = quick(client)
+    a = answer(qs)
+    a[qs[0]["id"]] = 7
+    assert post(client, "/api/learning/placement", {"answers": a}).status_code == 422
+
+
+def test_second_quick_run_rejected(client):
+    qs = quick(client)
+    assert post(client, "/api/learning/placement", {"answers": answer(qs)}).status_code == 200
+    assert post(client, "/api/learning/placement", {"answers": answer(qs)}).status_code == 409
+
+
+def test_retest_asks_all_open_questions_and_recognizes_more(client):
+    qs = quick(client)
+    post(client, "/api/learning/placement", {"answers": answer(qs, wrong_lessons=["L03", "L05"])})
+    open_qs = client.get("/api/learning/placement?mode=open").json()
+    sol = solutions()
+    assert {sol[q["id"]]["lesson"] for q in open_qs} == {"L03", "L05"}
+    # alle Fragen dieser Lektionen, nicht nur die aus dem Schnelldurchlauf
+    assert len(open_qs) == sum(1 for it in catalog.placement() if it["lesson"] in ("L03", "L05"))
+    r = post(client, "/api/learning/placement", {"mode": "open", "answers": answer(open_qs, wrong_lessons=["L05"])})
+    assert r.status_code == 200, r.content
+    assert r.json() == {"recognized": ["L03"], "start": "L05"}
+    assert LessonState.objects.get(user=user(), lesson_id="L03").status == "skipped"
+
+
+def test_retest_leaves_learned_lessons_alone(client):
+    qs = quick(client)
+    post(client, "/api/learning/placement", {"answers": answer(qs, wrong_lessons=["L01"])})
+    LessonState.objects.create(user=user(), lesson_id="L01", status=LessonState.LEARNED, day=DAY)
+    sol = solutions()
+    assert all(sol[q["id"]]["lesson"] != "L01" for q in client.get("/api/learning/placement?mode=open").json())
+
+
+def test_retest_needs_quick_run_first(client):
+    assert post(client, "/api/learning/placement", {"mode": "open", "answers": {}}).status_code == 409
+
+
+def test_unknown_mode(client):
+    assert client.get("/api/learning/placement?mode=alles").status_code == 422
 
 
 def test_placement_needs_login(db):

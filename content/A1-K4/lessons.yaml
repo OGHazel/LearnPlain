@@ -5,6 +5,11 @@ lessons:
   title: me gusta / me gustan
   emoji: ❤️
   can: Ich kann sagen, was ich mag und was nicht – mit Begründung.
+  # Nachsprechen (Papagei) bzw. Diktat, wenn gerade nicht gesprochen wird: "Spanisch | Deutsch"
+  parrot:
+    - "Me gusta el jamón. | Ich mag Schinken."
+    - "Me gustan las fresas. | Ich mag Erdbeeren."
+    - "No me gusta la cerveza. | Ich mag kein Bier."
   merk:
     f: eins oder Infinitiv → gusta · mehrere → gustan
     b: Nicht ich mag – mir gefällt. Was gefällt, bestimmt die Endung.

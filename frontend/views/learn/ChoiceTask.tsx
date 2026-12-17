@@ -7,7 +7,8 @@ import { FeedbackBox, type TaskProps } from "./parts";
 export default function ChoiceTask(p: TaskProps & { kind: string }) {
   const m = useMarks(); const r = useMarks();
   const it = p.item;
-  const askReason = !!p.last?.feedback.ask_reason || (r.wrong.length > 0 && !p.last?.done);
+  const resumed = it.phase === "r";   // nach Neuladen: Form war schon richtig, die Begründung ist dran
+  const askReason = resumed || !!p.last?.feedback.ask_reason || (r.wrong.length > 0 && !p.last?.done);
   const locked = !!p.last?.done;
   async function pick(k: number, phase: "o" | "r") {
     if (p.busy || locked) return;
@@ -21,7 +22,7 @@ export default function ChoiceTask(p: TaskProps & { kind: string }) {
       {p.kind === "vmc"
         ? <div className="flip"><div className="es">{it.emoji} <Art es={it.es} /></div><div className="muted">Was heißt das?</div></div>
         : <><div className="prompt">{it.s}</div>{it.q && <div className="question">{it.q}</div>}</>}
-      {it.o.map((o: string, k: number) => <button key={k} disabled={locked || m.right !== null || m.wrong.includes(k)}
+      {it.o.map((o: string, k: number) => <button key={k} disabled={locked || resumed || m.right !== null || m.wrong.includes(k)}
         className={`btn ${m.right === k ? "correct" : m.wrong.includes(k) ? "wrong" : ""}`} onClick={() => pick(k, "o")}>{o}</button>)}
       {askReason && it.r && <>
         <div className="question">Warum?</div>

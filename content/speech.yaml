@@ -1,0 +1,26 @@
+# Sprechen: Laute (für Laut-Baustellen und Tipps) und Minimalpaare (Duell: welches Wort hast du gesagt?).
+# Bauen: python tools/build_speech.py -> speech.json
+sounds:
+  rr:  {e: "🌀", t: gerolltes rr, tip: "Zungenspitze locker hinter den oberen Zähnen flattern lassen – wie ein Motorrad: „brrr“. Auch r am Wortanfang wird gerollt."}
+  r:   {e: "👅", t: Zungen-r statt Rachen-R, tip: "Ein einfaches r ist ein einziger kurzer Schlag der Zungenspitze, fast wie ein schnelles d. Nicht hinten im Rachen."}
+  j:   {e: "🔥", t: "j / ge / gi wie „ach“", tip: "Kräftig hinten im Rachen wie in „Bach“ – nicht wie deutsches j oder h."}
+  vok: {e: "🅰️", t: reine Vokale, tip: "Jeden Vokal kurz und klar sprechen, auch am Wortende – kein „ə“ wie in „Tasche“, e nicht wie i."}
+  nn:  {e: "〰️", t: ñ, tip: "ñ klingt wie „nj“ in „Champagner“."}
+  h:   {e: "🤫", t: stummes h, tip: "Das h wird nie gesprochen: hola klingt wie „ola“."}
+  z:   {e: "🦷", t: z / ce / ci, tip: "In Spanien wie englisches „th“ (Zunge zwischen die Zähne), in Lateinamerika wie scharfes s – aber nie „ts“ wie deutsches z."}
+  s:   {e: "🐍", t: scharfes s, tip: "Spanisches s ist scharf wie in „Fuß“ – nie summend wie in „Sonne“, nie „sch“."}
+  v:   {e: "🅱️", t: v wie b, tip: "v klingt wie ein weiches b – nie wie deutsches f oder w."}
+  qu:  {e: "🔇", t: "qu / gu: u stumm", tip: "In que/qui und gue/gui ist das u stumm: queso = „keso“."}
+  ch:  {e: "🚂", t: ch = tsch, tip: "ch immer wie „tsch“ in „Matsch“."}
+pairs:
+  - {s: rr, a: [pero, aber, "🤷"], b: [perro, Hund, "🐕"]}
+  - {s: rr, a: [caro, teuer, "💶"], b: [carro, Wagen, "🚗"]}
+  - {s: rr, a: [cero, null, "0️⃣"], b: [cerro, Hügel, "⛰️"]}
+  - {s: r, a: [pelo, Haar, "💇"], b: [pero, aber, "🤷"]}
+  - {s: vok, a: [mesa, Tisch, "🪑"], b: [misa, Messe, "⛪"]}
+  - {s: vok, a: [peso, Gewicht, "⚖️"], b: [piso, Wohnung, "🏢"]}
+  - {s: vok, a: [casa, Haus, "🏠"], b: [cosa, Sache, "📦"]}
+  - {s: j, a: [gota, Tropfen, "💧"], b: [jota, der Buchstabe J, "🔤"]}
+  - {s: j, a: [higo, Feige, "🍈"], b: [hijo, Sohn, "👦"]}
+  - {s: nn, a: [pena, Kummer, "😢"], b: [peña, Felsen, "🪨"]}
+  - {s: nn, a: [cana, graues Haar, "👴"], b: [caña, kleines Bier, "🍺"]}

@@ -11,11 +11,12 @@ export class ApiError extends Error {
 export async function request<T>(path: string, opts: { method?: string; body?: unknown; redirectOn401?: boolean } = {}): Promise<T> {
   const method = opts.method || "GET";
   if (method !== "GET" && !csrf()) await fetch("/api/auth/csrf", { credentials: "same-origin" });
+  const form = opts.body instanceof FormData;   // Aufnahmen: multipart, Content-Type setzt der Browser
   const res = await fetch(`/api${path}`, {
     method,
     credentials: "same-origin",
-    headers: { "Content-Type": "application/json", "X-CSRFToken": csrf() },
-    body: opts.body === undefined ? undefined : JSON.stringify(opts.body),
+    headers: form ? { "X-CSRFToken": csrf() } : { "Content-Type": "application/json", "X-CSRFToken": csrf() },
+    body: opts.body === undefined ? undefined : form ? (opts.body as FormData) : JSON.stringify(opts.body),
   });
   if (res.status === 401 && opts.redirectOn401 !== false) {
     window.location.href = "/login";

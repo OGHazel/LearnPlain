@@ -9,7 +9,7 @@ from functools import lru_cache
 
 from django.conf import settings
 
-from ..models import Cluster, ContentImport, GameSlot, Lesson, PlacementItem, Puzzle, Word
+from ..models import Cluster, ContentImport, GameSlot, Lesson, PlacementItem, Puzzle, Scenario, SpeechSet, Word
 
 
 def version() -> int:
@@ -21,6 +21,8 @@ def invalidate() -> None:
     _puzzles.cache_clear()
     _clusters.cache_clear()
     _lessons.cache_clear()
+    _scenarios.cache_clear()
+    _speech.cache_clear()
     _forms.cache_clear()
     _forms_plain.cache_clear()
 
@@ -68,6 +70,33 @@ def lessons() -> list:
 
 def lesson(lid: str) -> dict | None:
     return next((x for x in lessons() if x["id"] == lid), None)
+
+
+@lru_cache(maxsize=4)
+def _scenarios(ver: int) -> list:
+    levels = {c.id: c.level for c in Cluster.objects.all()}
+    return [{**sc.data, "id": sc.id, "cluster": sc.cluster_id, "level": levels.get(sc.cluster_id, ""), "seq": sc.order}
+            for sc in Scenario.objects.all()]
+
+
+def scenarios() -> list:
+    """Alle Szenarien in Kursreihenfolge (Cluster für Cluster)."""
+    return _scenarios(version())
+
+
+def scenario(sid: str) -> dict | None:
+    return next((x for x in scenarios() if x["id"] == sid), None)
+
+
+@lru_cache(maxsize=4)
+def _speech(ver: int) -> dict:
+    row = SpeechSet.objects.filter(id="default").first()
+    return row.data if row else {"sounds": {}, "pairs": []}
+
+
+def speech() -> dict:
+    """Laute (Tipps für Laut-Baustellen) und Minimalpaare."""
+    return _speech(version())
 
 
 def placement() -> list:

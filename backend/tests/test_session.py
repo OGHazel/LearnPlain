@@ -79,6 +79,12 @@ def solve(client, sid, i):
     if t["type"] == "write":
         answer(client, sid, i, {"text": it["model"]})
         return answer(client, sid, i, {"self": []})
+    if t["type"] in ("parrot", "vsay"):   # Browser-Spracherkennung als Weg ohne Aussprache-Dienst
+        return answer(client, sid, i, {"transcript": it["es"]})
+    if t["type"] == "pair":
+        return answer(client, sid, i, {"transcript": it[it["target"]]["es"]})
+    if t["type"] == "dict":
+        return answer(client, sid, i, {"text": it["es"]})
     raise AssertionError(t["type"])
 
 
@@ -267,3 +273,18 @@ def test_wrong_answer_types_are_rejected(db, task, value):
     from apps.learning.services import tasks
     with pytest.raises(tasks.BadAnswer):
         tasks.handle(task, value)
+
+
+def test_reason_phase_survives_reload(client, placed):
+    """Regression: Neuladen während „Und warum?“ ließ die Aufgabe in der Ausgangsfrage hängen (Server wartete
+    auf die Begründung, der Client schickte die Option -> 422 ohne Ausweg)."""
+    s = start(client)
+    tasks = LearnSession.objects.get(id=s["id"]).tasks
+    i = next((k for k, t in enumerate(tasks) if t["type"] == "choice" and t["item"].get("r")), None)
+    assert i is not None, "Lektion ohne Begründungsfrage"
+    for k in range(i):
+        solve(client, s["id"], k)
+    assert client.get(f"/api/learning/sessions/{s['id']}").json()["tasks"][i]["item"].get("phase") is None
+    answer(client, s["id"], i, {"o": tasks[i]["item"]["a"]})
+    pub = client.get(f"/api/learning/sessions/{s['id']}").json()["tasks"][i]["item"]
+    assert pub["phase"] == "r" and pub["r"]

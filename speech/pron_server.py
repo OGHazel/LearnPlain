@@ -493,12 +493,11 @@ def run_pair(a, b, audio):
 # =====================================================================
 def make_app(args):
     from fastapi import FastAPI, File, Form, HTTPException, UploadFile
-    from fastapi.middleware.cors import CORSMiddleware
     from fastapi.responses import RedirectResponse
     from fastapi.staticfiles import StaticFiles
 
+    # Keine CORS-Freigabe: Browser erreichen den Dienst nur über das Backend (Login, Größenlimit).
     app = FastAPI(title="Spanisch-Aussprache")
-    app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 
     def need_model():
         if STATE["status"] != "bereit":

@@ -72,6 +72,7 @@ summary = []
 
 
 lesson_ids = set()
+check_ids = set()   # Nachprüfungen: keine eigenen Einstufungsfragen
 # alle Wörter aller Cluster: Lektionen dürfen Wörter späterer Cluster einführen (über "words")
 all_ids = {w["id"]: w for c_ in clusters for w in (load(os.path.join(ROOT, c_["id"], "words.json")) or [])}
 
@@ -83,6 +84,10 @@ def check_lesson(L, where, n_blocks):
         if c not in CODES: E(where, f"unbekannter Code {c}")
     def opt(it, a="a", o="o"):
         if not 0 <= it.get(a, -1) < len(it.get(o, [])): E(where, f"Lösung zeigt auf keine Option: {it.get('s') or it.get('q')}")
+    for line in L.get("parrot", []):   # Nachsprechen: "Spanisch | Deutsch"
+        parts = [x.strip() for x in line.split("|")]
+        if len(parts) != 2 or not all(parts): E(where, f"Nachsprechen braucht „Spanisch | Deutsch“: {line}")
+        else: sp.append(parts[0])
     if "block" in L and not 0 <= L["block"] < n_blocks: E(where, f"Block {L['block']} gibt es in diesem Cluster nicht")
     for wid in L.get("words", []):
         if wid not in all_ids: E(where, f"unbekannte Wort-ID {wid}")
@@ -304,6 +309,7 @@ for c in clusters:
     les = load(os.path.join(folder, "lessons.json"))
     for L in (les or {}).get("lessons", []) + ([les["check"]] if les and les.get("check") else []):
         lesson_ids.add(L["id"])
+        if L is (les or {}).get("check"): check_ids.add(L["id"])
         if not check: continue
         where = f"{cid}/{L['id']}"
         spanish = check_lesson(L, where, len(c.get("blocks", [])))
@@ -330,6 +336,15 @@ for c in clusters:
         summary.append(f"{cid:8} {len(words):4} Wörter (core {kinds['core']}, topic {kinds['topic']}) · {nt} Texte")
 
 pl = load(os.path.join(ROOT, "placement.json"))
+sp_doc = load(os.path.join(ROOT, "speech.json"))
+if sp_doc:
+    for p_ in sp_doc.get("pairs", []):
+        if p_.get("s") not in sp_doc.get("sounds", {}): E("speech", f"Minimalpaar {p_.get('id')}: unbekannter Laut {p_.get('s')}")
+        if p_["a"]["es"] == p_["b"]["es"]: E("speech", f"Minimalpaar {p_.get('id')}: beide Wörter gleich")
+pl_ids = [it.get("id") for it in (pl or {}).get("items", [])]
+if len(set(pl_ids)) != len(pl_ids) or None in pl_ids: E("placement", "Einstufung: IDs fehlen oder doppelt (Builder laufen lassen)")
+for lid in sorted(lesson_ids - check_ids - {it.get("lesson") for it in (pl or {}).get("items", [])}):
+    E("placement", f"Einstufung: keine Frage für Lektion {lid}")
 for it in (pl or {}).get("items", []):
     if it.get("lesson") not in lesson_ids: E("placement", f"Einstufung: Lektion {it.get('lesson')} gibt es nicht")
     if it.get("code") not in CODES: E("placement", f"unbekannter Code {it.get('code')}")

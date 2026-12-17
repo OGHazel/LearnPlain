@@ -83,14 +83,80 @@ def verify_grundgeruest(ids):
     assert planner.today(u) == {"needs_placement": True}
 
 
+# ---------- Stand „Aufgabe 4“: Lernprofile, Lektionen, Tagessitzungen; noch ohne Szenarien und Prüfliste ----------
+
+AUFGABE_4 = [("content", "0002_lessons"), ("games", "0002_session_items"), ("learning", "0003_sessions")]
+
+
+def seed_aufgabe_4(apps):
+    from datetime import date
+
+    User = apps.get_model("auth", "User")
+    m = {n: apps.get_model("learning", n) for n in ("LearnerProfile", "LessonState", "ReviewState", "LearnSession",
+                                                   "DayLog", "ErrorLog")}
+    u = User.objects.create(username="vier", password="!")
+    day = date(2026, 3, 1)
+    m["LearnerProfile"].objects.create(user=u, placed_on=day, consolidate="L02")
+    m["LessonState"].objects.create(user=u, lesson_id="L01", status="learned", day=day)
+    m["LessonState"].objects.create(user=u, lesson_id="L02", status="skipped", day=day)
+    m["ReviewState"].objects.create(user=u, item_kind="rule", item_id="L01:0", skill="rule", interval=4.0, reps=2)
+    m["ReviewState"].objects.create(user=u, item_kind="word", item_id="casa", skill="produce", interval=8.0)
+    m["DayLog"].objects.create(user=u, day=day)
+    choice = {"s": "___ problema es grande.", "o": ["El", "La"], "a": 0, "code": "GEN", "why": "el problema"}
+    s = m["LearnSession"].objects.create(
+        user=u, day=day, kind="lesson", lesson_id="L03", pos=1,
+        tasks=[{"ch": "neu", "type": "theory", "item": {"title": "T", "blocks": []}, "st": {"tries": 0, "first": True}},
+               {"ch": "practice", "type": "choice", "item": choice}],
+        stats={"right": 0, "total": 0, "p_right": 0, "p_total": 0, "adapted": False, "errors": {"GEN": 2}})
+    m["ErrorLog"].objects.create(user=u, code="GEN", day=day, session=s)
+    return {"user": u.id, "session": s.id}
+
+
+def verify_aufgabe_4(ids):
+    from django.contrib.auth import get_user_model
+
+    from apps.learning.models import (LearnerProfile, LearnSession, LessonState, ReviewState, ScenarioState,
+                                      SoundStat, SpeedRun)
+    from apps.learning.services import planner, sessions
+
+    u = get_user_model().objects.get(id=ids["user"])
+    p = LearnerProfile.objects.get(user=u)
+    # Bestand unverändert; „tested“ bleibt leer = alter Weg ohne Einstiegs-Checks
+    assert (p.consolidate, p.tested) == ("L02", None)
+    assert dict(LessonState.objects.filter(user=u).values_list("lesson_id", "status")) == {"L01": "learned", "L02": "skipped"}
+    assert sorted(ReviewState.objects.filter(user=u).values_list("item_id", "skill", "interval")) == [
+        ("L01:0", "rule", 4.0), ("casa", "produce", 8.0)]
+    # neue Tabellen starten leer, nichts wird erfunden
+    assert not ScenarioState.objects.filter(user=u).exists() and not SoundStat.objects.filter(user=u).exists()
+    assert not SpeedRun.objects.filter(user=u).exists()
+    # die angefangene Sitzung bleibt eine Tagessitzung und lässt sich zu Ende bringen
+    s = LearnSession.objects.get(id=ids["session"])
+    assert (s.kind, s.scenario_id, s.unit, s.pos) == ("lesson", "", None, 1)
+    assert sessions.start(u).id == s.id
+    r = sessions.answer(u, s.id, 1, {"o": 0})
+    assert r["ok"] is True and r["finished"] is True
+    assert LessonState.objects.get(user=u, lesson_id="L03").status == "learned"
+    # Planer läuft auf altem Profil (Festigen von L02 steht noch an), ohne Einstiegs-Check
+    assert planner.plan(u, LearnerProfile.objects.get(user=u))["kind"] in ("consolidate", "lesson", "review")
+
+
 RELEASES = [
     pytest.param(GRUNDGERUEST, seed_grundgeruest, verify_grundgeruest, id="grundgeruest"),
+    pytest.param(AUFGABE_4, seed_aufgabe_4, verify_aufgabe_4, id="aufgabe-4"),
 ]
 
 
 @pytest.mark.parametrize("baseline,seed,verify", RELEASES)
 def test_upgrade_keeps_progress(baseline, seed, verify):
+    from django.conf import settings
+    from django.core.management import call_command
+
+    from apps.content.services import catalog
+
     old = migrate(baseline)
     ids = seed(old)
     migrate(latest())
+    # wie beim Start des Containers: nach den Migrationen die Inhalte neu importieren
+    call_command("import_content", dir=str(settings.BASE_DIR.parent / "content"), verbosity=0)
+    catalog.invalidate()
     verify(ids)

@@ -1,7 +1,9 @@
-"""Einstufung: Die erste falsche Antwort bestimmt die Startlektion. Alles davor gilt als
-übersprungen; die Regelkarten kommen ab morgen zur Kontrolle in die Wiederholung, verteilt auf
-mehrere Tage. Wörter übersprungener Lektionen werden nicht angelegt: sie kommen über spätere
-Lektionen (liegengebliebene Wörter) und Spiele, sonst blockiert eine Wiederholungslawine den Neustoff."""
+"""Einstufung im Schnelldurchlauf: 15 ausgewählte Fragen ab Lektion 1, gleichmäßig über die
+Lektionen verteilt. Jede Lektion wird für sich entschieden: alle gestellten Fragen richtig = erkannt
+(gilt als übersprungen, ihre Regelkarten kommen ab morgen verteilt in die Wiederholung). Alles andere
+bleibt offen und wird geprüft, wenn es dran ist. Der Test lässt sich später mit allen Fragen der noch
+offenen Lektionen wiederholen. Wörter erkannter Lektionen werden nicht angelegt: sie kommen über spätere
+Lektionen und Spiele, sonst blockiert eine Wiederholungslawine den Neustoff."""
 from datetime import timedelta
 
 from django.db import transaction
@@ -16,12 +18,47 @@ class AlreadyPlaced(Exception):
     pass
 
 
+class NotPlaced(Exception):
+    pass
+
+
 CHECK_DELAY_DAYS = 7
 RULES_PER_DAY = 6
 
 
-def questions() -> list[dict]:
-    return [{"s": it["s"], "o": it["o"]} for it in catalog.placement()]
+QUICK_COUNT = 15
+
+
+def _quick_items() -> list[dict]:
+    """Reihum je Lektion die nächste Frage, bis 15 erreicht sind; Ausgabe in Lektionsreihenfolge."""
+    per: dict[str, list] = {}
+    for it in catalog.placement():
+        per.setdefault(it["lesson"], []).append(it)
+    order = [L["id"] for L in catalog.lessons() if L["id"] in per]
+    picked: list[dict] = []
+    for k in range(max((len(v) for v in per.values()), default=0)):
+        for lid in order:
+            if len(picked) < QUICK_COUNT and k < len(per[lid]):
+                picked.append(per[lid][k])
+    rank = {lid: i for i, lid in enumerate(order)}
+    return sorted(picked, key=lambda it: (rank[it["lesson"]], it["id"]))
+
+
+def _open_items(user) -> list[dict]:
+    done = set(LessonState.objects.filter(user=user).values_list("lesson_id", flat=True))
+    return [it for it in catalog.placement() if it["lesson"] not in done]
+
+
+def items(user, mode: str) -> list[dict]:
+    if mode == "quick":
+        return _quick_items()
+    if mode == "open":
+        return _open_items(user)
+    raise ValueError(f"Unbekannter Modus: {mode}")
+
+
+def questions(user, mode: str = "quick") -> list[dict]:
+    return [{"id": it["id"], "s": it["s"], "o": it["o"]} for it in items(user, mode)]
 
 
 def is_placed(user) -> bool:
@@ -39,24 +76,29 @@ def skip_lessons(user, lessons: list[dict], day) -> None:
 
 
 @transaction.atomic
-def place(user, answers: list) -> dict:
-    items = catalog.placement()
-    if len(answers) != len(items):
-        raise ValueError(f"Es werden {len(items)} Antworten erwartet")
-    for a, it in zip(answers, items):
+def place(user, answers: dict, mode: str = "quick") -> dict:
+    placed = LearnerProfile.objects.select_for_update().filter(user=user).first()
+    if (mode == "quick") == (placed is not None):
+        raise AlreadyPlaced() if mode == "quick" else NotPlaced()
+    asked = items(user, mode)
+    if set(answers) != {it["id"] for it in asked}:
+        raise ValueError("Die Antworten passen nicht zu den gestellten Fragen")
+    for it in asked:
+        a = answers[it["id"]]
         if a is not None and not 0 <= a < len(it["o"]):
             raise ValueError("Antwort außerhalb der Optionen")
-    if LearnerProfile.objects.select_for_update().filter(user=user).exists():
-        raise AlreadyPlaced()
-    first_wrong = next((i for i, (a, it) in enumerate(zip(answers, items)) if a != it["a"]), None)
+    ok: dict[str, bool] = {}
+    for it in asked:
+        ok[it["lesson"]] = ok.get(it["lesson"], True) and answers[it["id"]] == it["a"]
     lessons = catalog.lessons()
-    start = items[first_wrong]["lesson"] if first_wrong is not None else None
-    start_order = next((L["seq"] for L in lessons if L["id"] == start), None)
-    skipped = [L for L in lessons if start_order is None or L["seq"] < start_order]
+    recognized = [L for L in lessons if ok.get(L["id"])]
     day = clock.today()
-    profile = LearnerProfile(user=user, placed_on=day)
-    if start is None:
+    profile = placed or LearnerProfile(user=user, placed_on=day)
+    profile.tested = sorted(set(profile.tested or []) | {it["lesson"] for it in asked})
+    skip_lessons(user, recognized, day)
+    done = set(LessonState.objects.filter(user=user).values_list("lesson_id", flat=True))
+    start = next((L["id"] for L in lessons if L["id"] not in done), None)
+    if start is None and not profile.check_after:
         profile.check_after = day + timedelta(days=CHECK_DELAY_DAYS)
     profile.save()
-    skip_lessons(user, skipped, day)
-    return {"start": start, "skipped": [L["id"] for L in skipped]}
+    return {"recognized": [L["id"] for L in recognized], "start": start}

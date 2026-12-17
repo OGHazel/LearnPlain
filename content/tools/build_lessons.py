@@ -71,6 +71,10 @@ def build_cluster(cl):
 def build_placement():
     src = os.path.join(ROOT, "placement.yaml")
     doc = yaml.safe_load(open(src, encoding="utf-8"))
+    per = {}
+    for it in doc["items"]:   # stabile IDs je Lektion: L01-1, L01-2 …
+        per[it["lesson"]] = per.get(it["lesson"], 0) + 1
+        it["id"] = f"{it['lesson']}-{per[it['lesson']]}"
     json.dump(doc, open(os.path.join(ROOT, "placement.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"Einstufung: {len(doc['items'])} Fragen")
 
