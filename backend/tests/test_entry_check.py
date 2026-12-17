@@ -6,7 +6,7 @@ import pytest
 from django.contrib.auth import get_user_model
 
 from apps.content.services import catalog
-from apps.learning.models import DayLog, LearnerProfile, LessonState, ReviewState
+from apps.learning.models import DayLog, LearnerProfile, LearnSession, LessonState, ReviewState
 from apps.learning.services import clock, placement, sessions
 
 from .conftest import post
@@ -102,3 +102,12 @@ def test_existing_learners_keep_their_way(client):
     user = get_user_model().objects.get(username="max")
     LearnerProfile.objects.create(user=user, placed_on=DAY, tested=None)
     assert plan(client)["kind"] == "lesson"
+
+
+def test_reload_resumes_the_entry_check(client, placed_two):
+    """Regression (Review Aufgabe 5): Neuladen baute jedes Mal einen neuen Check, alte blieben offen."""
+    a = post(client, "/api/learning/sessions").json()
+    solve(client, a["id"], 0)
+    b = post(client, "/api/learning/sessions").json()
+    assert b["id"] == a["id"] and b["pos"] == 1
+    assert LearnSession.objects.filter(user=placed_two, finished_at__isnull=True).count() == 1
