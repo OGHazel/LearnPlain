@@ -167,3 +167,14 @@ def test_simulation_runs_real_planner_and_changes_nothing(client, user):
 
 def test_simulation_days_limited(client, user):
     assert client.get("/api/learning/simulation?days=400").status_code == 422
+
+
+def test_speed_counts_the_real_time(client, user):
+    """Regression (Review Aufgabe 5): eine Runde nach 10 Minuten zählte wie nach 45 Sekunden."""
+    from django.utils import timezone
+
+    from apps.learning.models import SpeedRun
+    rd = post(client, "/api/learning/speed").json()
+    SpeedRun.objects.filter(id=rd["id"]).update(created=timezone.now() - timedelta(seconds=90))
+    res = post(client, f"/api/learning/speed/{rd['id']}", {"answers": speed.solutions(rd["id"])[:12]}).json()
+    assert res["correct"] == 12 and res["per_min"] == 8   # 12 richtige in 90 s, nicht in 45 s

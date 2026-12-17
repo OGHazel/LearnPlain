@@ -52,8 +52,10 @@ def finish(user, run_id: int, answers: list) -> dict:
     prev = last_per_min(user)
     run.correct = sum(1 for a, it in zip(answers, run.items, strict=False) if a == it["a"])
     run.total = len(answers)
-    run.per_min = round(run.correct * 60 / SECONDS)
     run.finished_at = timezone.now()
+    # echte Dauer zählt, mindestens die 45 Sekunden der Runde (früheres Abschicken ist kein Bonus)
+    seconds = max(SECONDS, (run.finished_at - run.created).total_seconds())
+    run.per_min = round(run.correct * 60 / seconds)
     run.save()
     return {"correct": run.correct, "total": run.total, "per_min": run.per_min, "prev": prev}
 
