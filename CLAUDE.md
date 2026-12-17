@@ -23,7 +23,7 @@ Spanisch-Lern-App für deutschsprachige Lernende. Sprache in Code-Kommentaren, C
   `Aufgabe <Nr>: <was sich ändert>`, im Text kurz warum. Reine Formatierung oder Umbenennung als eigener Commit.
 - Korrekturen nach einem Code Review oder roter CI: `Changes after CR <Nr>: <was>`, auch hier je Befund ein Commit.
 - Gemergt wird per Rebase, damit die Commits auf `main` erhalten bleiben (Regelset: nur Rebase, lineare Historie).
-- Vergeben: 1 Windows-Setup (#8) · 2 Täglich lernen (#9) · 3 CI (#10) · 4 Update Next 16/TS 7/Node 24/Python 3.14 (#25) · 5 Einstufung neu, Nachschub, Szenarien, Fortschritt, Sprechen (#27) · 6 Testlücken (#26) · 7 Neustoff spätestens alle 3 Tage, Lektion selbst wählen (#28) · 8 CI: mypy, ruff format, Pflicht-Tests, Reports, ein Workflow (#28) · nächste: 9
+- Vergeben: 1 Windows-Setup (#8) · 2 Täglich lernen (#9) · 3 CI (#10) · 4 Update Next 16/TS 7/Node 24/Python 3.14 (#25) · 5 Einstufung neu, Nachschub, Szenarien, Fortschritt, Sprechen (#27) · 6 Testlücken (#26) · 7 Neustoff spätestens alle 3 Tage, Lektion selbst wählen (#28) · 8 CI: mypy, ruff format, Pflicht-Tests, Reports, ein Workflow (#28) · 9 Lesen im Szenario, Einstufung streut, Durchlauf-Test (#29) · 10 Lektionen, Lesetexte, Szenarien durchsehen (geplant) · 11 Aufräumen: Dev-Abhängigkeiten, MAILERS, Cache-Schlüssel (geplant) · nächste: 12
 
 ## Prüfungen (`.github/workflows/ci.yml`)
 Ein Workflow, alle Jobs prüfen dieselbe SHA. Pflicht im Regelset ist nur der Abschluss-Job „Alle Prüfungen“,
