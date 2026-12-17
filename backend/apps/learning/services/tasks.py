@@ -128,7 +128,7 @@ def _idx(ans: dict, key: str, n: int) -> int:
 
 def _text(ans: dict) -> str:
     v = ans.get("text")
-    if not isinstance(v, str) or not v.strip() or len(v) > 4000:
+    if not isinstance(v, str) or not grading.norm(v) or len(v) > 4000:   # auch „¿?“ ist keine Antwort
         raise BadAnswer("Bitte eine Antwort eingeben")
     return v
 
@@ -446,7 +446,7 @@ def h_vsay(task, it, st, ans, is_word):
     text = s_.get("text", "") if s_ is not None else _transcript(ans)
     if text is None:
         raise BadAnswer("Aufnahme oder Transkript fehlt")
-    r = grading.check_text(text, [it["es"]], None, is_word) or {"ok": False}
+    r = grading.check_text(text, [it["es"]], None, is_word)
     first = st["tries"] == 0
     st["tries"] += 1
     ok = bool(r["ok"])
