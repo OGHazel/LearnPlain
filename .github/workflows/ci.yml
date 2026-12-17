@@ -102,6 +102,43 @@ jobs:
           path: reports/
           if-no-files-found: ignore
 
+  walkthrough:
+    name: Durchlauf aller Lektionen und Szenarien
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_DB: lernapp
+          POSTGRES_USER: lernapp
+          POSTGRES_PASSWORD: lernapp   # nur für diesen Testcontainer
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U lernapp" --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      POSTGRES_HOST: localhost
+      POSTGRES_PASSWORD: lernapp
+      DJANGO_DEBUG: "1"
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: "${{ env.SHA }}" }
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - run: pip install -r backend/requirements.txt
+      - name: Jede Lektion und jedes Szenario komplett spielen
+        working-directory: backend
+        run: python -m pytest -q -m walkthrough --junitxml=../reports/walkthrough-junit.xml
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: walkthrough-tests-${{ env.SHA }}
+          path: reports/
+          if-no-files-found: ignore
+
   frontend-tests:
     name: Frontend (Vitest)
     runs-on: ubuntu-latest
@@ -260,7 +297,7 @@ jobs:
   all:
     name: Alle Prüfungen
     if: always()
-    needs: [backend, upgrade, frontend-tests, python-lint, mypy, audit-python, audit-npm, content, frontend, codeql]
+    needs: [backend, upgrade, walkthrough, frontend-tests, python-lint, mypy, audit-python, audit-npm, content, frontend, codeql]
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
