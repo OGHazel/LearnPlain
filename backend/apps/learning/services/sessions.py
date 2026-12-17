@@ -107,8 +107,11 @@ def start(
         lesson = catalog.lesson(lesson_id)
         if lesson is None:
             raise LookupError()
+        # angefangene Sitzung zu dieser Lektion fortsetzen, auch eine Tagessitzung (keine zweite parallel)
         open_ = (
-            LearnSession.objects.filter(user=user, finished_at__isnull=True, kind="pick", lesson_id=lesson_id)
+            LearnSession.objects.filter(
+                user=user, finished_at__isnull=True, kind__in=("pick", "lesson"), lesson_id=lesson_id
+            )
             .order_by("-id")
             .first()
         )
