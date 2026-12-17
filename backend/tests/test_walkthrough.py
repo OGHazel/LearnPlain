@@ -1,6 +1,7 @@
 """Durchlauf über alle Inhalte (Aufgabe 9): Jede Lektion und jede Einheit jedes Szenarios lässt sich als
 Sitzung bauen und mit den richtigen Antworten zu Ende spielen. Damit fällt neuer Inhalt, der die
-Sitzungslogik bricht (unbekannter Aufgabentyp, unlösbare Aufgabe, Serverfehler), schon in der CI auf."""
+Sitzungslogik bricht (unbekannter Aufgabentyp, unlösbare Aufgabe, Serverfehler), schon in der CI auf.
+Läuft als eigener Job (`pytest -m walkthrough`), weil er die Laufzeit der übrigen Tests verdoppeln würde."""
 
 import json
 from datetime import date
@@ -17,6 +18,7 @@ from .conftest import post
 from .test_scenarios import finish_all
 from .test_session import solve
 
+pytestmark = pytest.mark.walkthrough
 DAY = date(2026, 3, 2)
 
 

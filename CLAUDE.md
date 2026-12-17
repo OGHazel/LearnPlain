@@ -30,6 +30,7 @@ Ein Workflow, alle Jobs prüfen dieselbe SHA. Pflicht im Regelset ist nur der Ab
 der rot wird, sobald ein Job nicht grün ist. JUnit-Reports und Coverage hängen als Artefakte am Lauf.
 - Tests: `cd backend && python -m pytest -q` (braucht PostgreSQL). Pflicht-Tests: `--strict-markers`, ein übersprungener Test lässt den Lauf scheitern (Backend: conftest, Frontend: `scripts/test.mjs` wertet das Vitest-Ergebnis aus)
 - Upgrade: `cd backend && python -m pytest -q -m migrations` (eigener Job, baut das Schema um)
+- Durchlauf: `cd backend && python -m pytest -q -m walkthrough` (eigener Job: jede Lektion und jedes Szenario komplett gespielt)
 - Frontend: `cd frontend && npm test` (Vitest, eigener Job ohne Python und Datenbank)
 - QA: `ruff check .` (ganzes Repo, wie die CI) und `ruff format --check backend content/tools speech`, `cd backend && mypy apps config` (mypy 2.5.0, ruff 0.17.7: feste Versionen, lokal wie in der CI), `pip-audit` und `npm audit` (getrennte Jobs), Inhalts-Checker und Neubau, `npm run typecheck`, `npm run check:arch`, `npm run build`
 - CodeQL: statische Sicherheitsanalyse für Python, TypeScript und Workflows (auch wöchentlich)
