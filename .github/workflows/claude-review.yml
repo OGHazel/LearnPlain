@@ -1,0 +1,46 @@
+# Automatisches Code Review mit Claude nach dem Skill .claude/skills/app-review.
+# Voraussetzung (einmalig): Claude GitHub App installieren (https://github.com/apps/claude) und
+# Repo-Secret CLAUDE_CODE_OAUTH_TOKEN (aus `claude setup-token`) oder ANTHROPIC_API_KEY anlegen.
+name: Claude Review
+
+on:
+  pull_request:
+    types: [opened, synchronize, ready_for_review, reopened]
+
+concurrency:
+  group: claude-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  review:
+    # Entwürfe und PRs aus Forks (dort gibt es keine Secrets) auslassen
+    if: github.event.pull_request.draft == false && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      pull-requests: write
+      issues: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: anthropics/claude-code-action@v1
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            REPO: ${{ github.repository }}
+            PR: ${{ github.event.pull_request.number }}
+            BASIS: origin/${{ github.event.pull_request.base.ref }}
+
+            Führe /app-review für diesen Pull Request aus. Umfang: `git diff BASIS...HEAD`.
+            Halte dich an CLAUDE.md und an den Skill. Ändere keinen Code und committe nichts.
+            Tests, Datenbank und Builds laufen in eigenen Workflows; du führst sie nicht aus.
+            Poste den fertigen Bericht als genau einen PR-Kommentar mit `gh pr comment PR --body-file <datei>`.
+            Stelle Befunde am Code gezielt mit dem Inline-Kommentar-Werkzeug dar, höchstens eine Anmerkung je Finding.
+            Antworte auf Deutsch.
+          claude_args: >-
+            --max-turns 40
+            --allowedTools "Read,Grep,Glob,Skill,Write,Bash(git diff:*),Bash(git log:*),Bash(git show:*),Bash(gh pr view:*),Bash(gh pr diff:*),Bash(gh pr comment:*),mcp__github_inline_comment__create_inline_comment"

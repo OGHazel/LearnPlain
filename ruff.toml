@@ -1,0 +1,17 @@
+# Python-Prüfung für Backend, Inhaltswerkzeuge und Aussprache-Dienst (läuft in .github/workflows/qa.yml).
+# Bewusst schlank: echte Fehler (F, E9), typische Bugs (B) und Sicherheitsmuster (S).
+line-length = 120
+target-version = "py313"
+extend-exclude = ["**/migrations/**"]
+
+[lint]
+select = ["E9", "F", "B", "S"]
+ignore = [
+  "B008",   # FastAPI/Ninja: File(...)/Query(...) als Standardwert ist dort so vorgesehen
+  "B905",   # zip() ohne strict: an den Stellen gleich lange Listen
+  "S311",   # random für Lernreihenfolge, nicht für Sicherheit
+]
+
+[lint.per-file-ignores]
+"backend/tests/**" = ["S101", "S105", "S106", "S603", "S607", "B017"]   # Tests: assert, Test-Passwörter, Unterprozesse
+"content/tools/**" = ["S603", "S607"]

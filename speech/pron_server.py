@@ -301,7 +301,7 @@ def assess_phones(text, heard):
             pass  # angehängtes Schwa nach Konsonant: tolerieren
     # Rückgabe pro Wort / Segment
     checked = {"vok"}
-    for wi, w in enumerate(words):
+    for w in words:
         if any(s["g"] == "h" and s["ph"] is None for s in w["segs"]):
             checked.add("h")
         if any(s["g"] == "v" for s in w["segs"]):
@@ -508,7 +508,7 @@ def make_app(args):
         try:
             return read_wav(await f.read())
         except ValueError as ex:
-            raise HTTPException(422, str(ex))
+            raise HTTPException(422, str(ex)) from ex
 
     @app.get("/api/health")
     def health():
@@ -566,7 +566,7 @@ def main():
     for stream in (sys.stdout, sys.stderr):
         try:
             stream.reconfigure(encoding="utf-8", errors="replace")
-        except Exception:  # noqa: BLE001
+        except Exception:  # noqa: BLE001, S110 (Konsole ohne reconfigure: Ausgabe bleibt wie sie ist)
             pass
 
     if args.g2p:
@@ -600,7 +600,8 @@ def main():
     import uvicorn
     threading.Thread(target=load_model, args=(STATE["device"],), daemon=True).start()
     scheme = "https" if args.ssl_cert else "http"
-    print(f"🎧 Spanisch-App: {scheme}://{'localhost' if args.host in ('127.0.0.1', '0.0.0.0') else args.host}:{args.port}", flush=True)
+    local = args.host in ("127.0.0.1", "0.0.0.0")  # noqa: S104 (nur Anzeige)
+    print(f"🎧 Spanisch-App: {scheme}://{'localhost' if local else args.host}:{args.port}", flush=True)
     uvicorn.run(make_app(args), host=args.host, port=args.port, ssl_certfile=args.ssl_cert, ssl_keyfile=args.ssl_key, log_level="warning")
 
 
