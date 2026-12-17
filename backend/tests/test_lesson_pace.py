@@ -62,12 +62,16 @@ def test_skipped_lessons_do_not_count_as_new(client, user):
     assert plan(client)["kind"] == "lesson"   # Einstufung vor 20 Tagen, seitdem nichts Neues
 
 
-def test_simulation_brings_new_lesson_at_least_every_three_days(client, user):
+@pytest.mark.parametrize("seed", range(8))
+def test_simulation_brings_new_lesson_at_least_every_three_learning_days(client, user, seed):
+    """Fester Startwert, damit der Test nicht vom Zufall abhängt. Gezählt wird in Lerntagen: Am Pausentag
+    lernt niemand, die fällige Lektion kommt dann am nächsten Lerntag."""
+    from apps.learning.services import simulation
     learned(user, "L01", 1)
-    rows = client.get("/api/learning/simulation?days=21").json()["days"]
-    lesson_days = [r["day"] for r in rows if r.get("kind") == "lesson"]
-    gaps = [b - a for a, b in zip([0] + lesson_days, lesson_days, strict=False)]
-    assert lesson_days and max(gaps) <= planner.MAX_DAYS_WITHOUT_NEW
+    rows = [r for r in simulation.simulate(user, 21, seed=seed)["days"] if not r["rest"]]
+    lesson_idx = [k for k, r in enumerate(rows) if r.get("kind") == "lesson"]
+    gaps = [b - a for a, b in zip([-1] + lesson_idx, lesson_idx, strict=False)]
+    assert lesson_idx and max(gaps) <= planner.MAX_DAYS_WITHOUT_NEW
 
 
 # ---------- Lektion selbst wählen ----------
