@@ -2,6 +2,7 @@
 
 import importlib.util
 import shutil
+import json
 import subprocess
 import sys
 from pathlib import Path
@@ -150,3 +151,27 @@ def test_placement_and_check_imported(db):
     assert [x["id"] for x in items[:4]] == ["L01-1", "L01-2", "L01-3", "L02-1"]
     chk = catalog.check("C01")
     assert chk["covers"] == [f"L{i:02d}" for i in range(1, 8)] and chk["choice"] and chk["write"]["req"]
+
+
+# ---------- Lesetexte (Aufgabe 9: werden als Einheit „Lesen“ gezeigt) ----------
+
+
+def edit_read_text(root, change, cluster="A1-K1"):
+    p = root / cluster / "texts.json"
+    doc = json.loads(p.read_text(encoding="utf-8"))
+    change(next(t for t in doc["texts"] if t["kind"] == "read"))
+    p.write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+
+
+@pytest.mark.parametrize(
+    ("change", "msg"),
+    [
+        (lambda t: t.update(questions=[]), "Lesetext ohne Fragen"),
+        (lambda t: t["questions"][0].update(a=7), "Lösung zeigt auf keine Option"),
+        (lambda t: t["questions"][0].update(o=["29", "29", "39"]), "doppelte Option"),
+    ],
+)
+def test_checker_rejects_broken_reading(content_copy, change, msg):
+    edit_read_text(content_copy, change)
+    out = run_checker(content_copy)
+    assert msg in out and not out.splitlines()[-1].startswith("0 Fehler"), out[-1500:]
