@@ -1,4 +1,4 @@
-# QA-Check: Python-Linter, Inhaltsprüfung, Frontend-Typen, Schichtregeln und Produktions-Build.
+# QA-Check: Python-Linter, Abhängigkeiten auf bekannte Lücken, Inhaltsprüfung, Frontend-Typen, Schichtregeln und Build.
 name: QA
 
 on:
@@ -23,6 +23,27 @@ jobs:
       - uses: astral-sh/ruff-action@v3
         with:
           args: check --output-format github backend content/tools speech
+
+  audit:
+    name: Abhängigkeiten (bekannte Lücken)
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v6
+        with:
+          node-version: "22"
+      - run: pip install pip-audit
+      - name: Python (Backend und Aussprache-Dienst)
+        run: pip-audit -r backend/requirements.txt -r speech/requirements.txt
+      - name: npm (nur Laufzeit-Pakete)
+        working-directory: frontend
+        # critical statt high: Next 15 bringt ein PostCSS mit bekannter Lücke mit, die nur beim Build
+        # über eigenes CSS greift. Behoben erst in Next 16, das Upgrade kommt in einem eigenen PR.
+        run: npm audit --omit=dev --audit-level=critical
 
   content:
     name: Inhalte (Checker und Neubau)

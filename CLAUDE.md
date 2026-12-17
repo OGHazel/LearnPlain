@@ -18,4 +18,6 @@ Spanisch-Lern-App für deutschsprachige Lernende. Sprache in Code-Kommentaren, C
 
 ## Prüfungen (laufen in GitHub Actions)
 - Tests: `cd backend && python -m pytest -q` (braucht PostgreSQL)
-- QA: `ruff check backend content/tools speech`, Inhalts-Checker und Neubau, `npm run typecheck`, `npm run check:arch`, `npm run build`
+- QA: `ruff check backend content/tools speech`, `pip-audit` und `npm audit`, Inhalts-Checker und Neubau, `npm run typecheck`, `npm run check:arch`, `npm run build`
+- CodeQL: statische Sicherheitsanalyse für Python, TypeScript und Workflows
+- Dependabot: wöchentliche Update-PRs
