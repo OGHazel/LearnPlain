@@ -9,7 +9,8 @@ Spanisch-Lern-App für deutschsprachige Lernende. Sprache in Code-Kommentaren, C
 - PostgreSQL 16 ist Datenbank und Cache. Geheimnisse kommen aus Docker Secrets, nie aus Code oder `.env`.
 
 ## Regeln
-- Testgetrieben: Logik bekommt pytest-Tests in `backend/tests/`. Einen Test nie nur anpassen, damit er grün wird.
+- Testgetrieben: Logik bekommt pytest-Tests in `backend/tests/`, Frontend-Verhalten Vitest-Tests in `frontend/tests/`. Einen Test nie nur anpassen, damit er grün wird.
+- Neue Migration: in `backend/tests/test_upgrade.py` einen Release-Stand mit Bestandsdaten ergänzen (alten Stand befüllen, migrieren, prüfen).
 - Bewertung von Antworten passiert auf dem Server; Lösungen gehen nie ungeprüft an den Client.
 - Jede API-Eingabe hat Typ- und Längengrenzen im Schema. Falsche Eingaben ergeben 4xx, nie 500.
 - Keine neuen Abhängigkeiten ohne Begründung.
@@ -20,10 +21,12 @@ Spanisch-Lern-App für deutschsprachige Lernende. Sprache in Code-Kommentaren, C
 - Jeder Plan und jede neue Aufgabe bekommt die nächste fortlaufende Aufgabennummer.
 - Ein Commit je Aufgabe: `Added Feature <Nr>`. Weitere Arbeit vor dem Review wird in diesen Commit eingearbeitet.
 - Nach einem nicht bestandenen Code Review (auch rote CI): genau ein Commit `Changes after CR <Nr>`.
-- Vergeben: 1 Windows-Setup (#8) · 2 Täglich lernen (#9) · 3 CI (#10) · 4 Update Next 16/TS 7/Node 24/Python 3.14 (#25) · nächste: 5
+- Vergeben: 1 Windows-Setup (#8) · 2 Täglich lernen (#9) · 3 CI (#10) · 4 Update Next 16/TS 7/Node 24/Python 3.14 (#25) · 5 Szenarien, Fortschritt, Sprechen (in Arbeit) · 6 Testlücken · nächste: 7
 
 ## Prüfungen (laufen in GitHub Actions)
 - Tests: `cd backend && python -m pytest -q` (braucht PostgreSQL)
-- QA: `ruff check backend content/tools speech`, `pip-audit` und `npm audit`, Inhalts-Checker und Neubau, `npm run typecheck`, `npm run check:arch`, `npm run build`
+- Upgrade: `cd backend && python -m pytest -q -m migrations` (eigener Job, baut das Schema um)
+- Frontend: `cd frontend && npm test` (Vitest, eigener Job ohne Python und Datenbank)
+- QA: `ruff check backend content/tools speech`, `pip-audit` und `npm audit` (getrennte Jobs), Inhalts-Checker und Neubau, `npm run typecheck`, `npm run check:arch`, `npm run build`
 - CodeQL: statische Sicherheitsanalyse für Python, TypeScript und Workflows
 - Dependabot: monatlich ein gebündelter PR je Bereich, keine Major-Sprünge
