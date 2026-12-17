@@ -12,3 +12,6 @@ secrets/
 .env.bak*
 reports/
 .coverage
+
+# erzeugt von tsc (inkrementell), ändert sich bei jeder Typprüfung
+*.tsbuildinfo
