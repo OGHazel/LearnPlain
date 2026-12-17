@@ -161,6 +161,9 @@ def check_lesson(L, where, n_blocks):
             sp.append(it["s"].replace("___", it["o"][it["a"]]))
     for it in L.get("type", []):
         code(it.get("code"))
+        n_gap = it["s"].count("___")
+        if n_gap > 1 and any(len(a.split()) != n_gap for a in it["a"]):
+            E(where, f"{n_gap} Lücken, aber die Antwort hat eine andere Wortzahl: {it['s']}")
         sp.append(it["s"].replace("___", it["a"][0]))
         sp += it["a"]
     for it in L.get("order", []):

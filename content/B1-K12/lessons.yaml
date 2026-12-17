@@ -140,7 +140,7 @@ lessons:
     - te
     code: PRO
     rule: no te vayas.
-  - s: ¿El vale? No ___ ___ pierdas. (lo, tú)
+  - s: ¿El vale? No ___ pierdas. (es, tú)
     h: Pronomen
     a:
     - lo

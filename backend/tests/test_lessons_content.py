@@ -226,3 +226,10 @@ def test_scenario_without_reading_keeps_four_units(content_copy):
     )
     scs = json.loads((content_copy / "A1-K2" / "scenarios.json").read_text("utf-8"))["scenarios"]
     assert all([u["kind"] for u in sc["units"]] == ["words", "practice", "role", "role"] for sc in scs)
+
+
+def test_checker_rejects_more_blanks_than_answer_words(content_copy):
+    """Review Aufgabe 10: „No ___ ___ pierdas“ mit der Antwort „lo“ – zwei Lücken, ein Wort."""
+    edit_lesson(content_copy, lambda L: L["type"][0].update(s="Hay ___ ___ en la mesa.", a=["un"]))
+    out = run_checker(content_copy)
+    assert "Lücken" in out and not out.splitlines()[-1].startswith("0 Fehler"), out[-1500:]
