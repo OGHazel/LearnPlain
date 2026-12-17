@@ -1,6 +1,6 @@
 # Aussprache-Dienst. Standard: PyTorch für die CPU (läuft auf jedem Rechner).
 # Mit NVIDIA-Karte baut docker-compose.gpu.yml dasselbe Image mit CUDA-PyTorch.
-FROM python:3.12-slim
+FROM python:3.14-slim
 ARG TORCH_INDEX=https://download.pytorch.org/whl/cpu
 WORKDIR /app
 RUN pip install --no-cache-dir torch --index-url ${TORCH_INDEX}
