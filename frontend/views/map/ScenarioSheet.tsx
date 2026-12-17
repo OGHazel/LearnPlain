@@ -12,7 +12,9 @@ export function ReadyBar({ w }: { w: ScenarioDetail["words"] }) {
 }
 
 export default function ScenarioSheet({ s, close }: { s: ScenarioDetail; close: () => void }) {
-  const unit = s.done ? 0 : s.unit;
+  // geschafft heißt nicht zwingend „alles gespielt“: ein später ergänztes Lesen (Aufgabe 9) ist noch offen
+  const all = s.unit >= s.units.length;
+  const unit = all ? 0 : s.unit;
   const prep = needsPrep(s);
   return (
     <div className="sheet-bg" role="dialog" aria-modal="true" aria-labelledby="sc-title" onClick={close}>
@@ -21,8 +23,8 @@ export default function ScenarioSheet({ s, close }: { s: ScenarioDetail; close: 
         <h2 id="sc-title">{s.title}</h2>
         <p className="muted">{s.can}</p>
         <ol className="units">
-          {s.units.map((u, k) => <li key={u} className={k < s.unit || s.done ? "done" : k === unit ? "now" : ""}>
-            {k < s.unit || s.done ? "✅" : k === unit ? "▶️" : "◽"} {u}</li>)}
+          {s.units.map((u, k) => <li key={u} className={k < s.unit ? "done" : k === unit ? "now" : ""}>
+            {k < s.unit ? "✅" : k === unit ? "▶️" : "◽"} {u}</li>)}
         </ol>
         <ReadyBar w={s.words} />
         {prep && s.missing.length > 0 && <div className="chips">{s.missing.map(m => <span key={m.id} className="chip" title={m.de}>⚪ {m.es}</span>)}</div>}
@@ -33,7 +35,7 @@ export default function ScenarioSheet({ s, close }: { s: ScenarioDetail; close: 
               <a className="secondary" href={learnHref("scenario", s.id)} style={{ textAlign: "center" }}>▶️ Trotzdem starten</a>
             </>
           : <a className="primary" href={learnHref("scenario", s.id)} style={{ textAlign: "center" }}>
-              ▶️ {s.done ? "Nochmal spielen" : `Einheit ${unit + 1}: ${s.units[unit]}`}</a>}
+              ▶️ {s.done && all ? "Nochmal spielen" : s.done ? `Weiter: ${s.units[unit]}` : `Einheit ${unit + 1}: ${s.units[unit]}`}</a>}
         <button className="secondary" onClick={close}>Schließen</button>
       </div>
     </div>
