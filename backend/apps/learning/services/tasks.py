@@ -84,6 +84,13 @@ def _text(ans: dict) -> str:
     return v
 
 
+def _strings(ans: dict, key: str) -> list[str]:
+    v = ans.get(key)
+    if not isinstance(v, list) or len(v) > 100 or not all(isinstance(x, str) for x in v):
+        raise BadAnswer(f"„{key}“ muss eine Liste von Texten sein")
+    return v
+
+
 def _res(ok, done, count=None, log=(), feedback=None, **kw):
     return {"ok": ok, "done": done, "count": list(count or []), "log": list(log), "feedback": feedback or {}, **kw}
 
@@ -148,9 +155,9 @@ def h_type(task, it, st, ans, is_word):
 def h_order(task, it, st, ans, is_word):
     target = " ".join(it["w"])
     if st.get("phase") != "text":
-        tiles = ans.get("tiles")
+        tiles = _strings(ans, "tiles")
         want = tiles_of(it["w"])
-        if not isinstance(tiles, list) or sorted(tiles) != sorted(want):
+        if sorted(tiles) != sorted(want):
             raise BadAnswer("Bitte alle Kacheln verwenden")
         if tiles == want:
             st["phase"] = "text"
@@ -184,8 +191,8 @@ def h_write(task, it, st, ans, is_word):
         checks = grading.writing_checks(it, text)
         st.update(phase="self", passed=all(c["ok"] for c in checks), text=text)
         return _res(st["passed"], False, feedback={"checks": checks, "model": it["model"], "codes": it.get("codes", [])})
-    codes = ans.get("self")
-    if not isinstance(codes, list) or not set(codes) <= set(it.get("codes", [])):
+    codes = _strings(ans, "self")
+    if not set(codes) <= set(it.get("codes", [])):
         raise BadAnswer("Ungültige Selbstkorrektur")
     return _res(st["passed"], True, [st["passed"]], codes)
 

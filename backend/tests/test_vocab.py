@@ -125,3 +125,13 @@ def test_notebook_shows_own_words_with_memory(client, placed):
 
 def test_notebook_needs_login(db):
     assert Client().get("/api/learning/vocab").status_code == 401
+
+
+def test_games_only_get_words_due_for_recognition(client, placed):
+    """Regression (Review PR #9): kein Wort doppelt, nur Erkennen zählt für Spiele."""
+    from apps.learning.services import reviews
+    for skill in ("recognize", "produce"):
+        due_word(placed, "mesa", skill)
+    due_word(placed, "hablar", "produce")
+    assert reviews.due_ids(placed, "word") == ["mesa"]
+    assert [w["id"] for w in client.get("/api/learning/due").json()] == ["mesa"]

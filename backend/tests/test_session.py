@@ -1,5 +1,5 @@
 """Tagessitzung: Aufbau, Fortsetzen, Antworten auf dem Server, Wiederholen falscher Aufgaben, 70-%-Regel."""
-from datetime import date
+from datetime import date, timedelta
 
 import pytest
 from django.contrib.auth import get_user_model
@@ -241,3 +241,29 @@ def test_no_typing_help_in_check_mode(db):
     task = {"ch": "check", "type": "type", "test": True, "item": {"s": "___ libro", "a": ["el"], "code": "GEN", "rule": "r"}}
     assert "help" not in tasks.public(task)["item"]
     assert tasks.public({**task, "test": False})["item"]["help"] == {"first": "e", "len": 2}
+
+
+# ---------- Regressionen aus dem Review von PR #9 ----------
+
+def test_session_continues_after_midnight(client, placed, monkeypatch):
+    state = {"d": MONDAY}
+    monkeypatch.setattr(clock, "today", lambda: state["d"])
+    s1 = start(client)
+    for i in range(3):
+        solve(client, s1["id"], i)
+    state["d"] = MONDAY + timedelta(days=1)
+    s2 = start(client)
+    assert s2["id"] == s1["id"] and s2["pos"] == 3
+    assert LearnSession.objects.filter(user=placed).count() == 1
+
+
+@pytest.mark.parametrize("task,value", [
+    ({"ch": "practice", "type": "order", "item": {"w": ["la", "casa"], "de": "", "code": "ORD"}}, {"tiles": [1, "a"]}),
+    ({"ch": "practice", "type": "order", "item": {"w": ["la", "casa"], "de": "", "code": "ORD"}}, {"tiles": "la casa"}),
+    ({"ch": "apply", "type": "write", "item": {"minSent": 1, "req": [], "model": "Hola.", "codes": ["GEN"]},
+      "st": {"tries": 0, "first": True, "phase": "self", "passed": True}}, {"self": [{"x": 1}]}),
+])
+def test_wrong_answer_types_are_rejected(db, task, value):
+    from apps.learning.services import tasks
+    with pytest.raises(tasks.BadAnswer):
+        tasks.handle(task, value)

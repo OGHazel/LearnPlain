@@ -53,7 +53,8 @@ def start(user) -> LearnSession:
     if profile is None:
         raise NotPlaced()
     day = clock.today()
-    open_ = LearnSession.objects.filter(user=user, day=day, finished_at__isnull=True).order_by("-id").first()
+    # Offene Sitzung fortsetzen, auch wenn sie gestern begonnen wurde (Lernen über Mitternacht)
+    open_ = LearnSession.objects.filter(user=user, finished_at__isnull=True).order_by("-id").first()
     if open_:
         return open_
     if LearnSession.objects.filter(user=user, day=day).exists():

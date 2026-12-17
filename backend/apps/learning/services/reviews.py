@@ -35,7 +35,10 @@ def add_new(user, item_kind: str, item_id: str, skill: str, due) -> bool:
 
 
 def due_ids(user, item_kind: str, candidates=None, limit: int = 50) -> list[str]:
+    """Fällige IDs für Spiele. Bei Wörtern zählt nur „Erkennen“ (Spiele üben das Erkennen)."""
     qs = ReviewState.objects.filter(user=user, item_kind=item_kind, due__lte=timezone.now()).order_by("due")
+    if item_kind == "word":
+        qs = qs.filter(skill=RECOGNIZE)
     if candidates is not None:
         qs = qs.filter(item_id__in=list(candidates))
     return list(qs.values_list("item_id", flat=True)[:limit])
