@@ -20,6 +20,15 @@ class Engine:
         raise NotImplementedError
 
 
+def _piper_voice():
+    """PiperVoice aus piper-tts (ab 1.3); das Modul heißt neu piper_tts, früher piper."""
+    try:
+        from piper_tts import PiperVoice  # noqa: PLC0415
+    except ImportError:
+        from piper import PiperVoice  # type: ignore[no-redef]  # noqa: PLC0415
+    return PiperVoice
+
+
 class PiperEngine(Engine):
     """Piper (CPU). Stimme = Dateiname ohne .onnx im voices-Ordner, z. B. es_ES-davefx-medium."""
 
@@ -30,16 +39,12 @@ class PiperEngine(Engine):
         self.model = settings.VOICES_DIR / f"{voice}.onnx"
         if not self.model.exists():
             raise FileNotFoundError(f"Piper-Stimme fehlt: {self.model} (siehe README, Abschnitt Audio)")
-        self.bin = shutil.which("piper") or "piper"
+        # Stimme einmal laden; früher startete jeder Clip ein eigenes piper-Programm samt Modell (Sekunden je Clip)
+        self.tts = _piper_voice().load(self.model)
 
     def render(self, text, out_wav):
-        # feste Argumente, der Text geht über stdin
-        subprocess.run(  # noqa: S603
-            [self.bin, "--model", str(self.model), "--output_file", str(out_wav)],
-            input=text.encode("utf-8"),
-            check=True,
-            capture_output=True,
-        )
+        with wave.open(str(out_wav), "wb") as w:
+            self.tts.synthesize_wav(text, w)
 
 
 class KokoroEngine(Engine):
@@ -85,7 +90,7 @@ DEFAULT_VOICE = {"piper": "es_ES-davefx-medium", "kokoro": "ef_dora", "dummy": "
 
 
 def to_opus(wav: Path, opus: Path) -> bool:
-    """WAV nach Opus (24 kbit/s, Sprache). Ohne ffmpeg bleibt es bei WAV."""
+    """WAV nach Opus (48 kbit/s, volle Bandbreite; „voip“ schnitt die Höhen ab). Ohne ffmpeg bleibt es bei WAV."""
     if not shutil.which("ffmpeg"):
         return False
     # feste Argumente, ffmpeg wurde oben im PATH gefunden
@@ -100,9 +105,9 @@ def to_opus(wav: Path, opus: Path) -> bool:
             "-c:a",
             "libopus",
             "-b:a",
-            "24k",
+            "48k",
             "-application",
-            "voip",
+            "audio",
             str(opus),
         ],
         check=True,

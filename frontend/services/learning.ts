@@ -1,5 +1,6 @@
 import type { AnswerResult, Simulation, SpeedResult, SpeedRound, ScenarioDetail, ScenarioSummary, SessionKind, LearnSessionData, LessonStatus, PlacementMode, PlacementQuestion, PlacementResult, Today, VocabEntry, WordCard } from "@/models";
 import { request } from "./http";
+import { tempo } from "./tempo";
 
 export const today = () => request<Today>("/learning/today");
 export const lessons = () => request<LessonStatus[]>("/learning/lessons");
@@ -32,11 +33,11 @@ export const searchWords = (q: string) => request<WordCard[]>(`/content/words?q=
 
 // Vorlesen: vorgerenderte Datei, sonst Browserstimme (spanisch)
 export function speak(text: string, audioUrl?: string | null) {
-  if (audioUrl) { const a = new Audio(audioUrl); a.play().catch(() => speakBrowser(text)); return; }
+  if (audioUrl) { const a = new Audio(audioUrl); a.playbackRate = tempo(); a.play().catch(() => speakBrowser(text)); return; }
   speakBrowser(text);
 }
 function speakBrowser(text: string) {
   if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
-  const u = new SpeechSynthesisUtterance(text); u.lang = "es-ES"; u.rate = 0.9;
+  const u = new SpeechSynthesisUtterance(text); u.lang = "es-ES"; u.rate = 0.9 * tempo();
   window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
 }
