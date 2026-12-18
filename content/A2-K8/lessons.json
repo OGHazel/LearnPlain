@@ -1,0 +1,1421 @@
+{
+ "cl": "A2-K8",
+ "lessons": [
+  {
+   "id": "L15",
+   "block": 0,
+   "title": "Lo, le, se lo: Objektpronomen",
+   "emoji": "📦",
+   "can": "Ich kann sagen, wem ich was gebe oder schicke, ohne das Ding jedes Mal zu wiederholen.",
+   "parrot": [
+    "Lo he enviado esta mañana. | Ich habe es heute Morgen abgeschickt.",
+    "Le mando el paquete a mi madre. | Ich schicke meiner Mutter das Paket.",
+    "Se lo explico mañana. | Ich erkläre es ihm morgen."
+   ],
+   "merk": {
+    "f": "wen/was: lo · la · los · las  ·  wem: le · les  ·  wem + was: se lo (nie „le lo“)",
+    "b": "Erst wem, dann was: me lo, te lo, se lo. Und aus le lo wird se lo – zwei L klingen nicht."
+   },
+   "words": [
+    "lo_pron",
+    "le_pron",
+    "se_lo",
+    "me_lo",
+    "te_lo",
+    "dimelo",
+    "damelo",
+    "enviar",
+    "mandar",
+    "recoger",
+    "devolver",
+    "prestar",
+    "regalar",
+    "explicar",
+    "contestar",
+    "responder",
+    "paquete_correos",
+    "sobre",
+    "sello",
+    "correos",
+    "oficina_de_correos",
+    "cartero",
+    "envio",
+    "entrega",
+    "certificado",
+    "embalar",
+    "fragil",
+    "urgente",
+    "a_domicilio",
+    "carta_certificada",
+    "claro_adv",
+    "por_supuesto",
+    "de_acuerdo",
+    "senor"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Objektpronomen ersetzen ein Nomen"
+      ],
+      [
+       "",
+       ", das schon bekannt ist."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [],
+      [
+       [
+        "",
+        "direkt (wen / was?)"
+       ]
+      ],
+      [
+       [
+        "",
+        "indirekt (wem?)"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "mich / mir"
+        ]
+       ],
+       [
+        [
+         "",
+         "me"
+        ]
+       ],
+       [
+        [
+         "",
+         "me"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "dich / dir"
+        ]
+       ],
+       [
+        [
+         "",
+         "te"
+        ]
+       ],
+       [
+        [
+         "",
+         "te"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "ihn, sie, es / ihm, ihr, Ihnen"
+        ]
+       ],
+       [
+        [
+         "b",
+         "lo, la"
+        ]
+       ],
+       [
+        [
+         "b",
+         "le"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "uns"
+        ]
+       ],
+       [
+        [
+         "",
+         "nos"
+        ]
+       ],
+       [
+        [
+         "",
+         "nos"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "euch"
+        ]
+       ],
+       [
+        [
+         "",
+         "os"
+        ]
+       ],
+       [
+        [
+         "",
+         "os"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "sie / ihnen, Ihnen"
+        ]
+       ],
+       [
+        [
+         "b",
+         "los, las"
+        ]
+       ],
+       [
+        [
+         "b",
+         "les"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Stellung:"
+      ],
+      [
+       "",
+       " vor dem konjugierten Verb ("
+      ],
+      [
+       "i",
+       "Lo envío"
+      ],
+      [
+       "",
+       ", "
+      ],
+      [
+       "i",
+       "No lo he visto"
+      ],
+      [
+       "",
+       "), aber "
+      ],
+      [
+       "b",
+       "hinten an"
+      ],
+      [
+       "",
+       " Infinitiv, Gerundium und bejahten Imperativ ("
+      ],
+      [
+       "i",
+       "Voy a enviarlo"
+      ],
+      [
+       "",
+       ", "
+      ],
+      [
+       "i",
+       "Estoy embalándolo"
+      ],
+      [
+       "",
+       ", "
+      ],
+      [
+       "i",
+       "¡Dámelo!"
+      ],
+      [
+       "",
+       ")."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Zwei Pronomen:"
+      ],
+      [
+       "",
+       " erst "
+      ],
+      [
+       "i",
+       "wem"
+      ],
+      [
+       "",
+       ", dann "
+      ],
+      [
+       "i",
+       "was"
+      ],
+      [
+       "",
+       ": "
+      ],
+      [
+       "i",
+       "Me lo das."
+      ],
+      [
+       "",
+       " Aus "
+      ],
+      [
+       "i",
+       "le / les + lo / la"
+      ],
+      [
+       "",
+       " wird "
+      ],
+      [
+       "b",
+       "se"
+      ],
+      [
+       "",
+       ": "
+      ],
+      [
+       "i",
+       "Le doy el libro"
+      ],
+      [
+       "",
+       " → "
+      ],
+      [
+       "b",
+       "*Se lo"
+      ],
+      [
+       "",
+       " doy.*"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Deutsch: „Ich gebe "
+      ],
+      [
+       "b",
+       "es ihm"
+      ],
+      [
+       "",
+       "“ – erst was, dann wem, und nach dem Verb. Spanisch: "
+      ],
+      [
+       "b",
+       "*Se lo"
+      ],
+      [
+       "",
+       " doy"
+      ],
+      [
+       "i",
+       " – erst wem, dann was, und vor dem Verb. Spanisch verdoppelt außerdem oft: "
+      ],
+      [
+       "b",
+       "Le"
+      ],
+      [
+       "",
+       " mando el paquete "
+      ],
+      [
+       "b",
+       "a mi madre"
+      ],
+      [
+       "",
+       ".*"
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "—¿Has enviado el paquete a tu hermana? —Sí, se lo he mandado esta mañana. —¿Y la carta? —La voy a enviar mañana. Primero tengo que comprar sellos.",
+    "targets": [
+     "se",
+     "lo",
+     "la"
+    ],
+    "q": {
+     "q": "Wofür steht „se“ in „se lo he mandado“?",
+     "o": [
+      "für „a tu hermana“",
+      "für „el paquete“",
+      "für „yo“"
+     ],
+     "a": 0,
+     "why": "le (a tu hermana) + lo (el paquete) → se lo."
+    }
+   },
+   "choice": [
+    {
+     "s": "¿El paquete? Lo recojo mañana.",
+     "q": "Was ist „lo“?",
+     "o": [
+      "el paquete",
+      "mañana",
+      "yo"
+     ],
+     "a": 0,
+     "code": "PRO",
+     "why": "lo ersetzt el paquete (maskulin, Singular)."
+    },
+    {
+     "s": "¿Las cartas? ___ he enviado.",
+     "q": "Welches Pronomen passt?",
+     "o": [
+      "Las",
+      "Los",
+      "Les"
+     ],
+     "a": 0,
+     "code": "PRO",
+     "why": "las cartas → las."
+    },
+    {
+     "s": "Le explico el problema a mi jefe.",
+     "q": "Wem wird es erklärt?",
+     "o": [
+      "dem Chef",
+      "dem Problem",
+      "mir"
+     ],
+     "a": 0,
+     "code": "PRO",
+     "why": "le = a mi jefe."
+    },
+    {
+     "s": "Quiero el libro. ¿Me lo prestas?",
+     "q": "Was heißt „me lo“?",
+     "o": [
+      "mir es / ihn",
+      "dir es",
+      "ihm es"
+     ],
+     "a": 0,
+     "code": "PRO",
+     "why": "me = mir, lo = el libro."
+    },
+    {
+     "s": "Doy el regalo a Ana. → ___ doy.",
+     "q": "Welche Form ist richtig?",
+     "o": [
+      "Se lo",
+      "Le lo",
+      "Lo le"
+     ],
+     "a": 0,
+     "code": "PRO",
+     "why": "le + lo → se lo."
+    }
+   ],
+   "type": [
+    {
+     "s": "¿La factura? ___ pago mañana.",
+     "h": "Pronomen",
+     "a": [
+      "la"
+     ],
+     "code": "PRO",
+     "rule": "la factura → la."
+    },
+    {
+     "s": "¿Los sellos? Voy a comprar___.",
+     "h": "Pronomen",
+     "a": [
+      "los"
+     ],
+     "code": "PRO",
+     "rule": "Am Infinitiv hinten: comprarlos."
+    },
+    {
+     "s": "A mis padres ___ mando una carta.",
+     "h": "wem? (Plural)",
+     "a": [
+      "les"
+     ],
+     "code": "PRO",
+     "rule": "a mis padres → les."
+    },
+    {
+     "s": "¿El libro a Pedro? Sí, ___ he devuelto.",
+     "h": "zwei Pronomen",
+     "a": [
+      "se lo"
+     ],
+     "code": "PRO",
+     "rule": "le + lo → se lo."
+    },
+    {
+     "s": "¿El cargador? ¡___! (tú, dar: mir – es)",
+     "h": "Imperativ + zwei Pronomen",
+     "a": [
+      "dámelo",
+      "damelo"
+     ],
+     "code": "PRO",
+     "rule": "da + me + lo = dámelo, mit Akzent.",
+     "accent": "dámelo"
+    }
+   ],
+   "mixed": [
+    {
+     "s": "¿El envío? ___ he recibido hoy.",
+     "o": [
+      "Lo",
+      "Le"
+     ],
+     "a": 0,
+     "code": "PRO",
+     "why": "Direktes Objekt → lo."
+    },
+    {
+     "s": "___ he contestado a Ana.",
+     "o": [
+      "Le",
+      "La"
+     ],
+     "a": 0,
+     "code": "PRO",
+     "why": "a Ana = wem → le."
+    },
+    {
+     "s": "El paquete ___ muy frágil.",
+     "o": [
+      "es",
+      "está"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "Eigenschaft → ser."
+    },
+    {
+     "s": "Ayer ___ dos paquetes.",
+     "o": [
+      "mandé",
+      "mandaba"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "ayer, einmal → Indefinido."
+    },
+    {
+     "s": "Correos ___ cerrado los domingos.",
+     "o": [
+      "está",
+      "es"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "Zustand → estar."
+    }
+   ],
+   "read": {
+    "title": "En la oficina de correos",
+    "text": "Lucas quiere mandar un paquete a su madre en Alemania. El paquete es frágil: dentro hay unas copas. El señor de correos le explica que un envío urgente cuesta más, pero llega en dos días. Lucas lo manda certificado y urgente. También compra sellos para unas cartas: se los da a su compañera de piso, que las envía mañana.",
+    "q": [
+     {
+      "q": "¿A quién manda Lucas el paquete?",
+      "o": [
+       "a su madre",
+       "a su compañera",
+       "al señor de correos"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Por qué es frágil el paquete?",
+      "o": [
+       "Hay copas dentro.",
+       "Es muy grande.",
+       "Es urgente."
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿A quién da Lucas los sellos?",
+      "o": [
+       "a su compañera de piso",
+       "a su madre",
+       "al señor"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Du musst einiges erledigen: Paket, Brief, ein geliehenes Buch. Schreib 5 Sätze, was du mit wem machst – mit lo / la, le / les und mindestens einmal „se lo“ oder „se la“.",
+    "minSent": 5,
+    "req": [
+     {
+      "label": "lo / la / los / las",
+      "re": "\\b(lo|la|los|las) \\w+"
+     },
+     {
+      "label": "le / les",
+      "re": "\\bles?\\b"
+     },
+     {
+      "label": "se lo / se la",
+      "re": "\\bse (lo|la|los|las)\\b"
+     }
+    ],
+    "model": "Tengo un paquete para mi hermano. Lo voy a enviar mañana. También tengo una carta para mis padres: se la mando hoy. Ana me prestó un libro y se lo devuelvo el lunes. Le explico a mi jefe que llego tarde.",
+    "codes": [
+     "PRO",
+     "PER",
+     "TEM",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Ich habe es (das Paket) geschickt. → ?",
+     "a": [
+      "lo he enviado",
+      "lo he mandado"
+     ],
+     "code": "PRO"
+    },
+    {
+     "p": "Ich gebe es ihm. → ?",
+     "a": [
+      "se lo doy"
+     ],
+     "code": "PRO"
+    },
+    {
+     "p": "Gib es mir! → ?",
+     "a": [
+      "¡dámelo!",
+      "dámelo"
+     ],
+     "code": "PRO",
+     "accent": "¡dámelo!"
+    },
+    {
+     "p": "Ich schreibe meinen Eltern einen Brief. → ?",
+     "a": [
+      "les escribo una carta a mis padres",
+      "escribo una carta a mis padres"
+     ],
+     "code": "PRO"
+    },
+    {
+     "vars": [
+      [
+       "¿La carta? ___ envío hoy.",
+       "la"
+      ],
+      [
+       "¿Los sellos? ___ compro aquí.",
+       "los"
+      ],
+      [
+       "A Ana ___ explico todo.",
+       "le"
+      ],
+      [
+       "¿El libro a Ana? ___ devuelvo mañana.",
+       "se lo"
+      ]
+     ],
+     "code": "PRO"
+    }
+   ],
+   "fast": [
+    [
+     "el paquete → ___ envío",
+     [
+      "lo",
+      "le"
+     ],
+     0
+    ],
+    [
+     "a Ana → ___ escribo",
+     [
+      "le",
+      "la"
+     ],
+     0
+    ],
+    [
+     "le + lo → ?",
+     [
+      "se lo",
+      "le lo"
+     ],
+     0
+    ],
+    [
+     "las cartas → ___ mando",
+     [
+      "las",
+      "les"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Lucas",
+    "Alemania",
+    "Pedro",
+    "Ana"
+   ],
+   "cluster": "A2-K8"
+  },
+  {
+   "id": "L16",
+   "block": 1,
+   "title": "Das Handy, das ich will: Relativsätze",
+   "emoji": "📱",
+   "can": "Ich kann genauer sagen, welches Ding oder welche Person ich meine.",
+   "parrot": [
+    "Quiero la tarifa que tiene más datos. | Ich will den Tarif, der mehr Daten hat.",
+    "Es la tienda donde compré el móvil. | Das ist der Laden, wo ich das Handy gekauft habe.",
+    "Lo que necesito es un cargador. | Was ich brauche, ist ein Ladegerät."
+   ],
+   "merk": {
+    "f": "que = der / die / das (für fast alles) · donde = wo · lo que = was · el / la que = der / die (jenige)",
+    "b": "Im Spanischen reicht fast immer ‚que‘ – ob Person oder Sache, Subjekt oder Objekt."
+   },
+   "words": [
+    "lo_que",
+    "el_que",
+    "tarifa",
+    "tarjeta_sim",
+    "datos",
+    "saldo",
+    "recargar",
+    "llamada",
+    "cobertura",
+    "factura",
+    "compania",
+    "sin_permanencia",
+    "cargador",
+    "bateria",
+    "pantalla",
+    "aplicacion",
+    "conexion",
+    "internet",
+    "lento",
+    "contratar",
+    "activar",
+    "descargar",
+    "instalar",
+    "conectar",
+    "comprobar",
+    "portatil",
+    "archivo",
+    "correo",
+    "usuario",
+    "pagina_web",
+    "guardar",
+    "borrar",
+    "peluqueria",
+    "corte",
+    "tienda_de_moviles",
+    "contrato_de_movil"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Relativsätze"
+      ],
+      [
+       "",
+       " beschreiben ein Nomen genauer. Spanisch braucht dafür meist nur ein Wort: "
+      ],
+      [
+       "b",
+       "que"
+      ],
+      [
+       "",
+       "."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Wort"
+       ]
+      ],
+      [
+       [
+        "",
+        "Bedeutung"
+       ]
+      ],
+      [
+       [
+        "",
+        "Beispiel"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "b",
+         "que"
+        ]
+       ],
+       [
+        [
+         "",
+         "der, die, das, welche"
+        ]
+       ],
+       [
+        [
+         "",
+         "El móvil "
+        ],
+        [
+         "b",
+         "que"
+        ],
+        [
+         "",
+         " compré es lento."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "b",
+         "donde"
+        ]
+       ],
+       [
+        [
+         "",
+         "wo"
+        ]
+       ],
+       [
+        [
+         "",
+         "La tienda "
+        ],
+        [
+         "b",
+         "donde"
+        ],
+        [
+         "",
+         " trabajo está cerca."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "b",
+         "lo que"
+        ]
+       ],
+       [
+        [
+         "",
+         "(das,) was"
+        ]
+       ],
+       [
+        [
+         "",
+         "No entiendo "
+        ],
+        [
+         "b",
+         "lo que"
+        ],
+        [
+         "",
+         " dices."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "b",
+         "el que / la que"
+        ]
+       ],
+       [
+        [
+         "",
+         "der(jenige), die(jenige)"
+        ]
+       ],
+       [
+        [
+         "",
+         "Esta tarifa es "
+        ],
+        [
+         "b",
+         "la que"
+        ],
+        [
+         "",
+         " quiero."
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "que"
+      ],
+      [
+       "",
+       " gilt für Personen und Sachen, Subjekt und Objekt: "
+      ],
+      [
+       "i",
+       "la chica "
+      ],
+      [
+       "i",
+       "que"
+      ],
+      [
+       "i",
+       " trabaja aquí"
+      ],
+      [
+       "",
+       " · "
+      ],
+      [
+       "i",
+       "la tarifa "
+      ],
+      [
+       "i",
+       "que"
+      ],
+      [
+       "i",
+       " contraté"
+      ],
+      [
+       "",
+       "."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Mit Präposition"
+      ],
+      [
+       "",
+       " kommt der Artikel dazu: "
+      ],
+      [
+       "i",
+       "la compañía "
+      ],
+      [
+       "i",
+       "con la que"
+      ],
+      [
+       "i",
+       " hablé"
+      ],
+      [
+       "",
+       " · "
+      ],
+      [
+       "i",
+       "el amigo "
+      ],
+      [
+       "i",
+       "del que"
+      ],
+      [
+       "i",
+       " te hablé"
+      ],
+      [
+       "",
+       "."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Deutsch wechselt zwischen "
+      ],
+      [
+       "i",
+       "der, die, das, dem, den, dessen"
+      ],
+      [
+       "",
+       " und stellt das Verb ans Ende: „das Handy, "
+      ],
+      [
+       "i",
+       "das"
+      ],
+      [
+       "",
+       " ich gekauft "
+      ],
+      [
+       "i",
+       "habe"
+      ],
+      [
+       "",
+       "“. Spanisch nimmt "
+      ],
+      [
+       "i",
+       "que"
+      ],
+      [
+       "",
+       " und behält die normale Wortstellung: "
+      ],
+      [
+       "i",
+       "el móvil "
+      ],
+      [
+       "i",
+       "que"
+      ],
+      [
+       "i",
+       " he comprado"
+      ],
+      [
+       "",
+       ". Kein Komma davor, wenn es um die Auswahl geht."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Busco la tarifa que tiene más datos. La tienda donde compré el móvil está cerrada. Lo que no entiendo es la factura.",
+    "targets": [
+     "que",
+     "donde",
+     "lo"
+    ],
+    "q": {
+     "q": "Was heißt „lo que“ im letzten Satz?",
+     "o": [
+      "was",
+      "der",
+      "wo"
+     ],
+     "a": 0,
+     "why": "lo que no entiendo = was ich nicht verstehe."
+    }
+   },
+   "choice": [
+    {
+     "s": "El móvil que compré es muy lento.",
+     "q": "Wer ist lento?",
+     "o": [
+      "das Handy",
+      "ich"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "que bezieht sich auf el móvil."
+    },
+    {
+     "s": "Es la peluquería ___ me corto el pelo.",
+     "q": "Welches Wort passt?",
+     "o": [
+      "donde",
+      "que",
+      "lo que"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "Ort → donde."
+    },
+    {
+     "s": "No entiendo ___ dice el señor de la tienda.",
+     "q": "Welches Wort passt?",
+     "o": [
+      "lo que",
+      "que",
+      "donde"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "Ohne Bezugswort: lo que = was."
+    },
+    {
+     "s": "La compañía con la que hablé es buena.",
+     "q": "Was heißt „con la que“?",
+     "o": [
+      "mit der",
+      "die",
+      "wo"
+     ],
+     "a": 0,
+     "code": "PRE",
+     "why": "Präposition + la que."
+    },
+    {
+     "s": "Este es el cargador que necesito.",
+     "q": "Was braucht die Person?",
+     "o": [
+      "das Ladegerät",
+      "einen Akku",
+      "eine SIM-Karte"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "el cargador que necesito."
+    }
+   ],
+   "type": [
+    {
+     "s": "Es la aplicación ___ uso todos los días.",
+     "h": "der / die / das",
+     "a": [
+      "que"
+     ],
+     "code": "LEX",
+     "rule": "Sache → que."
+    },
+    {
+     "s": "La tienda ___ trabajo está en el centro.",
+     "h": "wo",
+     "a": [
+      "donde"
+     ],
+     "code": "LEX",
+     "rule": "Ort → donde."
+    },
+    {
+     "s": "___ necesito es más datos.",
+     "h": "was",
+     "a": [
+      "lo que"
+     ],
+     "code": "LEX",
+     "rule": "Ohne Bezugswort → lo que.",
+     "accent": "Lo que"
+    },
+    {
+     "s": "El chico ___ me ayudó es muy simpático.",
+     "h": "der",
+     "a": [
+      "que"
+     ],
+     "code": "LEX",
+     "rule": "Person → auch que."
+    },
+    {
+     "s": "La tarifa con la ___ estoy contento es barata.",
+     "h": "der",
+     "a": [
+      "que"
+     ],
+     "code": "PRE",
+     "rule": "con la que."
+    }
+   ],
+   "mixed": [
+    {
+     "s": "La compañía ___ contraté es lenta.",
+     "o": [
+      "que",
+      "donde"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "Objekt → que."
+    },
+    {
+     "s": "¿El cargador? ___ he perdido.",
+     "o": [
+      "Lo",
+      "Le"
+     ],
+     "a": 0,
+     "code": "PRO",
+     "why": "el cargador → lo."
+    },
+    {
+     "s": "La pantalla ___ rota.",
+     "o": [
+      "está",
+      "es"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "Zustand → estar."
+    },
+    {
+     "s": "Ayer ___ una aplicación nueva.",
+     "o": [
+      "instalé",
+      "instalaba"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "ayer → Indefinido."
+    },
+    {
+     "s": "Este portátil es ___ rápido que el otro.",
+     "o": [
+      "más",
+      "tan"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "más … que."
+    }
+   ],
+   "read": {
+    "title": "Problemas con el móvil",
+    "text": "Elena tiene un móvil que compró hace dos años. La batería dura muy poco y la pantalla está rota. La tienda donde lo compró ya está cerrada. Lo que más le molesta es la factura: la compañía con la que tiene el contrato es muy cara. Elena busca una tarifa sin permanencia y con más datos. Su amigo le explica una aplicación con la que puede comprobar las tarifas.",
+    "q": [
+     {
+      "q": "¿Qué le pasa al móvil de Elena?",
+      "o": [
+       "La batería dura poco y la pantalla está rota.",
+       "No tiene cobertura.",
+       "No puede instalar aplicaciones."
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué es lo que más le molesta?",
+      "o": [
+       "la factura",
+       "la pantalla",
+       "la tienda"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué tarifa quiere Elena?",
+      "o": [
+       "una sin permanencia con más datos",
+       "una con permanencia",
+       "la misma de antes"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Beschreib dein Handy oder deinen Laptop in 5 Sätzen: was du hast, was dich stört, was du suchst. Benutze que, donde und lo que.",
+    "minSent": 5,
+    "req": [
+     {
+      "label": "que",
+      "re": "\\bque\\b",
+      "min": 2
+     },
+     {
+      "label": "donde",
+      "re": "\\bdonde\\b"
+     },
+     {
+      "label": "lo que",
+      "re": "\\blo que\\b"
+     }
+    ],
+    "model": "Tengo un portátil que compré hace tres años. Es un portátil que funciona bien, pero es lento. La tienda donde lo compré está cerca de mi casa. Lo que necesito es una batería nueva. Lo que busco es un portátil rápido y barato.",
+    "codes": [
+     "LEX",
+     "PRE",
+     "PRO",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "p": "das Handy, das ich gekauft habe → ?",
+     "a": [
+      "el móvil que he comprado",
+      "el móvil que compré"
+     ],
+     "code": "LEX"
+    },
+    {
+     "p": "der Laden, wo ich arbeite → ?",
+     "a": [
+      "la tienda donde trabajo"
+     ],
+     "code": "LEX"
+    },
+    {
+     "p": "Was ich brauche, ist ein Ladegerät. → ?",
+     "a": [
+      "lo que necesito es un cargador"
+     ],
+     "code": "LEX"
+    },
+    {
+     "p": "die Firma, mit der ich gesprochen habe → ?",
+     "a": [
+      "la compañía con la que hablé",
+      "la compañía con la que he hablado"
+     ],
+     "code": "PRE",
+     "accent": "la compañía con la que hablé"
+    },
+    {
+     "vars": [
+      [
+       "la tarifa ___ quiero",
+       "que"
+      ],
+      [
+       "la ciudad ___ vivo",
+       "donde"
+      ],
+      [
+       "No sé ___ quieres.",
+       "lo que"
+      ],
+      [
+       "el amigo con el ___ hablo",
+       "que"
+      ]
+     ],
+     "code": "LEX"
+    }
+   ],
+   "fast": [
+    [
+     "el móvil ___ compré",
+     [
+      "que",
+      "donde"
+     ],
+     0
+    ],
+    [
+     "la tienda ___ trabajo",
+     [
+      "donde",
+      "que"
+     ],
+     0
+    ],
+    [
+     "No sé ___ quieres.",
+     [
+      "lo que",
+      "que"
+     ],
+     0
+    ],
+    [
+     "la chica con la ___ hablé",
+     [
+      "que",
+      "donde"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Elena"
+   ],
+   "cluster": "A2-K8"
+  }
+ ]
+}

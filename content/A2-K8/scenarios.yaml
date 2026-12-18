@@ -8,7 +8,7 @@ scenarios:
       choice:
         - "Busco una tarifa ___ permanencia. | sin / con | 0 | PRE | ohne Vertragsbindung = sin permanencia."
         - "La tarjeta SIM no funciona. ¿Puede comprobar___? | la / lo | 0 | PRO | la tarjeta → la."
-        - "El cargador que ___ compré no funciona. | me / te | 1 | PRO | Du hast es mir verkauft: … que te compré (ich kaufte dir)."
+        - "El cargador que ___ compré ayer (bei dir) no funciona. | me / te | 1 | PRO | Du sprichst mit dem Verkäufer: que te compré = das ich bei dir gekauft habe."
         - "Es la tarifa ___ más me gusta. | que / quien | 0 | PRO | Relativsatz für Dinge: que."
       type:
         - "Quiero ___ esta tarifa. (abschließen) | contratar | contratar | LEX | contratar = abschließen"

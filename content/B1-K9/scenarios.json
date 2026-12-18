@@ -180,7 +180,8 @@
        "you": "type",
        "q": "Frag, wann der nächste freie Termin ist.",
        "acc": [
-        "(?<!\\w)(?:proxim|cuando)(?!\\w)"
+        "(?<!\\w)(?:cuando)(?!\\w)",
+        "(?<!\\w)(?:cita)(?!\\w)"
        ],
        "model": "¿Cuándo sería la próxima cita libre?",
        "hint": "der nächste = el próximo / la próxima"
@@ -235,6 +236,50 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Cómo empadronarse en Valencia",
+      "text": "Para empadronarse en Valencia hay que pedir cita previa en la sede electrónica del ayuntamiento o por teléfono. El día de la cita tendrá que presentar el formulario de solicitud, su pasaporte o NIE y el contrato de alquiler original con una copia. Si vive en casa de otra persona, necesitará también una autorización firmada por el propietario. El trámite es gratuito. Normalmente recibirá el certificado el mismo día. Le recomendamos llegar con diez minutos de antelación, porque las citas son puntuales. Muchas personas no saben que el empadronamiento es obligatorio para todos los que viven en la ciudad, también para los extranjeros. Sin el certificado no podrá inscribirse en el centro de salud ni matricular a sus hijos en el colegio. Además, lo necesitará para muchos otros trámites, por ejemplo para renovar el permiso de residencia. Si cambia de piso dentro de la ciudad, tiene que comunicarlo en un plazo de tres meses.",
+      "gloss": {
+       "autorización": "Genehmigung",
+       "propietario": "Eigentümer",
+       "certificado": "Bescheinigung",
+       "comunicarlo": "es melden",
+       "extranjeros": "Ausländer"
+      },
+      "q": [
+       {
+        "q": "¿Dónde se puede pedir la cita?",
+        "o": [
+         "en la sede electrónica o por teléfono",
+         "solo en persona",
+         "en la comisaría"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué necesita quien vive en casa de otra persona?",
+        "o": [
+         "una autorización del propietario",
+         "un visado",
+         "una tasa"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuánto cuesta el trámite?",
+        "o": [
+         "nada",
+         "diez euros",
+         "depende de la ciudad"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -483,6 +528,53 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Una gotera en el baño",
+      "text": "Estimado señor Pons: le escribo porque desde hace una semana hay una gotera en el techo del baño. Creo que viene del piso de arriba. Además, el grifo de la cocina gotea y la caldera no funciona bien: el agua caliente solo dura cinco minutos. Le envío unas fotos de la mancha en el techo. ¿Podría mandar a un fontanero lo antes posible? Estoy en casa todas las tardes a partir de las cinco. Muchas gracias de antemano. Un saludo, Marta Gil Respuesta del propietario: «Estimada Marta: siento mucho las molestias. Mañana por la tarde pasará a ver el piso un fontanero de confianza. Él revisará la tubería y el grifo, y si es necesario, cambiará la caldera. El presupuesto lo pagaré yo, porque es mi responsabilidad. Si el daño viene del piso de arriba, hablaré con el vecino y con el seguro. Un saludo, Jaime Pons».",
+      "gloss": {
+       "de antemano": "im Voraus",
+       "arriba": "oben",
+       "estimado": "sehr geehrter",
+       "un saludo": "viele Grüße",
+       "molestias": "Unannehmlichkeiten",
+       "de confianza": "vertrauenswürdig",
+       "Jaime": "Jaime",
+       "estimada": "liebe (formell)"
+      },
+      "q": [
+       {
+        "q": "¿Desde cuándo hay una gotera?",
+        "o": [
+         "desde hace una semana",
+         "desde ayer",
+         "desde hace un mes"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué le pasa a la caldera?",
+        "o": [
+         "El agua caliente dura poco.",
+         "Hace ruido.",
+         "Huele mal."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué pide Marta?",
+        "o": [
+         "que mande a un fontanero",
+         "que le baje el alquiler",
+         "que pinte el techo"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -715,6 +807,53 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Cursos de otoño en la escuela de idiomas",
+      "text": "La Escuela de Idiomas Mercat ofrece este otoño cursos de español, inglés y valenciano. Los cursos intensivos duran cuatro semanas, de lunes a viernes por la mañana. Los cursos de tarde son dos días por semana y duran tres meses. Antes de matricularse, los alumnos hacen una prueba de nivel gratuita. Al final del curso recibirán un diploma. El plazo de inscripción termina el 15 de septiembre. Para los estudiantes hay un descuento del diez por ciento. Además de los cursos generales, este año hay un curso especial de español para el trabajo: los alumnos practican cómo escribir correos formales, cómo hablar por teléfono con clientes y cómo prepararse para una entrevista. El curso es para alumnos de nivel B1 o más. Las clases son pequeñas, con un máximo de diez personas, y los profesores son nativos.",
+      "gloss": {
+       "intensivos": "Intensiv-",
+       "valenciano": "Valencianisch",
+       "entrevista": "Vorstellungsgespräch",
+       "máximo": "höchstens",
+       "nativos": "Muttersprachler",
+       "especial": "Sonder-",
+       "prepararse": "sich vorbereiten",
+       "B1": "B1"
+      },
+      "q": [
+       {
+        "q": "¿Cuánto duran los cursos intensivos?",
+        "o": [
+         "cuatro semanas",
+         "tres meses",
+         "dos días"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué hacen los alumnos antes de matricularse?",
+        "o": [
+         "una prueba de nivel",
+         "una entrevista",
+         "un pago"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Quién tiene descuento?",
+        "o": [
+         "los estudiantes",
+         "todos los alumnos",
+         "los profesores"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

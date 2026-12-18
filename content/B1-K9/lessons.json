@@ -1,0 +1,796 @@
+{
+ "cl": "B1-K9",
+ "lessons": [
+  {
+   "id": "L17",
+   "block": 0,
+   "title": "Futuro und Condicional: Wird und würde",
+   "emoji": "🔮",
+   "can": "Ich kann über Pläne, Vermutungen und höfliche Bitten sprechen – auch auf dem Amt.",
+   "parrot": [
+    "El técnico vendrá mañana. | Der Techniker wird morgen kommen.",
+    "¿Podría ayudarme, por favor? | Könnten Sie mir bitte helfen?",
+    "Serán las diez. | Es wird wohl zehn Uhr sein."
+   ],
+   "merk": {
+    "f": "Futuro: Infinitiv + é · ás · á · emos · éis · án  ·  Condicional: Infinitiv + ía · ías · ía · íamos · íais · ían",
+    "b": "Beide Zeiten hängen die Endung an den ganzen Infinitiv. Zwölf Verben kürzen den Stamm: tendr-, podr-, har-, dir- …"
+   },
+   "words": [
+    "futuro",
+    "en_el_futuro",
+    "pasado_manana",
+    "semana_que_viene",
+    "mes_que_viene",
+    "dentro_de_tiempo",
+    "a_partir_de",
+    "seguramente",
+    "probablemente",
+    "posiblemente",
+    "de_momento",
+    "por_ahora",
+    "supongo_que",
+    "suponer",
+    "prometer",
+    "depender",
+    "depende",
+    "cita_previa",
+    "tramite",
+    "formulario",
+    "solicitud",
+    "plazo",
+    "presentar",
+    "rellenar",
+    "renovar",
+    "funcionario",
+    "tecnico",
+    "presupuesto",
+    "reparacion",
+    "fontanero",
+    "revisar",
+    "reparar",
+    "cuanto_antes",
+    "matricularse",
+    "curso"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Futuro simple"
+      ],
+      [
+       "",
+       " – was sein wird, Versprechen, Vermutungen über die Gegenwart. "
+      ],
+      [
+       "b",
+       "Condicional"
+      ],
+      [
+       "",
+       " – was sein würde, höfliche Bitten, Ratschläge, Vermutungen über die Vergangenheit."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [],
+      [
+       [
+        "",
+        "Futuro"
+       ]
+      ],
+      [
+       [
+        "",
+        "Condicional"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "yo"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "é"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "ía"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "tú"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "ás"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "ías"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "él / ella / usted"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "á"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "ía"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "nosotros"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "emos"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "íamos"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "vosotros"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "éis"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "íais"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "ellos / ustedes"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "án"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "ían"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Endungen an den ganzen Infinitiv"
+      ],
+      [
+       "",
+       " – für -ar, -er, -ir gleich. "
+      ],
+      [
+       "b",
+       "Kurze Stämme:"
+      ],
+      [
+       "",
+       " tener → "
+      ],
+      [
+       "b",
+       "tendr"
+      ],
+      [
+       "",
+       "é · poder → "
+      ],
+      [
+       "b",
+       "podr"
+      ],
+      [
+       "",
+       "é · hacer → "
+      ],
+      [
+       "b",
+       "har"
+      ],
+      [
+       "",
+       "é · decir → "
+      ],
+      [
+       "b",
+       "dir"
+      ],
+      [
+       "",
+       "é · venir → "
+      ],
+      [
+       "b",
+       "vendr"
+      ],
+      [
+       "",
+       "é · poner → "
+      ],
+      [
+       "b",
+       "pondr"
+      ],
+      [
+       "",
+       "é · salir → "
+      ],
+      [
+       "b",
+       "saldr"
+      ],
+      [
+       "",
+       "é · saber → "
+      ],
+      [
+       "b",
+       "sabr"
+      ],
+      [
+       "",
+       "é · querer → "
+      ],
+      [
+       "b",
+       "querr"
+      ],
+      [
+       "",
+       "é · haber → "
+      ],
+      [
+       "b",
+       "habr"
+      ],
+      [
+       "",
+       "á."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Vermutung:"
+      ],
+      [
+       "",
+       " "
+      ],
+      [
+       "i",
+       "¿Dónde está Ana? – Estará en casa."
+      ],
+      [
+       "",
+       " (Sie wird wohl zu Hause sein.) · "
+      ],
+      [
+       "i",
+       "Serían las diez cuando llegó."
+      ],
+      [
+       "",
+       " "
+      ],
+      [
+       "b",
+       "Höflich:"
+      ],
+      [
+       "",
+       " "
+      ],
+      [
+       "i",
+       "¿Podría…?"
+      ],
+      [
+       "",
+       " "
+      ],
+      [
+       "i",
+       "Me gustaría…"
+      ],
+      [
+       "",
+       " "
+      ],
+      [
+       "i",
+       "¿Le importaría…?"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Für feste Pläne sagt man auf Spanisch eher "
+      ],
+      [
+       "i",
+       "voy a"
+      ],
+      [
+       "",
+       " oder einfach Präsens: "
+      ],
+      [
+       "i",
+       "Mañana trabajo"
+      ],
+      [
+       "",
+       ". Das Futuro klingt formeller oder vermutend – fast wie das deutsche „wohl“: "
+      ],
+      [
+       "i",
+       "Tendrá 40 años"
+      ],
+      [
+       "",
+       " = Er ist wohl 40."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "—¿Cuándo vendrá el fontanero? —Mañana por la mañana, seguramente. Primero revisará la tubería y después le hará un presupuesto. —¿Podría venir hoy? —Lo siento, hoy no podrá.",
+    "targets": [
+     "vendrá",
+     "revisará",
+     "hará",
+     "podría",
+     "podrá"
+    ],
+    "q": {
+     "q": "Warum heißt es „podría“ und nicht „podrá“ in der Frage?",
+     "o": [
+      "Es ist höflicher.",
+      "Es ist Vergangenheit.",
+      "Es ist ein Befehl."
+     ],
+     "a": 0,
+     "why": "Condicional = höfliche Bitte: ¿Podría…?"
+    }
+   },
+   "choice": [
+    {
+     "s": "Mañana tendré la cita en el ayuntamiento.",
+     "q": "Wann ist der Termin?",
+     "o": [
+      "morgen",
+      "gestern",
+      "jetzt"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "tendré → Futuro."
+    },
+    {
+     "s": "¿Podría rellenar este formulario?",
+     "q": "Wie klingt die Frage?",
+     "o": [
+      "höflich",
+      "unhöflich",
+      "befehlend"
+     ],
+     "a": 0,
+     "code": "REG",
+     "why": "Condicional macht Bitten höflich."
+    },
+    {
+     "s": "No sé dónde está Luis. Estará en el trabajo.",
+     "q": "Was heißt „estará“ hier?",
+     "o": [
+      "er ist wohl",
+      "er war",
+      "er wird bleiben"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "Futuro als Vermutung über jetzt."
+    },
+    {
+     "s": "Yo en tu lugar, pediría cita previa.",
+     "q": "Was ist das?",
+     "o": [
+      "ein Rat",
+      "ein Befehl",
+      "eine Erinnerung"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "Condicional = Rat: Ich an deiner Stelle würde…"
+    },
+    {
+     "s": "El técnico ___ el lunes.",
+     "q": "Welche Form passt?",
+     "o": [
+      "vendrá",
+      "venirá"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "venir → vendr-."
+    }
+   ],
+   "type": [
+    {
+     "s": "La semana que viene ___ el contrato. (nosotros, firmar)",
+     "h": "Futuro",
+     "a": [
+      "firmaremos"
+     ],
+     "code": "PER",
+     "rule": "Infinitiv + emos."
+    },
+    {
+     "s": "El funcionario te ___ el formulario. (dar)",
+     "h": "Futuro",
+     "a": [
+      "dará"
+     ],
+     "code": "PER",
+     "rule": "dar + á.",
+     "accent": "dará"
+    },
+    {
+     "s": "¿Qué ___ tú en mi lugar? (hacer)",
+     "h": "Condicional",
+     "a": [
+      "harías"
+     ],
+     "code": "PER",
+     "rule": "hacer → har- + ías.",
+     "accent": "harías"
+    },
+    {
+     "s": "Me ___ renovar el permiso. (gustar)",
+     "h": "Condicional",
+     "a": [
+      "gustaría"
+     ],
+     "code": "PER",
+     "rule": "höflicher Wunsch.",
+     "accent": "gustaría"
+    },
+    {
+     "s": "Mañana ___ tiempo para el trámite. (yo, tener)",
+     "h": "Futuro",
+     "a": [
+      "tendré"
+     ],
+     "code": "PER",
+     "rule": "tener → tendr-.",
+     "accent": "tendré"
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Ayer ___ el formulario.",
+     "o": [
+      "rellené",
+      "rellenaré"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "ayer → Indefinido."
+    },
+    {
+     "s": "El fontanero ___ a las diez, más o menos.",
+     "o": [
+      "vendrá",
+      "vino"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "Plan / Vermutung → Futuro."
+    },
+    {
+     "s": "¿___ ayudarme, por favor?",
+     "o": [
+      "Podría",
+      "Podrá"
+     ],
+     "a": 0,
+     "code": "REG",
+     "why": "Bitte → Condicional."
+    },
+    {
+     "s": "El plazo ___ abierto hasta el viernes.",
+     "o": [
+      "está",
+      "es"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "Zustand → estar."
+    },
+    {
+     "s": "Si quieres, ___ lo explico mañana.",
+     "o": [
+      "te",
+      "le"
+     ],
+     "a": 0,
+     "code": "PRO",
+     "why": "dir → te."
+    }
+   ],
+   "read": {
+    "title": "Una cita en el ayuntamiento",
+    "text": "Hola, Laura: el lunes que viene tendré por fin la cita previa para el empadronamiento. Seguramente tendré que esperar un poco, pero el funcionario me dijo que el trámite será rápido. Llevaré el contrato del piso y una copia del pasaporte. Después iré a la academia para matricularme en un curso. ¿Podrías venir conmigo? Me encantaría. Hasta pronto, Jonas.",
+    "q": [
+     {
+      "q": "¿Cuándo tiene Jonas la cita?",
+      "o": [
+       "el lunes que viene",
+       "hoy",
+       "el lunes pasado"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué llevará al ayuntamiento?",
+      "o": [
+       "el contrato y una copia del pasaporte",
+       "un formulario vacío",
+       "el título del curso"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué le pide a Laura?",
+      "o": [
+       "que vaya con él",
+       "que rellene el formulario",
+       "que le preste dinero"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Du hast nächste Woche einen Behördentermin. Schreib einer Freundin 5–6 Sätze: was du machen wirst, was du mitbringst, eine Vermutung (wohl…) und eine höfliche Bitte an sie.",
+    "minSent": 5,
+    "req": [
+     {
+      "label": "Futuro",
+      "re": "\\b\\w+(ré|rás|rá|remos|rán)\\b",
+      "min": 2
+     },
+     {
+      "label": "Condicional",
+      "re": "\\b\\w+(ría|rías|ríamos|rían)\\b"
+     }
+    ],
+    "model": "El martes tendré una cita en el ayuntamiento. Primero rellenaré el formulario en casa. Llevaré el contrato y mi pasaporte. Supongo que habrá mucha gente. ¿Podrías venir conmigo? Te invitaría a un café después.",
+    "codes": [
+     "PER",
+     "TEM",
+     "REG",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Der Techniker wird morgen kommen. → ?",
+     "a": [
+      "el técnico vendrá mañana"
+     ],
+     "code": "PER"
+    },
+    {
+     "p": "Könnten Sie mir helfen? → ?",
+     "a": [
+      "¿podría ayudarme?",
+      "¿me podría ayudar?"
+     ],
+     "code": "REG",
+     "accent": "¿podría ayudarme?"
+    },
+    {
+     "p": "Ich würde gern den Pass verlängern. → ?",
+     "a": [
+      "me gustaría renovar el pasaporte"
+     ],
+     "code": "REG"
+    },
+    {
+     "p": "Er wird wohl zu Hause sein. → ?",
+     "a": [
+      "estará en casa"
+     ],
+     "code": "TEM"
+    },
+    {
+     "vars": [
+      [
+       "Mañana ___ temprano. (yo, salir)",
+       "saldré"
+      ],
+      [
+       "¿Qué ___ tú? (hacer, Condicional)",
+       "harías"
+      ],
+      [
+       "Ellos ___ el lunes. (venir)",
+       "vendrán"
+      ],
+      [
+       "No ___ ir. (nosotros, poder)",
+       "podremos"
+      ]
+     ],
+     "code": "PER"
+    }
+   ],
+   "fast": [
+    [
+     "tener → yo ___ (Futuro)",
+     [
+      "tendré",
+      "teneré"
+     ],
+     0
+    ],
+    [
+     "hacer → tú ___ (Cond.)",
+     [
+      "harías",
+      "hacerías"
+     ],
+     0
+    ],
+    [
+     "¿___ ayudarme? (höflich)",
+     [
+      "Podría",
+      "Puede"
+     ],
+     0
+    ],
+    [
+     "decir → él ___ (Futuro)",
+     [
+      "dirá",
+      "decirá"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Luis",
+    "Laura",
+    "Jonas"
+   ],
+   "cluster": "B1-K9"
+  }
+ ]
+}

@@ -559,7 +559,8 @@
        "you": "type",
        "q": "Bedanke dich und verabschiede dich.",
        "acc": [
-        "(?<!\\w)(?:gracias)(?!\\w)"
+        "(?<!\\w)(?:gracias)(?!\\w)",
+        "(?<!\\w)(?:adios|hasta (luego|pronto|manana)|chao|nos vemos)(?!\\w)"
        ],
        "model": "¡Gracias! ¡Adiós!",
        "hint": "danke = gracias, tschüss = adiós"
@@ -658,7 +659,7 @@
      "title": "Lesen",
      "item": {
       "title": "Café Mercat – Carta",
-      "text": "Café Mercat – Carta\nCafé solo: 1,20 €\nCortado: 1,40 €\nCafé con leche: 1,50 €\nTé: 1,50 €\nAgua: 1,00 € · Agua con gas: 1,20 €\nZumo de naranja: 2,80 €\nCaña: 2,00 € · Vino tinto o blanco: 2,50 €\nTostada con tomate: 2,20 €\nCruasán: 1,60 €\nBocadillo de tortilla: 3,50 €\nCafé para llevar: + 0,20 €. ¡Puedes pagar con tarjeta!",
+      "text": "Café solo: 1,20 €\nCortado: 1,40 €\nCafé con leche: 1,50 €\nTé: 1,50 €\nAgua: 1,00 € · Agua con gas: 1,20 €\nZumo de naranja: 2,80 €\nCaña: 2,00 € · Vino tinto o blanco: 2,50 €\nTostada con tomate: 2,20 €\nCruasán: 1,60 €\nBocadillo de tortilla: 3,50 €\nCafé para llevar: + 0,20 €. ¡Puedes pagar con tarjeta!",
       "gloss": {},
       "q": [
        {
@@ -905,7 +906,7 @@
        "you": "type",
        "q": "Sag, dass Freitag perfekt ist.",
        "acc": [
-        "(?<!\\w)(?:perfecto|vale|si)(?!\\w)"
+        "(?<!\\w)(?:perfecto|genial|viernes)(?!\\w)"
        ],
        "model": "¡Sí, perfecto!",
        "hint": ""

@@ -161,6 +161,9 @@ def check_lesson(L, where, n_blocks):
             sp.append(it["s"].replace("___", it["o"][it["a"]]))
     for it in L.get("type", []):
         code(it.get("code"))
+        n_gap = it["s"].count("___")
+        if n_gap > 1 and any(len(a.split()) != n_gap for a in it["a"]):
+            E(where, f"{n_gap} Lücken, aber die Antwort hat eine andere Wortzahl: {it['s']}")
         sp.append(it["s"].replace("___", it["a"][0]))
         sp += it["a"]
     for it in L.get("order", []):
@@ -168,11 +171,18 @@ def check_lesson(L, where, n_blocks):
         sp.append(" ".join(it["w"]))
     for it in L.get("srs", []):
         code(it.get("code"))
-        sp += [v[1] for v in it.get("vars", [])] + it.get("a", [])
+        sp += [v[1] for v in it.get("vars", [])]
+        if not any(a.startswith("-") for a in it.get("a", [])):  # gefragt ist eine Endung („-amos“), kein Wort
+            sp += it.get("a", [])
     n = L.get("notice")
     if n:
         sp.append(n["text"])
         opt(n["q"])
+        # die App teilt den Text an Leerzeichen und vergleicht kleingeschrieben ohne Satzzeichen
+        in_text = {re.sub(r"[¿?¡!.,—;:]", "", w.lower()) for w in n["text"].split(" ")}
+        for t in n.get("targets", []):
+            if t != t.lower() or " " in t or t not in in_text:
+                E(where, f"Beobachten-Ziel „{t}“ lässt sich nicht antippen (ein Wort, klein, wie im Text)")
     r = L.get("read")
     if r:
         sp += (

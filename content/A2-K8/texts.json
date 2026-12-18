@@ -1,1 +1,161 @@
-{"names": ["Jonas","Ana","Pablo","Lucía","Valencia","Mercat","Madrid","Berlín","Hamburgo","García","Max"], "texts": []}
+{
+  "names": [
+    "Jonas",
+    "Ana",
+    "Pablo",
+    "Lucía",
+    "Valencia",
+    "Mercat",
+    "Madrid",
+    "Berlín",
+    "Hamburgo",
+    "García",
+    "Max",
+    "Nube",
+    "Plus",
+    "Correos",
+    "Alfafar"
+  ],
+  "texts": [
+    {
+      "id": "A2-K8-S17-lesen",
+      "scen": 17,
+      "kind": "read",
+      "genre": "Tarifübersicht",
+      "title": "Tarifas de móvil",
+      "es": "Compañía Nube. Tarifa Básica: 10 euros al mes, 20 gigas y llamadas ilimitadas. Tarifa Plus: 18 euros al mes, datos ilimitados y fibra en casa con descuento. Todas las tarifas son sin permanencia. Puedes mantener tu número con la portabilidad. La tarjeta SIM llega a domicilio en dos días. Con la Tarifa Plus, el router es gratis. Si tienes preguntas, llama gratis al 900 100 200.",
+      "de": "Firma Nube. Tarif Basis: 10 Euro im Monat, 20 GB und unbegrenztes Telefonieren. Tarif Plus: 18 Euro im Monat, unbegrenzte Daten und Glasfaser zu Hause mit Rabatt. Alle Tarife ohne Mindestlaufzeit. Du kannst deine Nummer mitnehmen. Die SIM-Karte kommt in zwei Tagen nach Hause. Mit dem Tarif Plus ist der Router gratis. Bei Fragen ruf kostenlos die 900 100 200 an.",
+      "gloss": {
+        "mantener": "behalten",
+        "básica": "Basis-",
+        "gratis": "gratis"
+      },
+      "questions": [
+        {
+          "q": "¿Cuántos gigas tiene la Tarifa Básica?",
+          "qde": "Wie viele GB hat der Tarif Basis?",
+          "o": [
+            "20",
+            "10",
+            "ilimitados"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué tarifa incluye descuento en la fibra?",
+          "qde": "Welcher Tarif enthält Rabatt auf Glasfaser?",
+          "o": [
+            "la Plus",
+            "la Básica",
+            "ninguna"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Tienen permanencia las tarifas?",
+          "qde": "Haben die Tarife eine Mindestlaufzeit?",
+          "o": [
+            "No.",
+            "Sí, un año.",
+            "Solo la Plus."
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A2-K8-S18-lesen",
+      "scen": 18,
+      "kind": "read",
+      "genre": "Benachrichtigung",
+      "title": "Aviso de llegada",
+      "es": "Correos. Hemos intentado entregar su paquete hoy a las 11:40, pero usted estaba ausente. Puede recogerlo en la oficina de Correos de la calle Alfafar a partir de mañana, de 8:30 a 20:30. Lleve este aviso y su DNI. Si no lo recoge en quince días, el paquete volverá al remitente. También puede pedir una nueva entrega en nuestra página web. Muchas gracias.",
+      "de": "Post. Wir haben heute um 11:40 Uhr versucht, Ihr Paket zuzustellen, aber Sie waren nicht da. Sie können es ab morgen von 8:30 bis 20:30 Uhr in der Postfiliale in der Calle Alfafar abholen. Bringen Sie diese Benachrichtigung und Ihren Ausweis mit. Wenn Sie es nicht innerhalb von fünfzehn Tagen abholen, geht das Paket an den Absender zurück. Sie können auch auf unserer Website eine neue Zustellung beantragen. Vielen Dank.",
+      "gloss": {
+        "hemos intentado": "wir haben versucht",
+        "volverá": "wird zurückgehen",
+        "dni": "Personalausweis",
+        "falsa": "falsch",
+        "a partir de": "ab"
+      },
+      "questions": [
+        {
+          "q": "¿Por qué no recibió el paquete?",
+          "qde": "Warum hat er das Paket nicht bekommen?",
+          "o": [
+            "Estaba ausente.",
+            "La dirección era falsa.",
+            "El paquete estaba roto."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué hay que llevar para recogerlo?",
+          "qde": "Was muss man zum Abholen mitbringen?",
+          "o": [
+            "el aviso y el DNI",
+            "el remitente",
+            "un sello"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué pasa si no lo recoge en quince días?",
+          "qde": "Was passiert, wenn er es nicht in fünfzehn Tagen abholt?",
+          "o": [
+            "Vuelve al remitente.",
+            "Se entrega otra vez.",
+            "Hay que pagar más."
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A2-K8-S22-lesen",
+      "scen": 22,
+      "kind": "read",
+      "genre": "Erfahrungsbericht",
+      "title": "Mi nueva peluquería",
+      "es": "Ayer fui a una peluquería nueva cerca de mi casa. Quería un corte moderno, como en una foto que llevé. El peluquero me lavó el pelo con un champú muy suave y me cortó las puntas. También me cortó el flequillo un poco más corto. ¡Me encanta el resultado! Y solo me costó veinte euros. La próxima vez quiero probar un tinte.",
+      "de": "Gestern war ich bei einem neuen Friseur in meiner Nähe. Ich wollte einen modernen Schnitt, wie auf einem Foto, das ich mitgebracht hatte. Der Friseur wusch mir die Haare mit einem sehr milden Shampoo und schnitt mir die Spitzen. Den Pony schnitt er auch etwas kürzer. Ich liebe das Ergebnis! Und es hat nur zwanzig Euro gekostet. Nächstes Mal will ich eine Färbung ausprobieren.",
+      "gloss": {
+        "moderno": "modern",
+        "resultado": "Ergebnis",
+        "revista": "Zeitschrift"
+      },
+      "questions": [
+        {
+          "q": "¿Qué llevó a la peluquería?",
+          "qde": "Was hat sie zum Friseur mitgebracht?",
+          "o": [
+            "una foto",
+            "su champú",
+            "una revista"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué le cortó el peluquero?",
+          "qde": "Was hat der Friseur geschnitten?",
+          "o": [
+            "las puntas y el flequillo",
+            "todo el pelo muy corto",
+            "la barba"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cuánto le costó?",
+          "qde": "Wie viel hat es gekostet?",
+          "o": [
+            "veinte euros",
+            "doce euros",
+            "treinta euros"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

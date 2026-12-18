@@ -108,7 +108,13 @@
     "interesante",
     "diferente",
     "bastante",
-    "demasiado"
+    "demasiado",
+    "A1-K3-S7-lesen#0",
+    "A1-K3-S7-lesen#2",
+    "A1-K3-S7-lesen#3",
+    "A1-K3-S7-lesen#4",
+    "A1-K3-S8-lesen#2",
+    "A1-K3-S8-lesen#3"
    ],
    "pool": {
     "1": [
@@ -236,7 +242,13 @@
      "diferente",
      "igual",
      "bastante",
-     "demasiado"
+     "demasiado",
+     "A1-K3-S7-lesen#1",
+     "A1-K3-S7-lesen#3",
+     "A1-K3-S7-lesen#5",
+     "A1-K3-S8-lesen#3",
+     "A1-K3-S8-lesen#4",
+     "A1-K3-S8-lesen#5"
     ],
     "2": [
      "hola",
@@ -534,6 +546,10 @@
      "por_la_manana",
      "por_la_tarde",
      "por_la_noche",
+     "A1-K2-S4-lesen#0",
+     "A1-K2-S4-lesen#2",
+     "A1-K2-S4-lesen#5",
+     "A1-K2-S10-lesen#2",
      "familia",
      "padre",
      "madre",
@@ -658,7 +674,13 @@
      "diferente",
      "igual",
      "bastante",
-     "demasiado"
+     "demasiado",
+     "A1-K3-S7-lesen#1",
+     "A1-K3-S7-lesen#3",
+     "A1-K3-S7-lesen#5",
+     "A1-K3-S8-lesen#3",
+     "A1-K3-S8-lesen#4",
+     "A1-K3-S8-lesen#5"
     ],
     "3": [
      "hola",
@@ -956,6 +978,10 @@
      "por_la_manana",
      "por_la_tarde",
      "por_la_noche",
+     "A1-K2-S4-lesen#0",
+     "A1-K2-S4-lesen#2",
+     "A1-K2-S4-lesen#5",
+     "A1-K2-S10-lesen#2",
      "familia",
      "padre",
      "madre",
@@ -1080,7 +1106,13 @@
      "diferente",
      "igual",
      "bastante",
-     "demasiado"
+     "demasiado",
+     "A1-K3-S7-lesen#1",
+     "A1-K3-S7-lesen#3",
+     "A1-K3-S7-lesen#5",
+     "A1-K3-S8-lesen#3",
+     "A1-K3-S8-lesen#4",
+     "A1-K3-S8-lesen#5"
     ]
    },
    "warn": []

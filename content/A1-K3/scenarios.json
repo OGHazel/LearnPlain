@@ -269,6 +269,48 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "La foto de mi familia",
+      "text": "En esta foto está toda mi familia. A la izquierda están mis padres. Mi padre es alto y tiene el pelo blanco. Mi madre es muy simpática. En el centro está mi hermana Elena con su marido y su hijo. El niño tiene cuatro años. A la derecha estoy yo con nuestro gato.",
+      "gloss": {
+       "pelo": "Haare",
+       "blanco": "weiß",
+       "centro": "Mitte"
+      },
+      "q": [
+       {
+        "q": "¿Cómo es el padre?",
+        "o": [
+         "alto, con el pelo blanco",
+         "bajo y joven",
+         "muy simpático y bajo"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Quién está en el centro?",
+        "o": [
+         "Elena, su marido y su hijo",
+         "los padres",
+         "el gato"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuántos años tiene el niño?",
+        "o": [
+         "cuatro",
+         "dos",
+         "seis"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -539,6 +581,49 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Se alquila habitación",
+      "text": "Alquilo habitación en un piso compartido en el barrio de Ruzafa. El piso tiene tres habitaciones, un baño, una cocina grande y un balcón. La habitación es exterior y tiene una cama, una mesa y un armario. Está cerca del metro. Cuesta 400 euros al mes. Busco a una persona tranquila.",
+      "gloss": {
+       "alquilo": "ich vermiete",
+       "compartido": "gemeinsam (WG)",
+       "exterior": "nach außen gelegen",
+       "al mes": "im Monat"
+      },
+      "q": [
+       {
+        "q": "¿Cuántos baños tiene el piso?",
+        "o": [
+         "uno",
+         "dos",
+         "tres"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué hay en la habitación?",
+        "o": [
+         "una cama, una mesa y un armario",
+         "un balcón",
+         "una cocina"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuánto cuesta?",
+        "o": [
+         "400 euros al mes",
+         "300 euros al mes",
+         "400 euros a la semana"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

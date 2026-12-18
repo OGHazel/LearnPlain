@@ -1,0 +1,558 @@
+# Lektionen dieses Clusters. Bauen: python tools/build_lessons.py C1-K16
+lessons:
+- id: L32
+  block: 0
+  title: 'Subjuntivo-Feinheiten: Relativsätze, aunque, el hecho de que'
+  emoji: 🎯
+  can: Ich kann mit dem Modus Nuancen ausdrücken – zwischen Bekanntem und Gesuchtem, Tatsache und Einräumung.
+  parrot:
+  - Buscamos a alguien que hable alemán. | Wir suchen jemanden, der Deutsch spricht.
+  - Aunque sea caro, lo firmo. | Auch wenn es teuer sein sollte, unterschreibe ich.
+  - El hecho de que no conteste me preocupa. | Dass er nicht antwortet, beunruhigt mich.
+  merk:
+    f: 'Relativsatz: bekannt → Indikativ, gesucht/unbekannt → Subjuntivo · aunque + Ind. = obwohl, aunque + Subj.
+      = selbst wenn'
+    b: 'Der Modus sagt, wie der Sprecher zur Aussage steht: geprüft (Indikativ) oder offen, gewollt, eingeräumt
+      (Subjuntivo).'
+  words:
+  - remuneracion
+  - sueldo_base
+  - complemento
+  - antiguedad
+  - incentivo
+  - retribucion_en_especie
+  - contrato_temporal
+  - conciliacion
+  - promocion_interna
+  - formacion_continua
+  - evaluacion_desempeno
+  - propuesta_economica
+  - cualificacion
+  - condicion_laboral
+  - bajo_la_condicion
+  - dado_el_caso
+  - sin_perjuicio_de
+  - reivindicacion
+  - peticion
+  - negociacion_colectiva
+  theory: |
+    **1. Relativsätze:** Gibt es das Bezugswort sicher (bekannt)? → Indikativ. Wird es gesucht, gibt es es vielleicht nicht? → Subjuntivo.
+
+    | Indikativ | Subjuntivo |
+    |---|---|
+    | Tengo un compañero que **habla** alemán. | Busco a alguien que **hable** alemán. |
+    | Hay una oferta que **incluye** formación. | ¿Hay alguna oferta que **incluya** formación? |
+    | — | No hay nadie que **sepa** la respuesta. |
+
+    **2. aunque:** + Indikativ = *obwohl* (Tatsache) · + Subjuntivo = *auch wenn / selbst wenn* (offen oder egal).
+    *Aunque **gana** poco, está contento.* (Er verdient wenig – Tatsache.) · *Aunque **gane** poco, aceptará.* (Egal, wie viel er verdient.)
+
+    **3. el hecho de que / que am Satzanfang:** fast immer Subjuntivo, weil die Aussage bewertet wird: *El hecho de que no **haya** respondido es significativo.* · *Que **ganes** más no significa que trabajes menos.*
+
+    **4. Formeln der Einräumung:** *por mucho que* + Subj. · *diga lo que diga* · *pase lo que pase* · *sea como sea*.
+
+    > **Kontrast zum Deutschen:** „Auch wenn es teuer *ist*“ – Deutsch unterscheidet „obwohl“ und „auch wenn“ über die Konjunktion. Spanisch nimmt dasselbe *aunque* und unterscheidet über den Modus. Wer immer Indikativ nimmt, behauptet ungewollt Tatsachen.
+  notice:
+    text: Buscamos a una persona que tenga experiencia en negociación colectiva y que domine el inglés. Ofrecemos
+      un sueldo base que incluye complementos por antigüedad. Aunque la oferta sea temporal, existe la posibilidad
+      de promoción.
+    targets:
+    - tenga
+    - domine
+    - incluye
+    - sea
+    q:
+      q: Warum „incluye“ (Indikativ), aber „tenga“ (Subjuntivo)?
+      o:
+      - Das Gehalt gibt es sicher, die Person wird gesucht.
+      - Weil incluir unregelmäßig ist.
+      - Weil der zweite Satz Vergangenheit ist.
+      a: 0
+      why: bekannt → Indikativ, gesucht → Subjuntivo.
+  choice:
+  - s: Necesitamos un contrato que ___ la conciliación.
+    q: Welche Form passt?
+    o:
+    - facilite
+    - facilita
+    a: 0
+    code: TEM
+    why: gesucht, noch nicht vorhanden → Subjuntivo.
+  - s: Tengo un contrato que ___ teletrabajo.
+    q: Welche Form passt?
+    o:
+    - permite
+    - permita
+    a: 0
+    code: TEM
+    why: vorhanden → Indikativ.
+  - s: Aunque ___ poco, acepto el puesto.
+    q: Bedeutung „selbst wenn ich wenig verdienen sollte“
+    o:
+    - gane
+    - gano
+    a: 0
+    code: TEM
+    why: aunque + Subj. = selbst wenn.
+  - s: El hecho de que no ___ incentivos afecta a la plantilla.
+    q: Welche Form passt?
+    o:
+    - haya
+    - hay
+    a: 0
+    code: TEM
+    why: el hecho de que → Subjuntivo.
+  - s: No hay nadie que ___ más antigüedad que ella.
+    q: Welche Form passt?
+    o:
+    - tenga
+    - tiene
+    a: 0
+    code: TEM
+    why: Verneintes Bezugswort → Subjuntivo.
+  type:
+  - s: Busco un puesto que ___ formación continua. (ofrecer)
+    h: Subjuntivo
+    a:
+    - ofrezca
+    code: ORT
+    rule: ofrezco → ofrezca.
+  - s: Aunque ___ cansada, terminó el informe. (estar, Tatsache)
+    h: Indikativ
+    a:
+    - estaba
+    code: TEM
+    rule: obwohl (Tatsache) → Indikativ.
+  - s: Por mucho que ___, no me convencerás. (insistir, tú)
+    h: Subjuntivo
+    a:
+    - insistas
+    code: TEM
+    rule: por mucho que → Subjuntivo.
+  - s: Pase lo que ___, firmaremos el acuerdo.
+    h: Formel
+    a:
+    - pase
+    code: LEX
+    rule: pase lo que pase.
+  - s: ¿Conoces a alguien que ___ en esa empresa? (trabajar)
+    h: Subjuntivo
+    a:
+    - trabaje
+    code: TEM
+    rule: unbekannt, gesucht → Subjuntivo.
+  mixed:
+  - s: Me dijeron que la propuesta ___ aceptada.
+    o:
+    - había sido
+    - haya sido
+    a: 0
+    code: TEM
+    why: Bericht → Indikativ.
+  - s: Si me ___ un aumento, me quedaría.
+    o:
+    - dieran
+    - darían
+    a: 0
+    code: TEM
+    why: si + Subj. imperfecto.
+  - s: La empresa busca a alguien que ___ liderar el equipo.
+    o:
+    - sepa
+    - sabe
+    a: 0
+    code: TEM
+    why: gesucht → Subj.
+  - s: Le agradecería que ___ mi petición.
+    o:
+    - considerara
+    - considera
+    a: 0
+    code: TEM
+    why: agradecería que → Subj.
+  - s: Que ganes más no significa que ___ menos.
+    o:
+    - trabajes
+    - trabajas
+    a: 0
+    code: TEM
+    why: no significa que → Subjuntivo.
+  read:
+    title: La negociación
+    text: Laia lleva diez años en la empresa y quiere negociar de nuevo su remuneración. Busca un acuerdo que reconozca
+      su antigüedad y que facilite la conciliación. La empresa le ofrece un complemento que, aunque es pequeño,
+      se pagaría desde enero. Laia responde que, aunque le ofrezcan más dinero, no renunciará al teletrabajo. El
+      hecho de que la empresa haya aceptado negociar ya le parece un buen comienzo.
+    q:
+    - q: ¿Qué busca Laia?
+      o:
+      - un acuerdo que reconozca su antigüedad y facilite la conciliación
+      - un puesto en otra empresa
+      - solo más vacaciones
+      a: 0
+    - q: ¿Cómo es el complemento que ofrece la empresa?
+      o:
+      - pequeño
+      - muy alto
+      - temporal
+      a: 0
+    - q: ¿A qué no quiere renunciar Laia?
+      o:
+      - al teletrabajo
+      - al complemento
+      - a la promoción
+      a: 0
+  write:
+    prompt: 'Formuliere in 6 Sätzen, was du dir von einer neuen Stelle wünschst: mindestens zwei Relativsätze mit
+      Subjuntivo, einmal aunque + Subjuntivo und einmal el hecho de que.'
+    minSent: 6
+    req:
+    - label: Relativsatz mit Subj.
+      re: \bque \w+(e|es|en|a|as|an)\b
+      min: 2
+    - label: aunque
+      re: \baunque\b
+    - label: el hecho de que
+      re: \bel hecho de que\b
+    model: Busco un puesto que tenga horario flexible. Necesito una empresa que valore la formación continua. Quiero
+      un equipo que trabaje con transparencia. Aunque el sueldo sea algo más bajo, aceptaría si hay teletrabajo.
+      El hecho de que la empresa ofrezca conciliación es decisivo para mí. Por mucho que me ofrezcan, no quiero
+      un contrato temporal.
+    codes:
+    - TEM
+    - ORT
+    - LEX
+  srs:
+  - p: Wir suchen jemanden, der Deutsch spricht. → ?
+    a:
+    - buscamos a alguien que hable alemán
+    code: TEM
+  - p: Selbst wenn es teuer sein sollte, … → ?
+    a:
+    - aunque sea caro
+    - aunque sea caro,
+    code: TEM
+  - p: Obwohl es teuer ist, … (Tatsache) → ?
+    a:
+    - aunque es caro
+    - aunque es caro,
+    code: TEM
+  - p: Dass er nicht antwortet, beunruhigt mich. → ?
+    a:
+    - el hecho de que no conteste me preocupa
+    - que no conteste me preocupa
+    code: TEM
+  - vars:
+    - - Busco un piso que ___ terraza. (tener)
+      - tenga
+    - - Tengo un piso que ___ terraza. (tener)
+      - tiene
+    - - Aunque ___, iré. (llover, selbst wenn)
+      - llueva
+    - - No hay nadie que lo ___. (saber)
+      - sepa
+    code: TEM
+  fast:
+  - - Busco a alguien que ___ (saber)
+    - - sepa
+      - sabe
+    - 0
+  - - Tengo un amigo que ___ (saber)
+    - - sabe
+      - sepa
+    - 0
+  - - aunque + Tatsache → ?
+    - - Indikativ
+      - Subjuntivo
+    - 0
+  - - pase lo que ___
+    - - pase
+      - pasa
+    - 0
+  names:
+  - Laia
+- id: L33
+  block: 1
+  title: 'Diskurs und Kohäsion: präsentieren und protokollieren'
+  emoji: 🧵
+  can: Ich kann einen längeren Vortrag oder ein Protokoll so gliedern, dass man mir mühelos folgt.
+  parrot:
+  - En primer lugar, me gustaría presentar los datos. | Zunächst möchte ich die Daten vorstellen.
+  - Cabe destacar que las ventas han subido. | Hervorzuheben ist, dass der Umsatz gestiegen ist.
+  - Para terminar, quisiera agradecerles su atención. | Abschließend möchte ich mich für Ihre Aufmerksamkeit bedanken.
+  merk:
+    f: 'Ordnen: en primer lugar, a continuación, por último · Betonen: cabe destacar, conviene subrayar · Rückverweis:
+      dicho/a, el cual, lo anterior'
+    b: 'Kohäsion heißt: Jeder Satz knüpft an den vorigen an – mit Verweiswörtern statt Wiederholungen.'
+  words:
+  - introduccion
+  - exposicion
+  - esquema
+  - apartado_pres
+  - recapitulacion
+  - destacar_que
+  - cabe_destacar
+  - cabe_mencionar
+  - subrayar_que
+  - cabe_senalar
+  - a_continuacion
+  - al_igual_que
+  - no_solo_sino_tambien
+  - propuesta_de_acuerdo
+  - deliberacion
+  - por_unanimidad
+  - por_mayoria
+  - dar_por_terminada
+  - se_hace_constar
+  - queda_aprobado
+  - se_somete_a_votacion
+  - crecimiento
+  - fluctuacion
+  - agradecer_la_atencion
+  - sintetizar
+  - enfoque
+  - planteamiento
+  - observacion
+  theory: |
+    **Gliedern:** Ein Vortrag führt den Zuhörer.
+
+    | Funktion | Ausdrücke |
+    |---|---|
+    | Einstieg | En esta presentación voy a… · El objetivo de hoy es… |
+    | Ordnen | En primer lugar · En segundo lugar · A continuación · Por último |
+    | Betonen | Cabe destacar que… · Conviene subrayar que… · Lo más relevante es… |
+    | Beispiel | Por ejemplo · Es el caso de… · Así, … |
+    | Umformulieren | Es decir · O sea · Dicho de otro modo |
+    | Zusammenfassen | En resumen · En definitiva · Para terminar · A modo de conclusión |
+
+    **Rückverweis statt Wiederholung:** *dicho informe* (der genannte Bericht) · *el cual / la cual / lo cual* (was) · *este último* (letzterer) · *lo anterior* (das Vorige).
+    *Las ventas subieron un 8 %, **lo cual** supera lo previsto.*
+
+    **Protokollsprache:** unpersönlich und im Indefinido oder Präsens: *Se aprueba por unanimidad…* · *Se hace constar que…* · *Se da por terminada la reunión a las 19:00.*
+
+    > **Kontrast zum Deutschen:** Deutsche Vorträge kommen schnell zur Sache. Spanische Vorträge nehmen sich mehr Zeit für Rahmen und Übergänge – *a continuación*, *dicho esto* – und das wirkt dort nicht umständlich, sondern höflich. Ohne Übergänge klingt man schroff.
+  notice:
+    text: En primer lugar, presentaré los resultados del trimestre. A continuación, analizaremos las fluctuaciones
+      del mercado. Cabe destacar que el crecimiento ha sido del ocho por ciento, lo cual supera lo previsto. Por
+      último, propondré un nuevo enfoque.
+    targets:
+    - primer
+    - continuación
+    - destacar
+    - cual
+    - último
+    q:
+      q: Worauf bezieht sich „lo cual“?
+      o:
+      - auf den ganzen vorigen Satzteil (Wachstum von 8 %)
+      - auf das Quartal
+      - auf den Markt
+      a: 0
+      why: lo cual nimmt eine ganze Aussage auf.
+  choice:
+  - s: ___, me gustaría agradecerles su atención.
+    q: Was passt am Ende eines Vortrags?
+    o:
+    - Para terminar
+    - En primer lugar
+    - A continuación
+    a: 0
+    code: LEX
+    why: para terminar = abschließend.
+  - s: Las ventas bajaron, ___ preocupa a la dirección.
+    q: Was passt?
+    o:
+    - lo cual
+    - la cual
+    - el cual
+    a: 0
+    code: PRO
+    why: Bezug auf eine ganze Aussage → lo cual.
+  - s: Se aprueba la propuesta por unanimidad.
+    q: Wo steht dieser Satz typischerweise?
+    o:
+    - im Protokoll
+    - im Liebesbrief
+    - in einer Nachricht an Freunde
+    a: 0
+    code: REG
+    why: 'Protokollsprache: unpersönlich mit se.'
+  - s: No solo hemos crecido, ___ también hemos reducido gastos.
+    q: Welches Wort passt?
+    o:
+    - sino
+    - pero
+    - si no
+    a: 0
+    code: LEX
+    why: no solo … sino también.
+  - s: Dicho informe fue presentado ayer.
+    q: Was heißt „dicho informe“?
+    o:
+    - der genannte Bericht
+    - ein Bericht
+    - der Bericht sagt
+    a: 0
+    code: LEX
+    why: dicho/a = der/die genannte.
+  type:
+  - s: En primer ___, presentaré los datos.
+    h: zuerst
+    a:
+    - lugar
+    code: LEX
+    rule: en primer lugar.
+  - s: A ___, veremos los gráficos.
+    h: anschließend
+    a:
+    - continuación
+    code: LEX
+    rule: a continuación.
+    accent: continuación
+  - s: Cabe ___ que el proyecto terminó a tiempo.
+    h: hervorzuheben
+    a:
+    - destacar
+    code: LEX
+    rule: cabe destacar que.
+  - s: La reunión se dio por ___ a las siete.
+    h: beendet
+    a:
+    - terminada
+    code: GEN
+    rule: dar por terminada.
+  - s: Los gastos subieron, ___ cual no estaba previsto.
+    h: was
+    a:
+    - lo
+    code: PRO
+    rule: lo cual.
+  mixed:
+  - s: Se ___ a votación la propuesta.
+    o:
+    - somete
+    - someten
+    a: 0
+    code: PER
+    why: la propuesta → Singular.
+  - s: ___ informe fue aprobado por mayoría.
+    o:
+    - Dicho
+    - Dicha
+    a: 0
+    code: GEN
+    why: el informe → dicho.
+  - s: Es decir, ___ que cambiar el enfoque.
+    o:
+    - tenemos
+    - tengamos
+    a: 0
+    code: TEM
+    why: Aussage → Indikativ.
+  - s: Propongo que ___ el presupuesto.
+    o:
+    - revisemos
+    - revisamos
+    a: 0
+    code: TEM
+    why: proponer que → Subjuntivo.
+  - s: Las ventas fueron mejores ___ esperábamos.
+    o:
+    - de lo que
+    - que
+    a: 0
+    code: LEX
+    why: Vergleich mit Nebensatz → de lo que.
+  read:
+    title: Acta de la reunión
+    text: 'Acta de la reunión del equipo de ventas, 14 de octubre. Asisten seis personas. En primer lugar, la directora
+      presenta los resultados del trimestre: las ventas han crecido un seis por ciento, lo cual supera el objetivo.
+      A continuación se debate la propuesta de un nuevo horario. Cabe señalar que dos personas expresan dudas. Se
+      somete a votación y queda aprobada por mayoría. Se hace constar que la próxima reunión será el 4 de noviembre.
+      Se da por terminada la reunión a las 18:30.'
+    q:
+    - q: ¿Cuánto han crecido las ventas?
+      o:
+      - un seis por ciento
+      - un ocho por ciento
+      - no han crecido
+      a: 0
+    - q: ¿Cómo se aprueba la propuesta del horario?
+      o:
+      - por mayoría
+      - por unanimidad
+      - no se aprueba
+      a: 0
+    - q: ¿Qué expresa la frase „se hace constar que“?
+      o:
+      - que algo queda registrado en el acta
+      - que alguien no está de acuerdo
+      - que la reunión empieza
+      a: 0
+  write:
+    prompt: 'Schreib den Anfang und das Ende einer kurzen Präsentation (8 Sätze) über ein Projekt: Einstieg, Gliederung
+      mit drei Ordnungswörtern, eine Betonung mit cabe destacar und ein Schluss mit Dank.'
+    minSent: 8
+    req:
+    - label: Gliederung
+      re: \b(en primer lugar|en segundo lugar|a continuación|por último)\b
+      min: 3
+    - label: Betonung
+      re: \b(cabe destacar|conviene subrayar|cabe señalar|cabe mencionar)\b
+    - label: Rückverweis
+      re: \b(lo cual|la cual|el cual|dicho|dicha|este último|esta última)\b
+    - label: Schluss
+      re: \b(para terminar|en resumen|en definitiva|a modo de conclusión)\b
+    model: Buenos días a todos. En esta presentación voy a hablar del proyecto de formación continua. En primer
+      lugar, explicaré el planteamiento. En segundo lugar, presentaré los resultados. A continuación, analizaremos
+      los costes. Cabe destacar que la participación ha sido muy alta, lo cual nos anima a seguir. Por último, propondré
+      un nuevo enfoque. Para terminar, quisiera agradecerles su atención.
+    codes:
+    - LEX
+    - REG
+    - PRO
+  srs:
+  - p: Zunächst … → ?
+    a:
+    - en primer lugar
+    code: LEX
+  - p: Hervorzuheben ist, dass … → ?
+    a:
+    - cabe destacar que
+    code: LEX
+  - p: …, was das Ziel übertrifft. → ?
+    a:
+    - lo cual supera el objetivo
+    - ', lo cual supera el objetivo'
+    code: PRO
+  - p: Die Sitzung wird geschlossen. (Protokoll) → ?
+    a:
+    - se da por terminada la reunión
+    code: REG
+  - vars:
+    - - En primer ___
+      - lugar
+    - - A ___ (anschließend)
+      - continuación
+    - - Cabe ___ que… (betonen)
+      - destacar
+    - - ___ cual (Bezug auf Aussage)
+      - lo
+    code: LEX
+  fast:
+  - - anschließend → ?
+    - - a continuación
+      - en primer lugar
+    - 0
+  - - zuletzt → ?
+    - - por último
+      - cabe destacar
+    - 0
+  - - Bezug auf ganze Aussage → ?
+    - - lo cual
+      - el cual
+    - 0
+  - - 'Protokoll: ___ aprueba'
+    - - Se
+      - Le
+    - 0

@@ -167,7 +167,8 @@ def test_simulation_runs_real_planner_and_changes_nothing(client, user):
     assert len(rows) == 21 and [x["day"] for x in rows] == list(range(1, 22))
     assert all(x["rest"] for x in rows if x["day"] % 7 == 0)
     learned = [x for x in rows if x.get("kind") == "lesson"]
-    assert learned and learned[0]["lesson"] == "L04"  # nächste offene Lektion nach L01–L03
+    nxt = next(L["id"] for L in catalog.lessons() if L["id"] not in ("L01", "L02", "L03"))
+    assert learned and learned[0]["lesson"] == nxt  # nächste offene Lektion nach L01–L03 (Kursreihenfolge)
     assert set(sim["memory"]) == {"neu", "waechst", "sitzt", "fest", "total"}
     assert snapshot(user) == before
 

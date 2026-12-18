@@ -1,0 +1,577 @@
+# Lektionen dieses Clusters. Bauen: python tools/build_lessons.py A2-K5
+lessons:
+- id: L09
+  block: 0
+  title: 'Indefinido: Was gestern passiert ist'
+  emoji: 📅
+  can: Ich kann erzählen, was ich gestern oder letztes Wochenende gemacht habe.
+  parrot:
+  - Ayer visité a mi abuela. | Gestern habe ich meine Oma besucht.
+  - El sábado fuimos al cine. | Am Samstag sind wir ins Kino gegangen.
+  - Anoche no hice nada. | Gestern Abend habe ich nichts gemacht.
+  merk:
+    f: '-ar: é · aste · ó · amos · asteis · aron  ·  -er/-ir: í · iste · ió · imos · isteis · ieron'
+    b: 'Abgeschlossen und vorbei – ayer, anoche, el sábado: dann Indefinido. ser und ir teilen sich fui, fue, fueron.'
+  words:
+  - ayer
+  - anoche
+  - anteayer
+  - semana_pasada
+  - ano_pasado
+  - pasado
+  - primero_adv
+  - al_final
+  - de_repente
+  - por_fin
+  - pelicula
+  - cine
+  - concierto
+  - fiesta
+  - restaurante
+  - paseo
+  - mar
+  - visitar
+  - pasar
+  - conocer
+  - nadar
+  - jugar
+  - correr
+  - ganar
+  - partido
+  - equipo
+  - divertirse
+  - pasarlo_bien
+  - encontrarse_con
+  - quedarse_en_casa
+  - dar_un_paseo
+  - hacer_deporte
+  theory: |
+    **Das *pretérito indefinido* erzählt, was zu einem abgeschlossenen Zeitpunkt passiert ist:** ayer, anoche, el sábado, la semana pasada, el año pasado, en 2020.
+
+    | | -ar (visitar) | -er (comer) | -ir (salir) |
+    |---|---|---|---|
+    | yo | visit**é** | com**í** | sal**í** |
+    | tú | visit**aste** | com**iste** | sal**iste** |
+    | él / ella | visit**ó** | com**ió** | sal**ió** |
+    | nosotros | visit**amos** | com**imos** | sal**imos** |
+    | vosotros | visit**asteis** | com**isteis** | sal**isteis** |
+    | ellos | visit**aron** | com**ieron** | sal**ieron** |
+
+    **Akzent zählt:** visit**o** = ich besuche · visit**ó** = er besuchte. Bei -ar und -ir ist die wir-Form gleich wie im Präsens: *visitamos* – der Zeitausdruck entscheidet.
+
+    **Die wichtigsten Unregelmäßigen:** ser / ir → fui, fuiste, fue, fuimos, fuisteis, fueron · hacer → hice, hizo · tener → tuve · estar → estuve · poder → pude · ver → vi, vio.
+
+    **Erzählen:** primero … después … de repente … al final / por fin.
+
+    > **Kontrast zum Deutschen:** Im Gespräch sagt man auf Deutsch meist „Ich *habe* gestern … *gemacht*“. Spanisch nimmt für *ayer* nicht das Perfecto, sondern das Indefinido: *Ayer **comí** paella* – nicht *he comido*.
+  notice:
+    text: El sábado pasado fui a la playa con mis amigos. Primero nadamos en el mar y después comimos en un restaurante.
+      Por la noche vimos una película en el cine. Lo pasamos muy bien.
+    targets:
+    - fui
+    - nadamos
+    - comimos
+    - vimos
+    - pasamos
+    q:
+      q: Warum steht hier Indefinido?
+      o:
+      - 'Abgeschlossen: el sábado pasado'
+      - Es passiert gerade
+      - Es passiert immer
+      a: 0
+      why: Ein vorbeiger Zeitpunkt (el sábado pasado) → Indefinido.
+  choice:
+  - s: Ayer visitó a su abuela.
+    q: Wer hat die Oma besucht?
+    o:
+    - ich
+    - er / sie
+    - wir
+    a: 1
+    code: PER
+    why: visitó mit Akzent → er / sie.
+  - s: Anoche fuimos al cine.
+    q: Was heißt „fuimos“ hier?
+    o:
+    - wir gingen
+    - wir waren
+    - wir gehen
+    a: 0
+    code: LEX
+    why: 'fuimos + a (al cine) → ir: wir gingen.'
+  - s: El año pasado fui profesor.
+    q: Was heißt „fui“ hier?
+    o:
+    - ich ging
+    - ich war
+    a: 1
+    code: LEX
+    why: 'Ohne Ziel mit a: ser → ich war.'
+  - s: Hablo con Ana. / Habló con Ana.
+    q: Welcher Satz ist Vergangenheit?
+    o:
+    - der erste
+    - der zweite
+    a: 1
+    code: ORT
+    why: habló mit Akzent = er sprach.
+  - s: ¿Qué hiciste el domingo?
+    q: Wer wird gefragt?
+    o:
+    - du
+    - er
+    - ihr
+    a: 0
+    code: PER
+    why: hiciste → tú.
+  type:
+  - s: Ayer ___ con mi madre. (yo)
+    h: hablar
+    a:
+    - hablé
+    code: PER
+    rule: yo, -ar → -é.
+    accent: hablé
+  - s: El sábado ___ al cine. (nosotros)
+    h: ir
+    a:
+    - fuimos
+    code: PER
+    rule: ir → fuimos.
+  - s: ¿Qué ___ anoche? (tú)
+    h: hacer
+    a:
+    - hiciste
+    code: PER
+    rule: hacer → hiciste.
+  - s: Mi hermano ___ el partido.
+    h: ganar
+    a:
+    - ganó
+    code: PER
+    rule: él, -ar → -ó.
+    accent: ganó
+  - s: Mis amigos ___ en un restaurante.
+    h: comer
+    a:
+    - comieron
+    code: PER
+    rule: ellos, -er → -ieron.
+  mixed:
+  - s: Ayer ___ en casa.
+    o:
+    - me quedé
+    - me he quedado
+    a: 0
+    code: TEM
+    why: ayer → Indefinido.
+  - s: Hoy ___ mucho.
+    o:
+    - he trabajado
+    - trabajé
+    a: 0
+    code: TEM
+    why: hoy → Perfecto.
+  - s: La fiesta ___ el sábado en casa de Marta.
+    o:
+    - fue
+    - estuvo
+    a: 0
+    code: SE
+    why: 'Ein Ereignis findet statt → ser: fue.'
+  - s: El concierto ___ en el centro.
+    o:
+    - fue
+    - fui
+    a: 0
+    code: PER
+    why: 'el concierto → 3. Person: fue.'
+  - s: Nos ___ los conciertos.
+    o:
+    - gusta
+    - gustan
+    a: 1
+    code: PER
+    why: los conciertos = Plural.
+  read:
+    title: El fin de semana de Pablo
+    text: Soy Pablo. El viernes por la noche me encontré con Marta en un bar. El sábado por la mañana dimos un paseo
+      por la playa y después jugamos al fútbol con unos amigos. Mi equipo ganó. Por la tarde Marta se quedó en casa,
+      pero yo fui a un concierto. El domingo no hice nada. Lo pasé muy bien.
+    q:
+    - q: ¿Qué hicieron el sábado por la mañana?
+      o:
+      - Dieron un paseo y jugaron al fútbol.
+      - Fueron al cine.
+      - Se quedaron en casa.
+      a: 0
+    - q: ¿Quién fue al concierto?
+      o:
+      - Marta
+      - Pablo
+      - los dos
+      a: 1
+    - q: ¿Qué hizo Pablo el domingo?
+      o:
+      - nada
+      - deporte
+      - un paseo
+      a: 0
+  write:
+    prompt: 'Erzähl von deinem letzten Wochenende: 5–6 Sätze im Indefinido mit primero, después und al final.'
+    minSent: 5
+    req:
+    - label: Indefinido -ar (-é / -ó / -amos)
+      re: \b\w+(é|ó)\b
+    - label: primero
+      re: \bprimero\b
+    - label: después
+      re: \bdespu[eé]s\b
+    - label: al final
+      re: \bal final\b
+    model: El sábado pasado me levanté tarde. Primero desayuné en casa. Después visité a mis padres y comí con ellos.
+      Por la tarde di un paseo por el parque. Al final vi una película. Lo pasé muy bien.
+    codes:
+    - PER
+    - TEM
+    - ORT
+    - SE
+  srs:
+  - p: Gestern habe ich mit Ana gesprochen. → ?
+    a:
+    - ayer hablé con ana
+    code: TEM
+    accent: ayer hablé con Ana
+  - p: Am Samstag sind wir ins Kino gegangen. → ?
+    a:
+    - el sábado fuimos al cine
+    code: PER
+  - p: Was hast du gestern Abend gemacht? → ?
+    a:
+    - ¿qué hiciste anoche?
+    code: PER
+  - p: Es war eine tolle Party. → ?
+    a:
+    - fue una fiesta genial
+    - la fiesta fue genial
+    code: SE
+  - vars:
+    - - Ayer ___ en casa. (yo, quedarse)
+      - me quedé
+    - - Mi equipo ___ el partido. (ganar)
+      - ganó
+    - - Anoche ___ al cine. (nosotros, ir)
+      - fuimos
+    - - ¿Qué ___ el sábado? (tú, hacer)
+      - hiciste
+    code: PER
+  fast:
+  - - Ayer ___ al cine. (yo)
+    - - fui
+      - fue
+    - 0
+  - - Ella ___ mucho. (bailar)
+    - - bailó
+      - bailo
+    - 0
+  - - Ellos ___ paella. (comer)
+    - - comieron
+      - comimos
+    - 0
+  - - ¿Qué ___ tú? (hacer)
+    - - hiciste
+      - hizo
+    - 0
+  names:
+  - Marta
+  - Pablo
+- id: L10
+  block: 1
+  title: Hoy oder ayer? Perfecto und Indefinido
+  emoji: ⚖️
+  can: Ich kann richtig wählen, ob ich etwas mit „he hecho“ oder mit „hice“ erzähle.
+  parrot:
+  - Este verano he viajado mucho. | Diesen Sommer bin ich viel gereist.
+  - El verano pasado viajé a Italia. | Letzten Sommer bin ich nach Italien gereist.
+  - ¿Has estado alguna vez en Sevilla? | Warst du schon mal in Sevilla?
+  merk:
+    f: Zeitraum läuft noch (hoy, esta semana, alguna vez) → Perfecto · abgeschlossen (ayer, el lunes, en 2019) →
+      Indefinido
+    b: Ist der Rahmen noch offen? Dann ‚he …‘. Ist er zu? Dann ‚-é / -í‘.
+  words:
+  - viaje
+  - viajar
+  - vacaciones
+  - verano
+  - invierno
+  - primavera
+  - otono
+  - hace_tiempo
+  - excursion
+  - montana
+  - rio
+  - lago
+  - pueblo
+  - isla
+  - naturaleza
+  - sacar_fotos
+  - cansarse
+  - perderse
+  - tren
+  - billete
+  - retraso
+  - perder
+  - tardar
+  - durar
+  - ultimo
+  - proximo
+  - genial
+  - horrible
+  - aburrido
+  - increible
+  - estupendo
+  - recordar
+  - olvidar
+  - contar
+  theory: |
+    **Beide Zeiten erzählen Vergangenes. Entscheidend ist der Zeitrahmen, in den der Sprecher es stellt.**
+
+    | Perfecto (he viajado) | Indefinido (viajé) |
+    |---|---|
+    | hoy, esta mañana, esta semana, este verano, este año | ayer, anoche, el lunes, la semana pasada, el verano pasado |
+    | ya, todavía no, alguna vez, nunca | hace dos años, en 2019, aquel día |
+    | Rahmen ist **noch offen** | Rahmen ist **abgeschlossen** |
+
+    **Erfahrung ohne Zeitpunkt:** *¿Has estado alguna vez en Cuba?* – *Sí, he estado dos veces.* Sobald ein Zeitpunkt dazukommt, wechselt die Zeit: *Estuve allí en 2018.*
+
+    **hace + Zeitraum = vor:** *Hace tres años viajé a México.* (vor drei Jahren)
+
+    > **Kontrast zum Deutschen:** Deutsch sagt beides mit „habe … gemacht“. *Ich habe gestern Paella gegessen* und *Ich habe heute Paella gegessen* klingen gleich – im Spanischen nicht: *Ayer **comí** paella* · *Hoy **he comido** paella*. In Teilen Lateinamerikas und im Norden Spaniens hört man auch für heute das Indefinido; die App folgt dem Standard aus Zentralspanien.
+  notice:
+    text: Este año he viajado mucho. En marzo fui a Sevilla y en julio pasé dos semanas en la montaña. Hoy he recibido
+      una foto de aquel viaje. ¿Has estado alguna vez en Asturias?
+    targets:
+    - he
+    - viajado
+    - fui
+    - pasé
+    - recibido
+    - has
+    - estado
+    q:
+      q: Warum „fui“, obwohl „este año“ im ersten Satz steht?
+      o:
+      - en marzo ist ein abgeschlossener Zeitpunkt
+      - fui ist immer richtig
+      - nach „y“ kommt Indefinido
+      a: 0
+      why: Der Zeitpunkt en marzo ist zu – auch wenn das Jahr noch läuft.
+  choice:
+  - s: Esta semana ___ mucho.
+    q: Welche Form passt?
+    o:
+    - he trabajado
+    - trabajé
+    a: 0
+    code: TEM
+    why: esta semana läuft noch → Perfecto.
+  - s: La semana pasada ___ mucho.
+    q: Welche Form passt?
+    o:
+    - he trabajado
+    - trabajé
+    a: 1
+    code: TEM
+    why: la semana pasada ist vorbei → Indefinido.
+  - s: ¿___ alguna vez en Cuba?
+    q: Welche Form passt?
+    o:
+    - Has estado
+    - Estuviste
+    a: 0
+    code: TEM
+    why: alguna vez, ohne Zeitpunkt → Perfecto.
+  - s: Hace dos años ___ a Italia.
+    q: Welche Form passt?
+    o:
+    - viajé
+    - he viajado
+    a: 0
+    code: TEM
+    why: hace + Zeitraum ist ein Zeitpunkt → Indefinido.
+  - s: Hace dos años viajé a Italia.
+    q: Was heißt „hace dos años“?
+    o:
+    - vor zwei Jahren
+    - seit zwei Jahren
+    - in zwei Jahren
+    a: 0
+    code: LEX
+    why: hace + Zeitraum = vor.
+  type:
+  - s: Hoy ___ en tren. (yo, viajar)
+    h: Perfecto oder Indefinido?
+    a:
+    - he viajado
+    code: TEM
+    rule: hoy → Perfecto.
+  - s: Ayer ___ el tren. (nosotros, perder)
+    h: Perfecto oder Indefinido?
+    a:
+    - perdimos
+    code: TEM
+    rule: ayer → Indefinido.
+  - s: Este verano ___ muchas fotos. (yo, hacer)
+    h: Perfecto oder Indefinido?
+    a:
+    - he hecho
+    code: TEM
+    rule: este verano → Perfecto, hacer → hecho.
+  - s: El viaje ___ seis horas. (durar)
+    h: Indefinido
+    a:
+    - duró
+    code: PER
+    rule: él, -ar → -ó.
+    accent: duró
+  - s: ¿Ya ___ el billete? (tú, comprar)
+    h: Perfecto oder Indefinido?
+    a:
+    - has comprado
+    code: TEM
+    rule: ya → Perfecto.
+  mixed:
+  - s: El verano pasado ___ a una isla.
+    o:
+    - fuimos
+    - hemos ido
+    a: 0
+    code: TEM
+    why: el verano pasado → Indefinido.
+  - s: Todavía no ___ el museo.
+    o:
+    - he visitado
+    - visité
+    a: 0
+    code: TEM
+    why: todavía no → Perfecto.
+  - s: El tren ___ con retraso.
+    o:
+    - llegó
+    - llego
+    a: 0
+    code: ORT
+    why: 'llegó mit Akzent: er kam an.'
+  - s: La excursión ___ en mayo.
+    o:
+    - fue
+    - estuvo
+    a: 0
+    code: SE
+    why: 'Ein Ereignis findet statt → ser: fue.'
+  - s: Ayer ___ en casa.
+    o:
+    - estuve
+    - estuvo
+    a: 0
+    code: PER
+    why: yo → estuve.
+  read:
+    title: Vacaciones en la montaña
+    text: 'Este año he tenido unas vacaciones increíbles. En julio viajé con mi hermana a un pueblo en la montaña.
+      El lunes nos perdimos en el bosque, pero al final encontramos el camino. Hace dos años estuvimos en una isla
+      y fue un poco aburrido. Esta vez no nos hemos aburrido nada. Todavía no he contado nada a mis padres: ¡no
+      saben que nos perdimos!'
+    q:
+    - q: ¿Cuándo viajaron al pueblo?
+      o:
+      - en julio
+      - hace dos años
+      - ayer
+      a: 0
+    - q: ¿Qué pasó el lunes?
+      o:
+      - Se perdieron.
+      - Perdieron el tren.
+      - Visitaron una isla.
+      a: 0
+    - q: ¿Qué no ha hecho todavía?
+      o:
+      - Contar el viaje a sus padres.
+      - Viajar a la isla.
+      - Hacer fotos.
+      a: 0
+  write:
+    prompt: 'Was hast du dieses Jahr schon gemacht, was letztes Jahr? 5–6 Sätze: mindestens zwei im Perfecto, zwei
+      im Indefinido und einmal „hace“.'
+    minSent: 5
+    req:
+    - label: Perfecto
+      re: \b(he|has|ha|hemos|han) \w+(ado|ido)\b
+      min: 2
+    - label: Indefinido
+      re: \b\w+(é|ó|aron|ieron|imos)\b|\b(fui|fue|fuimos|hice|tuve|estuve)\b
+      min: 2
+    - label: hace + Zeitraum
+      re: \bhace \w+ (años|meses|semanas|días)\b
+    model: Este año he viajado mucho. He visitado a mis abuelos dos veces. El año pasado no viajé. Hace tres años
+      fui a México con mi hermano. Fue un viaje increíble. Este verano he hecho muchas fotos.
+    codes:
+    - TEM
+    - PER
+    - ORT
+  srs:
+  - p: Diese Woche habe ich viel gearbeitet. → ?
+    a:
+    - esta semana he trabajado mucho
+    code: TEM
+  - p: Letzte Woche habe ich viel gearbeitet. → ?
+    a:
+    - la semana pasada trabajé mucho
+    code: TEM
+    accent: la semana pasada trabajé mucho
+  - p: Warst du schon einmal in Cuba? → ?
+    a:
+    - ¿has estado alguna vez en cuba?
+    code: TEM
+    accent: ¿has estado alguna vez en Cuba?
+  - p: Vor zwei Jahren bin ich nach Italien gereist. → ?
+    a:
+    - hace dos años viajé a italia
+    code: TEM
+    accent: hace dos años viajé a Italia
+  - vars:
+    - - Hoy ___ mucho. (yo, correr)
+      - he corrido
+    - - Ayer ___ mucho. (yo, correr)
+      - corrí
+    - - Este año ___ a Roma. (nosotros, ir)
+      - hemos ido
+    - - En 2019 ___ a Roma. (nosotros, ir)
+      - fuimos
+    code: TEM
+  fast:
+  - - Hoy ___ pronto.
+    - - me he levantado
+      - me levanté
+    - 0
+  - - Ayer ___ pronto.
+    - - me he levantado
+      - me levanté
+    - 1
+  - - Hace un año ___ a Madrid.
+    - - fui
+      - he ido
+    - 0
+  - - ¿___ alguna vez paella?
+    - - Has comido
+      - Comiste
+    - 0
+  names:
+  - Cuba
+  - Italia
+  - México
+  - Sevilla
+  - Asturias
+  - Roma

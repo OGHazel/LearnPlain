@@ -264,12 +264,54 @@
        "you": "type",
        "q": "Bedanke dich und verabschiede dich.",
        "acc": [
-        "(?<!\\w)(?:gracias)(?!\\w)"
+        "(?<!\\w)(?:gracias)(?!\\w)",
+        "(?<!\\w)(?:adios|hasta (luego|pronto|manana)|chao|nos vemos)(?!\\w)"
        ],
        "model": "¡Gracias! ¡Adiós!",
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "La lista de la compra",
+      "text": "Lista para el mercado del sábado: un kilo de tomates, medio kilo de cebollas, una docena de huevos, dos pimientos rojos y un poco de queso. Fruta: fresas y plátanos, pero no manzanas, porque tenemos muchas en casa. ¡No olvides las bolsas!",
+      "gloss": {
+       "olvides": "vergiss",
+       "olvidar": "vergessen"
+      },
+      "q": [
+       {
+        "q": "¿Cuántos huevos hay que comprar?",
+        "o": [
+         "doce",
+         "seis",
+         "dos"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Por qué no compran manzanas?",
+        "o": [
+         "Tienen muchas en casa.",
+         "Son caras.",
+         "No les gustan."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué no hay que olvidar?",
+        "o": [
+         "las bolsas",
+         "el queso",
+         "la lista"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -435,7 +477,7 @@
        "you": "type",
        "q": "Sag, dass du Größe 38 hast.",
        "acc": [
-        "(?<!\\w)(?:talla)(?!\\w)"
+        "(?<!\\w)(?:38|treinta y ocho)(?!\\w)"
        ],
        "model": "La talla treinta y ocho.",
        "hint": "die Größe = la talla"
@@ -533,7 +575,8 @@
        "you": "type",
        "q": "Sag, dass du die braune möchtest.",
        "acc": [
-        "(?<!\\w)(?:marron)(?!\\w)"
+        "(?<!\\w)(?:marron)(?!\\w)",
+        "(?<!\\w)(?:quiero|prefiero|llevo|me gusta|por favor)(?!\\w)"
        ],
        "model": "En marrón, por favor.",
        "hint": ""
@@ -556,12 +599,54 @@
        "you": "type",
        "q": "Frag, ob es sie in Größe 38 gibt.",
        "acc": [
-        "(?<!\\w)(?:talla)(?!\\w)"
+        "(?<!\\w)(?:38|treinta y ocho)(?!\\w)",
+        "(?<!\\w)(?:tiene\\w*|hay)(?!\\w)"
        ],
        "model": "¿Tiene la talla treinta y ocho?",
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Rebajas de verano",
+      "text": "¡Rebajas en la tienda Moda Sol! Camisetas y camisas con un 30 por ciento de descuento. Vestidos y faldas a 20 euros. Los zapatos y las zapatillas no tienen descuento. El probador está al fondo de la tienda. Puedes pagar con tarjeta o en efectivo.",
+      "gloss": {
+       "al fondo": "hinten",
+       "zapatos": "Schuhe"
+      },
+      "q": [
+       {
+        "q": "¿Qué tiene un 30 por ciento de descuento?",
+        "o": [
+         "camisetas y camisas",
+         "zapatos",
+         "vestidos"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuánto cuesta un vestido?",
+        "o": [
+         "20 euros",
+         "30 euros",
+         "30 por ciento menos"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Dónde está el probador?",
+        "o": [
+         "al fondo de la tienda",
+         "en la caja",
+         "en la entrada"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -816,6 +901,49 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Ofertas de la semana",
+      "text": "Supermercado Barrio. Ofertas de esta semana: leche, un euro el litro. Pan del día, 80 céntimos. Yogures, el segundo paquete gratis. Aceite de oliva, cinco euros la botella. Abrimos de lunes a sábado de nueve a nueve. Los domingos está cerrado.",
+      "gloss": {
+       "oliva": "Olive",
+       "gratis": "gratis",
+       "segundo": "zweite",
+       "abrimos": "wir öffnen"
+      },
+      "q": [
+       {
+        "q": "¿Cuánto cuesta el pan?",
+        "o": [
+         "80 céntimos",
+         "un euro",
+         "cinco euros"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué oferta hay con los yogures?",
+        "o": [
+         "el segundo paquete gratis",
+         "un euro el litro",
+         "50 por ciento"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuándo está cerrado?",
+        "o": [
+         "los domingos",
+         "los sábados",
+         "los lunes"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -1087,6 +1215,47 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Instrucciones del jarabe",
+      "text": "Jarabe para la tos. Tomar una cucharada tres veces al día, después de comer. No tomar más de una semana. No es para niños de menos de seis años. Si tiene fiebre o se siente peor, hable con su médico.",
+      "gloss": {
+       "cucharada": "Löffel (voll)",
+       "peor": "schlechter"
+      },
+      "q": [
+       {
+        "q": "¿Cuántas veces al día hay que tomarlo?",
+        "o": [
+         "tres",
+         "una",
+         "seis"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuándo hay que tomarlo?",
+        "o": [
+         "después de comer",
+         "antes de comer",
+         "por la noche"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Para quién no es?",
+        "o": [
+         "para niños de menos de seis años",
+         "para personas con tos",
+         "para mayores"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

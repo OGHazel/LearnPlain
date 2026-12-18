@@ -1,1 +1,316 @@
-{"names": ["Jonas","Ana","Pablo","Lucía","Valencia","Mercat","Madrid","Berlín","Hamburgo","García","Max"], "texts": []}
+{
+  "names": [
+    "Jonas",
+    "Ana",
+    "Pablo",
+    "Lucía",
+    "Valencia",
+    "Mercat",
+    "Madrid",
+    "Berlín",
+    "Hamburgo",
+    "García",
+    "Max",
+    "Ferrer",
+    "Clara",
+    "Vidal",
+    "Cuba",
+    "Mediterráneo",
+    "Atlántico",
+    "Gibraltar",
+    "Rojo",
+    "Europa",
+    "IVA",
+    "Agencia",
+    "Tributaria",
+    "Hacienda",
+    "Seguridad",
+    "Social"
+  ],
+  "texts": [
+    {
+      "id": "C1-K17-S55-lesen",
+      "scen": 55,
+      "kind": "read",
+      "genre": "Anwaltsschreiben",
+      "title": "Contestación al requerimiento del arrendador",
+      "es": "Estimado señor Ferrer: en nombre y representación de mi clienta, doña Clara Vidal, arrendataria de la vivienda situada en la calle Cuba, número 14, me dirijo a usted en relación con su escrito del pasado 5 de marzo, en el que le requería el pago de 2.400 euros en concepto de reparación de desperfectos y le comunicaba su intención de no devolver la fianza. Tras el estudio de la documentación aportada por ambas partes, debo comunicarle que mi clienta no está conforme con dicho requerimiento, por los motivos que expongo a continuación. En primer lugar, el inventario firmado por usted el día de la entrega de llaves recoge expresamente que la pintura de las paredes presentaba manchas y que la cocina tenía una avería en el horno. Por lo tanto, no puede atribuirse a mi clienta un daño que ya existía al inicio del arrendamiento. En segundo lugar, conforme a la normativa vigente, el desgaste derivado del uso normal de la vivienda corre a cargo del arrendador, no del arrendatario. Las pequeñas marcas en el suelo que menciona en su escrito encajan claramente en este supuesto. En tercer lugar, el presupuesto que adjunta no detalla las reparaciones ni está firmado por ningún profesional, por lo que carece de valor probatorio. En virtud de lo anterior, le requiero formalmente para que, en un plazo de diez días desde la recepción de este escrito, proceda a la devolución íntegra de la fianza, que asciende a 850 euros. En caso de no recibir respuesta en dicho plazo, mi clienta se reserva el derecho de acudir a la vía judicial y reclamar, además de la fianza, los intereses correspondientes y las costas del procedimiento. No obstante, quedo a su disposición para buscar una solución amistosa, si así lo desea, mediante una reunión o una mediación. Sin otro particular, reciba un cordial saludo. Le recuerdo, asimismo, que la ley establece un plazo de un mes desde la entrega de llaves para devolver la fianza, plazo que en este caso ya ha vencido. A partir de ese momento, la cantidad debida genera intereses legales a favor de mi clienta. Le ruego, por tanto, que tenga en cuenta esta circunstancia a la hora de valorar la conveniencia de llegar a un acuerdo antes de que el asunto llegue al juzgado.",
+      "de": "Anwaltsschreiben: Die Mieterin weist die Forderung des Vermieters (2.400 € für Schäden, Einbehalt der Kaution) zurück – die Mängel standen schon im Übergabeprotokoll, normale Abnutzung trägt der Vermieter, der Kostenvoranschlag ist nicht beweiskräftig. Sie fordert binnen zehn Tagen die volle Kaution zurück, sonst Klage; eine gütliche Einigung bleibt möglich.",
+      "gloss": {
+        "en nombre y representación de": "im Namen und Auftrag von",
+        "doña": "Frau",
+        "en relación con": "bezüglich",
+        "en concepto de": "für",
+        "intención": "Absicht",
+        "documentación": "Unterlagen",
+        "expongo": "ich darlege",
+        "expresamente": "ausdrücklich",
+        "atribuirse": "zugeschrieben werden",
+        "derivado": "herrührend",
+        "corre a cargo de": "geht zu Lasten von",
+        "marcas": "Spuren",
+        "detalla": "schlüsselt auf",
+        "carece de": "entbehrt",
+        "probatorio": "Beweis-",
+        "formalmente": "förmlich",
+        "recepción": "Erhalt",
+        "íntegra": "vollständig",
+        "asciende a": "beläuft sich auf",
+        "intereses": "Zinsen",
+        "costas": "Kosten (Verfahren)",
+        "procedimiento": "Verfahren",
+        "sin otro particular": "ohne weiteres",
+        "cordial": "herzlich",
+        "horno": "Backofen",
+        "inicio": "Beginn",
+        "en virtud de lo anterior": "aufgrund des Vorstehenden",
+        "reserva": "behält sich vor",
+        "Ferrer": "Ferrer",
+        "Clara": "Clara",
+        "Vidal": "Vidal",
+        "Cuba": "Cuba",
+        "correspondientes": "entsprechend",
+        "figuraban": "standen",
+        "inicial": "anfänglich",
+        "situada": "gelegen",
+        "establece": "legt fest",
+        "vencido": "abgelaufen",
+        "debida": "geschuldet",
+        "legales": "gesetzlich",
+        "a favor de": "zugunsten",
+        "circunstancia": "Umstand",
+        "valorar": "abwägen",
+        "conveniencia": "Zweckmäßigkeit",
+        "asunto": "Angelegenheit"
+      },
+      "questions": [
+        {
+          "q": "¿Qué pide el arrendador en su escrito?",
+          "qde": "Was fordert der Vermieter?",
+          "o": [
+            "2.400 euros por desperfectos y quedarse la fianza",
+            "subir la renta",
+            "que la inquilina se vaya"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Por qué no se puede culpar a la clienta de las manchas?",
+          "qde": "Warum kann man die Mandantin nicht für die Flecken verantwortlich machen?",
+          "o": [
+            "Ya figuraban en el inventario inicial.",
+            "Las hizo otro inquilino después.",
+            "Son muy pequeñas."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué ocurrirá si el arrendador no responde en diez días?",
+          "qde": "Was passiert, wenn der Vermieter nicht in zehn Tagen antwortet?",
+          "o": [
+            "La clienta podrá ir a juicio.",
+            "La fianza se perderá.",
+            "Se firmará un contrato nuevo."
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "C1-K17-S57-lesen",
+      "scen": 57,
+      "kind": "read",
+      "genre": "Populärwissenschaft",
+      "title": "¿Por qué el Mediterráneo se calienta más rápido que otros mares?",
+      "es": "Los científicos llevan años observando un fenómeno preocupante: el mar Mediterráneo se calienta a un ritmo superior a la media de los océanos. Las mediciones de temperatura del agua, realizadas con boyas y satélites, muestran un aumento de algo más de un grado desde los años ochenta, y los episodios de calor extremo en el agua son cada vez más frecuentes. ¿A qué se debe? La explicación tiene que ver, en primer lugar, con su geografía. El Mediterráneo es un mar casi cerrado, que solo se comunica con el océano Atlántico a través del estrecho de Gibraltar. Por eso, el agua se renueva despacio y el calor acumulado tarda en dispersarse. En segundo lugar, influyen las olas de calor atmosféricas, cada vez más intensas en el sur de Europa, que calientan la superficie del mar durante semanas. Ahora bien, conviene no confundir correlación con relación causal: que dos fenómenos ocurran a la vez no significa necesariamente que uno provoque el otro. Por ello, los equipos de investigación combinan las mediciones con modelos que permiten separar el efecto del calentamiento global de la variabilidad natural. Los resultados, publicados en revistas científicas tras una revisión por pares, apuntan en la misma dirección: la mayor parte del calentamiento se explica por la acción humana. Las consecuencias ya son visibles. Algunas especies de peces y de plantas marinas se desplazan hacia el norte o desaparecen, mientras que llegan especies invasoras desde el mar Rojo. Además, un mar más caliente aporta más humedad a la atmósfera, lo cual puede dar lugar a lluvias torrenciales en otoño, como las que han afectado a la costa mediterránea en los últimos años. Los expertos subrayan que reducir las emisiones sigue siendo la medida más eficaz, pero que, mientras tanto, hay que proteger las zonas costeras y adaptar las ciudades a un clima que ya ha cambiado. En palabras de una de las investigadoras, «el Mediterráneo es un laboratorio de lo que les espera a otros mares». Para los ciudadanos, la pregunta práctica es qué pueden hacer. Los investigadores proponen medidas concretas: consumir menos energía, apoyar la protección de las praderas marinas, que absorben carbono, y exigir a las administraciones planes de adaptación para las ciudades de la costa. También recuerdan que la ciencia avanza paso a paso y que los datos de hoy permitirán mejores predicciones mañana.",
+      "de": "Populärwissenschaft: Das Mittelmeer erwärmt sich schneller als die Ozeane, weil es fast geschlossen ist und Hitzewellen zunehmen. Studien trennen menschlichen Einfluss von natürlicher Schwankung und schreiben den Großteil dem Menschen zu. Folgen: wandernde und invasive Arten, Starkregen im Herbst.",
+      "gloss": {
+        "fenómeno": "Phänomen",
+        "preocupante": "besorgniserregend",
+        "océanos": "Ozeane",
+        "boyas": "Bojen",
+        "satélites": "Satelliten",
+        "episodios": "Ereignisse",
+        "extremo": "extrem",
+        "geografía": "Geografie",
+        "estrecho": "Meerenge",
+        "se renueva": "erneuert sich",
+        "dispersarse": "sich verteilen",
+        "atmosféricas": "atmosphärisch",
+        "intensas": "intensiv",
+        "superficie": "Oberfläche",
+        "necesariamente": "notwendigerweise",
+        "modelos": "Modelle",
+        "variabilidad": "Schwankung",
+        "revistas científicas": "Fachzeitschriften",
+        "apuntan": "weisen",
+        "peces": "Fische",
+        "marinas": "Meeres-",
+        "se desplazan": "wandern",
+        "invasoras": "invasiv",
+        "atmósfera": "Atmosphäre",
+        "torrenciales": "sintflutartig",
+        "emisiones": "Emissionen",
+        "eficaz": "wirksam",
+        "costeras": "Küsten-",
+        "adaptar": "anpassen",
+        "laboratorio": "Labor",
+        "investigadoras": "Forscherinnen",
+        "científicos": "Wissenschaftler",
+        "realizadas": "durchgeführt",
+        "mediterránea": "Mittelmeer-",
+        "Mediterráneo": "Mittelmeer",
+        "Atlántico": "Atlantik",
+        "Gibraltar": "Gibraltar",
+        "Rojo": "Rot",
+        "ochenta": "achtzig",
+        "expertos": "Experten",
+        "combinan": "kombinieren",
+        "costa": "Küste",
+        "ecuador": "Äquator",
+        "explicación": "Erklärung",
+        "fenómenos": "Phänomene",
+        "humana": "menschlich",
+        "norte": "Norden",
+        "océano": "Ozean",
+        "olas": "Wellen",
+        "sur": "Süden",
+        "visibles": "sichtbar",
+        "praderas marinas": "Seegraswiesen",
+        "absorben": "nehmen auf",
+        "carbono": "Kohlenstoff",
+        "adaptación": "Anpassung",
+        "ciencia": "Wissenschaft",
+        "avanza": "schreitet voran",
+        "predicciones": "Vorhersagen",
+        "investigadores": "Forscher",
+        "práctica": "praktisch"
+      },
+      "questions": [
+        {
+          "q": "¿Por qué se calienta más el Mediterráneo?",
+          "qde": "Warum erwärmt sich das Mittelmeer stärker?",
+          "o": [
+            "Es casi cerrado y hay olas de calor más intensas.",
+            "Tiene más sal que otros mares.",
+            "Está más cerca del ecuador."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué advierte el texto sobre correlación y causa?",
+          "qde": "Wovor warnt der Text bei Korrelation und Ursache?",
+          "o": [
+            "Que dos fenómenos ocurran a la vez no significa que uno cause el otro.",
+            "Que siempre van juntas.",
+            "Que la correlación no se puede medir."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué consecuencia se menciona?",
+          "qde": "Welche Folge wird genannt?",
+          "o": [
+            "lluvias torrenciales en otoño",
+            "más hielo en invierno",
+            "menos turistas"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "C1-K17-S58-lesen",
+      "scen": 58,
+      "kind": "read",
+      "genre": "Ratgeber Finanzen",
+      "title": "La declaración de la renta para quien trabaja por cuenta propia",
+      "es": "Cada primavera, millones de contribuyentes presentan la declaración de la renta, pero para quienes trabajan por cuenta propia el proceso exige especial atención. A diferencia del trabajador por cuenta ajena, cuya empresa practica una retención mensual sobre el salario, el autónomo debe gestionar por sí mismo buena parte de sus obligaciones fiscales a lo largo del año: los pagos fraccionados trimestrales del impuesto sobre la renta y la declaración del IVA. En la declaración anual se calcula, a partir de los ingresos y los gastos deducibles, si el contribuyente ha pagado de más o de menos. Ahí reside la clave: conocer qué gastos pueden deducirse. En general, son deducibles los gastos vinculados directamente a la actividad, como el alquiler de un local, el material, la cuota a la Seguridad Social o la amortización de un ordenador. Si se trabaja desde casa, se puede deducir una parte proporcional de los suministros, siempre que se cumplan ciertos requisitos. Los asesores fiscales insisten en la importancia de guardar todas las facturas, ya que la Agencia Tributaria puede solicitarlas hasta cuatro años después. Una deducción mal aplicada puede dar lugar a una liquidación complementaria con recargo e, incluso, a una sanción. Otro aspecto que conviene vigilar son las posibles bonificaciones: algunas comunidades autónomas ofrecen deducciones por alquiler de vivienda habitual, por nacimiento de hijos o por inversiones en empresas de nueva creación. Por último, no hay que olvidar los plazos. La campaña suele empezar en abril y terminar a finales de junio; si el resultado sale a pagar y se domicilia el pago, el plazo es algo más corto. Presentar la declaración fuera de plazo supone un recargo que aumenta con el retraso. Para muchos autónomos, la inversión en un buen asesor se recupera con creces: no solo evita errores costosos, sino que permite planificar los impuestos con antelación y tomar decisiones con mayor seguridad. Un último consejo: quienes empiezan una actividad por cuenta propia deberían informarse desde el primer día de las reducciones de cuota que ofrece la Seguridad Social a los nuevos autónomos y de las obligaciones de facturación. Muchos errores de la primera declaración se deben, simplemente, a no haber llevado una contabilidad ordenada durante el año.",
+      "de": "Finanzratgeber für Selbstständige: Sie zahlen vierteljährlich Einkommensteuer-Vorauszahlungen und Mehrwertsteuer selbst. Abzugsfähig sind betriebliche Ausgaben (Miete, Material, Sozialversicherung, Abschreibung, anteilig Nebenkosten im Homeoffice). Belege vier Jahre aufbewahren, regionale Vergünstigungen prüfen, Fristen (April bis Juni) einhalten; ein Steuerberater lohnt sich meist.",
+      "gloss": {
+        "contribuyentes": "Steuerpflichtige",
+        "proceso": "Verfahren",
+        "a diferencia de": "im Unterschied zu",
+        "practica": "nimmt vor",
+        "mensual": "monatlich",
+        "gestionar": "verwalten",
+        "por sí mismo": "selbst",
+        "a lo largo de": "über … hinweg",
+        "pagos fraccionados": "Vorauszahlungen",
+        "trimestrales": "vierteljährlich",
+        "anual": "jährlich",
+        "deducibles": "absetzbar",
+        "reside": "liegt",
+        "clave": "Schlüssel",
+        "deducirse": "abgesetzt werden",
+        "vinculados": "verbunden",
+        "actividad": "Tätigkeit",
+        "proporcional": "anteilig",
+        "asesores fiscales": "Steuerberater",
+        "aplicada": "angewandt",
+        "complementaria": "ergänzend",
+        "vigilar": "im Auge behalten",
+        "comunidades autónomas": "autonome Regionen",
+        "habitual": "ständig",
+        "nacimiento": "Geburt",
+        "inversiones": "Investitionen",
+        "creación": "Gründung",
+        "sale a pagar": "ergibt eine Nachzahlung",
+        "se domicilia": "per Lastschrift",
+        "supone": "bedeutet",
+        "con creces": "reichlich",
+        "costosos": "kostspielig",
+        "planificar": "planen",
+        "seguridad": "Sicherheit",
+        "Seguridad Social": "Sozialversicherung",
+        "Agencia Tributaria": "Finanzamt",
+        "IVA": "Mehrwertsteuer",
+        "millones": "Millionen",
+        "atención": "Aufmerksamkeit",
+        "aspecto": "Aspekt",
+        "inversión": "Investition",
+        "posibles": "möglich",
+        "liquidación": "Steuerbescheid",
+        "material": "Material",
+        "local": "Geschäftsraum",
+        "reducciones": "Ermäßigungen",
+        "facturación": "Rechnungsstellung",
+        "simplemente": "einfach",
+        "contabilidad": "Buchhaltung",
+        "ordenada": "ordentlich"
+      },
+      "questions": [
+        {
+          "q": "¿Qué diferencia hay entre el autónomo y el trabajador por cuenta ajena?",
+          "qde": "Was unterscheidet Selbstständige von Angestellten?",
+          "o": [
+            "El autónomo gestiona él mismo sus pagos fiscales.",
+            "El autónomo no paga impuestos.",
+            "El trabajador por cuenta ajena paga el IVA."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Por qué hay que guardar las facturas?",
+          "qde": "Warum soll man die Rechnungen aufbewahren?",
+          "o": [
+            "Hacienda puede pedirlas hasta cuatro años después.",
+            "Para venderlas.",
+            "Para la Seguridad Social."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué ocurre si se presenta fuera de plazo?",
+          "qde": "Was passiert bei verspäteter Abgabe?",
+          "o": [
+            "Hay un recargo que aumenta con el retraso.",
+            "No pasa nada.",
+            "Se pierde el derecho a deducciones para siempre."
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

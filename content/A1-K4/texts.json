@@ -1,1 +1,202 @@
-{"names": ["Jonas","Ana","Pablo","Lucía","Valencia","Mercat","Madrid","Berlín","Hamburgo","García","Max"], "texts": []}
+{
+  "names": [
+    "Jonas",
+    "Ana",
+    "Pablo",
+    "Lucía",
+    "Valencia",
+    "Mercat",
+    "Madrid",
+    "Berlín",
+    "Hamburgo",
+    "García",
+    "Max",
+    "Moda",
+    "Sol",
+    "Barrio"
+  ],
+  "texts": [
+    {
+      "id": "A1-K4-S3-lesen",
+      "scen": 3,
+      "kind": "read",
+      "genre": "Einkaufszettel",
+      "title": "La lista de la compra",
+      "es": "Lista para el mercado del sábado: un kilo de tomates, medio kilo de cebollas, una docena de huevos, dos pimientos rojos y un poco de queso. Fruta: fresas y plátanos, pero no manzanas, porque tenemos muchas en casa. ¡No olvides las bolsas!",
+      "de": "Liste für den Markt am Samstag: ein Kilo Tomaten, ein halbes Kilo Zwiebeln, ein Dutzend Eier, zwei rote Paprika und etwas Käse. Obst: Erdbeeren und Bananen, aber keine Äpfel, weil wir zu Hause viele haben. Vergiss die Taschen nicht!",
+      "gloss": {
+        "olvides": "vergiss",
+        "olvidar": "vergessen"
+      },
+      "questions": [
+        {
+          "q": "¿Cuántos huevos hay que comprar?",
+          "qde": "Wie viele Eier muss man kaufen?",
+          "o": [
+            "doce",
+            "seis",
+            "dos"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Por qué no compran manzanas?",
+          "qde": "Warum kaufen sie keine Äpfel?",
+          "o": [
+            "Tienen muchas en casa.",
+            "Son caras.",
+            "No les gustan."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué no hay que olvidar?",
+          "qde": "Was darf man nicht vergessen?",
+          "o": [
+            "las bolsas",
+            "el queso",
+            "la lista"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-K4-S9-lesen",
+      "scen": 9,
+      "kind": "read",
+      "genre": "Werbung",
+      "title": "Rebajas de verano",
+      "es": "¡Rebajas en la tienda Moda Sol! Camisetas y camisas con un 30 por ciento de descuento. Vestidos y faldas a 20 euros. Los zapatos y las zapatillas no tienen descuento. El probador está al fondo de la tienda. Puedes pagar con tarjeta o en efectivo.",
+      "de": "Schlussverkauf im Laden Moda Sol! T-Shirts und Hemden mit 30 Prozent Rabatt. Kleider und Röcke für 20 Euro. Schuhe und Turnschuhe sind nicht reduziert. Die Umkleide ist hinten im Laden. Du kannst mit Karte oder bar bezahlen.",
+      "gloss": {
+        "al fondo": "hinten",
+        "zapatos": "Schuhe"
+      },
+      "questions": [
+        {
+          "q": "¿Qué tiene un 30 por ciento de descuento?",
+          "qde": "Was hat 30 Prozent Rabatt?",
+          "o": [
+            "camisetas y camisas",
+            "zapatos",
+            "vestidos"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cuánto cuesta un vestido?",
+          "qde": "Wie viel kostet ein Kleid?",
+          "o": [
+            "20 euros",
+            "30 euros",
+            "30 por ciento menos"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Dónde está el probador?",
+          "qde": "Wo ist die Umkleide?",
+          "o": [
+            "al fondo de la tienda",
+            "en la caja",
+            "en la entrada"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-K4-S11-lesen",
+      "scen": 11,
+      "kind": "read",
+      "genre": "Aushang",
+      "title": "Ofertas de la semana",
+      "es": "Supermercado Barrio. Ofertas de esta semana: leche, un euro el litro. Pan del día, 80 céntimos. Yogures, el segundo paquete gratis. Aceite de oliva, cinco euros la botella. Abrimos de lunes a sábado de nueve a nueve. Los domingos está cerrado.",
+      "de": "Supermarkt Barrio. Angebote dieser Woche: Milch, ein Euro der Liter. Brot vom Tag, 80 Cent. Joghurt, die zweite Packung gratis. Olivenöl, fünf Euro die Flasche. Wir haben montags bis samstags von neun bis neun geöffnet. Sonntags ist geschlossen.",
+      "gloss": {
+        "oliva": "Olive",
+        "gratis": "gratis",
+        "segundo": "zweite",
+        "abrimos": "wir öffnen"
+      },
+      "questions": [
+        {
+          "q": "¿Cuánto cuesta el pan?",
+          "qde": "Wie viel kostet das Brot?",
+          "o": [
+            "80 céntimos",
+            "un euro",
+            "cinco euros"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué oferta hay con los yogures?",
+          "qde": "Welches Angebot gibt es beim Joghurt?",
+          "o": [
+            "el segundo paquete gratis",
+            "un euro el litro",
+            "50 por ciento"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cuándo está cerrado?",
+          "qde": "Wann ist geschlossen?",
+          "o": [
+            "los domingos",
+            "los sábados",
+            "los lunes"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-K4-S12-lesen",
+      "scen": 12,
+      "kind": "read",
+      "genre": "Beipackzettel",
+      "title": "Instrucciones del jarabe",
+      "es": "Jarabe para la tos. Tomar una cucharada tres veces al día, después de comer. No tomar más de una semana. No es para niños de menos de seis años. Si tiene fiebre o se siente peor, hable con su médico.",
+      "de": "Hustensaft. Dreimal täglich einen Löffel nach dem Essen nehmen. Nicht länger als eine Woche nehmen. Nicht für Kinder unter sechs Jahren. Wenn Sie Fieber haben oder sich schlechter fühlen, sprechen Sie mit Ihrem Arzt.",
+      "gloss": {
+        "cucharada": "Löffel (voll)",
+        "peor": "schlechter"
+      },
+      "questions": [
+        {
+          "q": "¿Cuántas veces al día hay que tomarlo?",
+          "qde": "Wie oft am Tag muss man ihn nehmen?",
+          "o": [
+            "tres",
+            "una",
+            "seis"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cuándo hay que tomarlo?",
+          "qde": "Wann muss man ihn nehmen?",
+          "o": [
+            "después de comer",
+            "antes de comer",
+            "por la noche"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Para quién no es?",
+          "qde": "Für wen ist er nicht?",
+          "o": [
+            "para niños de menos de seis años",
+            "para personas con tos",
+            "para mayores"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

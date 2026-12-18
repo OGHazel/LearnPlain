@@ -176,7 +176,8 @@
        "you": "type",
        "q": "Frag, um wie viel Uhr der Check-out ist.",
        "acc": [
-        "(?<!\\w)(?:salida)(?!\\w)"
+        "(?<!\\w)(?:hora|cuando)(?!\\w)",
+        "(?<!\\w)(?:salida|check out)(?!\\w)"
        ],
        "model": "¿A qué hora es la salida?",
        "hint": "der Check-out = la salida"
@@ -259,6 +260,53 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Mensaje de la casera",
+      "text": "Hola, Tom: bienvenido a Valencia. El apartamento está en la calle Sueca, número 12, tercer piso. La llave está en el buzón. La contraseña del wifi está en la nevera. Hay toallas en el armario del baño. Si hay un problema, llámame. ¡Buen viaje! Carmen",
+      "gloss": {
+       "buzón": "Briefkasten",
+       "contraseña": "Passwort",
+       "nevera": "Kühlschrank",
+       "tercer": "dritter",
+       "bienvenido": "willkommen",
+       "armario": "Schrank",
+       "problema": "Problem",
+       "buen viaje": "gute Reise"
+      },
+      "q": [
+       {
+        "q": "¿Dónde está la llave?",
+        "o": [
+         "en el buzón",
+         "en la nevera",
+         "en el armario"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Dónde está la contraseña del wifi?",
+        "o": [
+         "en la nevera",
+         "en el baño",
+         "en la puerta"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué hay en el armario del baño?",
+        "o": [
+         "toallas",
+         "la llave",
+         "comida"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -479,6 +527,7 @@
        "you": "type",
        "q": "Frag, wo die U-Bahn ist.",
        "acc": [
+        "(?<!\\w)(?:donde)(?!\\w)",
         "(?<!\\w)(?:metro)(?!\\w)"
        ],
        "model": "¿Dónde está el metro?",
@@ -507,12 +556,58 @@
        "you": "type",
        "q": "Bedanke dich und verabschiede dich.",
        "acc": [
-        "(?<!\\w)(?:gracias)(?!\\w)"
+        "(?<!\\w)(?:gracias)(?!\\w)",
+        "(?<!\\w)(?:adios|hasta (luego|pronto|manana)|chao|nos vemos)(?!\\w)"
        ],
        "model": "¡Gracias! ¡Adiós!",
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Cómo llegar a la playa",
+      "text": "Desde el hotel, sigue todo recto por la calle Colón. En la plaza, gira a la derecha. Después cruza el puente y sigue a la izquierda. La parada del autobús 19 está al lado de una farmacia. El autobús va a la playa en veinte minutos.",
+      "gloss": {
+       "gira": "bieg ab",
+       "cruza": "überquer",
+       "puente": "Brücke",
+       "parada": "Haltestelle",
+       "playa": "Strand",
+       "tarda": "braucht (Zeit)"
+      },
+      "q": [
+       {
+        "q": "¿Dónde gira a la derecha?",
+        "o": [
+         "en la plaza",
+         "en el puente",
+         "en el hotel"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué hay al lado de la parada?",
+        "o": [
+         "una farmacia",
+         "un hotel",
+         "la playa"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuánto tarda el autobús?",
+        "o": [
+         "veinte minutos",
+         "diez minutos",
+         "una hora"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -804,6 +899,50 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Un día normal",
+      "text": "Me llamo Andrés y trabajo en un hospital. Me levanto a las seis y desayuno un café con tostadas. Voy al trabajo en bici. Como a las dos con mis compañeros. Por la tarde voy al gimnasio o leo un libro. Ceno a las nueve y me acuesto a las once.",
+      "gloss": {
+       "hospital": "Krankenhaus",
+       "gimnasio": "Fitnessstudio",
+       "compañeros": "Kollegen",
+       "bici": "Fahrrad",
+       "libro": "Buch"
+      },
+      "q": [
+       {
+        "q": "¿Dónde trabaja Andrés?",
+        "o": [
+         "en un hospital",
+         "en un banco",
+         "en un gimnasio"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cómo va al trabajo?",
+        "o": [
+         "en bici",
+         "en coche",
+         "a pie"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿A qué hora se acuesta?",
+        "o": [
+         "a las once",
+         "a las nueve",
+         "a las seis"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

@@ -81,7 +81,7 @@ scenarios:
         hint: im Team = en equipo
       - say: "¿Y un punto débil? | Und eine Schwäche?"
       - type: Nenn Ungeduld als Schwäche und sag, dass du daran arbeitest.
-        acc: ["impaciencia"]
+        acc: ["impacien\\w*", "trabaj\\w*|mejorar\\w*|mejorando"]
         model: Mi punto débil es la impaciencia, pero estoy trabajando para mejorar.
         hint: Ungeduld = la impaciencia
     test:
@@ -170,7 +170,7 @@ scenarios:
           - "No es verdad. Exijo que me enseñen la albarán. | el albarán (maskulin). | GEN"
       - say: "Lo comprobaremos. ¿Desea otro envío o el reembolso? | Wir prüfen das. Möchten Sie eine neue Sendung oder die Erstattung?"
       - type: Sag, dass du lieber die Erstattung möchtest.
-        acc: ["reembolso"]
+        acc: ["reembolso|devolucion|dinero", "prefiero|quiero|mejor|preferiria"]
         model: Prefiero el reembolso.
         hint: lieber = prefiero
       - type: Sag, dass du sonst eine Beschwerde einreichst.

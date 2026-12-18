@@ -21,16 +21,21 @@ def fixed_day(monkeypatch):
     monkeypatch.setattr(clock, "today", lambda: DAY)
 
 
+def third():
+    """Dritte Lektion im Kurs (bis Aufgabe 10 L03; seitdem steht L38 „Zahlen, Uhrzeit, Datum“ an dieser Stelle)."""
+    return catalog.lessons()[2]["id"]
+
+
 @pytest.fixture
 def placed_two(client, monkeypatch):
-    """Schnelldurchlauf nur über L01 und L02, alles richtig: L03 wurde nie gefragt.
+    """Schnelldurchlauf nur über L01 und L02, alles richtig: die dritte Lektion wurde nie gefragt.
     (Aufgabe 9: früher über QUICK_COUNT=2; seit die Fragen gestreut werden, träfe das L01 und L07.)"""
     alle = catalog.placement()
     monkeypatch.setattr(catalog, "placement", lambda: [it for it in alle if it["lesson"] in ("L01", "L02")])
     qs = client.get("/api/learning/placement").json()
     sol = {it["id"]: it for it in alle}
     r = post(client, "/api/learning/placement", {"answers": {q["id"]: sol[q["id"]]["a"] for q in qs}})
-    assert r.json() == {"recognized": ["L01", "L02"], "start": "L03"}
+    assert r.json() == {"recognized": ["L01", "L02"], "start": third()}
     return get_user_model().objects.get(username="max")
 
 
@@ -59,7 +64,7 @@ def run_entry(client, n_wrong):
 
 def test_untested_lesson_starts_with_entry_check(client, placed_two):
     p = plan(client)
-    assert p["kind"] == "entry" and p["lesson"]["id"] == "L03" and p["chapters"] == ["check"]
+    assert p["kind"] == "entry" and p["lesson"]["id"] == third() and p["chapters"] == ["check"]
     s = post(client, "/api/learning/sessions").json()
     assert {t["ch"] for t in s["tasks"]} == {"check"}
     # Prüfung ohne Hilfen; Aufgaben stammen aus der Lektion
@@ -68,23 +73,23 @@ def test_untested_lesson_starts_with_entry_check(client, placed_two):
 
 def test_four_of_five_recognizes_lesson_and_moves_on(client, placed_two):
     res = run_entry(client, n_wrong=1)
-    assert res["entry"] == {"lesson": "L03", "passed": True, "right": 4, "total": 5}
-    assert LessonState.objects.get(user=placed_two, lesson_id="L03").status == "skipped"
-    assert ReviewState.objects.filter(user=placed_two, item_kind="rule", item_id__startswith="L03:").exists()
+    assert res["entry"] == {"lesson": third(), "passed": True, "right": 4, "total": 5}
+    assert LessonState.objects.get(user=placed_two, lesson_id=third()).status == "skipped"
+    assert ReviewState.objects.filter(user=placed_two, item_kind="rule", item_id__startswith=f"{third()}:").exists()
     # am selben Tag geht es weiter: nächste ungeprüfte Lektion bekommt ihren Check
     p = plan(client)
-    assert p["kind"] == "entry" and p["lesson"]["id"] == "L04"
+    assert p["kind"] == "entry" and p["lesson"]["id"] == catalog.lessons()[3]["id"]  # vierte im Kurs
     assert post(client, "/api/learning/sessions").status_code == 200
 
 
 def test_three_of_five_means_learning_the_lesson(client, placed_two):
     res = run_entry(client, n_wrong=2)
     assert res["entry"]["passed"] is False and res["entry"]["right"] == 3
-    assert not LessonState.objects.filter(user=placed_two, lesson_id="L03").exists()
+    assert not LessonState.objects.filter(user=placed_two, lesson_id=third()).exists()
     p = plan(client)
-    assert p["kind"] == "lesson" and p["lesson"]["id"] == "L03"
+    assert p["kind"] == "lesson" and p["lesson"]["id"] == third()
     s = post(client, "/api/learning/sessions").json()  # gleicher Tag: Lektion startet trotzdem
-    assert s["kind"] == "lesson" and s["lesson"]["id"] == "L03"
+    assert s["kind"] == "lesson" and s["lesson"]["id"] == third()
 
 
 def test_entry_check_is_not_a_learning_day(client, placed_two):

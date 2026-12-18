@@ -144,6 +144,11 @@ la autonomía | die Selbstständigkeit | N | 43 | Trabajo con autonomía. | Ich 
 autónomo | selbstständig | Adj | 43 | Soy autónomo. | Ich bin selbstständig. | f=autónoma
 flexible (persona) | flexibel | Adj | 43 | Soy muy flexible. | Ich bin sehr flexibel. | id=flexible_persona | fm=flexibles
 la adaptabilidad | die Anpassungsfähigkeit | N | 43 | Tengo adaptabilidad. | Ich bin anpassungsfähig.
+estimado | geehrt (Anrede) | Adj | 43 | Estimada señora: | Sehr geehrte Dame, | f=estimada
+atentamente | mit freundlichen Grüßen | Adv | 43 | Quedo a la espera. Atentamente, Ana | Ich warte auf Ihre Antwort. Mit freundlichen Grüßen, Ana
+asimismo | ebenso, außerdem (formell) | Ch | 43 | Asimismo, domino el inglés. | Außerdem spreche ich fließend Englisch.
+rogar | (förmlich) bitten | V | 43 | Le ruego que me conteste. | Ich bitte Sie, mir zu antworten. | vt=o→ue
+encajar | passen (zu) | V | 43 | Mi perfil encaja con el puesto. | Mein Profil passt zur Stelle.
 # ---- Schule und Elternabend (44)
 el centro educativo | die Bildungseinrichtung | Ch | 44 | El centro educativo está cerca. | Die Schule ist in der Nähe. | id=centro_educativo
 el tutor | der Klassenlehrer | N | 44 | El tutor habla con los padres. | Der Klassenlehrer spricht mit den Eltern. | f=la tutora

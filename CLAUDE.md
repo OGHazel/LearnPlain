@@ -19,11 +19,11 @@ Spanisch-Lern-App für deutschsprachige Lernende. Sprache in Code-Kommentaren, C
 
 ## Aufgaben und Commits
 - Jeder Plan und jede neue Aufgabe bekommt die nächste fortlaufende Aufgabennummer.
-- Aussagekräftige Commits statt eines einzigen: je in sich geschlossener Änderung ein Commit, Betreff
-  `Aufgabe <Nr>: <was sich ändert>`, im Text kurz warum. Reine Formatierung oder Umbenennung als eigener Commit.
+- Je Aufgabe genau ein Commit, Betreff `Aufgabe <Nr>: <was sich ändert>`, im Text kurz die Teile und warum.
+  Zwischenstände werden vor dem Push zu diesem einen Commit zusammengefasst.
 - Korrekturen nach einem Code Review oder roter CI: `Changes after CR <Nr>: <was>`, auch hier je Befund ein Commit.
 - Gemergt wird per Rebase, damit die Commits auf `main` erhalten bleiben (Regelset: nur Rebase, lineare Historie).
-- Vergeben: 1 Windows-Setup (#8) · 2 Täglich lernen (#9) · 3 CI (#10) · 4 Update Next 16/TS 7/Node 24/Python 3.14 (#25) · 5 Einstufung neu, Nachschub, Szenarien, Fortschritt, Sprechen (#27) · 6 Testlücken (#26) · 7 Neustoff spätestens alle 3 Tage, Lektion selbst wählen (#28) · 8 CI: mypy, ruff format, Pflicht-Tests, Reports, ein Workflow (#28) · 9 Lesen im Szenario, Einstufung streut, Durchlauf-Test (#29) · 10 Lektionen, Lesetexte, Szenarien durchsehen (geplant) · 11 Aufräumen: Dev-Abhängigkeiten, MAILERS, Cache-Schlüssel (geplant) · nächste: 12
+- Vergeben: 1 Windows-Setup (#8) · 2 Täglich lernen (#9) · 3 CI (#10) · 4 Update Next 16/TS 7/Node 24/Python 3.14 (#25) · 5 Einstufung neu, Nachschub, Szenarien, Fortschritt, Sprechen (#27) · 6 Testlücken (#26) · 7 Neustoff spätestens alle 3 Tage, Lektion selbst wählen (#28) · 8 CI: mypy, ruff format, Pflicht-Tests, Reports, ein Workflow (#28) · 9 Lesen im Szenario, Einstufung streut, Durchlauf-Test (#29) · 10 Lektionen L08–L38, Lesetexte, Szenarien durchgesehen (#30) · 11 Aufräumen: Dev-Abhängigkeiten, MAILERS, Cache-Schlüssel (geplant) · nächste: 12
 
 ## Prüfungen (`.github/workflows/ci.yml`)
 Ein Workflow, alle Jobs prüfen dieselbe SHA. Pflicht im Regelset ist nur der Abschluss-Job „Alle Prüfungen“,

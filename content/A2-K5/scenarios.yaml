@@ -148,7 +148,7 @@ scenarios:
           - "Entonces hace una chaqueta. | mitnehmen = llevar. | LEX"
       - say: "Buena idea. ¿A la montaña o a la playa? | Gute Idee. In die Berge oder an den Strand?"
       - type: Wähle die Berge, weil es windig ist.
-        acc: ["montana"]
+        acc: ["montana", "viento"]
         model: A la montaña, porque hace viento.
         hint: weil = porque
       - say: "El lunes después... ¿Qué tal la excursión? | Am Montag danach … Wie war der Ausflug?"

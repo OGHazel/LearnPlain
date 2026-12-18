@@ -237,6 +237,57 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Reclamación por un pedido",
+      "text": "El 3 de mayo hice un pedido en su tienda online: unas zapatillas de deporte de la marca Ruta, talla 42. Las zapatillas llegaron con un defecto: la suela está rota. Además, me cobraron dos veces el envío. Quiero devolver el producto, que no he usado, y que me devuelvan el dinero. Estoy dentro del plazo de catorce días. No me pidan que pague yo el envío de la devolución, porque el error es suyo. Adjunto fotos y la factura. Respuesta de la tienda: «Estimado cliente: lamentamos mucho lo ocurrido. Hemos comprobado que el cobro del envío fue un error y ya le hemos devuelto el dinero. Un repartidor recogerá las zapatillas en su casa el jueves, sin coste para usted. Cuando las recibamos, le devolveremos el importe completo o, si lo prefiere, le enviaremos un par nuevo».",
+      "gloss": {
+       "suela": "Sohle",
+       "devolución": "Rücksendung",
+       "suyo": "Ihr(er)",
+       "lo ocurrido": "der Vorfall",
+       "repartidor": "Kurier",
+       "coste": "Kosten",
+       "completo": "vollständig",
+       "par": "Paar",
+       "cobraron": "berechneten",
+       "error": "Fehler",
+       "cobro": "Abbuchung",
+       "estimado": "sehr geehrter"
+      },
+      "q": [
+       {
+        "q": "¿Qué problema tienen las zapatillas?",
+        "o": [
+         "La suela está rota.",
+         "Son de otra talla.",
+         "No llegaron."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué más ha pasado con el pedido?",
+        "o": [
+         "Le cobraron dos veces el envío.",
+         "Llegó tarde.",
+         "Faltaba la factura."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué no quiere pagar el cliente?",
+        "o": [
+         "el envío de la devolución",
+         "las zapatillas",
+         "la factura"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -460,6 +511,53 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "La ciudad prohíbe los coches en el centro los domingos",
+      "text": "Según ha anunciado hoy el alcalde, a partir de octubre el centro de la ciudad estará cerrado a los coches los domingos. El ayuntamiento afirma que así se reducirá la contaminación y que los vecinos podrán disfrutar más de las calles. Los comerciantes, sin embargo, advierten que perderán clientes. Algunos medios han publicado que la medida será para todos los días, pero el alcalde ha dicho que es un bulo. Se espera que el transporte público tenga más autobuses esos días. En las redes sociales las opiniones están divididas. Muchos vecinos dicen que es una buena idea y que por fin los niños podrán jugar en la calle. Otros creen que es una decisión política para ganar las próximas elecciones. Según una encuesta del periódico local, el 58 por ciento de los ciudadanos está a favor de la medida.",
+      "gloss": {
+       "comerciantes": "Geschäftsleute",
+       "medida": "Maßnahme",
+       "publicado": "veröffentlicht",
+       "divididas": "geteilt",
+       "encuesta": "Umfrage",
+       "periódico local": "Lokalzeitung",
+       "a favor": "dafür",
+       "temen": "befürchten"
+      },
+      "q": [
+       {
+        "q": "¿Cuándo estará cerrado el centro a los coches?",
+        "o": [
+         "los domingos",
+         "todos los días",
+         "los sábados"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué temen los comerciantes?",
+        "o": [
+         "perder clientes",
+         "más contaminación",
+         "más bulos"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué dice el alcalde sobre la noticia de «todos los días»?",
+        "o": [
+         "que es un bulo",
+         "que es verdad",
+         "que todavía no lo sabe"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -638,7 +736,8 @@
        "you": "type",
        "q": "Sag, dass du hoffst, nächstes Jahr zu den Fallas zu kommen.",
        "acc": [
-        "(?<!\\w)(?:ojala|espero)(?!\\w)"
+        "(?<!\\w)(?:ojala|espero)(?!\\w)",
+        "(?<!\\w)(?:fallas|ano que viene|proximo ano)(?!\\w)"
        ],
        "model": "Ojalá pueda ver las Fallas el año que viene.",
        "hint": "ojalá + Subjuntivo"
@@ -680,6 +779,63 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Las Fallas de Valencia",
+      "text": "Las Fallas son la fiesta más famosa de Valencia y se celebran del 15 al 19 de marzo. Su origen es una tradición de los carpinteros, que quemaban madera vieja para celebrar la llegada de la primavera. Hoy los barrios construyen enormes monumentos de cartón y madera, llamados fallas, que muchas veces critican la política con humor. Durante cinco días hay música, fuegos artificiales y mucha gente en la calle. La última noche, la «cremà», se queman todas las fallas. Cada falla tiene un ninot indultado: una figura que el público elige y que no se quema, sino que va al Museo Fallero. Los turistas deben saber que en esos días hay mucho ruido, sobre todo por las «mascletàs», unos espectáculos de petardos que se hacen cada día a las dos en la plaza del Ayuntamiento.",
+      "gloss": {
+       "carpinteros": "Zimmerleute",
+       "quemaban": "verbrannten",
+       "madera": "Holz",
+       "llegada": "Ankunft",
+       "enormes": "riesig",
+       "fuegos artificiales": "Feuerwerk",
+       "critican": "kritisieren",
+       "se queman": "werden verbrannt",
+       "ninot indultado": "begnadigte Figur",
+       "figura": "Figur",
+       "público": "Publikum",
+       "espectáculos": "Shows",
+       "petardos": "Knallkörper",
+       "piedra": "Stein",
+       "falla": "Falla",
+       "Museo Fallero": "Fallas-Museum",
+       "mascletàs": "Knallkörper-Shows",
+       "sino": "sondern"
+      },
+      "q": [
+       {
+        "q": "¿Cuándo se celebran las Fallas?",
+        "o": [
+         "del 15 al 19 de marzo",
+         "en Navidad",
+         "en agosto"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿De qué son las fallas?",
+        "o": [
+         "de cartón y madera",
+         "de piedra",
+         "de plástico"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué pasa la última noche?",
+        "o": [
+         "Se queman las fallas.",
+         "Hay un concierto.",
+         "Se construyen las fallas."
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -887,6 +1043,57 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Diez gestos para cuidar el medio ambiente",
+      "text": "No hace falta cambiar toda tu vida para proteger el medio ambiente. Empieza por cosas pequeñas: apaga la luz cuando salgas de una habitación, separa la basura y usa bolsas de tela en vez de bolsas de plástico. Bebe agua del grifo, no de botellas. Para ir al trabajo, usa el transporte público o la bici. Reutiliza los envases y compra productos de tu región. Y, sobre todo, no tires la comida: planifica lo que vas a comprar. Según los expertos, si todos hiciéramos estos pequeños cambios, cada familia podría reducir su consumo de energía hasta un veinte por ciento. Además, muchas de estas ideas también ayudan a ahorrar dinero. Lo importante no es hacerlo todo perfecto, sino empezar hoy y no rendirse.",
+      "gloss": {
+       "gestos": "Handgriffe",
+       "no hace falta": "es ist nicht nötig",
+       "tela": "Stoff",
+       "en vez de": "statt",
+       "sobre todo": "vor allem",
+       "planifica": "plane",
+       "región": "Region",
+       "expertos": "Experten",
+       "hiciéramos": "würden machen",
+       "ahorrar": "sparen",
+       "rendirse": "aufgeben",
+       "sino": "sondern"
+      },
+      "q": [
+       {
+        "q": "¿Qué bolsas recomienda el texto?",
+        "o": [
+         "de tela",
+         "de plástico",
+         "de papel"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué agua hay que beber?",
+        "o": [
+         "la del grifo",
+         "la de botellas",
+         "agua con gas"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué es lo más importante según el texto?",
+        "o": [
+         "no tirar la comida",
+         "comprar un coche eléctrico",
+         "no salir de casa"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -1107,6 +1314,51 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "En la oficina de turismo",
+      "text": "Turista: Hello, do you speak English? — Empleada: Un poco. — Laura: No se preocupe, yo traduzco. Mi amigo pregunta si hay visitas guiadas en inglés. — Empleada: Sí, a las once y a las cinco. Dígale que la visita dura dos horas y que es imprescindible reservar. — Laura: Dice que hay a las once y a las cinco, que dura dos horas y que tienes que reservar. — Turista: OK. — Laura: Quiere saber cuánto cuesta. — Empleada: Doce euros, y para estudiantes, ocho. Al final, el amigo de Laura decide reservar para la visita de las cinco. La empleada le da un plano del casco antiguo y le recomienda que suba a la torre de la catedral: «Dígale que merece la pena, desde arriba se ve toda la ciudad». Laura se lo traduce y su amigo le da las gracias en español: «¡Muchas gracias!».",
+      "gloss": {
+       "turista": "Tourist",
+       "empleada": "Angestellte",
+       "dígale": "sagen Sie ihm",
+       "hello do you speak english": "Hallo, sprechen Sie Englisch?",
+       "torre": "Turm",
+       "arriba": "oben"
+      },
+      "q": [
+       {
+        "q": "¿A qué horas hay visitas en inglés?",
+        "o": [
+         "a las once y a las cinco",
+         "solo a las once",
+         "a las doce"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué es imprescindible?",
+        "o": [
+         "reservar",
+         "hablar español",
+         "ser estudiante"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuánto paga un estudiante?",
+        "o": [
+         "ocho euros",
+         "doce euros",
+         "nada"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

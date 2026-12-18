@@ -226,5 +226,5 @@ scenarios:
         model: Sí, tenía un perro.
       - say: "¿Y cuándo empezaste a trabajar? | Und wann hast du angefangen zu arbeiten?"
       - type: Sag, 2018.
-        acc: ["empece|2018"]
+        acc: ["2018|dos mil dieciocho"]
         model: Empecé a trabajar en 2018.

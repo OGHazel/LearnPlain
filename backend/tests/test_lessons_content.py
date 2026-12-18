@@ -128,11 +128,21 @@ def test_checker_placement_needs_question_per_lesson(content_copy):
 
 
 def test_lessons_imported_in_course_order(db):
+    # Aufgabe 10: statt der festen Liste der ersten 7 Lektionen die Regel dahinter – fortlaufende IDs,
+    # Reihenfolge nach Cluster (wie clusters.json) und darin nach Grammatikblock
+    # IDs bleiben stabil (Lernstände hängen daran): eine nachträglich eingefügte Lektion bekommt die nächste
+    # freie Nummer und steht trotzdem an ihrer Stelle im Kurs – L38 „Zahlen, Uhrzeit, Datum“ nach L02
     ls = catalog.lessons()
-    assert [x["id"] for x in ls] == [f"L{i:02d}" for i in range(1, 8)]
-    assert [(x["cluster"], x["block"]) for x in ls] == [
+    ids = [x["id"] for x in ls]
+    assert sorted(ids) == [f"L{i:02d}" for i in range(1, len(ls) + 1)]
+    order = [c["id"] for c in json.loads((CONTENT / "clusters.json").read_text("utf-8"))["clusters"]]
+    keys = [(order.index(x["cluster"]), x["block"]) for x in ls]
+    assert keys == sorted(keys)
+    assert ids[:4] == ["L01", "L02", "L38", "L03"]
+    assert [(x["cluster"], x["block"]) for x in ls[:8]] == [
         ("A1-K1", 0),
         ("A1-K1", 0),
+        ("A1-K1", 1),
         ("A1-K2", 0),
         ("A1-K2", 1),
         ("A1-K3", 0),
@@ -147,10 +157,12 @@ def test_lessons_imported_in_course_order(db):
 def test_placement_and_check_imported(db):
     items = catalog.placement()
     # drei Fragen je Lektion, mit stabilen IDs
-    assert [x["lesson"] for x in items] == [f"L{i:02d}" for i in range(1, 8) for _ in range(3)]
+    # Aufgabe 10: für jede Lektion (nicht nur die ersten 7)
+    assert [x["lesson"] for x in items] == [L["id"] for L in catalog.lessons() for _ in range(3)]
     assert [x["id"] for x in items[:4]] == ["L01-1", "L01-2", "L01-3", "L02-1"]
     chk = catalog.check("C01")
-    assert chk["covers"] == [f"L{i:02d}" for i in range(1, 8)] and chk["choice"] and chk["write"]["req"]
+    a1 = [L["id"] for L in catalog.lessons() if L["cluster"].startswith("A1-")]  # Nachprüfung über ganz A1
+    assert chk["covers"] == a1 and chk["choice"] and chk["write"]["req"]
 
 
 # ---------- Lesetexte (Aufgabe 9: werden als Einheit „Lesen“ gezeigt) ----------
@@ -175,3 +187,49 @@ def test_checker_rejects_broken_reading(content_copy, change, msg):
     edit_read_text(content_copy, change)
     out = run_checker(content_copy)
     assert msg in out and not out.splitlines()[-1].startswith("0 Fehler"), out[-1500:]
+
+
+# ---------- Beobachten: Ziele müssen antippbar sein (Aufgabe 10) ----------
+
+
+@pytest.mark.parametrize(
+    ("targets", "msg"),
+    [
+        (["Por una parte"], "Beobachten-Ziel"),  # Wortgruppe: die App vergleicht Wort für Wort
+        (["Mesa"], "Beobachten-Ziel"),  # Großschreibung: die App vergleicht kleingeschrieben
+        (["zzz"], "Beobachten-Ziel"),  # kommt im Text nicht vor
+    ],
+)
+def test_checker_rejects_notice_targets_the_app_cannot_mark(content_copy, targets, msg):
+    edit_lesson(content_copy, lambda L: L["notice"].update(targets=targets))
+    out = run_checker(content_copy)
+    assert msg in out and not out.splitlines()[-1].startswith("0 Fehler"), out[-1500:]
+
+
+def test_every_grammar_block_has_a_lesson(db):
+    """Aufgabe 10: Zu jedem Grammatikblock jedes Clusters (clusters.json) gibt es mindestens eine Lektion."""
+    clusters = json.loads((CONTENT / "clusters.json").read_text("utf-8"))["clusters"]
+    have = {(L["cluster"], L["block"]) for L in catalog.lessons()}
+    missing = [(c["id"], b) for c in clusters for b in range(len(c["blocks"])) if (c["id"], b) not in have]
+    assert not missing, missing
+
+
+def test_scenario_without_reading_keeps_four_units(content_copy):
+    """Ohne Lesetext hängt der Builder keine Einheit „Lesen“ an (Aufgabe 9). Seit Aufgabe 10 hat jedes Szenario
+    einen Text, darum wird der Fall an einer Kopie der Inhalte geprüft."""
+    p = content_copy / "A1-K2" / "texts.json"
+    d = json.loads(p.read_text("utf-8"))
+    d["texts"] = [t for t in d["texts"] if t["kind"] != "read"]
+    p.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    subprocess.run(
+        [sys.executable, str(content_copy / "tools" / "build_scenarios.py"), "A1-K2"], check=True, capture_output=True
+    )
+    scs = json.loads((content_copy / "A1-K2" / "scenarios.json").read_text("utf-8"))["scenarios"]
+    assert all([u["kind"] for u in sc["units"]] == ["words", "practice", "role", "role"] for sc in scs)
+
+
+def test_checker_rejects_more_blanks_than_answer_words(content_copy):
+    """Review Aufgabe 10: „No ___ ___ pierdas“ mit der Antwort „lo“ – zwei Lücken, ein Wort."""
+    edit_lesson(content_copy, lambda L: L["type"][0].update(s="Hay ___ ___ en la mesa.", a=["un"]))
+    out = run_checker(content_copy)
+    assert "Lücken" in out and not out.splitlines()[-1].startswith("0 Fehler"), out[-1500:]

@@ -1,1 +1,179 @@
-{"names": ["Jonas","Ana","Pablo","Lucía","Valencia","Mercat","Madrid","Berlín","Hamburgo","García","Max"], "texts": []}
+{
+  "names": [
+    "Jonas",
+    "Ana",
+    "Pablo",
+    "Lucía",
+    "Valencia",
+    "Mercat",
+    "Madrid",
+    "Berlín",
+    "Hamburgo",
+    "García",
+    "Max",
+    "Jorge",
+    "Sevilla",
+    "Andalucía",
+    "Álvaro",
+    "Inés",
+    "Marcos"
+  ],
+  "texts": [
+    {
+      "id": "B1-K10-S32-lesen",
+      "scen": 32,
+      "kind": "read",
+      "genre": "Bericht",
+      "title": "Un viaje que salió mal",
+      "es": "El verano pasado, Jorge y su novia alquilaron un coche en Sevilla para recorrer Andalucía. El segundo día, en una carretera de montaña, pincharon una rueda. Jorge nunca había cambiado una rueda y además la rueda de repuesto estaba vacía. Llamaron a la asistencia de la empresa de alquiler, pero la grúa tardó tres horas. Cuando por fin llegaron al taller, el mecánico ya había cerrado. Al final pasaron la noche en un pueblo pequeño. «Fue el mejor error del viaje», dice Jorge ahora. Aquella noche cenaron en el único bar del pueblo. El dueño les contó la historia del lugar y les recomendó una ruta por la montaña que no aparecía en ninguna guía. Al día siguiente el mecánico arregló la rueda en media hora. Jorge todavía no había aprendido a cambiar una rueda, pero desde entonces siempre comprueba la rueda de repuesto antes de salir.",
+      "de": "Letzten Sommer mieteten Jorge und seine Freundin in Sevilla ein Auto, um durch Andalusien zu fahren. Am zweiten Tag hatten sie auf einer Bergstraße eine Reifenpanne. Jorge hatte noch nie einen Reifen gewechselt, und außerdem war der Ersatzreifen leer. Sie riefen den Pannendienst der Autovermietung an, aber der Abschleppwagen brauchte drei Stunden. Als sie endlich in der Werkstatt ankamen, hatte der Mechaniker schon geschlossen. Schließlich verbrachten sie die Nacht in einem kleinen Dorf. „Es war der beste Fehler der Reise“, sagt Jorge heute. An diesem Abend aßen sie in der einzigen Bar des Dorfes. Der Besitzer erzählte ihnen die Geschichte des Ortes und empfahl eine Bergroute, die in keinem Reiseführer stand. Am nächsten Tag reparierte der Mechaniker den Reifen in einer halben Stunde. Jorge hatte immer noch nicht gelernt, einen Reifen zu wechseln, aber seitdem prüft er vor jeder Fahrt den Ersatzreifen.",
+      "gloss": {
+        "recorrer": "durchreisen",
+        "de repuesto": "Ersatz-",
+        "vacía": "leer",
+        "asistencia": "Pannendienst",
+        "grúa": "Abschleppwagen",
+        "segundo": "zweiter",
+        "único": "einzig",
+        "dueño": "Besitzer",
+        "guía": "Reiseführer",
+        "error": "Fehler",
+        "herramientas": "Werkzeug",
+        "al día siguiente": "am nächsten Tag",
+        "aparecía": "erschien"
+      },
+      "questions": [
+        {
+          "q": "¿Qué pasó el segundo día?",
+          "qde": "Was passierte am zweiten Tag?",
+          "o": [
+            "Pincharon una rueda.",
+            "Perdieron el vuelo.",
+            "Tuvieron un accidente."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Por qué no pudieron cambiar la rueda?",
+          "qde": "Warum konnten sie den Reifen nicht wechseln?",
+          "o": [
+            "La rueda de repuesto estaba vacía.",
+            "No tenían herramientas.",
+            "Llovía mucho."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué había pasado cuando llegaron al taller?",
+          "qde": "Was war passiert, als sie in der Werkstatt ankamen?",
+          "o": [
+            "El mecánico ya había cerrado.",
+            "Ya habían arreglado el coche.",
+            "La grúa se había ido."
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "B1-K10-S33-lesen",
+      "scen": 33,
+      "kind": "read",
+      "genre": "Versicherungsinfo",
+      "title": "Qué hacer en caso de accidente en el extranjero",
+      "es": "Si sufre un accidente o se pone enfermo durante el viaje, llame primero al teléfono de asistencia de su seguro, disponible las 24 horas. Ellos le dirán a qué hospital o centro médico puede ir. En urgencias, presente su tarjeta sanitaria europea y la póliza del seguro de viaje. Guarde todos los informes médicos y las facturas de la farmacia: los necesitará para el reembolso. Si ingresa en el hospital, avise al seguro en un plazo de 48 horas. Muchas personas viajan sin seguro porque piensan que no les va a pasar nada. Sin embargo, una noche en un hospital privado puede costar más de mil euros. Antes de viajar, lea bien su póliza: algunas no cubren los deportes de riesgo, como el esquí o el submarinismo, y otras solo pagan hasta una cantidad máxima.",
+      "de": "Wenn Sie während der Reise einen Unfall haben oder krank werden, rufen Sie zuerst die rund um die Uhr erreichbare Hilfe-Nummer Ihrer Versicherung an. Dort sagt man Ihnen, in welches Krankenhaus oder welche Praxis Sie gehen können. In der Notaufnahme legen Sie Ihre europäische Krankenversicherungskarte und die Police der Reiseversicherung vor. Bewahren Sie alle ärztlichen Berichte und Apothekenrechnungen auf: Sie brauchen sie für die Erstattung. Wenn Sie stationär aufgenommen werden, informieren Sie die Versicherung innerhalb von 48 Stunden. Viele reisen ohne Versicherung, weil sie glauben, dass ihnen nichts passiert. Eine Nacht in einem Privatkrankenhaus kann jedoch über tausend Euro kosten. Lesen Sie vor der Reise Ihre Police genau: Manche decken keine Risikosportarten wie Skifahren oder Tauchen ab, andere zahlen nur bis zu einem Höchstbetrag.",
+      "gloss": {
+        "sufre": "erleidet",
+        "europea": "europäisch",
+        "centro médico": "Arztpraxis",
+        "privado": "privat",
+        "riesgo": "Risiko",
+        "esquí": "Skifahren",
+        "submarinismo": "Tauchen",
+        "cantidad máxima": "Höchstbetrag",
+        "asistencia": "Hilfe(dienst)"
+      },
+      "questions": [
+        {
+          "q": "¿A quién hay que llamar primero?",
+          "qde": "Wen muss man zuerst anrufen?",
+          "o": [
+            "a la asistencia del seguro",
+            "a la policía",
+            "a la embajada"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Para qué se necesitan las facturas?",
+          "qde": "Wofür braucht man die Rechnungen?",
+          "o": [
+            "para el reembolso",
+            "para entrar en urgencias",
+            "para la denuncia"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cuándo hay que avisar si se ingresa en el hospital?",
+          "qde": "Wann muss man Bescheid geben, wenn man stationär aufgenommen wird?",
+          "o": [
+            "en 48 horas",
+            "al volver a casa",
+            "en una semana"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "B1-K10-S34-lesen",
+      "scen": 34,
+      "kind": "read",
+      "genre": "Sprachnachrichten",
+      "title": "Mensajes en el buzón de voz",
+      "es": "Mensaje 1: «Hola, Álvaro, soy Inés. Te he llamado dos veces pero no se oye bien. Llámame cuando puedas, es sobre la cena del viernes». Mensaje 2: «Buenas tardes, le llamo de la clínica dental. Su cita del martes se ha cancelado porque la doctora está de baja. Por favor, devuélvanos la llamada para darle otra cita». Mensaje 3: «Álvaro, soy otra vez Inés. Ya no hace falta que me llames: Marcos me ha dado el recado. ¡Nos vemos el viernes!» Álvaro escucha los mensajes por la noche. Primero llama a la clínica, pero ya está cerrada, así que les deja un mensaje en el buzón de voz con su número de teléfono. Después escribe a Inés para confirmar la cena: «Perfecto, el viernes a las nueve. ¿Llevo el postre?». Ella le contesta enseguida con un emoticono de una tarta.",
+      "de": "Nachricht 1: „Hallo Álvaro, hier ist Inés. Ich habe dich zweimal angerufen, aber man hört schlecht. Ruf mich an, wenn du kannst, es geht um das Abendessen am Freitag.“ Nachricht 2: „Guten Tag, ich rufe von der Zahnklinik an. Ihr Termin am Dienstag ist abgesagt, weil die Ärztin krankgeschrieben ist. Bitte rufen Sie uns zurück, damit wir Ihnen einen neuen Termin geben.“ Nachricht 3: „Álvaro, hier nochmal Inés. Du musst mich nicht mehr anrufen: Marcos hat mir die Nachricht ausgerichtet. Wir sehen uns am Freitag!“ Álvaro hört die Nachrichten abends ab. Zuerst ruft er die Klinik an, aber sie ist schon geschlossen, also hinterlässt er eine Nachricht mit seiner Telefonnummer auf dem Anrufbeantworter. Dann schreibt er Inés, um das Abendessen zu bestätigen: „Perfekt, Freitag um neun. Soll ich den Nachtisch mitbringen?“ Sie antwortet sofort mit einem Kuchen-Emoji.",
+      "gloss": {
+        "clínica dental": "Zahnklinik",
+        "no hace falta": "es ist nicht nötig",
+        "emoticono": "Emoji",
+        "tarta": "Kuchen",
+        "dentista": "Zahnarzt"
+      },
+      "questions": [
+        {
+          "q": "¿Por qué llama Inés la primera vez?",
+          "qde": "Warum ruft Inés beim ersten Mal an?",
+          "o": [
+            "por la cena del viernes",
+            "por la cita del dentista",
+            "porque está de baja"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Por qué se ha cancelado la cita?",
+          "qde": "Warum wurde der Termin abgesagt?",
+          "o": [
+            "La doctora está de baja.",
+            "Álvaro no contestó.",
+            "La clínica está cerrada."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Por qué ya no tiene que llamar a Inés?",
+          "qde": "Warum muss er Inés nicht mehr anrufen?",
+          "o": [
+            "Marcos le dio el recado.",
+            "La cena se canceló.",
+            "Ella le escribió un correo."
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

@@ -283,6 +283,8 @@ vocalizar | artikulieren | V | 59 | Vocaliza bien. | Er artikuliert gut.
 el timbre | das Timbre | N | 59 | Tiene un timbre grave. | Er hat ein tiefes Timbre.
 grave (voz) | tief | Adj | 59 | Tiene una voz grave. | Er hat eine tiefe Stimme. | id=grave_voz | fm=graves
 agudo | hoch | Adj | 59 | Tiene una voz aguda. | Er hat eine hohe Stimme. | f=aguda
+ahorita | gleich, sofort (México) | Adv | 59 | Ahorita te llamo. | Ich rufe dich gleich an.
+el celular | das Handy (Lateinamerika) | N | 59 | Te mando un mensaje al celular. | Ich schicke dir eine Nachricht aufs Handy.
 # ---- Literatur und Kreatives (60)
 la literatura | die Literatur | N | 60 | La literatura es mi pasión. | Literatur ist meine Leidenschaft.
 literario | literarisch | Adj | 60 | Es una obra literaria. | Es ist ein literarisches Werk. | f=literaria
@@ -660,3 +662,15 @@ la relatividad | die Relativität | N | 56 | Hay relatividad. | Es gibt Relativi
 relativo | relativ | Adj | 56 | Es relativo. | Es ist relativ. | f=relativa
 absoluto (verdad) | absolut | Adj | 56 | La verdad es absoluta. | Die Wahrheit ist absolut. | id=absoluto_verdad | f=absoluta
 la verdad objetiva | die objektive Wahrheit | Ch | 56 | No hay verdad objetiva. | Es gibt keine objektive Wahrheit. | id=verdad_objetiva
+# ---- Redewendungen (Lektion L36)
+costar un ojo de la cara | ein Vermögen kosten | Ch | 60 | El piso cuesta un ojo de la cara. | Die Wohnung kostet ein Vermögen.
+estar en las nubes | mit den Gedanken woanders sein | Ch | 60 | Hoy estás en las nubes. | Heute bist du mit den Gedanken woanders.
+no tener pelos en la lengua | kein Blatt vor den Mund nehmen | Ch | 60 | Mi abuela no tiene pelos en la lengua. | Meine Oma nimmt kein Blatt vor den Mund.
+tomar el pelo | jemanden auf den Arm nehmen | Ch | 60 | ¿Me estás tomando el pelo? | Nimmst du mich auf den Arm?
+echar una mano | helfen, mit anpacken | Ch | 60 | ¿Me echas una mano con la mudanza? | Hilfst du mir beim Umzug?
+ser pan comido | ein Kinderspiel sein | Ch | 60 | El examen fue pan comido. | Die Prüfung war ein Kinderspiel.
+dar en el clavo | den Nagel auf den Kopf treffen | Ch | 60 | Con ese comentario diste en el clavo. | Mit der Bemerkung hast du den Nagel auf den Kopf getroffen.
+estar como pez en el agua | sich pudelwohl fühlen | Ch | 60 | En la fiesta estaba como pez en el agua. | Auf der Party fühlte er sich pudelwohl.
+llover a cántaros | in Strömen regnen | Ch | 60 | Ayer llovía a cántaros. | Gestern hat es in Strömen geregnet.
+poner las cartas sobre la mesa | die Karten auf den Tisch legen | Ch | 60 | Vamos a poner las cartas sobre la mesa. | Legen wir die Karten auf den Tisch.
+tirar la toalla | das Handtuch werfen | Ch | 60 | No tires la toalla todavía. | Wirf das Handtuch noch nicht.

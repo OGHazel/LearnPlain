@@ -1,0 +1,294 @@
+# Lektionen dieses Clusters. Bauen: python tools/build_lessons.py B1-K10
+lessons:
+- id: L18
+  block: 0
+  title: 'Pluscuamperfecto: Was vorher schon passiert war'
+  emoji: ⏪
+  can: Ich kann erzählen, was schon passiert war, als etwas anderes geschah – zum Beispiel bei einer Reisepanne.
+  parrot:
+  - Cuando llegué, el avión ya había salido. | Als ich ankam, war das Flugzeug schon abgeflogen.
+  - Nunca había estado en un hospital. | Ich war noch nie in einem Krankenhaus gewesen.
+  - Ya había llamado al seguro. | Ich hatte die Versicherung schon angerufen.
+  merk:
+    f: había · habías · había · habíamos · habíais · habían + Partizip (-ado / -ido)
+    b: 'Die Vergangenheit vor der Vergangenheit: wie ‚hatte … gemacht‘ – nur mit haber, auch wo Deutsch ‚war‘ sagt.'
+  words:
+  - ya_habia_salido
+  - cuando_llegue
+  - todavia_no_habia
+  - hasta_entonces
+  - aquel_dia
+  - en_ese_momento
+  - nunca_habia
+  - ya_habia_llamado
+  - habia_caido
+  - vuelo
+  - avion
+  - aerolinea
+  - puerta_de_embarque
+  - embarque
+  - escala
+  - cancelacion
+  - huelga
+  - extraviar
+  - perdido
+  - aterrizar
+  - despegar
+  - taller
+  - mecanico
+  - rueda
+  - pinchar
+  - gasolina
+  - carretera
+  - accidente
+  - caerse
+  - seguro_de_viaje
+  - denuncia
+  - denunciar
+  - ladron
+  - policia
+  - asustado
+  - nervioso
+  - susto
+  theory: |
+    **Das *pretérito pluscuamperfecto* erzählt, was vor einem anderen Zeitpunkt in der Vergangenheit schon passiert war.**
+
+    | Person | haber (Imperfecto) | + Partizip |
+    |---|---|---|
+    | yo | había | salido |
+    | tú | habías | llamado |
+    | él / ella | había | perdido |
+    | nosotros | habíamos | visto |
+    | vosotros | habíais | hecho |
+    | ellos | habían | dicho |
+
+    **Typische Wörter:** *ya* (schon), *todavía no* (noch nicht), *nunca* (noch nie), *antes* (vorher), *cuando llegué* (als ich ankam).
+
+    **Erzählen in Schichten:** Imperfecto (Kulisse) · Indefinido (Handlung) · Pluscuamperfecto (was davor schon war):
+    *Llovía* (Kulisse). *Cuando **llegué** al aeropuerto* (Handlung), *el vuelo ya **había salido*** (davor).
+
+    > **Kontrast zum Deutschen:** Deutsch: „Das Flugzeug *war* schon *abgeflogen*.“ – mit *sein*. Spanisch kennt nur *haber*: *El avión ya **había** salido.* Und *ya* steht vor *había*, nicht zwischen *había* und dem Partizip.
+  notice:
+    text: Aquel día todo salió mal. Cuando llegué al aeropuerto, mi vuelo ya había salido. Nunca había perdido un
+      avión. Además, alguien me había robado la cartera en el metro. Pero ya había comprado un seguro de viaje.
+    targets:
+    - había
+    - salido
+    - perdido
+    - robado
+    - comprado
+    q:
+      q: Was passierte zuerst?
+      o:
+      - Der Flug war weg.
+      - Ich kam am Flughafen an.
+      a: 0
+      why: había salido liegt vor llegué.
+  choice:
+  - s: Cuando llegamos, la película ya había empezado.
+    q: Haben sie den Anfang gesehen?
+    o:
+    - ja
+    - nein
+    a: 1
+    code: TEM
+    why: ya había empezado → der Anfang lag davor.
+  - s: Nunca había tenido un accidente.
+    q: Was heißt das?
+    o:
+    - Ich hatte noch nie einen Unfall gehabt.
+    - Ich habe nie einen Unfall.
+    - Ich werde nie einen Unfall haben.
+    a: 0
+    code: TEM
+    why: nunca había + Partizip.
+  - s: El mecánico dijo que la rueda ___ rota.
+    q: Welche Form passt?
+    o:
+    - estaba
+    - había
+    a: 0
+    code: SE
+    why: 'Zustand → estar: estaba pinchada.'
+  - s: Ya ___ llamado a la policía cuando llegó el seguro.
+    q: Welche Form passt? (yo)
+    o:
+    - había
+    - he
+    - habría
+    a: 0
+    code: TEM
+    why: Vorvergangenheit → había.
+  - s: ¿Por qué estabas tan nervioso? – Porque nunca había viajado en avión.
+    q: Warum war er nervös?
+    o:
+    - Er war noch nie geflogen.
+    - Er fliegt nicht gern.
+    - Der Flug hatte Verspätung.
+    a: 0
+    code: LEX
+    why: nunca había viajado en avión = war noch nie geflogen.
+  type:
+  - s: Cuando llegué, el tren ya ___ salido.
+    h: haber
+    a:
+    - había
+    code: PER
+    rule: él → había.
+    accent: había
+  - s: Nosotros nunca ___ visto el mar.
+    h: haber
+    a:
+    - habíamos
+    code: PER
+    rule: nosotros → habíamos.
+    accent: habíamos
+  - s: Ella ya había ___ la denuncia. (hacer)
+    h: Partizip
+    a:
+    - hecho
+    code: PER
+    rule: hacer → hecho.
+  - s: ¿Ya habías ___ el seguro? (pagar)
+    h: Partizip
+    a:
+    - pagado
+    code: PER
+    rule: -ar → -ado.
+  - s: Mis padres ya se habían ___ cuando llamé. (ir)
+    h: Partizip
+    a:
+    - ido
+    code: PER
+    rule: ir → ido.
+  mixed:
+  - s: Cuando llegué, ya ___ el avión.
+    o:
+    - había despegado
+    - despegaba
+    a: 0
+    code: TEM
+    why: davor → Pluscuamperfecto.
+  - s: Ayer ___ una rueda en la autopista.
+    o:
+    - pinché
+    - había pinchado
+    a: 0
+    code: TEM
+    why: Handlung → Indefinido.
+  - s: ___ mucho tráfico en la carretera.
+    o:
+    - Había
+    - Hubo
+    a: 0
+    code: TEM
+    why: Beschreibung/Kulisse → Imperfecto.
+  - s: El mecánico ___ va a arreglar mañana.
+    o:
+    - lo
+    - le
+    a: 0
+    code: PRO
+    why: el coche → lo.
+  - s: Mañana ___ el seguro. (llamar, yo)
+    o:
+    - llamaré
+    - había llamado
+    a: 0
+    code: TEM
+    why: mañana → Futuro.
+  read:
+    title: Un viaje complicado
+    text: 'Hace un año Tomás viajó a Lisboa con una escala en Madrid. En Madrid hubo una huelga y su vuelo se canceló.
+      Tomás nunca había tenido un problema así. Cuando por fin llegó a Lisboa, la aerolínea ya había perdido su
+      maleta. Fue a la oficina de la aerolínea, pero ya había cerrado. Después llamó al seguro de viaje: lo había
+      contratado antes de salir.'
+    q:
+    - q: ¿Por qué se canceló el vuelo?
+      o:
+      - por una huelga
+      - por la lluvia
+      - por un accidente
+      a: 0
+    - q: ¿Qué había pasado con la maleta?
+      o:
+      - La aerolínea la había perdido.
+      - Tomás la había olvidado.
+      - Estaba en el hotel.
+      a: 0
+    - q: ¿Cuándo había contratado el seguro?
+      o:
+      - antes de salir
+      - en Lisboa
+      - en Madrid
+      a: 0
+  write:
+    prompt: Erzähl von einem Tag, an dem etwas schiefging (Reise, Arzt, Auto). 5–6 Sätze mit Imperfecto, Indefinido
+      und mindestens zwei Sätzen im Pluscuamperfecto.
+    minSent: 5
+    req:
+    - label: Pluscuamperfecto
+      re: \bhab[ií]a(s|mos|is|n)? \w+(ado|ido|cho|sto|to)\b
+      min: 2
+    - label: Indefinido
+      re: \b\w+(é|ó|aron|ieron)\b|\b(fui|fue|tuve|hice|vino|dijo)\b
+    - label: Imperfecto
+      re: \b\w+(aba|ía|aban|ían)\b|\b(era|estaba)\b
+    model: Era un sábado y hacía mucho calor. Salí temprano porque tenía una cita. En la autopista pinché una rueda.
+      Nunca había cambiado una rueda. Pero ya había llamado a mi hermano y él vino a ayudarme.
+    codes:
+    - TEM
+    - PER
+    - SE
+    - ORT
+  srs:
+  - p: Als ich ankam, war der Zug schon weg. → ?
+    a:
+    - cuando llegué, el tren ya había salido
+    - cuando llegué el tren ya había salido
+    code: TEM
+    accent: cuando llegué, el tren ya había salido
+  - p: Ich war noch nie in einem Flugzeug gereist. → ?
+    a:
+    - nunca había viajado en avión
+    code: TEM
+  - p: Wir hatten die Versicherung schon angerufen. → ?
+    a:
+    - ya habíamos llamado al seguro
+    code: PER
+  - p: Sie hatte es nicht gesehen. → ?
+    a:
+    - no lo había visto
+    - ella no lo había visto
+    code: PER
+  - vars:
+    - - Ya ___ salido. (el avión)
+      - había
+    - - Nunca ___ estado allí. (nosotros)
+      - habíamos
+    - - ¿Ya ___ comido? (tú)
+      - habías
+    - - Ellos ya ___ llegado.
+      - habían
+    code: PER
+  fast:
+  - - yo → ___ salido
+    - - había
+      - habría
+    - 0
+  - - nosotros → ___ visto
+    - - habíamos
+      - hemos
+    - 0
+  - - hacer → había ___
+    - - hecho
+      - hacido
+    - 0
+  - - Cuando llegué, ya ___ salido.
+    - - había
+      - ha
+    - 0
+  names:
+  - Tomás
+  - Lisboa
+  - Madrid

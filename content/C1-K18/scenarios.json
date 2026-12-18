@@ -217,6 +217,95 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "¿Debe tener límites la libertad de expresión?",
+      "text": "Pocas cuestiones generan tanta polarización como la de los límites de la libertad de expresión. Para unos, se trata de un derecho casi absoluto, base del estado de derecho y garantía frente a la censura del poder. Para otros, una sociedad democrática no puede tolerar discursos que inciten a la violencia o al odio contra determinados grupos. Ambas posturas tienen argumentos sólidos, y quizá el error esté en plantear el debate como una elección entre dos extremos. Es cierto que la historia ofrece ejemplos dramáticos de lo que ocurre cuando un gobierno decide qué opiniones son aceptables: durante la dictadura, la prensa sufrió una censura sistemática y muchos escritores tuvieron que elegir entre el silencio y el exilio. Esa memoria histórica explica la desconfianza de muchos ciudadanos ante cualquier restricción. Sin embargo, también es cierto que las palabras no son inocentes. El racismo, la xenofobia o el machismo no se limitan a ideas en abstracto: a menudo preceden a la discriminación y, en los casos más graves, a la violencia. Proteger la dignidad de las personas forma parte, igualmente, de los derechos humanos. ¿Dónde trazar entonces la línea? Los tribunales de la mayoría de los países europeos distinguen entre la crítica, por dura u ofensiva que resulte, y la incitación directa a la violencia contra personas concretas. La primera debe protegerse; la segunda, no. Esta distinción, aunque imperfecta, tiene una ventaja: obliga a juzgar los hechos y no las ideologías. El verdadero peligro, a mi juicio, no reside solo en la censura del Estado, sino en la autocensura de una ciudadanía que, por miedo al linchamiento en las redes sociales, deja de expresar opiniones incómodas. Una democracia madura necesita ciudadanos capaces de escuchar posiciones que les molestan y de responder con argumentos, no con insultos. En definitiva, defender la libertad de expresión no significa defender cualquier cosa que se diga, sino defender el espacio donde el desacuerdo puede producirse sin miedo. Y ese espacio, como cualquier bien común, hay que cuidarlo entre todos. Quizá la pregunta no sea tanto dónde poner los límites, sino quién debe ponerlos. Dejar esa decisión en manos de las grandes plataformas digitales, cuyos criterios son poco transparentes, plantea problemas nuevos que todavía no hemos resuelto.",
+      "gloss": {
+       "cuestiones": "Fragen",
+       "absoluto": "absolut",
+       "garantía": "Garantie",
+       "frente a": "gegenüber",
+       "discursos": "Reden",
+       "inciten": "aufstacheln",
+       "odio": "Hass",
+       "determinados": "bestimmt",
+       "sólidos": "solide",
+       "extremos": "Extreme",
+       "dramáticos": "dramatisch",
+       "aceptables": "akzeptabel",
+       "prensa": "Presse",
+       "sistemática": "systematisch",
+       "restricción": "Einschränkung",
+       "inocentes": "unschuldig",
+       "en abstracto": "abstrakt",
+       "preceden": "gehen voraus",
+       "igualmente": "ebenso",
+       "trazar": "ziehen",
+       "ofensiva": "beleidigend",
+       "incitación": "Aufstachelung",
+       "imperfecta": "unvollkommen",
+       "hechos": "Taten",
+       "a mi juicio": "meiner Meinung nach",
+       "autocensura": "Selbstzensur",
+       "linchamiento": "Hetzjagd",
+       "incómodas": "unbequem",
+       "madura": "reif",
+       "capaces": "fähig",
+       "producirse": "stattfinden",
+       "espacio": "Raum",
+       "democrática": "demokratisch",
+       "democracia": "Demokratie",
+       "europeos": "europäisch",
+       "escritores": "Schriftsteller",
+       "posiciones": "Positionen",
+       "Estado": "Staat",
+       "peligro": "Gefahr",
+       "desconfianza": "Misstrauen",
+       "ejemplos": "Beispiele",
+       "exceso": "Übermaß",
+       "influencia": "Einfluss",
+       "reside": "liegt",
+       "restricciones": "Einschränkungen",
+       "en manos de": "in den Händen von",
+       "plataformas digitales": "digitale Plattformen",
+       "criterios": "Kriterien",
+       "transparentes": "transparent",
+       "resuelto": "gelöst"
+      },
+      "q": [
+       {
+        "q": "¿Qué explica la desconfianza de muchos ciudadanos ante las restricciones?",
+        "o": [
+         "la memoria de la censura durante la dictadura",
+         "la influencia de las redes sociales",
+         "la falta de leyes"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué distinguen los tribunales europeos?",
+        "o": [
+         "la crítica de la incitación directa a la violencia",
+         "las ideas de izquierda y de derecha",
+         "la prensa de las redes"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuál es el verdadero peligro según el autor?",
+        "o": [
+         "la autocensura por miedo",
+         "la falta de tribunales",
+         "el exceso de debates"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -444,6 +533,94 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Podcast «Acentos»: hablamos con una lingüista argentina",
+      "text": "Bienvenidos a un nuevo episodio de «Acentos». Hoy tenemos con nosotros a Mariana Sosa, lingüista argentina que investiga las variedades del español en América. Mariana, ¿cuál es el principal error que cometen los estudiantes europeos cuando llegan a Buenos Aires? — Bueno, el primer choque es el voseo. Acá no decimos «tú tienes», sino «vos tenés», y en el imperativo «vení» o «decime». Muchos estudiantes creen que es un error o una forma vulgar, pero es la norma culta en todo el Río de la Plata, la usan igual los periodistas que los profesores universitarios. — ¿Y la pronunciación? — Es otro tema. En Buenos Aires la «ll» y la «y» suenan casi como una «sh». «Yo me llamo» suena algo así como «sho me shamo». Además, como en casi toda América, no distinguimos la «c» de la «s»: practicamos el seseo. Al principio cuesta, pero a las dos semanas el oído se acostumbra. — ¿Hay diferencias de vocabulario que puedan crear malentendidos? — ¡Muchísimas! El ejemplo clásico es «coger», que en España es un verbo totalmente normal y acá tiene un significado vulgar. También cambian las palabras cotidianas: decimos «colectivo» en lugar de «autobús», «plata» en lugar de «dinero» y «celular» en lugar de «móvil». Y en México, por ejemplo, «ahorita» puede significar «ahora mismo» o «dentro de un rato», según el tono. — ¿Qué consejo darías a quien aprende español en España y viaja a América? — Que escuche mucho: pódcast, radio, telenovelas. Y sobre todo, que no piense que existe un español «correcto» y otros «incorrectos». Hay más de quinientos millones de hispanohablantes, y la gran mayoría vive en América. Todas las variedades son igual de válidas. Lo importante es entender a los demás y adaptarse un poco, igual que hacemos nosotros cuando hablamos con un español. — Muchas gracias, Mariana. Y a ustedes, queridos oyentes, nos escuchamos en el próximo episodio. Después de la entrevista, la lingüista nos dejó una lista de recursos para practicar: emisoras de radio de Buenos Aires, Bogotá y Ciudad de México que se pueden escuchar por internet, y algunas series latinoamericanas con subtítulos. Según ella, quince minutos al día de escucha atenta valen más que una hora de gramática.",
+      "gloss": {
+       "episodio": "Folge",
+       "lingüista": "Sprachwissenschaftlerin",
+       "investiga": "erforscht",
+       "variedades": "Varietäten",
+       "choque": "Schock",
+       "norma culta": "gebildeter Standard",
+       "universitarios": "Universitäts-",
+       "pronunciación": "Aussprache",
+       "oído": "Gehör",
+       "muchísimas": "sehr viele",
+       "clásico": "klassisch",
+       "totalmente": "völlig",
+       "cotidianas": "alltäglich",
+       "tono": "Tonfall",
+       "radio": "Radio",
+       "correcto": "richtig",
+       "incorrectos": "falsch",
+       "válidas": "gültig",
+       "oyentes": "Zuhörer",
+       "queridos": "liebe",
+       "coger": "nehmen (Spanien)",
+       "Acentos": "Acentos",
+       "Mariana": "Mariana",
+       "Sosa": "Sosa",
+       "europeos": "europäisch",
+       "Buenos Aires": "Buenos Aires",
+       "Río de la Plata": "Río de la Plata",
+       "plata": "Geld (Am.)",
+       "colectivo": "Bus (Arg.)",
+       "acá": "hier",
+       "decime": "sag mir",
+       "sho me shamo": "(Aussprache)",
+       "distinguimos": "unterscheiden wir",
+       "practicamos": "praktizieren wir",
+       "nos escuchamos": "wir hören uns",
+       "carro": "Auto (Am.)",
+       "demás": "übrige",
+       "guagua": "Bus (Karibik)",
+       "imperativo": "Imperativ",
+       "millones": "Millionen",
+       "sh": "sch",
+       "recursos": "Ressourcen",
+       "Bogotá": "Bogotá",
+       "Ciudad de México": "Mexiko-Stadt",
+       "escucha": "Zuhören",
+       "atenta": "aufmerksam",
+       "valen": "sind wert",
+       "gramática": "Grammatik",
+       "latinoamericanas": "lateinamerikanisch"
+      },
+      "q": [
+       {
+        "q": "¿Qué opina Mariana del voseo?",
+        "o": [
+         "Es la norma culta en el Río de la Plata.",
+         "Es una forma vulgar.",
+         "Es un error de los jóvenes."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué palabra se usa en Argentina en lugar de «autobús»?",
+        "o": [
+         "colectivo",
+         "carro",
+         "guagua"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuál es su consejo principal?",
+        "o": [
+         "escuchar mucho y no pensar que hay un español correcto",
+         "aprender solo el español de España",
+         "evitar el voseo"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -659,6 +836,100 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Gabriel García Márquez y el realismo mágico",
+      "text": "Cuando en 1967 apareció «Cien años de soledad», pocos imaginaban que aquella novela de un escritor colombiano casi desconocido iba a convertirse en una de las obras maestras de la literatura universal. La historia de la familia Buendía a lo largo de siete generaciones, en el pueblo imaginario de Macondo, combinaba con total naturalidad lo cotidiano y lo extraordinario: una mujer sube al cielo mientras tiende la ropa, llueve durante cuatro años, once meses y dos días, y nadie en el pueblo parece sorprenderse. Esa manera de narrar recibió el nombre de realismo mágico. Su clave no está en lo fantástico en sí, sino en el tono: el narrador cuenta los prodigios con la misma serenidad con que describiría una comida familiar. El propio García Márquez explicó que aprendió esa técnica de su abuela, que contaba las cosas más increíbles con total seriedad. Detrás de la magia, sin embargo, hay una lectura muy concreta de la historia latinoamericana. Las guerras civiles, la llegada de la compañía bananera extranjera o la matanza de los trabajadores, que después nadie recuerda, son alegorías de episodios reales de Colombia. La soledad del título no es solo la de los personajes, sino la de todo un continente condenado, según el autor, a repetir sus errores por falta de memoria colectiva. El realismo mágico tuvo tanto éxito que acabó convirtiéndose en una etiqueta comercial, y muchos escritores latinoamericanos posteriores, como los de la generación del McOndo, reaccionaron contra ella: querían mostrar una América urbana y contemporánea, lejos de los pueblos míticos. Aun así, la influencia de García Márquez, premio Nobel en 1982, sigue presente en autores de todo el mundo. Leer hoy «Cien años de soledad» es descubrir que una gran novela puede ser, al mismo tiempo, un juego de la imaginación y una profunda reflexión sobre la historia, el poder y el olvido. Para quien quiera acercarse a su obra por primera vez, muchos críticos recomiendan empezar por textos más breves, como «Crónica de una muerte anunciada» o sus cuentos, en los que ya aparecen los temas que desarrollaría a lo largo de toda su larga vida de escritor.",
+      "gloss": {
+       "desconocido": "unbekannt",
+       "convertirse": "werden",
+       "universal": "Welt-",
+       "generaciones": "Generationen",
+       "imaginario": "erfunden",
+       "naturalidad": "Natürlichkeit",
+       "extraordinario": "außergewöhnlich",
+       "tiende la ropa": "die Wäsche aufhängt",
+       "fantástico": "fantastisch",
+       "prodigios": "Wunder",
+       "serenidad": "Gelassenheit",
+       "seriedad": "Ernst",
+       "magia": "Magie",
+       "lectura": "Lesart",
+       "bananera": "Bananen-",
+       "matanza": "Massaker",
+       "continente": "Kontinent",
+       "condenado": "verurteilt",
+       "etiqueta": "Etikett",
+       "comercial": "kommerziell",
+       "posteriores": "spätere",
+       "reaccionaron": "reagierten",
+       "urbana": "städtisch",
+       "míticos": "mythisch",
+       "influencia": "Einfluss",
+       "profunda": "tief",
+       "reflexión": "Nachdenken",
+       "Cien años de soledad": "Hundert Jahre Einsamkeit",
+       "Buendía": "Buendía",
+       "Macondo": "Macondo",
+       "McOndo": "McOndo",
+       "Gabriel": "Gabriel",
+       "García Márquez": "García Márquez",
+       "Colombia": "Kolumbien",
+       "latinoamericana": "lateinamerikanisch",
+       "colombiano": "kolumbianisch",
+       "trabajadores": "Arbeiter",
+       "aun así": "trotzdem",
+       "extranjera": "ausländisch",
+       "imaginaban": "ahnten",
+       "propio": "selbst",
+       "sorprenderse": "sich wundern",
+       "caracteriza": "kennzeichnet",
+       "combinaba": "verband",
+       "convirtiéndose": "werdend",
+       "cotidiano": "Alltägliches",
+       "episodios": "Ereignisse",
+       "familiar": "familiär",
+       "generación": "Generation",
+       "mundo": "Welt",
+       "críticos": "Kritiker",
+       "breves": "kurz",
+       "textos": "Texte",
+       "Crónica de una muerte anunciada": "Chronik eines angekündigten Todes",
+       "desarrollaría": "entwickeln sollte"
+      },
+      "q": [
+       {
+        "q": "¿Qué caracteriza el tono del realismo mágico?",
+        "o": [
+         "Se cuentan los prodigios con serenidad, como algo normal.",
+         "Todo es fantástico y exagerado.",
+         "El narrador se ríe de los personajes."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué hay detrás de la magia en la novela?",
+        "o": [
+         "episodios reales de la historia de Colombia",
+         "la vida privada del autor",
+         "mitos europeos"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Contra qué reaccionó la generación del McOndo?",
+        "o": [
+         "contra la etiqueta comercial del realismo mágico",
+         "contra la literatura urbana",
+         "contra el premio Nobel"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

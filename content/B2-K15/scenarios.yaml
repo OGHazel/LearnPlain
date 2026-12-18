@@ -86,7 +86,7 @@ scenarios:
     test:
       - say: "¿Qué tal la película de anoche? | Wie war der Film gestern Abend?"
       - type: Sag, dass die Schauspieler gut waren, aber das Drehbuch schwach.
-        acc: ["guion"]
+        acc: ["actor\\w*", "guion"]
         model: Los actores eran buenos, pero el guion era malo.
       - type: Sag, dass sie ihr gefallen hätte, wenn sie mitgekommen wäre.
         acc: ["si hubieras|si hubieses", "habria|hubiera"]
@@ -222,7 +222,7 @@ scenarios:
     test:
       - say: "¿Y qué hago si me pide perdón? | Und was mache ich, wenn er sich entschuldigt?"
       - type: Rate ihr, ihm zu verzeihen.
-        acc: ["perdon\\w*"]
+        acc: ["perdon\\w*", "yo que tu|deberias|te aconsejo|yo en tu lugar|perdonale|perdonalo|perdonarle|perdonarlo"]
         model: Yo que tú, lo perdonaría.
       - type: Sag, dass es sich nicht lohnt, Groll zu hegen.
         acc: ["rencor"]

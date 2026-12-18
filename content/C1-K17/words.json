@@ -9660,6 +9660,26 @@
   ]
  },
  {
+  "id": "soler",
+  "es": "soler",
+  "de": [
+   "pflegen zu, gewöhnlich tun"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Suelo revisar los datos dos veces.",
+   "Normalerweise prüfe ich die Daten zweimal."
+  ]
+ },
+ {
   "id": "abuso_de_poder",
   "es": "el abuso de poder",
   "de": [

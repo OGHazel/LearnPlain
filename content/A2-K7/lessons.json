@@ -1,0 +1,1489 @@
+{
+ "cl": "A2-K7",
+ "lessons": [
+  {
+   "id": "L13",
+   "block": 0,
+   "title": "Gleich, gerade, eben: Verbketten",
+   "emoji": "🔗",
+   "can": "Ich kann sagen, was ich vorhabe, was gerade passiert und was ich eben gemacht habe.",
+   "parrot": [
+    "Voy a celebrar mi cumpleaños. | Ich werde meinen Geburtstag feiern.",
+    "Estoy haciendo la cena. | Ich mache gerade das Abendessen.",
+    "Acabo de llegar a casa. | Ich bin gerade (eben) nach Hause gekommen."
+   ],
+   "merk": {
+    "f": "ir a + Inf. = gleich / bald · estar + -ando/-iendo = gerade · acabar de + Inf. = eben · seguir + -ando = immer noch",
+    "b": "Nur das erste Verb wird konjugiert, das zweite bleibt in seiner Grundform – wie eine Kette mit einem Anhänger."
+   },
+   "words": [
+    "ir_a",
+    "acabar_de",
+    "acabar",
+    "estar_gerundio",
+    "seguir_gerundio",
+    "ahora_mismo",
+    "ya_adv",
+    "invitacion",
+    "regalo",
+    "invitado",
+    "cena_fiesta",
+    "plan",
+    "confirmar",
+    "aceptar",
+    "rechazar",
+    "avisar",
+    "cancelar",
+    "celebrar",
+    "felicitar",
+    "me_encantaria",
+    "con_mucho_gusto",
+    "por_desgracia",
+    "otro_dia",
+    "proxima_vez",
+    "gimnasio",
+    "entrenar",
+    "apuntarse",
+    "clase",
+    "hacer_yoga",
+    "mudanza",
+    "feliz_cumpleanos",
+    "felicidades"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Perífrasis sind Verbketten:"
+      ],
+      [
+       "",
+       " ein konjugiertes Verb + Infinitiv oder Gerundium. Sie sagen, "
+      ],
+      [
+       "i",
+       "wann"
+      ],
+      [
+       "",
+       " oder "
+      ],
+      [
+       "i",
+       "wie"
+      ],
+      [
+       "",
+       " etwas passiert."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Kette"
+       ]
+      ],
+      [
+       [
+        "",
+        "Bedeutung"
+       ]
+      ],
+      [
+       [
+        "",
+        "Beispiel"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "ir a + Infinitiv"
+        ]
+       ],
+       [
+        [
+         "",
+         "gleich, bald, vorhaben"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Voy a"
+        ],
+        [
+         "",
+         " llamar a Ana."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "estar + Gerundium"
+        ]
+       ],
+       [
+        [
+         "",
+         "gerade dabei sein"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Estoy"
+        ],
+        [
+         "",
+         " cocin"
+        ],
+        [
+         "b",
+         "ando"
+        ],
+        [
+         "",
+         "."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "acabar de + Infinitiv"
+        ]
+       ],
+       [
+        [
+         "",
+         "eben, gerade erst"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Acabo de"
+        ],
+        [
+         "",
+         " llegar."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "seguir + Gerundium"
+        ]
+       ],
+       [
+        [
+         "",
+         "immer noch"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Sigue"
+        ],
+        [
+         "",
+         " llov"
+        ],
+        [
+         "b",
+         "iendo"
+        ],
+        [
+         "",
+         "."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "volver a + Infinitiv"
+        ]
+       ],
+       [
+        [
+         "",
+         "wieder"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Vuelvo a"
+        ],
+        [
+         "",
+         " empezar."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "tener que + Infinitiv"
+        ]
+       ],
+       [
+        [
+         "",
+         "müssen"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Tengo que"
+        ],
+        [
+         "",
+         " trabajar."
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Gerundium:"
+      ],
+      [
+       "",
+       " -ar → "
+      ],
+      [
+       "b",
+       "-ando"
+      ],
+      [
+       "",
+       " (hablando) · -er / -ir → "
+      ],
+      [
+       "b",
+       "-iendo"
+      ],
+      [
+       "",
+       " (comiendo, viviendo) · leer → leyendo · dormir → durmiendo · decir → diciendo."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Pronomen"
+      ],
+      [
+       "",
+       " dürfen vorne oder hinten stehen: "
+      ],
+      [
+       "i",
+       "Lo voy a hacer"
+      ],
+      [
+       "",
+       " = "
+      ],
+      [
+       "i",
+       "Voy a hacerlo"
+      ],
+      [
+       "",
+       " · "
+      ],
+      [
+       "i",
+       "Te estoy esperando"
+      ],
+      [
+       "",
+       " = "
+      ],
+      [
+       "i",
+       "Estoy esperándote"
+      ],
+      [
+       "",
+       "."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " „Ich "
+      ],
+      [
+       "i",
+       "bin am"
+      ],
+      [
+       "",
+       " Kochen“ ist im Deutschen Umgangssprache, "
+      ],
+      [
+       "i",
+       "estoy cocinando"
+      ],
+      [
+       "",
+       " ist ganz normales Spanisch. Und „Ich "
+      ],
+      [
+       "i",
+       "habe"
+      ],
+      [
+       "",
+       " gerade gegessen“ heißt nicht "
+      ],
+      [
+       "i",
+       "he comido ahora"
+      ],
+      [
+       "",
+       ", sondern "
+      ],
+      [
+       "b",
+       "*acabo de"
+      ],
+      [
+       "",
+       " comer*."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Hola, Lucía. Ahora mismo estoy haciendo la cena para el cumpleaños de Juan. Acabo de comprar un regalo. Los invitados van a llegar a las nueve. ¿Vas a venir? Sigue lloviendo, así que trae paraguas.",
+    "targets": [
+     "estoy",
+     "haciendo",
+     "acabo",
+     "comprar",
+     "van",
+     "llegar",
+     "vas",
+     "venir",
+     "sigue",
+     "lloviendo"
+    ],
+    "q": {
+     "q": "Was hat die Person eben erst gemacht?",
+     "o": [
+      "ein Geschenk gekauft",
+      "das Essen gekocht",
+      "Juan angerufen"
+     ],
+     "a": 0,
+     "why": "acabo de comprar = eben gekauft."
+    }
+   },
+   "choice": [
+    {
+     "s": "Estoy hablando con mi madre.",
+     "q": "Was passiert?",
+     "o": [
+      "Ich spreche gerade mit meiner Mutter.",
+      "Ich werde mit meiner Mutter sprechen.",
+      "Ich habe mit meiner Mutter gesprochen."
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "estar + -ando = gerade."
+    },
+    {
+     "s": "Acabo de comer.",
+     "q": "Wann wurde gegessen?",
+     "o": [
+      "eben",
+      "gleich",
+      "jeden Tag"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "acabar de = eben, gerade erst."
+    },
+    {
+     "s": "Vamos a celebrar la fiesta el sábado.",
+     "q": "Wann ist die Feier?",
+     "o": [
+      "in der Zukunft",
+      "in der Vergangenheit"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "ir a + Infinitiv → Zukunft."
+    },
+    {
+     "s": "Sigue lloviendo.",
+     "q": "Was heißt das?",
+     "o": [
+      "Es regnet immer noch.",
+      "Es hat aufgehört zu regnen.",
+      "Es wird regnen."
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "seguir + -iendo = immer noch."
+    },
+    {
+     "s": "Por desgracia, no puedo ir.",
+     "q": "Nimmt die Person die Einladung an?",
+     "o": [
+      "ja",
+      "nein"
+     ],
+     "a": 1,
+     "code": "LEX",
+     "why": "por desgracia = leider."
+    }
+   ],
+   "type": [
+    {
+     "s": "Mañana ___ a llamar a Ana. (yo)",
+     "h": "ir",
+     "a": [
+      "voy"
+     ],
+     "code": "PER",
+     "rule": "yo → voy a."
+    },
+    {
+     "s": "Los niños están ___ en el patio.",
+     "h": "jugar",
+     "a": [
+      "jugando"
+     ],
+     "code": "PER",
+     "rule": "-ar → -ando."
+    },
+    {
+     "s": "Mi hermana ___ de llegar. (eben)",
+     "h": "acabar",
+     "a": [
+      "acaba"
+     ],
+     "code": "PER",
+     "rule": "ella → acaba de."
+    },
+    {
+     "s": "¿Qué estás ___? (tú, leer)",
+     "h": "leer",
+     "a": [
+      "leyendo"
+     ],
+     "code": "ORT",
+     "rule": "leer → leyendo (mit y)."
+    },
+    {
+     "s": "Mis amigos ___ trabajando en la empresa. (immer noch)",
+     "h": "seguir",
+     "a": [
+      "siguen"
+     ],
+     "code": "PER",
+     "rule": "seguir → siguen (e→i)."
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Ahora mismo ___ cocinando.",
+     "o": [
+      "estoy",
+      "soy"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "estar + Gerundium."
+    },
+    {
+     "s": "Ayer ___ al gimnasio.",
+     "o": [
+      "fui",
+      "voy a ir"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "ayer → Indefinido."
+    },
+    {
+     "s": "La próxima vez ___ más temprano.",
+     "o": [
+      "voy a llegar",
+      "llegué"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "Zukunft → ir a."
+    },
+    {
+     "s": "Acabo ___ cancelar la cita.",
+     "o": [
+      "de",
+      "a"
+     ],
+     "a": 0,
+     "code": "PRE",
+     "why": "acabar de + Infinitiv."
+    },
+    {
+     "s": "Me ___ ir, pero no puedo.",
+     "o": [
+      "encantaría",
+      "encanta"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "Höflich absagen: me encantaría … pero."
+    }
+   ],
+   "read": {
+    "title": "Una invitación por mensaje",
+    "text": "¡Hola, Pablo! Acabo de ver tu mensaje. Muchas gracias por la invitación. Me encantaría ir a tu fiesta, pero por desgracia el sábado voy a estar en casa de mis padres: mi madre va a celebrar su cumpleaños. Ahora mismo estoy buscando un regalo para ella. ¿Quedamos otro día? El domingo por la tarde estoy libre. Sara",
+    "q": [
+     {
+      "q": "¿Va a ir Sara a la fiesta de Pablo?",
+      "o": [
+       "No, va a estar con sus padres.",
+       "Sí, el sábado.",
+       "Sí, el domingo."
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué está haciendo Sara ahora?",
+      "o": [
+       "Está buscando un regalo.",
+       "Está en la fiesta.",
+       "Está en el gimnasio."
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué quiere hacer Sara?",
+      "o": [
+       "Quedar otro día.",
+       "Cancelar el cumpleaños.",
+       "Ir juntos al gimnasio."
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Eine Freundin lädt dich ein, aber du kannst nicht. Schreib ihr eine Nachricht (5 Sätze): danke, sag ab, erklär, was du gerade machst und was du vorhast, und schlag einen anderen Tag vor.",
+    "minSent": 5,
+    "req": [
+     {
+      "label": "ir a + Infinitiv",
+      "re": "\\b(voy|vas|va|vamos|vais|van) a \\w+(ar|er|ir)\\b"
+     },
+     {
+      "label": "estar + Gerundium",
+      "re": "\\b(estoy|estás|está|estamos|están) \\w+(ando|iendo|yendo)\\b"
+     },
+     {
+      "label": "Höfliche Absage",
+      "re": "\\b(me encantaría|por desgracia|lo siento)\\b"
+     }
+    ],
+    "model": "¡Hola, Marta! Muchas gracias por la invitación. Me encantaría ir, pero por desgracia no puedo. Esta semana estoy haciendo la mudanza. El viernes voy a llevar las cosas al piso nuevo. ¿Quedamos otro día? El lunes estoy libre.",
+    "codes": [
+     "TEM",
+     "PER",
+     "PRE",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Ich mache gerade das Abendessen. → ?",
+     "a": [
+      "estoy haciendo la cena"
+     ],
+     "code": "TEM"
+    },
+    {
+     "p": "Ich bin eben angekommen. → ?",
+     "a": [
+      "acabo de llegar"
+     ],
+     "code": "LEX"
+    },
+    {
+     "p": "Wir werden am Samstag feiern. → ?",
+     "a": [
+      "vamos a celebrar el sábado",
+      "el sábado vamos a celebrar"
+     ],
+     "code": "TEM",
+     "accent": "vamos a celebrar el sábado"
+    },
+    {
+     "p": "Es regnet immer noch. → ?",
+     "a": [
+      "sigue lloviendo"
+     ],
+     "code": "LEX"
+    },
+    {
+     "vars": [
+      [
+       "Mañana ___ a trabajar. (yo, ir)",
+       "voy"
+      ],
+      [
+       "Ahora ___ leyendo. (yo, estar)",
+       "estoy"
+      ],
+      [
+       "___ de llegar. (nosotros, acabar)",
+       "acabamos"
+      ],
+      [
+       "Los niños ___ jugando. (seguir)",
+       "siguen"
+      ]
+     ],
+     "code": "PER"
+    }
+   ],
+   "fast": [
+    [
+     "Estoy ___ (comer)",
+     [
+      "comiendo",
+      "comando"
+     ],
+     0
+    ],
+    [
+     "Voy ___ llamar.",
+     [
+      "a",
+      "de"
+     ],
+     0
+    ],
+    [
+     "Acabo ___ llegar.",
+     [
+      "de",
+      "a"
+     ],
+     0
+    ],
+    [
+     "Sigue ___ (llover)",
+     [
+      "lloviendo",
+      "llovando"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Pablo",
+    "Sara",
+    "Juan",
+    "Lucía",
+    "Marta"
+   ],
+   "cluster": "A2-K7"
+  },
+  {
+   "id": "L14",
+   "block": 1,
+   "title": "Größer, teurer, am besten: Vergleiche und Mengen",
+   "emoji": "📏",
+   "can": "Ich kann Wohnungen, Preise und Angebote vergleichen und Mengen angeben.",
+   "parrot": [
+    "Este piso es más grande que el otro. | Diese Wohnung ist größer als die andere.",
+    "El gimnasio es tan caro como la piscina. | Das Fitnessstudio ist so teuer wie das Schwimmbad.",
+    "Es el mejor piso de la zona. | Es ist die beste Wohnung in der Gegend."
+   ],
+   "merk": {
+    "f": "más / menos + Adj. + que · tan + Adj. + como · el / la más … de · bueno → mejor, malo → peor",
+    "b": "Wie im Deutschen ‚mehr … als‘ – nur dass Spanisch ‚größer‘ in zwei Wörter teilt: más grande."
+   },
+   "words": [
+    "mas_que",
+    "menos_que",
+    "tan_como",
+    "tan",
+    "tanto",
+    "mejor_adj",
+    "peor",
+    "el_mas",
+    "el_mejor",
+    "el_peor",
+    "mitad",
+    "doble",
+    "mayoria",
+    "varios",
+    "algunos",
+    "ambos",
+    "mas_de",
+    "menos_de",
+    "contrato",
+    "propietario",
+    "agencia",
+    "anuncio",
+    "metro_cuadrado",
+    "zona",
+    "amueblado",
+    "mueble",
+    "gastos",
+    "incluido",
+    "garaje",
+    "disponible",
+    "soleado",
+    "exterior",
+    "al_mes",
+    "seiscientos",
+    "cuota"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Vergleiche"
+      ],
+      [
+       "",
+       " bildet Spanisch mit Wörtern, nicht mit Endungen."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [],
+      [
+       [
+        "",
+        "Form"
+       ]
+      ],
+      [
+       [
+        "",
+        "Beispiel"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "mehr … als"
+        ]
+       ],
+       [
+        [
+         "b",
+         "más"
+        ],
+        [
+         "",
+         " + Adj. + "
+        ],
+        [
+         "b",
+         "que"
+        ]
+       ],
+       [
+        [
+         "",
+         "Este piso es "
+        ],
+        [
+         "b",
+         "más"
+        ],
+        [
+         "",
+         " grande "
+        ],
+        [
+         "b",
+         "que"
+        ],
+        [
+         "",
+         " el otro."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "weniger … als"
+        ]
+       ],
+       [
+        [
+         "b",
+         "menos"
+        ],
+        [
+         "",
+         " + Adj. + "
+        ],
+        [
+         "b",
+         "que"
+        ]
+       ],
+       [
+        [
+         "",
+         "Es "
+        ],
+        [
+         "b",
+         "menos"
+        ],
+        [
+         "",
+         " caro "
+        ],
+        [
+         "b",
+         "que"
+        ],
+        [
+         "",
+         " el centro."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "so … wie"
+        ]
+       ],
+       [
+        [
+         "b",
+         "tan"
+        ],
+        [
+         "",
+         " + Adj. + "
+        ],
+        [
+         "b",
+         "como"
+        ]
+       ],
+       [
+        [
+         "",
+         "Es "
+        ],
+        [
+         "b",
+         "tan"
+        ],
+        [
+         "",
+         " soleado "
+        ],
+        [
+         "b",
+         "como"
+        ],
+        [
+         "",
+         " el otro."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "am …sten"
+        ]
+       ],
+       [
+        [
+         "b",
+         "el / la más"
+        ],
+        [
+         "",
+         " + Adj. (+ "
+        ],
+        [
+         "b",
+         "de"
+        ],
+        [
+         "",
+         ")"
+        ]
+       ],
+       [
+        [
+         "",
+         "Es "
+        ],
+        [
+         "b",
+         "el más"
+        ],
+        [
+         "",
+         " barato "
+        ],
+        [
+         "b",
+         "de"
+        ],
+        [
+         "",
+         " la zona."
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Unregelmäßig:"
+      ],
+      [
+       "",
+       " bueno → "
+      ],
+      [
+       "b",
+       "mejor"
+      ],
+      [
+       "",
+       " (el mejor) · malo → "
+      ],
+      [
+       "b",
+       "peor"
+      ],
+      [
+       "",
+       " (el peor) · grande / pequeño (Alter) → mayor / menor."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Mengen:"
+      ],
+      [
+       "",
+       " "
+      ],
+      [
+       "i",
+       "tanto / tanta / tantos / tantas"
+      ],
+      [
+       "",
+       " + Nomen + "
+      ],
+      [
+       "i",
+       "como"
+      ],
+      [
+       "",
+       " (so viel … wie) · "
+      ],
+      [
+       "i",
+       "más de"
+      ],
+      [
+       "",
+       " / "
+      ],
+      [
+       "i",
+       "menos de"
+      ],
+      [
+       "",
+       " + Zahl (mehr als 600 €) · "
+      ],
+      [
+       "i",
+       "la mitad"
+      ],
+      [
+       "",
+       " (die Hälfte) · "
+      ],
+      [
+       "i",
+       "el doble"
+      ],
+      [
+       "",
+       " (das Doppelte) · "
+      ],
+      [
+       "i",
+       "la mayoría de"
+      ],
+      [
+       "",
+       " (die meisten)."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Deutsch sagt „größer“, „am größten“ – Spanisch immer "
+      ],
+      [
+       "i",
+       "más grande"
+      ],
+      [
+       "",
+       ", "
+      ],
+      [
+       "i",
+       "el más grande"
+      ],
+      [
+       "",
+       ". Und vor Zahlen steht nicht "
+      ],
+      [
+       "i",
+       "que"
+      ],
+      [
+       "",
+       ", sondern "
+      ],
+      [
+       "i",
+       "de"
+      ],
+      [
+       "",
+       ": „mehr als 600 €“ = "
+      ],
+      [
+       "i",
+       "más "
+      ],
+      [
+       "i",
+       "de"
+      ],
+      [
+       "i",
+       " 600 €"
+      ],
+      [
+       "",
+       "."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "El piso del centro es más caro que el piso de la playa, pero es más grande. El de la playa es tan soleado como el otro y tiene garaje. Para mí, es el mejor de los dos.",
+    "targets": [
+     "más",
+     "tan",
+     "como",
+     "mejor"
+    ],
+    "q": {
+     "q": "Welche Wohnung ist teurer?",
+     "o": [
+      "die im Zentrum",
+      "die am Strand",
+      "beide gleich"
+     ],
+     "a": 0,
+     "why": "más caro que el piso de la playa → das Zentrum ist teurer."
+    }
+   },
+   "choice": [
+    {
+     "s": "Este piso cuesta 600 €, ese piso 800 €.",
+     "q": "Was stimmt?",
+     "o": [
+      "Este piso es más barato que ese.",
+      "Este piso es tan caro como ese.",
+      "Este piso es más caro que ese."
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "600 < 800 → más barato."
+    },
+    {
+     "s": "Este gimnasio es mejor que el otro.",
+     "q": "Was heißt „mejor“?",
+     "o": [
+      "besser",
+      "größer",
+      "am besten"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "bueno → mejor."
+    },
+    {
+     "s": "El alquiler cuesta más ___ 600 euros.",
+     "q": "Welches Wort passt?",
+     "o": [
+      "de",
+      "que"
+     ],
+     "a": 0,
+     "code": "PRE",
+     "why": "Vor Zahlen: más de."
+    },
+    {
+     "s": "Mi piso es tan grande como el tuyo.",
+     "q": "Welche Wohnung ist größer?",
+     "o": [
+      "meine",
+      "deine",
+      "beide gleich"
+     ],
+     "a": 2,
+     "code": "LEX",
+     "why": "tan … como = so … wie."
+    },
+    {
+     "s": "La mayoría de los pisos tiene terraza.",
+     "q": "Wie viele Wohnungen haben eine Terrasse?",
+     "o": [
+      "die meisten",
+      "die Hälfte",
+      "keine"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "la mayoría = die meisten."
+    }
+   ],
+   "type": [
+    {
+     "s": "Este piso es ___ grande que el otro.",
+     "h": "mehr",
+     "a": [
+      "más"
+     ],
+     "code": "LEX",
+     "rule": "mehr … als = más … que.",
+     "accent": "más"
+    },
+    {
+     "s": "El barrio es tan tranquilo ___ el centro.",
+     "h": "wie",
+     "a": [
+      "como"
+     ],
+     "code": "LEX",
+     "rule": "tan … como."
+    },
+    {
+     "s": "Este es el ___ piso de la zona. (gut)",
+     "h": "Superlativ",
+     "a": [
+      "mejor"
+     ],
+     "code": "LEX",
+     "rule": "bueno → el mejor."
+    },
+    {
+     "s": "La piscina es ___ que el gimnasio. (schlecht)",
+     "h": "Komparativ",
+     "a": [
+      "peor"
+     ],
+     "code": "LEX",
+     "rule": "malo → peor."
+    },
+    {
+     "s": "No tengo ___ tiempo como tú.",
+     "h": "so viel",
+     "a": [
+      "tanto"
+     ],
+     "code": "KON",
+     "rule": "tanto + Nomen (el tiempo) + como."
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Las casas son más ___ que los pisos.",
+     "o": [
+      "caras",
+      "caros"
+     ],
+     "a": 0,
+     "code": "GEN",
+     "why": "las casas → caras."
+    },
+    {
+     "s": "El contrato ___ firmado.",
+     "o": [
+      "está",
+      "es"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "Ergebnis/Zustand → estar."
+    },
+    {
+     "s": "Ayer ___ un piso muy bonito.",
+     "o": [
+      "vimos",
+      "veíamos"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "ayer, einmal → Indefinido."
+    },
+    {
+     "s": "Tengo ___ muebles que tú.",
+     "o": [
+      "menos",
+      "menor"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "Menge: menos + Nomen."
+    },
+    {
+     "s": "Voy ___ firmar el contrato mañana.",
+     "o": [
+      "a",
+      "de"
+     ],
+     "a": 0,
+     "code": "PRE",
+     "why": "ir a + Infinitiv."
+    }
+   ],
+   "read": {
+    "title": "Dos anuncios",
+    "text": "Piso en el centro: 70 metros cuadrados, dos habitaciones, amueblado, muy soleado. 850 € al mes, gastos incluidos. Disponible en junio.\nPiso en la zona de la playa: 90 metros cuadrados, tres habitaciones, sin muebles, con garaje. 750 € al mes más gastos. Disponible ahora.\nEl piso de la playa es más grande y más barato, pero el del centro está amueblado y los gastos están incluidos.",
+    "q": [
+     {
+      "q": "¿Qué piso es más grande?",
+      "o": [
+       "el de la playa",
+       "el del centro",
+       "son iguales"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué piso tiene muebles?",
+      "o": [
+       "el del centro",
+       "el de la playa",
+       "ninguno"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Cuál está disponible ahora?",
+      "o": [
+       "el de la playa",
+       "el del centro",
+       "ambos"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Du suchst eine Wohnung und hast zwei angesehen. Vergleiche sie in 5 Sätzen (Größe, Preis, Lage) und sag, welche für dich die beste ist und warum.",
+    "minSent": 5,
+    "req": [
+     {
+      "label": "más / menos … que",
+      "re": "\\b(más|menos) \\w+ que\\b"
+     },
+     {
+      "label": "tan … como",
+      "re": "\\btan \\w+ como\\b"
+     },
+     {
+      "label": "Superlativ / mejor",
+      "re": "\\b(el|la) (mejor|peor|más|menos)\\b"
+     }
+    ],
+    "model": "El primer piso es más grande que el segundo. El segundo es menos caro, pero está lejos del centro. Los dos son tan soleados como mi piso de ahora. El primero tiene garaje. Para mí, el primero es el mejor porque es más tranquilo.",
+    "codes": [
+     "LEX",
+     "GEN",
+     "KON",
+     "PRE"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Diese Wohnung ist größer als die andere. → ?",
+     "a": [
+      "este piso es más grande que el otro"
+     ],
+     "code": "LEX",
+     "accent": "este piso es más grande que el otro"
+    },
+    {
+     "p": "so teuer wie → ?",
+     "a": [
+      "tan caro como"
+     ],
+     "code": "LEX"
+    },
+    {
+     "p": "mehr als 600 Euro → ?",
+     "a": [
+      "más de 600 euros",
+      "más de seiscientos euros"
+     ],
+     "code": "PRE",
+     "accent": "más de 600 euros"
+    },
+    {
+     "p": "das beste Fitnessstudio → ?",
+     "a": [
+      "el mejor gimnasio"
+     ],
+     "code": "LEX"
+    },
+    {
+     "vars": [
+      [
+       "Es ___ caro que el otro. (mehr)",
+       "más"
+      ],
+      [
+       "Es tan grande ___ el otro.",
+       "como"
+      ],
+      [
+       "Cuesta menos ___ 500 euros.",
+       "de"
+      ],
+      [
+       "Es el ___ de la zona. (gut)",
+       "mejor"
+      ]
+     ],
+     "code": "LEX"
+    }
+   ],
+   "fast": [
+    [
+     "más grande ___ el otro",
+     [
+      "que",
+      "como"
+     ],
+     0
+    ],
+    [
+     "tan caro ___ el otro",
+     [
+      "como",
+      "que"
+     ],
+     0
+    ],
+    [
+     "más ___ 600 €",
+     [
+      "de",
+      "que"
+     ],
+     0
+    ],
+    [
+     "bueno → ?",
+     [
+      "mejor",
+      "más bueno"
+     ],
+     0
+    ]
+   ],
+   "cluster": "A2-K7"
+  }
+ ]
+}

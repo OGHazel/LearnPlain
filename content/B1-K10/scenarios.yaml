@@ -151,5 +151,5 @@ scenarios:
         model: Sí. ¿Puedo dejar un recado para el señor García?
       - say: "Claro, dígame. | Natürlich, bitte."
       - type: Sag, dass du dich verspätest und um fünf kommst.
-        acc: ["tarde|cinco"]
+        acc: ["tarde|retraso", "cinco|5"]
         model: Que llego tarde, a las cinco.

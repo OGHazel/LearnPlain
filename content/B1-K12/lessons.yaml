@@ -1,0 +1,1122 @@
+# Lektionen dieses Clusters. Bauen: python tools/build_lessons.py B1-K12
+lessons:
+- id: L21
+  block: 0
+  title: 'No lo hagas: verneinter Imperativ'
+  emoji: 🚫
+  can: Ich kann sagen, was jemand nicht tun soll – freundlich oder bestimmt.
+  parrot:
+  - No te preocupes. | Mach dir keine Sorgen.
+  - No lo pagues todavía. | Bezahl es noch nicht.
+  - No se olvide del ticket. | Vergessen Sie den Kassenzettel nicht.
+  merk:
+    f: 'no + Subjuntivo: no hables, no comas, no vengas · Pronomen vor das Verb: no lo hagas'
+    b: Verneint gibt es keinen eigenen Imperativ – Spanisch leiht sich den Subjuntivo.
+  words:
+  - no_me_lo_des
+  - no_se_lo_digas
+  - no_lo_hagas
+  - no_hables
+  - no_vengas
+  - no_te_vayas
+  - no_te_olvides
+  - no_tengas_miedo
+  - no_pierdas
+  - no_pagues
+  - no_te_preocupes_por
+  - pedido
+  - tienda_online
+  - defecto
+  - defectuoso
+  - vale_gutschein
+  - hoja_de_reclamaciones
+  - atencion_al_cliente
+  - encargado
+  - dependiente
+  - etiqueta
+  - dentro_del_plazo
+  - fuera_de_plazo
+  - derecho
+  - consumidor
+  - exigir
+  - tarjeta_de_credito
+  - pago
+  - agotado
+  - hacer_un_pedido
+  - calidad
+  - usado
+  - sin_usar
+  theory: |
+    **Der verneinte Imperativ ist der Subjuntivo mit *no* davor** – für alle Personen.
+
+    | | bejaht | verneint |
+    |---|---|---|
+    | tú | habla · come · ven | **no hables** · **no comas** · **no vengas** |
+    | usted | hable · coma · venga | **no hable** · **no coma** · **no venga** |
+    | vosotros | hablad · comed | **no habléis** · **no comáis** |
+    | ustedes | hablen · coman | **no hablen** · **no coman** |
+
+    **Pronomen wandern nach vorn:** *Dímelo* → ***No me lo** digas.* · *Siéntate* → ***No te** sientes.* · *Pruébalo* → ***No lo** pruebes.*
+
+    **Rechtschreibung:** pagar → no pa**gu**es · buscar → no bus**qu**es · empezar → no empie**c**es.
+
+    > **Kontrast zum Deutschen:** Deutsch hängt einfach „nicht“ an: „Bezahl nicht!“ Spanisch wechselt die Form: *¡Paga!* → *¡No **pagues**!* Und die Pronomen stehen beim Verbot **vor** dem Verb, beim Gebot **hinten dran**.
+  notice:
+    text: —Quiero devolver estos zapatos. —No se preocupe. No los use más y no tire la etiqueta. Y no se olvide
+      del ticket. —Gracias. Y no me haga esperar mucho, por favor!
+    targets:
+    - preocupe
+    - use
+    - tire
+    - olvide
+    - haga
+    q:
+      q: Wo stehen die Pronomen beim verneinten Imperativ?
+      o:
+      - vor dem Verb
+      - hinten am Verb
+      - nach „no“ und nach dem Verb
+      a: 0
+      why: 'no + Pronomen + Verb: no se preocupe, no los use.'
+  choice:
+  - s: ¡No ___ la etiqueta! (tú, tirar)
+    q: Welche Form passt?
+    o:
+    - tires
+    - tira
+    a: 0
+    code: PER
+    why: 'verneint → Subjuntivo: no tires.'
+  - s: No te preocupes.
+    q: Was heißt das?
+    o:
+    - Mach dir keine Sorgen.
+    - Sorg dich!
+    - Du sorgst dich nicht.
+    a: 0
+    code: LEX
+    why: no te preocupes = keine Sorge.
+  - s: ¿El pedido? No ___ pagues todavía.
+    q: Welches Pronomen passt?
+    o:
+    - lo
+    - le
+    a: 0
+    code: PRO
+    why: el pedido → lo, vor dem Verb.
+  - s: No se lo digas a nadie.
+    q: Was soll man nicht?
+    o:
+    - es jemandem sagen
+    - ihn fragen
+    - etwas kaufen
+    a: 0
+    code: LEX
+    why: no se lo digas = sag es niemandem.
+  - s: Señora, no ___ aquí, por favor.
+    q: Welche Form passt? (usted, aparcar)
+    o:
+    - aparque
+    - aparca
+    a: 0
+    code: REG
+    why: usted, verneint → aparque.
+  type:
+  - s: ¡No ___ tarde! (tú, llegar)
+    h: verneint
+    a:
+    - llegues
+    code: ORT
+    rule: g → gu vor e.
+  - s: No ___ miedo. (tú, tener)
+    h: verneint
+    a:
+    - tengas
+    code: PER
+    rule: tengo → tengas.
+  - s: No ___ vayas todavía. (tú, irse)
+    h: Pronomen
+    a:
+    - te
+    code: PRO
+    rule: no te vayas.
+  - s: ¿El vale? No ___ pierdas. (es, tú)
+    h: Pronomen
+    a:
+    - lo
+    code: PRO
+    rule: no lo pierdas.
+  - s: No ___ con tarjeta, señor. (usted, pagar)
+    h: verneint usted
+    a:
+    - pague
+    code: ORT
+    rule: pagar → pague.
+  mixed:
+  - s: ¡___ el ticket! (tú, bejaht)
+    o:
+    - Guarda
+    - Guardes
+    a: 0
+    code: PER
+    why: bejaht → guarda.
+  - s: ¡No ___ el ticket! (tú)
+    o:
+    - tires
+    - tiras
+    a: 0
+    code: PER
+    why: verneint → Subjuntivo.
+  - s: El producto ___ agotado.
+    o:
+    - está
+    - es
+    a: 0
+    code: SE
+    why: Zustand → estar.
+  - s: Quiero que me ___ el dinero.
+    o:
+    - devuelvan
+    - devuelven
+    a: 0
+    code: TEM
+    why: querer que → Subjuntivo.
+  - s: Ayer ___ un pedido online.
+    o:
+    - hice
+    - haga
+    a: 0
+    code: TEM
+    why: ayer → Indefinido.
+  read:
+    title: Consejos para comprar online
+    text: No compres en una tienda online sin leer las opiniones de otros clientes. No pagues nunca con una tarjeta
+      de crédito en una página dudosa. Si el producto llega con un defecto, no lo uses y no tires el envase. Tienes
+      derecho a devolverlo dentro del plazo, normalmente catorce días. Y no te olvides de guardar el justificante
+      del pago.
+    q:
+    - q: ¿Qué no debes hacer si el producto llega con defecto?
+      o:
+      - usarlo y tirar el envase
+      - devolverlo
+      - guardar el justificante
+      a: 0
+    - q: ¿Cuánto tiempo tienes normalmente para devolverlo?
+      o:
+      - catorce días
+      - un mes
+      - un año
+      a: 0
+    - q: ¿Qué tienes que guardar?
+      o:
+      - el justificante del pago
+      - la tarjeta
+      - la página
+      a: 0
+  write:
+    prompt: 'Ein Freund kauft zum ersten Mal online. Gib ihm 5 Tipps: mindestens drei Verbote mit „no“ + Subjuntivo
+      und einmal mit Pronomen davor.'
+    minSent: 5
+    req:
+    - label: Verbot (no + Subj.)
+      re: \bno (\w+ )?\w+(es|as|éis|áis)\b
+      min: 3
+    - label: Pronomen vor dem Verb
+      re: \bno (lo|la|los|las|te|me|se)\b
+    model: No compres en páginas dudosas. No pagues con tarjeta de crédito si no es seguro. Lee las opiniones de
+      otros clientes. Si el producto llega roto, no lo uses. No tires el envase y no te olvides del plazo.
+    codes:
+    - PER
+    - PRO
+    - ORT
+    - REG
+  srs:
+  - p: Mach dir keine Sorgen. → ?
+    a:
+    - no te preocupes
+    code: PRO
+  - p: Bezahl es noch nicht. → ?
+    a:
+    - no lo pagues todavía
+    - todavía no lo pagues
+    code: PER
+  - p: Sag es ihm nicht. → ?
+    a:
+    - no se lo digas
+    code: PRO
+  - p: Geh nicht! → ?
+    a:
+    - ¡no te vayas!
+    - no te vayas
+    code: PRO
+    accent: ¡no te vayas!
+  - vars:
+    - - ¡No ___! (tú, hablar)
+      - hables
+    - - ¡No ___! (tú, venir)
+      - vengas
+    - - ¡No ___! (usted, pagar)
+      - pague
+    - - ¡No ___ hagas! (lo)
+      - lo
+    code: PER
+  fast:
+  - - tú, hablar → no ___
+    - - hables
+      - habla
+    - 0
+  - - tú, venir → no ___
+    - - vengas
+      - vienes
+    - 0
+  - - dímelo → no ___ digas
+    - - me lo
+      - lo me
+    - 0
+  - - tú, pagar → no ___
+    - - pagues
+      - pages
+    - 0
+- id: L22
+  block: 1
+  title: 'Me lo, se lo, nos lo: Pronomen kombiniert'
+  emoji: 🧩
+  can: Ich kann ohne Wiederholungen sagen, wer wem was gibt, schickt oder erklärt.
+  parrot:
+  - ¿Me lo puedes enviar? | Kannst du es mir schicken?
+  - Se lo he dicho a mi jefe. | Ich habe es meinem Chef gesagt.
+  - Nos lo explicaron ayer. | Sie haben es uns gestern erklärt.
+  merk:
+    f: 'wem vor was: me lo · te la · nos los · se las · le/les + lo/la → se'
+    b: 'Zwei Pronomen reisen immer zusammen: vor dem konjugierten Verb oder zusammen hinten dran.'
+  words:
+  - nos_lo
+  - me_los
+  - se_la
+  - se_los
+  - noticias
+  - telediario
+  - programa
+  - canal
+  - reportaje
+  - periodista
+  - presentador
+  - titular_noticia
+  - medios
+  - red_social
+  - bulo
+  - fuente
+  - fiable
+  - dudoso
+  - comentar
+  - indicar
+  - anunciar
+  - rumor
+  - desinformacion
+  - segun_la_noticia
+  theory: |
+    **Wenn beide Objekte Pronomen sind**, steht das indirekte (wem) vor dem direkten (was).
+
+    | wem | + was | Beispiel |
+    |---|---|---|
+    | me | lo, la, los, las | ¿El enlace? **Me lo** mandó Ana. |
+    | te | lo, la, los, las | **Te la** explico. |
+    | nos | lo, la, los, las | **Nos los** enseñaron. |
+    | **se** (statt le / les) | lo, la, los, las | ¿La noticia a tu madre? **Se la** conté. |
+
+    **Stellung:** vor dem konjugierten Verb (*Se lo he dicho*) · am Infinitiv oder Gerundium dürfen beide hinten hängen (*Voy a decírselo* = *Se lo voy a decir*) · beim bejahten Imperativ immer hinten (*¡Explícamelo!*), beim verneinten vorne (*¡No me lo expliques!*).
+
+    **Akzent:** Werden Silben angehängt, bleibt die Betonung: *decir* → *decír**selo*** · *explica* → *expl**í**camelo*.
+
+    > **Kontrast zum Deutschen:** Deutsch: „Ich habe **es ihm** gesagt“ – was vor wem. Spanisch: ***Se lo** he dicho* – wem vor was. Und *se* ist hier kein Reflexiv, sondern nur das verkleidete *le*.
+  notice:
+    text: —¿Has visto el reportaje sobre el bulo? —Sí, me lo mandó Pablo ayer. —¿Se lo has enseñado a tus padres?
+      —Todavía no, voy a enseñárselo esta noche.
+    targets:
+    - me
+    - lo
+    - se
+    - enseñárselo
+    q:
+      q: Wofür steht „se“ in „se lo has enseñado“?
+      o:
+      - für „a tus padres“
+      - für „el reportaje“
+      - für „tú“
+      a: 0
+      why: les (a tus padres) + lo → se lo.
+  choice:
+  - s: ¿La noticia? Ana me la contó.
+    q: Was ist „la“?
+    o:
+    - la noticia
+    - Ana
+    - yo
+    a: 0
+    code: PRO
+    why: la = la noticia.
+  - s: Doy el enlace a mis amigos. → ___ doy.
+    q: Welche Form ist richtig?
+    o:
+    - Se lo
+    - Les lo
+    - Lo les
+    a: 0
+    code: PRO
+    why: les + lo → se lo.
+  - s: Voy a explicártelo.
+    q: 'Andere Stellung, gleiche Bedeutung:'
+    o:
+    - Te lo voy a explicar.
+    - Lo te voy a explicar.
+    - Voy te lo a explicar.
+    a: 0
+    code: ORD
+    why: Beide Pronomen zusammen vor das konjugierte Verb.
+  - s: ¿Los titulares? Nos los leyó el presentador.
+    q: Wer hat gelesen?
+    o:
+    - der Moderator
+    - wir
+    - die Titel
+    a: 0
+    code: LEX
+    why: el presentador ist das Subjekt.
+  - s: ¡Explícamelo!
+    q: Was heißt das?
+    o:
+    - Erklär es mir!
+    - Erklär mich!
+    - Ich erkläre es dir.
+    a: 0
+    code: PRO
+    why: explica + me + lo.
+  type:
+  - s: ¿El programa? ___ lo recomiendo. (dir)
+    h: wem
+    a:
+    - te
+    code: PRO
+    rule: dir = te.
+  - s: ¿La foto a tu hermana? Ya ___ ___ he mandado.
+    h: zwei Pronomen
+    a:
+    - se la
+    code: PRO
+    rule: le + la → se la.
+  - s: ¿Las noticias? Mi padre ___ ___ cuenta cada día. (uns)
+    h: zwei Pronomen
+    a:
+    - nos las
+    code: PRO
+    rule: nos + las.
+  - s: '¿El enlace? ¡___! (mandar, tú: mir – es)'
+    h: am Imperativ
+    a:
+    - mándamelo
+    - mandamelo
+    code: PRO
+    rule: manda + me + lo, mit Akzent.
+    accent: mándamelo
+  - s: ¿El rumor? No ___ ___ digas a nadie.
+    h: zwei Pronomen (ihm – es)
+    a:
+    - se lo
+    code: PRO
+    rule: no se lo digas.
+  mixed:
+  - s: ¿El libro? ___ di a Ana.
+    o:
+    - Se lo
+    - Le lo
+    a: 0
+    code: PRO
+    why: le + lo → se lo.
+  - s: ¿Me lo ___ mañana? (tú, explicar)
+    o:
+    - explicas
+    - expliques
+    a: 0
+    code: TEM
+    why: Frage → Indikativ.
+  - s: La fuente no ___ fiable.
+    o:
+    - es
+    - está
+    a: 0
+    code: SE
+    why: Eigenschaft → ser.
+  - s: No creo que la noticia ___ verdad.
+    o:
+    - sea
+    - es
+    a: 0
+    code: TEM
+    why: no creo que → Subjuntivo.
+  - s: Ayer el periodista nos lo ___.
+    o:
+    - explicó
+    - explica
+    a: 0
+    code: TEM
+    why: ayer → Indefinido.
+  read:
+    title: Un bulo en la red
+    text: 'El lunes una amiga le mandó a Carlos una noticia por una red social: decía que el agua del grifo era
+      peligrosa. Carlos se la enseñó a su madre, que se asustó mucho. Pero su hermano, que es periodista, le explicó
+      que la fuente no era fiable. «¿Quién te la mandó?», le preguntó. Al final Carlos se lo contó a su amiga y
+      ella borró el mensaje.'
+    q:
+    - q: ¿Qué decía la noticia?
+      o:
+      - que el agua del grifo era peligrosa
+      - que había elecciones
+      - que cerraban el canal
+      a: 0
+    - q: ¿A quién le enseñó Carlos la noticia?
+      o:
+      - a su madre
+      - a su hermano
+      - a su jefe
+      a: 0
+    - q: ¿Por qué no era verdad?
+      o:
+      - La fuente no era fiable.
+      - La noticia era vieja.
+      - El periodista la borró.
+      a: 0
+  write:
+    prompt: Jemand hat dir eine fragwürdige Nachricht geschickt. Erzähl in 5 Sätzen, wer sie dir geschickt hat,
+      wem du sie gezeigt hast und was du gemacht hast – mit mindestens drei kombinierten Pronomen.
+    minSent: 5
+    req:
+    - label: kombinierte Pronomen
+      re: \b(me|te|se|nos|os) (lo|la|los|las)\b|\w+(melo|mela|selo|sela|telo|tela)\b
+      min: 3
+    model: Ayer recibí una noticia muy rara. Me la mandó un compañero de trabajo. Se la enseñé a mi hermana, que
+      es periodista. Ella me dijo que era un bulo y me lo explicó. Después se lo conté a mi compañero.
+    codes:
+    - PRO
+    - ORD
+    - TEM
+  srs:
+  - p: Ich habe es ihm gesagt. → ?
+    a:
+    - se lo he dicho
+    - se lo dije
+    code: PRO
+  - p: Kannst du es mir schicken? → ?
+    a:
+    - ¿me lo puedes enviar?
+    - ¿puedes enviármelo?
+    - ¿me lo puedes mandar?
+    - ¿puedes mandármelo?
+    code: PRO
+    accent: ¿me lo puedes enviar?
+  - p: Erklär es mir! → ?
+    a:
+    - ¡explícamelo!
+    - explícamelo
+    code: PRO
+    accent: ¡explícamelo!
+  - p: Sie haben es uns erklärt. → ?
+    a:
+    - nos lo explicaron
+    - nos lo han explicado
+    code: PRO
+  - vars:
+    - - ¿El enlace? ___ lo mando. (dir)
+      - te
+    - - ¿La foto a Ana? ___ la mando.
+      - se
+    - - ¿Los libros? ___ los dieron. (uns)
+      - nos
+    - - ¿La noticia? Me ___ contó Ana.
+      - la
+    code: PRO
+  fast:
+  - - le + lo → ?
+    - - se lo
+      - le lo
+    - 0
+  - - Ich gebe es dir. → ___ doy
+    - - te lo
+      - lo te
+    - 0
+  - - Voy a ___ (decir, ihm es)
+    - - decírselo
+      - decirlelo
+    - 0
+  - - no + dímelo → no ___ digas
+    - - me lo
+      - lo me
+    - 0
+  names:
+  - Carlos
+  - Pablo
+  - Ana
+- id: L23
+  block: 2
+  title: 'Dice que…: indirekte Rede in der Gegenwart'
+  emoji: 💬
+  can: Ich kann weitergeben, was jemand sagt, fragt oder bittet – zum Beispiel für Besuch übersetzen.
+  parrot:
+  - Dice que llega a las ocho. | Er sagt, er kommt um acht.
+  - Pregunta si hay descuento para estudiantes. | Sie fragt, ob es Studentenrabatt gibt.
+  - Te pide que la esperes. | Sie bittet dich, auf sie zu warten.
+  merk:
+    f: dice que + Indikativ · pregunta si / pregunta dónde… · pide que + Subjuntivo
+    b: 'Beim Weitersagen ändern sich vor allem die Personen: ‚yo‘ wird ‚él‘, ‚mi‘ wird ‚su‘.'
+  words:
+  - dice_que
+  - pregunta_si
+  - pide_que
+  - se_dice_que
+  - al_parecer
+  - parece_que
+  - resulta_que
+  - afirmar
+  - declarar
+  - advertir
+  - senalar
+  - traducir
+  - traduccion
+  - interprete
+  - querer_decir
+  - o_sea
+  - en_otras_palabras
+  - pronunciar
+  - frase
+  - acento
+  - oficina_de_turismo
+  - horario_de_apertura
+  - visita_guiada
+  - descuento_estudiantes
+  - hacer_de_interprete
+  - recomendacion
+  - imprescindible
+  - merecer_la_pena
+  - monumento
+  - casco_antiguo
+  - catedral
+  theory: |
+    **Indirekte Rede in der Gegenwart**: Das Einleitungsverb steht im Präsens (*dice, pregunta, pide*), die Zeit im Nebensatz bleibt gleich.
+
+    | direkt | indirekt |
+    |---|---|
+    | «**Estoy** cansado.» | Dice que **está** cansado. |
+    | «¿**Hay** descuento?» | Pregunta **si** hay descuento. |
+    | «¿**Dónde** está la catedral?» | Pregunta **dónde** está la catedral. |
+    | «**Ven** mañana.» | Te pide **que vengas** mañana. |
+
+    **Was sich ändert:** Personen und Besitz (*yo → él, mi → su, aquí → allí*), Befehle werden zu *pide / dice que* + Subjuntivo.
+    **Was bleibt:** Fragewörter behalten ihren Akzent (*pregunta **cuándo** abre*). Ja/Nein-Fragen bekommen **si**.
+
+    > **Kontrast zum Deutschen:** Deutsch nimmt oft den Konjunktiv: „Er sagt, er *sei* müde.“ Spanisch bleibt beim Indikativ: *Dice que **está** cansado.* Nur Bitten und Befehle kippen in den Subjuntivo: *Dice que **vengas**.*
+  notice:
+    text: Mi amiga alemana dice que el casco antiguo es muy bonito. Pregunta si la catedral está abierta hoy y cuánto
+      cuesta la visita guiada. También pide que le recomendemos un restaurante.
+    targets:
+    - dice
+    - pregunta
+    - si
+    - cuánto
+    - pide
+    - recomendemos
+    q:
+      q: Warum „recomendemos“ im Subjuntivo?
+      o:
+      - Es ist eine Bitte (pide que).
+      - Es ist eine Frage.
+      - Es ist Vergangenheit.
+      a: 0
+      why: pedir que → Subjuntivo; sagen und fragen → Indikativ.
+  choice:
+  - s: «Tengo hambre.» → Dice que ___ hambre.
+    q: Welche Form passt?
+    o:
+    - tiene
+    - tengo
+    - tenga
+    a: 0
+    code: PER
+    why: 'yo → él: tiene.'
+  - s: «¿Hay descuento?» → Pregunta ___ hay descuento.
+    q: Welches Wort passt?
+    o:
+    - si
+    - que
+    - qué
+    a: 0
+    code: LEX
+    why: Ja/Nein-Frage → si.
+  - s: «¿Cuándo abre el museo?» → Pregunta ___ abre el museo.
+    q: Welches Wort passt?
+    o:
+    - cuándo
+    - si
+    - que
+    a: 0
+    code: ORT
+    why: Fragewort bleibt, mit Akzent.
+  - s: «Espérame.» → Te pide que la ___.
+    q: Welche Form passt?
+    o:
+    - esperes
+    - esperas
+    a: 0
+    code: TEM
+    why: pedir que → Subjuntivo.
+  - s: Al parecer, el museo está cerrado.
+    q: Wie sicher ist die Info?
+    o:
+    - anscheinend, gehört
+    - ganz sicher
+    - falsch
+    a: 0
+    code: LEX
+    why: al parecer = anscheinend.
+  type:
+  - s: «Vivo en Hamburgo.» → Dice que ___ en Hamburgo.
+    h: vivir
+    a:
+    - vive
+    code: PER
+    rule: yo → él.
+  - s: «¿Es gratis?» → Pregunta ___ es gratis.
+    h: ob
+    a:
+    - si
+    code: LEX
+    rule: Ja/Nein → si.
+  - s: «Llámame.» → Me pide que la ___.
+    h: llamar
+    a:
+    - llame
+    code: TEM
+    rule: pedir que → Subjuntivo.
+  - s: «Mi hotel está cerca.» → Dice que ___ hotel está cerca.
+    h: Besitz
+    a:
+    - su
+    code: PRO
+    rule: mi → su.
+  - s: «¿Dónde está la oficina de turismo?» → Pregunta ___ está la oficina.
+    h: wo
+    a:
+    - dónde
+    code: ORT
+    rule: Fragewort mit Akzent.
+    accent: dónde
+  mixed:
+  - s: Pregunta si ___ visitas guiadas en inglés.
+    o:
+    - hay
+    - haya
+    a: 0
+    code: TEM
+    why: fragen → Indikativ.
+  - s: Dice que ___ esperemos en la entrada.
+    o:
+    - la
+    - le
+    a: 0
+    code: PRO
+    why: a ella (wen?) → la.
+  - s: La catedral ___ en el centro.
+    o:
+    - está
+    - es
+    a: 0
+    code: SE
+    why: Ort → estar.
+  - s: ¿La entrada? ___ la compro yo. (dir)
+    o:
+    - Te
+    - Se
+    a: 0
+    code: PRO
+    why: dir → te.
+  - s: No creo que ___ abierto el domingo.
+    o:
+    - esté
+    - está
+    a: 0
+    code: TEM
+    why: no creo que → Subjuntivo.
+  read:
+    title: Haciendo de intérprete
+    text: Los padres de Laura están de visita en Valencia y no hablan español. En la oficina de turismo Laura hace
+      de intérprete. Su padre pregunta si la catedral está abierta por la tarde. La empleada dice que sí, que abre
+      hasta las siete, y que la visita guiada merece la pena. La madre pregunta cuánto cuesta. La empleada dice
+      que hay descuento para mayores y pide que le enseñen el DNI.
+    q:
+    - q: ¿Qué pregunta el padre?
+      o:
+      - si la catedral está abierta por la tarde
+      - cuánto cuesta la visita
+      - dónde está el hotel
+      a: 0
+    - q: ¿Hasta qué hora abre la catedral?
+      o:
+      - hasta las siete
+      - hasta las cinco
+      - todo el día
+      a: 0
+    - q: ¿Qué pide la empleada?
+      o:
+      - que le enseñen el DNI
+      - que vuelvan mañana
+      - que paguen con tarjeta
+      a: 0
+  write:
+    prompt: 'Du übersetzt für Besuch in der Touristeninfo. Gib in 5 Sätzen weiter, was dein Besuch sagt, fragt und
+      bittet: mit dice que, pregunta si, pregunta + Fragewort und pide que.'
+    minSent: 5
+    req:
+    - label: dice que
+      re: \bdice que\b
+    - label: pregunta si
+      re: \bpregunta si\b
+    - label: pregunta + Fragewort
+      re: \bpregunta (dónde|cuándo|cuánto|cómo|qué|quién|por qué)\b
+    - label: pide que
+      re: \bpide que\b
+    model: Mi amiga dice que está aquí solo dos días. Pregunta si hay una visita guiada mañana. También pregunta
+      cuánto cuesta la entrada. Dice que es estudiante. Pide que le dé un plano del casco antiguo.
+    codes:
+    - PER
+    - TEM
+    - ORT
+    - PRO
+  srs:
+  - p: Er sagt, er ist müde. → ?
+    a:
+    - dice que está cansado
+    code: PER
+  - p: Sie fragt, ob es Rabatt gibt. → ?
+    a:
+    - pregunta si hay descuento
+    code: LEX
+  - p: Er fragt, wann das Museum öffnet. → ?
+    a:
+    - pregunta cuándo abre el museo
+    code: ORT
+  - p: Sie bittet dich zu warten. → ?
+    a:
+    - te pide que esperes
+    code: TEM
+  - vars:
+    - - «Estoy aquí.» → Dice que ___ aquí.
+      - está
+    - - «¿Hay sitio?» → Pregunta ___ hay sitio.
+      - si
+    - - «Ven.» → Pide que ___.
+      - vengas
+    - - «mi casa» → ___ casa
+      - su
+    code: PER
+  fast:
+  - - «Soy de Kiel.» → Dice que ___ de Kiel.
+    - - es
+      - soy
+    - 0
+  - - Ja/Nein-Frage → pregunta ___
+    - - si
+      - que
+    - 0
+  - - «Espera.» → Pide que ___.
+    - - esperes
+      - esperas
+    - 0
+  - - mi → ?
+    - - su
+      - tu
+    - 0
+  names:
+  - Laura
+  - Hamburgo
+  - Kiel
+- id: L24
+  block: 3
+  title: 'Textkompetenz B1: Meinung schreiben und begründen'
+  emoji: 📝
+  can: Ich kann einen kurzen, gegliederten Text schreiben, der eine Meinung vertritt und begründet.
+  parrot:
+  - Por una parte, el coche es cómodo. | Einerseits ist das Auto bequem.
+  - Por otra parte, contamina mucho. | Andererseits verschmutzt es viel.
+  - En conclusión, prefiero la bici. | Zusammenfassend bevorzuge ich das Rad.
+  merk:
+    f: Einleitung (tema) → Pro (por una parte) → Contra (por otra parte, sin embargo) → Schluss (en conclusión)
+    b: 'Ein guter Text hat Wegweiser: Wörter, die dem Leser sagen, wo er gerade ist.'
+  words:
+  - en_resumen
+  - en_conclusion
+  - por_una_parte
+  - por_otra_parte
+  - medio_ambiente
+  - clima
+  - cambio_climatico
+  - contaminacion
+  - contaminar
+  - energia
+  - renovable
+  - residuos
+  - plastico
+  - reutilizar
+  - transporte_publico
+  - carril_bici
+  - sostenible
+  - consumo
+  - consumir
+  - desperdicio
+  - proteger
+  - cuidar
+  - ola_de_calor
+  - sequia
+  - coche_electrico
+  theory: |
+    **Ein Meinungstext auf B1** hat vier Teile – und jeder Teil hat seine Signalwörter.
+
+    | Teil | Wozu? | Signalwörter |
+    |---|---|---|
+    | Einleitung | Thema nennen | Hoy en día… · Muchas personas piensan que… · El tema de… |
+    | Pro | Argumente dafür | Por una parte… · En primer lugar… · Además… · Por ejemplo… |
+    | Contra | Gegenargumente | Por otra parte… · Sin embargo… · Aunque… · En cambio… |
+    | Schluss | eigene Meinung | En conclusión… · En resumen… · Por eso creo que… |
+
+    **Begründen:** *porque* (weil) · *ya que* (da) · *por eso* (deshalb) · *así que* (also).
+    **Abwägen:** *Aunque el coche es cómodo, prefiero la bici.* (Obwohl …)
+
+    **Ton:** Meinung höflich zeigen – *creo que, me parece que, en mi opinión* (Indikativ) – und Zweifel mit *no creo que* + Subjuntivo.
+
+    > **Kontrast zum Deutschen:** Deutsche Texte stellen das Verb nach „weil“ ans Ende: „…, weil es billig *ist*.“ Spanisch behält die normale Stellung: *…, porque **es** barato.* Spanische Texte lieben außerdem lange Sätze mit *que* – auf B1 sind zwei kurze Sätze aber besser als einer, der sich verheddert.
+  notice:
+    text: Hoy en día muchas personas usan el coche todos los días. Por una parte, es cómodo y rápido. Por otra parte,
+      contamina mucho. Además, en el centro no hay sitio para aparcar. En conclusión, creo que lo mejor es el transporte
+      público.
+    targets:
+    - parte
+    - además
+    - conclusión
+    q:
+      q: Welches Wort leitet das Gegenargument ein?
+      o:
+      - Por otra parte
+      - Además
+      - En conclusión
+      a: 0
+      why: por otra parte = andererseits.
+  choice:
+  - s: ___, el plástico es barato. ___, contamina el mar.
+    q: Welche Wörter passen?
+    o:
+    - Por una parte … Por otra parte
+    - En conclusión … Además
+    - Por eso … Por una parte
+    a: 0
+    code: LEX
+    why: einerseits … andererseits.
+  - s: Aunque el coche eléctrico es caro, ___ comprarlo.
+    q: Was passt?
+    o:
+    - quiero
+    - quiera
+    a: 0
+    code: TEM
+    why: aunque + Tatsache → Indikativ, Hauptsatz normal.
+  - s: En resumen, hay que consumir menos.
+    q: Wo steht dieser Satz?
+    o:
+    - am Schluss
+    - am Anfang
+    - in der Mitte
+    a: 0
+    code: LEX
+    why: en resumen = zusammenfassend.
+  - s: Uso la bici porque ___ más sano.
+    q: Welche Form passt?
+    o:
+    - es
+    - sea
+    a: 0
+    code: TEM
+    why: porque + Begründung → Indikativ.
+  - s: Hace mucho calor, así que me quedo en casa.
+    q: Was bedeutet „así que“?
+    o:
+    - also
+    - obwohl
+    - weil
+    a: 0
+    code: LEX
+    why: así que = also, deshalb.
+    de: true
+  type:
+  - s: ___ una parte, el tren es caro.
+    h: Einerseits
+    a:
+    - por
+    code: LEX
+    rule: por una parte.
+    accent: Por
+  - s: Por ___ parte, es más rápido que el coche.
+    h: andererseits
+    a:
+    - otra
+    code: LEX
+    rule: por otra parte.
+  - s: En ___, prefiero el transporte público.
+    h: zusammenfassend
+    a:
+    - conclusión
+    code: LEX
+    rule: en conclusión.
+    accent: conclusión
+  - s: No creo que el plástico ___ necesario. (ser)
+    h: Subjuntivo
+    a:
+    - sea
+    code: TEM
+    rule: no creo que → Subjuntivo.
+  - s: Hay que reutilizar las bolsas, ___ eso llevo una siempre.
+    h: deshalb
+    a:
+    - por
+    code: LEX
+    rule: por eso = deshalb.
+  mixed:
+  - s: Creo que la energía solar ___ el futuro.
+    o:
+    - es
+    - sea
+    a: 0
+    code: TEM
+    why: creo que → Indikativ.
+  - s: Es importante que ___ menos agua.
+    o:
+    - consumamos
+    - consumimos
+    a: 0
+    code: TEM
+    why: es importante que → Subj.
+  - s: ¡No ___ el plástico a la basura normal! (tú)
+    o:
+    - tires
+    - tiras
+    a: 0
+    code: PER
+    why: verneint → Subjuntivo.
+  - s: El año pasado ___ una ola de calor muy fuerte.
+    o:
+    - hubo
+    - había
+    a: 0
+    code: TEM
+    why: 'Ereignis → Indefinido: hubo.'
+  - s: Yo en tu lugar ___ la bici.
+    o:
+    - usaría
+    - usaré
+    a: 0
+    code: TEM
+    why: Rat → Condicional.
+  read:
+    title: ¿Coche o transporte público?
+    text: 'Hoy en día el tráfico es un problema en muchas ciudades. Por una parte, el coche es cómodo: puedes salir
+      cuando quieres y llevar muchas cosas. Por otra parte, contamina el aire y cuesta mucho dinero. Además, aparcar
+      en el centro es casi imposible. Sin embargo, el transporte público no siempre es puntual. En conclusión, creo
+      que lo mejor es una mezcla: transporte público para el día a día y el coche solo para viajes largos.'
+    q:
+    - q: ¿Qué ventaja tiene el coche según el texto?
+      o:
+      - Es cómodo.
+      - Es barato.
+      - No contamina.
+      a: 0
+    - q: ¿Qué problema tiene el transporte público?
+      o:
+      - No siempre es puntual.
+      - Contamina mucho.
+      - Es muy caro.
+      a: 0
+    - q: ¿Qué propone el texto al final?
+      o:
+      - una mezcla de los dos
+      - solo el coche
+      - solo el transporte público
+      a: 0
+  write:
+    prompt: 'Schreib einen Meinungstext (8–10 Sätze): „Sollte man in der Innenstadt das Auto verbieten?“ Mit Einleitung,
+      Pro, Contra und Schluss und mit por una parte, por otra parte, además und en conclusión.'
+    minSent: 8
+    req:
+    - label: Einleitung
+      re: \b(hoy en d[ií]a|muchas personas|el tema)\b
+    - label: por una parte
+      re: \bpor una parte\b
+    - label: por otra parte / sin embargo
+      re: \b(por otra parte|sin embargo)\b
+    - label: además
+      re: \badem[aá]s\b
+    - label: en conclusión / en resumen
+      re: \ben (conclusi[oó]n|resumen)\b
+    - label: Begründung
+      re: \b(porque|ya que|por eso)\b
+    model: Hoy en día muchas ciudades quieren cerrar el centro a los coches. Por una parte, es una buena idea porque
+      hay menos contaminación. Además, las calles son más tranquilas y seguras. La gente camina más y usa la bici.
+      Por otra parte, algunas personas necesitan el coche, por ejemplo los mayores. Sin embargo, el transporte público
+      puede ayudar. Las tiendas del centro también tienen miedo de perder clientes. En conclusión, creo que es una
+      buena idea, pero solo con un buen transporte público.
+    codes:
+    - LEX
+    - TEM
+    - ORD
+    - ORT
+  srs:
+  - p: einerseits … andererseits → ?
+    a:
+    - por una parte … por otra parte
+    - por una parte, por otra parte
+    code: LEX
+    accent: por una parte … por otra parte
+  - p: zusammenfassend → ?
+    a:
+    - en conclusión
+    - en resumen
+    code: LEX
+  - p: außerdem → ?
+    a:
+    - además
+    code: LEX
+  - p: deshalb → ?
+    a:
+    - por eso
+    code: LEX
+  - vars:
+    - - Por una ___, … Por otra ___, …
+      - parte
+    - - En ___, prefiero la bici.
+      - conclusión
+    - - ___, es más barato. (außerdem)
+      - además
+    - - Hace calor, ___ que me quedo en casa. (also)
+      - así
+    code: LEX
+  fast:
+  - - einerseits → ?
+    - - por una parte
+      - por otra parte
+    - 0
+  - - trotzdem / jedoch → ?
+    - - sin embargo
+      - además
+    - 0
+  - - am Schluss → ?
+    - - en conclusión
+      - por una parte
+    - 0
+  - - deshalb → ?
+    - - por eso
+      - porque
+    - 0

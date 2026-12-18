@@ -235,6 +235,50 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Piso en alquiler",
+      "text": "Se alquila piso de 75 metros cuadrados en la zona de Benimaclet. Dos habitaciones, salón, cocina amueblada y terraza. Cuarto piso con ascensor, muy soleado. 750 euros al mes, gastos de comunidad incluidos; la luz y el gas no están incluidos. Disponible a partir del 1 de septiembre. Visitas por las tardes. Está cerca del metro y de un supermercado, y la zona es muy tranquila.",
+      "gloss": {
+       "se alquila": "zu vermieten",
+       "salón": "Wohnzimmer",
+       "ascensor": "Aufzug",
+       "cuarto": "vierter",
+       "a partir de": "ab"
+      },
+      "q": [
+       {
+        "q": "¿Cuántas habitaciones tiene?",
+        "o": [
+         "dos",
+         "tres",
+         "cuatro"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué no está incluido en el precio?",
+        "o": [
+         "la luz y el gas",
+         "la comunidad",
+         "los muebles de la cocina"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuándo se puede ver el piso?",
+        "o": [
+         "por las tardes",
+         "los domingos",
+         "por las mañanas"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -440,6 +484,7 @@
        "you": "type",
        "q": "Sag ab, du bist gerade erst von einer Reise zurück und müde.",
        "acc": [
+        "(?<!\\w)(?:acabo de)(?!\\w)",
         "(?<!\\w)(?:cansad\\w*)(?!\\w)"
        ],
        "model": "Lo siento, acabo de volver de viaje y estoy muy cansado.",
@@ -474,6 +519,51 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "¡Fiesta de cumpleaños!",
+      "text": "¡Hola a todos! El sábado 20 voy a celebrar mi cumpleaños en casa. La fiesta empieza a las nueve. Voy a hacer una cena, pero si queréis, podéis traer algo para beber. No hace falta traer regalo, de verdad. Por favor, confirmad antes del jueves para saber cuántos somos. ¡Os espero! Lucía Vivo en la calle Sagunto, 8. ¡Va a ser una noche genial!",
+      "gloss": {
+       "no hace falta": "es ist nicht nötig",
+       "de verdad": "wirklich",
+       "confirmad": "sagt zu",
+       "os espero": "ich erwarte euch",
+       "obligatorio": "Pflicht",
+       "Sagunto": "Sagunto"
+      },
+      "q": [
+       {
+        "q": "¿A qué hora empieza la fiesta?",
+        "o": [
+         "a las nueve",
+         "a las ocho",
+         "a las diez"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué pueden traer los invitados?",
+        "o": [
+         "algo para beber",
+         "la cena",
+         "un regalo obligatorio"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Hasta cuándo hay que confirmar?",
+        "o": [
+         "antes del jueves",
+         "el sábado",
+         "antes del viernes"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -711,6 +801,53 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Normas de la comunidad",
+      "text": "Estimados vecinos: les recordamos algunas normas. Por favor, saquen la basura entre las ocho y las diez de la noche y separen el papel, el plástico y el cristal. Está prohibido hacer ruido después de las once. Las bicicletas no pueden estar en el portal. Si hay una avería, avisen al portero. Gracias. La administración Tampoco se puede fumar en la escalera.",
+      "gloss": {
+       "estimados": "liebe (formell)",
+       "separen": "trennen Sie",
+       "plástico": "Plastik",
+       "administración": "Verwaltung",
+       "bicicletas": "Fahrräder",
+       "policía": "Polizei",
+       "saquen": "bringen Sie hinaus",
+       "escalera": "Treppe"
+      },
+      "q": [
+       {
+        "q": "¿Cuándo hay que sacar la basura?",
+        "o": [
+         "entre las ocho y las diez de la noche",
+         "por la mañana",
+         "después de las once"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué está prohibido después de las once?",
+        "o": [
+         "hacer ruido",
+         "sacar la basura",
+         "entrar en el portal"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿A quién hay que avisar si hay una avería?",
+        "o": [
+         "al portero",
+         "a los vecinos",
+         "a la policía"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -871,7 +1008,8 @@
        "you": "type",
        "q": "Sag, dass der Jahresbeitrag günstiger ist und du ihn nimmst.",
        "acc": [
-        "(?<!\\w)(?:anual)(?!\\w)"
+        "(?<!\\w)(?:anual)(?!\\w)",
+        "(?<!\\w)(?:barat\\w*|economic\\w*)(?!\\w)"
        ],
        "model": "La anual es más barata. Quiero la anual.",
        "hint": "más barata = günstiger"
@@ -935,6 +1073,49 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Gimnasio Activa",
+      "text": "¡Apúntate al Gimnasio Activa! Cuota mensual: 35 euros. Matrícula gratis en enero. Tenemos piscina, sala de pesas y clases de yoga, pilates y spinning. Abrimos todos los días de siete de la mañana a once de la noche. Para socios nuevos: una clase gratis con un entrenador. Necesitas tu DNI y una cuenta bancaria. Las clases de yoga son los lunes y los miércoles a las siete de la tarde.",
+      "gloss": {
+       "cuenta bancaria": "Bankkonto",
+       "dni": "Personalausweis",
+       "pilates": "Pilates",
+       "spinning": "Spinning"
+      },
+      "q": [
+       {
+        "q": "¿Cuánto cuesta al mes?",
+        "o": [
+         "35 euros",
+         "gratis",
+         "11 euros"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuándo es gratis la matrícula?",
+        "o": [
+         "en enero",
+         "todo el año",
+         "para socios"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué reciben los socios nuevos?",
+        "o": [
+         "una clase gratis con un entrenador",
+         "un mes gratis",
+         "ropa de deporte"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

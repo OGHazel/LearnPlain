@@ -20,6 +20,18 @@ def fixed_day(monkeypatch):
     monkeypatch.setattr(clock, "today", lambda: DAY)
 
 
+@pytest.fixture(autouse=True)
+def a1_only(db, monkeypatch):
+    """Die Tests hier beschreiben das Verfahren bis 15 Lektionen (jede Lektion einzeln entschieden). Seit
+    Aufgabe 10 hat der Kurs mehr Lektionen und streut; darum laufen sie auf dem A1-Ausschnitt. Die Streuung
+    prüfen die Tests mit fake_catalog und test_real_course_spreads."""
+    lessons, items = catalog.lessons(), catalog.placement()
+    a1 = [L for L in lessons if L["cluster"].startswith("A1-")]
+    ids = {L["id"] for L in a1}
+    monkeypatch.setattr(catalog, "lessons", lambda: a1)
+    monkeypatch.setattr(catalog, "placement", lambda: [it for it in items if it["lesson"] in ids])
+
+
 def user():
     return get_user_model().objects.get(username="max")
 
@@ -113,7 +125,8 @@ def test_each_lesson_is_decided_on_its_own(client):
     r = post(client, "/api/learning/placement", {"answers": answer(qs, wrong_lessons=["L03"], skip_lessons=["L05"])})
     assert r.status_code == 200, r.content
     body = r.json()
-    assert body["recognized"] == ["L01", "L02", "L04", "L06", "L07"]
+    # Aufgabe 10: alle außer den falsch bzw. mit „weiß nicht“ beantworteten, wie viele Lektionen es auch gibt
+    assert body["recognized"] == [L["id"] for L in catalog.lessons() if L["id"] not in ("L03", "L05")]
     assert body["start"] == "L03"
     states = dict(LessonState.objects.filter(user=user()).values_list("lesson_id", "status"))
     assert states == {k: "skipped" for k in body["recognized"]}
@@ -228,3 +241,14 @@ def test_placement_needs_login(db):
     from django.test import Client
 
     assert Client().get("/api/learning/placement").status_code == 401
+
+
+def test_real_course_spreads(client, monkeypatch):
+    """Der echte Kurs hat mehr als 15 Lektionen: je eine Frage aus 15 Lektionen von der ersten bis zur letzten."""
+    monkeypatch.undo()  # ohne A1-Ausschnitt
+    monkeypatch.setattr(clock, "today", lambda: DAY)
+    ids = [L["id"] for L in catalog.lessons()]
+    assert len(ids) > placement.QUICK_COUNT
+    sol = solutions()
+    lessons = [sol[q["id"]]["lesson"] for q in quick(client)]
+    assert len(lessons) == 15 == len(set(lessons)) and lessons[0] == ids[0] and lessons[-1] == ids[-1]

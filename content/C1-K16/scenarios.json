@@ -250,6 +250,83 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Negociar el salario sin perder la relación",
+      "text": "Negociar la remuneración es, para muchas personas, uno de los momentos más incómodos de su vida laboral. Sin embargo, los especialistas en recursos humanos coinciden en que una negociación bien preparada no solo mejora las condiciones económicas, sino que también refuerza la imagen profesional del candidato. El primer paso consiste en informarse. Antes de cualquier reunión conviene conocer la banda salarial del puesto en el sector, el convenio colectivo aplicable y las prácticas habituales de la empresa en materia de complementos, incentivos y retribución en especie. Quien llega con datos concretos difícilmente será percibido como exigente; quien llega con impresiones vagas, en cambio, tiene pocas posibilidades de convencer. El segundo paso es definir con claridad qué es negociable y qué no. El sueldo base es solo una parte del paquete: la antigüedad, la formación continua, la flexibilidad horaria, el teletrabajo o la promoción interna pueden tener un valor igual o superior. Muchas veces, cuando la empresa no puede subir el salario, sí puede ofrecer medidas de conciliación o un plan de carrera. Por eso conviene llevar a la reunión una propuesta económica principal y, al menos, una alternativa. El tercer paso tiene que ver con la actitud. Los expertos recomiendan evitar los ultimátums y plantear la conversación como la búsqueda de una solución común: no se trata de ganar al otro, sino de llegar a un acuerdo que ambas partes consideren justo. Frases como «me gustaría que valoráramos juntos» o «¿qué margen tendríamos si…?» abren la puerta al diálogo sin generar resistencia. Finalmente, todo lo acordado debe quedar por escrito. Un compromiso verbal, por sincero que sea, puede olvidarse o interpretarse de forma distinta meses después. Si la empresa acepta una subida condicionada al cumplimiento de objetivos, es imprescindible que esos objetivos sean medibles y que el plazo esté definido. En definitiva, negociar no es un acto de confrontación, sino una competencia profesional más, que se aprende y se entrena como cualquier otra. Un caso real ilustra bien estas ideas. Elena, ingeniera con seis años de antigüedad, pidió un aumento del quince por ciento. La empresa le ofreció un cinco. En lugar de rechazar la oferta, Elena preguntó qué margen había en otros conceptos y propuso combinar un aumento del ocho por ciento con un día de teletrabajo y un curso de especialización pagado por la empresa. Ambas partes salieron satisfechas, y un año después ella consiguió el ascenso que buscaba.",
+      "gloss": {
+       "incómodos": "unangenehm",
+       "refuerza": "stärkt",
+       "banda salarial": "Gehaltsband",
+       "aplicable": "anwendbar",
+       "habituales": "üblich",
+       "en materia de": "in Bezug auf",
+       "percibido": "wahrgenommen",
+       "exigente": "fordernd",
+       "vagas": "vage",
+       "negociable": "verhandelbar",
+       "flexibilidad horaria": "flexible Arbeitszeit",
+       "superior": "höher",
+       "ultimátums": "Ultimaten",
+       "búsqueda": "Suche",
+       "valoráramos": "wir bewerten würden",
+       "resistencia": "Widerstand",
+       "verbal": "mündlich",
+       "sincero": "aufrichtig",
+       "condicionada": "abhängig",
+       "medibles": "messbar",
+       "confrontación": "Konfrontation",
+       "recursos humanos": "Personalwesen",
+       "plan de carrera": "Karriereplan",
+       "claridad": "Klarheit",
+       "difícilmente": "kaum",
+       "expertos": "Experten",
+       "imagen": "Bild",
+       "impresiones": "Eindrücke",
+       "interna": "intern",
+       "juntos": "gemeinsam",
+       "ilustra": "veranschaulicht",
+       "ingeniera": "Ingenieurin",
+       "conceptos": "Posten",
+       "especialización": "Spezialisierung",
+       "satisfechas": "zufrieden",
+       "ascenso": "Beförderung",
+       "combinar": "kombinieren",
+       "Elena": "Elena"
+      },
+      "q": [
+       {
+        "q": "¿Cuál es el primer paso según el texto?",
+        "o": [
+         "informarse",
+         "pedir un aumento",
+         "buscar otro trabajo"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué puede ofrecer la empresa si no puede subir el sueldo?",
+        "o": [
+         "medidas de conciliación o un plan de carrera",
+         "un contrato temporal",
+         "nada"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Por qué hay que dejar todo por escrito?",
+        "o": [
+         "Un compromiso verbal puede olvidarse o interpretarse de otra forma.",
+         "Es obligatorio por ley.",
+         "Para mostrarlo a los compañeros."
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -499,6 +576,87 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Presentación: resultados del proyecto Ciudad Verde",
+      "text": "Buenos días a todos y gracias por estar aquí. En los próximos quince minutos voy a presentarles los resultados del primer año del proyecto Ciudad Verde. He dividido la exposición en tres apartados: en primer lugar, recordaré brevemente el planteamiento inicial; a continuación, analizaré los datos más relevantes; y, por último, propondré algunas líneas de actuación para el año que viene. Como recordarán, el objetivo del proyecto era reducir la temperatura en los barrios con menos zonas verdes. Para ello se plantaron árboles, se instalaron cubiertas vegetales en edificios públicos y se crearon pequeños huertos urbanos. Pasemos ahora a los resultados. Como pueden ver en este gráfico, la temperatura media en verano bajó entre uno y dos grados en las calles intervenidas. Cabe destacar que el efecto fue mayor en las zonas donde se combinaron árboles y cubiertas vegetales, lo cual confirma nuestra hipótesis inicial. No solo ha mejorado la temperatura, sino también la percepción de los vecinos: según la encuesta, el setenta por ciento considera que su barrio es ahora más agradable. Ahora bien, conviene subrayar dos limitaciones. Por un lado, el periodo de medición ha sido corto, de modo que los datos deben interpretarse con prudencia. Por otro, el coste de mantenimiento ha sido superior al previsto, lo que nos obliga a replantear el presupuesto. Dicho esto, paso al último apartado. Proponemos ampliar el proyecto a otros tres barrios, implicar a los colegios en el cuidado de los huertos y buscar financiación europea. A modo de conclusión, me gustaría insistir en una idea: las ciudades verdes no son un lujo, sino una necesidad en un contexto de olas de calor cada vez más frecuentes. Muchas gracias por su atención. Quedo a su disposición para cualquier pregunta. Antes de pasar a las preguntas, quisiera agradecer el trabajo de todas las personas que han hecho posible este proyecto: los técnicos municipales, los jardineros y, sobre todo, los vecinos voluntarios, que han regado los huertos durante todo el verano. Sin su implicación, los resultados habrían sido muy distintos. También quiero dar las gracias a los colegios que han participado en las primeras actividades de educación ambiental, porque han demostrado que los niños pueden ser los mejores aliados del cambio. Si alguien quiere consultar los datos completos, los encontrará en el informe que les hemos enviado por correo.",
+      "gloss": {
+       "dividido": "gegliedert",
+       "brevemente": "kurz",
+       "inicial": "anfänglich",
+       "relevantes": "relevant",
+       "líneas de actuación": "Handlungslinien",
+       "plantaron": "pflanzten",
+       "cubiertas vegetales": "begrünte Dächer",
+       "edificios": "Gebäude",
+       "gráfico": "Diagramm",
+       "media": "Durchschnitts-",
+       "intervenidas": "behandelt",
+       "combinaron": "kombiniert wurden",
+       "hipótesis": "Hypothese",
+       "percepción": "Wahrnehmung",
+       "encuesta": "Umfrage",
+       "agradable": "angenehm",
+       "limitaciones": "Einschränkungen",
+       "prudencia": "Vorsicht",
+       "previsto": "vorgesehen",
+       "replantear": "überdenken",
+       "ampliar": "ausweiten",
+       "implicar": "einbinden",
+       "lujo": "Luxus",
+       "contexto": "Kontext",
+       "frecuentes": "häufig",
+       "disposición": "Verfügung",
+       "árboles": "Bäume",
+       "de modo que": "sodass",
+       "Ciudad Verde": "Ciudad Verde",
+       "ello": "dies",
+       "europea": "europäisch",
+       "medición": "Messung",
+       "olas": "Wellen",
+       "jardineros": "Gärtner",
+       "regado": "gegossen",
+       "implicación": "Engagement",
+       "ambiental": "Umwelt-",
+       "demostrado": "gezeigt",
+       "aliados": "Verbündete",
+       "consultar": "einsehen",
+       "completos": "vollständig",
+       "municipales": "städtisch"
+      },
+      "q": [
+       {
+        "q": "¿Cuánto bajó la temperatura en las calles intervenidas?",
+        "o": [
+         "entre uno y dos grados",
+         "cinco grados",
+         "nada"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuáles son las dos limitaciones?",
+        "o": [
+         "el periodo corto de medición y el coste de mantenimiento",
+         "pocos árboles y poca participación",
+         "la encuesta y el gráfico"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué se propone para el año que viene?",
+        "o": [
+         "ampliar el proyecto a otros barrios",
+         "terminar el proyecto",
+         "cerrar los huertos"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -719,6 +877,87 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Acta de la junta directiva de la asociación Manos Unidas del Barrio",
+      "text": "Acta de la reunión ordinaria de la junta directiva celebrada el 12 de noviembre en la sede de la asociación. Asisten siete de los nueve miembros; excusan su asistencia la tesorera y un vocal. Preside la reunión la presidenta, Rosa Medina, y actúa como secretario Pablo Ortiz. Orden del día: 1. Lectura y aprobación del acta anterior. 2. Informe económico. 3. Campaña de recogida de alimentos de Navidad. 4. Ruegos y preguntas. Punto 1: se da lectura al acta de la reunión de octubre, que queda aprobada por unanimidad sin modificaciones. Punto 2: en ausencia de la tesorera, el secretario presenta el informe económico. La recaudación de las cuotas de socios ha aumentado un doce por ciento respecto al año anterior, lo cual permite cubrir los gastos corrientes. No obstante, se hace constar que la subvención municipal todavía no se ha recibido. Se acuerda enviar un requerimiento al ayuntamiento. Punto 3: la presidenta propone ampliar la campaña de recogida de alimentos a dos supermercados más y coordinarla con los colegios del barrio. Tras una breve deliberación, en la que dos miembros expresan su preocupación por la falta de voluntarios, se somete a votación la propuesta, que queda aprobada por mayoría, con cinco votos a favor y dos abstenciones. Se acuerda, asimismo, lanzar una convocatoria de voluntariado a través de las redes sociales. Punto 4: un vocal pregunta por el estado de la reforma del local. La presidenta informa de que las obras comenzarán en enero. Sin más asuntos que tratar, se da por terminada la reunión a las 20:45, de lo cual, como secretario, doy fe. Anexo: la presidenta agradece expresamente el trabajo de los voluntarios en la campaña de verano, en la que se repartieron más de tres toneladas de alimentos entre ciento veinte familias del barrio. Se propone que el próximo acta recoja también una breve evaluación de esa campaña, con el fin de detectar mejoras para la de Navidad. Asimismo, se recuerda a los miembros de la junta que la asamblea general anual se celebrará en el mes de febrero y que, conforme a los estatutos, deberá convocarse con un mínimo de quince días de antelación y por escrito.",
+      "gloss": {
+       "ordinaria": "ordentlich",
+       "junta directiva": "Vorstand",
+       "sede": "Sitz",
+       "excusan su asistencia": "fehlen entschuldigt",
+       "tesorera": "Kassenwartin",
+       "vocal": "Beisitzer",
+       "preside": "leitet",
+       "lectura": "Verlesung",
+       "ruegos y preguntas": "Verschiedenes",
+       "modificaciones": "Änderungen",
+       "ausencia": "Abwesenheit",
+       "corrientes": "laufend",
+       "municipal": "städtisch",
+       "preocupación": "Sorge",
+       "voluntarios": "Freiwillige",
+       "votos": "Stimmen",
+       "voluntariado": "Ehrenamt",
+       "local": "Vereinsräume",
+       "asuntos": "Angelegenheiten",
+       "doy fe": "beglaubige ich",
+       "secretario": "Schriftführer",
+       "Navidad": "Weihnachten",
+       "Manos Unidas": "Manos Unidas",
+       "respecto al": "gegenüber dem",
+       "comenzarán": "werden beginnen",
+       "ampliación": "Ausweitung",
+       "aprobación": "Genehmigung",
+       "breve": "kurz",
+       "expresamente": "ausdrücklich",
+       "repartieron": "verteilt wurden",
+       "toneladas": "Tonnen",
+       "recoja": "aufnimmt",
+       "evaluación": "Auswertung",
+       "detectar": "erkennen",
+       "mejoras": "Verbesserungen",
+       "conforme a": "gemäß",
+       "estatutos": "Satzung",
+       "convocarse": "einberufen werden",
+       "mínimo": "Minimum",
+       "anexo": "Anhang",
+       "general": "Haupt-",
+       "anual": "jährlich"
+      },
+      "q": [
+       {
+        "q": "¿Por qué presenta el informe económico el secretario?",
+        "o": [
+         "porque la tesorera no está",
+         "porque es su función habitual",
+         "porque lo pide un socio"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué problema económico se menciona?",
+        "o": [
+         "La subvención municipal no ha llegado.",
+         "Las cuotas han bajado.",
+         "Hay demasiados gastos de la reforma."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cómo se aprueba la ampliación de la campaña?",
+        "o": [
+         "por mayoría, con dos abstenciones",
+         "por unanimidad",
+         "no se aprueba"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -938,6 +1177,87 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Organizar un voluntariado que funcione",
+      "text": "Cada año, miles de personas se acercan a una organización sin ánimo de lucro con ganas de ayudar, y cada año una parte importante de ellas abandona al cabo de pocos meses. Según los coordinadores de voluntariado, el problema rara vez es la falta de motivación; mucho más a menudo, la causa está en una mala organización. Por eso, antes de lanzar una campaña de captación, conviene responder a tres preguntas. La primera: ¿qué tareas concretas va a realizar el voluntariado? Una descripción vaga del tipo «ayudar en lo que haga falta» genera frustración. Es preferible definir funciones claras, con un horario y una persona de referencia. La segunda: ¿cómo se va a acompañar a los voluntarios? La acogida es decisiva. Una sesión de formación inicial, en la que se expliquen los valores de la organización y los límites de la tarea, evita malentendidos y protege tanto a los voluntarios como a las personas atendidas. En actividades con menores, además, la ley exige un certificado de antecedentes penales y, en algunos casos, una autorización paterna para las salidas. La tercera: ¿cómo se reconoce su dedicación? No hace falta un gran presupuesto. Un agradecimiento público, un certificado de horas o una pequeña celebración al final del año contribuyen a que las personas se sientan parte de un proyecto común. La experiencia demuestra que los voluntarios que reciben reconocimiento no solo permanecen más tiempo, sino que atraen a otras personas. Por último, conviene recordar que el voluntariado no debe sustituir al trabajo remunerado. Su función es complementar, sensibilizar y crear comunidad. Una organización que entiende esta diferencia trata a sus voluntarios con respeto y, a cambio, obtiene una implicación que ningún contrato puede comprar. Un ejemplo de buenas prácticas es el de una asociación de apoyo escolar de Valencia. Cada voluntario se compromete a dedicar dos horas semanales durante todo el curso, recibe una formación de una tarde y tiene siempre una persona de referencia a la que puede consultar sus dudas. Al final del curso, los niños preparan una pequeña fiesta para dar las gracias. Desde que funcionan así, la asociación ha pasado de perder a la mitad de sus voluntarios cada año a conservar a casi todos.",
+      "gloss": {
+       "abandona": "gibt auf",
+       "al cabo de": "nach",
+       "coordinadores": "Koordinatoren",
+       "rara vez": "selten",
+       "causa": "Ursache",
+       "frustración": "Frust",
+       "preferible": "besser",
+       "referencia": "Bezugs-",
+       "acogida": "Aufnahme",
+       "decisiva": "entscheidend",
+       "límites": "Grenzen",
+       "atendidas": "betreut",
+       "menores": "Minderjährige",
+       "antecedentes penales": "Vorstrafen",
+       "salidas": "Ausflüge",
+       "contribuyen": "tragen bei",
+       "demuestra": "zeigt",
+       "permanecen": "bleiben",
+       "atraen": "ziehen an",
+       "remunerado": "bezahlt",
+       "complementar": "ergänzen",
+       "sensibilizar": "sensibilisieren",
+       "comunidad": "Gemeinschaft",
+       "obtiene": "erhält",
+       "a cambio": "im Gegenzug",
+       "sin ánimo de lucro": "gemeinnützig",
+       "haga falta": "nötig ist",
+       "paterna": "elterlich",
+       "tanto": "sowohl",
+       "celebración": "Feier",
+       "gran": "groß",
+       "inicial": "anfänglich",
+       "miles": "Tausende",
+       "organización": "Organisation",
+       "universitario": "Universitäts-",
+       "vaga": "vage",
+       "buenas prácticas": "gute Praxis",
+       "apoyo escolar": "Nachhilfe",
+       "semanales": "wöchentlich",
+       "consultar": "fragen",
+       "dudas": "Fragen",
+       "conservar": "halten"
+      },
+      "q": [
+       {
+        "q": "¿Cuál es la causa principal de que los voluntarios abandonen?",
+        "o": [
+         "una mala organización",
+         "la falta de motivación",
+         "el dinero"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué exige la ley en actividades con menores?",
+        "o": [
+         "un certificado de antecedentes penales",
+         "un título universitario",
+         "un seguro privado"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué no debe hacer el voluntariado?",
+        "o": [
+         "sustituir al trabajo remunerado",
+         "crear comunidad",
+         "sensibilizar"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

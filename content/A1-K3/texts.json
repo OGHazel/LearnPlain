@@ -1,1 +1,112 @@
-{"names": ["Jonas","Ana","Pablo","Lucía","Valencia","Mercat","Madrid","Berlín","Hamburgo","García","Max"], "texts": []}
+{
+  "names": [
+    "Jonas",
+    "Ana",
+    "Pablo",
+    "Lucía",
+    "Valencia",
+    "Mercat",
+    "Madrid",
+    "Berlín",
+    "Hamburgo",
+    "García",
+    "Max",
+    "Elena",
+    "Ruzafa"
+  ],
+  "texts": [
+    {
+      "id": "A1-K3-S7-lesen",
+      "scen": 7,
+      "kind": "read",
+      "genre": "Fotobeschreibung",
+      "title": "La foto de mi familia",
+      "es": "En esta foto está toda mi familia. A la izquierda están mis padres. Mi padre es alto y tiene el pelo blanco. Mi madre es muy simpática. En el centro está mi hermana Elena con su marido y su hijo. El niño tiene cuatro años. A la derecha estoy yo con nuestro gato.",
+      "de": "Auf diesem Foto ist meine ganze Familie. Links sind meine Eltern. Mein Vater ist groß und hat weiße Haare. Meine Mutter ist sehr nett. In der Mitte ist meine Schwester Elena mit ihrem Mann und ihrem Sohn. Der Junge ist vier Jahre alt. Rechts bin ich mit unserer Katze.",
+      "gloss": {
+        "pelo": "Haare",
+        "blanco": "weiß",
+        "centro": "Mitte"
+      },
+      "questions": [
+        {
+          "q": "¿Cómo es el padre?",
+          "qde": "Wie ist der Vater?",
+          "o": [
+            "alto, con el pelo blanco",
+            "bajo y joven",
+            "muy simpático y bajo"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Quién está en el centro?",
+          "qde": "Wer ist in der Mitte?",
+          "o": [
+            "Elena, su marido y su hijo",
+            "los padres",
+            "el gato"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cuántos años tiene el niño?",
+          "qde": "Wie alt ist der Junge?",
+          "o": [
+            "cuatro",
+            "dos",
+            "seis"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-K3-S8-lesen",
+      "scen": 8,
+      "kind": "read",
+      "genre": "Anzeige",
+      "title": "Se alquila habitación",
+      "es": "Alquilo habitación en un piso compartido en el barrio de Ruzafa. El piso tiene tres habitaciones, un baño, una cocina grande y un balcón. La habitación es exterior y tiene una cama, una mesa y un armario. Está cerca del metro. Cuesta 400 euros al mes. Busco a una persona tranquila.",
+      "de": "Ich vermiete ein Zimmer in einer WG im Viertel Ruzafa. Die Wohnung hat drei Zimmer, ein Bad, eine große Küche und einen Balkon. Das Zimmer liegt nach außen und hat ein Bett, einen Tisch und einen Schrank. Es ist nahe der U-Bahn. Es kostet 400 Euro im Monat. Ich suche eine ruhige Person.",
+      "gloss": {
+        "alquilo": "ich vermiete",
+        "compartido": "gemeinsam (WG)",
+        "exterior": "nach außen gelegen",
+        "al mes": "im Monat"
+      },
+      "questions": [
+        {
+          "q": "¿Cuántos baños tiene el piso?",
+          "qde": "Wie viele Bäder hat die Wohnung?",
+          "o": [
+            "uno",
+            "dos",
+            "tres"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué hay en la habitación?",
+          "qde": "Was ist im Zimmer?",
+          "o": [
+            "una cama, una mesa y un armario",
+            "un balcón",
+            "una cocina"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cuánto cuesta?",
+          "qde": "Wie viel kostet es?",
+          "o": [
+            "400 euros al mes",
+            "300 euros al mes",
+            "400 euros a la semana"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

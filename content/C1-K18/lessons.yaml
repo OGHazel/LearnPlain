@@ -1,0 +1,589 @@
+# Lektionen dieses Clusters. Bauen: python tools/build_lessons.py C1-K18
+lessons:
+- id: L36
+  block: 0
+  title: 'Idiomatik und Umgangssprache: wie man wirklich redet'
+  emoji: 😎
+  can: Ich kann Redewendungen und Umgangssprache verstehen, passend einsetzen – und weiß, wann besser nicht.
+  parrot:
+  - Este piso cuesta un ojo de la cara. | Diese Wohnung kostet ein Vermögen.
+  - ¿Me echas una mano? | Hilfst du mir?
+  - No tires la toalla todavía. | Wirf das Handtuch noch nicht.
+  merk:
+    f: 'Redewendung = feste Form: Verb konjugieren, Rest bleibt (me tomas el pelo, nos tomaron el pelo) · Register
+      prüfen: unter Freunden ja, im Amt nein'
+    b: 'Bei Wendungen nie wörtlich übersetzen: ‚estar en las nubes‘ ist nicht ‚in den Wolken sein‘, sondern ‚mit
+      den Gedanken woanders‘.'
+  words:
+  - costar_un_ojo_de_la_cara
+  - estar_en_las_nubes
+  - no_tener_pelos_en_la_lengua
+  - tomar_el_pelo
+  - ser_pan_comido
+  - dar_en_el_clavo
+  - estar_como_pez_en_el_agua
+  - llover_a_cantaros
+  - tirar_la_toalla
+  - modismo
+  - expresion_idiomatica
+  - refran
+  - dicho
+  - coloquial
+  - vulgar
+  - popular
+  - jerga
+  - doble_sentido
+  - juego_de_palabras
+  - registro_linguistico
+  theory: |
+    **Redewendungen (*modismos*, *expresiones idiomáticas*)** sind feste Bilder. Man konjugiert das Verb und lässt den Rest stehen.
+
+    | Wendung | Bedeutung | Beispiel |
+    |---|---|---|
+    | costar un ojo de la cara | ein Vermögen kosten | El alquiler **cuesta un ojo de la cara**. |
+    | estar en las nubes | gedanklich woanders sein | Perdona, **estaba en las nubes**. |
+    | tomar el pelo a alguien | jdn. auf den Arm nehmen | **Me estás tomando el pelo**, ¿no? |
+    | echar una mano | helfen | ¿**Me echas una mano**? |
+    | ser pan comido | ein Kinderspiel sein | El examen **fue pan comido**. |
+    | dar en el clavo | ins Schwarze treffen | **Has dado en el clavo**. |
+    | tirar la toalla | aufgeben | **No tires la toalla**. |
+    | no tener pelos en la lengua | kein Blatt vor den Mund nehmen | Mi jefa **no tiene pelos en la lengua**. |
+
+    **Umgangssprache unter Freunden** (Spanien): *guay, mola, flipar, currar, el curro, el finde, la peli, estar hecho polvo, meter la pata, ni de broma, qué va, en plan…*
+
+    **Register:** In der Bewerbung oder im Amt wirken diese Wörter fehl am Platz. Grob: *coloquial* (locker, aber höflich) – *vulgar* (derb, nur unter engen Freunden oder gar nicht).
+
+    > **Kontrast zum Deutschen:** Viele Bilder gibt es in beiden Sprachen, aber anders: „das Handtuch werfen“ = *tirar la toalla* (gleich) · „auf den Arm nehmen“ = *tomar el pelo* (an den Haaren) · „ein Kinderspiel“ = *pan comido* (gegessenes Brot). Wörtlich übersetzt versteht dich niemand – lern die Wendung als Ganzes.
+  notice:
+    text: —¿Qué tal el finde? —Fatal, tío. Llovía a cántaros y el hotel costaba un ojo de la cara. —¡Qué va! Me
+      estás tomando el pelo. —Te lo juro. Pero bueno, el examen del lunes fue pan comido.
+    targets:
+    - llovía
+    - cántaros
+    - ojo
+    - cara
+    - pelo
+    - pan
+    - comido
+    q:
+      q: Was meint „el examen fue pan comido“?
+      o:
+      - Die Prüfung war sehr leicht.
+      - Er hat in der Prüfung gegessen.
+      - Die Prüfung war schwer.
+      a: 0
+      why: ser pan comido = ein Kinderspiel sein.
+  choice:
+  - s: Hoy estás en las nubes.
+    q: Was heißt das?
+    o:
+    - Du bist heute mit den Gedanken woanders.
+    - Du bist heute sehr glücklich.
+    - Du fliegst heute.
+    a: 0
+    code: LEX
+    why: estar en las nubes = geistesabwesend.
+  - s: ¿Me estás tomando el pelo?
+    q: Was fragt die Person?
+    o:
+    - Nimmst du mich auf den Arm?
+    - Schneidest du mir die Haare?
+    - Ärgerst du dich?
+    a: 0
+    code: LEX
+    why: tomar el pelo = veralbern.
+  - s: Con ese comentario diste en el clavo.
+    q: Was heißt das?
+    o:
+    - Du hast es genau getroffen.
+    - Du hast dich verletzt.
+    - Du hast übertrieben.
+    a: 0
+    code: LEX
+    why: dar en el clavo = den Kern treffen.
+  - s: 'Estimado señor: el curro mola mucho.'
+    q: Was stimmt nicht?
+    o:
+    - 'Das Register: zu umgangssprachlich'
+    - Die Grammatik
+    - Nichts
+    a: 0
+    code: REG
+    why: formelle Anrede + Slang passt nicht.
+  - s: No tengo pelos en la lengua.
+    q: Was sagt die Person über sich?
+    o:
+    - Ich sage offen, was ich denke.
+    - Ich rede wenig.
+    - Ich spreche viele Sprachen.
+    a: 0
+    code: LEX
+    why: no tener pelos en la lengua = direkt sein.
+  type:
+  - s: ¿Me ___ una mano con la mudanza? (tú, echar)
+    h: Wendung
+    a:
+    - echas
+    code: PER
+    rule: echar una mano.
+  - s: El viaje nos costó un ___ de la cara.
+    h: Wendung
+    a:
+    - ojo
+    code: LEX
+    rule: costar un ojo de la cara.
+  - s: Ayer ___ a cántaros. (llover, Imperfecto)
+    h: Wendung
+    a:
+    - llovía
+    code: TEM
+    rule: llover a cántaros.
+    accent: llovía
+  - s: No ___ la toalla, ¡casi lo tienes! (tú, tirar)
+    h: verneint
+    a:
+    - tires
+    code: PER
+    rule: no tires la toalla.
+  - s: En su nuevo trabajo está como pez en el ___.
+    h: Wendung
+    a:
+    - agua
+    code: LEX
+    rule: como pez en el agua.
+  mixed:
+  - s: Le pedí que me ___ una mano.
+    o:
+    - echara
+    - echa
+    a: 0
+    code: TEM
+    why: pedí que → Subj. imperfecto.
+  - s: Si hubiera estudiado, el examen ___ pan comido.
+    o:
+    - habría sido
+    - había sido
+    a: 0
+    code: TEM
+    why: verpasst → habría.
+  - s: 'Mi jefa ___ pelos en la lengua: lo dice todo.'
+    o:
+    - no tiene
+    - tiene
+    a: 0
+    code: LEX
+    why: no tener pelos en la lengua = direkt sein.
+  - s: No creo que nos ___ tomando el pelo.
+    o:
+    - esté
+    - está
+    a: 0
+    code: TEM
+    why: no creo que → Subjuntivo.
+  - s: Ese bar ___ cerrado los lunes.
+    o:
+    - está
+    - es
+    a: 0
+    code: SE
+    why: Zustand → estar.
+  read:
+    title: Mensajes entre amigas
+    text: 'Marta: ¡Tía, estoy hecha polvo! He currado doce horas. Lucía: Qué fuerte. ¿Te echo una mano mañana con
+      la mudanza? Marta: ¡Sí, por favor! Una empresa de mudanzas me cuesta un ojo de la cara, así que lo hacemos
+      nosotras. Lucía: Vale, pero no me tomes el pelo como la última vez: dijiste que era pan comido y tardamos
+      todo el día. Marta: Esta vez es verdad. Te invito a una peli después.'
+    q:
+    - q: ¿Cómo está Marta?
+      o:
+      - muy cansada
+      - enferma
+      - contenta
+      a: 0
+    - q: ¿Por qué no contrata Marta una empresa?
+      o:
+      - porque es muy caro
+      - porque no hay
+      - porque llueve
+      a: 0
+    - q: ¿Qué pasó la última vez?
+      o:
+      - Dijo que era fácil y tardaron todo el día.
+      - Lucía no fue.
+      - Llovió a cántaros.
+      a: 0
+  write:
+    prompt: Erzähl einem Freund in 5–6 lockeren Sätzen von deiner Woche und benutze mindestens drei Redewendungen
+      richtig. Dann schreib einen Satz, wie du dasselbe in einer formellen Mail sagen würdest.
+    minSent: 6
+    req:
+    - label: Redewendungen
+      re: \b(un ojo de la cara|en las nubes|pelos en la lengua|el pelo|una mano|pan comido|en el clavo|pez en el
+        agua|a cántaros|la toalla)\b
+      min: 3
+    - label: formelle Umformulierung
+      re: \b(usted|le agradecería|estimad[oa]|atentamente)\b
+    model: '¡Qué semana, tío! El lunes llovía a cántaros y llegué tarde al curro. Mi jefe me echó una mano con el
+      informe, menos mal. El examen de inglés fue pan comido. Pero el alquiler sigue costando un ojo de la cara.
+      Formal: Estimado señor, le agradecería que revisara el precio del alquiler.'
+    codes:
+    - LEX
+    - REG
+    - PER
+  srs:
+  - p: Das kostet ein Vermögen. → ?
+    a:
+    - cuesta un ojo de la cara
+    code: LEX
+  - p: Nimmst du mich auf den Arm? → ?
+    a:
+    - ¿me estás tomando el pelo?
+    - ¿me tomas el pelo?
+    code: LEX
+    accent: ¿me estás tomando el pelo?
+  - p: Hilfst du mir? (Wendung) → ?
+    a:
+    - ¿me echas una mano?
+    code: LEX
+  - p: Gib nicht auf! (Wendung) → ?
+    a:
+    - ¡no tires la toalla!
+    - no tires la toalla
+    code: LEX
+    accent: ¡no tires la toalla!
+  - vars:
+    - - Es ___ comido. (Kinderspiel)
+      - pan
+    - - Estás en las ___. (woanders)
+      - nubes
+    - - Diste en el ___. (getroffen)
+      - clavo
+    - - Llueve a ___. (in Strömen)
+      - cántaros
+    code: LEX
+  fast:
+  - - ein Kinderspiel → ?
+    - - pan comido
+      - pan duro
+    - 0
+  - - helfen → echar ___
+    - - una mano
+      - un pie
+    - 0
+  - - aufgeben → tirar ___
+    - - la toalla
+      - el pelo
+    - 0
+  - - veralbern → tomar ___
+    - - el pelo
+      - la mano
+    - 0
+  names:
+  - Marta
+  - Lucía
+- id: L37
+  block: 1
+  title: 'Varietäten: Spanisch zwischen Madrid, México und Buenos Aires'
+  emoji: 🌎
+  can: Ich kann die wichtigsten Unterschiede der großen Varietäten erkennen und verstehe Sprecher aus Lateinamerika.
+  parrot:
+  - ¿Vos sabés dónde queda la estación? | Weißt du, wo der Bahnhof ist? (Río de la Plata)
+  - Ustedes tienen que venir mañana. | Ihr müsst morgen kommen. (Lateinamerika)
+  - Ahorita te llamo. | Ich rufe dich gleich an. (México)
+  merk:
+    f: 'Lateinamerika: ustedes statt vosotros · Río de la Plata: vos sabés, vos tenés · seseo: casa = caza · yeísmo:
+      llave wie yave'
+    b: 'Es gibt kein ‚richtigeres‘ Spanisch: Madrid, México und Buenos Aires sind gleich korrekt – nur anders.'
+  words:
+  - vos
+  - voseo
+  - vosotros_pron
+  - ustedes_america
+  - seseo
+  - yeismo
+  - variante
+  - regional
+  - regionalismo
+  - americanismo
+  - anglicismo
+  - prestamo_linguistico
+  - lengua_materna
+  - lengua_indigena
+  - quechua
+  - guarani
+  - nahuatl
+  - hispanohablante
+  - espanol_de_america
+  - mexicano
+  - argentino
+  - colombiano
+  - chileno
+  - caribeno
+  - andino
+  - entonacion_regional
+  - tragarse_las_palabras
+  - hablar_rapido
+  - mate
+  - empanada
+  - asado
+  - ahorita
+  - celular
+  theory: |
+    **Rund 500 Millionen Menschen** sprechen Spanisch als Muttersprache, die meisten in Amerika. Die großen Unterschiede:
+
+    | Bereich | Spanien (Mitte/Norden) | Lateinamerika |
+    |---|---|---|
+    | ihr | **vosotros** habláis | **ustedes** hablan |
+    | du (Río de la Plata, Teile Mittelamerikas) | tú tienes | **vos tenés**, vos sabés, vos sos |
+    | Aussprache c/z vor e, i | *th* wie engl. „think“ | **seseo**: wie s (casa = caza) |
+    | Vergangenheit „heute“ | hoy **he comido** | oft hoy **comí** |
+    | Wortschatz | coche, ordenador, móvil, zumo | carro / auto, computadora, celular, jugo |
+
+    **Voseo:** betonte Endsilbe im Präsens – *vos hablás, comés, vivís* · *vos sos* (= tú eres) · Imperativ *vení, decime, tomá*.
+
+    **Yeísmo:** *ll* und *y* klingen fast überall gleich; am Río de la Plata wie „sch“ (*yo* ≈ „scho“).
+
+    **Typische Wörter:** *ahorita* (México: gleich), *chévere* (Karibik: toll), *plata* (Geld), *pibe* (Argentinien: Junge), *¿Qué onda?* (México: Was geht?). Viele Wörter kommen aus indigenen Sprachen: *chocolate, tomate, aguacate* (Náhuatl), *papa* (Quechua).
+
+    > **Kontrast zum Deutschen:** Wie Deutsch in Österreich und der Schweiz hat Spanisch mehrere gleichberechtigte Standards. Wer in Madrid gelernt hat, versteht Buenos Aires gut – muss sich aber an *vos* und *ustedes* gewöhnen. Die App übt den Standard Zentralspaniens, aber du solltest die anderen erkennen.
+  notice:
+    text: —¿Vos sabés dónde queda el centro? —Sí, tomá el colectivo 60. ¿Ustedes son de España? —Sí, de Madrid.
+      —¡Qué bien! Si quieren, después tomamos unos mates y les preparo un asado.
+    targets:
+    - vos
+    - sabés
+    - tomá
+    - ustedes
+    - quieren
+    q:
+      q: Woher kommt der Sprecher wahrscheinlich?
+      o:
+      - Río de la Plata (Argentinien/Uruguay)
+      - Madrid
+      - Sevilla
+      a: 0
+      why: vos sabés, tomá, mate, asado → Río de la Plata.
+  choice:
+  - s: ¿Vos tenés tiempo?
+    q: Was ist das?
+    o:
+    - 'Voseo: du hast'
+    - Fehler
+    - Plural
+    a: 0
+    code: PER
+    why: vos tenés = tú tienes.
+  - s: Ustedes van a la fiesta, ¿no?
+    q: In Lateinamerika bedeutet „ustedes“ hier …
+    o:
+    - ihr (auch unter Freunden)
+    - nur Sie (höflich)
+    - wir
+    a: 0
+    code: REG
+    why: 'In Amerika gibt es kein vosotros: ustedes = ihr.'
+  - s: vos sos → ?
+    q: Entsprechung in Spanien
+    o:
+    - tú eres
+    - vosotros sois
+    - usted es
+    a: 0
+    code: PER
+    why: vos sos = tú eres.
+  - s: Ahorita te llamo.
+    q: Woher kommt das typischerweise?
+    o:
+    - México
+    - Spanien
+    - Argentinien
+    a: 0
+    code: LEX
+    why: ahorita = gleich (México).
+  - s: „Casa“ und „caza“ klingen gleich.
+    q: Wie heißt das?
+    o:
+    - seseo
+    - yeísmo
+    - voseo
+    a: 0
+    code: LEX
+    why: 'seseo: c/z wie s.'
+    de: true
+  type:
+  - s: tú hablas → vos ___
+    h: voseo
+    a:
+    - hablás
+    code: PER
+    rule: 'vos: betonte Endung -ás.'
+    accent: hablás
+  - s: tú tienes → vos ___
+    h: voseo
+    a:
+    - tenés
+    code: PER
+    rule: vos tenés.
+    accent: tenés
+  - s: vosotros sois → (América) ustedes ___
+    h: ser
+    a:
+    - son
+    code: PER
+    rule: ustedes son.
+  - s: tú eres → vos ___
+    h: voseo
+    a:
+    - sos
+    code: PER
+    rule: vos sos.
+  - s: ven aquí → (Río de la Plata) ___ acá
+    h: Imperativ voseo
+    a:
+    - vení
+    code: PER
+    rule: venir → vení.
+    accent: vení
+  mixed:
+  - s: En México dicen „celular“; en España, „___“.
+    o:
+    - móvil
+    - carro
+    a: 0
+    code: LEX
+    why: 'España: móvil.'
+  - s: Ojalá ___ ir a Buenos Aires.
+    o:
+    - pudiera
+    - puedo
+    a: 0
+    code: TEM
+    why: ojalá → Subjuntivo.
+  - s: El español de América ___ más personas que lo hablan que el de España.
+    o:
+    - tiene
+    - tenga
+    a: 0
+    code: TEM
+    why: Tatsache → Indikativ.
+  - s: Si ___ en Argentina, usaría el vos.
+    o:
+    - viviera
+    - viviría
+    a: 0
+    code: TEM
+    why: si + Subj. imperfecto.
+  - s: La palabra „chocolate“ ___ del náhuatl.
+    o:
+    - viene
+    - venga
+    a: 0
+    code: TEM
+    why: Tatsache → Indikativ.
+  read:
+    title: Un podcast desde Buenos Aires
+    text: 'En el pódcast de hoy, la locutora Valeria explica cómo se habla en Buenos Aires: «Acá usamos el vos:
+      vos sabés, vos querés, vos sos. Para hablar a un grupo decimos ustedes, también con amigos». Además, la ll
+      y la y suenan parecido a la sh: yo suena casi como „sho“. Valeria cuenta que muchos españoles al principio
+      no entienden palabras como colectivo (autobús) o plata (dinero), pero que se acostumbran rápido.'
+    q:
+    - q: ¿Qué palabra usan en Buenos Aires para „tú“?
+      o:
+      - vos
+      - usted
+      - vosotros
+      a: 0
+    - q: ¿Qué significa „plata“ aquí?
+      o:
+      - dinero
+      - un metal
+      - un plato
+      a: 0
+    - q: ¿Cómo suena la „y“ en Buenos Aires?
+      o:
+      - parecida a sh
+      - como una j
+      - como en Madrid
+      a: 0
+  write:
+    prompt: Ein Freund zieht nach Buenos Aires oder Mexiko-Stadt. Erklär ihm in 6 Sätzen drei Unterschiede zum Spanisch
+      aus Spanien (Anrede, Aussprache, Wörter) mit je einem Beispiel.
+    minSent: 6
+    req:
+    - label: vos / ustedes
+      re: \b(vos|ustedes)\b
+    - label: Aussprache
+      re: \b(seseo|yeísmo|pronuncia|suena)\b
+    - label: Beispielwörter
+      re: \b(celular|carro|computadora|plata|ahorita|colectivo|jugo)\b
+    model: 'En Buenos Aires vas a escuchar el vos: vos tenés, vos sos. Para hablar a un grupo se dice ustedes, nunca
+      vosotros. Muchas personas pronuncian la ll como sh. Además, la z suena como s: es el seseo. En México vas
+      a escuchar ahorita y celular. Al principio es raro, pero te acostumbras rápido.'
+    codes:
+    - LEX
+    - PER
+    - REG
+  srs:
+  - p: du hast (voseo) → ?
+    a:
+    - vos tenés
+    code: PER
+  - p: ihr seid (Lateinamerika) → ?
+    a:
+    - ustedes son
+    code: PER
+  - p: Handy (México) → ?
+    a:
+    - el celular
+    - celular
+    code: LEX
+  - p: „casa“ = „caza“ (Aussprache) → ?
+    a:
+    - el seseo
+    - seseo
+    code: LEX
+  - vars:
+    - - tú quieres → vos ___
+      - querés
+    - - tú eres → vos ___
+      - sos
+    - - vosotros tenéis → ustedes ___
+      - tienen
+    - - ven → (voseo) ___
+      - vení
+    code: PER
+  fast:
+  - - tú tienes → vos ___
+    - - tenés
+      - tienes
+    - 0
+  - - vosotros → (América) ___
+    - - ustedes
+      - vos
+    - 0
+  - - 'seseo: „caza“ klingt wie ___'
+    - - casa
+      - cata
+    - 0
+  - - 'México: „gleich“ → ?'
+    - - ahorita
+      - ya mismo
+    - 0
+  names:
+  - ll
+  - z
+  - s
+  - sh
+  - sho
+  - y
+  - Valeria
+  - Buenos Aires
+  - Buenos
+  - Aires
+  - Argentina
+  - España
+  - Madrid
+  - Sevilla
+  - Río
+  - Plata
+  - México

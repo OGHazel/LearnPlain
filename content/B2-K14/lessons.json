@@ -1,0 +1,1407 @@
+{
+ "cl": "B2-K14",
+ "lessons": [
+  {
+   "id": "L28",
+   "block": 0,
+   "title": "Me dijo que…: indirekte Rede in der Vergangenheit",
+   "emoji": "🗨️",
+   "can": "Ich kann wiedergeben, was jemand gesagt, gefragt oder verlangt hat – etwa nach einem Konflikt im Team.",
+   "parrot": [
+    "Me dijo que estaba agotada. | Sie sagte mir, sie sei erschöpft.",
+    "Me preguntó si había terminado el informe. | Er fragte mich, ob ich den Bericht fertig hätte.",
+    "Nos pidió que no gritáramos. | Sie bat uns, nicht zu schreien."
+   ],
+   "merk": {
+    "f": "dijo que: es → era · fue/ha sido → había sido · será → sería · Bitte: pidió que + Subj. imperfecto",
+    "b": "Steht ‚dijo‘ in der Vergangenheit, rücken alle Zeiten eine Stufe zurück – wie eine Treppe nach unten."
+   },
+   "words": [
+    "dijo_que",
+    "me_pregunto_si",
+    "me_pidio_que",
+    "me_aseguro_que",
+    "me_comento_que",
+    "me_conto_que",
+    "queria_saber",
+    "aquel_dia_me_dijo",
+    "malentendido",
+    "critica",
+    "reproche",
+    "reprochar",
+    "culpar",
+    "acusar",
+    "disculpa",
+    "dialogo",
+    "consenso",
+    "actitud",
+    "comportamiento",
+    "carga_de_trabajo",
+    "sobrecarga",
+    "agotamiento",
+    "ambiente_laboral",
+    "delegar",
+    "asignar",
+    "error",
+    "comunicacion",
+    "transparencia",
+    "alzar_la_voz",
+    "gritar",
+    "reconciliarse",
+    "replicar",
+    "confesar",
+    "amenazar",
+    "ordenar"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Indirekte Rede mit Einleitung in der Vergangenheit"
+      ],
+      [
+       "",
+       " ("
+      ],
+      [
+       "i",
+       "dijo, preguntó, pidió, contó, aseguró"
+      ],
+      [
+       "",
+       "): Die Zeiten rücken zurück."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "direkt"
+       ]
+      ],
+      [
+       [
+        "",
+        "indirekt"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "«"
+        ],
+        [
+         "b",
+         "Estoy"
+        ],
+        [
+         "",
+         " agotada.»"
+        ]
+       ],
+       [
+        [
+         "",
+         "Dijo que "
+        ],
+        [
+         "b",
+         "estaba"
+        ],
+        [
+         "",
+         " agotada."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "«"
+        ],
+        [
+         "b",
+         "He terminado"
+        ],
+        [
+         "",
+         " el informe.»"
+        ]
+       ],
+       [
+        [
+         "",
+         "Dijo que "
+        ],
+        [
+         "b",
+         "había terminado"
+        ],
+        [
+         "",
+         " el informe."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "«"
+        ],
+        [
+         "b",
+         "Terminé"
+        ],
+        [
+         "",
+         " ayer.»"
+        ]
+       ],
+       [
+        [
+         "",
+         "Dijo que "
+        ],
+        [
+         "b",
+         "había terminado"
+        ],
+        [
+         "",
+         " el día anterior."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "«"
+        ],
+        [
+         "b",
+         "Lo haré"
+        ],
+        [
+         "",
+         " mañana.»"
+        ]
+       ],
+       [
+        [
+         "",
+         "Dijo que "
+        ],
+        [
+         "b",
+         "lo haría"
+        ],
+        [
+         "",
+         " al día siguiente."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "«"
+        ],
+        [
+         "b",
+         "Habla"
+        ],
+        [
+         "",
+         " más bajo.»"
+        ]
+       ],
+       [
+        [
+         "",
+         "Me pidió que "
+        ],
+        [
+         "b",
+         "hablara"
+        ],
+        [
+         "",
+         " más bajo."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "«¿"
+        ],
+        [
+         "b",
+         "Puedes"
+        ],
+        [
+         "",
+         " venir?»"
+        ]
+       ],
+       [
+        [
+         "",
+         "Me preguntó "
+        ],
+        [
+         "b",
+         "si podía"
+        ],
+        [
+         "",
+         " ir."
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Auch Orts- und Zeitangaben"
+      ],
+      [
+       "",
+       " verschieben sich: "
+      ],
+      [
+       "i",
+       "hoy → aquel día · mañana → al día siguiente · ayer → el día anterior · aquí → allí · este → aquel · venir → ir"
+      ],
+      [
+       "",
+       "."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Ausnahme:"
+      ],
+      [
+       "",
+       " Gilt etwas noch immer, darf die Zeit bleiben: "
+      ],
+      [
+       "i",
+       "Me dijo que "
+      ],
+      [
+       "i",
+       "es"
+      ],
+      [
+       "i",
+       " alérgico"
+      ],
+      [
+       "",
+       " (und ist es noch)."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Deutsch markiert die indirekte Rede mit dem Konjunktiv („sie "
+      ],
+      [
+       "i",
+       "sei"
+      ],
+      [
+       "",
+       " erschöpft“). Spanisch nimmt die Zeitverschiebung: "
+      ],
+      [
+       "i",
+       "dijo que "
+      ],
+      [
+       "i",
+       "estaba"
+      ],
+      [
+       "i",
+       " agotada"
+      ],
+      [
+       "",
+       ". Der Konjunktiv-Ersatz ist im Spanischen also die Vergangenheitsform."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Ayer hablé con mi jefa. Me dijo que el equipo estaba agotado y que había mucha carga de trabajo. Me preguntó si podía delegar algunas tareas. Al final me pidió que habláramos con todos el lunes.",
+    "targets": [
+     "dijo",
+     "estaba",
+     "había",
+     "preguntó",
+     "podía",
+     "pidió",
+     "habláramos"
+    ],
+    "q": {
+     "q": "Warum „estaba“ und nicht „está“?",
+     "o": [
+      "Die Einleitung „me dijo“ ist Vergangenheit.",
+      "Es ist eine Frage.",
+      "Es ist eine Bitte."
+     ],
+     "a": 0,
+     "why": "dijo → Zeit rückt zurück: está → estaba."
+    }
+   },
+   "choice": [
+    {
+     "s": "«Tengo un problema.» → Me dijo que ___ un problema.",
+     "q": "Welche Form passt?",
+     "o": [
+      "tenía",
+      "tiene",
+      "tuviera"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "Präsens → Imperfecto."
+    },
+    {
+     "s": "«He cometido un error.» → Confesó que ___ un error.",
+     "q": "Welche Form passt?",
+     "o": [
+      "había cometido",
+      "ha cometido",
+      "cometía"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "Perfecto → Pluscuamperfecto."
+    },
+    {
+     "s": "«Lo arreglaré mañana.» → Dijo que lo ___ al día siguiente.",
+     "q": "Welche Form passt?",
+     "o": [
+      "arreglaría",
+      "arreglará",
+      "arreglara"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "Futuro → Condicional."
+    },
+    {
+     "s": "«No gritéis.» → Nos pidió que no ___.",
+     "q": "Welche Form passt?",
+     "o": [
+      "gritáramos",
+      "gritamos",
+      "gritemos"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "Bitte in der Vergangenheit → Subj. imperfecto."
+    },
+    {
+     "s": "«¿Estás bien?» → Me preguntó ___ estaba bien.",
+     "q": "Welches Wort passt?",
+     "o": [
+      "si",
+      "que",
+      "qué"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "Ja/Nein-Frage → si."
+    }
+   ],
+   "type": [
+    {
+     "s": "«Estoy cansado.» → Dijo que ___ cansado.",
+     "h": "estar",
+     "a": [
+      "estaba"
+     ],
+     "code": "TEM",
+     "rule": "Präsens → Imperfecto."
+    },
+    {
+     "s": "«Ya he hablado con él.» → Dijo que ya ___ hablado con él.",
+     "h": "haber",
+     "a": [
+      "había"
+     ],
+     "code": "TEM",
+     "rule": "Perfecto → Pluscuamperfecto.",
+     "accent": "había"
+    },
+    {
+     "s": "«Vendré mañana.» → Dijo que ___ al día siguiente.",
+     "h": "venir",
+     "a": [
+      "vendría"
+     ],
+     "code": "TEM",
+     "rule": "Futuro → Condicional.",
+     "accent": "vendría"
+    },
+    {
+     "s": "«Delega las tareas.» → Me pidió que ___ las tareas.",
+     "h": "delegar",
+     "a": [
+      "delegara"
+     ],
+     "code": "TEM",
+     "rule": "Imperativ → Subj. imperfecto."
+    },
+    {
+     "s": "«mañana» → ___ día siguiente",
+     "h": "Zeitangabe",
+     "a": [
+      "al"
+     ],
+     "code": "LEX",
+     "rule": "mañana → al día siguiente."
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Me aseguró que no ___ culpa suya.",
+     "o": [
+      "era",
+      "fuera"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "Mitteilung → Indikativ."
+    },
+    {
+     "s": "Quería saber ___ había pasado.",
+     "o": [
+      "qué",
+      "que"
+     ],
+     "a": 0,
+     "code": "ORT",
+     "why": "Fragewort mit Akzent."
+    },
+    {
+     "s": "No creo que ___ mala intención.",
+     "o": [
+      "haya",
+      "hay"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "no creo que → Subjuntivo."
+    },
+    {
+     "s": "Si hubiéramos hablado antes, no ___ este conflicto.",
+     "o": [
+      "habría",
+      "había"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "verpasst → habría."
+    },
+    {
+     "s": "El ambiente laboral ___ muy tenso aquel día.",
+     "o": [
+      "estaba",
+      "era"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "Zustand damals → estaba."
+    }
+   ],
+   "read": {
+    "title": "Un malentendido en la oficina",
+    "text": "El lunes Rosa le reprochó a Iván que no había entregado su parte del proyecto. Iván le contestó que nadie le había asignado esa tarea y que tenía mucha carga de trabajo. Rosa le dijo que lo había escrito en el correo del viernes. Entonces Iván confesó que no lo había leído. Su jefa les pidió que se calmaran y que hablaran con más transparencia. Al día siguiente se reconciliaron.",
+    "q": [
+     {
+      "q": "¿Qué le reprochó Rosa a Iván?",
+      "o": [
+       "que no había entregado su parte",
+       "que había gritado",
+       "que llegaba tarde"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Por qué no sabía Iván que era su tarea?",
+      "o": [
+       "No había leído el correo.",
+       "Estaba de vacaciones.",
+       "Rosa no se lo dijo."
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué les pidió la jefa?",
+      "o": [
+       "que se calmaran y hablaran con transparencia",
+       "que trabajaran el fin de semana",
+       "que escribieran un informe"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Erzähl in 6 Sätzen von einem Streit oder Missverständnis (Arbeit, WG, Familie): Wer hat was gesagt, gefragt und verlangt? Benutze dijo que, preguntó si und pidió que.",
+    "minSent": 6,
+    "req": [
+     {
+      "label": "dijo que / contó que",
+      "re": "\\b(dijo|contó|aseguró|comentó) que\\b"
+     },
+     {
+      "label": "preguntó si",
+      "re": "\\bpreguntó si\\b"
+     },
+     {
+      "label": "pidió que + Subj. imperfecto",
+      "re": "\\bpidió que \\w*\\s?\\w+(ara|iera|era)s?\\b|\\bpidió que (no )?\\w+(ara|iera|era|áramos|iéramos)\\b"
+     },
+     {
+      "label": "Zeitverschiebung (Imperfecto / había)",
+      "re": "\\b(\\w+aba|\\w+ía|había|habían)\\b",
+      "min": 2
+     }
+    ],
+    "model": "El mes pasado tuve un problema con un compañero. Me dijo que yo no había hecho mi parte del trabajo. Yo le contesté que nadie me lo había pedido. Él me preguntó si había leído su correo. Le dije que no lo había recibido. Al final nuestra jefa nos pidió que habláramos con más calma.",
+    "codes": [
+     "TEM",
+     "PER",
+     "LEX",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Sie sagte, sie sei erschöpft. → ?",
+     "a": [
+      "dijo que estaba agotada"
+     ],
+     "code": "TEM"
+    },
+    {
+     "p": "Er fragte, ob ich fertig sei. → ?",
+     "a": [
+      "me preguntó si había terminado",
+      "preguntó si había terminado"
+     ],
+     "code": "TEM"
+    },
+    {
+     "p": "Sie bat uns, ruhig zu bleiben. → ?",
+     "a": [
+      "nos pidió que nos calmáramos",
+      "nos pidió que estuviéramos tranquilos"
+     ],
+     "code": "TEM",
+     "accent": "nos pidió que nos calmáramos"
+    },
+    {
+     "p": "am nächsten Tag → ?",
+     "a": [
+      "al día siguiente"
+     ],
+     "code": "LEX"
+    },
+    {
+     "vars": [
+      [
+       "«Estoy bien.» → Dijo que ___ bien.",
+       "estaba"
+      ],
+      [
+       "«Iré.» → Dijo que ___.",
+       "iría"
+      ],
+      [
+       "«Lo he visto.» → Dijo que lo ___ visto.",
+       "había"
+      ],
+      [
+       "«Ven.» → Me pidió que ___.",
+       "fuera"
+      ]
+     ],
+     "code": "TEM"
+    }
+   ],
+   "fast": [
+    [
+     "«Es tarde.» → Dijo que ___ tarde.",
+     [
+      "era",
+      "es"
+     ],
+     0
+    ],
+    [
+     "«Lo haré.» → Dijo que lo ___.",
+     [
+      "haría",
+      "hará"
+     ],
+     0
+    ],
+    [
+     "«Espera.» → Me pidió que ___.",
+     [
+      "esperara",
+      "espere"
+     ],
+     0
+    ],
+    [
+     "hoy → ?",
+     [
+      "aquel día",
+      "mañana"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Rosa",
+    "Iván"
+   ],
+   "cluster": "B2-K14"
+  },
+  {
+   "id": "L29",
+   "block": 1,
+   "title": "Konnektoren und Register: Bewerbung und offizielle Schreiben",
+   "emoji": "🎩",
+   "can": "Ich kann formell schreiben und Gedanken klar verbinden – in Bewerbung, Beschwerde und Elternbrief.",
+   "parrot": [
+    "Le escribo para presentar mi candidatura. | Ich schreibe Ihnen, um mich zu bewerben.",
+    "Por lo tanto, solicito la devolución del importe. | Daher fordere ich die Erstattung des Betrags.",
+    "Quedo a la espera de su respuesta. | Ich freue mich auf Ihre Antwort."
+   ],
+   "merk": {
+    "f": "Grund: ya que, debido a · Folge: por lo tanto, así que · Gegensatz: sin embargo, no obstante · Zusatz: además, asimismo",
+    "b": "Formell heißt auf Spanisch: usted, ganze Sätze, feste Formeln am Anfang und am Ende – und keine Abkürzungen."
+   },
+   "words": [
+    "candidatura",
+    "candidato",
+    "presentarse_a",
+    "carta_de_presentacion",
+    "perfil",
+    "trayectoria",
+    "competencias",
+    "habilidad",
+    "punto_fuerte",
+    "referencia",
+    "practicas",
+    "dominar",
+    "conocimiento",
+    "titulacion",
+    "vacante",
+    "incorporarse",
+    "trabajar_en_equipo",
+    "bajo_presion",
+    "iniciativa",
+    "garantia_legal",
+    "falta_de_conformidad",
+    "derecho_de_desistimiento",
+    "servicio_tecnico",
+    "cobro",
+    "indebido",
+    "queja_formal",
+    "reunion_de_padres",
+    "tutor",
+    "calificaciones",
+    "asistencia",
+    "justificar_la_falta",
+    "estimado",
+    "atentamente",
+    "asimismo",
+    "rogar",
+    "encajar"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Register:"
+      ],
+      [
+       "",
+       " Im formellen Spanisch spricht man den Leser mit "
+      ],
+      [
+       "i",
+       "usted"
+      ],
+      [
+       "",
+       " an und benutzt feste Formeln."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Teil"
+       ]
+      ],
+      [
+       [
+        "",
+        "informell"
+       ]
+      ],
+      [
+       [
+        "",
+        "formell"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "Anrede"
+        ]
+       ],
+       [
+        [
+         "",
+         "Hola, Ana:"
+        ]
+       ],
+       [
+        [
+         "",
+         "Estimado/a señor/a: · Estimada Sra. López:"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Anlass"
+        ]
+       ],
+       [
+        [
+         "",
+         "Te escribo porque…"
+        ]
+       ],
+       [
+        [
+         "",
+         "Me dirijo a usted para… · Le escribo con motivo de…"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Bitte"
+        ]
+       ],
+       [
+        [
+         "",
+         "¿Puedes…?"
+        ]
+       ],
+       [
+        [
+         "",
+         "Le ruego que… · Le agradecería que + Subj. imperfecto"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Schluss"
+        ]
+       ],
+       [
+        [
+         "",
+         "Un beso"
+        ]
+       ],
+       [
+        [
+         "",
+         "Quedo a la espera de su respuesta. Atentamente,"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Konnektoren"
+      ],
+      [
+       "",
+       " – sie zeigen die Logik eines Textes:"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Funktion"
+       ]
+      ],
+      [
+       [
+        "",
+        "Konnektoren"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "Grund"
+        ]
+       ],
+       [
+        [
+         "",
+         "porque · ya que · puesto que · debido a (+ Nomen)"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Folge"
+        ]
+       ],
+       [
+        [
+         "",
+         "por eso · por lo tanto · así que · en consecuencia"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Gegensatz"
+        ]
+       ],
+       [
+        [
+         "",
+         "pero · sin embargo · no obstante · en cambio"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Zusatz"
+        ]
+       ],
+       [
+        [
+         "",
+         "además · asimismo · también"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Einräumung"
+        ]
+       ],
+       [
+        [
+         "",
+         "aunque · a pesar de (+ Nomen/Inf.)"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Achtung:"
+      ],
+      [
+       "",
+       " "
+      ],
+      [
+       "i",
+       "ya que"
+      ],
+      [
+       "",
+       " und "
+      ],
+      [
+       "i",
+       "puesto que"
+      ],
+      [
+       "",
+       " stehen gern am Satzanfang: "
+      ],
+      [
+       "i",
+       "Ya que no he recibido respuesta, …"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Die deutsche Geschäftssprache ist knapp („Hiermit bewerbe ich mich…“). Spanische Formschreiben sind ausführlicher und höflicher: "
+      ],
+      [
+       "i",
+       "Me dirijo a ustedes con el fin de presentar mi candidatura…"
+      ],
+      [
+       "",
+       " Ein Schluss ohne "
+      ],
+      [
+       "i",
+       "Atentamente"
+      ],
+      [
+       "",
+       " (oder "
+      ],
+      [
+       "i",
+       "Un cordial saludo"
+      ],
+      [
+       "",
+       ") wirkt unhöflich."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Estimada señora García: me dirijo a usted para presentar mi candidatura a la vacante de su empresa. Tengo cinco años de experiencia; además, domino tres idiomas. Aunque no tengo la titulación exacta, creo que mi perfil encaja. Por lo tanto, le agradecería que considerara mi candidatura. Atentamente,",
+    "targets": [
+     "además",
+     "aunque",
+     "por",
+     "tanto"
+    ],
+    "q": {
+     "q": "Welches Wort leitet eine Folgerung ein?",
+     "o": [
+      "por lo tanto",
+      "además",
+      "aunque"
+     ],
+     "a": 0,
+     "why": "por lo tanto = daher, folglich."
+    }
+   },
+   "choice": [
+    {
+     "s": "Le escribo ___ presentar una queja formal.",
+     "q": "Welches Wort passt?",
+     "o": [
+      "para",
+      "por"
+     ],
+     "a": 0,
+     "code": "PP",
+     "why": "Zweck → para."
+    },
+    {
+     "s": "No he recibido el producto. ___, solicito la devolución.",
+     "q": "Welcher Konnektor passt?",
+     "o": [
+      "Por lo tanto",
+      "Sin embargo",
+      "Además"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "Folge → por lo tanto."
+    },
+    {
+     "s": "El curso es caro; ___, merece la pena.",
+     "q": "Welcher Konnektor passt?",
+     "o": [
+      "sin embargo",
+      "por lo tanto",
+      "ya que"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "Gegensatz → sin embargo."
+    },
+    {
+     "s": "Le agradecería que me ___ cuanto antes.",
+     "q": "Welche Form passt?",
+     "o": [
+      "contestara",
+      "contesta",
+      "contestará"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "agradecería que → Subj. imperfecto."
+    },
+    {
+     "s": "Atentamente,",
+     "q": "Wohin gehört das?",
+     "o": [
+      "an den Schluss eines formellen Briefs",
+      "an den Anfang",
+      "in eine WhatsApp"
+     ],
+     "a": 0,
+     "code": "REG",
+     "why": "atentamente = mit freundlichen Grüßen."
+    }
+   ],
+   "type": [
+    {
+     "s": "Me ___ a usted para solicitar información. (dirigirse)",
+     "h": "formell",
+     "a": [
+      "dirijo"
+     ],
+     "code": "REG",
+     "rule": "me dirijo a usted = ich wende mich an Sie."
+    },
+    {
+     "s": "___ que no he recibido respuesta, vuelvo a escribirle.",
+     "h": "Grund (da)",
+     "a": [
+      "ya"
+     ],
+     "code": "LEX",
+     "rule": "ya que = da.",
+     "accent": "Ya"
+    },
+    {
+     "s": "Domino el inglés; ___, tengo conocimientos de alemán.",
+     "h": "außerdem",
+     "a": [
+      "además"
+     ],
+     "code": "LEX",
+     "rule": "Zusatz → además."
+    },
+    {
+     "s": "Le ___ que justifique la falta de su hijo. (rogar, yo)",
+     "h": "formelle Bitte",
+     "a": [
+      "ruego"
+     ],
+     "code": "REG",
+     "rule": "rogar → ruego."
+    },
+    {
+     "s": "Quedo a la ___ de su respuesta.",
+     "h": "Schlussformel",
+     "a": [
+      "espera"
+     ],
+     "code": "REG",
+     "rule": "quedo a la espera de…"
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Estimado señor: ___ escribo para pedir información.",
+     "o": [
+      "le",
+      "te"
+     ],
+     "a": 0,
+     "code": "REG",
+     "why": "formell → le (usted)."
+    },
+    {
+     "s": "Me gustaría que me ___ una cita.",
+     "o": [
+      "dieran",
+      "dan"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "me gustaría que → Subj. imperfecto."
+    },
+    {
+     "s": "Le cobraron dos veces; ___, el cobro fue indebido.",
+     "o": [
+      "por lo tanto",
+      "sin embargo"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "Folge → por lo tanto."
+    },
+    {
+     "s": "___ su experiencia, no consiguió el puesto.",
+     "o": [
+      "A pesar de",
+      "Ya que"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "Einräumung + Nomen → a pesar de."
+    },
+    {
+     "s": "Dijo que ___ la carta el lunes.",
+     "o": [
+      "enviaría",
+      "enviará"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "dijo → Condicional."
+    }
+   ],
+   "read": {
+    "title": "Una reclamación formal",
+    "text": "Estimados señores: me dirijo a ustedes con motivo de un cobro indebido. El 3 de marzo compré un portátil en su tienda virtual y me lo cobraron dos veces. Asimismo, el portátil llegó con un defecto. Ya que no he recibido respuesta del servicio técnico, presento esta queja formal. Por lo tanto, les ruego que me devuelvan el importe cobrado de más y que cambien el producto. Quedo a la espera de su respuesta. Atentamente, Sofía Ruiz",
+    "q": [
+     {
+      "q": "¿Por qué escribe Sofía?",
+      "o": [
+       "por un cobro doble y un defecto",
+       "para pedir trabajo",
+       "para justificar una falta"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué pide?",
+      "o": [
+       "la devolución del importe y el cambio del producto",
+       "un descuento",
+       "una cita con el técnico"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Cómo se despide Sofía?",
+      "o": [
+       "Atentamente",
+       "Un beso",
+       "Hasta luego"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Schreib eine kurze formelle Bewerbung oder Beschwerde (8 Sätze): Anrede, Anlass, zwei Argumente mit Konnektoren, eine Bitte mit „le agradecería que“ und eine Schlussformel.",
+    "minSent": 8,
+    "req": [
+     {
+      "label": "formelle Anrede",
+      "re": "\\b(estimad[oa]s?|distinguid[oa]s?)\\b"
+     },
+     {
+      "label": "Anlass",
+      "re": "\\b(me dirijo|le escribo|les escribo)\\b"
+     },
+     {
+      "label": "Konnektoren",
+      "re": "\\b(además|asimismo|sin embargo|no obstante|por lo tanto|ya que|puesto que|aunque)\\b",
+      "min": 2
+     },
+     {
+      "label": "le agradecería que",
+      "re": "\\ble[s]? agradecería que\\b"
+     },
+     {
+      "label": "Schlussformel",
+      "re": "\\b(atentamente|un cordial saludo)\\b"
+     }
+    ],
+    "model": "Estimada señora López: me dirijo a usted para presentar mi candidatura al puesto de técnico. Tengo cinco años de experiencia en el sector. Además, domino el inglés y el alemán. Aunque no tengo experiencia en ventas, aprendo rápido y trabajo bien en equipo. Por lo tanto, creo que mi perfil encaja con la vacante. Le agradecería que me diera la oportunidad de una entrevista. Quedo a la espera de su respuesta. Atentamente, Jonas Weber",
+    "codes": [
+     "REG",
+     "LEX",
+     "TEM",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Ich schreibe Ihnen, um mich zu bewerben. → ?",
+     "a": [
+      "le escribo para presentar mi candidatura",
+      "me dirijo a usted para presentar mi candidatura"
+     ],
+     "code": "REG"
+    },
+    {
+     "p": "daher, folglich (formell) → ?",
+     "a": [
+      "por lo tanto",
+      "en consecuencia"
+     ],
+     "code": "LEX"
+    },
+    {
+     "p": "jedoch (formell) → ?",
+     "a": [
+      "sin embargo",
+      "no obstante"
+     ],
+     "code": "LEX"
+    },
+    {
+     "p": "Ich wäre Ihnen dankbar, wenn Sie mir antworten würden. → ?",
+     "a": [
+      "le agradecería que me contestara",
+      "le agradecería que me respondiera"
+     ],
+     "code": "REG"
+    },
+    {
+     "vars": [
+      [
+       "___ señora: (Anrede)",
+       "estimada"
+      ],
+      [
+       "Quedo a la ___ de su respuesta.",
+       "espera"
+      ],
+      [
+       "___ que no contestan, escribo otra vez. (da)",
+       "ya"
+      ],
+      [
+       "Me ___ a usted para… (dirigirse)",
+       "dirijo"
+      ]
+     ],
+     "code": "REG"
+    }
+   ],
+   "fast": [
+    [
+     "Folge → ?",
+     [
+      "por lo tanto",
+      "sin embargo"
+     ],
+     0
+    ],
+    [
+     "Gegensatz → ?",
+     [
+      "no obstante",
+      "asimismo"
+     ],
+     0
+    ],
+    [
+     "formeller Schluss → ?",
+     [
+      "Atentamente",
+      "Besos"
+     ],
+     0
+    ],
+    [
+     "Le agradecería que me ___",
+     [
+      "llamara",
+      "llama"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "García",
+    "López",
+    "Sofía",
+    "Ruiz",
+    "Jonas",
+    "Weber"
+   ],
+   "cluster": "B2-K14"
+  }
+ ]
+}

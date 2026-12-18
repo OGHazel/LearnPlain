@@ -363,7 +363,11 @@
      "cada_dia",
      "por_la_manana",
      "por_la_tarde",
-     "por_la_noche"
+     "por_la_noche",
+     "A1-K2-S4-lesen#0",
+     "A1-K2-S4-lesen#2",
+     "A1-K2-S4-lesen#5",
+     "A1-K2-S10-lesen#2"
     ],
     "2": [
      "hola",
@@ -660,7 +664,11 @@
      "cada_dia",
      "por_la_manana",
      "por_la_tarde",
-     "por_la_noche"
+     "por_la_noche",
+     "A1-K2-S4-lesen#0",
+     "A1-K2-S4-lesen#2",
+     "A1-K2-S4-lesen#5",
+     "A1-K2-S10-lesen#2"
     ],
     "3": [
      "hola",
@@ -957,7 +965,11 @@
      "cada_dia",
      "por_la_manana",
      "por_la_tarde",
-     "por_la_noche"
+     "por_la_noche",
+     "A1-K2-S4-lesen#0",
+     "A1-K2-S4-lesen#2",
+     "A1-K2-S4-lesen#5",
+     "A1-K2-S10-lesen#2"
     ]
    },
    "warn": []
@@ -1341,7 +1353,24 @@
      "cada_dia",
      "por_la_manana",
      "por_la_tarde",
-     "por_la_noche"
+     "por_la_noche",
+     "A1-K2-S4-lesen#0",
+     "A1-K2-S4-lesen#1",
+     "A1-K2-S4-lesen#2",
+     "A1-K2-S4-lesen#3",
+     "A1-K2-S4-lesen#4",
+     "A1-K2-S4-lesen#5",
+     "A1-K2-S5-lesen#0",
+     "A1-K2-S5-lesen#1",
+     "A1-K2-S5-lesen#2",
+     "A1-K2-S5-lesen#3",
+     "A1-K2-S5-lesen#4",
+     "A1-K2-S10-lesen#0",
+     "A1-K2-S10-lesen#1",
+     "A1-K2-S10-lesen#2",
+     "A1-K2-S10-lesen#3",
+     "A1-K2-S10-lesen#4",
+     "A1-K2-S10-lesen#5"
     ],
     "2": [
      "hola",
@@ -1655,7 +1684,24 @@
      "cada_dia",
      "por_la_manana",
      "por_la_tarde",
-     "por_la_noche"
+     "por_la_noche",
+     "A1-K2-S4-lesen#0",
+     "A1-K2-S4-lesen#1",
+     "A1-K2-S4-lesen#2",
+     "A1-K2-S4-lesen#3",
+     "A1-K2-S4-lesen#4",
+     "A1-K2-S4-lesen#5",
+     "A1-K2-S5-lesen#0",
+     "A1-K2-S5-lesen#1",
+     "A1-K2-S5-lesen#2",
+     "A1-K2-S5-lesen#3",
+     "A1-K2-S5-lesen#4",
+     "A1-K2-S10-lesen#0",
+     "A1-K2-S10-lesen#1",
+     "A1-K2-S10-lesen#2",
+     "A1-K2-S10-lesen#3",
+     "A1-K2-S10-lesen#4",
+     "A1-K2-S10-lesen#5"
     ],
     "3": [
      "hola",
@@ -1969,7 +2015,24 @@
      "cada_dia",
      "por_la_manana",
      "por_la_tarde",
-     "por_la_noche"
+     "por_la_noche",
+     "A1-K2-S4-lesen#0",
+     "A1-K2-S4-lesen#1",
+     "A1-K2-S4-lesen#2",
+     "A1-K2-S4-lesen#3",
+     "A1-K2-S4-lesen#4",
+     "A1-K2-S4-lesen#5",
+     "A1-K2-S5-lesen#0",
+     "A1-K2-S5-lesen#1",
+     "A1-K2-S5-lesen#2",
+     "A1-K2-S5-lesen#3",
+     "A1-K2-S5-lesen#4",
+     "A1-K2-S10-lesen#0",
+     "A1-K2-S10-lesen#1",
+     "A1-K2-S10-lesen#2",
+     "A1-K2-S10-lesen#3",
+     "A1-K2-S10-lesen#4",
+     "A1-K2-S10-lesen#5"
     ]
    },
    "warn": []

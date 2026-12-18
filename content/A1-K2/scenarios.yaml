@@ -34,7 +34,7 @@ scenarios:
         hint: das Passwort = la contraseña
       - say: "Está en la mesa, al lado de la llave. | Es liegt auf dem Tisch, neben dem Schlüssel."
       - type: Frag, um wie viel Uhr der Check-out ist.
-        acc: ["salida"]
+        acc: ["hora|cuando", "salida|check out"]
         model: ¿A qué hora es la salida?
         hint: der Check-out = la salida
       - say: "A las once. Puedes dejar la maleta aquí. | Um elf. Du kannst den Koffer hier lassen."
@@ -108,7 +108,7 @@ scenarios:
         model: Perdone, ¿cómo llego a la estación?
       - say: "La estación está lejos. Coja el metro. | Der Bahnhof ist weit. Nehmen Sie die U-Bahn."
       - type: Frag, wo die U-Bahn ist.
-        acc: ["metro"]
+        acc: ["donde", "metro"]
         model: ¿Dónde está el metro?
       - say: "Allí, al lado del supermercado. | Dort, neben dem Supermarkt."
       - type: Wiederhole zur Sicherheit, wo die U-Bahn ist.
@@ -116,7 +116,7 @@ scenarios:
         model: ¿Al lado del supermercado?
       - say: "Sí, sí. | Ja, ja."
       - type: Bedanke dich und verabschiede dich.
-        acc: ["gracias"]
+        acc: ["gracias", "adios|hasta (luego|pronto|manana)|chao|nos vemos"]
         model: ¡Gracias! ¡Adiós!
 
   - n: 10

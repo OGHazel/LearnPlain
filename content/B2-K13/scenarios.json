@@ -246,6 +246,53 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Las cláusulas que conviene leer dos veces",
+      "text": "Antes de firmar un contrato de arrendamiento, conviene leer con calma algunas cláusulas. La primera es la duración: por ley, el arrendatario puede quedarse cinco años, aunque el contrato diga uno, siempre que pague la renta y cumpla sus obligaciones. La segunda es la fianza: equivale a un mes de renta y el arrendador debe devolverla al final, salvo que haya daños en la vivienda. Por eso es importante hacer un inventario con fotos el día de la entrega de llaves. La tercera cláusula importante es la de los gastos: hay que saber si los suministros, la tasa de basuras y la comunidad están incluidos en la renta. Muchas personas firman sin preguntarlo y luego se llevan una sorpresa. También hay que revisar la cláusula de preaviso: si el arrendatario quiere irse antes, normalmente tiene que avisar con treinta días de antelación, y a veces el contrato incluye una penalización. Por último, si el piso tiene un certificado energético malo, la factura de la luz será más alta. Un abogado o una asociación de inquilinos pueden ayudar si alguna cláusula no está clara. En caso de que el arrendador se niegue a cambiar una cláusula abusiva, es mejor no firmar y seguir buscando. Un último consejo: guarde siempre una copia firmada del contrato y de todos los justificantes de pago.",
+      "gloss": {
+       "equivale": "entspricht",
+       "se llevan una sorpresa": "erleben eine Überraschung",
+       "se niegue": "sich weigert",
+       "abusiva": "missbräuchlich",
+       "asociación": "Verein",
+       "clara": "klar",
+       "irse": "ausziehen",
+       "sirve": "dient"
+      },
+      "q": [
+       {
+        "q": "¿Cuánto tiempo puede quedarse el arrendatario por ley?",
+        "o": [
+         "cinco años",
+         "un año",
+         "lo que diga el contrato"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Para qué sirve el inventario con fotos?",
+        "o": [
+         "para recuperar la fianza",
+         "para bajar la renta",
+         "para pagar menos luz"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué recomienda el texto si una cláusula es abusiva y no se puede cambiar?",
+        "o": [
+         "no firmar",
+         "firmar y reclamar después",
+         "pagar una penalización"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -473,6 +520,65 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Informe del especialista",
+      "text": "Paciente de 42 años, derivado por su médico de cabecera por dolor en la rodilla derecha desde hace dos meses. Refiere que el dolor empezó después de correr una media maratón y que ha empeorado en las últimas semanas, sobre todo al bajar escaleras. En la exploración se observa inflamación leve y dolor a la presión. La resonancia muestra un desgarro pequeño en el menisco, sin otras lesiones. Diagnóstico: lesión de menisco por sobrecarga. Tratamiento: reposo deportivo durante seis semanas, antiinflamatorio dos veces al día después de las comidas durante diez días y fisioterapia (doce sesiones). No se recomienda cirugía por el momento. Si el dolor no mejora después de la rehabilitación, se valorará una intervención sencilla. El paciente puede caminar y nadar, pero debe evitar correr y saltar. Se recomienda bajar un poco de peso para reducir la carga sobre la rodilla. Próxima revisión en dos meses. Ante cualquier complicación, como fiebre o una hinchazón fuerte, el paciente debe acudir a urgencias. El paciente pregunta si podrá correr la carrera popular de su ciudad en otoño. Se le explica que, si la recuperación es buena y sigue los ejercicios de fisioterapia en casa, podrá volver a entrenar poco a poco a partir del tercer mes, empezando con distancias cortas y en terreno blando.",
+      "gloss": {
+       "refiere": "gibt an",
+       "media maratón": "Halbmarathon",
+       "empeorado": "verschlechtert",
+       "presión": "Druck",
+       "menisco": "Meniskus",
+       "sobrecarga": "Überlastung",
+       "sesiones": "Sitzungen",
+       "valorará": "wird erwägen",
+       "evitar": "vermeiden",
+       "saltar": "springen",
+       "peso": "Gewicht",
+       "revisión": "Kontrolle",
+       "acudir": "gehen zu",
+       "observa": "beobachtet",
+       "deportivo": "sportlich",
+       "inmediata": "sofortig",
+       "carrera popular": "Volkslauf",
+       "distancias": "Strecken",
+       "terreno blando": "weicher Untergrund",
+       "tercer": "dritter"
+      },
+      "q": [
+       {
+        "q": "¿Cuándo empezó el dolor?",
+        "o": [
+         "después de una media maratón",
+         "después de una caída",
+         "hace un año"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué tratamiento recibe el paciente?",
+        "o": [
+         "reposo, antiinflamatorio y fisioterapia",
+         "una operación inmediata",
+         "solo un antibiótico"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué puede hacer el paciente?",
+        "o": [
+         "caminar y nadar",
+         "correr despacio",
+         "saltar con cuidado"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -604,7 +710,8 @@
        "you": "type",
        "q": "Sag, dass du einen Unfall hattest und ihn melden möchtest.",
        "acc": [
-        "(?<!\\w)(?:accidente)(?!\\w)"
+        "(?<!\\w)(?:accidente)(?!\\w)",
+        "(?<!\\w)(?:parte|declarar|denunciar|comunicar\\w*|informar)(?!\\w)"
        ],
        "model": "He tenido un accidente y quiero dar el parte.",
        "hint": "einen Unfall haben = tener un accidente"
@@ -711,6 +818,64 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Declaración del siniestro",
+      "text": "Descripción del accidente: el lunes 3 de febrero, hacia las ocho y media de la mañana, circulaba con mi coche por la avenida del Puerto en dirección al centro. En el cruce con la calle Aragón, el semáforo estaba en verde para mí. En ese momento, una furgoneta que venía por la derecha se saltó el semáforo en rojo y chocó contra la parte delantera de mi coche. Afortunadamente, nadie resultó herido, aunque yo me asusté mucho. El conductor de la furgoneta reconoció su culpa y rellenamos juntos el parte amistoso, que firmamos los dos. Una peatona que lo vio todo aceptó ser testigo y me dio su teléfono. La policía local no tuvo que venir, porque no hubo heridos. Mi coche tiene daños en el parachoques, en un faro y en la rueda delantera izquierda; no puede circular, así que tuvo que llevárselo la grúa al taller. Solicito que el perito lo revise cuanto antes y, mientras dure la reparación, un coche de sustitución, como indica mi póliza a todo riesgo. Adjunto el parte, fotos de los daños y los datos de la testigo. Quisiera añadir que, desde el accidente, me duele un poco el cuello. Mañana iré a mi médico de cabecera y, si es necesario, enviaré el informe médico.",
+      "gloss": {
+       "circulaba": "fuhr",
+       "avenida": "Allee",
+       "furgoneta": "Lieferwagen",
+       "delantera": "vorder-",
+       "afortunadamente": "zum Glück",
+       "reconoció": "erkannte an",
+       "culpa": "Schuld",
+       "peatona": "Fußgängerin",
+       "local": "örtlich",
+       "heridos": "Verletzte",
+       "circular": "fahren",
+       "llevárselo": "es abschleppen",
+       "solicito": "ich beantrage",
+       "indica": "vorsieht",
+       "testigo": "Zeugin",
+       "Puerto": "Puerto",
+       "Aragón": "Aragón",
+       "descripción": "Beschreibung",
+       "juntos": "zusammen"
+      },
+      "q": [
+       {
+        "q": "¿Quién tuvo la culpa del accidente?",
+        "o": [
+         "el conductor de la furgoneta",
+         "la persona que escribe",
+         "la peatona"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Por qué no vino la policía?",
+        "o": [
+         "No hubo heridos.",
+         "Estaba ocupada.",
+         "No la llamaron."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué solicita la persona al seguro?",
+        "o": [
+         "un perito y un coche de sustitución",
+         "una multa para el otro",
+         "una indemnización por lesiones"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

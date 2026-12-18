@@ -5126,6 +5126,45 @@
   ]
  },
  {
+  "id": "ahorita",
+  "es": "ahorita",
+  "de": [
+   "gleich, sofort (México)"
+  ],
+  "wt": "Adv",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ahorita te llamo.",
+   "Ich rufe dich gleich an."
+  ]
+ },
+ {
+  "id": "celular",
+  "es": "el celular",
+  "de": [
+   "das Handy (Lateinamerika)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Te mando un mensaje al celular.",
+   "Ich schicke dir eine Nachricht aufs Handy."
+  ]
+ },
+ {
   "id": "literatura",
   "es": "la literatura",
   "de": [
@@ -11587,6 +11626,177 @@
   "ex": [
    "No hay verdad objetiva.",
    "Es gibt keine objektive Wahrheit."
+  ]
+ },
+ {
+  "id": "costar_un_ojo_de_la_cara",
+  "es": "costar un ojo de la cara",
+  "de": [
+   "ein Vermögen kosten"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El piso cuesta un ojo de la cara.",
+   "Die Wohnung kostet ein Vermögen."
+  ]
+ },
+ {
+  "id": "estar_en_las_nubes",
+  "es": "estar en las nubes",
+  "de": [
+   "mit den Gedanken woanders sein"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Hoy estás en las nubes.",
+   "Heute bist du mit den Gedanken woanders."
+  ]
+ },
+ {
+  "id": "no_tener_pelos_en_la_lengua",
+  "es": "no tener pelos en la lengua",
+  "de": [
+   "kein Blatt vor den Mund nehmen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi abuela no tiene pelos en la lengua.",
+   "Meine Oma nimmt kein Blatt vor den Mund."
+  ]
+ },
+ {
+  "id": "tomar_el_pelo",
+  "es": "tomar el pelo",
+  "de": [
+   "jemanden auf den Arm nehmen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "¿Me estás tomando el pelo?",
+   "Nimmst du mich auf den Arm?"
+  ]
+ },
+ {
+  "id": "ser_pan_comido",
+  "es": "ser pan comido",
+  "de": [
+   "ein Kinderspiel sein"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "El examen fue pan comido.",
+   "Die Prüfung war ein Kinderspiel."
+  ]
+ },
+ {
+  "id": "dar_en_el_clavo",
+  "es": "dar en el clavo",
+  "de": [
+   "den Nagel auf den Kopf treffen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Con ese comentario diste en el clavo.",
+   "Mit der Bemerkung hast du den Nagel auf den Kopf getroffen."
+  ]
+ },
+ {
+  "id": "estar_como_pez_en_el_agua",
+  "es": "estar como pez en el agua",
+  "de": [
+   "sich pudelwohl fühlen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "En la fiesta estaba como pez en el agua.",
+   "Auf der Party fühlte er sich pudelwohl."
+  ]
+ },
+ {
+  "id": "llover_a_cantaros",
+  "es": "llover a cántaros",
+  "de": [
+   "in Strömen regnen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Ayer llovía a cántaros.",
+   "Gestern hat es in Strömen geregnet."
+  ]
+ },
+ {
+  "id": "tirar_la_toalla",
+  "es": "tirar la toalla",
+  "de": [
+   "das Handtuch werfen"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "No tires la toalla todavía.",
+   "Wirf das Handtuch noch nicht."
   ]
  }
 ]
