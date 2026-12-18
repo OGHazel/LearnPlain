@@ -1,8 +1,8 @@
 from ninja import Query, Router
 from ninja.errors import HttpError
 
-from ..schemas import WordOut
-from ..services import catalog
+from ..schemas import AudioOut, LookupOut, WordOut
+from ..services import audio, catalog
 
 router = Router()
 
@@ -20,3 +20,16 @@ def get_word(request, wid: str):
     if not w:
         raise HttpError(404, "Wort nicht gefunden")
     return w
+
+
+@router.get("/audio", response=AudioOut)
+def audio_for_text(request, text: str = Query(..., min_length=1, max_length=500)):
+    """Gerenderter Clip zu einem Text, sonst url None (dann liest der Browser vor)."""
+    return {"url": audio.url_for_text(text)}
+
+
+@router.get("/lookup", response=LookupOut)
+def lookup(request, form: str = Query(..., min_length=1, max_length=40)):
+    """Wort antippen: Bedeutungen genau dieser Form und ihre Aussprache (Clip, falls gerendert)."""
+    f = form.strip().lower()
+    return {"form": f, "audio": audio.url_for_text(f), "entries": catalog.lookup(f)}

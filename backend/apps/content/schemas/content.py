@@ -40,3 +40,18 @@ class WordOut(Schema):
     ff: str
     mn: str
     emoji: str
+
+
+class AudioOut(Schema):
+    url: str | None
+
+
+class LookupEntry(Schema):
+    es: str
+    de: list[str]
+
+
+class LookupOut(Schema):
+    form: str
+    audio: str | None
+    entries: list[LookupEntry]

@@ -1,4 +1,4 @@
-import type { AnswerResult, Simulation, SpeedResult, SpeedRound, ScenarioDetail, ScenarioSummary, SessionKind, LearnSessionData, LessonStatus, PlacementMode, PlacementQuestion, PlacementResult, Today, VocabEntry, WordCard } from "@/models";
+import type { AnswerResult, LookupResult, Simulation, SpeedResult, SpeedRound, ScenarioDetail, ScenarioSummary, SessionKind, LearnSessionData, LessonStatus, PlacementMode, PlacementQuestion, PlacementResult, Today, VocabEntry, WordCard } from "@/models";
 import { request } from "./http";
 import { tempo } from "./tempo";
 
@@ -31,13 +31,52 @@ export function vocab(params: { wt?: string; q?: string }) {
 }
 export const searchWords = (q: string) => request<WordCard[]>(`/content/words?q=${encodeURIComponent(q)}`);
 
-// Vorlesen: vorgerenderte Datei, sonst Browserstimme (spanisch)
-export function speak(text: string, audioUrl?: string | null) {
-  if (audioUrl) { const a = new Audio(audioUrl); a.playbackRate = tempo(); a.play().catch(() => speakBrowser(text)); return; }
-  speakBrowser(text);
+// Vorlesen: vorgerenderte Datei, sonst spanische Browserstimme. Bringt die Aufgabe keine Clip-Adresse mit,
+// sucht der Server den Clip über den Text (einmal je Text, danach aus dem Speicher).
+const clipByText = new Map<string, string | null>();
+async function clipFor(text: string): Promise<string | null> {
+  if (!clipByText.has(text)) {
+    const url = await request<{ url: string | null }>(`/content/audio?text=${encodeURIComponent(text)}`, { redirectOn401: false })
+      .then(r => r.url, () => null);
+    clipByText.set(text, url);
+  }
+  return clipByText.get(text) ?? null;
 }
-function speakBrowser(text: string) {
-  if (typeof window === "undefined" || !("speechSynthesis" in window)) return;
+
+let playing: HTMLAudioElement | null = null;
+function stop() {
+  playing?.pause(); playing = null;
+  if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel();
+}
+
+/** Spielt den Text; immer nur eine Ausgabe gleichzeitig. Mit `wait` erst fertig, wenn er zu Ende gesprochen ist. */
+export async function speak(text: string, audioUrl?: string | null, wait = false): Promise<void> {
+  const url = audioUrl || await clipFor(text);
+  stop();
+  if (!url) return speakBrowser(text, wait);
+  const a = new Audio(url);
+  a.playbackRate = tempo();
+  playing = a;
+  const ended = new Promise<void>(res => { a.onended = () => res(); a.onerror = () => res(); });
+  try { await a.play(); } catch { return speakBrowser(text, wait); }
+  if (wait) await ended;
+}
+
+/** Spanische Stimme des Browsers: Spanien zuerst, sonst irgendeine spanische; sonst entscheidet der Browser. */
+export function spanishVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice | null {
+  const es = voices.filter(v => v.lang.replace("_", "-").toLowerCase().startsWith("es"));
+  return es.find(v => v.lang.replace("_", "-").toLowerCase() === "es-es") ?? es[0] ?? null;
+}
+
+function speakBrowser(text: string, wait: boolean): Promise<void> {
+  if (typeof window === "undefined" || !("speechSynthesis" in window)) return Promise.resolve();
   const u = new SpeechSynthesisUtterance(text); u.lang = "es-ES"; u.rate = 0.9 * tempo();
+  const v = spanishVoice(window.speechSynthesis.getVoices?.() ?? []);
+  if (v) u.voice = v;
+  const ended = new Promise<void>(res => { u.onend = () => res(); u.onerror = () => res(); });
   window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
+  return wait ? ended : Promise.resolve();
 }
+
+// Wort antippen
+export const lookup = (form: string) => request<LookupResult>(`/content/lookup?form=${encodeURIComponent(form)}`);

@@ -5,21 +5,16 @@ Hashes werden übersprungen; ein zweiter Lauf erzeugt nur Neues oder Geändertes
 """
 
 import hashlib
-import re
 import time
 from pathlib import Path
 
 from ..models import AudioClip, Puzzle, Word
-from . import audio
+from . import audio, spanish
+from .audio import spoken
 from .tts import DEFAULT_VOICE, ENGINES, to_opus
 
 VERSION = "v2"  # v2: Opus 48 kbit/s statt 24 kbit/s voip – alle Clips neu
-KINDS = ("word", "example", "puzzle")
-
-
-def spoken(es: str) -> str:
-    """„la carta (Brief)“ -> „la carta“"""
-    return re.sub(r"\s*\([^)]*\)", "", es).strip()
+KINDS = ("word", "example", "puzzle", "sentence", "form")
 
 
 def targets(only: set[str]):
@@ -32,6 +27,11 @@ def targets(only: set[str]):
     if "puzzle" in only:
         for p in Puzzle.objects.only("id", "es"):
             yield "puzzle", p.id, p.es
+    # Sätze und einzelne Wortformen (Antippen) aus Lektionen und Szenarien; ID ist der Text-Hash
+    for kind, texts in (("sentence", spanish.sentences), ("form", spanish.forms)):
+        if kind in only:
+            for t in sorted(texts()):
+                yield kind, clip_hash("text", "", t), t
 
 
 def clip_hash(engine: str, voice: str, text: str) -> str:

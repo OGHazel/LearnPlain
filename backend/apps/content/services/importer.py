@@ -166,6 +166,8 @@ def import_all(root: Path, warn=print) -> dict:
 
     if (root / "speech.json").exists():
         SpeechSet.objects.update_or_create(id="default", defaults={"data": _read(root / "speech.json")})
+    if (root / "glossary.json").exists():  # Funktionswörter für „Wort antippen“; gleiche Tabelle, eigene ID
+        SpeechSet.objects.update_or_create(id="glossary", defaults={"data": _read(root / "glossary.json")})
 
     for g in games["games"]:
         GameType.objects.update_or_create(

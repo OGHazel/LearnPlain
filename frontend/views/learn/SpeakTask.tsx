@@ -2,6 +2,7 @@
 // Sprech-Aufgaben: 🦜 Papagei (nachsprechen), ⚔️ Minimalpaar (das richtige Wort sagen), 🗣️ Wort sagen.
 // Mit Aussprache-Dienst geht die Aufnahme an den Server, ohne ihn die Spracherkennung des Browsers.
 import { useRecorder } from "@/controllers/useSpeaking";
+import EsText from "@/views/layout/EsText";
 import type { TaskProps } from "./parts";
 
 const STATUS = { g: "ok", y: "hint", r: "bad" } as const;
@@ -27,7 +28,7 @@ export default function SpeakTask({ kind, item, last, busy, send, cont, speak, w
     <div>
       {kind === "parrot" && <>
         <div className="task-title">🦜 Hören und nachsprechen</div>
-        <div className="prompt">{item.es} <button className="tool" aria-label="Vorlesen" onClick={() => speak(item.es)}>🔊</button></div>
+        <div className="prompt"><EsText text={item.es} speak={speak} /> <button className="tool" aria-label="Vorlesen" onClick={() => speak(item.es)}>🔊</button></div>
         <div className="muted">{item.de}</div>
       </>}
       {kind === "pair" && <>
@@ -81,7 +82,7 @@ export function DictTask({ item, last, busy, send, cont, speak }: TaskProps & { 
         {!last?.done && <button className="primary" type="submit" disabled={busy}>Prüfen</button>}
       </form>
       {last?.done && <div className={`fb ${last.ok ? "ok" : "bad"}`} role="status">
-        {last.ok ? "¡Correcto! " : "Richtig wäre: "}<b>{last.feedback.exact}</b><div className="muted small">{item.de}</div></div>}
+        {last.ok ? "¡Correcto! " : "Richtig wäre: "}<b><EsText text={last.feedback.exact ?? ""} speak={speak} /></b><div className="muted small">{item.de}</div></div>}
       {last?.done && last.ok === false && <button className="primary" autoFocus onClick={cont}>Weiter</button>}
     </div>
   );

@@ -17,7 +17,7 @@ Lösung und bleibt auf dem Server, `st` ist der Bearbeitungsstand (Versuche, Pha
 import random
 import re
 
-from apps.content.services import catalog
+from apps.content.services import catalog, spanish
 
 from . import grading
 
@@ -149,7 +149,24 @@ def _res(ok, done, count=None, log=(), feedback=None, **kw):
 
 def handle(task: dict, ans: dict, is_word=lambda w: False) -> dict:
     st = task.setdefault("st", {"tries": 0, "first": True})
-    return HANDLERS[task["type"]](task, task["item"], st, ans, is_word)
+    res = HANDLERS[task["type"]](task, task["item"], st, ans, is_word)
+    if res["done"] or res["ok"]:  # Lösung ist jetzt ohnehin zu sehen: vollständigen Satz vorlesen
+        say = _say(task["type"], task["item"])
+        if say:
+            res["feedback"]["say"] = say
+    return res
+
+
+def _say(t: str, it: dict) -> str | None:
+    """Spanischer Satz nach der Antwort: Lücken mit Lösung gefüllt. None, wenn die Antwort Deutsch ist."""
+    if t in ("choice", "type") and spanish.GAP.search(it.get("s", "")):
+        sol = spanish.solution(it)
+        return spanish.fill(it["s"], sol) if sol else None
+    if t in ("review", "vtype", "vsyn"):
+        return spanish.spoken(it["a"][0])
+    if t == "order":
+        return " ".join(it["w"])
+    return None
 
 
 def h_ack(task, it, st, ans, is_word):

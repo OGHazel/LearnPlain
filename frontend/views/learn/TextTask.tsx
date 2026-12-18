@@ -1,6 +1,7 @@
 "use client";
 // Eintippen: Grammatik (type), Regelkarte (review), Wort sagen (vtype), Synonym (vsyn).
 import { useTextInput } from "@/controllers/learn/taskState";
+import EsText from "@/views/layout/EsText";
 import { AccentBar, FeedbackBox, type TaskProps } from "./parts";
 
 export default function TextTask(p: TaskProps & { kind: string }) {
@@ -13,7 +14,7 @@ export default function TextTask(p: TaskProps & { kind: string }) {
     if (r && !r.done) t.select();
   }
   const prompt = p.kind === "review" ? it.p : p.kind === "vtype" ? `${it.emoji ?? ""} ${it.de?.join(", ")}`
-    : p.kind === "vsyn" ? `Ein anderes Wort für „${it.es}“?` : it.s;
+    : p.kind === "vsyn" ? <>Ein anderes Wort für „<EsText text={it.es} speak={p.speak} />“?</> : <EsText text={it.s} speak={p.speak} />;
   return (
     <div>
       <div className="prompt">{prompt}</div>

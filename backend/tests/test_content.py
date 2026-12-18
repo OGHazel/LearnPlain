@@ -43,3 +43,16 @@ def test_render_audio_dummy(client, tmp_path, settings):
     call_command("render_audio", engine="dummy", only="word", limit=5, verbosity=0)  # zweiter Lauf: nur Neues
     assert len(list(tmp_path.glob("*/*"))) == 10
     assert audio.url("word", AudioClip.objects.first().item_id).startswith("/audio/")
+
+
+def test_audio_by_text(client, tmp_path, settings):
+    # Aufgabe 13: Vorlesen findet den gerenderten Clip über den Text, auch ohne Clip-Adresse in der Aufgabe.
+    settings.AUDIO_DIR = tmp_path
+    call_command("render_audio", engine="dummy", only="word", limit=3, verbosity=0)
+    clip = AudioClip.objects.first()
+    word = Word.objects.get(id=clip.item_id)
+    r = client.get("/api/content/audio", {"text": word.es})  # Anzeigeform, z. B. mit Hinweis in Klammern
+    assert r.status_code == 200 and r.json()["url"] == f"/audio/{clip.file}"
+    assert client.get("/api/content/audio", {"text": "gibt es nicht"}).json()["url"] is None
+    assert client.get("/api/content/audio", {"text": "x" * 501}).status_code == 422
+    assert Client().get("/api/content/audio", {"text": word.es}).status_code == 401
