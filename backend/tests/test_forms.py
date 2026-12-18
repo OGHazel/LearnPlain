@@ -92,3 +92,55 @@ def test_prever_and_cocer():
     assert {"cuezo", "cueza", "cozamos"} <= verb("cocer", vt="o→ue") and not {"cozco", "cozca"} & verb(
         "cocer", vt="o→ue"
     )
+
+
+# ---------- Konjugationstabelle für die Slotmaschine (Aufgabe 14) ----------
+
+import json  # noqa: E402
+
+CONTENT = TOOLS.parent
+VERBS = {
+    w["id"]: w
+    for c in json.loads((CONTENT / "clusters.json").read_text(encoding="utf-8"))["clusters"]
+    if (CONTENT / c["id"] / "words.json").exists()
+    for w in json.loads((CONTENT / c["id"] / "words.json").read_text(encoding="utf-8"))
+    if w["wt"] == "V"
+}
+
+
+@pytest.mark.parametrize(
+    ("inf", "tense", "expected"),
+    [
+        ("hablar", "pres", ["hablo", "hablas", "habla", "hablamos", "habláis", "hablan"]),
+        ("tener", "pres", ["tengo", "tienes", "tiene", "tenemos", "tenéis", "tienen"]),
+        ("tener", "subj", ["tenga", "tengas", "tenga", "tengamos", "tengáis", "tengan"]),
+        ("pensar", "subj", ["piense", "pienses", "piense", "pensemos", "penséis", "piensen"]),
+        ("dormir", "subj", ["duerma", "duermas", "duerma", "durmamos", "durmáis", "duerman"]),
+        ("pagar", "indef", ["pagué", "pagaste", "pagó", "pagamos", "pagasteis", "pagaron"]),
+        ("leer", "indef", ["leí", "leíste", "leyó", "leímos", "leísteis", "leyeron"]),
+        ("hablar", "subj_impf", ["hablara", "hablaras", "hablara", "habláramos", "hablarais", "hablaran"]),
+        ("tener", "subj_impf", ["tuviera", "tuvieras", "tuviera", "tuviéramos", "tuvierais", "tuvieran"]),
+        ("tener", "fut", ["tendré", "tendrás", "tendrá", "tendremos", "tendréis", "tendrán"]),
+        ("hablar", "impf", ["hablaba", "hablabas", "hablaba", "hablábamos", "hablabais", "hablaban"]),
+        ("hablar", "imp", [None, "habla", "hable", None, "hablad", "hablen"]),
+        ("tener", "imp", [None, "ten", "tenga", None, "tened", "tengan"]),
+        ("tener", "imp_neg", [None, "no tengas", "no tenga", None, "no tengáis", "no tengan"]),
+        ("hacer", "perf", ["he hecho", "has hecho", "ha hecho", "hemos hecho", "habéis hecho", "han hecho"]),
+        ("vivir", "plusc", ["había vivido", "habías vivido", "había vivido", "habíamos vivido", "habíais vivido", "habían vivido"]),
+        ("leer", "ger", ["estoy leyendo", "estás leyendo", "está leyendo", "estamos leyendo", "estáis leyendo", "están leyendo"]),
+    ],
+)
+def test_conj_table(inf, tense, expected):
+    assert forms.conj_table(VERBS[inf])[tense] == expected
+
+
+def test_conj_table_fits_known_forms_for_most_verbs():
+    """Die Tabelle nimmt nur Formen, die auch der Checker kennt. Passt etwas nicht, fällt das Verb
+    aus der Slotmaschine heraus (None) – das darf nur wenige treffen."""
+    tables = {i: forms.conj_table(v) for i, v in VERBS.items()}
+    for i, t in tables.items():
+        if t:
+            single = {f for row in t.values() for f in row if f and " " not in f}
+            assert single <= forms.verb_forms(VERBS[i]), i
+    plain = [i for i, v in VERBS.items() if not v["es"].split(" ")[0].endswith("se") and " " not in v["es"].strip()]
+    assert sum(tables[i] is not None for i in plain) >= 0.95 * len(plain)  # reflexive Verben bewusst nicht

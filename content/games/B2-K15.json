@@ -14,7 +14,323 @@
     "bins": 2,
     "items": 12
    },
-   "status": "Autorenarbeit nötig: Wörter/Chunks mit reg = coll|neutral|formal"
+   "items": {
+    "B2-K14-RG1": {
+     "es": "Le agradecería que me enviara la información.",
+     "de": "Ich wäre Ihnen dankbar, wenn Sie mir die Informationen schickten.",
+     "reg": "formal",
+     "why": "Konditional, usted und Subjuntivo: höfliche Distanz."
+    },
+    "B2-K14-RG2": {
+     "es": "Estimado señor López:",
+     "de": "Sehr geehrter Herr López,",
+     "reg": "formal",
+     "why": "„Estimado/a“ mit Doppelpunkt ist die förmliche Briefanrede."
+    },
+    "B2-K14-RG3": {
+     "es": "Me dirijo a ustedes para presentar una reclamación.",
+     "de": "Ich wende mich an Sie, um eine Beschwerde einzureichen.",
+     "reg": "formal",
+     "why": "„Me dirijo a ustedes“ ist eine feste Formel in offiziellen Briefen."
+    },
+    "B2-K14-RG4": {
+     "es": "Quedo a la espera de su respuesta.",
+     "de": "Ich erwarte Ihre Antwort.",
+     "reg": "formal",
+     "why": "Briefschlussformel mit „su“ (usted)."
+    },
+    "B2-K14-RG5": {
+     "es": "Adjunto le remito mi currículum.",
+     "de": "Anbei übersende ich Ihnen meinen Lebenslauf.",
+     "reg": "formal",
+     "why": "„Adjunto“ und „remitir“ gehören zum Bewerbungs- und Behördenstil."
+    },
+    "B2-K14-RG6": {
+     "es": "Atentamente,",
+     "de": "Mit freundlichen Grüßen,",
+     "reg": "formal",
+     "why": "Feste förmliche Grußformel am Briefende."
+    },
+    "B2-K14-RG7": {
+     "es": "¿Sería tan amable de revisar la factura?",
+     "de": "Wären Sie so freundlich, die Rechnung zu prüfen?",
+     "reg": "formal",
+     "why": "„Sería tan amable de“ ist eine sehr höfliche Bitte mit usted."
+    },
+    "B2-K14-RG8": {
+     "es": "Solicito la devolución del importe abonado.",
+     "de": "Ich beantrage die Rückerstattung des gezahlten Betrags.",
+     "reg": "formal",
+     "why": "„Solicitar“, „importe“, „abonado“: Wörter aus Amts- und Vertragssprache."
+    },
+    "B2-K14-RG9": {
+     "es": "Le ruego que disculpe las molestias.",
+     "de": "Ich bitte Sie, die Unannehmlichkeiten zu entschuldigen.",
+     "reg": "formal",
+     "why": "„Rogar que“ mit usted ist eine förmliche Entschuldigungsformel."
+    },
+    "B2-K14-RG10": {
+     "es": "¿Me dices cuándo es la reunión?",
+     "de": "Sagst du mir, wann das Treffen ist?",
+     "reg": "neutral",
+     "why": "Duzen und einfache Frage ohne Höflichkeitsformel."
+    },
+    "B2-K14-RG11": {
+     "es": "Te mando el documento ahora.",
+     "de": "Ich schicke dir das Dokument jetzt.",
+     "reg": "neutral",
+     "why": "„Mandar“ statt „remitir“, dazu Duzen: alltäglicher Ton."
+    },
+    "B2-K14-RG12": {
+     "es": "Creo que hay un error en la factura.",
+     "de": "Ich glaube, die Rechnung enthält einen Fehler.",
+     "reg": "neutral",
+     "why": "Sachliche Aussage mit Alltagswörtern, ohne Formel."
+    },
+    "B2-K14-RG13": {
+     "es": "Quiero devolver estos zapatos.",
+     "de": "Ich möchte diese Schuhe zurückgeben.",
+     "reg": "neutral",
+     "why": "Direkter Wunsch mit „quiero“, ohne höfliche Abschwächung."
+    },
+    "B2-K14-RG14": {
+     "es": "No estoy de acuerdo con esa idea.",
+     "de": "Mit dieser Idee bin ich nicht einverstanden.",
+     "reg": "neutral",
+     "why": "Klare Meinung in Alltagssprache, weder Slang noch Formel."
+    },
+    "B2-K14-RG15": {
+     "es": "Un saludo,",
+     "de": "Viele Grüße,",
+     "reg": "neutral",
+     "why": "Üblicher E-Mail-Gruß, weniger steif als „Atentamente“."
+    },
+    "B2-K14-RG16": {
+     "es": "Hola, Marta:",
+     "de": "Hallo Marta,",
+     "reg": "neutral",
+     "why": "„Hola“ mit Vornamen: freundliche, aber normale Anrede."
+    },
+    "B2-K14-RG17": {
+     "es": "¿Puedes ayudarme con este informe?",
+     "de": "Kannst du mir bei diesem Bericht helfen?",
+     "reg": "neutral",
+     "why": "Bitte mit „puedes“ unter Kollegen, ohne Konditional."
+    },
+    "B2-K14-RG18": {
+     "es": "Tengo experiencia en atención al cliente.",
+     "de": "Ich habe Erfahrung im Kundenservice.",
+     "reg": "neutral",
+     "why": "Sachliche Aussage über sich selbst ohne Formel oder Fachstil."
+    },
+    "B2-K15-RG1": {
+     "es": "¡Qué guay!",
+     "de": "Wie cool!",
+     "reg": "coll",
+     "why": "„Guay“ ist Slang in Spanien, vor allem unter Jüngeren."
+    },
+    "B2-K15-RG2": {
+     "es": "Tío, ¿qué pasa?",
+     "de": "Alter, was geht?",
+     "reg": "coll",
+     "why": "„Tío“ als Anrede unter Freunden ist rein umgangssprachlich."
+    },
+    "B2-K15-RG3": {
+     "es": "Estoy hecho polvo.",
+     "de": "Ich bin fix und fertig.",
+     "reg": "coll",
+     "why": "Bildliche Wendung „hecho polvo“ nur im lockeren Gespräch."
+    },
+    "B2-K15-RG4": {
+     "es": "Me mola mucho esta serie.",
+     "de": "Die Serie finde ich echt klasse.",
+     "reg": "coll",
+     "why": "„Molar“ ist Slang für „gustar“."
+    },
+    "B2-K15-RG5": {
+     "es": "Es un rollo.",
+     "de": "Das ist total öde.",
+     "reg": "coll",
+     "why": "„Rollo“ für etwas Langweiliges ist umgangssprachlich."
+    },
+    "B2-K15-RG6": {
+     "es": "Me he quedado flipando.",
+     "de": "Ich war total baff.",
+     "reg": "coll",
+     "why": "„Flipar“ ist Jugendsprache für staunen."
+    },
+    "B2-K15-RG7": {
+     "es": "¡Qué pasada de concierto!",
+     "de": "Was für ein Wahnsinnskonzert!",
+     "reg": "coll",
+     "why": "„Una pasada“ ist Slang für etwas Großartiges."
+    },
+    "B2-K15-RG8": {
+     "es": "Estoy sin blanca.",
+     "de": "Ich bin pleite.",
+     "reg": "coll",
+     "why": "Redewendung „sin blanca“ nur im lockeren Ton."
+    },
+    "B2-K15-RG9": {
+     "es": "Mañana tengo que currar.",
+     "de": "Morgen muss ich malochen.",
+     "reg": "coll",
+     "why": "„Currar“ ist umgangssprachlich für „trabajar“."
+    },
+    "B2-K15-RG10": {
+     "es": "¡Qué bien!",
+     "de": "Wie schön!",
+     "reg": "neutral",
+     "why": "Standardausdruck der Freude, passt überall."
+    },
+    "B2-K15-RG11": {
+     "es": "Hola, ¿qué tal?",
+     "de": "Hallo, wie geht's?",
+     "reg": "neutral",
+     "why": "Übliche Begrüßung ohne Slang."
+    },
+    "B2-K15-RG12": {
+     "es": "Estoy muy cansado.",
+     "de": "Ich bin sehr müde.",
+     "reg": "neutral",
+     "why": "Standardwort „cansado“ statt Redewendung."
+    },
+    "B2-K15-RG13": {
+     "es": "Me gusta mucho esta serie.",
+     "de": "Die Serie gefällt mir sehr.",
+     "reg": "neutral",
+     "why": "„Gustar“ ist das neutrale Standardverb."
+    },
+    "B2-K15-RG14": {
+     "es": "Es muy aburrido.",
+     "de": "Das ist sehr langweilig.",
+     "reg": "neutral",
+     "why": "„Aburrido“ ist das neutrale Standardwort."
+    },
+    "B2-K15-RG15": {
+     "es": "Me he quedado muy sorprendido.",
+     "de": "Ich war sehr überrascht.",
+     "reg": "neutral",
+     "why": "„Sorprendido“ ist neutral, „flipando“ wäre Slang."
+    },
+    "B2-K15-RG16": {
+     "es": "¡Qué concierto tan bueno!",
+     "de": "Was für ein gutes Konzert!",
+     "reg": "neutral",
+     "why": "Ausruf mit Standardadjektiv „bueno“."
+    },
+    "B2-K15-RG17": {
+     "es": "No tengo dinero.",
+     "de": "Ich habe kein Geld.",
+     "reg": "neutral",
+     "why": "Sachliche Aussage ohne Redewendung."
+    },
+    "B2-K15-RG18": {
+     "es": "Mañana tengo que trabajar.",
+     "de": "Morgen muss ich arbeiten.",
+     "reg": "neutral",
+     "why": "„Trabajar“ ist das neutrale Standardverb."
+    }
+   },
+   "pool": {
+    "1": [
+     "B2-K15-RG1",
+     "B2-K15-RG2",
+     "B2-K15-RG3",
+     "B2-K15-RG4",
+     "B2-K15-RG5",
+     "B2-K15-RG6",
+     "B2-K15-RG7",
+     "B2-K15-RG8",
+     "B2-K15-RG9",
+     "B2-K15-RG10",
+     "B2-K15-RG11",
+     "B2-K15-RG12",
+     "B2-K15-RG13",
+     "B2-K15-RG14",
+     "B2-K15-RG15",
+     "B2-K15-RG16",
+     "B2-K15-RG17",
+     "B2-K15-RG18"
+    ],
+    "2": [
+     "B2-K14-RG1",
+     "B2-K14-RG2",
+     "B2-K14-RG3",
+     "B2-K14-RG4",
+     "B2-K14-RG5",
+     "B2-K14-RG6",
+     "B2-K14-RG7",
+     "B2-K14-RG8",
+     "B2-K14-RG9",
+     "B2-K14-RG10",
+     "B2-K14-RG11",
+     "B2-K14-RG12",
+     "B2-K14-RG13",
+     "B2-K14-RG14",
+     "B2-K14-RG15",
+     "B2-K14-RG16",
+     "B2-K14-RG17",
+     "B2-K14-RG18",
+     "B2-K15-RG1",
+     "B2-K15-RG2",
+     "B2-K15-RG3",
+     "B2-K15-RG4",
+     "B2-K15-RG5",
+     "B2-K15-RG6",
+     "B2-K15-RG7",
+     "B2-K15-RG8",
+     "B2-K15-RG9",
+     "B2-K15-RG10",
+     "B2-K15-RG11",
+     "B2-K15-RG12",
+     "B2-K15-RG13",
+     "B2-K15-RG14",
+     "B2-K15-RG15",
+     "B2-K15-RG16",
+     "B2-K15-RG17",
+     "B2-K15-RG18"
+    ],
+    "3": [
+     "B2-K14-RG1",
+     "B2-K14-RG2",
+     "B2-K14-RG3",
+     "B2-K14-RG4",
+     "B2-K14-RG5",
+     "B2-K14-RG6",
+     "B2-K14-RG7",
+     "B2-K14-RG8",
+     "B2-K14-RG9",
+     "B2-K14-RG10",
+     "B2-K14-RG11",
+     "B2-K14-RG12",
+     "B2-K14-RG13",
+     "B2-K14-RG14",
+     "B2-K14-RG15",
+     "B2-K14-RG16",
+     "B2-K14-RG17",
+     "B2-K14-RG18",
+     "B2-K15-RG1",
+     "B2-K15-RG2",
+     "B2-K15-RG3",
+     "B2-K15-RG4",
+     "B2-K15-RG5",
+     "B2-K15-RG6",
+     "B2-K15-RG7",
+     "B2-K15-RG8",
+     "B2-K15-RG9",
+     "B2-K15-RG10",
+     "B2-K15-RG11",
+     "B2-K15-RG12",
+     "B2-K15-RG13",
+     "B2-K15-RG14",
+     "B2-K15-RG15",
+     "B2-K15-RG16",
+     "B2-K15-RG17",
+     "B2-K15-RG18"
+    ]
+   },
+   "warn": []
   },
   {
    "game": "satzpuzzle",
@@ -9289,7 +9605,111 @@
     "answer": "sprechen",
     "mood": true
    },
-   "status": "Autorenarbeit nötig: Dialogbäume je Szenario (dialogs/<n>.json, noch zu schreiben)"
+   "pool": {
+    "1": [
+     "B2-K15-S46",
+     "B2-K15-S49",
+     "B2-K15-S50",
+     "B2-K15-S52"
+    ],
+    "2": [
+     "A1-K1-S1",
+     "A1-K1-S2",
+     "A1-K2-S4",
+     "A1-K2-S5",
+     "A1-K3-S7",
+     "A1-K3-S8",
+     "A1-K4-S3",
+     "A1-K4-S9",
+     "A1-K4-S11",
+     "A1-K4-S12",
+     "A2-K5-S14",
+     "A2-K5-S19",
+     "A2-K5-S23",
+     "A2-K6-S13",
+     "A2-K6-S15",
+     "A2-K6-S21",
+     "A2-K6-S24",
+     "A2-K7-S16",
+     "A2-K7-S20",
+     "A2-K7-S25",
+     "A2-K7-S26",
+     "A2-K8-S17",
+     "A2-K8-S18",
+     "A2-K8-S22",
+     "B1-K9-S27",
+     "B1-K9-S28",
+     "B1-K9-S39",
+     "B1-K10-S32",
+     "B1-K10-S33",
+     "B1-K10-S34",
+     "B1-K11-S30",
+     "B1-K11-S31",
+     "B1-K11-S35",
+     "B1-K12-S29",
+     "B1-K12-S40",
+     "B2-K13-S41",
+     "B2-K13-S45",
+     "B2-K13-S51",
+     "B2-K14-S42",
+     "B2-K14-S43",
+     "B2-K14-S44",
+     "B2-K14-S48",
+     "B2-K15-S46",
+     "B2-K15-S49",
+     "B2-K15-S50",
+     "B2-K15-S52"
+    ],
+    "3": [
+     "A1-K1-S1",
+     "A1-K1-S2",
+     "A1-K2-S4",
+     "A1-K2-S5",
+     "A1-K3-S7",
+     "A1-K3-S8",
+     "A1-K4-S3",
+     "A1-K4-S9",
+     "A1-K4-S11",
+     "A1-K4-S12",
+     "A2-K5-S14",
+     "A2-K5-S19",
+     "A2-K5-S23",
+     "A2-K6-S13",
+     "A2-K6-S15",
+     "A2-K6-S21",
+     "A2-K6-S24",
+     "A2-K7-S16",
+     "A2-K7-S20",
+     "A2-K7-S25",
+     "A2-K7-S26",
+     "A2-K8-S17",
+     "A2-K8-S18",
+     "A2-K8-S22",
+     "B1-K9-S27",
+     "B1-K9-S28",
+     "B1-K9-S39",
+     "B1-K10-S32",
+     "B1-K10-S33",
+     "B1-K10-S34",
+     "B1-K11-S30",
+     "B1-K11-S31",
+     "B1-K11-S35",
+     "B1-K12-S29",
+     "B1-K12-S40",
+     "B2-K13-S41",
+     "B2-K13-S45",
+     "B2-K13-S51",
+     "B2-K14-S42",
+     "B2-K14-S43",
+     "B2-K14-S44",
+     "B2-K14-S48",
+     "B2-K15-S46",
+     "B2-K15-S49",
+     "B2-K15-S50",
+     "B2-K15-S52"
+    ]
+   },
+   "warn": []
   }
  ]
 }

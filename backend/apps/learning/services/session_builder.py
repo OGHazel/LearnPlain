@@ -6,10 +6,11 @@ practice (Tippen, Satzbau, Gemischtes mit Altem, Wörter) · apply (Lesen, Schre
 
 import math
 import random
+import re
 
 from apps.content.services import catalog
 
-from ..models import LessonState
+from ..models import LessonState, ScenarioState
 from . import clock, reviews, tasks, vocab
 
 MAX_RULE_CARDS = 15
@@ -254,17 +255,50 @@ def prep_tasks(user, sc: dict, rng) -> list[dict]:
 
 
 REPAIR_TASKS = 10  # etwa 5 Minuten
+REPAIR_MIN = 3  # weniger lohnt keine eigene Sitzung
+
+
+ACCENTED = re.compile(r"[áéíóúñü¿¡]")
+
+
+def _started_scenarios(user) -> list[dict]:
+    ids = set(ScenarioState.objects.filter(user=user).values_list("scenario_id", flat=True))
+    return [sc for sc in catalog.scenarios() if sc["id"] in ids]
+
+
+def _word_repair(user, code: str, rng, n: int) -> list[tuple[str, dict, str]]:
+    """Wortschatz- und Schreibfehler entstehen vor allem bei Vokabeln und in Szenarien. Dafür üben
+    gelernte Wörter mit: LEX Bedeutung wählen und Wort tippen, ORT nur Wörter mit Akzent oder ñ tippen."""
+    if code not in ("LEX", "ORT") or n <= 0:
+        return []
+    words = catalog.words()
+    known = sorted(i for i in vocab.known_ids(user) if i in words)
+    if code == "ORT":
+        known = [i for i in known if ACCENTED.search(words[i]["es"])]
+    rng.shuffle(known)
+    out = []
+    for k, wid in enumerate(known[:n]):
+        if code == "LEX" and k % 2 == 0:
+            out.append(("vmc", vocab.mc_item(wid, known, rng), ""))
+        elif it := vocab.task_item(wid):
+            out.append(("vtype", it, ""))
+    return out
 
 
 def repair_tasks(user, code: str, rng) -> list[dict]:
-    """Baustelle reparieren: Aufgaben mit diesem Fehlercode aus gelernten oder erkannten Lektionen."""
+    """Baustelle reparieren: Aufgaben mit diesem Fehlercode aus gelernten oder erkannten Lektionen und
+    begonnenen Szenarien; bei LEX und ORT füllen gelernte Wörter auf."""
     pool = []
-    for L in done_lessons(user):
-        pool += [("choice", x, L["id"]) for x in L.get("choice", []) + L.get("mixed", []) if x.get("code") == code]
-        pool += [("type", x, L["id"]) for x in L.get("type", []) if x.get("code") == code]
+    sources = [(L, L["id"]) for L in done_lessons(user)]
+    sources += [(u, sc["id"]) for sc in _started_scenarios(user) for u in sc["units"] if u["kind"] == "practice"]
+    for src, lid in sources:
+        pool += [("choice", x, lid) for x in src.get("choice", []) + src.get("mixed", []) if x.get("code") == code]
+        pool += [("type", x, lid) for x in src.get("type", []) if x.get("code") == code]
     rng.shuffle(pool)
+    pool = pool[:REPAIR_TASKS]
+    pool += _word_repair(user, code, rng, REPAIR_TASKS - len(pool))
     info = f"Baustelle: {tasks.CODES.get(code, code)}"
-    return [_t("practice", typ, x, lk=lid, info=info) for typ, x, lid in pool[:REPAIR_TASKS]]
+    return [_t("practice", typ, x, lk=lid, info=info) if lid else _t("practice", typ, x, info=info) for typ, x, lid in pool]
 
 
 ENTRY_TASKS = 5

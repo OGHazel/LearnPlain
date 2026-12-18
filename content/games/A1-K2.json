@@ -17,6 +17,9 @@
    "tenses": [
     "pres"
    ],
+   "tenses_new": [
+    "pres"
+   ],
    "pool": {
     "1": [
      "llegar",
@@ -30,7 +33,6 @@
      "esperar",
      "subir",
      "bajar",
-     "quedarse",
      "girar",
      "seguir",
      "cruzar",
@@ -53,10 +55,6 @@
      "usar",
      "entender",
      "repetir",
-     "despertarse",
-     "levantarse",
-     "ducharse",
-     "vestirse",
      "desayunar",
      "comer",
      "cenar",
@@ -65,7 +63,6 @@
      "empezar",
      "terminar",
      "dormir",
-     "acostarse",
      "descansar",
      "leer",
      "escribir",
@@ -94,7 +91,6 @@
      "esperar",
      "subir",
      "bajar",
-     "quedarse",
      "girar",
      "seguir",
      "cruzar",
@@ -117,10 +113,6 @@
      "usar",
      "entender",
      "repetir",
-     "despertarse",
-     "levantarse",
-     "ducharse",
-     "vestirse",
      "desayunar",
      "comer",
      "cenar",
@@ -129,7 +121,6 @@
      "empezar",
      "terminar",
      "dormir",
-     "acostarse",
      "descansar",
      "leer",
      "escribir",
@@ -158,7 +149,6 @@
      "esperar",
      "subir",
      "bajar",
-     "quedarse",
      "girar",
      "seguir",
      "cruzar",
@@ -181,10 +171,6 @@
      "usar",
      "entender",
      "repetir",
-     "despertarse",
-     "levantarse",
-     "ducharse",
-     "vestirse",
      "desayunar",
      "comer",
      "cenar",
@@ -193,7 +179,6 @@
      "empezar",
      "terminar",
      "dormir",
-     "acostarse",
      "descansar",
      "leer",
      "escribir",
@@ -2053,7 +2038,25 @@
     "nodes": 4,
     "answer": "wählen"
    },
-   "status": "Autorenarbeit nötig: Dialogbäume je Szenario (dialogs/<n>.json, noch zu schreiben)"
+   "pool": {
+    "1": [
+     "A1-K2-S4",
+     "A1-K2-S5"
+    ],
+    "2": [
+     "A1-K1-S1",
+     "A1-K1-S2",
+     "A1-K2-S4",
+     "A1-K2-S5"
+    ],
+    "3": [
+     "A1-K1-S1",
+     "A1-K1-S2",
+     "A1-K2-S4",
+     "A1-K2-S5"
+    ]
+   },
+   "warn": []
   }
  ]
 }

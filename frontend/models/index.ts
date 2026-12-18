@@ -59,7 +59,7 @@ export type Overview = {
   can: { text: string; source: "lesson" | "scenario" | "check"; placed: boolean; emoji?: string }[];
   cheat: { id: string; title: string; emoji: string; merk: Merk }[];
   memory: { neu: number; waechst: number; sitzt: number; fest: number; total: number };
-  sites: { code: string; label: string; count: number }[];
+  sites: { code: string; label: string; count: number; repairable: boolean }[];
   sound_sites: { id: string; e?: string; t?: string; tip?: string; n: number; ok: number; rate: number }[];
   numbers: { days: number; rate: number | null; speed: number | null };
 };

@@ -1,7 +1,7 @@
 # Baut aus games.json + words.json je Cluster die Spiel-Pools (games/<Cluster>.json)
 # und meldet, wo Inhalte fehlen.  Aufruf: python tools/build_games.py
 import os, re, unicodedata
-from fileio import read_json, write_json  # tools/ liegt beim Aufruf im Suchpfad
+from fileio import read_json, read_yaml, write_json  # tools/ liegt beim Aufruf im Suchpfad
 
 G = read_json("games.json")
 CL = [c["id"] for c in read_json("clusters.json")["clusters"]]
@@ -9,6 +9,15 @@ LVL = {c["id"]: c["level"] for c in read_json("clusters.json")["clusters"]}
 W = {c: read_json(f"{c}/words.json") for c in CL}
 T = {c: read_json(f"{c}/texts.json").get("texts", []) for c in CL}
 GAME = {g["id"]: g for g in G["games"]}
+CONJ = read_json("conj.json") if os.path.exists("conj.json") else {}
+PAIRS = read_json("speech.json")["pairs"] if os.path.exists("speech.json") else []
+SCEN = {c: {sc["n"]: sc["id"] for sc in read_json(f"{c}/scenarios.json")["scenarios"]} for c in CL if os.path.exists(f"{c}/scenarios.json")}
+# Spiele mit eigener Inhaltsdatei: Cluster -> Einträge; die ID bekommt ein Kürzel je Spiel
+OWN = {"register_waage": ("register.yaml", "RG"), "subj_ampel": ("subjuntivo.yaml", "SJ"), "stille_post": ("reported.yaml", "RP")}
+OWN_ITEMS = {}
+for g, (fname, short) in OWN.items():
+    src = read_yaml(fname) if os.path.exists(fname) else {}
+    OWN_ITEMS[g] = {c: {f"{c}-{short}{k + 1}": it for k, it in enumerate(src.get(c) or [])} for c in CL}
 EL_FEM = {
     "agua",
     "hambre",
@@ -34,6 +43,10 @@ MIN = {
     "chunk_domino": 10,
     "diktat_jagd": 20,
     "minimalpaar": 6,
+    "dialog_abzweig": 1,
+    "register_waage": 12,
+    "subj_ampel": 15,
+    "stille_post": 10,
 }
 
 
@@ -86,12 +99,12 @@ def pool(game, ws, c, slot):
         if os.path.exists(f"{c}/puzzles.json"):  # eigene Puzzles bringen ihre Fallen selbst mit
             hit += [p["id"] for p in read_json(f"{c}/puzzles.json")["items"] if p["traps"]]
         return out, hit
-    if game == "konj_slot":
-        v = [w["id"] for w in ws if w["wt"] == "V"]
+    if game == "konj_slot":  # nur Verben mit sicherer Konjugationstabelle (tools/forms.py: conj_table)
+        v = [w["id"] for w in ws if w["wt"] == "V" and w["id"] in CONJ]
         return v, []
     if game == "minimalpaar":
-        # Lautunterscheidung braucht keine gelernten Wörter: immer die ganze Liste
-        return ["/".join(pr) for pr in G["minimal_pairs"]], []
+        # Lautunterscheidung braucht keine gelernten Wörter: immer die ganze Liste aus speech.yaml
+        return [f"{pr['a']['es']}/{pr['b']['es']}" for pr in PAIRS], []
     return None, None
 
 
@@ -112,6 +125,23 @@ for i, c in enumerate(CL):
         g = slot["game"]
         entry = dict(slot)
         entry["params"] = GAME[g]["params"].get(LVL[c], {})
+        if g == "dialog_abzweig":  # Rollenspiele der Szenarien; Stufe 2/3 auch frühere Szenarien
+            own_sc = [SCEN[c][n] for n in slot.get("scen", []) if n in SCEN.get(c, {})]
+            older = [SCEN[k][n] for k in CL[:i] for s2 in G["plan"][k] if s2["game"] == g for n in s2.get("scen", []) if n in SCEN.get(k, {})]
+            entry["pool"] = {"1": own_sc, "2": older + own_sc, "3": older + own_sc}
+            entry["warn"] = [] if own_sc else ["keine Szenarien"]
+            out["slots"].append(entry)
+            report.append((c, g, f"{len(own_sc)}/{len(older) + len(own_sc)}", "; ".join(entry["warn"]) or "ok"))
+            continue
+        if g in OWN:  # eigene Inhaltsdatei: Stufe 1 der Cluster, Stufe 2/3 alles bisher
+            own_it = OWN_ITEMS[g][c]
+            older_it = {k: v for cc in CL[:i] for k, v in OWN_ITEMS[g][cc].items()}
+            entry["items"] = {**older_it, **own_it}
+            entry["pool"] = {"1": list(own_it), "2": list(older_it) + list(own_it), "3": list(older_it) + list(own_it)}
+            entry["warn"] = [f"nur {len(own_it)} Einträge"] if len(own_it) < MIN[g] else []
+            out["slots"].append(entry)
+            report.append((c, g, f"{len(own_it)}/{len(entry['items'])}", "; ".join(entry["warn"]) or "ok"))
+            continue
         if not GAME[g]["auto"]:
             entry["status"] = "Autorenarbeit nötig: " + GAME[g]["source"]
             out["slots"].append(entry)
@@ -128,6 +158,7 @@ for i, c in enumerate(CL):
         tiers = {"1": t1, "2": t3, "3": traps if (g in ("artikel_swipe",) and traps) else t3}
         if g == "konj_slot":
             entry["tenses"] = tenses_until(c)
+            entry["tenses_new"] = G["tenses_from"].get(c, [])
             n1 = len(t1) * len(entry["tenses"])
             n3 = len(t3) * len(entry["tenses"])
         else:

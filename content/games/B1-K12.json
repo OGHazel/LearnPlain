@@ -13,7 +13,253 @@
    "params": {
     "shift": "ohne Zeitverschiebung"
    },
-   "status": "Autorenarbeit nötig: Direkte Sätze mit Musterlösung (reported.json, noch zu schreiben)"
+   "items": {
+    "B1-K12-RP1": {
+     "who": "Ana",
+     "direct": "Estoy cansada.",
+     "de": "Ana: „Ich bin müde.“",
+     "model": "Ana dice que está cansada.",
+     "trap": [
+      "estoy"
+     ],
+     "why": "Ich-Form wird zur 3. Person: estoy → está."
+    },
+    "B1-K12-RP2": {
+     "who": "Luis",
+     "direct": "Tengo hambre.",
+     "de": "Luis: „Ich habe Hunger.“",
+     "model": "Luis dice que tiene hambre.",
+     "trap": [
+      "tengo"
+     ],
+     "why": "Ich-Form wird zur 3. Person: tengo → tiene."
+    },
+    "B1-K12-RP3": {
+     "who": "Marta",
+     "direct": "¿Tienes tiempo mañana?",
+     "de": "Marta (zu mir): „Hast du morgen Zeit?“",
+     "model": "Marta me pregunta si tengo tiempo mañana.",
+     "trap": [
+      "tienes"
+     ],
+     "why": "Ja/Nein-Frage mit si; du-Form wird zu meiner Ich-Form: tienes → tengo."
+    },
+    "B1-K12-RP4": {
+     "who": "Pedro",
+     "direct": "Cierra la ventana.",
+     "de": "Pedro (zu mir): „Mach das Fenster zu.“",
+     "model": "Pedro me pide que cierre la ventana.",
+     "trap": [
+      "cierro"
+     ],
+     "why": "Aufforderung: pedir que + Subjuntivo, nicht Indikativ."
+    },
+    "B1-K12-RP5": {
+     "who": "Mamá",
+     "direct": "Comed la verdura.",
+     "de": "Mama (zu uns): „Esst das Gemüse.“",
+     "model": "Mamá nos pide que comamos la verdura.",
+     "trap": [
+      "comemos"
+     ],
+     "why": "Imperativ wird zu pedir que + Subjuntivo: comed → comamos."
+    },
+    "B1-K12-RP6": {
+     "who": "Carlos",
+     "direct": "Mi hermano vive en Sevilla.",
+     "de": "Carlos: „Mein Bruder wohnt in Sevilla.“",
+     "model": "Carlos dice que su hermano vive en Sevilla.",
+     "trap": [
+      "mi"
+     ],
+     "why": "Possessiv wechselt zur 3. Person: mi → su."
+    },
+    "B1-K12-RP7": {
+     "who": "Elena",
+     "direct": "¿Dónde está la estación?",
+     "de": "Elena: „Wo ist der Bahnhof?“",
+     "model": "Elena pregunta dónde está la estación.",
+     "trap": [
+      "si"
+     ],
+     "why": "Bei W-Fragen bleibt das Fragewort, kein si."
+    },
+    "B1-K12-RP8": {
+     "who": "El profesor",
+     "direct": "Abrid los libros.",
+     "de": "Der Lehrer (zu uns): „Macht die Bücher auf.“",
+     "model": "El profesor nos pide que abramos los libros.",
+     "trap": [
+      "abrimos"
+     ],
+     "why": "Aufforderung: pedir que + Subjuntivo: abrid → abramos."
+    },
+    "B1-K12-RP9": {
+     "who": "Sara",
+     "direct": "Me gusta este barrio.",
+     "de": "Sara: „Mir gefällt dieses Viertel.“",
+     "model": "Sara dice que le gusta este barrio.",
+     "trap": [
+      "me"
+     ],
+     "why": "Pronomen wechselt zur 3. Person: me → le."
+    },
+    "B1-K12-RP10": {
+     "who": "Javier",
+     "direct": "¿Qué quieres comer?",
+     "de": "Javier (zu mir): „Was willst du essen?“",
+     "model": "Javier me pregunta qué quiero comer.",
+     "trap": [
+      "quieres"
+     ],
+     "why": "W-Frage bleibt; du-Form wird zu meiner Ich-Form: quieres → quiero."
+    },
+    "B1-K12-RP11": {
+     "who": "Lucía",
+     "direct": "Reciclamos todo el plástico.",
+     "de": "Lucía: „Wir recyceln das ganze Plastik.“",
+     "model": "Lucía dice que reciclan todo el plástico.",
+     "trap": [
+      "reciclamos"
+     ],
+     "why": "Wir-Form wird zur 3. Person Plural: reciclamos → reciclan."
+    },
+    "B1-K12-RP12": {
+     "who": "El vecino",
+     "direct": "Baja la música, por favor.",
+     "de": "Der Nachbar (zu mir): „Mach bitte die Musik leiser.“",
+     "model": "El vecino me pide que baje la música.",
+     "trap": [
+      "bajo"
+     ],
+     "why": "Aufforderung: pedir que + Subjuntivo: baja → baje."
+    },
+    "B1-K12-RP13": {
+     "who": "Raúl",
+     "direct": "Te espero en la puerta.",
+     "de": "Raúl (zu mir): „Ich warte an der Tür auf dich.“",
+     "model": "Raúl dice que me espera en la puerta.",
+     "trap": [
+      "te"
+     ],
+     "why": "Pronomen aus meiner Sicht: te → me; Verb in 3. Person: espera."
+    },
+    "B1-K12-RP14": {
+     "who": "La dependienta",
+     "direct": "¿Tiene usted el tique?",
+     "de": "Die Verkäuferin (zu mir): „Haben Sie den Kassenbon?“",
+     "model": "La dependienta me pregunta si tengo el tique.",
+     "trap": [
+      "tiene"
+     ],
+     "why": "usted bin ich: tiene → tengo; Ja/Nein-Frage mit si."
+    },
+    "B1-K12-RP15": {
+     "who": "Andrea",
+     "direct": "Os invito a mi casa.",
+     "de": "Andrea (zu uns): „Ich lade euch zu mir nach Hause ein.“",
+     "model": "Andrea dice que nos invita a su casa.",
+     "trap": [
+      "os",
+      "mi"
+     ],
+     "why": "Aus unserer Sicht: os → nos, mi → su."
+    },
+    "B1-K12-RP16": {
+     "who": "El periodista",
+     "direct": "La huelga empieza mañana.",
+     "de": "Der Journalist: „Der Streik beginnt morgen.“",
+     "model": "El periodista dice que la huelga empieza mañana.",
+     "trap": [
+      "empezaba"
+     ],
+     "why": "Einleitung im Präsens: keine Zeitverschiebung, Zeitwort bleibt."
+    },
+    "B1-K12-RP17": {
+     "who": "La abuela",
+     "direct": "No toquéis los dulces.",
+     "de": "Oma (zu uns): „Fasst die Süßigkeiten nicht an.“",
+     "model": "La abuela nos pide que no toquemos los dulces.",
+     "trap": [
+      "tocamos"
+     ],
+     "why": "Verbot: pedir que no + Subjuntivo: no toquéis → no toquemos."
+    },
+    "B1-K12-RP18": {
+     "who": "Daniel",
+     "direct": "¿Conoces a mis padres?",
+     "de": "Daniel (zu mir): „Kennst du meine Eltern?“",
+     "model": "Daniel me pregunta si conozco a sus padres.",
+     "trap": [
+      "conoces",
+      "mis"
+     ],
+     "why": "conoces → conozco (ich), mis → sus (seine)."
+    }
+   },
+   "pool": {
+    "1": [
+     "B1-K12-RP1",
+     "B1-K12-RP2",
+     "B1-K12-RP3",
+     "B1-K12-RP4",
+     "B1-K12-RP5",
+     "B1-K12-RP6",
+     "B1-K12-RP7",
+     "B1-K12-RP8",
+     "B1-K12-RP9",
+     "B1-K12-RP10",
+     "B1-K12-RP11",
+     "B1-K12-RP12",
+     "B1-K12-RP13",
+     "B1-K12-RP14",
+     "B1-K12-RP15",
+     "B1-K12-RP16",
+     "B1-K12-RP17",
+     "B1-K12-RP18"
+    ],
+    "2": [
+     "B1-K12-RP1",
+     "B1-K12-RP2",
+     "B1-K12-RP3",
+     "B1-K12-RP4",
+     "B1-K12-RP5",
+     "B1-K12-RP6",
+     "B1-K12-RP7",
+     "B1-K12-RP8",
+     "B1-K12-RP9",
+     "B1-K12-RP10",
+     "B1-K12-RP11",
+     "B1-K12-RP12",
+     "B1-K12-RP13",
+     "B1-K12-RP14",
+     "B1-K12-RP15",
+     "B1-K12-RP16",
+     "B1-K12-RP17",
+     "B1-K12-RP18"
+    ],
+    "3": [
+     "B1-K12-RP1",
+     "B1-K12-RP2",
+     "B1-K12-RP3",
+     "B1-K12-RP4",
+     "B1-K12-RP5",
+     "B1-K12-RP6",
+     "B1-K12-RP7",
+     "B1-K12-RP8",
+     "B1-K12-RP9",
+     "B1-K12-RP10",
+     "B1-K12-RP11",
+     "B1-K12-RP12",
+     "B1-K12-RP13",
+     "B1-K12-RP14",
+     "B1-K12-RP15",
+     "B1-K12-RP16",
+     "B1-K12-RP17",
+     "B1-K12-RP18"
+    ]
+   },
+   "warn": []
   },
   {
    "game": "satzpuzzle",
@@ -6708,7 +6954,87 @@
     "nodes": 8,
     "answer": "wählen oder sprechen"
    },
-   "status": "Autorenarbeit nötig: Dialogbäume je Szenario (dialogs/<n>.json, noch zu schreiben)"
+   "pool": {
+    "1": [
+     "B1-K12-S29",
+     "B1-K12-S40"
+    ],
+    "2": [
+     "A1-K1-S1",
+     "A1-K1-S2",
+     "A1-K2-S4",
+     "A1-K2-S5",
+     "A1-K3-S7",
+     "A1-K3-S8",
+     "A1-K4-S3",
+     "A1-K4-S9",
+     "A1-K4-S11",
+     "A1-K4-S12",
+     "A2-K5-S14",
+     "A2-K5-S19",
+     "A2-K5-S23",
+     "A2-K6-S13",
+     "A2-K6-S15",
+     "A2-K6-S21",
+     "A2-K6-S24",
+     "A2-K7-S16",
+     "A2-K7-S20",
+     "A2-K7-S25",
+     "A2-K7-S26",
+     "A2-K8-S17",
+     "A2-K8-S18",
+     "A2-K8-S22",
+     "B1-K9-S27",
+     "B1-K9-S28",
+     "B1-K9-S39",
+     "B1-K10-S32",
+     "B1-K10-S33",
+     "B1-K10-S34",
+     "B1-K11-S30",
+     "B1-K11-S31",
+     "B1-K11-S35",
+     "B1-K12-S29",
+     "B1-K12-S40"
+    ],
+    "3": [
+     "A1-K1-S1",
+     "A1-K1-S2",
+     "A1-K2-S4",
+     "A1-K2-S5",
+     "A1-K3-S7",
+     "A1-K3-S8",
+     "A1-K4-S3",
+     "A1-K4-S9",
+     "A1-K4-S11",
+     "A1-K4-S12",
+     "A2-K5-S14",
+     "A2-K5-S19",
+     "A2-K5-S23",
+     "A2-K6-S13",
+     "A2-K6-S15",
+     "A2-K6-S21",
+     "A2-K6-S24",
+     "A2-K7-S16",
+     "A2-K7-S20",
+     "A2-K7-S25",
+     "A2-K7-S26",
+     "A2-K8-S17",
+     "A2-K8-S18",
+     "A2-K8-S22",
+     "B1-K9-S27",
+     "B1-K9-S28",
+     "B1-K9-S39",
+     "B1-K10-S32",
+     "B1-K10-S33",
+     "B1-K10-S34",
+     "B1-K11-S30",
+     "B1-K11-S31",
+     "B1-K11-S35",
+     "B1-K12-S29",
+     "B1-K12-S40"
+    ]
+   },
+   "warn": []
   }
  ]
 }

@@ -20,7 +20,750 @@
      "plusc"
     ]
    },
-   "status": "Autorenarbeit nötig: Auslöser-Liste (triggers unten) + Verben"
+   "items": {
+    "B1-K11-SJ1": {
+     "s": "Quiero que tú ___ mañana.",
+     "v": "venir",
+     "ok": "vengas",
+     "alt": "vienes",
+     "mode": "subj",
+     "why": "querer que + anderes Subjekt → Subjuntivo"
+    },
+    "B1-K11-SJ2": {
+     "s": "Mi jefa quiere que nosotros ___ el informe hoy.",
+     "v": "terminar",
+     "ok": "terminemos",
+     "alt": "terminamos",
+     "mode": "subj",
+     "why": "querer que + anderes Subjekt → Subjuntivo"
+    },
+    "B1-K11-SJ3": {
+     "s": "Te recomiendo que ___ con tu compañero.",
+     "v": "hablar",
+     "ok": "hables",
+     "alt": "hablas",
+     "mode": "subj",
+     "why": "Empfehlung (recomendar que) → Subjuntivo"
+    },
+    "B1-K11-SJ4": {
+     "s": "Es importante que todos ___ puntuales.",
+     "v": "ser",
+     "ok": "sean",
+     "alt": "son",
+     "mode": "subj",
+     "why": "Bewertung (es importante que) → Subjuntivo"
+    },
+    "B1-K11-SJ5": {
+     "s": "Ojalá ___ buen tiempo el sábado.",
+     "v": "hacer",
+     "ok": "haga",
+     "alt": "hace",
+     "mode": "subj",
+     "why": "ojalá drückt einen Wunsch aus → Subjuntivo"
+    },
+    "B1-K11-SJ6": {
+     "s": "Te lo explico para que lo ___.",
+     "v": "entender",
+     "ok": "entiendas",
+     "alt": "entiendes",
+     "mode": "subj",
+     "why": "para que (Zweck) → immer Subjuntivo"
+    },
+    "B1-K11-SJ7": {
+     "s": "Cuando ___ a casa, te llamo.",
+     "v": "llegar",
+     "ok": "llegue",
+     "alt": "llego",
+     "mode": "subj",
+     "why": "cuando mit Bezug auf die Zukunft → Subjuntivo"
+    },
+    "B1-K11-SJ8": {
+     "s": "No creo que Pedro ___ razón.",
+     "v": "tener",
+     "ok": "tenga",
+     "alt": "tiene",
+     "mode": "subj",
+     "why": "Verneinte Meinung (no creo que) → Subjuntivo"
+    },
+    "B1-K11-SJ9": {
+     "s": "Me alegra que tú ___ aquí.",
+     "v": "estar",
+     "ok": "estés",
+     "alt": "estás",
+     "mode": "subj",
+     "why": "Gefühl (me alegra que) → Subjuntivo"
+    },
+    "B1-K11-SJ10": {
+     "s": "Mi jefe me pide que ___ los correos rápido.",
+     "v": "contestar",
+     "ok": "conteste",
+     "alt": "contesto",
+     "mode": "subj",
+     "why": "Bitte, Einfluss (pedir que) → Subjuntivo"
+    },
+    "B1-K11-SJ11": {
+     "s": "Me da pena que no ___ venir a la fiesta.",
+     "v": "poder",
+     "ok": "puedas",
+     "alt": "puedes",
+     "mode": "subj",
+     "why": "Gefühl (me da pena que) → Subjuntivo"
+    },
+    "B1-K11-SJ12": {
+     "s": "Es mejor que ___ un descanso.",
+     "v": "tomar",
+     "ok": "tomes",
+     "alt": "tomas",
+     "mode": "subj",
+     "why": "Bewertung (es mejor que) → Subjuntivo"
+    },
+    "B1-K11-SJ13": {
+     "s": "Dudo que la reunión ___ antes de las cinco.",
+     "v": "terminar",
+     "ok": "termine",
+     "alt": "termina",
+     "mode": "subj",
+     "why": "Zweifel (dudo que) → Subjuntivo"
+    },
+    "B1-K11-SJ14": {
+     "s": "Prefiero que me ___ por correo.",
+     "v": "escribir",
+     "ok": "escribas",
+     "alt": "escribes",
+     "mode": "subj",
+     "why": "Wunsch (prefiero que) + anderes Subjekt → Subjuntivo"
+    },
+    "B1-K11-SJ15": {
+     "s": "Creo que Ana ___ razón.",
+     "v": "tener",
+     "ok": "tiene",
+     "alt": "tenga",
+     "mode": "ind",
+     "why": "Bejahte Meinung (creo que) → Indikativ"
+    },
+    "B1-K11-SJ16": {
+     "s": "Cuando ___ a casa, siempre me ducho.",
+     "v": "llegar",
+     "ok": "llego",
+     "alt": "llegue",
+     "mode": "ind",
+     "why": "cuando bei Gewohnheit (siempre) → Indikativ"
+    },
+    "B1-K11-SJ17": {
+     "s": "Pienso que el proyecto ___ bien.",
+     "v": "ir",
+     "ok": "va",
+     "alt": "vaya",
+     "mode": "ind",
+     "why": "Bejahte Meinung (pienso que) → Indikativ"
+    },
+    "B1-K11-SJ18": {
+     "s": "Es verdad que el jefe ___ mucho.",
+     "v": "trabajar",
+     "ok": "trabaja",
+     "alt": "trabaje",
+     "mode": "ind",
+     "why": "Gewissheit (es verdad que) → Indikativ"
+    },
+    "B1-K11-SJ19": {
+     "s": "Sé que tú ___ cansado.",
+     "v": "estar",
+     "ok": "estás",
+     "alt": "estés",
+     "mode": "ind",
+     "why": "Wissen (sé que) → Indikativ"
+    },
+    "B1-K11-SJ20": {
+     "s": "Me parece que ___ una buena idea.",
+     "v": "ser",
+     "ok": "es",
+     "alt": "sea",
+     "mode": "ind",
+     "why": "Bejahte Meinung (me parece que) → Indikativ"
+    },
+    "B1-K11-SJ21": {
+     "s": "Cuando ___ tiempo, leo novelas.",
+     "v": "tener",
+     "ok": "tengo",
+     "alt": "tenga",
+     "mode": "ind",
+     "why": "cuando bei Gewohnheit (Präsens im Hauptsatz) → Indikativ"
+    },
+    "B1-K11-SJ22": {
+     "s": "Estoy seguro de que nosotros ___ a tiempo.",
+     "v": "llegar",
+     "ok": "llegamos",
+     "alt": "lleguemos",
+     "mode": "ind",
+     "why": "Gewissheit (estoy seguro de que) → Indikativ"
+    },
+    "B1-K11-SJ23": {
+     "s": "Está claro que la empresa ___ más personal.",
+     "v": "necesitar",
+     "ok": "necesita",
+     "alt": "necesite",
+     "mode": "ind",
+     "why": "Feststellung (está claro que) → Indikativ"
+    },
+    "B1-K11-SJ24": {
+     "s": "Mi compañero dice que la reunión ___ a las diez.",
+     "v": "empezar",
+     "ok": "empieza",
+     "alt": "empiece",
+     "mode": "ind",
+     "why": "decir que als Mitteilung → Indikativ"
+    },
+    "B2-K13-SJ1": {
+     "s": "Si ___ más dinero, compraría una casa.",
+     "v": "tener",
+     "ok": "tuviera",
+     "alt": "tenía",
+     "mode": "subj",
+     "why": "Irrealer si-Satz: si + Imperfecto de subj. → Condicional"
+    },
+    "B2-K13-SJ2": {
+     "s": "Si el dueño ___ la reparación, firmamos el contrato.",
+     "v": "aceptar",
+     "ok": "acepta",
+     "alt": "acepte",
+     "mode": "ind",
+     "why": "Realer si-Satz: si + Presente de indicativo, nie Subj. presente"
+    },
+    "B2-K13-SJ3": {
+     "s": "Quería que el médico me ___ otra vez.",
+     "v": "ver",
+     "ok": "viera",
+     "alt": "veía",
+     "mode": "subj",
+     "why": "Wunsch in der Vergangenheit (quería que) → Imperfecto de subj."
+    },
+    "B2-K13-SJ4": {
+     "s": "El casero me pidió que ___ la fianza.",
+     "v": "pagar",
+     "ok": "pagara",
+     "alt": "pagaba",
+     "mode": "subj",
+     "why": "pidió que (Einfluss, Vergangenheit) → Imperfecto de subj."
+    },
+    "B2-K13-SJ5": {
+     "s": "Si yo ___ tú, firmaría el contrato.",
+     "v": "ser",
+     "ok": "fuera",
+     "alt": "era",
+     "mode": "subj",
+     "why": "Irrealer si-Satz → Imperfecto de subj."
+    },
+    "B2-K13-SJ6": {
+     "s": "Si te ___ la cabeza, toma un ibuprofeno.",
+     "v": "doler",
+     "ok": "duele",
+     "alt": "duela",
+     "mode": "ind",
+     "why": "Realer si-Satz mit Imperativ: si + Presente de indicativo"
+    },
+    "B2-K13-SJ7": {
+     "s": "Si el seguro no ___ los gastos, reclamaremos.",
+     "v": "cubrir",
+     "ok": "cubre",
+     "alt": "cubra",
+     "mode": "ind",
+     "why": "Realer si-Satz mit Futur: si + Presente de indicativo"
+    },
+    "B2-K13-SJ8": {
+     "s": "Me sorprendió que el seguro no ___ nada.",
+     "v": "pagar",
+     "ok": "pagara",
+     "alt": "pagaba",
+     "mode": "subj",
+     "why": "Gefühl in der Vergangenheit (me sorprendió que) → Imperfecto de subj."
+    },
+    "B2-K13-SJ9": {
+     "s": "Necesitamos un piso que ___ ascensor.",
+     "v": "tener",
+     "ok": "tenga",
+     "alt": "tiene",
+     "mode": "subj",
+     "why": "Relativsatz über etwas noch Unbekanntes → Subjuntivo"
+    },
+    "B2-K13-SJ10": {
+     "s": "Vivimos en un piso que ___ ascensor.",
+     "v": "tener",
+     "ok": "tiene",
+     "alt": "tenga",
+     "mode": "ind",
+     "why": "Relativsatz über etwas Bekanntes, Existierendes → Indikativ"
+    },
+    "B2-K13-SJ11": {
+     "s": "El médico me recomendó que ___ más agua.",
+     "v": "beber",
+     "ok": "bebiera",
+     "alt": "bebía",
+     "mode": "subj",
+     "why": "recomendó que (Vergangenheit) → Imperfecto de subj."
+    },
+    "B2-K13-SJ12": {
+     "s": "Si el alquiler ___ más barato, lo alquilaríamos.",
+     "v": "ser",
+     "ok": "fuera",
+     "alt": "era",
+     "mode": "subj",
+     "why": "Irrealer si-Satz mit Condicional → Imperfecto de subj."
+    },
+    "B2-K13-SJ13": {
+     "s": "Si ___ un accidente, llama a la policía.",
+     "v": "tener",
+     "ok": "tienes",
+     "alt": "tengas",
+     "mode": "ind",
+     "why": "Realer si-Satz mit Imperativ: si + Presente de indicativo"
+    },
+    "B2-K13-SJ14": {
+     "s": "Era necesario que el testigo ___ su versión.",
+     "v": "contar",
+     "ok": "contara",
+     "alt": "contaba",
+     "mode": "subj",
+     "why": "Bewertung in der Vergangenheit (era necesario que) → Imperfecto de subj."
+    },
+    "B2-K13-SJ15": {
+     "s": "Antes de que ___ el contrato, lee todas las cláusulas.",
+     "v": "firmar",
+     "ok": "firmes",
+     "alt": "firmas",
+     "mode": "subj",
+     "why": "antes de que → immer Subjuntivo"
+    },
+    "B2-K13-SJ16": {
+     "s": "Te llamaré en cuanto ___ los resultados.",
+     "v": "recibir",
+     "ok": "reciba",
+     "alt": "recibo",
+     "mode": "subj",
+     "why": "en cuanto mit Bezug auf die Zukunft → Subjuntivo"
+    },
+    "B2-K13-SJ17": {
+     "s": "Si mañana ___ fiebre, ve a urgencias.",
+     "v": "tener",
+     "ok": "tienes",
+     "alt": "tengas",
+     "mode": "ind",
+     "why": "Realer si-Satz, auch mit Zukunftsbezug: si + Presente de indicativo"
+    },
+    "B2-K13-SJ18": {
+     "s": "Mi madre me pidió que ___ cuidado con la moto.",
+     "v": "tener",
+     "ok": "tuviera",
+     "alt": "tenía",
+     "mode": "subj",
+     "why": "pidió que (Einfluss, Vergangenheit) → Imperfecto de subj."
+    },
+    "B2-K13-SJ19": {
+     "s": "El abogado nos aconsejó que no ___ nada.",
+     "v": "firmar",
+     "ok": "firmáramos",
+     "alt": "firmábamos",
+     "mode": "subj",
+     "why": "aconsejó que (Vergangenheit) → Imperfecto de subj."
+    },
+    "B2-K13-SJ20": {
+     "s": "Si el coche ___ seguro a todo riesgo, no pagarías nada.",
+     "v": "tener",
+     "ok": "tuviera",
+     "alt": "tenía",
+     "mode": "subj",
+     "why": "Irrealer si-Satz mit Condicional → Imperfecto de subj."
+    },
+    "B2-K13-SJ21": {
+     "s": "Es posible que el seguro ___ la factura.",
+     "v": "pagar",
+     "ok": "pague",
+     "alt": "paga",
+     "mode": "subj",
+     "why": "Möglichkeit (es posible que) → Subjuntivo"
+    },
+    "B2-K13-SJ22": {
+     "s": "Si me ___ la verdad, te ayudaría.",
+     "v": "decir",
+     "ok": "dijeras",
+     "alt": "decías",
+     "mode": "subj",
+     "why": "Irrealer si-Satz mit Condicional → Imperfecto de subj."
+    },
+    "B2-K13-SJ23": {
+     "s": "Si el dolor no ___ en tres días, vuelva a la consulta.",
+     "v": "pasar",
+     "ok": "pasa",
+     "alt": "pase",
+     "mode": "ind",
+     "why": "Realer si-Satz mit Imperativ: si + Presente de indicativo"
+    },
+    "B2-K13-SJ24": {
+     "s": "Sé que el contrato ___ una cláusula de penalización.",
+     "v": "incluir",
+     "ok": "incluye",
+     "alt": "incluya",
+     "mode": "ind",
+     "why": "Wissen (sé que) → Indikativ"
+    },
+    "C1-K16-SJ1": {
+     "s": "Me alegra que el equipo ___ el proyecto a tiempo.",
+     "v": "terminar",
+     "ok": "haya terminado",
+     "alt": "ha terminado",
+     "mode": "subj",
+     "why": "Gefühl über Abgeschlossenes → Perfecto de subj."
+    },
+    "C1-K16-SJ2": {
+     "s": "Si me lo ___ antes, habría firmado.",
+     "v": "decir",
+     "ok": "hubieras dicho",
+     "alt": "habías dicho",
+     "mode": "subj",
+     "why": "Irreale Vergangenheit: si + Pluscuamperfecto de subj."
+    },
+    "C1-K16-SJ3": {
+     "s": "Habla como si ___ el jefe.",
+     "v": "ser",
+     "ok": "fuera",
+     "alt": "era",
+     "mode": "subj",
+     "why": "como si → immer Imperfecto oder Pluscuamperfecto de subj."
+    },
+    "C1-K16-SJ4": {
+     "s": "Actuó como si no ___ nada.",
+     "v": "pasar",
+     "ok": "hubiera pasado",
+     "alt": "había pasado",
+     "mode": "subj",
+     "why": "como si mit Vorzeitigkeit → Pluscuamperfecto de subj."
+    },
+    "C1-K16-SJ5": {
+     "s": "Aunque mañana ___, la presentación se hará al aire libre.",
+     "v": "llover",
+     "ok": "llueva",
+     "alt": "llueve",
+     "mode": "subj",
+     "why": "aunque mit bloßer Annahme (offen, Zukunft) → Subjuntivo"
+    },
+    "C1-K16-SJ6": {
+     "s": "Aunque ___ en Madrid desde 2015, todavía no conozco el Prado.",
+     "v": "vivir",
+     "ok": "vivo",
+     "alt": "viva",
+     "mode": "ind",
+     "why": "aunque mit neuer Tatsache, die man mitteilt → Indikativ"
+    },
+    "C1-K16-SJ7": {
+     "s": "Por mucho que ___, no lo convencerás.",
+     "v": "insistir",
+     "ok": "insistas",
+     "alt": "insistes",
+     "mode": "subj",
+     "why": "por mucho que mit Zukunftsbezug → Subjuntivo"
+    },
+    "C1-K16-SJ8": {
+     "s": "No es que no ___, es que no tengo tiempo.",
+     "v": "querer",
+     "ok": "quiera",
+     "alt": "quiero",
+     "mode": "subj",
+     "why": "no es que (zurückgewiesener Grund) → Subjuntivo"
+    },
+    "C1-K16-SJ9": {
+     "s": "Me extrañó que no me ___ antes.",
+     "v": "avisar",
+     "ok": "hubieran avisado",
+     "alt": "habían avisado",
+     "mode": "subj",
+     "why": "Gefühl über Vorzeitiges in der Vergangenheit → Pluscuamperfecto de subj."
+    },
+    "C1-K16-SJ10": {
+     "s": "Es evidente que la empresa ___ un error.",
+     "v": "cometer",
+     "ok": "ha cometido",
+     "alt": "haya cometido",
+     "mode": "ind",
+     "why": "Feststellung (es evidente que) → Indikativ"
+    },
+    "C1-K16-SJ11": {
+     "s": "Busco a alguien que ___ alemán y español.",
+     "v": "hablar",
+     "ok": "hable",
+     "alt": "habla",
+     "mode": "subj",
+     "why": "Relativsatz über eine noch unbekannte Person → Subjuntivo"
+    },
+    "C1-K16-SJ12": {
+     "s": "Cuando ___ el informe, avísame.",
+     "v": "terminar",
+     "ok": "hayas terminado",
+     "alt": "has terminado",
+     "mode": "subj",
+     "why": "cuando mit vollendeter Zukunft → Perfecto de subj."
+    },
+    "C1-K16-SJ13": {
+     "s": "Lamentamos que ayer no ___ llegar a un acuerdo.",
+     "v": "poder",
+     "ok": "pudiéramos",
+     "alt": "podíamos",
+     "mode": "subj",
+     "why": "Gefühl über Vergangenes (lamentar que) → Subjuntivo"
+    },
+    "C1-K16-SJ14": {
+     "s": "Nos confirmaron que la empresa ya ___ el contrato.",
+     "v": "firmar",
+     "ok": "había firmado",
+     "alt": "hubiera firmado",
+     "mode": "ind",
+     "why": "Bestätigte Tatsache (confirmaron que) → Indikativ"
+    },
+    "C1-K16-SJ15": {
+     "s": "Ojalá ___ la oferta.",
+     "v": "aceptar",
+     "ok": "hubieras aceptado",
+     "alt": "habías aceptado",
+     "mode": "subj",
+     "why": "ojalá mit unerfüllbarem Wunsch → Pluscuamperfecto de subj."
+    },
+    "C1-K16-SJ16": {
+     "s": "Siempre que ___ con ella, acabamos discutiendo.",
+     "v": "hablar",
+     "ok": "hablo",
+     "alt": "hable",
+     "mode": "ind",
+     "why": "siempre que als „jedes Mal, wenn“ (Gewohnheit) → Indikativ"
+    },
+    "C1-K16-SJ17": {
+     "s": "Puede que el director ya ___ la propuesta.",
+     "v": "leer",
+     "ok": "haya leído",
+     "alt": "ha leído",
+     "mode": "subj",
+     "why": "puede que (Vermutung) → Subjuntivo, hier Perfecto"
+    },
+    "C1-K16-SJ18": {
+     "s": "Está demostrado que el método ___.",
+     "v": "funcionar",
+     "ok": "funciona",
+     "alt": "funcione",
+     "mode": "ind",
+     "why": "Bewiesene Tatsache (está demostrado que) → Indikativ"
+    },
+    "C1-K16-SJ19": {
+     "s": "Si ___ la verdad, no habría venido.",
+     "v": "saber",
+     "ok": "hubiera sabido",
+     "alt": "había sabido",
+     "mode": "subj",
+     "why": "Irreale Vergangenheit: si + Pluscuamperfecto de subj."
+    },
+    "C1-K16-SJ20": {
+     "s": "Me molestó que nadie me ___ las cifras.",
+     "v": "explicar",
+     "ok": "explicara",
+     "alt": "explicaba",
+     "mode": "subj",
+     "why": "Gefühl in der Vergangenheit (me molestó que) → Imperfecto de subj."
+    },
+    "C1-K16-SJ21": {
+     "s": "Todos sabíamos que el cliente ya ___ otra oferta.",
+     "v": "aceptar",
+     "ok": "había aceptado",
+     "alt": "hubiera aceptado",
+     "mode": "ind",
+     "why": "Wissen (sabíamos que) → Indikativ"
+    },
+    "C1-K16-SJ22": {
+     "s": "Lo hará con tal de que le ___ más tiempo.",
+     "v": "dar",
+     "ok": "demos",
+     "alt": "damos",
+     "mode": "subj",
+     "why": "con tal de que (Bedingung) → immer Subjuntivo"
+    },
+    "C1-K16-SJ23": {
+     "s": "Reconozco que me ___ en los cálculos.",
+     "v": "equivocarse",
+     "ok": "he equivocado",
+     "alt": "haya equivocado",
+     "mode": "ind",
+     "why": "Eingeständnis (reconozco que) → Indikativ"
+    }
+   },
+   "pool": {
+    "1": [
+     "C1-K16-SJ1",
+     "C1-K16-SJ2",
+     "C1-K16-SJ3",
+     "C1-K16-SJ4",
+     "C1-K16-SJ5",
+     "C1-K16-SJ6",
+     "C1-K16-SJ7",
+     "C1-K16-SJ8",
+     "C1-K16-SJ9",
+     "C1-K16-SJ10",
+     "C1-K16-SJ11",
+     "C1-K16-SJ12",
+     "C1-K16-SJ13",
+     "C1-K16-SJ14",
+     "C1-K16-SJ15",
+     "C1-K16-SJ16",
+     "C1-K16-SJ17",
+     "C1-K16-SJ18",
+     "C1-K16-SJ19",
+     "C1-K16-SJ20",
+     "C1-K16-SJ21",
+     "C1-K16-SJ22",
+     "C1-K16-SJ23"
+    ],
+    "2": [
+     "B1-K11-SJ1",
+     "B1-K11-SJ2",
+     "B1-K11-SJ3",
+     "B1-K11-SJ4",
+     "B1-K11-SJ5",
+     "B1-K11-SJ6",
+     "B1-K11-SJ7",
+     "B1-K11-SJ8",
+     "B1-K11-SJ9",
+     "B1-K11-SJ10",
+     "B1-K11-SJ11",
+     "B1-K11-SJ12",
+     "B1-K11-SJ13",
+     "B1-K11-SJ14",
+     "B1-K11-SJ15",
+     "B1-K11-SJ16",
+     "B1-K11-SJ17",
+     "B1-K11-SJ18",
+     "B1-K11-SJ19",
+     "B1-K11-SJ20",
+     "B1-K11-SJ21",
+     "B1-K11-SJ22",
+     "B1-K11-SJ23",
+     "B1-K11-SJ24",
+     "B2-K13-SJ1",
+     "B2-K13-SJ2",
+     "B2-K13-SJ3",
+     "B2-K13-SJ4",
+     "B2-K13-SJ5",
+     "B2-K13-SJ6",
+     "B2-K13-SJ7",
+     "B2-K13-SJ8",
+     "B2-K13-SJ9",
+     "B2-K13-SJ10",
+     "B2-K13-SJ11",
+     "B2-K13-SJ12",
+     "B2-K13-SJ13",
+     "B2-K13-SJ14",
+     "B2-K13-SJ15",
+     "B2-K13-SJ16",
+     "B2-K13-SJ17",
+     "B2-K13-SJ18",
+     "B2-K13-SJ19",
+     "B2-K13-SJ20",
+     "B2-K13-SJ21",
+     "B2-K13-SJ22",
+     "B2-K13-SJ23",
+     "B2-K13-SJ24",
+     "C1-K16-SJ1",
+     "C1-K16-SJ2",
+     "C1-K16-SJ3",
+     "C1-K16-SJ4",
+     "C1-K16-SJ5",
+     "C1-K16-SJ6",
+     "C1-K16-SJ7",
+     "C1-K16-SJ8",
+     "C1-K16-SJ9",
+     "C1-K16-SJ10",
+     "C1-K16-SJ11",
+     "C1-K16-SJ12",
+     "C1-K16-SJ13",
+     "C1-K16-SJ14",
+     "C1-K16-SJ15",
+     "C1-K16-SJ16",
+     "C1-K16-SJ17",
+     "C1-K16-SJ18",
+     "C1-K16-SJ19",
+     "C1-K16-SJ20",
+     "C1-K16-SJ21",
+     "C1-K16-SJ22",
+     "C1-K16-SJ23"
+    ],
+    "3": [
+     "B1-K11-SJ1",
+     "B1-K11-SJ2",
+     "B1-K11-SJ3",
+     "B1-K11-SJ4",
+     "B1-K11-SJ5",
+     "B1-K11-SJ6",
+     "B1-K11-SJ7",
+     "B1-K11-SJ8",
+     "B1-K11-SJ9",
+     "B1-K11-SJ10",
+     "B1-K11-SJ11",
+     "B1-K11-SJ12",
+     "B1-K11-SJ13",
+     "B1-K11-SJ14",
+     "B1-K11-SJ15",
+     "B1-K11-SJ16",
+     "B1-K11-SJ17",
+     "B1-K11-SJ18",
+     "B1-K11-SJ19",
+     "B1-K11-SJ20",
+     "B1-K11-SJ21",
+     "B1-K11-SJ22",
+     "B1-K11-SJ23",
+     "B1-K11-SJ24",
+     "B2-K13-SJ1",
+     "B2-K13-SJ2",
+     "B2-K13-SJ3",
+     "B2-K13-SJ4",
+     "B2-K13-SJ5",
+     "B2-K13-SJ6",
+     "B2-K13-SJ7",
+     "B2-K13-SJ8",
+     "B2-K13-SJ9",
+     "B2-K13-SJ10",
+     "B2-K13-SJ11",
+     "B2-K13-SJ12",
+     "B2-K13-SJ13",
+     "B2-K13-SJ14",
+     "B2-K13-SJ15",
+     "B2-K13-SJ16",
+     "B2-K13-SJ17",
+     "B2-K13-SJ18",
+     "B2-K13-SJ19",
+     "B2-K13-SJ20",
+     "B2-K13-SJ21",
+     "B2-K13-SJ22",
+     "B2-K13-SJ23",
+     "B2-K13-SJ24",
+     "C1-K16-SJ1",
+     "C1-K16-SJ2",
+     "C1-K16-SJ3",
+     "C1-K16-SJ4",
+     "C1-K16-SJ5",
+     "C1-K16-SJ6",
+     "C1-K16-SJ7",
+     "C1-K16-SJ8",
+     "C1-K16-SJ9",
+     "C1-K16-SJ10",
+     "C1-K16-SJ11",
+     "C1-K16-SJ12",
+     "C1-K16-SJ13",
+     "C1-K16-SJ14",
+     "C1-K16-SJ15",
+     "C1-K16-SJ16",
+     "C1-K16-SJ17",
+     "C1-K16-SJ18",
+     "C1-K16-SJ19",
+     "C1-K16-SJ20",
+     "C1-K16-SJ21",
+     "C1-K16-SJ22",
+     "C1-K16-SJ23"
+    ]
+   },
+   "warn": []
   },
   {
    "game": "satzpuzzle",
@@ -2700,7 +3443,494 @@
     "bins": 3,
     "items": 15
    },
-   "status": "Autorenarbeit nötig: Wörter/Chunks mit reg = coll|neutral|formal"
+   "items": {
+    "B2-K14-RG1": {
+     "es": "Le agradecería que me enviara la información.",
+     "de": "Ich wäre Ihnen dankbar, wenn Sie mir die Informationen schickten.",
+     "reg": "formal",
+     "why": "Konditional, usted und Subjuntivo: höfliche Distanz."
+    },
+    "B2-K14-RG2": {
+     "es": "Estimado señor López:",
+     "de": "Sehr geehrter Herr López,",
+     "reg": "formal",
+     "why": "„Estimado/a“ mit Doppelpunkt ist die förmliche Briefanrede."
+    },
+    "B2-K14-RG3": {
+     "es": "Me dirijo a ustedes para presentar una reclamación.",
+     "de": "Ich wende mich an Sie, um eine Beschwerde einzureichen.",
+     "reg": "formal",
+     "why": "„Me dirijo a ustedes“ ist eine feste Formel in offiziellen Briefen."
+    },
+    "B2-K14-RG4": {
+     "es": "Quedo a la espera de su respuesta.",
+     "de": "Ich erwarte Ihre Antwort.",
+     "reg": "formal",
+     "why": "Briefschlussformel mit „su“ (usted)."
+    },
+    "B2-K14-RG5": {
+     "es": "Adjunto le remito mi currículum.",
+     "de": "Anbei übersende ich Ihnen meinen Lebenslauf.",
+     "reg": "formal",
+     "why": "„Adjunto“ und „remitir“ gehören zum Bewerbungs- und Behördenstil."
+    },
+    "B2-K14-RG6": {
+     "es": "Atentamente,",
+     "de": "Mit freundlichen Grüßen,",
+     "reg": "formal",
+     "why": "Feste förmliche Grußformel am Briefende."
+    },
+    "B2-K14-RG7": {
+     "es": "¿Sería tan amable de revisar la factura?",
+     "de": "Wären Sie so freundlich, die Rechnung zu prüfen?",
+     "reg": "formal",
+     "why": "„Sería tan amable de“ ist eine sehr höfliche Bitte mit usted."
+    },
+    "B2-K14-RG8": {
+     "es": "Solicito la devolución del importe abonado.",
+     "de": "Ich beantrage die Rückerstattung des gezahlten Betrags.",
+     "reg": "formal",
+     "why": "„Solicitar“, „importe“, „abonado“: Wörter aus Amts- und Vertragssprache."
+    },
+    "B2-K14-RG9": {
+     "es": "Le ruego que disculpe las molestias.",
+     "de": "Ich bitte Sie, die Unannehmlichkeiten zu entschuldigen.",
+     "reg": "formal",
+     "why": "„Rogar que“ mit usted ist eine förmliche Entschuldigungsformel."
+    },
+    "B2-K14-RG10": {
+     "es": "¿Me dices cuándo es la reunión?",
+     "de": "Sagst du mir, wann das Treffen ist?",
+     "reg": "neutral",
+     "why": "Duzen und einfache Frage ohne Höflichkeitsformel."
+    },
+    "B2-K14-RG11": {
+     "es": "Te mando el documento ahora.",
+     "de": "Ich schicke dir das Dokument jetzt.",
+     "reg": "neutral",
+     "why": "„Mandar“ statt „remitir“, dazu Duzen: alltäglicher Ton."
+    },
+    "B2-K14-RG12": {
+     "es": "Creo que hay un error en la factura.",
+     "de": "Ich glaube, die Rechnung enthält einen Fehler.",
+     "reg": "neutral",
+     "why": "Sachliche Aussage mit Alltagswörtern, ohne Formel."
+    },
+    "B2-K14-RG13": {
+     "es": "Quiero devolver estos zapatos.",
+     "de": "Ich möchte diese Schuhe zurückgeben.",
+     "reg": "neutral",
+     "why": "Direkter Wunsch mit „quiero“, ohne höfliche Abschwächung."
+    },
+    "B2-K14-RG14": {
+     "es": "No estoy de acuerdo con esa idea.",
+     "de": "Mit dieser Idee bin ich nicht einverstanden.",
+     "reg": "neutral",
+     "why": "Klare Meinung in Alltagssprache, weder Slang noch Formel."
+    },
+    "B2-K14-RG15": {
+     "es": "Un saludo,",
+     "de": "Viele Grüße,",
+     "reg": "neutral",
+     "why": "Üblicher E-Mail-Gruß, weniger steif als „Atentamente“."
+    },
+    "B2-K14-RG16": {
+     "es": "Hola, Marta:",
+     "de": "Hallo Marta,",
+     "reg": "neutral",
+     "why": "„Hola“ mit Vornamen: freundliche, aber normale Anrede."
+    },
+    "B2-K14-RG17": {
+     "es": "¿Puedes ayudarme con este informe?",
+     "de": "Kannst du mir bei diesem Bericht helfen?",
+     "reg": "neutral",
+     "why": "Bitte mit „puedes“ unter Kollegen, ohne Konditional."
+    },
+    "B2-K14-RG18": {
+     "es": "Tengo experiencia en atención al cliente.",
+     "de": "Ich habe Erfahrung im Kundenservice.",
+     "reg": "neutral",
+     "why": "Sachliche Aussage über sich selbst ohne Formel oder Fachstil."
+    },
+    "B2-K15-RG1": {
+     "es": "¡Qué guay!",
+     "de": "Wie cool!",
+     "reg": "coll",
+     "why": "„Guay“ ist Slang in Spanien, vor allem unter Jüngeren."
+    },
+    "B2-K15-RG2": {
+     "es": "Tío, ¿qué pasa?",
+     "de": "Alter, was geht?",
+     "reg": "coll",
+     "why": "„Tío“ als Anrede unter Freunden ist rein umgangssprachlich."
+    },
+    "B2-K15-RG3": {
+     "es": "Estoy hecho polvo.",
+     "de": "Ich bin fix und fertig.",
+     "reg": "coll",
+     "why": "Bildliche Wendung „hecho polvo“ nur im lockeren Gespräch."
+    },
+    "B2-K15-RG4": {
+     "es": "Me mola mucho esta serie.",
+     "de": "Die Serie finde ich echt klasse.",
+     "reg": "coll",
+     "why": "„Molar“ ist Slang für „gustar“."
+    },
+    "B2-K15-RG5": {
+     "es": "Es un rollo.",
+     "de": "Das ist total öde.",
+     "reg": "coll",
+     "why": "„Rollo“ für etwas Langweiliges ist umgangssprachlich."
+    },
+    "B2-K15-RG6": {
+     "es": "Me he quedado flipando.",
+     "de": "Ich war total baff.",
+     "reg": "coll",
+     "why": "„Flipar“ ist Jugendsprache für staunen."
+    },
+    "B2-K15-RG7": {
+     "es": "¡Qué pasada de concierto!",
+     "de": "Was für ein Wahnsinnskonzert!",
+     "reg": "coll",
+     "why": "„Una pasada“ ist Slang für etwas Großartiges."
+    },
+    "B2-K15-RG8": {
+     "es": "Estoy sin blanca.",
+     "de": "Ich bin pleite.",
+     "reg": "coll",
+     "why": "Redewendung „sin blanca“ nur im lockeren Ton."
+    },
+    "B2-K15-RG9": {
+     "es": "Mañana tengo que currar.",
+     "de": "Morgen muss ich malochen.",
+     "reg": "coll",
+     "why": "„Currar“ ist umgangssprachlich für „trabajar“."
+    },
+    "B2-K15-RG10": {
+     "es": "¡Qué bien!",
+     "de": "Wie schön!",
+     "reg": "neutral",
+     "why": "Standardausdruck der Freude, passt überall."
+    },
+    "B2-K15-RG11": {
+     "es": "Hola, ¿qué tal?",
+     "de": "Hallo, wie geht's?",
+     "reg": "neutral",
+     "why": "Übliche Begrüßung ohne Slang."
+    },
+    "B2-K15-RG12": {
+     "es": "Estoy muy cansado.",
+     "de": "Ich bin sehr müde.",
+     "reg": "neutral",
+     "why": "Standardwort „cansado“ statt Redewendung."
+    },
+    "B2-K15-RG13": {
+     "es": "Me gusta mucho esta serie.",
+     "de": "Die Serie gefällt mir sehr.",
+     "reg": "neutral",
+     "why": "„Gustar“ ist das neutrale Standardverb."
+    },
+    "B2-K15-RG14": {
+     "es": "Es muy aburrido.",
+     "de": "Das ist sehr langweilig.",
+     "reg": "neutral",
+     "why": "„Aburrido“ ist das neutrale Standardwort."
+    },
+    "B2-K15-RG15": {
+     "es": "Me he quedado muy sorprendido.",
+     "de": "Ich war sehr überrascht.",
+     "reg": "neutral",
+     "why": "„Sorprendido“ ist neutral, „flipando“ wäre Slang."
+    },
+    "B2-K15-RG16": {
+     "es": "¡Qué concierto tan bueno!",
+     "de": "Was für ein gutes Konzert!",
+     "reg": "neutral",
+     "why": "Ausruf mit Standardadjektiv „bueno“."
+    },
+    "B2-K15-RG17": {
+     "es": "No tengo dinero.",
+     "de": "Ich habe kein Geld.",
+     "reg": "neutral",
+     "why": "Sachliche Aussage ohne Redewendung."
+    },
+    "B2-K15-RG18": {
+     "es": "Mañana tengo que trabajar.",
+     "de": "Morgen muss ich arbeiten.",
+     "reg": "neutral",
+     "why": "„Trabajar“ ist das neutrale Standardverb."
+    },
+    "C1-K16-RG1": {
+     "es": "Venga, lo dejamos aquí.",
+     "de": "Komm, wir hören hier auf.",
+     "reg": "coll",
+     "why": "Interjektion „venga“ ist locker-umgangssprachlich."
+    },
+    "C1-K16-RG2": {
+     "es": "Eso no cuela.",
+     "de": "Das kauft dir keiner ab.",
+     "reg": "coll",
+     "why": "„Colar“ im Sinn von „durchgehen“ ist Umgangssprache."
+    },
+    "C1-K16-RG3": {
+     "es": "Nos están tomando el pelo.",
+     "de": "Die nehmen uns auf den Arm.",
+     "reg": "coll",
+     "why": "Redewendung „tomar el pelo“ gehört ins lockere Gespräch."
+    },
+    "C1-K16-RG4": {
+     "es": "¡Menudo marrón nos ha caído!",
+     "de": "Da haben wir ja was an der Backe!",
+     "reg": "coll",
+     "why": "„Marrón“ für ein lästiges Problem ist Slang."
+    },
+    "C1-K16-RG5": {
+     "es": "El director pasa de nosotros.",
+     "de": "Der Direktor pfeift auf uns.",
+     "reg": "coll",
+     "why": "„Pasar de alguien“ für ignorieren ist umgangssprachlich."
+    },
+    "C1-K16-RG6": {
+     "es": "Lo tenemos chupado.",
+     "de": "Das ist für uns ein Klacks.",
+     "reg": "coll",
+     "why": "„Chupado“ für sehr leicht ist Slang."
+    },
+    "C1-K16-RG7": {
+     "es": "No me rayes con los números.",
+     "de": "Nerv mich nicht mit den Zahlen.",
+     "reg": "coll",
+     "why": "„Rayar“ für nerven ist Jugendsprache."
+    },
+    "C1-K16-RG8": {
+     "es": "Ahora terminamos la reunión.",
+     "de": "Jetzt beenden wir die Besprechung.",
+     "reg": "neutral",
+     "why": "Alltagswörter, keine Protokollformel."
+    },
+    "C1-K16-RG9": {
+     "es": "Te envío el acta de la reunión.",
+     "de": "Ich schicke dir das Protokoll der Besprechung.",
+     "reg": "neutral",
+     "why": "Duzen mit normalem Verb „enviar“, sachlich."
+    },
+    "C1-K16-RG10": {
+     "es": "Tenemos otra propuesta.",
+     "de": "Wir haben einen anderen Vorschlag.",
+     "reg": "neutral",
+     "why": "Schlichte Aussage ohne Höflichkeitsform."
+    },
+    "C1-K16-RG11": {
+     "es": "Creo que hay que revisar este punto.",
+     "de": "Ich finde, wir müssen diesen Punkt überprüfen.",
+     "reg": "neutral",
+     "why": "Meinung in Alltagssprache, ohne Slang oder Formel."
+    },
+    "C1-K16-RG12": {
+     "es": "Gracias por venir a la reunión.",
+     "de": "Danke, dass ihr zur Besprechung gekommen seid.",
+     "reg": "neutral",
+     "why": "Üblicher Dank ohne förmliche Nominalform."
+    },
+    "C1-K16-RG13": {
+     "es": "¿Podemos hablar del sueldo?",
+     "de": "Können wir über das Gehalt sprechen?",
+     "reg": "neutral",
+     "why": "„Sueldo“ ist das Alltagswort, „retribución“ wäre formell."
+    },
+    "C1-K16-RG14": {
+     "es": "Por favor, sed puntuales.",
+     "de": "Seid bitte pünktlich.",
+     "reg": "neutral",
+     "why": "Direkter Imperativ mit vosotros, freundlich und normal."
+    },
+    "C1-K16-RG15": {
+     "es": "Procedemos a levantar la sesión.",
+     "de": "Hiermit schließen wir die Sitzung.",
+     "reg": "formal",
+     "why": "„Proceder a“ und „levantar la sesión“: Sitzungsformel."
+    },
+    "C1-K16-RG16": {
+     "es": "Conforme a lo acordado, se remite el acta.",
+     "de": "Wie vereinbart, wird das Protokoll übersandt.",
+     "reg": "formal",
+     "why": "„Conforme a lo acordado“ und unpersönliches „se remite“."
+    },
+    "C1-K16-RG17": {
+     "es": "Quisiéramos plantear una contrapropuesta.",
+     "de": "Wir möchten ein Gegenangebot unterbreiten.",
+     "reg": "formal",
+     "why": "Höfliches „quisiéramos“ und Fachwort „contrapropuesta“."
+    },
+    "C1-K16-RG18": {
+     "es": "Solicito que conste en acta mi objeción.",
+     "de": "Ich beantrage, meinen Einwand ins Protokoll aufzunehmen.",
+     "reg": "formal",
+     "why": "„Que conste en acta“ ist eine feste Protokollformel."
+    },
+    "C1-K16-RG19": {
+     "es": "Agradecemos su disposición a negociar.",
+     "de": "Wir danken Ihnen für Ihre Verhandlungsbereitschaft.",
+     "reg": "formal",
+     "why": "Nominalstil und „su“ (usted): förmlicher Dank."
+    },
+    "C1-K16-RG20": {
+     "es": "En lo que respecta a la retribución, mantenemos nuestra oferta.",
+     "de": "Was die Vergütung betrifft, halten wir an unserem Angebot fest.",
+     "reg": "formal",
+     "why": "„En lo que respecta a“ und „retribución“: gehobener Stil."
+    },
+    "C1-K16-RG21": {
+     "es": "Se ruega puntualidad.",
+     "de": "Um Pünktlichkeit wird gebeten.",
+     "reg": "formal",
+     "why": "Unpersönliches „se ruega“ mit Nomen: Aushang- und Amtsstil."
+    }
+   },
+   "pool": {
+    "1": [
+     "C1-K16-RG1",
+     "C1-K16-RG2",
+     "C1-K16-RG3",
+     "C1-K16-RG4",
+     "C1-K16-RG5",
+     "C1-K16-RG6",
+     "C1-K16-RG7",
+     "C1-K16-RG8",
+     "C1-K16-RG9",
+     "C1-K16-RG10",
+     "C1-K16-RG11",
+     "C1-K16-RG12",
+     "C1-K16-RG13",
+     "C1-K16-RG14",
+     "C1-K16-RG15",
+     "C1-K16-RG16",
+     "C1-K16-RG17",
+     "C1-K16-RG18",
+     "C1-K16-RG19",
+     "C1-K16-RG20",
+     "C1-K16-RG21"
+    ],
+    "2": [
+     "B2-K14-RG1",
+     "B2-K14-RG2",
+     "B2-K14-RG3",
+     "B2-K14-RG4",
+     "B2-K14-RG5",
+     "B2-K14-RG6",
+     "B2-K14-RG7",
+     "B2-K14-RG8",
+     "B2-K14-RG9",
+     "B2-K14-RG10",
+     "B2-K14-RG11",
+     "B2-K14-RG12",
+     "B2-K14-RG13",
+     "B2-K14-RG14",
+     "B2-K14-RG15",
+     "B2-K14-RG16",
+     "B2-K14-RG17",
+     "B2-K14-RG18",
+     "B2-K15-RG1",
+     "B2-K15-RG2",
+     "B2-K15-RG3",
+     "B2-K15-RG4",
+     "B2-K15-RG5",
+     "B2-K15-RG6",
+     "B2-K15-RG7",
+     "B2-K15-RG8",
+     "B2-K15-RG9",
+     "B2-K15-RG10",
+     "B2-K15-RG11",
+     "B2-K15-RG12",
+     "B2-K15-RG13",
+     "B2-K15-RG14",
+     "B2-K15-RG15",
+     "B2-K15-RG16",
+     "B2-K15-RG17",
+     "B2-K15-RG18",
+     "C1-K16-RG1",
+     "C1-K16-RG2",
+     "C1-K16-RG3",
+     "C1-K16-RG4",
+     "C1-K16-RG5",
+     "C1-K16-RG6",
+     "C1-K16-RG7",
+     "C1-K16-RG8",
+     "C1-K16-RG9",
+     "C1-K16-RG10",
+     "C1-K16-RG11",
+     "C1-K16-RG12",
+     "C1-K16-RG13",
+     "C1-K16-RG14",
+     "C1-K16-RG15",
+     "C1-K16-RG16",
+     "C1-K16-RG17",
+     "C1-K16-RG18",
+     "C1-K16-RG19",
+     "C1-K16-RG20",
+     "C1-K16-RG21"
+    ],
+    "3": [
+     "B2-K14-RG1",
+     "B2-K14-RG2",
+     "B2-K14-RG3",
+     "B2-K14-RG4",
+     "B2-K14-RG5",
+     "B2-K14-RG6",
+     "B2-K14-RG7",
+     "B2-K14-RG8",
+     "B2-K14-RG9",
+     "B2-K14-RG10",
+     "B2-K14-RG11",
+     "B2-K14-RG12",
+     "B2-K14-RG13",
+     "B2-K14-RG14",
+     "B2-K14-RG15",
+     "B2-K14-RG16",
+     "B2-K14-RG17",
+     "B2-K14-RG18",
+     "B2-K15-RG1",
+     "B2-K15-RG2",
+     "B2-K15-RG3",
+     "B2-K15-RG4",
+     "B2-K15-RG5",
+     "B2-K15-RG6",
+     "B2-K15-RG7",
+     "B2-K15-RG8",
+     "B2-K15-RG9",
+     "B2-K15-RG10",
+     "B2-K15-RG11",
+     "B2-K15-RG12",
+     "B2-K15-RG13",
+     "B2-K15-RG14",
+     "B2-K15-RG15",
+     "B2-K15-RG16",
+     "B2-K15-RG17",
+     "B2-K15-RG18",
+     "C1-K16-RG1",
+     "C1-K16-RG2",
+     "C1-K16-RG3",
+     "C1-K16-RG4",
+     "C1-K16-RG5",
+     "C1-K16-RG6",
+     "C1-K16-RG7",
+     "C1-K16-RG8",
+     "C1-K16-RG9",
+     "C1-K16-RG10",
+     "C1-K16-RG11",
+     "C1-K16-RG12",
+     "C1-K16-RG13",
+     "C1-K16-RG14",
+     "C1-K16-RG15",
+     "C1-K16-RG16",
+     "C1-K16-RG17",
+     "C1-K16-RG18",
+     "C1-K16-RG19",
+     "C1-K16-RG20",
+     "C1-K16-RG21"
+    ]
+   },
+   "warn": []
   },
   {
    "game": "dialog_abzweig",
@@ -2722,7 +3952,119 @@
     "mood": true,
     "register": true
    },
-   "status": "Autorenarbeit nötig: Dialogbäume je Szenario (dialogs/<n>.json, noch zu schreiben)"
+   "pool": {
+    "1": [
+     "C1-K16-S53",
+     "C1-K16-S54",
+     "C1-K16-S61",
+     "C1-K16-S62"
+    ],
+    "2": [
+     "A1-K1-S1",
+     "A1-K1-S2",
+     "A1-K2-S4",
+     "A1-K2-S5",
+     "A1-K3-S7",
+     "A1-K3-S8",
+     "A1-K4-S3",
+     "A1-K4-S9",
+     "A1-K4-S11",
+     "A1-K4-S12",
+     "A2-K5-S14",
+     "A2-K5-S19",
+     "A2-K5-S23",
+     "A2-K6-S13",
+     "A2-K6-S15",
+     "A2-K6-S21",
+     "A2-K6-S24",
+     "A2-K7-S16",
+     "A2-K7-S20",
+     "A2-K7-S25",
+     "A2-K7-S26",
+     "A2-K8-S17",
+     "A2-K8-S18",
+     "A2-K8-S22",
+     "B1-K9-S27",
+     "B1-K9-S28",
+     "B1-K9-S39",
+     "B1-K10-S32",
+     "B1-K10-S33",
+     "B1-K10-S34",
+     "B1-K11-S30",
+     "B1-K11-S31",
+     "B1-K11-S35",
+     "B1-K12-S29",
+     "B1-K12-S40",
+     "B2-K13-S41",
+     "B2-K13-S45",
+     "B2-K13-S51",
+     "B2-K14-S42",
+     "B2-K14-S43",
+     "B2-K14-S44",
+     "B2-K14-S48",
+     "B2-K15-S46",
+     "B2-K15-S49",
+     "B2-K15-S50",
+     "B2-K15-S52",
+     "C1-K16-S53",
+     "C1-K16-S54",
+     "C1-K16-S61",
+     "C1-K16-S62"
+    ],
+    "3": [
+     "A1-K1-S1",
+     "A1-K1-S2",
+     "A1-K2-S4",
+     "A1-K2-S5",
+     "A1-K3-S7",
+     "A1-K3-S8",
+     "A1-K4-S3",
+     "A1-K4-S9",
+     "A1-K4-S11",
+     "A1-K4-S12",
+     "A2-K5-S14",
+     "A2-K5-S19",
+     "A2-K5-S23",
+     "A2-K6-S13",
+     "A2-K6-S15",
+     "A2-K6-S21",
+     "A2-K6-S24",
+     "A2-K7-S16",
+     "A2-K7-S20",
+     "A2-K7-S25",
+     "A2-K7-S26",
+     "A2-K8-S17",
+     "A2-K8-S18",
+     "A2-K8-S22",
+     "B1-K9-S27",
+     "B1-K9-S28",
+     "B1-K9-S39",
+     "B1-K10-S32",
+     "B1-K10-S33",
+     "B1-K10-S34",
+     "B1-K11-S30",
+     "B1-K11-S31",
+     "B1-K11-S35",
+     "B1-K12-S29",
+     "B1-K12-S40",
+     "B2-K13-S41",
+     "B2-K13-S45",
+     "B2-K13-S51",
+     "B2-K14-S42",
+     "B2-K14-S43",
+     "B2-K14-S44",
+     "B2-K14-S48",
+     "B2-K15-S46",
+     "B2-K15-S49",
+     "B2-K15-S50",
+     "B2-K15-S52",
+     "C1-K16-S53",
+     "C1-K16-S54",
+     "C1-K16-S61",
+     "C1-K16-S62"
+    ]
+   },
+   "warn": []
   }
  ]
 }

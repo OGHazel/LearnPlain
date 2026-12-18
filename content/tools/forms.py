@@ -331,6 +331,122 @@ def verb_forms(v):
     return out
 
 
+# ---------------- Konjugationstabelle (Slotmaschine) ----------------
+# Je Zeit sechs Formen (yo … ellos). Imperativ: [None, tú, usted, None, vosotros, ustedes].
+HABER = {"perf": _w("he has ha hemos habéis han"), "plusc": _w("había habías había habíamos habíais habían")}
+ESTAR = _w("estoy estás está estamos estáis están")
+ACUTE = {"a": "á", "e": "é", "i": "í", "o": "ó", "u": "ú"}
+
+
+def _acute_last(s):
+    """Akzent auf den letzten Vokal: habla → hablá (habláramos), tuvie → tuvié."""
+    for i in range(len(s) - 1, -1, -1):
+        if s[i] in ACUTE:
+            return s[:i] + ACUTE[s[i]] + s[i + 1 :]
+    return s
+
+
+def conj_table(v):
+    """Formen nach Zeit und Person, oder None, wenn das Verb nicht sicher konjugiert werden kann
+    (reflexiv, unbekannte Endung, Form, die verb_forms nicht kennt)."""
+    inf = v["es"].split(" ")[0]
+    if inf.endswith("se") or " " in v["es"].strip():
+        return None
+    end, stem = inf[-2:], inf[:-2]
+    if inf == "oír":
+        end, stem = "ir", "o"
+    if end not in END:
+        return None
+    vt = v.get("vt")
+    pre, base = _base(inf)
+    irr = {k: [pre + (MIT_VORSILBE.get(f, f) if pre else f) for f in x] for k, x in IRR.get(base, {}).items() if k != "fut"} if base else {}
+    fut = IRR.get(base, {}).get("fut") if base else None
+    weak = stem_change(stem, {"e→ie": "e→i", "e→i": "e→i", "o→ue": "o→u"}.get(vt, "")) if end == "ir" else stem
+    vowel = end in ("er", "ir") and stem[-1:] in "aeo"
+    uir = inf.endswith("uir") and not inf.endswith(("guir", "quir"))
+    changed = stem_change(stem, vt) if vt in ("e→ie", "o→ue", "u→ue", "e→i") else stem
+    t = {}
+    fm = [f.lower() for f in v.get("forms", [])]
+    if len(fm) == 6 and all(" " not in f for f in fm):
+        t["pres"] = fm
+    else:
+        t["pres"] = [orth(stem if k in (3, 4) else changed, e, end) for k, e in enumerate(END[end]["pres"])]
+        if len(fm) >= 3 and fm[0].endswith("o") and fm[1].endswith("s"):  # yo-Form aus fm= (conozco, conduzco)
+            t["pres"][0] = fm[0]
+        if uir:
+            t["pres"] = [stem + "y" + e if k in (0, 1, 2, 5) else f for k, (e, f) in enumerate(zip(END[end]["pres"], t["pres"]))]
+        if inf.endswith(("cer", "cir")) and stem[-2:-1] in ("a", "e", "o", "u") and base is None and not vt:
+            t["pres"][0] = stem[:-1] + "zco"
+    # Indefinido
+    if "indef" in irr:
+        t["indef"] = irr["indef"]
+    elif inf.endswith("ducir"):
+        st = inf[:-3] + "j"
+        t["indef"] = [st + e for e in ("e", "iste", "o", "imos", "isteis", "eron")]
+    else:
+        out = []
+        for k, e in enumerate(END[end]["indef"]):
+            s = weak if k in (2, 5) else stem
+            if (vowel or uir) and e.startswith("i"):
+                if k in (2, 5):
+                    e = "y" + e[1:]
+                elif vowel:
+                    e = "í" + e[1:]
+            out.append(orth(s, e, end))
+        t["indef"] = out
+    t["impf"] = irr.get("imperf") or [stem + e for e in END[end]["imperf"]]
+    root = pre + fut if fut else inf
+    t["fut"] = [root + e for e in FUT]
+    t["cond"] = [root + e for e in COND]
+    # Subjuntivo: Stamm der yo-Form (tengo → tenga); nosotros/vosotros nur bei reinem Stammwechsel regelmäßig
+    if "subj" in irr:
+        t["subj"] = irr["subj"]
+    else:
+        yo = t["pres"][0]
+        if not yo.endswith("o"):
+            return None
+        ys = yo[:-1]
+        se = END[end]["subj"]
+        pure = strip_acc(orth(changed, "o", end)) == strip_acc(yo)  # nur Stammwechsel oder Akzent (envío)
+        # -er/-ir: der yo-Stamm ist schon richtig geschrieben (conozc-a, sig-a); -ar braucht qu/gu/c (pague)
+        own = (lambda e: orth(ys, e, end)) if end == "ar" else (lambda e: ys + e)
+        t["subj"] = [orth(weak, e, end) if pure and k in (3, 4) else own(e) for k, e in enumerate(se)]
+        if pure and end != "ir":
+            t["subj"][3], t["subj"][4] = orth(stem, se[3], end), orth(stem, se[4], end)
+    if "subjimp" in irr:
+        t["subj_impf"] = irr["subjimp"]
+    else:
+        b = t["indef"][5][:-3]
+        t["subj_impf"] = [b + "ra", b + "ras", b + "ra", _acute_last(b) + "ramos", b + "rais", b + "ran"]
+    # Partizip und Gerundium
+    pb = PART.get(base) if base else None
+    if "part" in irr:
+        part, ger = irr["part"][0], irr["part"][1]
+    else:
+        pe, ge = END[end]["part"]
+        if vowel:
+            pe, ge = "ído", "yendo"
+        if uir:
+            ge = "yendo"
+        part, ger = (pre + pb if pb else stem + pe), (weak if ge == END[end]["part"][1] else stem) + ge
+    if pb:
+        part = pre + pb
+    t["perf"] = [h + " " + part for h in HABER["perf"]]
+    t["plusc"] = [h + " " + part for h in HABER["plusc"]]
+    t["ger"] = [e + " " + ger for e in ESTAR]
+    imp = irr.get("imp")
+    tu = imp[0] if imp else t["pres"][2]
+    vos = imp[2] if imp else inf[:-1] + "d"
+    t["imp"] = [None, tu, t["subj"][2], None, vos, t["subj"][5]]
+    t["imp_neg"] = [None] + ["no " + t["subj"][k] if k in (1, 2, 4, 5) else None for k in range(1, 6)]
+    known = verb_forms(v)
+    if not all(f in known for row in t.values() for f in row if f and " " not in f):
+        return None
+    if not all(x.split(" ")[-1] in known for x in t["perf"] + t["ger"]):
+        return None
+    return t
+
+
 def bare(es):
     return re.sub(r"^(el|la|los|las) ", "", es)
 

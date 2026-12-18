@@ -1,0 +1,79 @@
+# Lückensätze mit zwei Verbformen (Subjuntivo vs. Indikativ), genau eine passt.
+# Speist das Minispiel „Subjuntivo-Ampel“. mode = Modus der richtigen Form (ok).
+
+B1-K11:          # nur Presente: Wünsche, Einfluss, Meinung, Gefühle, ojalá, para que, cuando
+  - {s: "Quiero que tú ___ mañana.", v: "venir", ok: "vengas", alt: "vienes", mode: "subj", why: "querer que + anderes Subjekt → Subjuntivo"}
+  - {s: "Mi jefa quiere que nosotros ___ el informe hoy.", v: "terminar", ok: "terminemos", alt: "terminamos", mode: "subj", why: "querer que + anderes Subjekt → Subjuntivo"}
+  - {s: "Te recomiendo que ___ con tu compañero.", v: "hablar", ok: "hables", alt: "hablas", mode: "subj", why: "Empfehlung (recomendar que) → Subjuntivo"}
+  - {s: "Es importante que todos ___ puntuales.", v: "ser", ok: "sean", alt: "son", mode: "subj", why: "Bewertung (es importante que) → Subjuntivo"}
+  - {s: "Ojalá ___ buen tiempo el sábado.", v: "hacer", ok: "haga", alt: "hace", mode: "subj", why: "ojalá drückt einen Wunsch aus → Subjuntivo"}
+  - {s: "Te lo explico para que lo ___.", v: "entender", ok: "entiendas", alt: "entiendes", mode: "subj", why: "para que (Zweck) → immer Subjuntivo"}
+  - {s: "Cuando ___ a casa, te llamo.", v: "llegar", ok: "llegue", alt: "llego", mode: "subj", why: "cuando mit Bezug auf die Zukunft → Subjuntivo"}
+  - {s: "No creo que Pedro ___ razón.", v: "tener", ok: "tenga", alt: "tiene", mode: "subj", why: "Verneinte Meinung (no creo que) → Subjuntivo"}
+  - {s: "Me alegra que tú ___ aquí.", v: "estar", ok: "estés", alt: "estás", mode: "subj", why: "Gefühl (me alegra que) → Subjuntivo"}
+  - {s: "Mi jefe me pide que ___ los correos rápido.", v: "contestar", ok: "conteste", alt: "contesto", mode: "subj", why: "Bitte, Einfluss (pedir que) → Subjuntivo"}
+  - {s: "Me da pena que no ___ venir a la fiesta.", v: "poder", ok: "puedas", alt: "puedes", mode: "subj", why: "Gefühl (me da pena que) → Subjuntivo"}
+  - {s: "Es mejor que ___ un descanso.", v: "tomar", ok: "tomes", alt: "tomas", mode: "subj", why: "Bewertung (es mejor que) → Subjuntivo"}
+  - {s: "Dudo que la reunión ___ antes de las cinco.", v: "terminar", ok: "termine", alt: "termina", mode: "subj", why: "Zweifel (dudo que) → Subjuntivo"}
+  - {s: "Prefiero que me ___ por correo.", v: "escribir", ok: "escribas", alt: "escribes", mode: "subj", why: "Wunsch (prefiero que) + anderes Subjekt → Subjuntivo"}
+  - {s: "Creo que Ana ___ razón.", v: "tener", ok: "tiene", alt: "tenga", mode: "ind", why: "Bejahte Meinung (creo que) → Indikativ"}
+  - {s: "Cuando ___ a casa, siempre me ducho.", v: "llegar", ok: "llego", alt: "llegue", mode: "ind", why: "cuando bei Gewohnheit (siempre) → Indikativ"}
+  - {s: "Pienso que el proyecto ___ bien.", v: "ir", ok: "va", alt: "vaya", mode: "ind", why: "Bejahte Meinung (pienso que) → Indikativ"}
+  - {s: "Es verdad que el jefe ___ mucho.", v: "trabajar", ok: "trabaja", alt: "trabaje", mode: "ind", why: "Gewissheit (es verdad que) → Indikativ"}
+  - {s: "Sé que tú ___ cansado.", v: "estar", ok: "estás", alt: "estés", mode: "ind", why: "Wissen (sé que) → Indikativ"}
+  - {s: "Me parece que ___ una buena idea.", v: "ser", ok: "es", alt: "sea", mode: "ind", why: "Bejahte Meinung (me parece que) → Indikativ"}
+  - {s: "Cuando ___ tiempo, leo novelas.", v: "tener", ok: "tengo", alt: "tenga", mode: "ind", why: "cuando bei Gewohnheit (Präsens im Hauptsatz) → Indikativ"}
+  - {s: "Estoy seguro de que nosotros ___ a tiempo.", v: "llegar", ok: "llegamos", alt: "lleguemos", mode: "ind", why: "Gewissheit (estoy seguro de que) → Indikativ"}
+  - {s: "Está claro que la empresa ___ más personal.", v: "necesitar", ok: "necesita", alt: "necesite", mode: "ind", why: "Feststellung (está claro que) → Indikativ"}
+  - {s: "Mi compañero dice que la reunión ___ a las diez.", v: "empezar", ok: "empieza", alt: "empiece", mode: "ind", why: "decir que als Mitteilung → Indikativ"}
+
+B2-K13:          # Presente und Imperfecto de subjuntivo, si-Sätze, Wünsche in der Vergangenheit
+  - {s: "Si ___ más dinero, compraría una casa.", v: "tener", ok: "tuviera", alt: "tenía", mode: "subj", why: "Irrealer si-Satz: si + Imperfecto de subj. → Condicional"}
+  - {s: "Si el dueño ___ la reparación, firmamos el contrato.", v: "aceptar", ok: "acepta", alt: "acepte", mode: "ind", why: "Realer si-Satz: si + Presente de indicativo, nie Subj. presente"}
+  - {s: "Quería que el médico me ___ otra vez.", v: "ver", ok: "viera", alt: "veía", mode: "subj", why: "Wunsch in der Vergangenheit (quería que) → Imperfecto de subj."}
+  - {s: "El casero me pidió que ___ la fianza.", v: "pagar", ok: "pagara", alt: "pagaba", mode: "subj", why: "pidió que (Einfluss, Vergangenheit) → Imperfecto de subj."}
+  - {s: "Si yo ___ tú, firmaría el contrato.", v: "ser", ok: "fuera", alt: "era", mode: "subj", why: "Irrealer si-Satz → Imperfecto de subj."}
+  - {s: "Si te ___ la cabeza, toma un ibuprofeno.", v: "doler", ok: "duele", alt: "duela", mode: "ind", why: "Realer si-Satz mit Imperativ: si + Presente de indicativo"}
+  - {s: "Si el seguro no ___ los gastos, reclamaremos.", v: "cubrir", ok: "cubre", alt: "cubra", mode: "ind", why: "Realer si-Satz mit Futur: si + Presente de indicativo"}
+  - {s: "Me sorprendió que el seguro no ___ nada.", v: "pagar", ok: "pagara", alt: "pagaba", mode: "subj", why: "Gefühl in der Vergangenheit (me sorprendió que) → Imperfecto de subj."}
+  - {s: "Necesitamos un piso que ___ ascensor.", v: "tener", ok: "tenga", alt: "tiene", mode: "subj", why: "Relativsatz über etwas noch Unbekanntes → Subjuntivo"}
+  - {s: "Vivimos en un piso que ___ ascensor.", v: "tener", ok: "tiene", alt: "tenga", mode: "ind", why: "Relativsatz über etwas Bekanntes, Existierendes → Indikativ"}
+  - {s: "El médico me recomendó que ___ más agua.", v: "beber", ok: "bebiera", alt: "bebía", mode: "subj", why: "recomendó que (Vergangenheit) → Imperfecto de subj."}
+  - {s: "Si el alquiler ___ más barato, lo alquilaríamos.", v: "ser", ok: "fuera", alt: "era", mode: "subj", why: "Irrealer si-Satz mit Condicional → Imperfecto de subj."}
+  - {s: "Si ___ un accidente, llama a la policía.", v: "tener", ok: "tienes", alt: "tengas", mode: "ind", why: "Realer si-Satz mit Imperativ: si + Presente de indicativo"}
+  - {s: "Era necesario que el testigo ___ su versión.", v: "contar", ok: "contara", alt: "contaba", mode: "subj", why: "Bewertung in der Vergangenheit (era necesario que) → Imperfecto de subj."}
+  - {s: "Antes de que ___ el contrato, lee todas las cláusulas.", v: "firmar", ok: "firmes", alt: "firmas", mode: "subj", why: "antes de que → immer Subjuntivo"}
+  - {s: "Te llamaré en cuanto ___ los resultados.", v: "recibir", ok: "reciba", alt: "recibo", mode: "subj", why: "en cuanto mit Bezug auf die Zukunft → Subjuntivo"}
+  - {s: "Si mañana ___ fiebre, ve a urgencias.", v: "tener", ok: "tienes", alt: "tengas", mode: "ind", why: "Realer si-Satz, auch mit Zukunftsbezug: si + Presente de indicativo"}
+  - {s: "Mi madre me pidió que ___ cuidado con la moto.", v: "tener", ok: "tuviera", alt: "tenía", mode: "subj", why: "pidió que (Einfluss, Vergangenheit) → Imperfecto de subj."}
+  - {s: "El abogado nos aconsejó que no ___ nada.", v: "firmar", ok: "firmáramos", alt: "firmábamos", mode: "subj", why: "aconsejó que (Vergangenheit) → Imperfecto de subj."}
+  - {s: "Si el coche ___ seguro a todo riesgo, no pagarías nada.", v: "tener", ok: "tuviera", alt: "tenía", mode: "subj", why: "Irrealer si-Satz mit Condicional → Imperfecto de subj."}
+  - {s: "Es posible que el seguro ___ la factura.", v: "pagar", ok: "pague", alt: "paga", mode: "subj", why: "Möglichkeit (es posible que) → Subjuntivo"}
+  - {s: "Si me ___ la verdad, te ayudaría.", v: "decir", ok: "dijeras", alt: "decías", mode: "subj", why: "Irrealer si-Satz mit Condicional → Imperfecto de subj."}
+  - {s: "Si el dolor no ___ en tres días, vuelva a la consulta.", v: "pasar", ok: "pasa", alt: "pase", mode: "ind", why: "Realer si-Satz mit Imperativ: si + Presente de indicativo"}
+  - {s: "Sé que el contrato ___ una cláusula de penalización.", v: "incluir", ok: "incluye", alt: "incluya", mode: "ind", why: "Wissen (sé que) → Indikativ"}
+
+C1-K16:          # Feinheiten aller Zeiten: el hecho de que, aunque, por mucho que, como si
+  - {s: "Me alegra que el equipo ___ el proyecto a tiempo.", v: "terminar", ok: "haya terminado", alt: "ha terminado", mode: "subj", why: "Gefühl über Abgeschlossenes → Perfecto de subj."}
+  - {s: "Si me lo ___ antes, habría firmado.", v: "decir", ok: "hubieras dicho", alt: "habías dicho", mode: "subj", why: "Irreale Vergangenheit: si + Pluscuamperfecto de subj."}
+  - {s: "Habla como si ___ el jefe.", v: "ser", ok: "fuera", alt: "era", mode: "subj", why: "como si → immer Imperfecto oder Pluscuamperfecto de subj."}
+  - {s: "Actuó como si no ___ nada.", v: "pasar", ok: "hubiera pasado", alt: "había pasado", mode: "subj", why: "como si mit Vorzeitigkeit → Pluscuamperfecto de subj."}
+  - {s: "Aunque mañana ___, la presentación se hará al aire libre.", v: "llover", ok: "llueva", alt: "llueve", mode: "subj", why: "aunque mit bloßer Annahme (offen, Zukunft) → Subjuntivo"}
+  - {s: "Aunque ___ en Madrid desde 2015, todavía no conozco el Prado.", v: "vivir", ok: "vivo", alt: "viva", mode: "ind", why: "aunque mit neuer Tatsache, die man mitteilt → Indikativ"}
+  - {s: "Por mucho que ___, no lo convencerás.", v: "insistir", ok: "insistas", alt: "insistes", mode: "subj", why: "por mucho que mit Zukunftsbezug → Subjuntivo"}
+  - {s: "No es que no ___, es que no tengo tiempo.", v: "querer", ok: "quiera", alt: "quiero", mode: "subj", why: "no es que (zurückgewiesener Grund) → Subjuntivo"}
+  - {s: "Me extrañó que no me ___ antes.", v: "avisar", ok: "hubieran avisado", alt: "habían avisado", mode: "subj", why: "Gefühl über Vorzeitiges in der Vergangenheit → Pluscuamperfecto de subj."}
+  - {s: "Es evidente que la empresa ___ un error.", v: "cometer", ok: "ha cometido", alt: "haya cometido", mode: "ind", why: "Feststellung (es evidente que) → Indikativ"}
+  - {s: "Busco a alguien que ___ alemán y español.", v: "hablar", ok: "hable", alt: "habla", mode: "subj", why: "Relativsatz über eine noch unbekannte Person → Subjuntivo"}
+  - {s: "Cuando ___ el informe, avísame.", v: "terminar", ok: "hayas terminado", alt: "has terminado", mode: "subj", why: "cuando mit vollendeter Zukunft → Perfecto de subj."}
+  - {s: "Lamentamos que ayer no ___ llegar a un acuerdo.", v: "poder", ok: "pudiéramos", alt: "podíamos", mode: "subj", why: "Gefühl über Vergangenes (lamentar que) → Subjuntivo"}
+  - {s: "Nos confirmaron que la empresa ya ___ el contrato.", v: "firmar", ok: "había firmado", alt: "hubiera firmado", mode: "ind", why: "Bestätigte Tatsache (confirmaron que) → Indikativ"}
+  - {s: "Ojalá ___ la oferta.", v: "aceptar", ok: "hubieras aceptado", alt: "habías aceptado", mode: "subj", why: "ojalá mit unerfüllbarem Wunsch → Pluscuamperfecto de subj."}
+  - {s: "Siempre que ___ con ella, acabamos discutiendo.", v: "hablar", ok: "hablo", alt: "hable", mode: "ind", why: "siempre que als „jedes Mal, wenn“ (Gewohnheit) → Indikativ"}
+  - {s: "Puede que el director ya ___ la propuesta.", v: "leer", ok: "haya leído", alt: "ha leído", mode: "subj", why: "puede que (Vermutung) → Subjuntivo, hier Perfecto"}
+  - {s: "Está demostrado que el método ___.", v: "funcionar", ok: "funciona", alt: "funcione", mode: "ind", why: "Bewiesene Tatsache (está demostrado que) → Indikativ"}
+  - {s: "Si ___ la verdad, no habría venido.", v: "saber", ok: "hubiera sabido", alt: "había sabido", mode: "subj", why: "Irreale Vergangenheit: si + Pluscuamperfecto de subj."}
+  - {s: "Me molestó que nadie me ___ las cifras.", v: "explicar", ok: "explicara", alt: "explicaba", mode: "subj", why: "Gefühl in der Vergangenheit (me molestó que) → Imperfecto de subj."}
+  - {s: "Todos sabíamos que el cliente ya ___ otra oferta.", v: "aceptar", ok: "había aceptado", alt: "hubiera aceptado", mode: "ind", why: "Wissen (sabíamos que) → Indikativ"}
+  - {s: "Lo hará con tal de que le ___ más tiempo.", v: "dar", ok: "demos", alt: "damos", mode: "subj", why: "con tal de que (Bedingung) → immer Subjuntivo"}
+  - {s: "Reconozco que me ___ en los cálculos.", v: "equivocarse", ok: "he equivocado", alt: "haya equivocado", mode: "ind", why: "Eingeständnis (reconozco que) → Indikativ"}
