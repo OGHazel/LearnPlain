@@ -534,6 +534,11 @@ for it in (pl or {}).get("items", []):
     if not 0 <= it.get("a", -1) < len(it.get("o", [])):
         E("placement", f"Lösung zeigt auf keine Option: {it.get('s')}")
 
+# Wort antippen: jedes Funktionswort braucht eine deutsche Bedeutung (func_words_de.yaml)
+gloss = (load(os.path.join(ROOT, "glossary.json")) or {}).get("func", {})
+for w in sorted({w for ws in func.values() for w in ws} - set(gloss)):
+    E("glossary", f"Funktionswort „{w}“ ohne Übersetzung (func_words_de.yaml)")
+
 print("\n".join(summary))
 print()
 for m in err:

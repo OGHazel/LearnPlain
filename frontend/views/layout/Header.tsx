@@ -6,7 +6,7 @@ export default function Header() {
   const { me, logout } = useSession();
   return (
     <header className="top">
-      <a href="/"><b>🇪🇸 Spanisch</b></a>
+      <a href="/" aria-label="Startseite"><b>🇪🇸 <span className="brand">Spanisch</span></b></a>
       {me && <div className="row small">
         <TempoSwitch />
         <span className="muted who">{me.username}</span>

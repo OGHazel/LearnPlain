@@ -5,6 +5,7 @@ der Cache-Schlüssel enthält die Importversion, ein neuer Import macht ihn ung�
 Rückgabewerte sind einfache Dicts, damit andere Module keine Models brauchen.
 """
 
+import re
 import unicodedata
 from functools import lru_cache
 from typing import Any
@@ -178,6 +179,41 @@ def _forms_plain(ver: int) -> dict:
     for f, ids in _forms(ver).items():
         out.setdefault(_plain(f), []).extend(ids)
     return out
+
+
+@lru_cache(maxsize=4)
+def _glossary(ver: int) -> dict:
+    row = SpeechSet.objects.filter(id="glossary").first()
+    return row.data.get("func", {}) if row else {}
+
+
+ARTICLE = re.compile(r"^(el|la|los|las) ")
+ENCLITIC = re.compile(r"(me|te|se|le|lo|la|nos|os|les|los|las)$")
+
+
+def _form_ids(form: str, ver: int) -> list[str]:
+    return list(dict.fromkeys(_forms(ver).get(form, []) + _forms_plain(ver).get(_plain(form), [])))
+
+
+def lookup(form: str) -> list[dict]:
+    """Wort antippen: Grundform(en) und Bedeutungen zu genau dieser Form. Funktionswörter aus dem Glossar;
+    angehängte Pronomen werden abgetrennt (darme -> dar, córtalas -> cortar). Keine Teiltreffer."""
+    form, ver = form.strip().lower(), version()
+    if form in _glossary(ver):
+        return [{"es": form, "de": _glossary(ver)[form]}]
+    stem = form
+    for _ in range(3):  # Form selbst, dann bis zu zwei Pronomen ab (dárselo -> dar)
+        ids = _form_ids(stem, ver)
+        if ids:
+            words = _words(ver)
+            hits = [{"es": words[i]["es"], "de": words[i]["de"]} for i in ids]
+            single = [h for h in hits if " " not in ARTICLE.sub("", h["es"])]  # Wendungen nur, wenn sonst nichts
+            return single or hits[:3]
+        shorter = ENCLITIC.sub("", stem)
+        if shorter == stem or len(shorter) < 2:
+            break
+        stem = shorter
+    return []
 
 
 def search(q: str, limit: int = 20) -> list[str]:
