@@ -1,0 +1,626 @@
+{
+ "func": {
+  "el": [
+   "der (Artikel, maskulin)"
+  ],
+  "la": [
+   "die (Artikel, feminin)",
+   "sie/es (Objekt)"
+  ],
+  "los": [
+   "die (Plural, maskulin)",
+   "sie (Objekt)"
+  ],
+  "las": [
+   "die (Plural, feminin)",
+   "sie (Objekt)"
+  ],
+  "lo": [
+   "es, ihn",
+   "das (vor Adjektiv)"
+  ],
+  "un": [
+   "ein (maskulin)"
+  ],
+  "una": [
+   "eine (feminin)"
+  ],
+  "unos": [
+   "einige (maskulin)"
+  ],
+  "unas": [
+   "einige (feminin)"
+  ],
+  "al": [
+   "zum, zu dem (a + el)"
+  ],
+  "del": [
+   "vom, des (de + el)"
+  ],
+  "a": [
+   "zu, nach, an, um"
+  ],
+  "de": [
+   "von, aus"
+  ],
+  "en": [
+   "in, an, auf"
+  ],
+  "con": [
+   "mit"
+  ],
+  "por": [
+   "durch, wegen, für, pro"
+  ],
+  "para": [
+   "für, um zu"
+  ],
+  "sin": [
+   "ohne"
+  ],
+  "desde": [
+   "seit, von … aus"
+  ],
+  "hasta": [
+   "bis"
+  ],
+  "entre": [
+   "zwischen"
+  ],
+  "sobre": [
+   "über, auf"
+  ],
+  "yo": [
+   "ich"
+  ],
+  "tú": [
+   "du"
+  ],
+  "él": [
+   "er"
+  ],
+  "ella": [
+   "sie (Singular)"
+  ],
+  "usted": [
+   "Sie (Singular, höflich)"
+  ],
+  "nosotros": [
+   "wir"
+  ],
+  "nosotras": [
+   "wir (nur Frauen)"
+  ],
+  "vosotros": [
+   "ihr"
+  ],
+  "vosotras": [
+   "ihr (nur Frauen)"
+  ],
+  "ellos": [
+   "sie (Plural)"
+  ],
+  "ellas": [
+   "sie (Plural, nur Frauen)"
+  ],
+  "ustedes": [
+   "Sie (Plural, höflich)"
+  ],
+  "me": [
+   "mich, mir"
+  ],
+  "te": [
+   "dich, dir"
+  ],
+  "se": [
+   "sich",
+   "ihm/ihr (vor lo/la)"
+  ],
+  "nos": [
+   "uns"
+  ],
+  "os": [
+   "euch"
+  ],
+  "le": [
+   "ihm, ihr, Ihnen"
+  ],
+  "les": [
+   "ihnen, Ihnen"
+  ],
+  "mí": [
+   "mich, mir (nach Präposition)"
+  ],
+  "ti": [
+   "dich, dir (nach Präposition)"
+  ],
+  "conmigo": [
+   "mit mir"
+  ],
+  "contigo": [
+   "mit dir"
+  ],
+  "mi": [
+   "mein, meine"
+  ],
+  "mis": [
+   "meine (Plural)"
+  ],
+  "tu": [
+   "dein, deine"
+  ],
+  "tus": [
+   "deine (Plural)"
+  ],
+  "su": [
+   "sein, ihr, Ihr"
+  ],
+  "sus": [
+   "seine, ihre, Ihre (Plural)"
+  ],
+  "nuestro": [
+   "unser"
+  ],
+  "nuestra": [
+   "unsere"
+  ],
+  "nuestros": [
+   "unsere (Plural)"
+  ],
+  "nuestras": [
+   "unsere (Plural)"
+  ],
+  "vuestro": [
+   "euer"
+  ],
+  "vuestra": [
+   "eure"
+  ],
+  "este": [
+   "dieser"
+  ],
+  "esta": [
+   "diese"
+  ],
+  "estos": [
+   "diese (Plural)"
+  ],
+  "estas": [
+   "diese (Plural)"
+  ],
+  "ese": [
+   "der da, jener"
+  ],
+  "esa": [
+   "die da, jene"
+  ],
+  "esos": [
+   "die da (Plural)"
+  ],
+  "esas": [
+   "die da (Plural)"
+  ],
+  "esto": [
+   "das hier"
+  ],
+  "eso": [
+   "das"
+  ],
+  "aquel": [
+   "jener (dort)"
+  ],
+  "aquella": [
+   "jene (dort)"
+  ],
+  "y": [
+   "und"
+  ],
+  "e": [
+   "und (vor i-/hi-)"
+  ],
+  "o": [
+   "oder"
+  ],
+  "u": [
+   "oder (vor o-/ho-)"
+  ],
+  "pero": [
+   "aber"
+  ],
+  "porque": [
+   "weil"
+  ],
+  "que": [
+   "dass",
+   "der/die/das (Relativ)",
+   "als"
+  ],
+  "si": [
+   "wenn, ob"
+  ],
+  "como": [
+   "wie",
+   "da (Grund)"
+  ],
+  "cuando": [
+   "wenn, als"
+  ],
+  "también": [
+   "auch"
+  ],
+  "tampoco": [
+   "auch nicht"
+  ],
+  "qué": [
+   "was",
+   "welche(r)"
+  ],
+  "quién": [
+   "wer"
+  ],
+  "quiénes": [
+   "wer (Plural)"
+  ],
+  "dónde": [
+   "wo"
+  ],
+  "adónde": [
+   "wohin"
+  ],
+  "cuándo": [
+   "wann"
+  ],
+  "cómo": [
+   "wie"
+  ],
+  "cuánto": [
+   "wie viel"
+  ],
+  "cuánta": [
+   "wie viel"
+  ],
+  "cuántos": [
+   "wie viele"
+  ],
+  "cuántas": [
+   "wie viele"
+  ],
+  "cuál": [
+   "welche(r)"
+  ],
+  "cuáles": [
+   "welche (Plural)"
+  ],
+  "no": [
+   "nein",
+   "nicht"
+  ],
+  "muy": [
+   "sehr"
+  ],
+  "más": [
+   "mehr"
+  ],
+  "menos": [
+   "weniger"
+  ],
+  "aquí": [
+   "hier"
+  ],
+  "allí": [
+   "dort"
+  ],
+  "ahí": [
+   "da"
+  ],
+  "ya": [
+   "schon"
+  ],
+  "todo": [
+   "alles",
+   "ganz"
+  ],
+  "toda": [
+   "ganz, die ganze"
+  ],
+  "todos": [
+   "alle"
+  ],
+  "todas": [
+   "alle"
+  ],
+  "otro": [
+   "ein anderer"
+  ],
+  "otra": [
+   "eine andere"
+  ],
+  "otros": [
+   "andere"
+  ],
+  "otras": [
+   "andere"
+  ],
+  "mucho": [
+   "viel"
+  ],
+  "mucha": [
+   "viel"
+  ],
+  "muchos": [
+   "viele"
+  ],
+  "muchas": [
+   "viele"
+  ],
+  "poco": [
+   "wenig"
+  ],
+  "poca": [
+   "wenig"
+  ],
+  "pocos": [
+   "wenige"
+  ],
+  "pocas": [
+   "wenige"
+  ],
+  "hay": [
+   "es gibt"
+  ],
+  "he": [
+   "(ich) habe (Perfekt)"
+  ],
+  "has": [
+   "(du) hast (Perfekt)"
+  ],
+  "ha": [
+   "(er/sie) hat (Perfekt)"
+  ],
+  "hemos": [
+   "(wir) haben (Perfekt)"
+  ],
+  "habéis": [
+   "(ihr) habt (Perfekt)"
+  ],
+  "han": [
+   "(sie) haben (Perfekt)"
+  ],
+  "alguno": [
+   "irgendein"
+  ],
+  "alguna": [
+   "irgendeine"
+  ],
+  "algún": [
+   "irgendein"
+  ],
+  "algunos": [
+   "einige"
+  ],
+  "algunas": [
+   "einige"
+  ],
+  "ninguno": [
+   "keiner"
+  ],
+  "ninguna": [
+   "keine"
+  ],
+  "ningún": [
+   "kein"
+  ],
+  "hacia": [
+   "in Richtung, gegen"
+  ],
+  "gran": [
+   "groß, großartig"
+  ],
+  "primer": [
+   "erster"
+  ],
+  "tercer": [
+   "dritter"
+  ],
+  "demasiado": [
+   "zu viel",
+   "zu (sehr)"
+  ],
+  "demasiada": [
+   "zu viel"
+  ],
+  "demasiados": [
+   "zu viele"
+  ],
+  "demasiadas": [
+   "zu viele"
+  ],
+  "había": [
+   "hatte",
+   "es gab"
+  ],
+  "habías": [
+   "(du) hattest"
+  ],
+  "habíamos": [
+   "(wir) hatten"
+  ],
+  "habíais": [
+   "(ihr) hattet"
+  ],
+  "habían": [
+   "(sie) hatten"
+  ],
+  "habrá": [
+   "wird haben",
+   "es wird geben"
+  ],
+  "habría": [
+   "hätte",
+   "es gäbe"
+  ],
+  "hubo": [
+   "es gab"
+  ],
+  "haya": [
+   "habe",
+   "es gebe (Subjuntivo)"
+  ],
+  "hayas": [
+   "(du) habest"
+  ],
+  "hayamos": [
+   "(wir) haben (Subjuntivo)"
+  ],
+  "hayáis": [
+   "(ihr) habet"
+  ],
+  "hayan": [
+   "(sie) haben (Subjuntivo)"
+  ],
+  "haber": [
+   "haben (Hilfsverb)"
+  ],
+  "sino": [
+   "sondern"
+  ],
+  "cualquier": [
+   "irgendein, jeder beliebige"
+  ],
+  "cualquiera": [
+   "irgendein, jeder"
+  ],
+  "demás": [
+   "übrige"
+  ],
+  "quienes": [
+   "die (Relativ, Personen)"
+  ],
+  "hubiera": [
+   "hätte"
+  ],
+  "hubieras": [
+   "(du) hättest"
+  ],
+  "hubiéramos": [
+   "(wir) hätten"
+  ],
+  "hubierais": [
+   "(ihr) hättet"
+  ],
+  "hubieran": [
+   "(sie) hätten"
+  ],
+  "hubiese": [
+   "hätte"
+  ],
+  "hubieses": [
+   "(du) hättest"
+  ],
+  "hubiésemos": [
+   "(wir) hätten"
+  ],
+  "hubieseis": [
+   "(ihr) hättet"
+  ],
+  "hubiesen": [
+   "(sie) hätten"
+  ],
+  "habré": [
+   "(ich) werde haben"
+  ],
+  "habrás": [
+   "(du) wirst haben"
+  ],
+  "habremos": [
+   "(wir) werden haben"
+  ],
+  "habréis": [
+   "(ihr) werdet haben"
+  ],
+  "habrán": [
+   "(sie) werden haben"
+  ],
+  "habrías": [
+   "(du) hättest"
+  ],
+  "habríamos": [
+   "(wir) hätten"
+  ],
+  "habríais": [
+   "(ihr) hättet"
+  ],
+  "habrían": [
+   "(sie) hätten"
+  ],
+  "tras": [
+   "nach, hinter"
+  ],
+  "mediante": [
+   "mittels"
+  ],
+  "ante": [
+   "vor, angesichts"
+  ],
+  "ello": [
+   "das, es"
+  ],
+  "cuyo": [
+   "dessen"
+  ],
+  "cuya": [
+   "deren"
+  ],
+  "cuyos": [
+   "dessen (Plural)"
+  ],
+  "cuyas": [
+   "deren (Plural)"
+  ],
+  "acá": [
+   "hier (Lateinamerika)"
+  ],
+  "allá": [
+   "dort"
+  ],
+  "che": [
+   "he, du (Argentinien)"
+  ],
+  "hablás": [
+   "(du) sprichst (Voseo)"
+  ],
+  "tenés": [
+   "(du) hast (Voseo)"
+  ],
+  "sabés": [
+   "(du) weißt (Voseo)"
+  ],
+  "querés": [
+   "(du) willst (Voseo)"
+  ],
+  "podés": [
+   "(du) kannst (Voseo)"
+  ],
+  "comés": [
+   "(du) isst (Voseo)"
+  ],
+  "vivís": [
+   "(du) wohnst, lebst (Voseo)"
+  ],
+  "sos": [
+   "(du) bist (Voseo)"
+  ],
+  "vení": [
+   "komm! (Voseo)"
+  ],
+  "tomá": [
+   "nimm! (Voseo)"
+  ],
+  "decime": [
+   "sag mir! (Voseo)"
+  ],
+  "mirá": [
+   "schau! (Voseo)"
+  ]
+ }
+}

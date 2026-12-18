@@ -35,7 +35,7 @@ it("bietet genau die drei Stufen an", () => {
 
 function fakeAudio() {
   const made: { playbackRate: number }[] = [];
-  vi.stubGlobal("Audio", class { playbackRate = 1; constructor() { made.push(this); } play() { return Promise.resolve(); } });
+  vi.stubGlobal("Audio", class { playbackRate = 1; constructor() { made.push(this); } play() { return Promise.resolve(); } pause() {} });
   return made;
 }
 function fakeVoice() {
@@ -45,19 +45,20 @@ function fakeVoice() {
   return said;
 }
 
-it("Clips laufen im gewählten Tempo", () => {
+it("Clips laufen im gewählten Tempo", async () => {
   const made = fakeAudio();
   saveTempo(0.75);
   play("/audio/x.opus");
-  speak("hola", "/audio/y.opus");
+  await speak("hola", "/audio/y.opus");
   expect(made.map(a => a.playbackRate)).toEqual([0.75, 0.75]);
 });
 
-it("Browserstimme: Grundtempo 0,9 mal gewählte Stufe", () => {
+it("Browserstimme: Grundtempo 0,9 mal gewählte Stufe", async () => {
   const said = fakeVoice();
-  speak("hola");
+  vi.stubGlobal("fetch", async () => new Response(JSON.stringify({ url: null })));  // kein Clip vorhanden
+  await speak("hola");
   saveTempo(0.85);
-  speak("hola");
+  await speak("hola");
   expect(said.map(u => u.rate)).toEqual([0.9, 0.9 * 0.85]);
 });
 

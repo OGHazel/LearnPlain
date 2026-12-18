@@ -154,10 +154,11 @@ von huggingface.co/rhasspy/piper-voices) und in `voices/` legen. Dann:
 docker compose exec backend python manage.py render_audio
 ```
 
-Rendert Wörter, Beispielsätze und Puzzles in einem Rutsch (~11.000 Clips). Die Stimme wird einmal geladen;
+Rendert Wörter, Beispielsätze, Puzzles, alle spanischen Sätze aus Lektionen und Szenarien (Lücken mit Lösung)
+und jede Wortform daraus fürs Antippen in einem Rutsch (~19.000 Clips). Die Stimme wird einmal geladen;
 die Dauer hängt stark von den CPU-Kernen ab, die Docker zur Verfügung hat.
 Der Dateiname ist ein Hash aus Engine, Stimme und Text; ein zweiter Lauf rendert nur Neues.
-Nützlich: `--only word`, `--limit 50`, `--engine dummy` (Testtöne ohne Stimmen).
+Nützlich: `--only word` (Arten: word, example, puzzle, sentence, form), `--limit 50`, `--engine dummy` (Testtöne ohne Stimmen).
 Kokoro ist vorbereitet (`--engine kokoro`), braucht aber `pip install kokoro soundfile` im Backend.
 Das Sprechtempo der Diktat-Jagd regelt der Browser (`playbackRate`), es gibt pro Satz nur eine Datei.
 

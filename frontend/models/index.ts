@@ -86,6 +86,7 @@ export type LearnSessionData = { id: number; kind: Plan["kind"] | "scenario" | "
 export type Feedback = { exact?: string; why?: string; hint?: string; rule?: string; accent?: boolean; near?: boolean; note?: string;
   ask_reason?: boolean; next?: string; answer?: number; checks?: { ok: boolean; label: string }[]; model?: string; codes?: string[];
   fb?: string; step_done?: boolean; next_step?: number | null;
+  say?: string;  // vollständiger spanischer Satz nach der Antwort (Aufgabe 13)
   // Sprechen: Punkte, Wörter mit Ampel, Laut-Hinweise des Aussprache-Dienstes; Gehörtes
   score?: number; words?: { w: string; score: number; status: "g" | "y" | "r" }[];
   issues?: { id: string; word: string; g: string; exp: string; got: string }[]; heard?: string | null; unsure?: boolean };
@@ -101,3 +102,6 @@ export type Memory = { interval: number; reps: number; due: string } | null;
 export type VocabEntry = { id: string; es: string; de: string[]; wt: string; emoji: string; recognize: Memory; produce: Memory };
 export const WT_NAMES: Record<string, string> = { N: "Nomen", V: "Verb", Adj: "Adjektiv", Adv: "Adverb", Chunk: "Wendung", "Präp": "Präposition", Konj: "Konjunktion", Pron: "Pronomen", Num: "Zahl", FW: "Fragewort", Interj: "Ausruf" };
 export const ERROR_CODES: Record<string, string> = { GEN: "Genus und Artikel", KON: "Adjektiv-Anpassung", PER: "Verbendung / Person", TEM: "Zeitform", MOD: "Modus", SE: "ser oder estar", PP: "por oder para", PRE: "Präpositionen", PRO: "Pronomen", ORD: "Wortstellung", LEX: "Wortschatz", REG: "Register", ORT: "Akzente und Schreibung" };
+
+// Wort antippen (Aufgabe 13): Bedeutungen genau dieser Form, Aussprache als Clip, falls gerendert
+export type LookupResult = { form: string; audio: string | null; entries: { es: string; de: string[] }[] };

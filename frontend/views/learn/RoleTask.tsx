@@ -1,8 +1,10 @@
 "use client";
 // Rollenspiel als Chat: Das Gegenüber spricht, du antwortest per Auswahl oder frei getippt.
 // Bewertet wird jeder Schritt auf dem Server; in der Generalprobe ohne Auswahl und ohne Tipps.
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { useSpeakLines } from "@/controllers/learn/autoplay";
 import { useRecorder } from "@/controllers/useSpeaking";
+import EsText from "@/views/layout/EsText";
 import { AccentBar, type TaskProps } from "./parts";
 
 type Step = { who?: string; es?: string; de?: string; you?: "type" | "choice"; q?: string; hint?: string; o?: string[]; o_de?: string[] };
@@ -20,6 +22,8 @@ export default function RoleTask({ item, test, last, busy, send, cont, speak, wa
   const end = useRef<HTMLDivElement>(null);
   const shownUntil = at ?? steps.length;
   useEffect(() => { end.current?.scrollIntoView?.({ behavior: "smooth", block: "end" }); }, [shownUntil, said.length]);
+  const partnerLines = useMemo(() => steps.slice(0, shownUntil + 1).filter(s => s.who && s.es).map(s => s.es!), [steps, shownUntil]);
+  useSpeakLines(partnerLines, speak);
 
   async function answer(value: Record<string, unknown>, shown: string) {
     if (at === null) return;
@@ -45,7 +49,7 @@ export default function RoleTask({ item, test, last, busy, send, cont, speak, wa
           if (st.who) return (
             <div key={k} className="bubble">
               <div className="muted small">{st.who || item.partner}</div>
-              {st.es}{" "}
+              <EsText text={st.es ?? ""} speak={speak} />{" "}
               <button className="tool" aria-label="Vorlesen" onClick={() => speak(st.es ?? "")}>🔊</button>
               <button className="tool" aria-label="Übersetzung" onClick={() => setShowDe(d => ({ ...d, [k]: !d[k] }))}>🇩🇪</button>
               {showDe[k] && <div className="muted small">{st.de}</div>}

@@ -9,6 +9,8 @@ vi.mock("@/controllers/useSpeaking", () => ({
   useRecorder: () => ({ state: "idle", error: "", dictate: vi.fn(), stop: vi.fn() }),
 }));
 afterEach(cleanup);
+// Sätze des Gegenübers bestehen aus antippbaren Wörtern (Aufgabe 13): ganze Sprechblase durchsuchen
+const bubble = (re: RegExp) => screen.queryAllByText((_, el) => !!el?.classList.contains("bubble") && re.test(el.textContent ?? ""));
 
 const STEPS = [
   { who: "🧑‍🍳 Camarero", es: "¡Hola! ¿Qué quieres tomar?", de: "Hallo! Was möchtest du?" },
@@ -31,11 +33,11 @@ function setup(replies: AnswerResult[], props: { test?: boolean; at?: number } =
 describe("Rollenspiel", () => {
   it("zeigt bis zum ersten eigenen Schritt und schickt die Auswahl als Index", async () => {
     const { send } = setup([res({ ok: true, feedback: { step_done: true, next_step: 3, model: "Un café con leche." } })]);
-    expect(screen.getByText(/Qué quieres tomar/)).toBeTruthy();
-    expect(screen.queryByText(/Algo más/)).toBeNull();          // spätere Sätze noch nicht sichtbar
+    expect(bubble(/Qué quieres tomar/)).toHaveLength(1);
+    expect(bubble(/Algo más/)).toHaveLength(0);          // spätere Sätze noch nicht sichtbar
     fireEvent.click(screen.getByRole("button", { name: "Un café con leche." }));
     await waitFor(() => expect(send).toHaveBeenCalledWith({ step: 1, o: 1 }));
-    await screen.findByText(/Algo más/);
+    await waitFor(() => expect(bubble(/Algo más/)).toHaveLength(1));
     expect(screen.getByLabelText("Deine Antwort")).toBeTruthy();  // nächster Schritt: frei tippen
   });
 

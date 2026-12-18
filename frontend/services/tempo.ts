@@ -17,3 +17,12 @@ export function tempo(): number {
 export function saveTempo(rate: number) {
   try { localStorage.setItem(KEY, String(rate)); } catch { /* privater Modus: gilt nur bis zum Neuladen */ }
 }
+
+// Automatisch vorlesen (Aufgabe 13): an, bis man es in der Kopfzeile ausschaltet.
+const AUTO = "lp.auto";
+export function autoplay(): boolean {
+  try { return localStorage.getItem(AUTO) !== "off"; } catch { return true; }
+}
+export function saveAutoplay(on: boolean) {
+  try { localStorage.setItem(AUTO, on ? "on" : "off"); } catch { /* privater Modus: gilt nur bis zum Neuladen */ }
+}

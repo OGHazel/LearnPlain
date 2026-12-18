@@ -4,6 +4,8 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { AnswerResult, LearnSessionData, RepeatOffer, SessionKind, SessionResult } from "@/models";
 import * as learning from "@/services/learning";
+import { autoplay } from "@/services/tempo";
+import { autoText } from "./learn/autoplay";
 import { speechWay, type SpeechWay } from "./useSpeaking";
 
 const AUTO_NEXT_MS = 900;
@@ -19,6 +21,7 @@ export function useLearnSession(kind: SessionKind = "daily", scenario = "", code
   const [offer, setOffer] = useState<RepeatOffer | null>(null);
   const [repeatNote, setRepeatNote] = useState("");
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const advance = useRef(0);   // zählt Weiterschalten; ein spät fertiger Satz schaltet nicht doppelt weiter
 
   const load = useCallback(() => {
     setError("");
@@ -32,6 +35,7 @@ export function useLearnSession(kind: SessionKind = "daily", scenario = "", code
   const cont = useCallback(async () => {
     if (!session) return;
     if (timer.current) { clearTimeout(timer.current); timer.current = null; }
+    advance.current++;
     try { setSession(await learning.getSession(session.id)); setLast(null); }
     catch (e: any) { setError(e.message); }
   }, [session]);
@@ -45,7 +49,15 @@ export function useLearnSession(kind: SessionKind = "daily", scenario = "", code
       setLast(r);
       if (r.offer) setOffer(r.offer);
       if (r.finished) setResult(r.result);
-      else if (r.done && r.ok !== false) timer.current = setTimeout(() => { cont(); }, r.ok === null ? 0 : AUTO_NEXT_MS);
+      const say = r.feedback?.say && autoplay() ? r.feedback.say : "";
+      if (!r.finished && r.done && r.ok !== false) {
+        if (say) {   // erst den vollständigen Satz zu Ende sprechen, dann weiter
+          const mine = advance.current;
+          learning.speak(say, null, true).then(() => {
+            if (advance.current === mine) timer.current = setTimeout(() => { cont(); }, 300);
+          });
+        } else timer.current = setTimeout(() => { cont(); }, r.ok === null ? 0 : AUTO_NEXT_MS);
+      } else if (say) learning.speak(say);
       return r;
     } catch (e: any) {
       setError(e.status === 409 ? "Die Sitzung wurde woanders weiterbearbeitet – lade neu …"
@@ -64,5 +76,15 @@ export function useLearnSession(kind: SessionKind = "daily", scenario = "", code
   }
 
   const task = session && !result ? session.tasks[session.pos] : undefined;
+  // Neue Aufgabe: spanischen Text einmal vorlesen (nur was ohnehin zu sehen ist, keine Lösung)
+  const spokenAt = useRef("");
+  useEffect(() => {
+    if (!session || !task) return;
+    const key = `${session.id}/${session.pos}`;
+    if (spokenAt.current === key) return;
+    spokenAt.current = key;
+    const text = autoplay() ? autoText(task) : null;
+    if (text) learning.speak(text);
+  }, [session, task]);
   return { session, task, last, result, error, busy, send, cont, reload: load, speak: learning.speak, offer, decide, repeatNote, way };
 }
