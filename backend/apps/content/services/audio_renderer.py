@@ -13,7 +13,7 @@ from ..models import AudioClip, Puzzle, Word
 from . import audio
 from .tts import DEFAULT_VOICE, ENGINES, to_opus
 
-VERSION = "v1"
+VERSION = "v2"  # v2: Opus 48 kbit/s statt 24 kbit/s voip – alle Clips neu
 KINDS = ("word", "example", "puzzle")
 
 
@@ -50,6 +50,9 @@ def render(root: Path, engine: str, voice: str | None = None, only=KINDS, limit:
     todo = {h: text for _, _, text, h in queue if h not in existing}
     if limit:
         todo = dict(list(todo.items())[:limit])
+    rest = "schon fertig oder über --limit" if limit else "schon fertig"
+    log(f"{len(todo)} von {len(queue)} werden gerendert (Rest {rest})")
+    every = max(1, min(200, len(todo) // 10))
     t0, done = time.time(), 0
     if todo:  # Engine nur laden, wenn es etwas zu rendern gibt (Piper braucht ein paar Sekunden)
         tts = ENGINES[engine](voice)
@@ -60,7 +63,7 @@ def render(root: Path, engine: str, voice: str | None = None, only=KINDS, limit:
             tts.render(text, wav)
             existing[h] = opus if to_opus(wav, opus) else wav
             done += 1
-            if done % 200 == 0:
+            if done % every == 0:
                 rate = done / (time.time() - t0)
                 log(f"  {done}/{len(todo)} · {rate:.1f} Clips/s · noch ~{(len(todo) - done) / rate / 60:.0f} min")
 
