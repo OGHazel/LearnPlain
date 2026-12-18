@@ -267,6 +267,47 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Menú del día",
+      "text": "Restaurante La Huerta. Menú del día: 13 euros. Primer plato: ensalada de la casa, lentejas o sopa de pescado. Segundo plato: merluza a la plancha, filete de ternera con patatas fritas o arroz con verduras (vegetariano). Postre: flan, fruta o helado. Incluye pan, bebida y café. Hay menú de lunes a viernes, de una a cuatro. Los fines de semana solo hay carta.",
+      "gloss": {
+       "de la casa": "des Hauses",
+       "pescado": "Fisch"
+      },
+      "q": [
+       {
+        "q": "¿Cuánto cuesta el menú?",
+        "o": [
+         "13 euros",
+         "30 euros",
+         "10 euros"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué plato es vegetariano?",
+        "o": [
+         "el arroz con verduras",
+         "la merluza",
+         "el filete"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué está incluido?",
+        "o": [
+         "pan, bebida y café",
+         "solo el postre",
+         "nada más"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -534,6 +575,51 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Su cita en el centro de salud",
+      "text": "Centro de Salud Benimaclet. Le confirmamos su cita con la doctora Ruiz el martes 14 a las 9:30. Por favor, llegue diez minutos antes y traiga su tarjeta sanitaria. Si no puede venir, llame para cancelar la cita. Para la analítica, no coma nada desde la noche anterior. La consulta de la doctora está a la izquierda de la entrada. Muchas gracias.",
+      "gloss": {
+       "centro de salud": "Gesundheitszentrum",
+       "le confirmamos": "wir bestätigen Ihnen",
+       "tarjeta sanitaria": "Gesundheitskarte",
+       "anterior": "vorig",
+       "cancelar": "absagen",
+       "entrada": "Eingang"
+      },
+      "q": [
+       {
+        "q": "¿Cuándo es la cita?",
+        "o": [
+         "el martes a las 9:30",
+         "el lunes a las 14:00",
+         "el martes a las 10:00"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué hay que traer?",
+        "o": [
+         "la tarjeta sanitaria",
+         "una foto",
+         "el pasaporte"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué no hay que hacer antes de la analítica?",
+        "o": [
+         "comer",
+         "beber agua",
+         "dormir"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -784,6 +870,47 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Tortilla de patatas",
+      "text": "Ingredientes para cuatro personas: seis huevos, cuatro patatas, una cebolla, aceite y sal. Pela las patatas y córtalas en trozos finos. Fríe las patatas y la cebolla a fuego lento durante veinte minutos. Mezcla los huevos con las patatas y añade sal. Echa todo en la sartén y dale la vuelta después de cinco minutos. Se puede comer caliente o fría.",
+      "gloss": {
+       "finos": "dünn",
+       "dale la vuelta": "wende sie"
+      },
+      "q": [
+       {
+        "q": "¿Cuántos huevos hay que usar?",
+        "o": [
+         "seis",
+         "cuatro",
+         "cinco"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuánto tiempo se fríen las patatas?",
+        "o": [
+         "veinte minutos",
+         "cinco minutos",
+         "una hora"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué se hace después de cinco minutos en la sartén?",
+        "o": [
+         "darle la vuelta",
+         "añadir sal",
+         "pelarla"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -1013,12 +1140,53 @@
        "you": "type",
        "q": "Sag, 2018.",
        "acc": [
-        "(?<!\\w)(?:empece|2018)(?!\\w)"
+        "(?<!\\w)(?:2018|dos mil dieciocho)(?!\\w)"
        ],
        "model": "Empecé a trabajar en 2018.",
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Mi historia",
+      "text": "Nací en 1985 en un pueblo de Asturias. De pequeña me gustaba mucho leer y jugaba en el campo con mis primos. Cuando tenía dieciocho años, me mudé a Madrid para estudiar en la universidad. Después trabajé como profesora en un colegio. En 2015 me casé y nos fuimos a vivir a Valencia. Ahora trabajo en una empresa de idiomas. Me gusta mucho mi trabajo.",
+      "gloss": {
+       "primos": "Cousins",
+       "universidad": "Universität"
+      },
+      "q": [
+       {
+        "q": "¿Dónde nació?",
+        "o": [
+         "en un pueblo de Asturias",
+         "en Madrid",
+         "en Valencia"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué le gustaba de pequeña?",
+        "o": [
+         "leer",
+         "cocinar",
+         "nadar"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Por qué se mudó a Madrid?",
+        "o": [
+         "para estudiar",
+         "para casarse",
+         "por trabajo"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

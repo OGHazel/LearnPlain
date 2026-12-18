@@ -1,1 +1,205 @@
-{"names": ["Jonas","Ana","Pablo","Lucía","Valencia","Mercat","Madrid","Berlín","Hamburgo","García","Max"], "texts": []}
+{
+  "names": [
+    "Jonas",
+    "Ana",
+    "Pablo",
+    "Lucía",
+    "Valencia",
+    "Mercat",
+    "Madrid",
+    "Berlín",
+    "Hamburgo",
+    "García",
+    "Max",
+    "Huerta",
+    "Benimaclet",
+    "Ruiz",
+    "Asturias"
+  ],
+  "texts": [
+    {
+      "id": "A2-K6-S13-lesen",
+      "scen": 13,
+      "kind": "read",
+      "genre": "Speisekarte",
+      "title": "Menú del día",
+      "es": "Restaurante La Huerta. Menú del día: 13 euros. Primer plato: ensalada de la casa, lentejas o sopa de pescado. Segundo plato: merluza a la plancha, filete de ternera con patatas fritas o arroz con verduras (vegetariano). Postre: flan, fruta o helado. Incluye pan, bebida y café. Hay menú de lunes a viernes, de una a cuatro. Los fines de semana solo hay carta.",
+      "de": "Restaurant La Huerta. Tagesmenü: 13 Euro. Vorspeise: Salat des Hauses, Linsen oder Fischsuppe. Hauptgang: gegrillter Seehecht, Rindersteak mit Pommes oder Reis mit Gemüse (vegetarisch). Nachtisch: Flan, Obst oder Eis. Brot, Getränk und Kaffee sind inklusive. Das Menü gibt es montags bis freitags von eins bis vier. Am Wochenende gibt es nur die Karte.",
+      "gloss": {
+        "de la casa": "des Hauses",
+        "pescado": "Fisch"
+      },
+      "questions": [
+        {
+          "q": "¿Cuánto cuesta el menú?",
+          "qde": "Wie viel kostet das Menü?",
+          "o": [
+            "13 euros",
+            "30 euros",
+            "10 euros"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué plato es vegetariano?",
+          "qde": "Welches Gericht ist vegetarisch?",
+          "o": [
+            "el arroz con verduras",
+            "la merluza",
+            "el filete"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué está incluido?",
+          "qde": "Was ist inklusive?",
+          "o": [
+            "pan, bebida y café",
+            "solo el postre",
+            "nada más"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A2-K6-S15-lesen",
+      "scen": 15,
+      "kind": "read",
+      "genre": "Terminbestätigung",
+      "title": "Su cita en el centro de salud",
+      "es": "Centro de Salud Benimaclet. Le confirmamos su cita con la doctora Ruiz el martes 14 a las 9:30. Por favor, llegue diez minutos antes y traiga su tarjeta sanitaria. Si no puede venir, llame para cancelar la cita. Para la analítica, no coma nada desde la noche anterior. La consulta de la doctora está a la izquierda de la entrada. Muchas gracias.",
+      "de": "Gesundheitszentrum Benimaclet. Wir bestätigen Ihren Termin bei Dr. Ruiz am Dienstag, dem 14., um 9:30 Uhr. Bitte kommen Sie zehn Minuten früher und bringen Sie Ihre Gesundheitskarte mit. Wenn Sie nicht kommen können, rufen Sie an, um abzusagen. Für die Blutuntersuchung essen Sie ab dem Vorabend nichts. Das Sprechzimmer der Ärztin ist links vom Eingang. Vielen Dank.",
+      "gloss": {
+        "centro de salud": "Gesundheitszentrum",
+        "le confirmamos": "wir bestätigen Ihnen",
+        "tarjeta sanitaria": "Gesundheitskarte",
+        "anterior": "vorig",
+        "cancelar": "absagen",
+        "entrada": "Eingang"
+      },
+      "questions": [
+        {
+          "q": "¿Cuándo es la cita?",
+          "qde": "Wann ist der Termin?",
+          "o": [
+            "el martes a las 9:30",
+            "el lunes a las 14:00",
+            "el martes a las 10:00"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué hay que traer?",
+          "qde": "Was muss man mitbringen?",
+          "o": [
+            "la tarjeta sanitaria",
+            "una foto",
+            "el pasaporte"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué no hay que hacer antes de la analítica?",
+          "qde": "Was darf man vor der Blutuntersuchung nicht?",
+          "o": [
+            "comer",
+            "beber agua",
+            "dormir"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A2-K6-S21-lesen",
+      "scen": 21,
+      "kind": "read",
+      "genre": "Rezept",
+      "title": "Tortilla de patatas",
+      "es": "Ingredientes para cuatro personas: seis huevos, cuatro patatas, una cebolla, aceite y sal. Pela las patatas y córtalas en trozos finos. Fríe las patatas y la cebolla a fuego lento durante veinte minutos. Mezcla los huevos con las patatas y añade sal. Echa todo en la sartén y dale la vuelta después de cinco minutos. Se puede comer caliente o fría.",
+      "de": "Zutaten für vier Personen: sechs Eier, vier Kartoffeln, eine Zwiebel, Öl und Salz. Schäl die Kartoffeln und schneid sie in dünne Stücke. Brat Kartoffeln und Zwiebel zwanzig Minuten bei schwacher Hitze. Misch die Eier mit den Kartoffeln und gib Salz dazu. Gib alles in die Pfanne und wende sie nach fünf Minuten. Man kann sie warm oder kalt essen.",
+      "gloss": {
+        "finos": "dünn",
+        "dale la vuelta": "wende sie"
+      },
+      "questions": [
+        {
+          "q": "¿Cuántos huevos hay que usar?",
+          "qde": "Wie viele Eier braucht man?",
+          "o": [
+            "seis",
+            "cuatro",
+            "cinco"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cuánto tiempo se fríen las patatas?",
+          "qde": "Wie lange brät man die Kartoffeln?",
+          "o": [
+            "veinte minutos",
+            "cinco minutos",
+            "una hora"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué se hace después de cinco minutos en la sartén?",
+          "qde": "Was macht man nach fünf Minuten in der Pfanne?",
+          "o": [
+            "darle la vuelta",
+            "añadir sal",
+            "pelarla"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A2-K6-S24-lesen",
+      "scen": 24,
+      "kind": "read",
+      "genre": "Lebenslauf",
+      "title": "Mi historia",
+      "es": "Nací en 1985 en un pueblo de Asturias. De pequeña me gustaba mucho leer y jugaba en el campo con mis primos. Cuando tenía dieciocho años, me mudé a Madrid para estudiar en la universidad. Después trabajé como profesora en un colegio. En 2015 me casé y nos fuimos a vivir a Valencia. Ahora trabajo en una empresa de idiomas. Me gusta mucho mi trabajo.",
+      "de": "Ich wurde 1985 in einem Dorf in Asturien geboren. Als Kind habe ich sehr gern gelesen und mit meinen Cousins auf dem Land gespielt. Mit achtzehn zog ich nach Madrid, um an der Universität zu studieren. Danach arbeitete ich als Lehrerin an einer Schule. 2015 habe ich geheiratet und wir sind nach Valencia gezogen. Jetzt arbeite ich bei einer Sprachfirma. Meine Arbeit gefällt mir sehr.",
+      "gloss": {
+        "primos": "Cousins",
+        "universidad": "Universität"
+      },
+      "questions": [
+        {
+          "q": "¿Dónde nació?",
+          "qde": "Wo wurde sie geboren?",
+          "o": [
+            "en un pueblo de Asturias",
+            "en Madrid",
+            "en Valencia"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué le gustaba de pequeña?",
+          "qde": "Was mochte sie als Kind?",
+          "o": [
+            "leer",
+            "cocinar",
+            "nadar"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Por qué se mudó a Madrid?",
+          "qde": "Warum zog sie nach Madrid?",
+          "o": [
+            "para estudiar",
+            "para casarse",
+            "por trabajo"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

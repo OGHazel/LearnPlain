@@ -1,0 +1,580 @@
+# Lektionen dieses Clusters. Bauen: python tools/build_lessons.py A2-K6
+lessons:
+- id: L11
+  block: 0
+  title: 'Imperfecto: Wie es früher war'
+  emoji: 🧸
+  can: Ich kann erzählen, wie mein Leben als Kind war und was ich damals oft gemacht habe.
+  parrot:
+  - De pequeño vivía en un pueblo. | Als Kind habe ich in einem Dorf gewohnt.
+  - Todos los días jugábamos en la calle. | Jeden Tag haben wir auf der Straße gespielt.
+  - Llovía cuando salí de casa. | Es regnete, als ich aus dem Haus ging.
+  merk:
+    f: '-ar: aba · abas · aba · ábamos · abais · aban  ·  -er/-ir: ía · ías · ía · íamos · íais · ían'
+    b: Imperfecto ist die Kulisse (wie war es? was war üblich?), Indefinido die Handlung, die passiert.
+  words:
+  - infancia
+  - de_pequeno
+  - cuando_era_nino
+  - colegio
+  - escuela
+  - instituto
+  - recuerdo
+  - vida
+  - juego
+  - juguete
+  - nacer
+  - crecer
+  - mudarse
+  - casarse
+  - todos_los_dias
+  - a_menudo
+  - muchas_veces
+  - entonces_antes
+  - en_aquella_epoca
+  - epoca
+  - ya_no
+  - montar
+  - reir
+  - llorar
+  - acordarse
+  - solo_adj
+  - tranquilamente
+  - carrera
+  - trabajar_como
+  - experiencia
+  theory: |
+    **Das *pretérito imperfecto* beschreibt die Vergangenheit von innen:** Wie war es? Was war üblich? Was lief gerade?
+
+    | | -ar (jugar) | -er (tener) | -ir (vivir) |
+    |---|---|---|---|
+    | yo | jug**aba** | ten**ía** | viv**ía** |
+    | tú | jug**abas** | ten**ías** | viv**ías** |
+    | él / ella | jug**aba** | ten**ía** | viv**ía** |
+    | nosotros | jug**ábamos** | ten**íamos** | viv**íamos** |
+    | vosotros | jug**abais** | ten**íais** | viv**íais** |
+    | ellos | jug**aban** | ten**ían** | viv**ían** |
+
+    **Nur drei Unregelmäßige:** ser → era · ir → iba · ver → veía.
+
+    **Wofür?** Gewohnheiten (*todos los días*, *a menudo*, *de pequeño*), Beschreibungen (*la casa era pequeña*), Alter und Uhrzeit (*tenía diez años*, *eran las tres*) und was gerade lief, als etwas passierte.
+
+    **Zusammen erzählen:** *Imperfecto = Kulisse, Indefinido = Handlung.* *Llovía* (Kulisse) *cuando **salí** de casa* (Handlung).
+
+    > **Kontrast zum Deutschen:** Deutsch hat nur ein Präteritum: „Es regnete, als ich ging.“ Spanisch trennt: *Llov**ía** cuando sal**í***. Frag dich: Ist es Hintergrund (Imperfecto) oder ein Ereignis, das die Geschichte weiterbringt (Indefinido)?
+  notice:
+    text: Cuando era niño, vivía con mis padres en un pueblo pequeño. Todos los días iba al colegio a pie. Por la
+      tarde jugaba con mis amigos en la calle. Un día, mientras jugábamos, empezó a llover.
+    targets:
+    - era
+    - vivía
+    - iba
+    - jugaba
+    - jugábamos
+    - empezó
+    q:
+      q: Welche Form unterbricht die Gewohnheit?
+      o:
+      - empezó
+      - jugábamos
+      - iba
+      a: 0
+      why: empezó (Indefinido) ist das Ereignis, das in die Kulisse platzt.
+  choice:
+  - s: De pequeño jugaba mucho al fútbol.
+    q: Was beschreibt der Satz?
+    o:
+    - eine Gewohnheit
+    - ein einmaliges Ereignis
+    a: 0
+    code: TEM
+    why: de pequeño + jugaba → was damals üblich war.
+  - s: Cuando ___ diez años, me mudé a Madrid.
+    q: Welche Form passt?
+    o:
+    - tenía
+    - tuve
+    a: 0
+    code: TEM
+    why: Alter ist Beschreibung → Imperfecto.
+  - s: Mientras ___, llegó mi hermano.
+    q: Welche Form passt?
+    o:
+    - cocinaba
+    - cociné
+    a: 0
+    code: TEM
+    why: 'mientras: was gerade lief → Imperfecto.'
+  - s: Antes vivíamos en Berlín, pero ya no.
+    q: Wohnen sie noch in Berlin?
+    o:
+    - ja
+    - nein
+    a: 1
+    code: LEX
+    why: ya no = nicht mehr.
+  - s: Mis abuelos eran muy simpáticos.
+    q: Welche Form ist „eran“?
+    o:
+    - ser, Imperfecto
+    - ir, Imperfecto
+    - ser, Indefinido
+    a: 0
+    code: PER
+    why: ser → era, eran.
+  type:
+  - s: De pequeña ___ en un pueblo. (yo)
+    h: vivir
+    a:
+    - vivía
+    code: PER
+    rule: -ir → -ía.
+    accent: vivía
+  - s: Todos los días ___ al colegio. (nosotros)
+    h: ir
+    a:
+    - íbamos
+    code: PER
+    rule: ir → iba, íbamos.
+    accent: íbamos
+  - s: Mi madre ___ profesora.
+    h: ser
+    a:
+    - era
+    code: PER
+    rule: ser → era.
+  - s: Antes mis amigos ___ mucho al fútbol.
+    h: jugar
+    a:
+    - jugaban
+    code: PER
+    rule: ellos, -ar → -aban.
+  - s: Cuando ___ niño, me gustaban los juegos. (yo)
+    h: ser
+    a:
+    - era
+    code: PER
+    rule: ser → era.
+  mixed:
+  - s: Ayer ___ a mi abuela.
+    o:
+    - visité
+    - visitaba
+    a: 0
+    code: TEM
+    why: ayer, einmal → Indefinido.
+  - s: Antes ___ a mi abuela todos los domingos.
+    o:
+    - visitaba
+    - visité
+    a: 0
+    code: TEM
+    why: Gewohnheit → Imperfecto.
+  - s: ___ las ocho cuando llegué.
+    o:
+    - Eran
+    - Fueron
+    a: 0
+    code: TEM
+    why: Uhrzeit in der Vergangenheit → Imperfecto.
+  - s: Hoy ___ un recuerdo de mi infancia.
+    o:
+    - he encontrado
+    - encontraba
+    a: 0
+    code: TEM
+    why: hoy → Perfecto.
+  - s: De pequeño me ___ los juguetes de madera.
+    o:
+    - gustaban
+    - gustaba
+    a: 0
+    code: PER
+    why: los juguetes = Plural.
+  read:
+    title: Recuerdos de Carmen
+    text: Carmen nació en 1960 en un pueblo cerca de Valencia. En aquella época la vida era muy tranquila. No tenían
+      coche y su padre trabajaba como profesor en la escuela. Carmen y sus hermanos jugaban todos los días en el
+      campo. Cuando tenía quince años, la familia se mudó a la ciudad. Al principio Carmen lloraba a menudo, pero
+      después conoció a muchos amigos nuevos.
+    q:
+    - q: ¿Qué hacía el padre de Carmen?
+      o:
+      - Era profesor.
+      - Era médico.
+      - Tenía una tienda.
+      a: 0
+    - q: ¿Dónde jugaban los niños?
+      o:
+      - en el campo
+      - en la calle
+      - en el colegio
+      a: 0
+    - q: ¿Qué pasó cuando Carmen tenía quince años?
+      o:
+      - La familia se mudó a la ciudad.
+      - Carmen se casó.
+      - Carmen nació.
+      a: 0
+  write:
+    prompt: 'Wie war deine Kindheit? 5–6 Sätze: Wo hast du gewohnt, was hast du oft gemacht, wie war es? Mit mindestens
+      einem „cuando era …“ und einem Ereignis im Indefinido.'
+    minSent: 5
+    req:
+    - label: Imperfecto
+      re: \b\w+(aba|ía|abamos|ábamos|íamos|aban|ían)\b
+      min: 3
+    - label: cuando era …
+      re: \bcuando era\b
+    - label: Ein Ereignis im Indefinido
+      re: \b\w+(é|ó|ieron|aron)\b|\b(fui|fue|tuve|hice)\b
+    model: Cuando era niño vivía en Hamburgo. Mi casa era pequeña pero bonita. Todos los días jugaba con mi hermano
+      en el parque. Mi madre trabajaba en una tienda. Un día me perdí en el bosque y lloré mucho.
+    codes:
+    - TEM
+    - PER
+    - SE
+    - ORT
+  srs:
+  - p: Als Kind habe ich in einem Dorf gewohnt. → ?
+    a:
+    - de pequeño vivía en un pueblo
+    - de pequeña vivía en un pueblo
+    - cuando era niño vivía en un pueblo
+    code: TEM
+    accent: de pequeño vivía en un pueblo
+  - p: Wir sind jeden Tag in die Schule gegangen. → ?
+    a:
+    - todos los días íbamos al colegio
+    - íbamos al colegio todos los días
+    code: PER
+    accent: todos los días íbamos al colegio
+  - p: Es war acht Uhr. → ?
+    a:
+    - eran las ocho
+    code: TEM
+  - p: Ich wohne nicht mehr dort. → ?
+    a:
+    - ya no vivo allí
+    - ya no vivo ahí
+    code: LEX
+  - vars:
+    - - Antes ___ en Madrid. (yo, vivir)
+      - vivía
+    - - De niños ___ mucho. (nosotros, jugar)
+      - jugábamos
+    - - Mi abuelo ___ muy simpático. (ser)
+      - era
+    - - Todos los veranos ___ a la playa. (ellos, ir)
+      - iban
+    code: PER
+  fast:
+  - - De pequeño ___ mucho. (yo, leer)
+    - - leía
+      - leí
+    - 0
+  - - Ayer ___ un libro. (yo, leer)
+    - - leía
+      - leí
+    - 1
+  - - Mi abuela ___ muy alta.
+    - - era
+      - fue
+    - 0
+  - - Antes ___ al colegio a pie. (nosotros)
+    - - íbamos
+      - fuimos
+    - 0
+  names:
+  - Carmen
+  - Berlín
+  - Hamburgo
+- id: L12
+  block: 1
+  title: 'Imperativ: Mach das so!'
+  emoji: 👩‍🍳
+  can: Ich kann jemandem sagen, was er tun soll – in der Küche, beim Arzt, im Alltag.
+  parrot:
+  - Corta la cebolla. | Schneid die Zwiebel.
+  - Siéntese, por favor. | Setzen Sie sich bitte.
+  - Pon la mesa y ven a comer. | Deck den Tisch und komm essen.
+  merk:
+    f: 'tú = 3. Person Präsens (habla, come) · usted = Endung tauschen (hable, coma) · Pronomen hinten dran: siéntate'
+    b: 'Acht Kurze merken: di, haz, ve, pon, sal, sé, ten, ven – und schon kannst du fast alles befehlen.'
+  words:
+  - ingrediente
+  - sarten
+  - olla
+  - fuego
+  - pimienta
+  - ajo
+  - harina
+  - cucharada
+  - trozo
+  - cortar
+  - pelar
+  - lavar
+  - mezclar
+  - anadir
+  - echar
+  - freir
+  - hervir
+  - cocer
+  - hornear
+  - calentar
+  - remover
+  - a_fuego_lento
+  - listo
+  - crudo
+  - suficiente
+  - receta_cocina
+  - sentarse
+  - tumbarse
+  - respirar
+  - beber_mucha_agua
+  - guardar_cama
+  - boca
+  - cita
+  - consulta
+  theory: |
+    **Der bejahte Imperativ** sagt, was jemand tun soll. Für *tú* und *usted* sind die Formen verschieden.
+
+    | | -ar (cortar) | -er (comer) | -ir (añadir) |
+    |---|---|---|---|
+    | tú | cort**a** | com**e** | añad**e** |
+    | usted | cort**e** | com**a** | añad**a** |
+    | vosotros | cort**ad** | com**ed** | añad**id** |
+    | ustedes | cort**en** | com**an** | añad**an** |
+
+    **tú** = Präsens 3. Person (él corta → ¡corta!). **usted / ustedes** = die Endung „tauscht“: -ar bekommt e, -er / -ir bekommen a.
+
+    **Kurze unregelmäßige tú-Formen:** decir → **di** · hacer → **haz** · ir → **ve** · poner → **pon** · salir → **sal** · ser → **sé** · tener → **ten** · venir → **ven**.
+
+    **Pronomen hängen hinten an:** *siéntate*, *lávalo*, *pruébela*. Dann braucht die Form oft einen Akzent, damit die Betonung bleibt: sienta → **sién**tate.
+
+    > **Kontrast zum Deutschen:** Deutsch hat „Schneid!“, „Schneidet!“, „Schneiden Sie!“. Spanisch hat für *usted* eine eigene Form ohne Pronomen davor: *¡Corte la cebolla!* – nicht *¡Usted corta!*. Höflich wird es mit *por favor*, nicht mit einem anderen Verb.
+  notice:
+    text: Primero lava y pela las patatas. Después corta la cebolla en trozos pequeños. Calienta el aceite en una
+      sartén y echa las patatas. Remueve de vez en cuando. Al final añade los huevos.
+    targets:
+    - lava
+    - pela
+    - corta
+    - calienta
+    - echa
+    - remueve
+    - añade
+    q:
+      q: An wen richtet sich das Rezept?
+      o:
+      - an „tú“
+      - an „usted“
+      - an „nosotros“
+      a: 0
+      why: lava, corta, echa = Präsens 3. Person → tú-Imperativ.
+  choice:
+  - s: Corte la cebolla, por favor.
+    q: Wen spricht man an?
+    o:
+    - tú
+    - usted
+    a: 1
+    code: REG
+    why: -ar mit e → usted.
+  - s: Pon el agua a hervir.
+    q: Was heißt „pon“?
+    o:
+    - stell
+    - nimm
+    - komm
+    a: 0
+    code: LEX
+    why: poner → pon.
+  - s: Siéntese y respire tranquilamente.
+    q: Wo sind diese Sätze typisch?
+    o:
+    - beim Arzt
+    - in der Küche
+    - im Kino
+    a: 0
+    code: LEX
+    why: siéntese, respire – usted, beim Arzt.
+  - s: Ven aquí y ayúdame.
+    q: Welche Form ist „ven“?
+    o:
+    - venir, tú
+    - ver, tú
+    - venir, usted
+    a: 0
+    code: PER
+    why: venir → ven.
+  - s: Abra la boca, por favor.
+    q: Was soll der Patient tun?
+    o:
+    - den Mund öffnen
+    - sich hinlegen
+    - Wasser trinken
+    a: 0
+    code: LEX
+    why: abrir → abra (usted).
+  type:
+  - s: ___ el ajo en trozos. (tú, cortar)
+    h: Imperativ tú
+    a:
+    - corta
+    code: PER
+    rule: tú = 3. Person Präsens.
+  - s: ___ la mesa, por favor. (tú, poner)
+    h: Imperativ tú
+    a:
+    - pon
+    code: PER
+    rule: poner → pon.
+  - s: ___ mucha agua. (usted, beber)
+    h: Imperativ usted
+    a:
+    - beba
+    code: PER
+    rule: -er → a für usted.
+  - s: ___ aquí, por favor. (usted, esperar)
+    h: Imperativ usted
+    a:
+    - espere
+    code: PER
+    rule: -ar → e für usted.
+  - s: ___ tu nombre, por favor. (tú, decir)
+    h: Imperativ tú
+    a:
+    - di
+    code: PER
+    rule: decir → di.
+  mixed:
+  - s: Primero ___ las patatas. (tú)
+    o:
+    - pela
+    - pele
+    a: 0
+    code: REG
+    why: tú → pela.
+  - s: (usted) ___ aquí, por favor.
+    o:
+    - siéntese
+    - siéntate
+    a: 0
+    code: REG
+    why: usted → siéntese.
+  - s: La sopa ___ lista.
+    o:
+    - está
+    - es
+    a: 0
+    code: SE
+    why: Zustand → estar.
+  - s: Ayer ___ una tortilla.
+    o:
+    - hice
+    - hacía
+    a: 0
+    code: TEM
+    why: ayer, einmal → Indefinido.
+  - s: ___ el horno a 180 grados. (tú)
+    o:
+    - Calienta
+    - Caliente
+    a: 0
+    code: PER
+    why: tú → calienta.
+  read:
+    title: Gazpacho para cuatro personas
+    text: 'Ingredientes: un kilo de tomates, un pepino, un pimiento, un diente de ajo, aceite, vinagre y sal. Lava
+      bien las verduras. Pela el pepino y corta todo en trozos. Pon las verduras en una olla, añade el aceite, un
+      poco de vinagre y sal. Mezcla todo muy bien. No lo cocines: el gazpacho se come crudo y frío. Ponlo dos horas
+      en un sitio frío. ¡Buen provecho!'
+    q:
+    - q: ¿Qué hay que pelar?
+      o:
+      - el pepino
+      - los tomates
+      - el pimiento
+      a: 0
+    - q: ¿Hay que cocer las verduras?
+      o:
+      - No, se comen crudas.
+      - Sí, a fuego lento.
+      - Sí, en el horno.
+      a: 0
+    - q: ¿Cuánto tiempo tiene que estar en un sitio frío?
+      o:
+      - dos horas
+      - diez minutos
+      - un día
+      a: 0
+  write:
+    prompt: 'Schreib ein kurzes Rezept für ein Gericht, das du gut kannst: Zutaten und 5–6 Schritte im tú-Imperativ,
+      mit primero, después und al final.'
+    minSent: 5
+    req:
+    - label: Imperativ tú (-a / -e)
+      re: \b(corta|pela|lava|añade|mezcla|echa|pon|calienta|remueve|fríe|cuece|haz|hierve|corta|sirve|prueba|deja)\b
+      min: 3
+    - label: primero
+      re: \bprimero\b
+    - label: al final
+      re: \bal final\b
+    model: 'Ingredientes: pasta, tomates, ajo, aceite y sal. Primero pon agua a hervir en una olla. Después echa
+      la pasta. Después corta el ajo y los tomates. Calienta el aceite en una sartén y añade el ajo y los tomates.
+      Al final mezcla todo y prueba la salsa.'
+    codes:
+    - PER
+    - REG
+    - ORT
+  srs:
+  - p: Schneid die Zwiebel. → ?
+    a:
+    - corta la cebolla
+    code: PER
+  - p: Setzen Sie sich bitte. → ?
+    a:
+    - siéntese, por favor
+    - siéntese por favor
+    code: REG
+    accent: siéntese, por favor
+  - p: Komm her! → ?
+    a:
+    - ¡ven aquí!
+    - ven aquí
+    code: PER
+    accent: ¡ven aquí!
+  - p: Deck den Tisch. → ?
+    a:
+    - pon la mesa
+    code: PER
+  - vars:
+    - - ___ el agua. (tú, calentar)
+      - calienta
+    - - ___ la boca. (usted, abrir)
+      - abra
+    - - ___ aquí. (tú, venir)
+      - ven
+    - - ___ mucha agua. (usted, beber)
+      - beba
+    code: PER
+  fast:
+  - - tú, cortar → ?
+    - - corta
+      - corte
+    - 0
+  - - usted, cortar → ?
+    - - corta
+      - corte
+    - 1
+  - - tú, hacer → ?
+    - - haz
+      - hace
+    - 0
+  - - usted, beber → ?
+    - - beba
+      - bebe
+    - 0
+  names:
+  - Gazpacho

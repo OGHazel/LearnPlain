@@ -118,7 +118,7 @@ scenarios:
     role:
       - say: "Atención al cliente, ¿en qué puedo ayudarle? | Kundenservice, wie kann ich helfen?"
       - type: Sag, dass du einen Unfall hattest und ihn melden möchtest.
-        acc: ["accidente"]
+        acc: ["accidente", "parte|declarar|denunciar|comunicar\\w*|informar"]
         model: He tenido un accidente y quiero dar el parte.
         hint: einen Unfall haben = tener un accidente
       - say: "¿Cómo ocurrió? | Wie ist es passiert?"

@@ -92,7 +92,7 @@ scenarios:
     test:
       - say: "¿Vienes a cenar el jueves? | Kommst du am Donnerstag zum Abendessen?"
       - type: Sag ab, du bist gerade erst von einer Reise zurück und müde.
-        acc: ["cansad\\w*"]
+        acc: ["acabo de", "cansad\\w*"]
         model: Lo siento, acabo de volver de viaje y estoy muy cansado.
       - say: "¿Y la semana que viene? | Und nächste Woche?"
       - type: Sag zu und frag nach der Uhrzeit.
@@ -190,7 +190,7 @@ scenarios:
           - "der Monatsbeitrag | 600 durch 12 sind 50 Euro im Monat. | LEX"
           - "beide gleich | 60 Euro gegen 50 Euro im Monat. | LEX"
       - type: Sag, dass der Jahresbeitrag günstiger ist und du ihn nimmst.
-        acc: ["anual"]
+        acc: ["anual", "barat\\w*|economic\\w*"]
         model: La anual es más barata. Quiero la anual.
         hint: más barata = günstiger
       - say: "Perfecto. Tienes que traer el carné y una foto. | Perfekt. Du musst den Ausweis und ein Foto mitbringen."

@@ -234,6 +234,58 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Un viaje que salió mal",
+      "text": "El verano pasado, Jorge y su novia alquilaron un coche en Sevilla para recorrer Andalucía. El segundo día, en una carretera de montaña, pincharon una rueda. Jorge nunca había cambiado una rueda y además la rueda de repuesto estaba vacía. Llamaron a la asistencia de la empresa de alquiler, pero la grúa tardó tres horas. Cuando por fin llegaron al taller, el mecánico ya había cerrado. Al final pasaron la noche en un pueblo pequeño. «Fue el mejor error del viaje», dice Jorge ahora. Aquella noche cenaron en el único bar del pueblo. El dueño les contó la historia del lugar y les recomendó una ruta por la montaña que no aparecía en ninguna guía. Al día siguiente el mecánico arregló la rueda en media hora. Jorge todavía no había aprendido a cambiar una rueda, pero desde entonces siempre comprueba la rueda de repuesto antes de salir.",
+      "gloss": {
+       "recorrer": "durchreisen",
+       "de repuesto": "Ersatz-",
+       "vacía": "leer",
+       "asistencia": "Pannendienst",
+       "grúa": "Abschleppwagen",
+       "segundo": "zweiter",
+       "único": "einzig",
+       "dueño": "Besitzer",
+       "guía": "Reiseführer",
+       "error": "Fehler",
+       "herramientas": "Werkzeug",
+       "al día siguiente": "am nächsten Tag",
+       "aparecía": "erschien"
+      },
+      "q": [
+       {
+        "q": "¿Qué pasó el segundo día?",
+        "o": [
+         "Pincharon una rueda.",
+         "Perdieron el vuelo.",
+         "Tuvieron un accidente."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Por qué no pudieron cambiar la rueda?",
+        "o": [
+         "La rueda de repuesto estaba vacía.",
+         "No tenían herramientas.",
+         "Llovía mucho."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué había pasado cuando llegaron al taller?",
+        "o": [
+         "El mecánico ya había cerrado.",
+         "Ya habían arreglado el coche.",
+         "La grúa se había ido."
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -472,6 +524,54 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Qué hacer en caso de accidente en el extranjero",
+      "text": "Si sufre un accidente o se pone enfermo durante el viaje, llame primero al teléfono de asistencia de su seguro, disponible las 24 horas. Ellos le dirán a qué hospital o centro médico puede ir. En urgencias, presente su tarjeta sanitaria europea y la póliza del seguro de viaje. Guarde todos los informes médicos y las facturas de la farmacia: los necesitará para el reembolso. Si ingresa en el hospital, avise al seguro en un plazo de 48 horas. Muchas personas viajan sin seguro porque piensan que no les va a pasar nada. Sin embargo, una noche en un hospital privado puede costar más de mil euros. Antes de viajar, lea bien su póliza: algunas no cubren los deportes de riesgo, como el esquí o el submarinismo, y otras solo pagan hasta una cantidad máxima.",
+      "gloss": {
+       "sufre": "erleidet",
+       "europea": "europäisch",
+       "centro médico": "Arztpraxis",
+       "privado": "privat",
+       "riesgo": "Risiko",
+       "esquí": "Skifahren",
+       "submarinismo": "Tauchen",
+       "cantidad máxima": "Höchstbetrag",
+       "asistencia": "Hilfe(dienst)"
+      },
+      "q": [
+       {
+        "q": "¿A quién hay que llamar primero?",
+        "o": [
+         "a la asistencia del seguro",
+         "a la policía",
+         "a la embajada"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Para qué se necesitan las facturas?",
+        "o": [
+         "para el reembolso",
+         "para entrar en urgencias",
+         "para la denuncia"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuándo hay que avisar si se ingresa en el hospital?",
+        "o": [
+         "en 48 horas",
+         "al volver a casa",
+         "en una semana"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -704,12 +804,57 @@
        "you": "type",
        "q": "Sag, dass du dich verspätest und um fünf kommst.",
        "acc": [
-        "(?<!\\w)(?:tarde|cinco)(?!\\w)"
+        "(?<!\\w)(?:tarde|retraso)(?!\\w)",
+        "(?<!\\w)(?:cinco|5)(?!\\w)"
        ],
        "model": "Que llego tarde, a las cinco.",
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Mensajes en el buzón de voz",
+      "text": "Mensaje 1: «Hola, Álvaro, soy Inés. Te he llamado dos veces pero no se oye bien. Llámame cuando puedas, es sobre la cena del viernes». Mensaje 2: «Buenas tardes, le llamo de la clínica dental. Su cita del martes se ha cancelado porque la doctora está de baja. Por favor, devuélvanos la llamada para darle otra cita». Mensaje 3: «Álvaro, soy otra vez Inés. Ya no hace falta que me llames: Marcos me ha dado el recado. ¡Nos vemos el viernes!» Álvaro escucha los mensajes por la noche. Primero llama a la clínica, pero ya está cerrada, así que les deja un mensaje en el buzón de voz con su número de teléfono. Después escribe a Inés para confirmar la cena: «Perfecto, el viernes a las nueve. ¿Llevo el postre?». Ella le contesta enseguida con un emoticono de una tarta.",
+      "gloss": {
+       "clínica dental": "Zahnklinik",
+       "no hace falta": "es ist nicht nötig",
+       "emoticono": "Emoji",
+       "tarta": "Kuchen",
+       "dentista": "Zahnarzt"
+      },
+      "q": [
+       {
+        "q": "¿Por qué llama Inés la primera vez?",
+        "o": [
+         "por la cena del viernes",
+         "por la cita del dentista",
+         "porque está de baja"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Por qué se ha cancelado la cita?",
+        "o": [
+         "La doctora está de baja.",
+         "Álvaro no contestó.",
+         "La clínica está cerrada."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Por qué ya no tiene que llamar a Inés?",
+        "o": [
+         "Marcos le dio el recado.",
+         "La cena se canceló.",
+         "Ella le escribió un correo."
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

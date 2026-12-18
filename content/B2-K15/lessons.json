@@ -1,0 +1,1375 @@
+{
+ "cl": "B2-K15",
+ "lessons": [
+  {
+   "id": "L30",
+   "block": 0,
+   "title": "Habrá terminado, habría ayudado: Vollendetes in Zukunft und Möglichkeit",
+   "emoji": "🧭",
+   "can": "Ich kann sagen, was bis zu einem Zeitpunkt erledigt sein wird, und vermuten oder bedauern, was gewesen wäre.",
+   "parrot": [
+    "Para el viernes habré terminado el informe. | Bis Freitag werde ich den Bericht fertig haben.",
+    "Habrá perdido el autobús. | Er wird wohl den Bus verpasst haben.",
+    "Yo habría votado en contra. | Ich hätte dagegen gestimmt."
+   ],
+   "merk": {
+    "f": "habré / habrás / habrá … + Partizip (bis dann erledigt, Vermutung) · habría / habrías … + Partizip (wäre gewesen)",
+    "b": "Futuro perfecto schaut von einem Punkt in der Zukunft zurück. Condicional compuesto schaut auf eine Vergangenheit, die nicht stattfand."
+   },
+   "words": [
+    "habra_terminado",
+    "habria_ayudado",
+    "habrian_votado",
+    "futuro_perfecto_hint",
+    "asamblea",
+    "votacion",
+    "a_favor",
+    "en_contra",
+    "abstencion",
+    "abstenerse",
+    "minoria",
+    "unanime",
+    "aprobar_propuesta",
+    "concejal",
+    "pleno",
+    "obra_publica",
+    "zona_verde",
+    "peatonal",
+    "participacion",
+    "debate",
+    "turno_de_palabra",
+    "objecion",
+    "subvencion",
+    "recorte",
+    "recoger_firmas",
+    "campana",
+    "candidato_politico",
+    "en_definitiva",
+    "en_cualquier_caso",
+    "de_todos_modos",
+    "mientras_tanto"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Futuro perfecto"
+      ],
+      [
+       "",
+       " = "
+      ],
+      [
+       "i",
+       "habré, habrás, habrá, habremos, habréis, habrán"
+      ],
+      [
+       "",
+       " + Partizip. "
+      ],
+      [
+       "b",
+       "Condicional compuesto"
+      ],
+      [
+       "",
+       " = "
+      ],
+      [
+       "i",
+       "habría, habrías, habría, habríamos, habríais, habrían"
+      ],
+      [
+       "",
+       " + Partizip."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Form"
+       ]
+      ],
+      [
+       [
+        "",
+        "Wofür?"
+       ]
+      ],
+      [
+       [
+        "",
+        "Beispiel"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "Futuro perfecto"
+        ]
+       ],
+       [
+        [
+         "",
+         "bis zu einem Zeitpunkt erledigt"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Para junio habremos terminado"
+        ],
+        [
+         "",
+         " la obra."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Futuro perfecto"
+        ]
+       ],
+       [
+        [
+         "",
+         "Vermutung über Vergangenes (eben/heute)"
+        ]
+       ],
+       [
+        [
+         "",
+         "No contesta: "
+        ],
+        [
+         "b",
+         "habrá salido"
+        ],
+        [
+         "",
+         "."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Condicional compuesto"
+        ]
+       ],
+       [
+        [
+         "",
+         "was gewesen wäre (irreal)"
+        ]
+       ],
+       [
+        [
+         "",
+         "Yo "
+        ],
+        [
+         "b",
+         "habría votado"
+        ],
+        [
+         "",
+         " en contra."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Condicional compuesto"
+        ]
+       ],
+       [
+        [
+         "",
+         "Vermutung über damals"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Habrían sido"
+        ],
+        [
+         "",
+         " las diez cuando llegó."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Condicional compuesto"
+        ]
+       ],
+       [
+        [
+         "",
+         "Zukunft in der Vergangenheit"
+        ]
+       ],
+       [
+        [
+         "",
+         "Dijo que para el lunes "
+        ],
+        [
+         "b",
+         "habría terminado"
+        ],
+        [
+         "",
+         "."
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Vermutungs-Treppe:"
+      ],
+      [
+       "",
+       " jetzt → "
+      ],
+      [
+       "i",
+       "estará en casa"
+      ],
+      [
+       "",
+       " · eben / heute → "
+      ],
+      [
+       "i",
+       "habrá salido"
+      ],
+      [
+       "",
+       " · damals → "
+      ],
+      [
+       "i",
+       "estaría / habría salido"
+      ],
+      [
+       "",
+       "."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " „Er "
+      ],
+      [
+       "i",
+       "wird"
+      ],
+      [
+       "",
+       " den Bus "
+      ],
+      [
+       "i",
+       "verpasst haben"
+      ],
+      [
+       "",
+       "“ klingt im Deutschen umständlich, im Spanischen ist "
+      ],
+      [
+       "b",
+       "*habrá perdido"
+      ],
+      [
+       "",
+       " el autobús"
+      ],
+      [
+       "i",
+       " die normale Art zu vermuten. Und „ich "
+      ],
+      [
+       "",
+       "hätte"
+      ],
+      [
+       "i",
+       " … "
+      ],
+      [
+       "",
+       "gestimmt"
+      ],
+      [
+       "i",
+       "“ heißt "
+      ],
+      [
+       "b",
+       "habría votado"
+      ],
+      [
+       "i",
+       " – nicht "
+      ],
+      [
+       "",
+       "hubiera votado* im Hauptsatz (das hört man umgangssprachlich, gilt aber als weniger formell)."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "La asamblea empieza a las siete. Para entonces el concejal ya habrá leído las objeciones de los vecinos. Yo habría preferido una votación online, pero en cualquier caso iré. ¿Dónde está Pepa? Habrá olvidado la hora.",
+    "targets": [
+     "habrá",
+     "leído",
+     "habría",
+     "preferido",
+     "olvidado"
+    ],
+    "q": {
+     "q": "Was drückt „habrá olvidado“ aus?",
+     "o": [
+      "eine Vermutung",
+      "einen Plan",
+      "eine Tatsache"
+     ],
+     "a": 0,
+     "why": "Futuro perfecto = Vermutung über eben Geschehenes."
+    }
+   },
+   "choice": [
+    {
+     "s": "Para el lunes ___ las firmas.",
+     "q": "Welche Form passt? (nosotros)",
+     "o": [
+      "habremos recogido",
+      "habíamos recogido",
+      "hemos recogido"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "bis zu einem Zeitpunkt in der Zukunft → habremos + Partizip."
+    },
+    {
+     "s": "Pepa no ha venido. Se habrá olvidado.",
+     "q": "Was bedeutet der zweite Satz?",
+     "o": [
+      "Sie hat es wohl vergessen.",
+      "Sie wird es vergessen.",
+      "Sie hatte es vergessen."
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "Futuro perfecto = Vermutung."
+    },
+    {
+     "s": "Yo, en tu lugar, habría votado a favor.",
+     "q": "Hat die Person abgestimmt?",
+     "o": [
+      "nein, sie sagt, was sie getan hätte",
+      "ja, dafür",
+      "ja, dagegen"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "habría + Partizip = hätte."
+    },
+    {
+     "s": "Si hubiéramos tenido la subvención, ___ el parque.",
+     "q": "Welche Form passt?",
+     "o": [
+      "habríamos reformado",
+      "habremos reformado"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "verpasste Bedingung → habríamos."
+    },
+    {
+     "s": "El concejal dijo que para junio ___ terminado la obra.",
+     "q": "Welche Form passt?",
+     "o": [
+      "habrían",
+      "habrán"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "dijo → Zukunft in der Vergangenheit: habrían terminado."
+    }
+   ],
+   "type": [
+    {
+     "s": "Para mañana ___ terminado el informe. (yo)",
+     "h": "haber, Futuro",
+     "a": [
+      "habré"
+     ],
+     "code": "PER",
+     "rule": "yo → habré.",
+     "accent": "habré"
+    },
+    {
+     "s": "Mis padres ___ llegado ya. (Vermutung)",
+     "h": "haber, Futuro",
+     "a": [
+      "habrán"
+     ],
+     "code": "PER",
+     "rule": "ellos → habrán.",
+     "accent": "habrán"
+    },
+    {
+     "s": "Nosotros ___ votado en contra. (irreal)",
+     "h": "haber, Condicional",
+     "a": [
+      "habríamos"
+     ],
+     "code": "PER",
+     "rule": "nosotros → habríamos.",
+     "accent": "habríamos"
+    },
+    {
+     "s": "¿Tú qué ___ hecho? (irreal)",
+     "h": "haber, Condicional",
+     "a": [
+      "habrías"
+     ],
+     "code": "PER",
+     "rule": "tú → habrías.",
+     "accent": "habrías"
+    },
+    {
+     "s": "Para 2030 la ciudad habrá ___ más zonas verdes. (crear)",
+     "h": "Partizip",
+     "a": [
+      "creado"
+     ],
+     "code": "PER",
+     "rule": "-ar → -ado."
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Si lo hubiera sabido, ___ ido a la asamblea.",
+     "o": [
+      "habría",
+      "habré"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "irreal → habría."
+    },
+    {
+     "s": "Seguramente ya ___ empezado el debate.",
+     "o": [
+      "habrá",
+      "habría"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "Vermutung jetzt → habrá."
+    },
+    {
+     "s": "El concejal dijo que ___ más zonas verdes.",
+     "o": [
+      "habría",
+      "habrá"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "dijo → Condicional."
+    },
+    {
+     "s": "Es posible que la propuesta ya ___ aprobada.",
+     "o": [
+      "haya sido",
+      "ha sido"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "es posible que → Subjuntivo."
+    },
+    {
+     "s": "La votación fue ___.",
+     "o": [
+      "unánime",
+      "unánima"
+     ],
+     "a": 0,
+     "code": "GEN",
+     "why": "unánime ist für beide Geschlechter gleich."
+    }
+   ],
+   "read": {
+    "title": "Antes del pleno",
+    "text": "Mañana a las diez se vota en el pleno la peatonalización del centro. Para entonces los vecinos habrán recogido más de dos mil firmas a favor. El concejal de urbanismo ha dicho que, si hubiera tenido más presupuesto, habría propuesto también un parque infantil. La oposición se abstendrá. En cualquier caso, para el verano la obra habrá empezado.",
+    "q": [
+     {
+      "q": "¿Qué se vota mañana?",
+      "o": [
+       "la peatonalización del centro",
+       "un parque infantil",
+       "el presupuesto"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué habría propuesto el concejal con más presupuesto?",
+      "o": [
+       "un parque infantil",
+       "una zona peatonal",
+       "más firmas"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué pasará para el verano?",
+      "o": [
+       "La obra habrá empezado.",
+       "La obra habrá terminado.",
+       "Habrá otra votación."
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "In deiner Stadt wurde über ein Projekt abgestimmt (Park, Radweg, Fußgängerzone). Schreib 5–6 Sätze: was bis zu einem Datum erledigt sein wird, eine Vermutung und was du anders gemacht hättest.",
+    "minSent": 5,
+    "req": [
+     {
+      "label": "Futuro perfecto",
+      "re": "\\bhabr(é|ás|á|emos|éis|án) \\w+(ado|ido|cho|sto|to)\\b",
+      "min": 2
+     },
+     {
+      "label": "Condicional compuesto",
+      "re": "\\bhabr[ií](a|as|amos|ais|an) \\w+(ado|ido|cho|sto|to)\\b"
+     }
+    ],
+    "model": "El ayuntamiento ha aprobado un carril bici nuevo. Para el verano habrán terminado la obra. Para entonces yo habré vendido mi coche. Muchos vecinos habrán votado a favor. Yo habría preferido una zona verde, pero en cualquier caso es una buena noticia.",
+    "codes": [
+     "TEM",
+     "PER",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Bis Freitag werde ich fertig sein. → ?",
+     "a": [
+      "para el viernes habré terminado"
+     ],
+     "code": "TEM"
+    },
+    {
+     "p": "Er wird den Bus wohl verpasst haben. → ?",
+     "a": [
+      "habrá perdido el autobús"
+     ],
+     "code": "TEM"
+    },
+    {
+     "p": "Ich hätte dagegen gestimmt. → ?",
+     "a": [
+      "habría votado en contra",
+      "yo habría votado en contra"
+     ],
+     "code": "TEM"
+    },
+    {
+     "p": "Was hättest du gemacht? → ?",
+     "a": [
+      "¿qué habrías hecho?",
+      "¿tú qué habrías hecho?"
+     ],
+     "code": "TEM",
+     "accent": "¿qué habrías hecho?"
+    },
+    {
+     "vars": [
+      [
+       "Para junio ___ terminado. (nosotros)",
+       "habremos"
+      ],
+      [
+       "Yo ___ ido. (irreal)",
+       "habría"
+      ],
+      [
+       "Ya ___ salido. (ellos, Vermutung)",
+       "habrán"
+      ],
+      [
+       "¿Qué ___ hecho tú? (irreal)",
+       "habrías"
+      ]
+     ],
+     "code": "PER"
+    }
+   ],
+   "fast": [
+    [
+     "Bis morgen fertig: ___ terminado",
+     [
+      "habré",
+      "habría"
+     ],
+     0
+    ],
+    [
+     "irreal: yo ___ votado",
+     [
+      "habría",
+      "habré"
+     ],
+     0
+    ],
+    [
+     "Vermutung: ___ salido",
+     [
+      "habrá",
+      "habría"
+     ],
+     0
+    ],
+    [
+     "nosotros, irreal → ?",
+     [
+      "habríamos",
+      "habremos"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Pepa"
+   ],
+   "cluster": "B2-K15"
+  },
+  {
+   "id": "L31",
+   "block": 1,
+   "title": "Fue aprobada, se vende: Passiv und unpersönliches se",
+   "emoji": "📢",
+   "can": "Ich kann Nachrichten, Anleitungen und Regeln verstehen und formulieren, ohne zu sagen, wer handelt.",
+   "parrot": [
+    "La ley fue aprobada por el pleno. | Das Gesetz wurde vom Stadtrat verabschiedet.",
+    "Se venden pisos en esta calle. | In dieser Straße werden Wohnungen verkauft.",
+    "Aquí se habla español. | Hier spricht man Spanisch."
+   ],
+   "merk": {
+    "f": "ser + Partizip (+ por) = Vorgangspassiv · se + 3. Person = man / es wird · Verb richtet sich nach dem Ding: se vende / se venden",
+    "b": "Spanisch liebt ‚se‘: Se dice, se cree, se prohíbe – das Passiv mit ser klingt nach Zeitung."
+   },
+   "words": [
+    "fue_aprobado",
+    "sera_aprobado",
+    "se_cree_que",
+    "se_espera_que",
+    "se_necesita",
+    "se_prohibe",
+    "se_permite",
+    "soporte_tecnico",
+    "averiado",
+    "fallo",
+    "problema_tecnico",
+    "bloquearse",
+    "reiniciar",
+    "actualizacion",
+    "desinstalar",
+    "carpeta",
+    "copia_de_seguridad",
+    "recuperar_datos",
+    "iniciar_sesion",
+    "configuracion",
+    "configurar",
+    "mensaje_de_error",
+    "incidencia",
+    "serie",
+    "estreno",
+    "estrenar",
+    "guion",
+    "novela",
+    "autor",
+    "escritor",
+    "resena",
+    "publico_k15",
+    "emitir",
+    "citar",
+    "frecuentemente"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Vorgangspassiv:"
+      ],
+      [
+       "",
+       " "
+      ],
+      [
+       "i",
+       "ser"
+      ],
+      [
+       "",
+       " + Partizip, angeglichen an das Subjekt, Handelnder mit "
+      ],
+      [
+       "i",
+       "por"
+      ],
+      [
+       "",
+       "."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Zeit"
+       ]
+      ],
+      [
+       [
+        "",
+        "Beispiel"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "Präsens"
+        ]
+       ],
+       [
+        [
+         "",
+         "La serie "
+        ],
+        [
+         "b",
+         "es vista"
+        ],
+        [
+         "",
+         " por millones de personas."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Indefinido"
+        ]
+       ],
+       [
+        [
+         "",
+         "La ley "
+        ],
+        [
+         "b",
+         "fue aprobada"
+        ],
+        [
+         "",
+         " por el pleno."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Futuro"
+        ]
+       ],
+       [
+        [
+         "",
+         "El estreno "
+        ],
+        [
+         "b",
+         "será emitido"
+        ],
+        [
+         "",
+         " en directo."
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Zustandspassiv:"
+      ],
+      [
+       "",
+       " "
+      ],
+      [
+       "i",
+       "estar"
+      ],
+      [
+       "",
+       " + Partizip – das Ergebnis: "
+      ],
+      [
+       "i",
+       "La tienda "
+      ],
+      [
+       "i",
+       "está cerrada"
+      ],
+      [
+       "i",
+       "."
+      ],
+      [
+       "",
+       " (nicht: wird geschlossen)"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Pasiva refleja (se + Verb):"
+      ],
+      [
+       "",
+       " viel häufiger als "
+      ],
+      [
+       "i",
+       "ser"
+      ],
+      [
+       "",
+       " + Partizip, vor allem ohne Handelnden. "
+      ],
+      [
+       "i",
+       "Se "
+      ],
+      [
+       "i",
+       "vende"
+      ],
+      [
+       "i",
+       " piso."
+      ],
+      [
+       "",
+       " · "
+      ],
+      [
+       "i",
+       "Se "
+      ],
+      [
+       "i",
+       "venden"
+      ],
+      [
+       "i",
+       " pisos."
+      ],
+      [
+       "",
+       " – das Verb richtet sich nach dem Ding (Singular / Plural)."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Unpersönliches se:"
+      ],
+      [
+       "",
+       " „man“ – immer Singular: "
+      ],
+      [
+       "b",
+       "*Se vive"
+      ],
+      [
+       "",
+       " bien aquí."
+      ],
+      [
+       "i",
+       " · "
+      ],
+      [
+       "b",
+       "Se dice"
+      ],
+      [
+       "",
+       " que…"
+      ],
+      [
+       "i",
+       " · "
+      ],
+      [
+       "b",
+       "Se prohíbe"
+      ],
+      [
+       "",
+       " fumar.*"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Deutsch nimmt für fast alles „werden“: „Das Gesetz "
+      ],
+      [
+       "i",
+       "wurde"
+      ],
+      [
+       "",
+       " verabschiedet“, „Hier "
+      ],
+      [
+       "i",
+       "wird"
+      ],
+      [
+       "",
+       " Spanisch gesprochen“. Spanisch nimmt "
+      ],
+      [
+       "i",
+       "ser"
+      ],
+      [
+       "",
+       " + Partizip nur im formellen Bericht. Im Alltag: "
+      ],
+      [
+       "b",
+       "*Se"
+      ],
+      [
+       "",
+       " habla español"
+      ],
+      [
+       "i",
+       ", "
+      ],
+      [
+       "b",
+       "se"
+      ],
+      [
+       "",
+       " necesita camarero"
+      ],
+      [
+       "i",
+       ". Und Vorsicht: "
+      ],
+      [
+       "",
+       "Se venden* (Plural), wenn das Ding Plural ist."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Se cree que la nueva serie será estrenada en marzo. El guion fue escrito por una autora de Valencia. Mientras tanto, en la plataforma se pueden ver los primeros minutos. Se espera mucho éxito.",
+    "targets": [
+     "se",
+     "estrenada",
+     "escrito",
+     "pueden",
+     "espera"
+    ],
+    "q": {
+     "q": "Wer hat das Drehbuch geschrieben?",
+     "o": [
+      "eine Autorin aus Valencia",
+      "die Plattform",
+      "man weiß es nicht"
+     ],
+     "a": 0,
+     "why": "fue escrito por una autora = wurde von einer Autorin geschrieben."
+    }
+   },
+   "choice": [
+    {
+     "s": "La novela fue escrita por una mujer.",
+     "q": "Was heißt das?",
+     "o": [
+      "Der Roman wurde von einer Frau geschrieben.",
+      "Der Roman ist für eine Frau.",
+      "Eine Frau schreibt einen Roman."
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "fue escrita = wurde geschrieben."
+    },
+    {
+     "s": "Se ___ pisos.",
+     "q": "Welche Form passt?",
+     "o": [
+      "venden",
+      "vende"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "pisos = Plural → venden."
+    },
+    {
+     "s": "Aquí se ___ muy bien.",
+     "q": "Welche Form passt?",
+     "o": [
+      "vive",
+      "viven"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "unpersönlich → immer Singular."
+    },
+    {
+     "s": "La tienda ___ cerrada desde ayer.",
+     "q": "Welche Form passt?",
+     "o": [
+      "está",
+      "es"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "Zustand (Ergebnis) → estar."
+    },
+    {
+     "s": "Se prohíbe fumar.",
+     "q": "Was heißt das?",
+     "o": [
+      "Rauchen verboten.",
+      "Man darf rauchen.",
+      "Er verbietet das Rauchen."
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "se prohíbe = es ist verboten."
+    }
+   ],
+   "type": [
+    {
+     "s": "Las propuestas ___ aprobadas ayer.",
+     "h": "ser, Indefinido",
+     "a": [
+      "fueron"
+     ],
+     "code": "PER",
+     "rule": "ellas → fueron."
+    },
+    {
+     "s": "La reseña fue ___ por un crítico famoso. (escribir)",
+     "h": "Partizip, fem.",
+     "a": [
+      "escrita"
+     ],
+     "code": "GEN",
+     "rule": "la reseña → escrita."
+    },
+    {
+     "s": "Se ___ técnico con experiencia. (necesitar)",
+     "h": "se + Verb",
+     "a": [
+      "necesita"
+     ],
+     "code": "PER",
+     "rule": "ein Techniker → Singular."
+    },
+    {
+     "s": "Se ___ copias de seguridad cada día. (hacer)",
+     "h": "se + Verb",
+     "a": [
+      "hacen"
+     ],
+     "code": "PER",
+     "rule": "copias = Plural → hacen."
+    },
+    {
+     "s": "El problema técnico ___ resuelto. (Zustand)",
+     "h": "estar oder ser?",
+     "a": [
+      "está"
+     ],
+     "code": "SE",
+     "rule": "Ergebnis → estar.",
+     "accent": "está"
+    }
+   ],
+   "mixed": [
+    {
+     "s": "El estreno ___ emitido en directo mañana.",
+     "o": [
+      "será",
+      "estará"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "Vorgang in der Zukunft → será."
+    },
+    {
+     "s": "Se ___ que la actualización llegue pronto.",
+     "o": [
+      "espera",
+      "esperan"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "unpersönlich → Singular."
+    },
+    {
+     "s": "Se ___ los datos en la carpeta.",
+     "o": [
+      "guardan",
+      "guarda"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "los datos → Plural."
+    },
+    {
+     "s": "Si hubiera hecho una copia, no ___ los datos.",
+     "o": [
+      "habría perdido",
+      "perdería"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "verpasst → habría + Partizip."
+    },
+    {
+     "s": "Le pedí al técnico que ___ el portátil.",
+     "o": [
+      "revisara",
+      "revise"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "pedí → Subj. imperfecto."
+    }
+   ],
+   "read": {
+    "title": "Incidencia resuelta",
+    "text": "Estimado cliente: su incidencia fue registrada el 12 de mayo. El portátil fue revisado por nuestro soporte técnico y se detectó un fallo en la última actualización. Se desinstaló la actualización y se recuperaron todos los datos. Actualmente el equipo está reparado. Se recomienda hacer copias de seguridad frecuentemente. Atentamente, Servicio técnico",
+    "q": [
+     {
+      "q": "¿Quién revisó el portátil?",
+      "o": [
+       "el soporte técnico",
+       "el cliente",
+       "una tienda"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué causaba el fallo?",
+      "o": [
+       "la última actualización",
+       "la batería",
+       "un virus"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué se recomienda?",
+      "o": [
+       "hacer copias de seguridad frecuentemente",
+       "comprar otro portátil",
+       "no actualizar nunca"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Schreib eine kurze Meldung (6 Sätze) für die Nachbarschafts-App: Was wurde beschlossen, was wird gemacht, was ist verboten oder erlaubt? Mindestens zweimal ser + Partizip und dreimal se.",
+    "minSent": 6,
+    "req": [
+     {
+      "label": "ser + Partizip",
+      "re": "\\b(fue|fueron|será|serán|es|son) \\w+(ado|ada|ados|adas|ido|ida|idos|idas|to|ta|tos|tas|cho|cha)\\b",
+      "min": 2
+     },
+     {
+      "label": "se + Verb",
+      "re": "\\bse \\w+\\b",
+      "min": 3
+     }
+    ],
+    "model": "Ayer fue aprobada la nueva ordenanza del barrio. Las obras serán terminadas en junio. Se van a crear nuevas zonas verdes. Se prohíbe aparcar en la plaza. Se permiten las bicis en la zona peatonal. Se espera que el barrio sea más tranquilo.",
+    "codes": [
+     "PER",
+     "GEN",
+     "SE",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Das Gesetz wurde verabschiedet. → ?",
+     "a": [
+      "la ley fue aprobada"
+     ],
+     "code": "GEN"
+    },
+    {
+     "p": "Wohnungen zu verkaufen. → ?",
+     "a": [
+      "se venden pisos"
+     ],
+     "code": "PER"
+    },
+    {
+     "p": "Hier spricht man Spanisch. → ?",
+     "a": [
+      "aquí se habla español"
+     ],
+     "code": "PER"
+    },
+    {
+     "p": "Man glaubt, dass … → ?",
+     "a": [
+      "se cree que"
+     ],
+     "code": "LEX"
+    },
+    {
+     "vars": [
+      [
+       "La serie ___ estrenada ayer. (ser)",
+       "fue"
+      ],
+      [
+       "Se ___ camarero. (necesitar)",
+       "necesita"
+      ],
+      [
+       "Se ___ libros usados. (vender)",
+       "venden"
+      ],
+      [
+       "La puerta ___ cerrada. (Zustand)",
+       "está"
+      ]
+     ],
+     "code": "PER"
+    }
+   ],
+   "fast": [
+    [
+     "Se ___ pisos.",
+     [
+      "venden",
+      "vende"
+     ],
+     0
+    ],
+    [
+     "Aquí se ___ bien.",
+     [
+      "come",
+      "comen"
+     ],
+     0
+    ],
+    [
+     "La ley fue ___",
+     [
+      "aprobada",
+      "aprobado"
+     ],
+     0
+    ],
+    [
+     "Zustand: la tienda ___ cerrada",
+     [
+      "está",
+      "es"
+     ],
+     0
+    ]
+   ],
+   "cluster": "B2-K15"
+  }
+ ]
+}

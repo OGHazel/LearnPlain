@@ -58,7 +58,7 @@
   },
   {
    "id": "A1-K1-S2-lesen", "scen": 2, "kind": "read", "genre": "Getränkekarte", "title": "Café Mercat – Carta",
-   "es": "Café Mercat – Carta\nCafé solo: 1,20 €\nCortado: 1,40 €\nCafé con leche: 1,50 €\nTé: 1,50 €\nAgua: 1,00 € · Agua con gas: 1,20 €\nZumo de naranja: 2,80 €\nCaña: 2,00 € · Vino tinto o blanco: 2,50 €\nTostada con tomate: 2,20 €\nCruasán: 1,60 €\nBocadillo de tortilla: 3,50 €\nCafé para llevar: + 0,20 €. ¡Puedes pagar con tarjeta!",
+   "es": "Café solo: 1,20 €\nCortado: 1,40 €\nCafé con leche: 1,50 €\nTé: 1,50 €\nAgua: 1,00 € · Agua con gas: 1,20 €\nZumo de naranja: 2,80 €\nCaña: 2,00 € · Vino tinto o blanco: 2,50 €\nTostada con tomate: 2,20 €\nCruasán: 1,60 €\nBocadillo de tortilla: 3,50 €\nCafé para llevar: + 0,20 €. ¡Puedes pagar con tarjeta!",
    "de": "Café Mercat – Karte. Espresso 1,20 €; Cortado 1,40 €; Milchkaffee 1,50 €; Tee 1,50 €; Wasser 1,00 €, mit Kohlensäure 1,20 €; Orangensaft 2,80 €; kleines Bier 2,00 €; Rot- oder Weißwein 2,50 €; Toast mit Tomate 2,20 €; Croissant 1,60 €; Tortilla-Brötchen 3,50 €. Kaffee zum Mitnehmen: + 0,20 €. Du kannst mit Karte zahlen!",
    "questions": [
     {"q": "¿Cuánto cuesta un cortado?", "qde": "Wie viel kostet ein Cortado?", "o": ["1,20 €", "1,40 €", "1,50 €"], "a": 1},

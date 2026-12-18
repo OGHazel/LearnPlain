@@ -1,1 +1,173 @@
-{"names": ["Jonas","Ana","Pablo","Lucía","Valencia","Mercat","Madrid","Berlín","Hamburgo","García","Max"], "texts": []}
+{
+  "names": [
+    "Jonas",
+    "Ana",
+    "Pablo",
+    "Lucía",
+    "Valencia",
+    "Mercat",
+    "Madrid",
+    "Berlín",
+    "Hamburgo",
+    "García",
+    "Max",
+    "NIE",
+    "Pons",
+    "Marta",
+    "Gil",
+    "Jaime",
+    "B1"
+  ],
+  "texts": [
+    {
+      "id": "B1-K9-S27-lesen",
+      "scen": 27,
+      "kind": "read",
+      "genre": "Behördeninfo",
+      "title": "Cómo empadronarse en Valencia",
+      "es": "Para empadronarse en Valencia hay que pedir cita previa en la sede electrónica del ayuntamiento o por teléfono. El día de la cita tendrá que presentar el formulario de solicitud, su pasaporte o NIE y el contrato de alquiler original con una copia. Si vive en casa de otra persona, necesitará también una autorización firmada por el propietario. El trámite es gratuito. Normalmente recibirá el certificado el mismo día. Le recomendamos llegar con diez minutos de antelación, porque las citas son puntuales. Muchas personas no saben que el empadronamiento es obligatorio para todos los que viven en la ciudad, también para los extranjeros. Sin el certificado no podrá inscribirse en el centro de salud ni matricular a sus hijos en el colegio. Además, lo necesitará para muchos otros trámites, por ejemplo para renovar el permiso de residencia. Si cambia de piso dentro de la ciudad, tiene que comunicarlo en un plazo de tres meses.",
+      "de": "Um sich in Valencia anzumelden, muss man online im Bürgerportal des Rathauses oder telefonisch einen Termin vereinbaren. Am Termin müssen Sie das Antragsformular, Ihren Pass oder Ihre NIE und den Original-Mietvertrag mit Kopie vorlegen. Wenn Sie bei jemand anderem wohnen, brauchen Sie auch eine vom Eigentümer unterschriebene Genehmigung. Das Verfahren ist kostenlos. Meist erhalten Sie die Bescheinigung am selben Tag. Wir empfehlen, zehn Minuten früher zu kommen, weil die Termine pünktlich sind. Viele wissen nicht, dass die Anmeldung für alle Pflicht ist, die in der Stadt wohnen, auch für Ausländer. Ohne Bescheinigung können Sie sich weder im Gesundheitszentrum registrieren noch Ihre Kinder in der Schule anmelden. Außerdem brauchen Sie sie für viele andere Behördengänge, zum Beispiel zur Verlängerung der Aufenthaltserlaubnis. Wenn Sie innerhalb der Stadt umziehen, müssen Sie das innerhalb von drei Monaten melden.",
+      "gloss": {
+        "autorización": "Genehmigung",
+        "propietario": "Eigentümer",
+        "certificado": "Bescheinigung",
+        "comunicarlo": "es melden",
+        "extranjeros": "Ausländer"
+      },
+      "questions": [
+        {
+          "q": "¿Dónde se puede pedir la cita?",
+          "qde": "Wo kann man den Termin vereinbaren?",
+          "o": [
+            "en la sede electrónica o por teléfono",
+            "solo en persona",
+            "en la comisaría"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué necesita quien vive en casa de otra persona?",
+          "qde": "Was braucht, wer bei jemand anderem wohnt?",
+          "o": [
+            "una autorización del propietario",
+            "un visado",
+            "una tasa"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cuánto cuesta el trámite?",
+          "qde": "Was kostet das Verfahren?",
+          "o": [
+            "nada",
+            "diez euros",
+            "depende de la ciudad"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "B1-K9-S28-lesen",
+      "scen": 28,
+      "kind": "read",
+      "genre": "E-Mail",
+      "title": "Una gotera en el baño",
+      "es": "Estimado señor Pons: le escribo porque desde hace una semana hay una gotera en el techo del baño. Creo que viene del piso de arriba. Además, el grifo de la cocina gotea y la caldera no funciona bien: el agua caliente solo dura cinco minutos. Le envío unas fotos de la mancha en el techo. ¿Podría mandar a un fontanero lo antes posible? Estoy en casa todas las tardes a partir de las cinco. Muchas gracias de antemano. Un saludo, Marta Gil Respuesta del propietario: «Estimada Marta: siento mucho las molestias. Mañana por la tarde pasará a ver el piso un fontanero de confianza. Él revisará la tubería y el grifo, y si es necesario, cambiará la caldera. El presupuesto lo pagaré yo, porque es mi responsabilidad. Si el daño viene del piso de arriba, hablaré con el vecino y con el seguro. Un saludo, Jaime Pons».",
+      "de": "Sehr geehrter Herr Pons, ich schreibe Ihnen, weil es seit einer Woche eine undichte Stelle an der Decke im Bad gibt. Ich glaube, sie kommt aus der Wohnung darüber. Außerdem tropft der Küchenwasserhahn und der Boiler funktioniert nicht richtig: Das warme Wasser hält nur fünf Minuten. Ich schicke Ihnen Fotos des Flecks an der Decke. Könnten Sie so bald wie möglich einen Installateur schicken? Ich bin jeden Nachmittag ab fünf Uhr zu Hause. Vielen Dank im Voraus. Viele Grüße, Marta Gil Antwort des Vermieters: „Liebe Marta, die Unannehmlichkeiten tun mir sehr leid. Morgen Nachmittag kommt ein Installateur meines Vertrauens vorbei. Er prüft die Leitung und den Wasserhahn und tauscht wenn nötig den Boiler. Die Kosten übernehme ich, weil es meine Verantwortung ist. Wenn der Schaden aus der Wohnung darüber kommt, spreche ich mit dem Nachbarn und mit der Versicherung. Viele Grüße, Jaime Pons.“",
+      "gloss": {
+        "de antemano": "im Voraus",
+        "arriba": "oben",
+        "estimado": "sehr geehrter",
+        "un saludo": "viele Grüße",
+        "molestias": "Unannehmlichkeiten",
+        "de confianza": "vertrauenswürdig",
+        "Jaime": "Jaime",
+        "estimada": "liebe (formell)"
+      },
+      "questions": [
+        {
+          "q": "¿Desde cuándo hay una gotera?",
+          "qde": "Seit wann gibt es die undichte Stelle?",
+          "o": [
+            "desde hace una semana",
+            "desde ayer",
+            "desde hace un mes"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué le pasa a la caldera?",
+          "qde": "Was ist mit dem Boiler?",
+          "o": [
+            "El agua caliente dura poco.",
+            "Hace ruido.",
+            "Huele mal."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué pide Marta?",
+          "qde": "Worum bittet Marta?",
+          "o": [
+            "que mande a un fontanero",
+            "que le baje el alquiler",
+            "que pinte el techo"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "B1-K9-S39-lesen",
+      "scen": 39,
+      "kind": "read",
+      "genre": "Kursprogramm",
+      "title": "Cursos de otoño en la escuela de idiomas",
+      "es": "La Escuela de Idiomas Mercat ofrece este otoño cursos de español, inglés y valenciano. Los cursos intensivos duran cuatro semanas, de lunes a viernes por la mañana. Los cursos de tarde son dos días por semana y duran tres meses. Antes de matricularse, los alumnos hacen una prueba de nivel gratuita. Al final del curso recibirán un diploma. El plazo de inscripción termina el 15 de septiembre. Para los estudiantes hay un descuento del diez por ciento. Además de los cursos generales, este año hay un curso especial de español para el trabajo: los alumnos practican cómo escribir correos formales, cómo hablar por teléfono con clientes y cómo prepararse para una entrevista. El curso es para alumnos de nivel B1 o más. Las clases son pequeñas, con un máximo de diez personas, y los profesores son nativos.",
+      "de": "Die Sprachschule Mercat bietet diesen Herbst Kurse in Spanisch, Englisch und Valencianisch an. Die Intensivkurse dauern vier Wochen, montags bis freitags vormittags. Die Nachmittagskurse sind zwei Tage pro Woche und dauern drei Monate. Vor der Anmeldung machen die Teilnehmer einen kostenlosen Einstufungstest. Am Kursende erhalten sie ein Diplom. Die Anmeldefrist endet am 15. September. Für Studierende gibt es zehn Prozent Rabatt. Neben den allgemeinen Kursen gibt es dieses Jahr einen Sonderkurs Spanisch für den Beruf: Die Teilnehmer üben formelle E-Mails, Telefonate mit Kunden und die Vorbereitung auf ein Vorstellungsgespräch. Der Kurs ist für Niveau B1 oder höher. Die Klassen sind klein, mit höchstens zehn Personen, und die Lehrkräfte sind Muttersprachler.",
+      "gloss": {
+        "intensivos": "Intensiv-",
+        "valenciano": "Valencianisch",
+        "entrevista": "Vorstellungsgespräch",
+        "máximo": "höchstens",
+        "nativos": "Muttersprachler",
+        "especial": "Sonder-",
+        "prepararse": "sich vorbereiten",
+        "B1": "B1"
+      },
+      "questions": [
+        {
+          "q": "¿Cuánto duran los cursos intensivos?",
+          "qde": "Wie lange dauern die Intensivkurse?",
+          "o": [
+            "cuatro semanas",
+            "tres meses",
+            "dos días"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué hacen los alumnos antes de matricularse?",
+          "qde": "Was machen die Teilnehmer vor der Anmeldung?",
+          "o": [
+            "una prueba de nivel",
+            "una entrevista",
+            "un pago"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Quién tiene descuento?",
+          "qde": "Wer bekommt Rabatt?",
+          "o": [
+            "los estudiantes",
+            "todos los alumnos",
+            "los profesores"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

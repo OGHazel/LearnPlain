@@ -223,6 +223,53 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Nuevo horario flexible",
+      "text": "A partir del 1 de marzo, todos los empleados del departamento de ventas podrán elegir su horario. La jornada laboral será de ocho horas, pero se puede empezar entre las siete y las diez. Es necesario que todos estén en la oficina de diez a dos, porque es cuando hay más reuniones. Además, cada empleado podrá hacer teletrabajo dos días por semana. Queremos que organicéis vuestra agenda con el equipo. Si tenéis dudas, hablad con vuestro jefe de departamento. La empresa espera que estos cambios mejoren la conciliación y reduzcan el estrés. Durante los primeros tres meses, el departamento de recursos humanos va a hacer una encuesta para saber si los empleados están contentos con el nuevo sistema. Al final del periodo se decidirá si el horario flexible se mantiene para toda la empresa.",
+      "gloss": {
+       "elegir": "wählen",
+       "dudas": "Fragen, Zweifel",
+       "conciliación": "Vereinbarkeit (Familie/Beruf)",
+       "recursos humanos": "Personalabteilung",
+       "encuesta": "Umfrage",
+       "periodo": "Zeitraum",
+       "cualquier": "jede(r)",
+       "sistema": "System"
+      },
+      "q": [
+       {
+        "q": "¿Entre qué horas se puede empezar?",
+        "o": [
+         "entre las siete y las diez",
+         "entre las diez y las dos",
+         "a cualquier hora"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Por qué hay que estar de diez a dos?",
+        "o": [
+         "Hay más reuniones.",
+         "Es la hora de comer.",
+         "Llegan los clientes."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuántos días de teletrabajo hay?",
+        "o": [
+         "dos por semana",
+         "uno por semana",
+         "cinco al mes"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -446,6 +493,51 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Resumen de la reunión",
+      "text": "En la reunión del jueves se habló de la propuesta de cambiar el proveedor de material. La directora cree que el nuevo proveedor es más barato, pero Carlos no está de acuerdo: dice que la calidad es peor y duda que puedan entregar a tiempo. Lucía propuso hacer una prueba de tres meses. La mayoría estuvo de acuerdo con su propuesta. Es importante que todos los departamentos informen de cualquier problema. La decisión final se tomará en junio. Después del debate, la directora pidió a cada departamento que preparara una lista de los materiales más importantes. También se habló del presupuesto para el año que viene: según la directora, es necesario reducir los gastos un diez por ciento. Varios compañeros dijeron que no creen que eso sea posible sin despedir a nadie.",
+      "gloss": {
+       "proveedor": "Lieferant",
+       "material": "Material",
+       "calidad": "Qualität",
+       "cualquier": "jedes",
+       "debate": "Diskussion",
+       "materiales": "Materialien"
+      },
+      "q": [
+       {
+        "q": "¿Qué opina Carlos del nuevo proveedor?",
+        "o": [
+         "Que la calidad es peor.",
+         "Que es más caro.",
+         "Que es mejor."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué propuso Lucía?",
+        "o": [
+         "una prueba de tres meses",
+         "cambiar de directora",
+         "no cambiar nada"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuándo se tomará la decisión?",
+        "o": [
+         "en junio",
+         "el jueves",
+         "en tres meses"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -664,6 +756,55 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Consultorio: «No me atrevo a hablar con mi jefe»",
+      "text": "Querida Ana: trabajo desde hace dos años en una empresa y hago muchas horas extra que no me pagan. Quiero pedirle a mi jefe que me suba el sueldo, pero no me atrevo. ¿Qué me aconsejas? — Respuesta: Te aconsejo que prepares bien la conversación. Es importante que lleves datos concretos: tus proyectos, tus resultados y tus horas extra. Pide una reunión en un momento tranquilo y no la hagas por correo. Ojalá tu jefe entienda la situación. Y si no, quizá es el momento de buscar otro trabajo. Muchos lectores nos escriben con problemas parecidos. Por eso os damos un último consejo: antes de la reunión, informaos de cuánto se paga en otras empresas por un trabajo como el vuestro. Con esa información os sentiréis más seguros y será más fácil explicar por qué merecéis ganar más.",
+      "gloss": {
+       "me atrevo": "ich traue mich",
+       "querida": "liebe",
+       "concretos": "konkret",
+       "resultados": "Ergebnisse",
+       "situación": "Situation",
+       "lectores": "Leser",
+       "parecidos": "ähnlich",
+       "informaos": "informiert euch",
+       "merecéis": "ihr verdient (es)",
+       "atreve": "traut sich"
+      },
+      "q": [
+       {
+        "q": "¿Cuál es el problema de la persona que escribe?",
+        "o": [
+         "No se atreve a pedir más sueldo.",
+         "No tiene trabajo.",
+         "No le gustan sus compañeros."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué debe llevar a la conversación?",
+        "o": [
+         "datos concretos",
+         "un regalo",
+         "a un compañero"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cómo no debe pedir la reunión?",
+        "o": [
+         "por correo",
+         "en persona",
+         "en un momento tranquilo"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

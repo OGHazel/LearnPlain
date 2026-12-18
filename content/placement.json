@@ -67,6 +67,39 @@
    "id": "L02-3"
   },
   {
+   "s": "___ las tres y media.",
+   "o": [
+    "Son",
+    "Es"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L38",
+   "id": "L38-1"
+  },
+  {
+   "s": "Quedamos ___ las ocho.",
+   "o": [
+    "a",
+    "en"
+   ],
+   "a": 0,
+   "code": "PRE",
+   "lesson": "L38",
+   "id": "L38-2"
+  },
+  {
+   "s": "Son las cuatro menos cuarto. → ?",
+   "o": [
+    "3:45",
+    "4:15"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L38",
+   "id": "L38-3"
+  },
+  {
    "s": "(nosotros) ___ en Berlín.",
    "o": [
     "trabajamos",
@@ -230,6 +263,996 @@
    "code": "PER",
    "lesson": "L07",
    "id": "L07-3"
+  },
+  {
+   "s": "Hoy ___ comprado pan. (yo)",
+   "o": [
+    "he",
+    "ha"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L08",
+   "id": "L08-1"
+  },
+  {
+   "s": "¿Ya ___ comido? (tú)",
+   "o": [
+    "has",
+    "he"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L08",
+   "id": "L08-2"
+  },
+  {
+   "s": "Esta mañana hemos ___ fruta.",
+   "o": [
+    "comprado",
+    "compramos"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L08",
+   "id": "L08-3"
+  },
+  {
+   "s": "Ayer ___ al cine. (yo)",
+   "o": [
+    "fui",
+    "he ido"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L09",
+   "id": "L09-1"
+  },
+  {
+   "s": "Mi hermana ___ el partido.",
+   "o": [
+    "ganó",
+    "gano"
+   ],
+   "a": 0,
+   "code": "ORT",
+   "lesson": "L09",
+   "id": "L09-2"
+  },
+  {
+   "s": "¿Qué ___ anoche? (tú)",
+   "o": [
+    "hiciste",
+    "hizo"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L09",
+   "id": "L09-3"
+  },
+  {
+   "s": "Esta semana ___ mucho.",
+   "o": [
+    "he trabajado",
+    "trabajé"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L10",
+   "id": "L10-1"
+  },
+  {
+   "s": "El año pasado ___ a Italia.",
+   "o": [
+    "viajé",
+    "he viajado"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L10",
+   "id": "L10-2"
+  },
+  {
+   "s": "¿___ alguna vez en Cuba?",
+   "o": [
+    "Has estado",
+    "Estuviste"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L10",
+   "id": "L10-3"
+  },
+  {
+   "s": "De pequeño ___ en un pueblo. (yo)",
+   "o": [
+    "vivía",
+    "viví"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L11",
+   "id": "L11-1"
+  },
+  {
+   "s": "Cuando ___ niña, me gustaba bailar. (yo)",
+   "o": [
+    "era",
+    "fui"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L11",
+   "id": "L11-2"
+  },
+  {
+   "s": "Todos los días ___ al colegio. (nosotros)",
+   "o": [
+    "íbamos",
+    "fuimos"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L11",
+   "id": "L11-3"
+  },
+  {
+   "s": "___ la cebolla. (tú, cortar)",
+   "o": [
+    "Corta",
+    "Corte"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L12",
+   "id": "L12-1"
+  },
+  {
+   "s": "(usted) ___ aquí, por favor.",
+   "o": [
+    "siéntese",
+    "siéntate"
+   ],
+   "a": 0,
+   "code": "REG",
+   "lesson": "L12",
+   "id": "L12-2"
+  },
+  {
+   "s": "___ la mesa. (tú, poner)",
+   "o": [
+    "Pon",
+    "Pone"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L12",
+   "id": "L12-3"
+  },
+  {
+   "s": "Ahora mismo ___ cocinando.",
+   "o": [
+    "estoy",
+    "voy"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L13",
+   "id": "L13-1"
+  },
+  {
+   "s": "Acabo ___ llegar a casa.",
+   "o": [
+    "de",
+    "a"
+   ],
+   "a": 0,
+   "code": "PRE",
+   "lesson": "L13",
+   "id": "L13-2"
+  },
+  {
+   "s": "Mañana ___ a llamar a mi madre. (yo)",
+   "o": [
+    "voy",
+    "acabo"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L13",
+   "id": "L13-3"
+  },
+  {
+   "s": "Este piso es más grande ___ el otro.",
+   "o": [
+    "que",
+    "como"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L14",
+   "id": "L14-1"
+  },
+  {
+   "s": "El alquiler cuesta más ___ 600 €.",
+   "o": [
+    "de",
+    "que"
+   ],
+   "a": 0,
+   "code": "PRE",
+   "lesson": "L14",
+   "id": "L14-2"
+  },
+  {
+   "s": "Es el ___ restaurante de la ciudad. (gut)",
+   "o": [
+    "mejor",
+    "más bueno"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L14",
+   "id": "L14-3"
+  },
+  {
+   "s": "¿El paquete? ___ envío mañana.",
+   "o": [
+    "Lo",
+    "Le"
+   ],
+   "a": 0,
+   "code": "PRO",
+   "lesson": "L15",
+   "id": "L15-1"
+  },
+  {
+   "s": "Le doy el libro → ___ doy.",
+   "o": [
+    "Se lo",
+    "Le lo"
+   ],
+   "a": 0,
+   "code": "PRO",
+   "lesson": "L15",
+   "id": "L15-2"
+  },
+  {
+   "s": "A mis padres ___ escribo una carta.",
+   "o": [
+    "les",
+    "los"
+   ],
+   "a": 0,
+   "code": "PRO",
+   "lesson": "L15",
+   "id": "L15-3"
+  },
+  {
+   "s": "El móvil ___ compré es lento.",
+   "o": [
+    "que",
+    "donde"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L16",
+   "id": "L16-1"
+  },
+  {
+   "s": "La tienda ___ trabajo está cerca.",
+   "o": [
+    "donde",
+    "que"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L16",
+   "id": "L16-2"
+  },
+  {
+   "s": "No entiendo ___ dices.",
+   "o": [
+    "lo que",
+    "que"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L16",
+   "id": "L16-3"
+  },
+  {
+   "s": "Mañana ___ temprano. (yo, salir)",
+   "o": [
+    "saldré",
+    "saliré"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L17",
+   "id": "L17-1"
+  },
+  {
+   "s": "¿___ ayudarme, por favor? (höflich)",
+   "o": [
+    "Podría",
+    "Podré"
+   ],
+   "a": 0,
+   "code": "REG",
+   "lesson": "L17",
+   "id": "L17-2"
+  },
+  {
+   "s": "El técnico ___ el lunes. (venir)",
+   "o": [
+    "vendrá",
+    "venirá"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L17",
+   "id": "L17-3"
+  },
+  {
+   "s": "Cuando llegué, el avión ya ___ salido.",
+   "o": [
+    "había",
+    "ha"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L18",
+   "id": "L18-1"
+  },
+  {
+   "s": "Nunca ___ estado en un hospital. (yo)",
+   "o": [
+    "había",
+    "habían"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L18",
+   "id": "L18-2"
+  },
+  {
+   "s": "Ya habíamos ___ la denuncia. (hacer)",
+   "o": [
+    "hecho",
+    "hacido"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L18",
+   "id": "L18-3"
+  },
+  {
+   "s": "Quiero que ___ a la reunión. (tú, venir)",
+   "o": [
+    "vengas",
+    "vienes"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L19",
+   "id": "L19-1"
+  },
+  {
+   "s": "Espero que ___ suerte. (tú)",
+   "o": [
+    "tengas",
+    "tienes"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L19",
+   "id": "L19-2"
+  },
+  {
+   "s": "Es importante que ___ puntuales. (nosotros)",
+   "o": [
+    "seamos",
+    "somos"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L19",
+   "id": "L19-3"
+  },
+  {
+   "s": "Cuando ___ a casa, te llamo. (yo, Zukunft)",
+   "o": [
+    "llegue",
+    "llegaré"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L20",
+   "id": "L20-1"
+  },
+  {
+   "s": "No creo que ___ una buena idea.",
+   "o": [
+    "sea",
+    "es"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L20",
+   "id": "L20-2"
+  },
+  {
+   "s": "Creo que ___ razón. (tú)",
+   "o": [
+    "tienes",
+    "tengas"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L20",
+   "id": "L20-3"
+  },
+  {
+   "s": "¡No ___ la etiqueta! (tú, tirar)",
+   "o": [
+    "tires",
+    "tiras"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L21",
+   "id": "L21-1"
+  },
+  {
+   "s": "No ___ preocupes.",
+   "o": [
+    "te",
+    "tú"
+   ],
+   "a": 0,
+   "code": "PRO",
+   "lesson": "L21",
+   "id": "L21-2"
+  },
+  {
+   "s": "¿El pedido? No ___ pagues todavía.",
+   "o": [
+    "lo",
+    "le"
+   ],
+   "a": 0,
+   "code": "PRO",
+   "lesson": "L21",
+   "id": "L21-3"
+  },
+  {
+   "s": "Doy el libro a Ana → ___ doy.",
+   "o": [
+    "Se lo",
+    "Le lo"
+   ],
+   "a": 0,
+   "code": "PRO",
+   "lesson": "L22",
+   "id": "L22-1"
+  },
+  {
+   "s": "¿Me ___ explicas? (es)",
+   "o": [
+    "lo",
+    "le"
+   ],
+   "a": 0,
+   "code": "PRO",
+   "lesson": "L22",
+   "id": "L22-2"
+  },
+  {
+   "s": "Voy a ___. (decir, ihm es)",
+   "o": [
+    "decírselo",
+    "decirlelo"
+   ],
+   "a": 0,
+   "code": "PRO",
+   "lesson": "L22",
+   "id": "L22-3"
+  },
+  {
+   "s": "«Estoy cansado.» → Dice que ___ cansado.",
+   "o": [
+    "está",
+    "estoy"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L23",
+   "id": "L23-1"
+  },
+  {
+   "s": "«¿Hay descuento?» → Pregunta ___ hay descuento.",
+   "o": [
+    "si",
+    "que"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L23",
+   "id": "L23-2"
+  },
+  {
+   "s": "«Ven.» → Te pide que ___.",
+   "o": [
+    "vengas",
+    "vienes"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L23",
+   "id": "L23-3"
+  },
+  {
+   "s": "___ una parte, es cómodo; por otra, contamina.",
+   "o": [
+    "Por",
+    "En"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L24",
+   "id": "L24-1"
+  },
+  {
+   "s": "En ___, prefiero la bici.",
+   "o": [
+    "conclusión",
+    "parte"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L24",
+   "id": "L24-2"
+  },
+  {
+   "s": "Uso la bici ___ es más sano.",
+   "o": [
+    "porque",
+    "aunque"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L24",
+   "id": "L24-3"
+  },
+  {
+   "s": "Quería que ___ el contrato. (tú)",
+   "o": [
+    "firmaras",
+    "firmes"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L25",
+   "id": "L25-1"
+  },
+  {
+   "s": "Me pidió que ___ paciencia.",
+   "o": [
+    "tuviera",
+    "tenga"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L25",
+   "id": "L25-2"
+  },
+  {
+   "s": "___ una cita, por favor. (höflich)",
+   "o": [
+    "Quisiera",
+    "Quiera"
+   ],
+   "a": 0,
+   "code": "REG",
+   "lesson": "L25",
+   "id": "L25-3"
+  },
+  {
+   "s": "Me alegro de que ___ venido.",
+   "o": [
+    "hayas",
+    "has"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L26",
+   "id": "L26-1"
+  },
+  {
+   "s": "¡Ojalá ___ ido antes al médico!",
+   "o": [
+    "hubiera",
+    "haya"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L26",
+   "id": "L26-2"
+  },
+  {
+   "s": "No creo que el perito ___ visto el coche.",
+   "o": [
+    "haya",
+    "ha"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L26",
+   "id": "L26-3"
+  },
+  {
+   "s": "Si ___ más dinero, compraría la casa.",
+   "o": [
+    "tuviera",
+    "tendría"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L27",
+   "id": "L27-1"
+  },
+  {
+   "s": "Si lo hubiera sabido, no lo ___ firmado.",
+   "o": [
+    "habría",
+    "había"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L27",
+   "id": "L27-2"
+  },
+  {
+   "s": "Si ___ mañana, me quedo en casa.",
+   "o": [
+    "llueve",
+    "lloverá"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L27",
+   "id": "L27-3"
+  },
+  {
+   "s": "«Estoy cansado.» → Dijo que ___ cansado.",
+   "o": [
+    "estaba",
+    "está"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L28",
+   "id": "L28-1"
+  },
+  {
+   "s": "«Lo haré.» → Dijo que lo ___.",
+   "o": [
+    "haría",
+    "hará"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L28",
+   "id": "L28-2"
+  },
+  {
+   "s": "«Ven.» → Me pidió que ___.",
+   "o": [
+    "fuera",
+    "vaya"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L28",
+   "id": "L28-3"
+  },
+  {
+   "s": "No he recibido respuesta; ___, vuelvo a escribir.",
+   "o": [
+    "por lo tanto",
+    "sin embargo"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L29",
+   "id": "L29-1"
+  },
+  {
+   "s": "Le agradecería que me ___ pronto.",
+   "o": [
+    "contestara",
+    "contesta"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L29",
+   "id": "L29-2"
+  },
+  {
+   "s": "Me dirijo a usted ___ solicitar información.",
+   "o": [
+    "para",
+    "por"
+   ],
+   "a": 0,
+   "code": "PP",
+   "lesson": "L29",
+   "id": "L29-3"
+  },
+  {
+   "s": "Para el lunes ___ terminado. (yo)",
+   "o": [
+    "habré",
+    "había"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L30",
+   "id": "L30-1"
+  },
+  {
+   "s": "Yo, en tu lugar, ___ votado en contra.",
+   "o": [
+    "habría",
+    "habré"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L30",
+   "id": "L30-2"
+  },
+  {
+   "s": "No contesta: ___ salido. (Vermutung)",
+   "o": [
+    "habrá",
+    "había"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L30",
+   "id": "L30-3"
+  },
+  {
+   "s": "La ley ___ aprobada ayer.",
+   "o": [
+    "fue",
+    "estuvo"
+   ],
+   "a": 0,
+   "code": "SE",
+   "lesson": "L31",
+   "id": "L31-1"
+  },
+  {
+   "s": "Se ___ pisos en esta calle.",
+   "o": [
+    "venden",
+    "vende"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L31",
+   "id": "L31-2"
+  },
+  {
+   "s": "Aquí se ___ español.",
+   "o": [
+    "habla",
+    "hablan"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L31",
+   "id": "L31-3"
+  },
+  {
+   "s": "Buscamos a alguien que ___ alemán.",
+   "o": [
+    "hable",
+    "habla"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L32",
+   "id": "L32-1"
+  },
+  {
+   "s": "Aunque ___ caro, lo compraré. (selbst wenn)",
+   "o": [
+    "sea",
+    "es"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L32",
+   "id": "L32-2"
+  },
+  {
+   "s": "El hecho de que no ___ me preocupa.",
+   "o": [
+    "conteste",
+    "contesta"
+   ],
+   "a": 0,
+   "code": "TEM",
+   "lesson": "L32",
+   "id": "L32-3"
+  },
+  {
+   "s": "Las ventas subieron, ___ cual supera el objetivo.",
+   "o": [
+    "lo",
+    "la"
+   ],
+   "a": 0,
+   "code": "PRO",
+   "lesson": "L33",
+   "id": "L33-1"
+  },
+  {
+   "s": "En primer ___, presentaré los datos.",
+   "o": [
+    "lugar",
+    "parte"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L33",
+   "id": "L33-2"
+  },
+  {
+   "s": "No solo crecimos, ___ también ahorramos.",
+   "o": [
+    "sino",
+    "pero"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L33",
+   "id": "L33-3"
+  },
+  {
+   "s": "revisar → la ___",
+   "o": [
+    "revisión",
+    "revisura"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L34",
+   "id": "L34-1"
+  },
+  {
+   "s": "___ la presentación de la solicitud… (nach)",
+   "o": [
+    "Tras",
+    "Ante"
+   ],
+   "a": 0,
+   "code": "PRE",
+   "lesson": "L34",
+   "id": "L34-2"
+  },
+  {
+   "s": "Se llevó a ___ una investigación.",
+   "o": [
+    "cabo",
+    "lugar"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L34",
+   "id": "L34-3"
+  },
+  {
+   "s": "___ tres años trabajando aquí. (yo)",
+   "o": [
+    "Llevo",
+    "Soy"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L35",
+   "id": "L35-1"
+  },
+  {
+   "s": "No contesta: ___ de estar ocupado.",
+   "o": [
+    "debe",
+    "tiene"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L35",
+   "id": "L35-2"
+  },
+  {
+   "s": "Los domingos ___ dormir mucho. (yo)",
+   "o": [
+    "suelo",
+    "llevo"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L35",
+   "id": "L35-3"
+  },
+  {
+   "s": "El piso cuesta un ___ de la cara.",
+   "o": [
+    "ojo",
+    "brazo"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L36",
+   "id": "L36-1"
+  },
+  {
+   "s": "¿Me echas una ___?",
+   "o": [
+    "mano",
+    "pierna"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L36",
+   "id": "L36-2"
+  },
+  {
+   "s": "El examen fue pan ___.",
+   "o": [
+    "comido",
+    "duro"
+   ],
+   "a": 0,
+   "code": "LEX",
+   "lesson": "L36",
+   "id": "L36-3"
+  },
+  {
+   "s": "vos ___ (= tú tienes)",
+   "o": [
+    "tenés",
+    "tienes"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L37",
+   "id": "L37-1"
+  },
+  {
+   "s": "En América „vosotros“ se dice ___.",
+   "o": [
+    "ustedes",
+    "vos"
+   ],
+   "a": 0,
+   "code": "REG",
+   "lesson": "L37",
+   "id": "L37-2"
+  },
+  {
+   "s": "vos ___ (= tú eres)",
+   "o": [
+    "sos",
+    "sois"
+   ],
+   "a": 0,
+   "code": "PER",
+   "lesson": "L37",
+   "id": "L37-3"
   }
  ]
 }

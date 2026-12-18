@@ -1,1 +1,214 @@
-{"names": ["Jonas","Ana","Pablo","Lucía","Valencia","Mercat","Madrid","Berlín","Hamburgo","García","Max"], "texts": []}
+{
+  "names": [
+    "Jonas",
+    "Ana",
+    "Pablo",
+    "Lucía",
+    "Valencia",
+    "Mercat",
+    "Madrid",
+    "Berlín",
+    "Hamburgo",
+    "García",
+    "Max",
+    "Benimaclet",
+    "Activa"
+  ],
+  "texts": [
+    {
+      "id": "A2-K7-S16-lesen",
+      "scen": 16,
+      "kind": "read",
+      "genre": "Wohnungsanzeige",
+      "title": "Piso en alquiler",
+      "es": "Se alquila piso de 75 metros cuadrados en la zona de Benimaclet. Dos habitaciones, salón, cocina amueblada y terraza. Cuarto piso con ascensor, muy soleado. 750 euros al mes, gastos de comunidad incluidos; la luz y el gas no están incluidos. Disponible a partir del 1 de septiembre. Visitas por las tardes. Está cerca del metro y de un supermercado, y la zona es muy tranquila.",
+      "de": "Wohnung mit 75 Quadratmetern im Viertel Benimaclet zu vermieten. Zwei Zimmer, Wohnzimmer, möblierte Küche und Terrasse. Vierter Stock mit Aufzug, sehr sonnig. 750 Euro im Monat, Nebenkosten der Hausgemeinschaft inklusive; Strom und Gas sind nicht inklusive. Frei ab 1. September. Besichtigungen nachmittags. Sie liegt nahe der U-Bahn und einem Supermarkt, und die Gegend ist sehr ruhig.",
+      "gloss": {
+        "se alquila": "zu vermieten",
+        "salón": "Wohnzimmer",
+        "ascensor": "Aufzug",
+        "cuarto": "vierter",
+        "a partir de": "ab"
+      },
+      "questions": [
+        {
+          "q": "¿Cuántas habitaciones tiene?",
+          "qde": "Wie viele Zimmer hat sie?",
+          "o": [
+            "dos",
+            "tres",
+            "cuatro"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué no está incluido en el precio?",
+          "qde": "Was ist nicht im Preis enthalten?",
+          "o": [
+            "la luz y el gas",
+            "la comunidad",
+            "los muebles de la cocina"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cuándo se puede ver el piso?",
+          "qde": "Wann kann man die Wohnung ansehen?",
+          "o": [
+            "por las tardes",
+            "los domingos",
+            "por las mañanas"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A2-K7-S20-lesen",
+      "scen": 20,
+      "kind": "read",
+      "genre": "Einladung",
+      "title": "¡Fiesta de cumpleaños!",
+      "es": "¡Hola a todos! El sábado 20 voy a celebrar mi cumpleaños en casa. La fiesta empieza a las nueve. Voy a hacer una cena, pero si queréis, podéis traer algo para beber. No hace falta traer regalo, de verdad. Por favor, confirmad antes del jueves para saber cuántos somos. ¡Os espero! Lucía Vivo en la calle Sagunto, 8. ¡Va a ser una noche genial!",
+      "de": "Hallo zusammen! Am Samstag, dem 20., feiere ich meinen Geburtstag zu Hause. Die Party beginnt um neun. Ich mache ein Abendessen, aber wenn ihr wollt, könnt ihr etwas zu trinken mitbringen. Ihr müsst wirklich kein Geschenk mitbringen. Bitte sagt bis Donnerstag zu, damit ich weiß, wie viele wir sind. Ich freue mich auf euch! Lucía Ich wohne in der Calle Sagunto 8. Das wird ein toller Abend!",
+      "gloss": {
+        "no hace falta": "es ist nicht nötig",
+        "de verdad": "wirklich",
+        "confirmad": "sagt zu",
+        "os espero": "ich erwarte euch",
+        "obligatorio": "Pflicht",
+        "Sagunto": "Sagunto"
+      },
+      "questions": [
+        {
+          "q": "¿A qué hora empieza la fiesta?",
+          "qde": "Wann beginnt die Party?",
+          "o": [
+            "a las nueve",
+            "a las ocho",
+            "a las diez"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué pueden traer los invitados?",
+          "qde": "Was können die Gäste mitbringen?",
+          "o": [
+            "algo para beber",
+            "la cena",
+            "un regalo obligatorio"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Hasta cuándo hay que confirmar?",
+          "qde": "Bis wann muss man zusagen?",
+          "o": [
+            "antes del jueves",
+            "el sábado",
+            "antes del viernes"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A2-K7-S25-lesen",
+      "scen": 25,
+      "kind": "read",
+      "genre": "Aushang",
+      "title": "Normas de la comunidad",
+      "es": "Estimados vecinos: les recordamos algunas normas. Por favor, saquen la basura entre las ocho y las diez de la noche y separen el papel, el plástico y el cristal. Está prohibido hacer ruido después de las once. Las bicicletas no pueden estar en el portal. Si hay una avería, avisen al portero. Gracias. La administración Tampoco se puede fumar en la escalera.",
+      "de": "Liebe Nachbarn, wir erinnern Sie an einige Regeln. Bitte bringen Sie den Müll zwischen acht und zehn Uhr abends hinaus und trennen Sie Papier, Plastik und Glas. Nach elf Uhr ist Lärm verboten. Fahrräder dürfen nicht im Hauseingang stehen. Wenn etwas kaputt ist, sagen Sie dem Hausmeister Bescheid. Danke. Die Verwaltung Auch im Treppenhaus darf man nicht rauchen.",
+      "gloss": {
+        "estimados": "liebe (formell)",
+        "separen": "trennen Sie",
+        "plástico": "Plastik",
+        "administración": "Verwaltung",
+        "bicicletas": "Fahrräder",
+        "policía": "Polizei",
+        "saquen": "bringen Sie hinaus",
+        "escalera": "Treppe"
+      },
+      "questions": [
+        {
+          "q": "¿Cuándo hay que sacar la basura?",
+          "qde": "Wann muss man den Müll hinausbringen?",
+          "o": [
+            "entre las ocho y las diez de la noche",
+            "por la mañana",
+            "después de las once"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué está prohibido después de las once?",
+          "qde": "Was ist nach elf Uhr verboten?",
+          "o": [
+            "hacer ruido",
+            "sacar la basura",
+            "entrar en el portal"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿A quién hay que avisar si hay una avería?",
+          "qde": "Wem muss man Bescheid sagen, wenn etwas kaputt ist?",
+          "o": [
+            "al portero",
+            "a los vecinos",
+            "a la policía"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A2-K7-S26-lesen",
+      "scen": 26,
+      "kind": "read",
+      "genre": "Flyer",
+      "title": "Gimnasio Activa",
+      "es": "¡Apúntate al Gimnasio Activa! Cuota mensual: 35 euros. Matrícula gratis en enero. Tenemos piscina, sala de pesas y clases de yoga, pilates y spinning. Abrimos todos los días de siete de la mañana a once de la noche. Para socios nuevos: una clase gratis con un entrenador. Necesitas tu DNI y una cuenta bancaria. Las clases de yoga son los lunes y los miércoles a las siete de la tarde.",
+      "de": "Melde dich im Fitnessstudio Activa an! Monatsbeitrag: 35 Euro. Im Januar keine Anmeldegebühr. Wir haben Schwimmbad, Kraftraum und Kurse in Yoga, Pilates und Spinning. Wir haben täglich von sieben Uhr morgens bis elf Uhr abends geöffnet. Für neue Mitglieder: ein kostenloses Training mit einem Trainer. Du brauchst deinen Ausweis und ein Bankkonto. Die Yogakurse sind montags und mittwochs um sieben Uhr abends.",
+      "gloss": {
+        "cuenta bancaria": "Bankkonto",
+        "dni": "Personalausweis",
+        "pilates": "Pilates",
+        "spinning": "Spinning"
+      },
+      "questions": [
+        {
+          "q": "¿Cuánto cuesta al mes?",
+          "qde": "Wie viel kostet es im Monat?",
+          "o": [
+            "35 euros",
+            "gratis",
+            "11 euros"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cuándo es gratis la matrícula?",
+          "qde": "Wann ist die Anmeldung gratis?",
+          "o": [
+            "en enero",
+            "todo el año",
+            "para socios"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué reciben los socios nuevos?",
+          "qde": "Was bekommen neue Mitglieder?",
+          "o": [
+            "una clase gratis con un entrenador",
+            "un mes gratis",
+            "ropa de deporte"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

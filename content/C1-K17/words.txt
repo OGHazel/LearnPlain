@@ -597,6 +597,7 @@ tipificar | einordnen | V | 55 | Tipifican el delito. | Man ordnet die Straftat 
 tributar | Steuern zahlen | V | 58 | Tributo en España. | Ich zahle Steuern in Spanien.
 vulnerar | verletzen | V | 55 | Vulneran un derecho. | Man verletzt ein Recht.
 zanjar | beilegen | V | 55 | Zanjamos la cuestión. | Wir legen die Frage bei.
+soler | pflegen zu, gewöhnlich tun | V | 57 | Suelo revisar los datos dos veces. | Normalerweise prüfe ich die Daten zweimal. | vt=o→ue
 # ---- Allgemeinwortschatz C1 (Nomen)
 el abuso de poder | der Machtmissbrauch | Ch | 55 | Es un abuso de poder. | Es ist Machtmissbrauch. | id=abuso_de_poder
 la ambigüedad | die Mehrdeutigkeit | N | 55 | Hay ambigüedad. | Es gibt Mehrdeutigkeit.

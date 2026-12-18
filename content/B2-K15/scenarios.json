@@ -220,6 +220,64 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "La asamblea vecinal aprueba la peatonalización",
+      "text": "Más de doscientas personas participaron ayer en la asamblea vecinal del barrio del Carmen, convocada por la asociación de vecinos para debatir el proyecto de peatonalización de la plaza principal. El concejal de urbanismo explicó que la obra pública costará un millón de euros, de los cuales la mitad se financiará con una subvención europea. Según el proyecto, la plaza tendrá una zona verde, un parque infantil y más bancos, y será accesible para personas con discapacidad. Durante el debate, los comerciantes expresaron sus objeciones: temen perder clientes si los coches no pueden llegar a sus tiendas. Una vecina recordó que en otras ciudades las ventas habían aumentado después de peatonalizar el centro. Tras dos horas de turno de palabra, la propuesta se sometió a votación: fue aprobada por amplia mayoría, con algunas abstenciones. Si el pleno del ayuntamiento la ratifica en abril, las obras habrán terminado antes del verano del año próximo. Mientras tanto, la asociación seguirá recogiendo firmas para pedir que se mantenga el carril bici. Al final de la asamblea, varios vecinos mayores pidieron que se instalen más fuentes de agua y sombra, porque en verano la plaza es muy calurosa. El concejal prometió estudiar la propuesta y presentarla en el próximo pleno.",
+      "gloss": {
+       "convocada": "einberufen",
+       "principal": "Haupt-",
+       "europea": "europäisch",
+       "bancos": "Bänke",
+       "discapacidad": "Behinderung",
+       "comerciantes": "Geschäftsleute",
+       "temen": "fürchten",
+       "amplia": "breit",
+       "ratifica": "bestätigt",
+       "carril bici": "Radweg",
+       "aumentado": "gestiegen",
+       "peatonalizar": "zur Fußgängerzone machen",
+       "cuales": "welche",
+       "donaciones": "Spenden",
+       "millón": "Million",
+       "unanimidad": "Einstimmigkeit",
+       "fuentes": "Brunnen",
+       "sombra": "Schatten",
+       "calurosa": "heiß"
+      },
+      "q": [
+       {
+        "q": "¿Cómo se financiará la mitad de la obra?",
+        "o": [
+         "con una subvención europea",
+         "con impuestos nuevos",
+         "con donaciones de los vecinos"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué temen los comerciantes?",
+        "o": [
+         "perder clientes",
+         "más ruido",
+         "subidas del alquiler"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuál fue el resultado de la votación?",
+        "o": [
+         "aprobada por amplia mayoría",
+         "rechazada",
+         "aprobada por unanimidad"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -422,6 +480,7 @@
        "you": "type",
        "q": "Sag, dass die Schauspieler gut waren, aber das Drehbuch schwach.",
        "acc": [
+        "(?<!\\w)(?:actor\\w*)(?!\\w)",
         "(?<!\\w)(?:guion)(?!\\w)"
        ],
        "model": "Los actores eran buenos, pero el guion era malo.",
@@ -438,6 +497,79 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Reseña: «La casa del faro»",
+      "text": "«La casa del faro», el nuevo estreno de la plataforma, es una serie de suspense de ocho capítulos que transcurre en un pueblo de la costa gallega. La protagonista, una periodista que vuelve a su pueblo tras la muerte de su padre, descubre que él guardaba un secreto relacionado con un naufragio de hace treinta años. El guion está muy bien construido: cada capítulo termina con una pregunta que obliga a ver el siguiente. La fotografía, con sus paisajes grises y el mar siempre presente, crea un ambiente misterioso que encaja perfectamente con la trama. El reparto es otro de sus puntos fuertes; la actriz principal ofrece una interpretación contenida y muy creíble. Sin embargo, la serie tiene algunos problemas. A partir del quinto capítulo el ritmo baja y algunos personajes secundarios resultan predecibles. Además, el desenlace llega demasiado rápido y deja varias preguntas sin respuesta, como si los guionistas estuvieran preparando ya una segunda temporada. Aun así, es muy recomendable para los amantes del suspense. Mi consejo: verla en versión original con subtítulos, porque el doblaje pierde los matices del gallego. La banda sonora, con música tradicional gallega, también merece una mención especial. Puntuación final: cuatro estrellas de cinco.",
+      "gloss": {
+       "faro": "Leuchtturm",
+       "plataforma": "Plattform",
+       "transcurre": "spielt",
+       "gallega": "galicisch",
+       "naufragio": "Schiffbruch",
+       "construido": "aufgebaut",
+       "obliga": "zwingt",
+       "grises": "grau",
+       "actriz": "Schauspielerin",
+       "contenida": "zurückhaltend",
+       "creíble": "glaubwürdig",
+       "ritmo": "Tempo",
+       "secundarios": "Neben-",
+       "amantes": "Liebhaber",
+       "doblaje": "Synchronisation",
+       "gallego": "Galicisch",
+       "matices": "Nuancen",
+       "quinto": "fünft",
+       "aun así": "trotzdem",
+       "estuvieran": "wären",
+       "barco": "Schiff",
+       "costa": "Küste",
+       "fotografía": "Kameraarbeit",
+       "misterioso": "geheimnisvoll",
+       "muerte": "Tod",
+       "paisajes": "Landschaften",
+       "perfectamente": "perfekt",
+       "secreto": "Geheimnis",
+       "puntuación": "Bewertung",
+       "estrellas": "Sterne",
+       "banda sonora": "Soundtrack",
+       "mención": "Erwähnung",
+       "especial": "besonder",
+       "final": "End-"
+      },
+      "q": [
+       {
+        "q": "¿De qué trata la serie?",
+        "o": [
+         "de un secreto del padre de la protagonista",
+         "de una boda en la costa",
+         "de un viaje en barco"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué critica la reseña?",
+        "o": [
+         "el ritmo y el desenlace",
+         "la fotografía",
+         "la actriz principal"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cómo recomienda ver la serie?",
+        "o": [
+         "en versión original con subtítulos",
+         "doblada",
+         "en un solo día"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -659,6 +791,65 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Chat con el soporte técnico",
+      "text": "Cliente: Hola, desde ayer mi portátil se bloquea cada vez que intento iniciar sesión. Aparece un mensaje de error y después se reinicia solo. — Técnico: Buenas tardes. ¿Ha instalado alguna actualización recientemente? — Cliente: Sí, anoche se instaló una actualización automática. — Técnico: Es posible que el problema esté ahí. Le explico lo que vamos a hacer. Primero, apague el portátil por completo y desconecte el cargador. Cuando lo encienda, pulse la tecla F8 varias veces; así se abre el modo seguro. — Cliente: Vale, ya estoy en el modo seguro. — Técnico: Perfecto. Ahora vaya a la configuración, abra el historial de actualizaciones y desinstale la última. — Cliente: Hecho. ¿Perderé mis archivos? — Técnico: No, los archivos no se borran. Aun así, le recomiendo que haga una copia de seguridad en cuanto pueda. Si el problema continúa, podemos conectarnos por acceso remoto o puede llevar el equipo al servicio técnico; está en garantía, así que la reparación sería gratuita. — Cliente: Se ha reiniciado y ya funciona. ¡Muchas gracias! — Técnico: De nada. Su incidencia queda resuelta. ¡Que tenga un buen día! Encuesta de satisfacción: ¿cómo valora la atención recibida? El cliente marca cinco estrellas y escribe: «Rápido, amable y muy claro. El técnico me explicó cada paso con paciencia».",
+      "gloss": {
+       "pulse": "drücken Sie",
+       "tecla": "Taste",
+       "modo seguro": "abgesicherter Modus",
+       "historial": "Verlauf",
+       "por completo": "ganz",
+       "recientemente": "kürzlich",
+       "en cuanto": "sobald",
+       "resuelta": "gelöst",
+       "aun así": "trotzdem",
+       "equipo": "Gerät",
+       "F8": "F8",
+       "encuesta": "Umfrage",
+       "satisfacción": "Zufriedenheit",
+       "valora": "bewerten Sie",
+       "marca": "kreuzt an",
+       "estrellas": "Sterne",
+       "paso": "Schritt",
+       "paciencia": "Geduld",
+       "atención": "Betreuung",
+       "claro": "klar"
+      },
+      "q": [
+       {
+        "q": "¿Qué pasó anoche?",
+        "o": [
+         "Se instaló una actualización automática.",
+         "Se cayó el portátil.",
+         "Se borraron los archivos."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué tiene que hacer primero el cliente?",
+        "o": [
+         "apagar el portátil y desconectar el cargador",
+         "llevarlo al servicio técnico",
+         "hacer una copia de seguridad"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Por qué la reparación sería gratuita?",
+        "o": [
+         "El equipo está en garantía.",
+         "El técnico es su amigo.",
+         "Es una oferta."
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -871,6 +1062,54 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "El grupo de los viernes",
+      "text": "Nacho: ¡Chavales! ¿Qué hacemos el finde? Yo estoy hecho polvo, esta semana he currado un montón. — Lucía: Yo paso de salir de fiesta, en plan tranquilo. ¿Una peli en mi casa y unas birras? — Nacho: ¡Me mola! Pero no pongas otra vez ese rollo de película de autor, que la última vez me dormí. — Lucía: Qué va, esta vez una de terror. — Javi: Yo me apunto, pero llego tarde, tengo un lío en el curro. — Nacho: Vale, no pasa nada. Oye, Javi, ¿al final hablaste con Marta? — Javi: Sí, tío, metí la pata a tope. Le dije que su novio era un pijo y resulta que estaba detrás. — Lucía: Jajaja, ¡qué marrón! ¿Y qué hizo? — Javi: Se cabreó, pero ya está, de buen rollo. — Nacho: Bueno, pues el sábado a las nueve en casa de Lucía. Yo llevo las birras. — Lucía: ¡Guay! Y tú, Javi, trae algo de comer, que siempre vienes con las manos vacías. — Javi: ¡Qué morro tienes! Bueno, vale, llevo unas pizzas. — Lucía: Por cierto, ¿alguien ha visto la serie esa de la que habla todo el mundo? — Nacho: Ni idea, tía, no tengo tiempo para nada. — Javi: Yo sí, es flipante. ¡Pero no os cuento el final!",
+      "gloss": {
+       "chavales": "Leute",
+       "detrás": "dahinter",
+       "jajaja": "hahaha",
+       "manos vacías": "leere Hände",
+       "pizzas": "Pizzas",
+       "película de autor": "Autorenfilm",
+       "tía": "Mädel (Anrede)",
+       "os cuento": "ich erzähle euch",
+       "todo el mundo": "alle"
+      },
+      "q": [
+       {
+        "q": "¿Qué plan proponen para el fin de semana?",
+        "o": [
+         "ver una película en casa de Lucía",
+         "salir de fiesta",
+         "ir al cine"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué le pasó a Javi con Marta?",
+        "o": [
+         "Dijo algo malo de su novio y él estaba detrás.",
+         "Perdió su teléfono.",
+         "Llegó tarde a su cumpleaños."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué va a llevar Javi?",
+        "o": [
+         "unas pizzas",
+         "las birras",
+         "nada"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -1063,7 +1302,8 @@
        "you": "type",
        "q": "Rate ihr, ihm zu verzeihen.",
        "acc": [
-        "(?<!\\w)(?:perdon\\w*)(?!\\w)"
+        "(?<!\\w)(?:perdon\\w*)(?!\\w)",
+        "(?<!\\w)(?:yo que tu|deberias|te aconsejo|yo en tu lugar|perdonale|perdonalo|perdonarle|perdonarlo)(?!\\w)"
        ],
        "model": "Yo que tú, lo perdonaría.",
        "hint": ""
@@ -1078,6 +1318,62 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Mediación entre dos vecinos",
+      "text": "La comunidad de vecinos pidió a una mediadora que ayudara a resolver el conflicto entre Andrés, del segundo, y Teresa, del tercero. Andrés se queja de que el perro de Teresa ladra durante horas cuando ella no está y de que no puede descansar, porque trabaja de noche. Teresa reconoce que el perro ladra, pero considera que Andrés exagera y le reprocha que haya hablado mal de ella con otros vecinos en lugar de hablar con ella directamente. La mediadora escuchó activamente a los dos, reformuló sus puntos de vista y les pidió que se pusieran en el lugar del otro. Poco a poco, ambos admitieron que el problema no era solo el perro, sino la falta de comunicación y cierto rencor acumulado. Al final llegaron a una solución intermedia: Teresa llevará al perro a una guardería canina tres días por semana y probará un collar especial; Andrés se compromete a hablar primero con ella si vuelve a haber ruido. Acordaron revisar la situación dentro de un mes. La mediadora destacó que ninguno de los dos había ganado ni perdido: los dos habían cedido algo. Los vecinos agradecieron su actitud imparcial y equilibrada. Antes de despedirse, Andrés y Teresa se dieron la mano, algo que no habían hecho en dos años.",
+      "gloss": {
+       "ladra": "bellt",
+       "descansar": "sich ausruhen",
+       "considera": "findet",
+       "directamente": "direkt",
+       "admitieron": "gaben zu",
+       "acumulado": "angestaut",
+       "guardería canina": "Hundetagesstätte",
+       "collar": "Halsband",
+       "especial": "speziell",
+       "ganado": "gewonnen",
+       "en lugar de": "statt",
+       "segundo": "zweiter (Stock)",
+       "tercero": "dritter (Stock)",
+       "se pusieran": "sich versetzten",
+       "situación": "Lage",
+       "despedirse": "sich verabschieden",
+       "se dieron la mano": "gaben sich die Hand"
+      },
+      "q": [
+       {
+        "q": "¿De qué se queja Andrés?",
+        "o": [
+         "de que el perro ladra y no puede descansar",
+         "de la música de Teresa",
+         "de las obras en el tercero"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué le reprocha Teresa a Andrés?",
+        "o": [
+         "que hablara mal de ella con otros vecinos",
+         "que trabaja de noche",
+         "que tiene un gato"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Cuál es la solución?",
+        "o": [
+         "Una solución intermedia en la que los dos ceden algo.",
+         "Teresa tiene que dar el perro.",
+         "Andrés se cambia de piso."
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

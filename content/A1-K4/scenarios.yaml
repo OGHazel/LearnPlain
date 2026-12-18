@@ -61,7 +61,7 @@ scenarios:
       - say: "Aquí tiene. Son seis euros. | Bitte schön. Das macht sechs Euro."
         who: "👩‍🌾 Vendedora"
       - type: Bedanke dich und verabschiede dich.
-        acc: ["gracias"]
+        acc: ["gracias", "adios|hasta (luego|pronto|manana)|chao|nos vemos"]
         model: ¡Gracias! ¡Adiós!
 
   - n: 9
@@ -94,7 +94,7 @@ scenarios:
           - "Blancas, por favor. | Ein T-Shirt – Singular: blanca. | KON"
       - say: "¿Qué talla? | Welche Größe?"
       - type: Sag, dass du Größe 38 hast.
-        acc: ["talla"]
+        acc: ["38|treinta y ocho"]
         model: La talla treinta y ocho.
         hint: die Größe = la talla
       - say: "Aquí tiene. El probador está a la derecha. | Hier bitte. Die Umkleide ist rechts."
@@ -124,14 +124,14 @@ scenarios:
         model: La talla cuarenta.
       - say: "Tenemos esta chaqueta en negro y en marrón. | Wir haben diese Jacke in Schwarz und Braun."
       - type: Sag, dass du die braune möchtest.
-        acc: ["marron"]
+        acc: ["marron", "quiero|prefiero|llevo|me gusta|por favor"]
         model: En marrón, por favor.
       - say: "¿Qué tal le queda? | Wie passt sie Ihnen?"
       - type: Sag, dass sie dir zu groß ist.
         acc: ["grande"]
         model: Me queda grande.
       - type: Frag, ob es sie in Größe 38 gibt.
-        acc: ["talla"]
+        acc: ["38|treinta y ocho", "tiene\\w*|hay"]
         model: ¿Tiene la talla treinta y ocho?
 
   - n: 11

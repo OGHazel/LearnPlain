@@ -130,6 +130,6 @@ def test_lessons_with_status_for_map(client, placed):
     LessonState.objects.create(user=placed, lesson_id="L01", status=LessonState.SKIPPED, day=MONDAY)
     learn(placed, "L02", MONDAY)
     data = client.get("/api/learning/lessons").json()
-    assert [x["id"] for x in data] == [f"L{i:02d}" for i in range(1, 8)]
+    assert [x["id"] for x in data] == [L["id"] for L in catalog.lessons()]  # Aufgabe 10: alle, nicht nur 7
     assert [x["status"] for x in data[:4]] == ["skipped", "learned", "next", "open"]
     assert data[0]["cluster"] == "A1-K1" and data[0]["title"] and data[0]["can"]

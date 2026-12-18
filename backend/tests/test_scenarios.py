@@ -283,11 +283,7 @@ def test_role_progress_survives_reload(client, user):
 
 # ---------- Lesen (Aufgabe 9) ----------
 
-NO_TEXT = "A1-K2-S4"  # Szenario ohne Lesetext
-
-
-def test_scenario_without_text_keeps_four_units(db):
-    assert [u["kind"] for u in catalog.scenario(NO_TEXT)["units"]] == ["words", "practice", "role", "role"]
+# Szenario ohne Lesetext: seit Aufgabe 10 hat jedes einen; geprüft im Builder (test_lessons_content.py)
 
 
 def test_reading_unit_hides_solutions_and_is_graded_on_server(client, user):

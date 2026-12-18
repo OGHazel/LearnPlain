@@ -1,0 +1,2210 @@
+{
+ "cl": "B2-K13",
+ "lessons": [
+  {
+   "id": "L25",
+   "block": 0,
+   "title": "Imperfecto de subjuntivo: Wünsche und Bitten von damals",
+   "emoji": "🕰️",
+   "can": "Ich kann berichten, was jemand wollte, verlangte oder befürchtete – und höflich bitten.",
+   "parrot": [
+    "El casero quería que pagáramos antes. | Der Vermieter wollte, dass wir früher zahlen.",
+    "Me pidió que firmara el contrato. | Er bat mich, den Vertrag zu unterschreiben.",
+    "Quisiera hablar con el especialista. | Ich würde gern mit dem Facharzt sprechen."
+   ],
+   "merk": {
+    "f": "ellos-Form Indefinido − ron + ra: tuvieron → tuviera · hablaron → hablara · fueron → fuera",
+    "b": "Steht der Auslöser in der Vergangenheit (quería, pidió), rutscht der Subjuntivo mit: que viniera statt que venga."
+   },
+   "words": [
+    "quisiera",
+    "arrendador",
+    "arrendatario",
+    "clausula",
+    "prorroga",
+    "rescindir",
+    "preaviso",
+    "aval",
+    "renta",
+    "suministros",
+    "inmobiliaria",
+    "negociar",
+    "contraoferta",
+    "rebajar",
+    "ceder",
+    "compromiso",
+    "obligacion",
+    "abogado",
+    "inventario",
+    "reforma",
+    "condicion",
+    "especialista",
+    "medico_de_cabecera",
+    "derivar",
+    "lista_de_espera",
+    "reposo",
+    "guardar_reposo",
+    "antibiotico",
+    "fisioterapia",
+    "dieta"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Der *subjuntivo imperfecto"
+      ],
+      [
+       "i",
+       " ist der Subjuntivo der Vergangenheit. Er steht, wenn der Auslöser ("
+      ],
+      [
+       "",
+       "querer que, pedir que, esperar que, para que*) in einer Vergangenheitsform oder im Condicional steht."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Bildung:"
+      ],
+      [
+       "",
+       " ellos-Form des Indefinido, "
+      ],
+      [
+       "i",
+       "-ron"
+      ],
+      [
+       "",
+       " weg, Endung dran – darum gelten alle Unregelmäßigkeiten mit."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Indefinido (ellos)"
+       ]
+      ],
+      [
+       [
+        "",
+        "Stamm"
+       ]
+      ],
+      [
+       [
+        "",
+        "yo / él"
+       ]
+      ],
+      [
+       [
+        "",
+        "nosotros"
+       ]
+      ],
+      [
+       [
+        "",
+        "ellos"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "habla"
+        ],
+        [
+         "b",
+         "ron"
+        ]
+       ],
+       [
+        [
+         "",
+         "habla-"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "a"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablár"
+        ],
+        [
+         "b",
+         "amos"
+        ]
+       ],
+       [
+        [
+         "",
+         "hablar"
+        ],
+        [
+         "b",
+         "an"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "tuvie"
+        ],
+        [
+         "b",
+         "ron"
+        ]
+       ],
+       [
+        [
+         "",
+         "tuvie-"
+        ]
+       ],
+       [
+        [
+         "",
+         "tuvier"
+        ],
+        [
+         "b",
+         "a"
+        ]
+       ],
+       [
+        [
+         "",
+         "tuviér"
+        ],
+        [
+         "b",
+         "amos"
+        ]
+       ],
+       [
+        [
+         "",
+         "tuvier"
+        ],
+        [
+         "b",
+         "an"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "fue"
+        ],
+        [
+         "b",
+         "ron"
+        ]
+       ],
+       [
+        [
+         "",
+         "fue-"
+        ]
+       ],
+       [
+        [
+         "",
+         "fuer"
+        ],
+        [
+         "b",
+         "a"
+        ]
+       ],
+       [
+        [
+         "",
+         "fuér"
+        ],
+        [
+         "b",
+         "amos"
+        ]
+       ],
+       [
+        [
+         "",
+         "fuer"
+        ],
+        [
+         "b",
+         "an"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "pidie"
+        ],
+        [
+         "b",
+         "ron"
+        ]
+       ],
+       [
+        [
+         "",
+         "pidie-"
+        ]
+       ],
+       [
+        [
+         "",
+         "pidier"
+        ],
+        [
+         "b",
+         "a"
+        ]
+       ],
+       [
+        [
+         "",
+         "pidiér"
+        ],
+        [
+         "b",
+         "amos"
+        ]
+       ],
+       [
+        [
+         "",
+         "pidier"
+        ],
+        [
+         "b",
+         "an"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "",
+       "Daneben gibt es die gleichwertige Form auf "
+      ],
+      [
+       "i",
+       "-se"
+      ],
+      [
+       "",
+       " (hablase, tuviese) – vor allem in Spanien und in Texten."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Zeitenfolge:"
+      ],
+      [
+       "",
+       " "
+      ],
+      [
+       "i",
+       "Quiere que "
+      ],
+      [
+       "i",
+       "vengas"
+      ],
+      [
+       "b",
+       " (jetzt) → *Quería / quiso / querría que "
+      ],
+      [
+       "",
+       "vinieras"
+      ],
+      [
+       "i",
+       "*"
+      ],
+      [
+       "",
+       " (damals / würde)."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Höflich:"
+      ],
+      [
+       "",
+       " "
+      ],
+      [
+       "b",
+       "*Quisiera"
+      ],
+      [
+       "i",
+       " una cita. (Ich hätte gern…) – noch höflicher als "
+      ],
+      [
+       "",
+       "querría*."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Deutsch hält die Zeit im Nebensatz oft einfach fest: „Er wollte, dass ich "
+      ],
+      [
+       "i",
+       "unterschreibe"
+      ],
+      [
+       "",
+       ".“ Spanisch muss mitgehen: "
+      ],
+      [
+       "i",
+       "Quería que "
+      ],
+      [
+       "i",
+       "firmara"
+      ],
+      [
+       "i",
+       "*. "
+      ],
+      [
+       "",
+       "Quería que firme* klingt falsch."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Cuando alquilamos el piso, el casero quería que pagáramos tres meses de aval. Nuestra abogada le pidió que rebajara la cantidad y que añadiera una cláusula sobre la reforma. Al final aceptó, siempre que firmáramos ese mismo día.",
+    "targets": [
+     "pagáramos",
+     "rebajara",
+     "añadiera",
+     "firmáramos"
+    ],
+    "q": {
+     "q": "Warum „pagáramos“ und nicht „paguemos“?",
+     "o": [
+      "Der Auslöser „quería“ ist Vergangenheit.",
+      "Es ist ein Befehl.",
+      "Es ist Futur."
+     ],
+     "a": 0,
+     "why": "quería que → Subjuntivo imperfecto."
+    }
+   },
+   "choice": [
+    {
+     "s": "El médico me pidió que ___ reposo.",
+     "q": "Welche Form passt?",
+     "o": [
+      "guardara",
+      "guarde"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "pidió (Vergangenheit) → guardara."
+    },
+    {
+     "s": "Quiero que me ___ al especialista.",
+     "q": "Welche Form passt?",
+     "o": [
+      "derive",
+      "derivara"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "quiero (jetzt) → derive."
+    },
+    {
+     "s": "Quisiera hablar con el arrendador.",
+     "q": "Wie klingt das?",
+     "o": [
+      "sehr höflich",
+      "unhöflich",
+      "vergangen"
+     ],
+     "a": 0,
+     "code": "REG",
+     "why": "quisiera = ich hätte gern."
+    },
+    {
+     "s": "Le mandé el inventario para que lo ___.",
+     "q": "Welche Form passt?",
+     "o": [
+      "revisara",
+      "revisa",
+      "revise"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "mandé … para que → revisara."
+    },
+    {
+     "s": "tuvieron → ?",
+     "q": "Subjuntivo imperfecto (yo)",
+     "o": [
+      "tuviera",
+      "tenera",
+      "tuviría"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "tuvie-ron → tuviera."
+    }
+   ],
+   "type": [
+    {
+     "s": "La inmobiliaria quería que ___ un aval. (nosotros, presentar)",
+     "h": "Subj. imperfecto",
+     "a": [
+      "presentáramos"
+     ],
+     "code": "ORT",
+     "rule": "nosotros: Akzent auf -á-ramos.",
+     "accent": "presentáramos"
+    },
+    {
+     "s": "Me pidió que ___ paciencia. (tener)",
+     "h": "Subj. imperfecto",
+     "a": [
+      "tuviera"
+     ],
+     "code": "PER",
+     "rule": "tuvieron → tuviera."
+    },
+    {
+     "s": "Esperaba que el especialista ___ antes. (venir)",
+     "h": "Subj. imperfecto",
+     "a": [
+      "viniera"
+     ],
+     "code": "PER",
+     "rule": "vinieron → viniera."
+    },
+    {
+     "s": "Nos aconsejó que ___ la cláusula. (leer)",
+     "h": "Subj. imperfecto",
+     "a": [
+      "leyéramos"
+     ],
+     "code": "ORT",
+     "rule": "leyeron → leyéramos.",
+     "accent": "leyéramos"
+    },
+    {
+     "s": "___ pedir una cita, por favor. (querer, höflich)",
+     "h": "Subj. imperfecto",
+     "a": [
+      "quisiera"
+     ],
+     "code": "REG",
+     "rule": "quisiera = sehr höflich.",
+     "accent": "Quisiera"
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Es importante que ___ el contrato hoy.",
+     "o": [
+      "firmemos",
+      "firmáramos"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "es (jetzt) → firmemos."
+    },
+    {
+     "s": "Era importante que ___ el contrato ese día.",
+     "o": [
+      "firmáramos",
+      "firmemos"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "era (damals) → firmáramos."
+    },
+    {
+     "s": "Cuando ___ los resultados, te llamo.",
+     "o": [
+      "tenga",
+      "tuviera"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "cuando + Zukunft → Präsens Subj."
+    },
+    {
+     "s": "El abogado dijo que la cláusula no ___ válida.",
+     "o": [
+      "era",
+      "fuera"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "decir (Mitteilung) → Indikativ."
+    },
+    {
+     "s": "La renta ___ incluida en el contrato.",
+     "o": [
+      "está",
+      "es"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "Zustand → estar."
+    }
+   ],
+   "read": {
+    "title": "Negociar el alquiler",
+    "text": "Cuando Irene buscó piso en Valencia, la inmobiliaria quería que pagara dos meses de fianza y un aval de seis meses. Irene le pidió al arrendador que rebajara el aval, porque no tenía tanto dinero. Él no quería que el piso estuviera vacío mucho tiempo, así que aceptó una contraoferta: tres meses de aval, con la condición de que Irene se comprometiera a quedarse un año. Su abogado le aconsejó que leyera bien la cláusula de preaviso antes de firmar.",
+    "q": [
+     {
+      "q": "¿Qué quería la inmobiliaria al principio?",
+      "o": [
+       "dos meses de fianza y seis de aval",
+       "solo un mes de fianza",
+       "un año de renta"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Por qué aceptó el arrendador la contraoferta?",
+      "o": [
+       "No quería que el piso estuviera vacío.",
+       "Irene era su amiga.",
+       "La abogada lo obligó."
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué le aconsejó el abogado?",
+      "o": [
+       "que leyera la cláusula de preaviso",
+       "que no firmara",
+       "que buscara otro piso"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Erzähl in 5–6 Sätzen von einer Verhandlung (Wohnung, Arzt, Arbeit): Was wollte die andere Seite, worum hast du gebeten, was hat man dir geraten? Mindestens drei Mal Subjuntivo imperfecto.",
+    "minSent": 5,
+    "req": [
+     {
+      "label": "Subj. imperfecto",
+      "re": "\\b\\w+(ara|aras|áramos|aran|iera|ieras|iéramos|ieran|era|eran)\\b",
+      "min": 3
+     },
+     {
+      "label": "Auslöser in der Vergangenheit",
+      "re": "\\b(quería|quiso|pidió|pedí|aconsejó|esperaba|era importante) que\\b"
+     }
+    ],
+    "model": "El año pasado hablé con mi médico de cabecera. Yo quería que me derivara a un especialista. Él prefería que esperara dos semanas. Me pidió que guardara reposo y que tomara el antibiótico. Al final me aconsejó que hiciera fisioterapia.",
+    "codes": [
+     "TEM",
+     "PER",
+     "ORT",
+     "REG"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Er wollte, dass wir früher zahlen. → ?",
+     "a": [
+      "quería que pagáramos antes"
+     ],
+     "code": "TEM",
+     "accent": "quería que pagáramos antes"
+    },
+    {
+     "p": "Sie bat mich zu unterschreiben. → ?",
+     "a": [
+      "me pidió que firmara"
+     ],
+     "code": "TEM"
+    },
+    {
+     "p": "Ich hätte gern einen Termin. → ?",
+     "a": [
+      "quisiera una cita",
+      "quisiera pedir una cita"
+     ],
+     "code": "REG"
+    },
+    {
+     "p": "tuvieron → Subj. imperfecto (yo)?",
+     "a": [
+      "tuviera"
+     ],
+     "code": "PER"
+    },
+    {
+     "vars": [
+      [
+       "Quería que ___. (tú, venir)",
+       "vinieras"
+      ],
+      [
+       "Me pidió que ___. (yo, esperar)",
+       "esperara"
+      ],
+      [
+       "Esperaba que ___ verdad. (ser)",
+       "fuera"
+      ],
+      [
+       "Nos dijo que ___ cuidado. (tener)",
+       "tuviéramos"
+      ]
+     ],
+     "code": "PER"
+    }
+   ],
+   "fast": [
+    [
+     "quería que tú ___ (venir)",
+     [
+      "vinieras",
+      "vengas"
+     ],
+     0
+    ],
+    [
+     "quiero que tú ___ (venir)",
+     [
+      "vengas",
+      "vinieras"
+     ],
+     0
+    ],
+    [
+     "fueron → ?",
+     [
+      "fuera",
+      "fura"
+     ],
+     0
+    ],
+    [
+     "höflich: ___ un café",
+     [
+      "Quisiera",
+      "Quiera"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Irene"
+   ],
+   "cluster": "B2-K13"
+  },
+  {
+   "id": "L26",
+   "block": 1,
+   "title": "Haya hecho, hubiera hecho: Subjuntivo der Vorzeitigkeit",
+   "emoji": "✔️",
+   "can": "Ich kann bewerten, was passiert ist oder hätte passieren können – „Schön, dass du gekommen bist“.",
+   "parrot": [
+    "Me alegro de que hayas venido. | Schön, dass du gekommen bist.",
+    "No creo que el perito haya visto el coche. | Ich glaube nicht, dass der Gutachter das Auto gesehen hat.",
+    "Ojalá hubiera ido antes al médico. | Wäre ich doch früher zum Arzt gegangen."
+   ],
+   "merk": {
+    "f": "haya / hayas / hayamos / hayan + Partizip (jetzt bewertet) · hubiera / hubieras / hubiéramos / hubieran + Partizip (damals / irreal)",
+    "b": "Perfecto de subjuntivo: ‚dass … hat‘ aus heutiger Sicht. Pluscuamperfecto: ‚dass … hatte‘ oder ‚hätte doch …‘."
+   },
+   "words": [
+    "si_hubiera_sabido",
+    "de_haberlo_sabido",
+    "ojala_pasado",
+    "si_hubiera_ido_antes",
+    "perito",
+    "parte_amistoso",
+    "atestado",
+    "culpable",
+    "colision",
+    "chocar",
+    "choque",
+    "victima",
+    "declaracion",
+    "a_todo_riesgo",
+    "a_terceros",
+    "dano_material",
+    "importe",
+    "abonar",
+    "rechazo",
+    "letra_pequena",
+    "alegar",
+    "recurso",
+    "seguro_de_hogar",
+    "hurto",
+    "infraccion",
+    "saltarse",
+    "ceder_el_paso",
+    "diagnostico",
+    "complicacion",
+    "recuperacion"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Zwei zusammengesetzte Formen des Subjuntivo"
+      ],
+      [
+       "",
+       " – beide mit "
+      ],
+      [
+       "i",
+       "haber"
+      ],
+      [
+       "",
+       " + Partizip."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [],
+      [
+       [
+        "",
+        "Perfecto de subjuntivo"
+       ]
+      ],
+      [
+       [
+        "",
+        "Pluscuamperfecto de subjuntivo"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "yo"
+        ]
+       ],
+       [
+        [
+         "b",
+         "haya"
+        ],
+        [
+         "",
+         " firmado"
+        ]
+       ],
+       [
+        [
+         "b",
+         "hubiera"
+        ],
+        [
+         "",
+         " firmado"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "tú"
+        ]
+       ],
+       [
+        [
+         "b",
+         "hayas"
+        ],
+        [
+         "",
+         " firmado"
+        ]
+       ],
+       [
+        [
+         "b",
+         "hubieras"
+        ],
+        [
+         "",
+         " firmado"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "él / ella"
+        ]
+       ],
+       [
+        [
+         "b",
+         "haya"
+        ],
+        [
+         "",
+         " firmado"
+        ]
+       ],
+       [
+        [
+         "b",
+         "hubiera"
+        ],
+        [
+         "",
+         " firmado"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "nosotros"
+        ]
+       ],
+       [
+        [
+         "b",
+         "hayamos"
+        ],
+        [
+         "",
+         " firmado"
+        ]
+       ],
+       [
+        [
+         "b",
+         "hubiéramos"
+        ],
+        [
+         "",
+         " firmado"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "ellos"
+        ]
+       ],
+       [
+        [
+         "b",
+         "hayan"
+        ],
+        [
+         "",
+         " firmado"
+        ]
+       ],
+       [
+        [
+         "b",
+         "hubieran"
+        ],
+        [
+         "",
+         " firmado"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Perfecto de subjuntivo"
+      ],
+      [
+       "",
+       " – etwas Vergangenes, heute bewertet: "
+      ],
+      [
+       "i",
+       "Me alegro de que "
+      ],
+      [
+       "i",
+       "hayas venido"
+      ],
+      [
+       "i",
+       "."
+      ],
+      [
+       "",
+       " · "
+      ],
+      [
+       "i",
+       "No creo que "
+      ],
+      [
+       "i",
+       "haya llegado"
+      ],
+      [
+       "i",
+       " el perito."
+      ],
+      [
+       "",
+       " · "
+      ],
+      [
+       "i",
+       "Espero que "
+      ],
+      [
+       "i",
+       "hayáis encontrado"
+      ],
+      [
+       "i",
+       " el sitio."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Pluscuamperfecto de subjuntivo"
+      ],
+      [
+       "",
+       " – Vorvergangenheit nach einem vergangenen Auslöser, oder etwas, das nicht passiert ist: "
+      ],
+      [
+       "i",
+       "Me molestó que no me "
+      ],
+      [
+       "i",
+       "hubieras llamado"
+      ],
+      [
+       "i",
+       "."
+      ],
+      [
+       "",
+       " · "
+      ],
+      [
+       "i",
+       "¡Ojalá "
+      ],
+      [
+       "i",
+       "hubiera ido"
+      ],
+      [
+       "i",
+       " antes!"
+      ],
+      [
+       "",
+       " (Wäre ich doch …)"
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " „Schön, dass du gekommen "
+      ],
+      [
+       "i",
+       "bist"
+      ],
+      [
+       "",
+       "“ – Deutsch bleibt beim Indikativ. Spanisch bewertet mit Subjuntivo: "
+      ],
+      [
+       "i",
+       "Me alegro de que "
+      ],
+      [
+       "i",
+       "hayas"
+      ],
+      [
+       "i",
+       " venido."
+      ],
+      [
+       "",
+       " Und „hätte doch“ heißt "
+      ],
+      [
+       "i",
+       "ojalá + hubiera"
+      ],
+      [
+       "",
+       ": "
+      ],
+      [
+       "i",
+       "¡Ojalá "
+      ],
+      [
+       "i",
+       "hubiera"
+      ],
+      [
+       "i",
+       " leído la letra pequeña!"
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Siento mucho que hayas tenido un accidente. Es una suerte que nadie haya resultado herido. Pero no creo que el seguro pague todo: ¡ojalá hubieras contratado el seguro a todo riesgo!",
+    "targets": [
+     "hayas",
+     "tenido",
+     "haya",
+     "resultado",
+     "hubieras",
+     "contratado"
+    ],
+    "q": {
+     "q": "Welche Form drückt aus, dass etwas nicht passiert ist?",
+     "o": [
+      "hubieras contratado",
+      "hayas tenido",
+      "haya resultado"
+     ],
+     "a": 0,
+     "why": "ojalá + hubiera = hätte doch (ist nicht passiert)."
+    }
+   },
+   "choice": [
+    {
+     "s": "Me alegro de que ___ bien. (Du bist gut angekommen.)",
+     "q": "Welche Form passt?",
+     "o": [
+      "hayas llegado",
+      "has llegado"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "me alegro de que → Subjuntivo."
+    },
+    {
+     "s": "¡Ojalá hubiera leído la letra pequeña!",
+     "q": "Hat die Person das Kleingedruckte gelesen?",
+     "o": [
+      "nein",
+      "ja"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "ojalá + hubiera → ist nicht passiert."
+    },
+    {
+     "s": "No creo que el perito ___ el coche todavía.",
+     "q": "Welche Form passt?",
+     "o": [
+      "haya visto",
+      "ha visto"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "no creo que → Subjuntivo."
+    },
+    {
+     "s": "Me molestó que no me ___.",
+     "q": "Welche Form passt? (Du hattest mich nicht angerufen.)",
+     "o": [
+      "hubieras llamado",
+      "hayas llamado"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "Auslöser Vergangenheit + davor → hubiera."
+    },
+    {
+     "s": "Es posible que el otro conductor se haya saltado el semáforo.",
+     "q": "Wie sicher ist das?",
+     "o": [
+      "möglich",
+      "sicher",
+      "ausgeschlossen"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "es posible que = vielleicht."
+    }
+   ],
+   "type": [
+    {
+     "s": "Espero que ___ rellenado el parte. (tú)",
+     "h": "haber",
+     "a": [
+      "hayas"
+     ],
+     "code": "PER",
+     "rule": "tú → hayas."
+    },
+    {
+     "s": "Dudo que el seguro ___ abonado el importe.",
+     "h": "haber",
+     "a": [
+      "haya"
+     ],
+     "code": "PER",
+     "rule": "él → haya."
+    },
+    {
+     "s": "¡Ojalá ___ cedido el paso! (yo)",
+     "h": "haber, irreal",
+     "a": [
+      "hubiera"
+     ],
+     "code": "PER",
+     "rule": "ojalá + hubiera."
+    },
+    {
+     "s": "No me pareció bien que ___ firmado sin leerlo. (ellos)",
+     "h": "haber, Vergangenheit",
+     "a": [
+      "hubieran"
+     ],
+     "code": "PER",
+     "rule": "Vergangenheit + davor → hubieran."
+    },
+    {
+     "s": "Me alegro de que todo ___ salido bien.",
+     "h": "haber",
+     "a": [
+      "haya"
+     ],
+     "code": "PER",
+     "rule": "me alegro de que → haya."
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Creo que el perito ya ___ venido.",
+     "o": [
+      "ha",
+      "haya"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "creo que → Indikativ."
+    },
+    {
+     "s": "No creo que el perito ya ___ venido.",
+     "o": [
+      "haya",
+      "ha"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "no creo que → Subjuntivo."
+    },
+    {
+     "s": "Si ___ el seguro a todo riesgo, ahora estarías tranquilo.",
+     "o": [
+      "hubieras contratado",
+      "habías contratado"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "irreale Bedingung → hubiera."
+    },
+    {
+     "s": "El otro coche ___ la culpa.",
+     "o": [
+      "tuvo",
+      "tuviera"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "Tatsache → Indikativ."
+    },
+    {
+     "s": "La víctima ___ en el hospital ahora.",
+     "o": [
+      "está",
+      "es"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "Ort → estar."
+    }
+   ],
+   "read": {
+    "title": "Después del choque",
+    "text": "Hola, Elena: siento mucho que hayas tenido ese choque y me alegro de que no te hayas hecho daño. Es normal que estés nerviosa. Es importante que hayas rellenado el parte amistoso con el otro conductor. Me extraña que el seguro haya rechazado el daño material: ¿has leído la letra pequeña? Si me lo hubieras dicho antes, te habría ayudado con la declaración. Llámame, Pablo.",
+    "q": [
+     {
+      "q": "¿Se ha hecho daño Elena?",
+      "o": [
+       "No.",
+       "Sí, mucho.",
+       "No se sabe."
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué ha hecho bien Elena?",
+      "o": [
+       "rellenar el parte amistoso",
+       "llamar a la policía",
+       "leer la letra pequeña"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué le extraña a Pablo?",
+      "o": [
+       "que el seguro haya rechazado el daño",
+       "que Elena esté nerviosa",
+       "que haya un choque"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Ein Freund hatte einen kleinen Unfall. Schreib ihm 5 Sätze: Mitgefühl, was gut war, was du bezweifelst, und was du dir für ihn gewünscht hättest. Mit haya + Partizip und hubiera + Partizip.",
+    "minSent": 5,
+    "req": [
+     {
+      "label": "haya + Partizip",
+      "re": "\\bhay(a|as|amos|an) \\w+(ado|ido|cho|sto|to)\\b",
+      "min": 2
+     },
+     {
+      "label": "hubiera + Partizip",
+      "re": "\\bhubier(a|as|amos|an) \\w+(ado|ido|cho|sto|to)\\b"
+     }
+    ],
+    "model": "Siento mucho que hayas tenido el accidente. Me alegro de que nadie haya resultado herido. Es bueno que hayas hablado con el perito. No creo que el seguro haya rechazado todo. Ojalá hubieras contratado el seguro a todo riesgo.",
+    "codes": [
+     "TEM",
+     "PER",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Schön, dass du gekommen bist. → ?",
+     "a": [
+      "me alegro de que hayas venido"
+     ],
+     "code": "TEM"
+    },
+    {
+     "p": "Hätte ich doch das Kleingedruckte gelesen! → ?",
+     "a": [
+      "¡ojalá hubiera leído la letra pequeña!",
+      "ojalá hubiera leído la letra pequeña"
+     ],
+     "code": "TEM",
+     "accent": "¡ojalá hubiera leído la letra pequeña!"
+    },
+    {
+     "p": "Ich glaube nicht, dass er es gesehen hat. → ?",
+     "a": [
+      "no creo que lo haya visto"
+     ],
+     "code": "TEM"
+    },
+    {
+     "p": "Es störte mich, dass du nicht angerufen hattest. → ?",
+     "a": [
+      "me molestó que no hubieras llamado"
+     ],
+     "code": "TEM"
+    },
+    {
+     "vars": [
+      [
+       "Me alegro de que ___ venido. (tú)",
+       "hayas"
+      ],
+      [
+       "Ojalá ___ sabido antes. (yo)",
+       "hubiera"
+      ],
+      [
+       "Dudo que lo ___ hecho. (ellos)",
+       "hayan"
+      ],
+      [
+       "Me extrañó que no ___ llamado. (él)",
+       "hubiera"
+      ]
+     ],
+     "code": "PER"
+    }
+   ],
+   "fast": [
+    [
+     "Me alegro de que ___ venido.",
+     [
+      "hayas",
+      "has"
+     ],
+     0
+    ],
+    [
+     "¡Ojalá ___ ido antes!",
+     [
+      "hubiera",
+      "haya"
+     ],
+     0
+    ],
+    [
+     "Creo que ___ llegado.",
+     [
+      "ha",
+      "haya"
+     ],
+     0
+    ],
+    [
+     "No creo que ___ llegado.",
+     [
+      "haya",
+      "ha"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Elena",
+    "Pablo"
+   ],
+   "cluster": "B2-K13"
+  },
+  {
+   "id": "L27",
+   "block": 2,
+   "title": "Si tuviera, si hubiera tenido: alle Bedingungssätze",
+   "emoji": "🔀",
+   "can": "Ich kann über Mögliches, Unwahrscheinliches und Verpasstes in Bedingungen sprechen.",
+   "parrot": [
+    "Si tengo tiempo, te llamo. | Wenn ich Zeit habe, rufe ich dich an.",
+    "Si tuviera más dinero, compraría el piso. | Wenn ich mehr Geld hätte, würde ich die Wohnung kaufen.",
+    "Si hubiera sabido el precio, no lo habría firmado. | Hätte ich den Preis gekannt, hätte ich nicht unterschrieben."
+   ],
+   "merk": {
+    "f": "real: si + Präsens → Präsens/Futuro · irreal: si + tuviera → -ría · verpasst: si + hubiera + Partizip → habría + Partizip",
+    "b": "Nach ‚si‘ steht nie Futuro oder Condicional – das Würde-Wort gehört immer in den anderen Satzteil."
+   },
+   "words": [
+    "si_pudiera",
+    "si_tuviera",
+    "si_fuera",
+    "habria",
+    "de_no_ser_por",
+    "en_caso_de_que",
+    "siempre_que",
+    "siempre_y_cuando",
+    "a_menos_que",
+    "salvo_que",
+    "con_la_condicion_de_que",
+    "suponiendo_que",
+    "como_si",
+    "aunque_subj",
+    "mascota",
+    "fianza_deposito",
+    "devolver_fianza",
+    "entrega_de_llaves",
+    "estado_vivienda",
+    "certificado_energetico",
+    "plazo_de_preaviso",
+    "conforme",
+    "estipular",
+    "penalizacion",
+    "incumplir",
+    "demanda",
+    "juicio",
+    "normativa",
+    "vencimiento"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Drei Arten von Bedingungen"
+      ],
+      [
+       "",
+       " – nach "
+      ],
+      [
+       "i",
+       "si"
+      ],
+      [
+       "",
+       " steht nie Futuro und nie Condicional."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Art"
+       ]
+      ],
+      [
+       [
+        "",
+        "si-Teil"
+       ]
+      ],
+      [
+       [
+        "",
+        "Hauptsatz"
+       ]
+      ],
+      [
+       [
+        "",
+        "Beispiel"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "real / wahrscheinlich"
+        ]
+       ],
+       [
+        [
+         "",
+         "Präsens"
+        ]
+       ],
+       [
+        [
+         "",
+         "Präsens, Futuro, Imperativ"
+        ]
+       ],
+       [
+        [
+         "",
+         "Si "
+        ],
+        [
+         "b",
+         "llueve"
+        ],
+        [
+         "",
+         ", "
+        ],
+        [
+         "b",
+         "me quedo"
+        ],
+        [
+         "",
+         " en casa."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "unwahrscheinlich / irreal jetzt"
+        ]
+       ],
+       [
+        [
+         "",
+         "Subj. imperfecto"
+        ]
+       ],
+       [
+        [
+         "",
+         "Condicional"
+        ]
+       ],
+       [
+        [
+         "",
+         "Si "
+        ],
+        [
+         "b",
+         "tuviera"
+        ],
+        [
+         "",
+         " perro, "
+        ],
+        [
+         "b",
+         "buscaría"
+        ],
+        [
+         "",
+         " otro piso."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "verpasst (Vergangenheit)"
+        ]
+       ],
+       [
+        [
+         "",
+         "Subj. pluscuamperfecto"
+        ]
+       ],
+       [
+        [
+         "",
+         "Condicional compuesto"
+        ]
+       ],
+       [
+        [
+         "",
+         "Si "
+        ],
+        [
+         "b",
+         "hubiera leído"
+        ],
+        [
+         "",
+         " el contrato, "
+        ],
+        [
+         "b",
+         "habría visto"
+        ],
+        [
+         "",
+         " la cláusula."
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Gemischt:"
+      ],
+      [
+       "",
+       " Vergangene Bedingung, heutige Folge: "
+      ],
+      [
+       "i",
+       "Si "
+      ],
+      [
+       "i",
+       "hubiera firmado"
+      ],
+      [
+       "i",
+       ", ahora "
+      ],
+      [
+       "i",
+       "viviría"
+      ],
+      [
+       "i",
+       " allí."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Andere Bedingungswörter"
+      ],
+      [
+       "",
+       " verlangen immer Subjuntivo: "
+      ],
+      [
+       "i",
+       "en caso de que, siempre que (sofern), a menos que, salvo que (es sei denn), con la condición de que"
+      ],
+      [
+       "",
+       " · "
+      ],
+      [
+       "b",
+       "*como si"
+      ],
+      [
+       "",
+       " + Subj. imperfecto"
+      ],
+      [
+       "i",
+       ": "
+      ],
+      [
+       "",
+       "Habla como si "
+      ],
+      [
+       "b",
+       "fuera"
+      ],
+      [
+       "",
+       " el dueño.*"
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Umgangssprache:"
+      ],
+      [
+       "",
+       " Statt "
+      ],
+      [
+       "i",
+       "habría"
+      ],
+      [
+       "",
+       " hört man oft auch "
+      ],
+      [
+       "i",
+       "hubiera"
+      ],
+      [
+       "",
+       ": "
+      ],
+      [
+       "i",
+       "Si lo hubiera sabido, no lo "
+      ],
+      [
+       "i",
+       "hubiera"
+      ],
+      [
+       "i",
+       " firmado."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " „Wenn ich Zeit "
+      ],
+      [
+       "i",
+       "hätte"
+      ],
+      [
+       "",
+       ", "
+      ],
+      [
+       "i",
+       "würde"
+      ],
+      [
+       "",
+       " ich …“ – Deutsch erlaubt „würde“ auch im wenn-Teil („wenn ich kommen würde“). Spanisch nie: "
+      ],
+      [
+       "i",
+       "Si "
+      ],
+      [
+       "i",
+       "viniera"
+      ],
+      [
+       "i",
+       "* – niemals "
+      ],
+      [
+       "",
+       "si vendría*."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Si el arrendador no devuelve la fianza, iremos a juicio. Si tuviéramos el inventario firmado, sería más fácil. Si hubiéramos hecho fotos el día de la entrega de llaves, ahora no tendríamos este problema.",
+    "targets": [
+     "devuelve",
+     "iremos",
+     "tuviéramos",
+     "sería",
+     "hubiéramos",
+     "hecho",
+     "tendríamos"
+    ],
+    "q": {
+     "q": "Welcher Satz spricht über etwas Verpasstes?",
+     "o": [
+      "der dritte",
+      "der erste",
+      "der zweite"
+     ],
+     "a": 0,
+     "why": "si + hubiéramos hecho = hätten wir gemacht (ist nicht passiert)."
+    }
+   },
+   "choice": [
+    {
+     "s": "Si ___ tiempo, te ayudo.",
+     "q": "Welche Form passt?",
+     "o": [
+      "tengo",
+      "tendré",
+      "tuviera"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "realer Fall → Präsens."
+    },
+    {
+     "s": "Si ___ más dinero, compraría la casa.",
+     "q": "Welche Form passt?",
+     "o": [
+      "tuviera",
+      "tendría",
+      "tengo"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "irreal → Subj. imperfecto."
+    },
+    {
+     "s": "Si lo hubiera sabido, no ___.",
+     "q": "Welche Form passt?",
+     "o": [
+      "habría firmado",
+      "firmaría",
+      "firmé"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "verpasst → habría + Partizip."
+    },
+    {
+     "s": "Te devuelvo la fianza siempre que el piso ___ limpio.",
+     "q": "Welche Form passt?",
+     "o": [
+      "esté",
+      "está"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "siempre que (sofern) → Subjuntivo."
+    },
+    {
+     "s": "Habla como si ___ el dueño.",
+     "q": "Welche Form passt?",
+     "o": [
+      "fuera",
+      "es",
+      "sea"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "como si → Subj. imperfecto."
+    }
+   ],
+   "type": [
+    {
+     "s": "Si el contrato ___ más claro, lo firmaría. (ser)",
+     "h": "irreal",
+     "a": [
+      "fuera"
+     ],
+     "code": "TEM",
+     "rule": "si + fuera."
+    },
+    {
+     "s": "Si ___ leído la cláusula, no habría firmado. (yo, haber)",
+     "h": "verpasst",
+     "a": [
+      "hubiera"
+     ],
+     "code": "TEM",
+     "rule": "si + hubiera + Partizip."
+    },
+    {
+     "s": "Si no pagas a tiempo, te ___ una penalización. (ellos, poner, Futuro)",
+     "h": "real",
+     "a": [
+      "pondrán"
+     ],
+     "code": "PER",
+     "rule": "real → Futuro.",
+     "accent": "pondrán"
+    },
+    {
+     "s": "Si pudiera, ___ con un perro. (yo, vivir)",
+     "h": "irreal",
+     "a": [
+      "viviría"
+     ],
+     "code": "TEM",
+     "rule": "irreal → Condicional.",
+     "accent": "viviría"
+    },
+    {
+     "s": "No firmo a menos que ___ la cláusula. (ustedes, cambiar)",
+     "h": "Subjuntivo",
+     "a": [
+      "cambien"
+     ],
+     "code": "TEM",
+     "rule": "a menos que → Subjuntivo."
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Si ___ mañana, no iremos a la playa.",
+     "o": [
+      "llueve",
+      "lloverá"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "Nach si nie Futuro."
+    },
+    {
+     "s": "Si tuviera mascota, ___ un piso con terraza.",
+     "o": [
+      "buscaría",
+      "buscaré"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "irreal → Condicional."
+    },
+    {
+     "s": "En caso de que ___ problemas, llámame.",
+     "o": [
+      "haya",
+      "hay"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "en caso de que → Subjuntivo."
+    },
+    {
+     "s": "Me pidió que ___ el inventario.",
+     "o": [
+      "firmara",
+      "firme"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "pidió → Subj. imperfecto."
+    },
+    {
+     "s": "El piso ___ en muy buen estado.",
+     "o": [
+      "está",
+      "es"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "Zustand → estar."
+    }
+   ],
+   "read": {
+    "title": "La fianza",
+    "text": "Cuando Marcos dejó el piso, el arrendador no le quiso devolver la fianza: decía que las paredes estaban sucias. Marcos le escribió: «Si me devuelve la fianza esta semana, no iré a juicio. Si hubiéramos hecho el inventario con usted el día de la entrega de llaves, ahora no tendríamos este problema». El arrendador contestó que le devolvería la fianza siempre que Marcos pagara la pintura. Marcos aceptó, aunque le parecía injusto.",
+    "q": [
+     {
+      "q": "¿Por qué no quería devolver la fianza el arrendador?",
+      "o": [
+       "por las paredes sucias",
+       "por un impago",
+       "por la mascota"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué habría evitado el problema?",
+      "o": [
+       "hacer el inventario con el arrendador",
+       "pagar más renta",
+       "no tener mascota"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Con qué condición devuelve la fianza?",
+      "o": [
+       "que Marcos pague la pintura",
+       "que Marcos vaya a juicio",
+       "que firme otro contrato"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Was würdest du tun, wenn … ? Schreib 6 Sätze über Wohnen: zwei reale, zwei irreale und zwei verpasste Bedingungen (si hubiera …, habría …).",
+    "minSent": 6,
+    "req": [
+     {
+      "label": "si + Präsens",
+      "re": "\\bsi \\w+ ?\\w*(o|as|a|amos|an|es|e|en)\\b"
+     },
+     {
+      "label": "si + Subj. imperfecto",
+      "re": "\\bsi \\w+(ara|iera|era)s?\\b"
+     },
+     {
+      "label": "si + hubiera",
+      "re": "\\bsi (no )?hubier(a|as|amos|an)\\b"
+     },
+     {
+      "label": "habría + Partizip",
+      "re": "\\bhabr[ií](a|as|amos|an) \\w+(ado|ido|cho|sto|to)\\b"
+     }
+    ],
+    "model": "Si encuentro un piso cerca del trabajo, lo alquilo. Si la renta sube, buscaré otro. Si tuviera más dinero, viviría en el centro. Si fuera posible, tendría un perro. Si hubiera leído el contrato, habría visto la penalización. Si hubiéramos hecho fotos, el arrendador nos habría devuelto la fianza.",
+    "codes": [
+     "TEM",
+     "PER",
+     "ORT"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Wenn ich Zeit habe, rufe ich dich an. → ?",
+     "a": [
+      "si tengo tiempo, te llamo",
+      "si tengo tiempo te llamo"
+     ],
+     "code": "TEM",
+     "accent": "si tengo tiempo, te llamo"
+    },
+    {
+     "p": "Wenn ich mehr Geld hätte, würde ich die Wohnung kaufen. → ?",
+     "a": [
+      "si tuviera más dinero, compraría el piso",
+      "si tuviera más dinero compraría el piso"
+     ],
+     "code": "TEM",
+     "accent": "si tuviera más dinero, compraría el piso"
+    },
+    {
+     "p": "Hätte ich es gewusst, hätte ich nicht unterschrieben. → ?",
+     "a": [
+      "si lo hubiera sabido, no habría firmado",
+      "si lo hubiera sabido no habría firmado"
+     ],
+     "code": "TEM",
+     "accent": "si lo hubiera sabido, no habría firmado"
+    },
+    {
+     "p": "als ob er der Besitzer wäre → ?",
+     "a": [
+      "como si fuera el dueño"
+     ],
+     "code": "TEM"
+    },
+    {
+     "vars": [
+      [
+       "Si ___ tiempo, voy. (tener)",
+       "tengo"
+      ],
+      [
+       "Si ___ tiempo, iría. (tener)",
+       "tuviera"
+      ],
+      [
+       "Si ___ tenido tiempo, habría ido.",
+       "hubiera"
+      ],
+      [
+       "Si tuviera perro, ___ un jardín. (querer)",
+       "querría"
+      ]
+     ],
+     "code": "TEM"
+    }
+   ],
+   "fast": [
+    [
+     "Si ___ (llover), me quedo.",
+     [
+      "llueve",
+      "lloverá"
+     ],
+     0
+    ],
+    [
+     "Si ___ rico, viajaría.",
+     [
+      "fuera",
+      "sería"
+     ],
+     0
+    ],
+    [
+     "Si lo hubiera sabido, ___",
+     [
+      "habría ido",
+      "iré"
+     ],
+     0
+    ],
+    [
+     "como si ___ (saber)",
+     [
+      "supiera",
+      "sabe"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Marcos"
+   ],
+   "cluster": "B2-K13"
+  }
+ ]
+}

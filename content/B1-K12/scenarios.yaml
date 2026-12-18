@@ -131,7 +131,7 @@ scenarios:
         model: En Alemania, en Navidad se decora un árbol.
         hint: man schmückt = se decora
       - type: Sag, dass du hoffst, nächstes Jahr zu den Fallas zu kommen.
-        acc: ["ojala|espero"]
+        acc: ["ojala|espero", "fallas|ano que viene|proximo ano"]
         model: Ojalá pueda ver las Fallas el año que viene.
         hint: ojalá + Subjuntivo
     test:

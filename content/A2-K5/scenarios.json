@@ -270,6 +270,52 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Información para los pasajeros",
+      "text": "Atención, por favor. El tren con destino Madrid, con salida a las 10:15, tiene un retraso de veinte minutos. Saldrá del andén 4. Los pasajeros con billete para Cuenca tienen que hacer transbordo en Requena. Les recordamos que es obligatorio validar el billete. Gracias. El tren con destino Barcelona sale a su hora, a las 10:30, del andén 2. La cafetería está al lado del andén 1.",
+      "gloss": {
+       "atención": "Achtung",
+       "salida": "Abfahrt",
+       "obligatorio": "Pflicht",
+       "recordamos": "wir erinnern",
+       "a su hora": "pünktlich",
+       "cafetería": "Café",
+       "Barcelona": "Barcelona"
+      },
+      "q": [
+       {
+        "q": "¿Cuántos minutos de retraso tiene el tren?",
+        "o": [
+         "veinte",
+         "diez",
+         "quince"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿De qué andén sale?",
+        "o": [
+         "del 4",
+         "del 10",
+         "del 15"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Dónde tienen que hacer transbordo los pasajeros para Cuenca?",
+        "o": [
+         "en Requena",
+         "en Madrid",
+         "en Cuenca"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -529,6 +575,49 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "Un fin de semana en Granada",
+      "text": "¡Hola, Sara! Te escribo desde Granada. El viernes llegamos tarde porque el tren tuvo retraso. El sábado visitamos la Alhambra: fue increíble. Por la noche cenamos tapas en un bar pequeño y conocimos a unos chicos muy simpáticos. Hoy hemos dado un paseo por el barrio antiguo. ¡Volvemos mañana! Besos, Clara Granada es una ciudad muy bonita y tranquila. Te traigo un regalo.",
+      "gloss": {
+       "besos": "Küsse",
+       "antiguo": "alt",
+       "tapas": "Tapas",
+       "regalo": "Geschenk"
+      },
+      "q": [
+       {
+        "q": "¿Por qué llegaron tarde?",
+        "o": [
+         "El tren tuvo retraso.",
+         "Se perdieron.",
+         "Fueron en coche."
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué visitaron el sábado?",
+        "o": [
+         "la Alhambra",
+         "un museo",
+         "la playa"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué han hecho hoy?",
+        "o": [
+         "un paseo por el barrio antiguo",
+         "una excursión a la montaña",
+         "compras"
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   },
@@ -698,7 +787,8 @@
        "you": "type",
        "q": "Wähle die Berge, weil es windig ist.",
        "acc": [
-        "(?<!\\w)(?:montana)(?!\\w)"
+        "(?<!\\w)(?:montana)(?!\\w)",
+        "(?<!\\w)(?:viento)(?!\\w)"
        ],
        "model": "A la montaña, porque hace viento.",
        "hint": "weil = porque"
@@ -768,6 +858,51 @@
        "hint": ""
       }
      ]
+    },
+    {
+     "kind": "read",
+     "title": "Lesen",
+     "item": {
+      "title": "El tiempo para el fin de semana",
+      "text": "Previsión para el fin de semana: el sábado hará sol en toda la costa, con temperaturas de 28 grados. En la montaña habrá nubes por la tarde y puede llover. El domingo llegará viento del norte y bajarán las temperaturas. Si van de excursión, lleven paraguas y una chaqueta. El lunes volverá el buen tiempo en toda la región. Buen fin de semana.",
+      "gloss": {
+       "costa": "Küste",
+       "norte": "Norden",
+       "bajarán": "werden sinken",
+       "lleven": "nehmen Sie mit",
+       "habrá": "es wird geben",
+       "región": "Region"
+      },
+      "q": [
+       {
+        "q": "¿Qué tiempo hará el sábado en la costa?",
+        "o": [
+         "sol",
+         "lluvia",
+         "viento"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Dónde puede llover?",
+        "o": [
+         "en la montaña",
+         "en la costa",
+         "en la ciudad"
+        ],
+        "a": 0
+       },
+       {
+        "q": "¿Qué pasará el domingo?",
+        "o": [
+         "Bajarán las temperaturas.",
+         "Hará más calor.",
+         "Nevará."
+        ],
+        "a": 0
+       }
+      ]
+     }
     }
    ]
   }

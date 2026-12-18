@@ -34,7 +34,7 @@ scenarios:
         hint: könnte ich … = ¿podría …?
       - say: "No, lo siento. Tendrá que pedir otra cita. | Nein, tut mir leid. Sie müssen einen neuen Termin machen."
       - type: Frag, wann der nächste freie Termin ist.
-        acc: ["proxim|cuando"]
+        acc: ["cuando", "cita"]
         model: ¿Cuándo sería la próxima cita libre?
         hint: der nächste = el próximo / la próxima
     test:

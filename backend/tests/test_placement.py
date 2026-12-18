@@ -113,7 +113,8 @@ def test_each_lesson_is_decided_on_its_own(client):
     r = post(client, "/api/learning/placement", {"answers": answer(qs, wrong_lessons=["L03"], skip_lessons=["L05"])})
     assert r.status_code == 200, r.content
     body = r.json()
-    assert body["recognized"] == ["L01", "L02", "L04", "L06", "L07"]
+    # Aufgabe 10: alle außer den falsch bzw. mit „weiß nicht“ beantworteten, wie viele Lektionen es auch gibt
+    assert body["recognized"] == [L["id"] for L in catalog.lessons() if L["id"] not in ("L03", "L05")]
     assert body["start"] == "L03"
     states = dict(LessonState.objects.filter(user=user()).values_list("lesson_id", "status"))
     assert states == {k: "skipped" for k in body["recognized"]}

@@ -517,3 +517,296 @@ lessons:
     - - ciudad
       - ciudades
     - 1
+- id: L38
+  block: 1
+  title: Zahlen, Uhrzeit, Datum
+  emoji: 🕒
+  can: Ich kann Preise, Uhrzeiten und Termine verstehen und sagen – etwa um mich im Café zu verabreden.
+  parrot:
+  - Son las tres y media. | Es ist halb vier.
+  - Mi cumpleaños es el doce de mayo. | Mein Geburtstag ist am zwölften Mai.
+  - El café cuesta un euro con veinte. | Der Kaffee kostet einen Euro zwanzig.
+  merk:
+    f: es la una · son las dos / tres … · y cuarto · y media · menos cuarto · a las + Uhrzeit · el + Zahl + de +
+      Monat
+    b: 'Uhrzeit mit ‚ser‘ und Artikel: es la una (eine Uhr), son las dos (alles ab zwei ist Plural).'
+  words:
+  - num_cero
+  - num_uno
+  - num_dos
+  - num_tres
+  - num_cuatro
+  - num_cinco
+  - num_seis
+  - num_siete
+  - num_ocho
+  - num_nueve
+  - num_diez
+  - num_doce
+  - num_quince
+  - num_veinte
+  - num_treinta
+  - num_cien
+  - hora
+  - que_hora_es
+  - es_la_una
+  - son_las
+  - a_las
+  - y_media
+  - y_cuarto
+  - menos_cuarto
+  - de_la_manana
+  - de_la_tarde
+  - lunes
+  - viernes
+  - sabado
+  - domingo
+  - mayo
+  - fecha
+  - cumpleanos
+  - euro
+  - centimo
+  - quedar
+  - donde_quedamos
+  - nos_vemos
+  theory: |
+    **Zahlen 16–29** schreibt man zusammen: *dieciséis, veintiuno, veintidós*. **Ab 31** mit *y*: *treinta y uno, cuarenta y cinco*. Vor männlichen Nomen wird *uno* zu *un*: *un euro, veintiún años*.
+
+    **Uhrzeit:** mit *ser* und Artikel – *la* steht für *la hora*.
+
+    | Uhrzeit | Spanisch |
+    |---|---|
+    | 1:00 | **Es la** una. |
+    | 3:00 | **Son las** tres. |
+    | 3:15 | Son las tres **y cuarto**. |
+    | 3:30 | Son las tres **y media**. |
+    | 3:45 | Son las cuatro **menos cuarto**. |
+    | 3:10 / 3:50 | las tres y diez / las cuatro menos diez |
+
+    **Wann?** *a las* + Uhrzeit: *Quedamos **a las** ocho.* · Tageszeit: *de la mañana, de la tarde, de la noche*.
+
+    **Datum:** *el* + Zahl + *de* + Monat: *el doce **de** mayo*. Wochentag mit Artikel: ***el** lunes* (am Montag), ***los** lunes* (montags).
+
+    > **Kontrast zum Deutschen:** „Halb vier“ zählt im Deutschen zur nächsten Stunde, Spanisch von der vorigen: *las tres y media*. Und Monate und Wochentage schreibt man im Spanischen klein: *el lunes, en mayo*.
+  notice:
+    text: —¿Quedamos el sábado? —Vale. ¿A qué hora? —A las cinco y media. —Perfecto. ¿Dónde quedamos? —En el café
+      Sol. Un café cuesta un euro con veinte.
+    targets:
+    - sábado
+    - las
+    - cinco
+    - media
+    - euro
+    - veinte
+    q:
+      q: Um wie viel Uhr treffen sie sich?
+      o:
+      - '17:30'
+      - '16:30'
+      - '17:15'
+      a: 0
+      why: las cinco y media = halb sechs (17:30, de la tarde).
+  choice:
+  - s: Son las tres y media.
+    q: Wie spät ist es?
+    o:
+    - '3:30'
+    - '2:30'
+    - '3:15'
+    a: 0
+    code: LEX
+    why: y media = halb, ab der vorigen Stunde.
+    de: true
+  - s: ___ la una.
+    q: Welche Form passt?
+    o:
+    - Es
+    - Son
+    a: 0
+    code: PER
+    why: eine Uhr → es la una.
+  - s: ___ las dos.
+    q: Welche Form passt?
+    o:
+    - Son
+    - Es
+    a: 0
+    code: PER
+    why: ab zwei → son las.
+  - s: Son las cuatro menos cuarto.
+    q: Wie spät ist es?
+    o:
+    - '3:45'
+    - '4:15'
+    - '4:45'
+    a: 0
+    code: LEX
+    why: menos cuarto = Viertel vor.
+    de: true
+  - s: Mi cumpleaños es el doce de mayo.
+    q: Wann ist der Geburtstag?
+    o:
+    - 12. Mai
+    - 2. Mai
+    - 12. März
+    a: 0
+    code: LEX
+    why: el doce de mayo.
+    de: true
+  type:
+  - s: Son las ocho y ___. (8:30)
+    h: Uhrzeit
+    a:
+    - media
+    code: LEX
+    rule: y media = :30.
+  - s: Quedamos ___ las seis.
+    h: um
+    a:
+    - a
+    code: PRE
+    rule: a las + Uhrzeit.
+  - s: treinta y ___ (35)
+    h: Zahl
+    a:
+    - cinco
+    code: LEX
+    rule: ab 31 mit y.
+  - s: Es ___ una y cuarto.
+    h: Artikel
+    a:
+    - la
+    code: GEN
+    rule: la (hora).
+  - s: El café cuesta un euro con ___. (1,20 €)
+    h: Zahl
+    a:
+    - veinte
+    code: LEX
+    rule: veinte = 20.
+  mixed:
+  - s: ___ las diez de la noche.
+    o:
+    - Son
+    - Es
+    a: 0
+    code: PER
+    why: ab zwei → son.
+  - s: El lunes ___ trabajo.
+    o:
+    - tengo
+    - tiene
+    a: 0
+    code: PER
+    why: yo → tengo.
+  - s: La cuenta, ___ favor.
+    o:
+    - por
+    - para
+    a: 0
+    code: PP
+    why: por favor.
+  - s: ___ cumpleaños es en mayo.
+    o:
+    - Mi
+    - Me
+    a: 0
+    code: PRO
+    why: mein → mi.
+  - s: Un café y dos ___, por favor.
+    o:
+    - tostadas
+    - tostada
+    a: 0
+    code: KON
+    why: dos → Plural.
+  read:
+    title: Una cita en el café
+    text: 'Hola, Laura: ¿quedamos el viernes? Trabajo hasta las cinco. ¿Te va bien a las seis menos cuarto
+      en el café Sol? En el café, un café con leche cuesta un euro con cincuenta. El sábado no puedo,
+      es el cumpleaños de mi amigo. ¡Nos vemos! Ana'
+    q:
+    - q: ¿Qué día quieren quedar?
+      o:
+      - el viernes
+      - el sábado
+      - el lunes
+      a: 0
+    - q: ¿A qué hora?
+      o:
+      - a las seis menos cuarto
+      - a las cinco
+      - a las seis y cuarto
+      a: 0
+    - q: ¿Cuánto cuesta un café con leche?
+      o:
+      - un euro con cincuenta
+      - un euro con veinte
+      - dos euros
+      a: 0
+  write:
+    prompt: 'Schreib einer Freundin eine kurze Nachricht (4–5 Sätze): Schlag einen Tag und eine Uhrzeit vor, nenn
+      den Ort und dein Geburtsdatum.'
+    minSent: 4
+    req:
+    - label: Wochentag
+      re: \b(el )?(lunes|martes|miércoles|miercoles|jueves|viernes|sábado|sabado|domingo)\b
+    - label: a las + Uhrzeit
+      re: \ba las \w+
+    - label: Datum el … de …
+      re: \bel \w+ de \w+
+    model: 'Hola, Ana: ¿quedamos el sábado? ¿Te va bien a las cinco y media? Quedamos en el café Sol. Mi
+      cumpleaños es el doce de mayo. ¡Nos vemos!'
+    codes:
+    - LEX
+    - PER
+    - PRE
+    - ORT
+  srs:
+  - p: Es ist halb vier. → ?
+    a:
+    - son las tres y media
+    code: LEX
+  - p: Es ist ein Uhr. → ?
+    a:
+    - es la una
+    code: PER
+  - p: Treffen wir uns um acht? → ?
+    a:
+    - ¿quedamos a las ocho?
+    code: PRE
+  - p: am 12. Mai → ?
+    a:
+    - el doce de mayo
+    code: LEX
+  - vars:
+    - - ___ la una. (sein)
+      - es
+    - - ___ las cinco. (sein)
+      - son
+    - - Quedamos ___ las seis.
+      - a
+    - - Son las tres y ___. (3:30)
+      - media
+    code: LEX
+  fast:
+  - - 1:00 → ___ la una
+    - - Es
+      - Son
+    - 0
+  - - 3:30 → las tres y ___
+    - - media
+      - cuarto
+    - 0
+  - - 3:45 → las cuatro ___ cuarto
+    - - menos
+      - y
+    - 0
+  - - 35 → treinta ___ cinco
+    - - y
+      - e
+    - 0
+  names:
+  - Laura
+  - Ana
+  - Sol

@@ -1,1 +1,299 @@
-{"names": ["Jonas","Ana","Pablo","Lucía","Valencia","Mercat","Madrid","Berlín","Hamburgo","García","Max"], "texts": []}
+{
+  "names": [
+    "Jonas",
+    "Ana",
+    "Pablo",
+    "Lucía",
+    "Valencia",
+    "Mercat",
+    "Madrid",
+    "Berlín",
+    "Hamburgo",
+    "García",
+    "Max",
+    "Ruta",
+    "Fallas",
+    "cremà",
+    "Laura",
+    "Hello",
+    "do",
+    "you",
+    "speak",
+    "English",
+    "OK",
+    "Museo Fallero"
+  ],
+  "texts": [
+    {
+      "id": "B1-K12-S29-lesen",
+      "scen": 29,
+      "kind": "read",
+      "genre": "Reklamation",
+      "title": "Reclamación por un pedido",
+      "es": "El 3 de mayo hice un pedido en su tienda online: unas zapatillas de deporte de la marca Ruta, talla 42. Las zapatillas llegaron con un defecto: la suela está rota. Además, me cobraron dos veces el envío. Quiero devolver el producto, que no he usado, y que me devuelvan el dinero. Estoy dentro del plazo de catorce días. No me pidan que pague yo el envío de la devolución, porque el error es suyo. Adjunto fotos y la factura. Respuesta de la tienda: «Estimado cliente: lamentamos mucho lo ocurrido. Hemos comprobado que el cobro del envío fue un error y ya le hemos devuelto el dinero. Un repartidor recogerá las zapatillas en su casa el jueves, sin coste para usted. Cuando las recibamos, le devolveremos el importe completo o, si lo prefiere, le enviaremos un par nuevo».",
+      "de": "Am 3. Mai habe ich in Ihrem Online-Shop bestellt: Sportschuhe der Marke Ruta, Größe 42. Die Schuhe kamen mit einem Mangel an: Die Sohle ist kaputt. Außerdem wurde mir der Versand zweimal berechnet. Ich möchte das Produkt, das ich nicht benutzt habe, zurückgeben und mein Geld zurückbekommen. Ich bin innerhalb der Frist von vierzehn Tagen. Verlangen Sie bitte nicht, dass ich den Rückversand bezahle, denn der Fehler liegt bei Ihnen. Ich füge Fotos und die Rechnung bei. Antwort des Shops: „Sehr geehrter Kunde, wir bedauern den Vorfall sehr. Wir haben festgestellt, dass die Versandkosten ein Fehler waren, und Ihnen das Geld bereits zurückgezahlt. Ein Kurier holt die Schuhe am Donnerstag kostenlos bei Ihnen ab. Wenn wir sie erhalten, erstatten wir den vollen Betrag oder schicken Ihnen auf Wunsch ein neues Paar.“",
+      "gloss": {
+        "suela": "Sohle",
+        "devolución": "Rücksendung",
+        "suyo": "Ihr(er)",
+        "lo ocurrido": "der Vorfall",
+        "repartidor": "Kurier",
+        "coste": "Kosten",
+        "completo": "vollständig",
+        "par": "Paar",
+        "cobraron": "berechneten",
+        "error": "Fehler",
+        "cobro": "Abbuchung",
+        "estimado": "sehr geehrter"
+      },
+      "questions": [
+        {
+          "q": "¿Qué problema tienen las zapatillas?",
+          "qde": "Was ist mit den Schuhen?",
+          "o": [
+            "La suela está rota.",
+            "Son de otra talla.",
+            "No llegaron."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué más ha pasado con el pedido?",
+          "qde": "Was ist mit der Bestellung noch passiert?",
+          "o": [
+            "Le cobraron dos veces el envío.",
+            "Llegó tarde.",
+            "Faltaba la factura."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué no quiere pagar el cliente?",
+          "qde": "Was will der Kunde nicht bezahlen?",
+          "o": [
+            "el envío de la devolución",
+            "las zapatillas",
+            "la factura"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "B1-K12-S36-lesen",
+      "scen": 36,
+      "kind": "read",
+      "genre": "Nachrichtenmeldung",
+      "title": "La ciudad prohíbe los coches en el centro los domingos",
+      "es": "Según ha anunciado hoy el alcalde, a partir de octubre el centro de la ciudad estará cerrado a los coches los domingos. El ayuntamiento afirma que así se reducirá la contaminación y que los vecinos podrán disfrutar más de las calles. Los comerciantes, sin embargo, advierten que perderán clientes. Algunos medios han publicado que la medida será para todos los días, pero el alcalde ha dicho que es un bulo. Se espera que el transporte público tenga más autobuses esos días. En las redes sociales las opiniones están divididas. Muchos vecinos dicen que es una buena idea y que por fin los niños podrán jugar en la calle. Otros creen que es una decisión política para ganar las próximas elecciones. Según una encuesta del periódico local, el 58 por ciento de los ciudadanos está a favor de la medida.",
+      "de": "Wie der Bürgermeister heute angekündigt hat, wird die Innenstadt ab Oktober sonntags für Autos gesperrt. Die Stadtverwaltung sagt, dass so die Luftverschmutzung sinkt und die Anwohner die Straßen mehr genießen können. Die Geschäftsleute warnen jedoch, dass sie Kunden verlieren werden. Einige Medien haben berichtet, dass die Maßnahme für alle Tage gelten soll, aber der Bürgermeister hat gesagt, das sei eine Falschmeldung. Man erwartet, dass der Nahverkehr an diesen Tagen mehr Busse einsetzt. In den sozialen Netzwerken sind die Meinungen geteilt. Viele Anwohner sagen, es sei eine gute Idee und endlich könnten die Kinder auf der Straße spielen. Andere halten es für eine politische Entscheidung, um die nächsten Wahlen zu gewinnen. Laut einer Umfrage der Lokalzeitung sind 58 Prozent der Bürger für die Maßnahme.",
+      "gloss": {
+        "comerciantes": "Geschäftsleute",
+        "medida": "Maßnahme",
+        "publicado": "veröffentlicht",
+        "divididas": "geteilt",
+        "encuesta": "Umfrage",
+        "periódico local": "Lokalzeitung",
+        "a favor": "dafür",
+        "temen": "befürchten"
+      },
+      "questions": [
+        {
+          "q": "¿Cuándo estará cerrado el centro a los coches?",
+          "qde": "Wann ist die Innenstadt für Autos gesperrt?",
+          "o": [
+            "los domingos",
+            "todos los días",
+            "los sábados"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué temen los comerciantes?",
+          "qde": "Was befürchten die Geschäftsleute?",
+          "o": [
+            "perder clientes",
+            "más contaminación",
+            "más bulos"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué dice el alcalde sobre la noticia de «todos los días»?",
+          "qde": "Was sagt der Bürgermeister zur Meldung „alle Tage“?",
+          "o": [
+            "que es un bulo",
+            "que es verdad",
+            "que todavía no lo sabe"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "B1-K12-S37-lesen",
+      "scen": 37,
+      "kind": "read",
+      "genre": "Reiseführer",
+      "title": "Las Fallas de Valencia",
+      "es": "Las Fallas son la fiesta más famosa de Valencia y se celebran del 15 al 19 de marzo. Su origen es una tradición de los carpinteros, que quemaban madera vieja para celebrar la llegada de la primavera. Hoy los barrios construyen enormes monumentos de cartón y madera, llamados fallas, que muchas veces critican la política con humor. Durante cinco días hay música, fuegos artificiales y mucha gente en la calle. La última noche, la «cremà», se queman todas las fallas. Cada falla tiene un ninot indultado: una figura que el público elige y que no se quema, sino que va al Museo Fallero. Los turistas deben saber que en esos días hay mucho ruido, sobre todo por las «mascletàs», unos espectáculos de petardos que se hacen cada día a las dos en la plaza del Ayuntamiento.",
+      "de": "Die Fallas sind das bekannteste Fest Valencias und werden vom 15. bis 19. März gefeiert. Ihr Ursprung ist eine Tradition der Zimmerleute, die altes Holz verbrannten, um die Ankunft des Frühlings zu feiern. Heute bauen die Viertel riesige Figuren aus Pappe und Holz, Fallas genannt, die oft mit Humor die Politik kritisieren. Fünf Tage lang gibt es Musik, Feuerwerk und viele Menschen auf der Straße. In der letzten Nacht, der „Cremà“, werden alle Fallas verbrannt. Jede Falla hat einen „ninot indultat“: eine Figur, die das Publikum wählt und die nicht verbrannt wird, sondern ins Fallas-Museum kommt. Touristen sollten wissen, dass es an diesen Tagen sehr laut ist, vor allem wegen der „Mascletàs“, Knallkörper-Shows, die täglich um zwei Uhr auf dem Rathausplatz stattfinden.",
+      "gloss": {
+        "carpinteros": "Zimmerleute",
+        "quemaban": "verbrannten",
+        "madera": "Holz",
+        "llegada": "Ankunft",
+        "enormes": "riesig",
+        "fuegos artificiales": "Feuerwerk",
+        "critican": "kritisieren",
+        "se queman": "werden verbrannt",
+        "ninot indultado": "begnadigte Figur",
+        "figura": "Figur",
+        "público": "Publikum",
+        "espectáculos": "Shows",
+        "petardos": "Knallkörper",
+        "piedra": "Stein",
+        "falla": "Falla",
+        "Museo Fallero": "Fallas-Museum",
+        "mascletàs": "Knallkörper-Shows",
+        "sino": "sondern"
+      },
+      "questions": [
+        {
+          "q": "¿Cuándo se celebran las Fallas?",
+          "qde": "Wann werden die Fallas gefeiert?",
+          "o": [
+            "del 15 al 19 de marzo",
+            "en Navidad",
+            "en agosto"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿De qué son las fallas?",
+          "qde": "Woraus sind die Fallas?",
+          "o": [
+            "de cartón y madera",
+            "de piedra",
+            "de plástico"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué pasa la última noche?",
+          "qde": "Was passiert in der letzten Nacht?",
+          "o": [
+            "Se queman las fallas.",
+            "Hay un concierto.",
+            "Se construyen las fallas."
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "B1-K12-S38-lesen",
+      "scen": 38,
+      "kind": "read",
+      "genre": "Ratgeber",
+      "title": "Diez gestos para cuidar el medio ambiente",
+      "es": "No hace falta cambiar toda tu vida para proteger el medio ambiente. Empieza por cosas pequeñas: apaga la luz cuando salgas de una habitación, separa la basura y usa bolsas de tela en vez de bolsas de plástico. Bebe agua del grifo, no de botellas. Para ir al trabajo, usa el transporte público o la bici. Reutiliza los envases y compra productos de tu región. Y, sobre todo, no tires la comida: planifica lo que vas a comprar. Según los expertos, si todos hiciéramos estos pequeños cambios, cada familia podría reducir su consumo de energía hasta un veinte por ciento. Además, muchas de estas ideas también ayudan a ahorrar dinero. Lo importante no es hacerlo todo perfecto, sino empezar hoy y no rendirse.",
+      "de": "Man muss nicht sein ganzes Leben ändern, um die Umwelt zu schützen. Fang mit kleinen Dingen an: Mach das Licht aus, wenn du einen Raum verlässt, trenn den Müll und nimm Stofftaschen statt Plastiktüten. Trink Leitungswasser, nicht aus Flaschen. Fahr mit öffentlichen Verkehrsmitteln oder dem Rad zur Arbeit. Verwende Verpackungen wieder und kauf Produkte aus deiner Region. Und vor allem: Wirf kein Essen weg – plane, was du einkaufst. Laut Experten könnte jede Familie ihren Energieverbrauch um bis zu zwanzig Prozent senken, wenn alle diese kleinen Änderungen machten. Außerdem helfen viele dieser Ideen beim Geldsparen. Wichtig ist nicht, alles perfekt zu machen, sondern heute anzufangen und nicht aufzugeben.",
+      "gloss": {
+        "gestos": "Handgriffe",
+        "no hace falta": "es ist nicht nötig",
+        "tela": "Stoff",
+        "en vez de": "statt",
+        "sobre todo": "vor allem",
+        "planifica": "plane",
+        "región": "Region",
+        "expertos": "Experten",
+        "hiciéramos": "würden machen",
+        "ahorrar": "sparen",
+        "rendirse": "aufgeben",
+        "sino": "sondern"
+      },
+      "questions": [
+        {
+          "q": "¿Qué bolsas recomienda el texto?",
+          "qde": "Welche Taschen empfiehlt der Text?",
+          "o": [
+            "de tela",
+            "de plástico",
+            "de papel"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué agua hay que beber?",
+          "qde": "Welches Wasser soll man trinken?",
+          "o": [
+            "la del grifo",
+            "la de botellas",
+            "agua con gas"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué es lo más importante según el texto?",
+          "qde": "Was ist laut Text das Wichtigste?",
+          "o": [
+            "no tirar la comida",
+            "comprar un coche eléctrico",
+            "no salir de casa"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "B1-K12-S40-lesen",
+      "scen": 40,
+      "kind": "read",
+      "genre": "Dialog",
+      "title": "En la oficina de turismo",
+      "es": "Turista: Hello, do you speak English? — Empleada: Un poco. — Laura: No se preocupe, yo traduzco. Mi amigo pregunta si hay visitas guiadas en inglés. — Empleada: Sí, a las once y a las cinco. Dígale que la visita dura dos horas y que es imprescindible reservar. — Laura: Dice que hay a las once y a las cinco, que dura dos horas y que tienes que reservar. — Turista: OK. — Laura: Quiere saber cuánto cuesta. — Empleada: Doce euros, y para estudiantes, ocho. Al final, el amigo de Laura decide reservar para la visita de las cinco. La empleada le da un plano del casco antiguo y le recomienda que suba a la torre de la catedral: «Dígale que merece la pena, desde arriba se ve toda la ciudad». Laura se lo traduce y su amigo le da las gracias en español: «¡Muchas gracias!».",
+      "de": "Tourist: Hallo, sprechen Sie Englisch? — Angestellte: Ein bisschen. — Laura: Keine Sorge, ich übersetze. Mein Freund fragt, ob es Führungen auf Englisch gibt. — Angestellte: Ja, um elf und um fünf. Sagen Sie ihm, dass die Führung zwei Stunden dauert und man unbedingt reservieren muss. — Laura: Sie sagt, es gibt welche um elf und um fünf, sie dauert zwei Stunden und du musst reservieren. — Tourist: OK. — Laura: Er möchte wissen, was es kostet. — Angestellte: Zwölf Euro, für Studierende acht. Am Ende bucht Lauras Freund die Führung um fünf. Die Angestellte gibt ihm einen Stadtplan der Altstadt und empfiehlt ihm, auf den Turm der Kathedrale zu steigen: „Sagen Sie ihm, dass es sich lohnt, von oben sieht man die ganze Stadt.“ Laura übersetzt es, und ihr Freund bedankt sich auf Spanisch: „¡Muchas gracias!“",
+      "gloss": {
+        "turista": "Tourist",
+        "empleada": "Angestellte",
+        "dígale": "sagen Sie ihm",
+        "hello do you speak english": "Hallo, sprechen Sie Englisch?",
+        "torre": "Turm",
+        "arriba": "oben"
+      },
+      "questions": [
+        {
+          "q": "¿A qué horas hay visitas en inglés?",
+          "qde": "Um wie viel Uhr gibt es Führungen auf Englisch?",
+          "o": [
+            "a las once y a las cinco",
+            "solo a las once",
+            "a las doce"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué es imprescindible?",
+          "qde": "Was ist unbedingt nötig?",
+          "o": [
+            "reservar",
+            "hablar español",
+            "ser estudiante"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cuánto paga un estudiante?",
+          "qde": "Wie viel zahlt ein Student?",
+          "o": [
+            "ocho euros",
+            "doce euros",
+            "nada"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

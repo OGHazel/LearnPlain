@@ -1,0 +1,571 @@
+# Lektionen dieses Clusters. Bauen: python tools/build_lessons.py B1-K11
+lessons:
+- id: L19
+  block: 0
+  title: 'Subjuntivo I: Wünsche, Bitten, Rat'
+  emoji: 🙏
+  can: Ich kann sagen, was ich von anderen will, was ich hoffe und was ich rate.
+  parrot:
+  - Quiero que vengas a la reunión. | Ich will, dass du zum Meeting kommst.
+  - Espero que tengas suerte. | Ich hoffe, du hast Glück.
+  - Te aconsejo que hables con tu jefe. | Ich rate dir, mit deinem Chef zu sprechen.
+  merk:
+    f: Wunsch/Einfluss + que + Subjuntivo · -ar → e (hable) · -er/-ir → a (coma, viva) · Stamm aus der yo-Form (tengo
+      → tenga)
+    b: Wenn ein Satz einen anderen Menschen zu etwas bewegen will, kippt das Verb danach in den Subjuntivo.
+  words:
+  - quiero_que
+  - espero_que
+  - ojala
+  - suerte
+  - es_importante_que
+  - es_necesario_que
+  - para_que
+  - consejo
+  - aconsejar
+  - sugerencia
+  - proyecto
+  - plazo_de_entrega
+  - agenda
+  - jornada_laboral
+  - horario_flexible
+  - teletrabajo
+  - hora_extra
+  - descanso
+  - sueldo
+  - contrato_trabajo
+  - entrevista
+  - colega
+  - departamento
+  - reunion_trabajo
+  - propuesta
+  - prioridad
+  - entregar_a_tiempo
+  - organizarse
+  - apoyar
+  - confiar_en
+  - responsable
+  - organizado
+  theory: |
+    **Der *subjuntivo* steht im Nebensatz nach *que*, wenn der Hauptsatz will, hofft, bittet, rät oder bewertet.**
+
+    | | -ar (hablar) | -er (comer) | -ir (vivir) |
+    |---|---|---|---|
+    | yo | habl**e** | com**a** | viv**a** |
+    | tú | habl**es** | com**as** | viv**as** |
+    | él / ella | habl**e** | com**a** | viv**a** |
+    | nosotros | habl**emos** | com**amos** | viv**amos** |
+    | vosotros | habl**éis** | com**áis** | viv**áis** |
+    | ellos | habl**en** | com**an** | viv**an** |
+
+    **Stamm aus der yo-Form:** tengo → **teng**a · hago → **hag**a · digo → **dig**a · puedo → **pued**a. **Ganz unregelmäßig:** ser → sea · ir → vaya · estar → esté · saber → sepa · dar → dé · haber → haya.
+
+    **Auslöser:** *quiero que, espero que, ojalá (que), te pido que, te aconsejo que, te recomiendo que, es importante que, es necesario que, para que.*
+
+    **Gleiches Subjekt → Infinitiv:** *Quiero **ir**.* (ich – ich) · *Quiero que **vayas**.* (ich – du)
+
+    > **Kontrast zum Deutschen:** Deutsch sagt einfach „Ich will, dass du *kommst*“ – Indikativ. Spanisch markiert den Wunsch am Verb: *Quiero que **vengas**.* Und „Ich will gehen“ bleibt Infinitiv: *Quiero **ir***, nie *quiero que vaya* (wenn ich es selbst bin).
+  notice:
+    text: Mi jefa quiere que entreguemos el proyecto el viernes. Es importante que todos estemos en la reunión.
+      Te aconsejo que organices bien tu agenda. Ojalá no tengamos que hacer horas extra.
+    targets:
+    - entreguemos
+    - estemos
+    - organices
+    - tengamos
+    q:
+      q: Warum „entreguemos“ und nicht „entregamos“?
+      o:
+      - Weil die Chefin es will (querer que).
+      - Weil es Vergangenheit ist.
+      - Weil es ein Befehl ist.
+      a: 0
+      why: querer que + anderes Subjekt → Subjuntivo.
+  choice:
+  - s: Quiero que me ___ la verdad.
+    q: Welche Form passt?
+    o:
+    - digas
+    - dices
+    a: 0
+    code: TEM
+    why: 'querer que → Subjuntivo: digas.'
+  - s: Quiero ___ a casa temprano.
+    q: Welche Form passt? (ich will selbst)
+    o:
+    - ir
+    - que vaya
+    a: 0
+    code: TEM
+    why: Gleiches Subjekt → Infinitiv.
+  - s: Ojalá haga buen tiempo mañana.
+    q: Was drückt der Satz aus?
+    o:
+    - einen Wunsch
+    - eine Tatsache
+    - einen Befehl
+    a: 0
+    code: LEX
+    why: ojalá = hoffentlich.
+  - s: Te aconsejo que pidas un descanso.
+    q: Was ist das?
+    o:
+    - ein Rat
+    - eine Beschwerde
+    - ein Wunsch für mich
+    a: 0
+    code: LEX
+    why: aconsejar que = raten.
+  - s: Es necesario que ___ el contrato hoy.
+    q: Welche Form passt? (nosotros)
+    o:
+    - firmemos
+    - firmamos
+    a: 0
+    code: TEM
+    why: es necesario que → Subjuntivo.
+  type:
+  - s: Espero que ___ suerte en la entrevista. (tú, tener)
+    h: Subjuntivo
+    a:
+    - tengas
+    code: PER
+    rule: tengo → tenga(s).
+  - s: Mi jefe quiere que ___ a la reunión. (yo, ir)
+    h: Subjuntivo
+    a:
+    - vaya
+    code: PER
+    rule: ir → vaya.
+  - s: Es importante que ___ a tiempo. (nosotros, llegar)
+    h: Subjuntivo
+    a:
+    - lleguemos
+    code: ORT
+    rule: g → gu vor e.
+  - s: Te pido que me ___. (ayudar)
+    h: Subjuntivo
+    a:
+    - ayudes
+    code: PER
+    rule: -ar → -es.
+  - s: Ojalá ___ más flexible el horario. (ser)
+    h: Subjuntivo
+    a:
+    - sea
+    code: PER
+    rule: ser → sea.
+  mixed:
+  - s: Creo que el proyecto ___ bueno.
+    o:
+    - es
+    - sea
+    a: 0
+    code: TEM
+    why: creer que (bejaht) → Indikativ.
+  - s: Quiero que ___ conmigo.
+    o:
+    - vengas
+    - vienes
+    a: 0
+    code: TEM
+    why: querer que → Subjuntivo.
+  - s: Mañana ___ el informe. (yo, terminar)
+    o:
+    - terminaré
+    - termine
+    a: 0
+    code: TEM
+    why: Plan → Futuro.
+  - s: La reunión ___ en la sala dos.
+    o:
+    - es
+    - está
+    a: 0
+    code: SE
+    why: Ereignis findet statt → ser.
+  - s: ¿El proyecto? ___ entrego el lunes.
+    o:
+    - Lo
+    - Le
+    a: 0
+    code: PRO
+    why: el proyecto → lo.
+  read:
+    title: Consejos para el primer trabajo
+    text: 'Hola, Nuria: me alegro mucho de que empieces a trabajar el lunes. Te doy algunos consejos. Es importante
+      que llegues puntual el primer día. Te aconsejo que hables con tus colegas y que les pidas ayuda cuando la
+      necesites. No es necesario que hagas horas extra desde el principio. Y quiero que me cuentes todo después.
+      ¡Ojalá te guste el equipo! Pilar'
+    q:
+    - q: ¿Qué es importante el primer día?
+      o:
+      - llegar puntual
+      - hacer horas extra
+      - hablar con el jefe
+      a: 0
+    - q: ¿Qué no es necesario?
+      o:
+      - hacer horas extra
+      - hablar con los colegas
+      - pedir ayuda
+      a: 0
+    - q: ¿Qué quiere Pilar?
+      o:
+      - que Nuria le cuente todo
+      - trabajar con Nuria
+      - un consejo de Nuria
+      a: 0
+  write:
+    prompt: Eine Freundin fängt einen neuen Job an. Gib ihr in 5–6 Sätzen Tipps und Wünsche mit te aconsejo que,
+      es importante que, espero que und ojalá.
+    minSent: 5
+    req:
+    - label: Rat mit que + Subj.
+      re: \b(aconsejo|recomiendo|pido) que\b
+    - label: es importante / necesario que
+      re: \bes (importante|necesario) que\b
+    - label: espero que / ojalá
+      re: \b(espero que|ojal[aá])\b
+    model: Te aconsejo que llegues pronto el primer día. Es importante que conozcas a tus colegas. Te recomiendo
+      que organices bien tu agenda. No es necesario que trabajes los fines de semana. Espero que tengas un buen
+      jefe. ¡Ojalá te guste el trabajo!
+    codes:
+    - TEM
+    - PER
+    - ORT
+  srs:
+  - p: Ich will, dass du kommst. → ?
+    a:
+    - quiero que vengas
+    code: TEM
+  - p: Ich hoffe, du hast Glück. → ?
+    a:
+    - espero que tengas suerte
+    code: TEM
+  - p: Es ist wichtig, dass wir pünktlich sind. → ?
+    a:
+    - es importante que seamos puntuales
+    - es importante que lleguemos a tiempo
+    code: TEM
+    accent: es importante que seamos puntuales
+  - p: Ich will gehen. → ?
+    a:
+    - quiero ir
+    code: TEM
+  - vars:
+    - - Quiero que ___. (tú, venir)
+      - vengas
+    - - Espero que ___ bien. (estar, tú)
+      - estés
+    - - Ojalá ___ buen tiempo. (hacer)
+      - haga
+    - - Te pido que ___ paciencia. (tener)
+      - tengas
+    code: PER
+  fast:
+  - - Quiero que ___ (tú, venir)
+    - - vengas
+      - vienes
+    - 0
+  - - Quiero ___ (yo selbst, ir)
+    - - ir
+      - que vaya
+    - 0
+  - - Espero que ___ bien. (estar)
+    - - estés
+      - estás
+    - 0
+  - - Ojalá ___ sol.
+    - - haga
+      - hace
+    - 0
+  names:
+  - Nuria
+  - Pilar
+- id: L20
+  block: 1
+  title: 'Subjuntivo II: Wenn es so weit ist – und was ich glaube'
+  emoji: 🤔
+  can: Ich kann über die Zukunft mit „cuando“ sprechen und meine Meinung vorsichtig ausdrücken.
+  parrot:
+  - Cuando termine el proyecto, me iré de vacaciones. | Wenn ich das Projekt fertig habe, fahre ich in Urlaub.
+  - No creo que sea una buena idea. | Ich glaube nicht, dass das eine gute Idee ist.
+  - Creo que tienes razón. | Ich glaube, du hast recht.
+  merk:
+    f: cuando + Zukunft → Subjuntivo · creo que → Indikativ · no creo que / dudo que / es posible que → Subjuntivo
+    b: Was noch nicht passiert ist oder woran du zweifelst, steht im Subjuntivo. Was du für wahr hältst, im Indikativ.
+  words:
+  - cuando_subj
+  - en_cuanto
+  - hasta_que
+  - antes_de_que
+  - a_no_ser_que
+  - con_tal_de_que
+  - creo_que
+  - me_parece_que
+  - no_creo_que
+  - dudo_que
+  - es_posible_que
+  - en_mi_opinion
+  - a_mi_parecer
+  - estar_de_acuerdo
+  - no_estar_de_acuerdo
+  - opinion
+  - argumento
+  - decision
+  - acuerdo
+  - desacuerdo
+  - conflicto
+  - objetivo_empresa
+  - estrategia
+  - presentacion
+  - resumen
+  - conclusion
+  - discrepar
+  - coincidir
+  - influir
+  - afectar
+  - tener_razon
+  theory: |
+    **1. Zeit:** Nach *cuando, en cuanto, hasta que, antes de que* steht der Subjuntivo, **wenn es um Zukünftiges geht**.
+
+    | Was? | Modus | Beispiel |
+    |---|---|---|
+    | Zukunft | Subjuntivo | **Cuando llegue**, te llamo. |
+    | Gewohnheit | Indikativ | **Cuando llego**, siempre te llamo. |
+    | Vergangenheit | Indikativ | **Cuando llegué**, te llamé. |
+
+    *antes de que* steht immer mit Subjuntivo: *antes de que **termine** la reunión*.
+
+    **2. Meinung:** Was ich behaupte → Indikativ. Was ich bezweifle oder für möglich halte → Subjuntivo.
+
+    | Indikativ | Subjuntivo |
+    |---|---|
+    | Creo que **es** buena idea. | No creo que **sea** buena idea. |
+    | Me parece que **tiene** razón. | Dudo que **tenga** razón. |
+    | Está claro que **funciona**. | Es posible que **funcione**. |
+
+    > **Kontrast zum Deutschen:** „Wenn ich fertig *bin*, rufe ich an“ – Deutsch nimmt Präsens. Spanisch: *Cuando **termine**, te llamo* – nie *cuando terminaré*. Und „Ich glaube nicht, dass…“ verlangt den Subjuntivo, „Ich glaube, dass…“ nicht.
+  notice:
+    text: En mi opinión, el proyecto es bueno, pero no creo que podamos terminarlo antes de junio. Cuando tengamos
+      el presupuesto, hablaremos con el director. Es posible que cambie la estrategia.
+    targets:
+    - es
+    - podamos
+    - tengamos
+    - cambie
+    q:
+      q: Warum „es bueno“, aber „no creo que podamos“?
+      o:
+      - Meinung (Indikativ) gegen Zweifel (Subjuntivo)
+      - Gegenwart gegen Zukunft
+      - Singular gegen Plural
+      a: 0
+      why: en mi opinión + Behauptung → Indikativ; no creo que → Subjuntivo.
+  choice:
+  - s: Cuando ___ a casa, te llamo.
+    q: Welche Form passt? (Zukunft)
+    o:
+    - llegue
+    - llego
+    - llegaré
+    a: 0
+    code: TEM
+    why: cuando + Zukunft → Subjuntivo.
+  - s: Cuando ___ a casa, siempre me ducho.
+    q: Welche Form passt? (Gewohnheit)
+    o:
+    - llego
+    - llegue
+    a: 0
+    code: TEM
+    why: Gewohnheit → Indikativ.
+  - s: Creo que ___ razón.
+    q: Welche Form passt?
+    o:
+    - tienes
+    - tengas
+    a: 0
+    code: TEM
+    why: creo que → Indikativ.
+  - s: No creo que ___ razón.
+    q: Welche Form passt?
+    o:
+    - tengas
+    - tienes
+    a: 0
+    code: TEM
+    why: no creo que → Subjuntivo.
+  - s: Es posible que la reunión se cancele.
+    q: Wie sicher ist das?
+    o:
+    - möglich, nicht sicher
+    - ganz sicher
+    - unmöglich
+    a: 0
+    code: LEX
+    why: es posible que = es kann sein, dass.
+  type:
+  - s: En cuanto ___ el informe, te lo mando. (yo, terminar)
+    h: Subjuntivo
+    a:
+    - termine
+    code: TEM
+    rule: en cuanto + Zukunft.
+  - s: Dudo que el director ___ de acuerdo. (estar)
+    h: Subjuntivo
+    a:
+    - esté
+    code: PER
+    rule: estar → esté.
+    accent: esté
+  - s: Me parece que ___ una buena estrategia. (ser)
+    h: Indikativ
+    a:
+    - es
+    code: TEM
+    rule: me parece que → Indikativ.
+  - s: Vamos a esperar hasta que ___ todos. (venir)
+    h: Subjuntivo
+    a:
+    - vengan
+    code: PER
+    rule: hasta que + Zukunft.
+  - s: Tenemos que decidir antes de que ___ el plazo. (terminar)
+    h: Subjuntivo
+    a:
+    - termine
+    code: TEM
+    rule: antes de que → immer Subjuntivo.
+  mixed:
+  - s: Quiero que ___ la presentación.
+    o:
+    - prepares
+    - preparas
+    a: 0
+    code: TEM
+    why: querer que → Subjuntivo.
+  - s: Cuando ___ niño, vivía en Sevilla.
+    o:
+    - era
+    - sea
+    a: 0
+    code: TEM
+    why: Vergangenheit → Indikativ.
+  - s: Estoy de acuerdo ___ tú.
+    o:
+    - contigo
+    - con tú
+    a: 0
+    code: PRO
+    why: con + tú = contigo.
+  - s: El informe ya ___ listo.
+    o:
+    - está
+    - es
+    a: 0
+    code: SE
+    why: listo = fertig → estar.
+  - s: En mi opinión, ___ mejor esperar.
+    o:
+    - es
+    - sea
+    a: 0
+    code: TEM
+    why: Behauptung → Indikativ.
+  read:
+    title: Una reunión difícil
+    text: 'En la reunión del lunes, el director presentó una nueva estrategia: quiere que el equipo trabaje los
+      sábados hasta que termine el proyecto. Marta dijo: «Creo que es una mala idea. No creo que el equipo esté
+      de acuerdo». Luis no coincidió con ella: «Me parece que es necesario, pero solo hasta que tengamos los resultados».
+      Al final decidieron hablar otra vez cuando el director tenga el presupuesto.'
+    q:
+    - q: ¿Qué quiere el director?
+      o:
+      - que el equipo trabaje los sábados
+      - cancelar el proyecto
+      - más presupuesto
+      a: 0
+    - q: ¿Qué opina Marta?
+      o:
+      - Que es una mala idea.
+      - Que es necesario.
+      - Que está de acuerdo.
+      a: 0
+    - q: ¿Cuándo van a hablar otra vez?
+      o:
+      - cuando el director tenga el presupuesto
+      - el sábado
+      - mañana
+      a: 0
+  write:
+    prompt: 'Im Team soll eine Vier-Tage-Woche eingeführt werden. Sag deine Meinung in 5–6 Sätzen: einmal creo que,
+      einmal no creo que oder dudo que, einmal es posible que und einen Satz mit cuando über die Zukunft.'
+    minSent: 5
+    req:
+    - label: creo que / me parece que
+      re: \b(creo que|me parece que)\b
+    - label: no creo que / dudo que
+      re: \b(no creo que|dudo que)\b
+    - label: es posible que
+      re: \bes posible que\b
+    - label: cuando
+      re: \bcuando\b
+    model: En mi opinión, la idea es buena. Creo que trabajaremos mejor con más descanso. No creo que los clientes
+      tengan problemas. Es posible que al principio haya más estrés. Cuando tengamos los primeros resultados, hablaremos
+      otra vez.
+    codes:
+    - TEM
+    - PER
+    - ORT
+  srs:
+  - p: Wenn ich fertig bin, rufe ich dich an. → ?
+    a:
+    - cuando termine, te llamo
+    - cuando termine te llamo
+    code: TEM
+    accent: cuando termine, te llamo
+  - p: Ich glaube nicht, dass es eine gute Idee ist. → ?
+    a:
+    - no creo que sea una buena idea
+    code: TEM
+  - p: Ich glaube, du hast recht. → ?
+    a:
+    - creo que tienes razón
+    code: TEM
+  - p: Es kann sein, dass er nicht kommt. → ?
+    a:
+    - es posible que no venga
+    code: TEM
+  - vars:
+    - - Cuando ___, te llamo. (yo, llegar)
+      - llegue
+    - - No creo que ___ verdad. (ser)
+      - sea
+    - - Creo que ___ razón. (tú, tener)
+      - tienes
+    - - Dudo que ___ tiempo. (nosotros, tener)
+      - tengamos
+    code: TEM
+  fast:
+  - - Cuando ___ (Zukunft, llegar)
+    - - llegue
+      - llego
+    - 0
+  - - Creo que ___ verdad.
+    - - es
+      - sea
+    - 0
+  - - No creo que ___ verdad.
+    - - sea
+      - es
+    - 0
+  - - antes de que ___ (empezar)
+    - - empiece
+      - empieza
+    - 0
+  names:
+  - Marta
+  - Luis
+  - Sevilla

@@ -18,7 +18,7 @@ scenarios:
     role:
       - say: "Ha recibido un requerimiento porque faltan documentos en su expediente. | Sie haben eine Aufforderung erhalten, weil Unterlagen in Ihrer Akte fehlen."
       - type: Frag, welche Unterlagen genau fehlen.
-        acc: ["documentos|documentacion", "falta\\w*"]
+        acc: ["que|cuales", "documento\\w*|papeles"]
         model: ¿Qué documentos faltan exactamente?
         hint: fehlen = faltar
       - say: "El certificado de empadronamiento y una copia compulsada del pasaporte. | Die Meldebescheinigung und eine beglaubigte Kopie des Reisepasses."

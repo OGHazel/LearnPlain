@@ -1,1 +1,169 @@
-{"names": ["Jonas","Ana","Pablo","Lucía","Valencia","Mercat","Madrid","Berlín","Hamburgo","García"], "texts": []}
+{
+  "names": [
+    "Jonas",
+    "Ana",
+    "Pablo",
+    "Lucía",
+    "Valencia",
+    "Mercat",
+    "Madrid",
+    "Berlín",
+    "Hamburgo",
+    "García",
+    "Tom",
+    "Carmen",
+    "Sueca",
+    "Colón",
+    "Andrés"
+  ],
+  "texts": [
+    {
+      "id": "A1-K2-S4-lesen",
+      "scen": 4,
+      "kind": "read",
+      "genre": "Nachricht",
+      "title": "Mensaje de la casera",
+      "es": "Hola, Tom: bienvenido a Valencia. El apartamento está en la calle Sueca, número 12, tercer piso. La llave está en el buzón. La contraseña del wifi está en la nevera. Hay toallas en el armario del baño. Si hay un problema, llámame. ¡Buen viaje! Carmen",
+      "de": "Hallo Tom, willkommen in Valencia. Die Wohnung ist in der Calle Sueca, Nummer 12, dritter Stock. Der Schlüssel ist im Briefkasten. Das WLAN-Passwort ist am Kühlschrank. Handtücher sind im Badschrank. Wenn es ein Problem gibt, ruf mich an. Gute Reise! Carmen",
+      "gloss": {
+        "buzón": "Briefkasten",
+        "contraseña": "Passwort",
+        "nevera": "Kühlschrank",
+        "tercer": "dritter",
+        "bienvenido": "willkommen",
+        "armario": "Schrank",
+        "problema": "Problem",
+        "buen viaje": "gute Reise"
+      },
+      "questions": [
+        {
+          "q": "¿Dónde está la llave?",
+          "qde": "Wo ist der Schlüssel?",
+          "o": [
+            "en el buzón",
+            "en la nevera",
+            "en el armario"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Dónde está la contraseña del wifi?",
+          "qde": "Wo ist das WLAN-Passwort?",
+          "o": [
+            "en la nevera",
+            "en el baño",
+            "en la puerta"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué hay en el armario del baño?",
+          "qde": "Was ist im Badschrank?",
+          "o": [
+            "toallas",
+            "la llave",
+            "comida"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-K2-S5-lesen",
+      "scen": 5,
+      "kind": "read",
+      "genre": "Wegbeschreibung",
+      "title": "Cómo llegar a la playa",
+      "es": "Desde el hotel, sigue todo recto por la calle Colón. En la plaza, gira a la derecha. Después cruza el puente y sigue a la izquierda. La parada del autobús 19 está al lado de una farmacia. El autobús va a la playa en veinte minutos.",
+      "de": "Vom Hotel aus geh immer geradeaus durch die Calle Colón. Am Platz bieg rechts ab. Dann überquer die Brücke und geh links weiter. Die Haltestelle des Busses 19 ist neben einer Apotheke. Der Bus fährt in zwanzig Minuten zum Strand.",
+      "gloss": {
+        "gira": "bieg ab",
+        "cruza": "überquer",
+        "puente": "Brücke",
+        "parada": "Haltestelle",
+        "playa": "Strand",
+        "tarda": "braucht (Zeit)"
+      },
+      "questions": [
+        {
+          "q": "¿Dónde gira a la derecha?",
+          "qde": "Wo biegt man rechts ab?",
+          "o": [
+            "en la plaza",
+            "en el puente",
+            "en el hotel"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué hay al lado de la parada?",
+          "qde": "Was ist neben der Haltestelle?",
+          "o": [
+            "una farmacia",
+            "un hotel",
+            "la playa"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cuánto tarda el autobús?",
+          "qde": "Wie lange braucht der Bus?",
+          "o": [
+            "veinte minutos",
+            "diez minutos",
+            "una hora"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "A1-K2-S10-lesen",
+      "scen": 10,
+      "kind": "read",
+      "genre": "Blog",
+      "title": "Un día normal",
+      "es": "Me llamo Andrés y trabajo en un hospital. Me levanto a las seis y desayuno un café con tostadas. Voy al trabajo en bici. Como a las dos con mis compañeros. Por la tarde voy al gimnasio o leo un libro. Ceno a las nueve y me acuesto a las once.",
+      "de": "Ich heiße Andrés und arbeite in einem Krankenhaus. Ich stehe um sechs auf und frühstücke Kaffee mit Toast. Ich fahre mit dem Rad zur Arbeit. Um zwei esse ich mit meinen Kollegen. Nachmittags gehe ich ins Fitnessstudio oder lese ein Buch. Ich esse um neun zu Abend und gehe um elf ins Bett.",
+      "gloss": {
+        "hospital": "Krankenhaus",
+        "gimnasio": "Fitnessstudio",
+        "compañeros": "Kollegen",
+        "bici": "Fahrrad",
+        "libro": "Buch"
+      },
+      "questions": [
+        {
+          "q": "¿Dónde trabaja Andrés?",
+          "qde": "Wo arbeitet Andrés?",
+          "o": [
+            "en un hospital",
+            "en un banco",
+            "en un gimnasio"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Cómo va al trabajo?",
+          "qde": "Wie kommt er zur Arbeit?",
+          "o": [
+            "en bici",
+            "en coche",
+            "a pie"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿A qué hora se acuesta?",
+          "qde": "Wann geht er ins Bett?",
+          "o": [
+            "a las once",
+            "a las nueve",
+            "a las seis"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

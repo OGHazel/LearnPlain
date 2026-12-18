@@ -231,17 +231,276 @@ lessons:
     - - gusta
       - gustan
     - 1
+- id: L08
+  block: 1
+  title: Heute schon gemacht (Perfecto als Baustein)
+  emoji: ✅
+  can: Ich kann sagen, was ich heute schon gemacht habe und was noch nicht.
+  parrot:
+    - "Hoy he comprado pan. | Heute habe ich Brot gekauft."
+    - "Ya he desayunado. | Ich habe schon gefrühstückt."
+    - "Todavía no he comido. | Ich habe noch nicht gegessen."
+  merk:
+    f: he / has / ha / hemos / habéis / han + -ado (-ar) bzw. -ido (-er, -ir)
+    b: "„Heute habe ich…“ – Spanisch sagt es genauso: hoy he… Die Form von haber trägt die Person, das Partizip bleibt immer gleich."
+  words:
+  - he_comprado
+  - he_desayunado
+  - he_tomado
+  - ya_he_comido
+  - esta_manana
+  - esta_tarde
+  - esta_noche
+  - todavia
+  - hambre
+  - sed
+  - compra
+  - gastar
+  - encontrar
+  - probar
+  - huevo
+  - queso
+  - pollo
+  - arroz
+  - manzana
+  - fresa
+  - tienda
+  - ropa
+  - camiseta
+  - tarjeta
+  - mal
+  - mejor
+  theory: |
+    **Für heute, diese Woche, schon, noch nicht** nimmt Spanisch das *pretérito perfecto* – wie das deutsche „ich habe … gemacht“.
+
+    | Person | haber | + Partizip |
+    |---|---|---|
+    | yo | he | comprado |
+    | tú | has | comido |
+    | él / ella / usted | ha | vivido |
+    | nosotros | hemos | tomado |
+    | vosotros | habéis | bebido |
+    | ellos / ustedes | han | salido |
+
+    **Partizip:** -ar → **-ado** (comprar → comprado) · -er / -ir → **-ido** (comer → comido, vivir → vivido). Es ändert sich nie.
+
+    **Signalwörter:** hoy, esta mañana, esta tarde, esta semana, ya (schon), todavía no (noch nicht).
+
+    > **Kontrast zum Deutschen:** Im Deutschen darf etwas dazwischen stehen: „Ich habe heute Brot gekauft.“ Im Spanischen bleiben *he* und *comprado* zusammen: *Hoy he comprado pan.* Auch *no* steht davor: *No he comido.* Und es gibt nur *haber*, kein „sein“: *He ido* = ich **bin** gegangen.
+  notice:
+    text: Hoy ha sido un día largo. Esta mañana he desayunado en casa y he comprado fruta en el mercado. Mi hermana ha trabajado mucho. Todavía no hemos comido.
+    targets:
+    - he
+    - ha
+    - hemos
+    - desayunado
+    - comprado
+    - trabajado
+    - comido
+    q:
+      q: Was steht zwischen „he“ und dem Partizip?
+      o:
+      - nichts
+      - immer „ya“
+      - das Objekt
+      a: 0
+      why: 'he + Partizip bleiben zusammen – he comprado fruta.'
+  choice:
+  - s: Hoy he comprado fruta.
+    q: Wann ist das passiert?
+    o:
+    - heute
+    - gestern
+    - morgen
+    a: 0
+    code: TEM
+    why: hoy + he comprado = heute gekauft.
+  - s: Todavía no hemos comido.
+    q: Was heißt das?
+    o:
+    - Wir haben noch nicht gegessen.
+    - Wir essen nie.
+    - Wir haben schon gegessen.
+    a: 0
+    code: LEX
+    why: todavía no = noch nicht.
+  - s: ¿Has desayunado ya?
+    q: Wer wird gefragt?
+    o:
+    - ich
+    - du
+    - wir
+    a: 1
+    code: PER
+    why: has → tú.
+  - s: Mis padres han vivido en Madrid.
+    q: Welche Person ist „han“?
+    o:
+    - sie (Plural)
+    - er
+    - wir
+    a: 0
+    code: PER
+    why: han → ellos / ellas.
+  type:
+  - s: Esta mañana ___ comprado pan. (yo)
+    h: haber
+    a:
+    - he
+    code: PER
+    rule: yo → he.
+  - s: ¿Ya ___ comido? (tú)
+    h: haber
+    a:
+    - has
+    code: PER
+    rule: tú → has.
+  - s: Hoy Ana ha ___ mucho.
+    h: trabajar
+    a:
+    - trabajado
+    code: TEM
+    rule: -ar → -ado.
+  - s: Hemos ___ en casa de Ana.
+    h: comer
+    a:
+    - comido
+    code: TEM
+    rule: -er → -ido.
+  - s: Esta semana ___ vivido en Valencia. (nosotros)
+    h: haber
+    a:
+    - hemos
+    code: PER
+    rule: nosotros → hemos.
+  mixed:
+  - s: Me ___ las fresas.
+    o:
+    - gusta
+    - gustan
+    a: 1
+    code: PER
+    why: las fresas = Plural.
+  - s: Esta mañana ___ comprado huevos.
+    o:
+    - he
+    - es
+    a: 0
+    code: TEM
+    why: Perfecto mit haber, nie mit ser.
+  - s: El mercado ___ cerca.
+    o:
+    - es
+    - está
+    a: 1
+    code: SE
+    why: Ort → estar.
+  - s: Todavía no ___ desayunado.
+    o:
+    - he
+    - ha
+    a: 0
+    code: PER
+    why: Ich-Form → he.
+  - s: ¿Dónde ___ tus amigos?
+    o:
+    - viven
+    - vive
+    a: 0
+    code: PER
+    why: tus amigos → -en.
+  read:
+    title: Un sábado en Valencia
+    text: Hoy es sábado. Esta mañana he desayunado en casa y después he ido al mercado. He comprado queso, huevos y fruta. Mi amiga Lucía ha comprado una camiseta en una tienda. Todavía no hemos comido, pero tenemos mucha hambre.
+    q:
+    - q: ¿Qué ha comprado Lucía?
+      o:
+      - una camiseta
+      - queso
+      - fruta
+      a: 0
+    - q: ¿Han comido ya?
+      o:
+      - 'sí'
+      - 'no'
+      a: 1
+  write:
+    prompt: Was hast du heute schon gemacht, was noch nicht? 4–5 Sätze mit he + Partizip, einmal „ya“ und einmal „todavía no“.
+    minSent: 4
+    req:
+    - label: Perfecto mit he
+      re: \bhe \w+(ado|ido)\b
+    - label: „ya“ benutzt
+      re: \bya\b
+    - label: „todavía no“ benutzt
+      re: \btodav[ií]a no\b
+    model: Hoy me he levantado tarde. Ya he desayunado en casa. Esta mañana he trabajado mucho. Todavía no he comido. Esta tarde he comprado fruta.
+    codes:
+    - TEM
+    - PER
+    - ORD
+    - ORT
+  srs:
+  - p: Ich habe schon gegessen. → ?
+    a:
+    - ya he comido
+    - he comido ya
+    code: TEM
+  - p: Heute habe ich Brot gekauft. → ?
+    a:
+    - hoy he comprado pan
+    code: TEM
+  - p: Hast du schon gefrühstückt? → ?
+    a:
+    - ¿ya has desayunado?
+    - ¿has desayunado ya?
+    accent: ¿ya has desayunado?
+    code: PER
+  - p: Wir haben noch nicht gegessen. → ?
+    a:
+    - todavía no hemos comido
+    accent: todavía no hemos comido
+    code: LEX
+  - vars:
+    - - Hoy ___ trabajado mucho. (yo)
+      - he
+    - - ¿___ comido ya? (tú)
+      - has
+    - - Ana ___ comprado fruta.
+      - ha
+    - - Todavía no ___ desayunado. (nosotros)
+      - hemos
+    code: PER
+  fast:
+  - - Hoy ___ comprado pan. (yo)
+    - - he
+      - ha
+    - 0
+  - - ¿___ comido ya? (tú)
+    - - has
+      - ha
+    - 0
+  - - Ellos ___ trabajado mucho.
+    - - han
+      - hemos
+    - 0
+  - - comer → he ___
+    - - comado
+      - comido
+    - 1
 check:
   id: C01
-  title: Nachprüfung Lektion 1–7
+  title: Nachprüfung Lektion 1–8
   covers:
   - L01
   - L02
+  - L38
   - L03
   - L04
   - L05
   - L06
   - L07
+  - L08
   choice:
   - s: ___ problema es grande.
     o:

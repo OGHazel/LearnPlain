@@ -1,1 +1,264 @@
-{"names": ["Jonas","Ana","Pablo","Lucía","Valencia","Mercat","Madrid","Berlín","Hamburgo","García","Max"], "texts": []}
+{
+  "names": [
+    "Jonas",
+    "Ana",
+    "Pablo",
+    "Lucía",
+    "Valencia",
+    "Mercat",
+    "Madrid",
+    "Berlín",
+    "Hamburgo",
+    "García",
+    "Max",
+    "Silvia",
+    "Raúl",
+    "Marta",
+    "Dani",
+    "PD"
+  ],
+  "texts": [
+    {
+      "id": "B2-K14-S42-lesen",
+      "scen": 42,
+      "kind": "read",
+      "genre": "Mail an die Teamleitung",
+      "title": "Lo que pasó en la reunión del lunes",
+      "es": "Hola, Silvia: te escribo porque creo que deberías saber lo que pasó en la reunión del lunes. Cuando presentamos el informe de ventas, Raúl le reprochó a Marta delante de todos que no había entregado su parte a tiempo. Marta le contestó que nadie le había asignado esa tarea y que ya tenía demasiada carga de trabajo. Raúl alzó la voz y dijo que ella siempre buscaba excusas. Marta se fue de la sala muy afectada. Después hablé con los dos por separado. Raúl me confesó que estaba nervioso porque el cliente le había amenazado con cancelar el contrato. Marta, por su parte, me dijo que se sentía sola y que no era la primera vez que alguien le culpaba de errores ajenos. Creo que el problema no es personal, sino de comunicación: las tareas no se reparten con claridad y nadie sabe quién es responsable de qué. Te propongo que hagamos una reunión breve con todo el equipo para aclarar las responsabilidades y que pongamos las tareas por escrito. Me parece importante actuar pronto, antes de que el ambiente laboral empeore. Un abrazo, Dani PD: Raúl me ha pedido que te diga que quiere disculparse con Marta, pero no sabe cómo hacerlo. Quizá puedas ayudarles a hablar en un ambiente más tranquilo.",
+      "de": "Mail an die Teamleiterin: Im Meeting warf Raúl Marta vor, ihren Teil nicht geliefert zu haben; Marta sagte, die Aufgabe sei ihr nie zugeteilt worden. Der Schreiber sieht ein Kommunikationsproblem und schlägt ein kurzes Teamtreffen vor, um Zuständigkeiten schriftlich zu klären.",
+      "gloss": {
+        "afectada": "mitgenommen",
+        "por separado": "getrennt",
+        "ajenos": "fremd",
+        "claridad": "Klarheit",
+        "aclarar": "klären",
+        "por escrito": "schriftlich",
+        "actuar": "handeln",
+        "abrazo": "Umarmung (Gruß)",
+        "excusas": "Ausreden",
+        "breve": "kurz",
+        "empeore": "sich verschlechtert",
+        "alzó": "erhob",
+        "PD": "PS",
+        "disculparse": "sich entschuldigen",
+        "demasiada": "zu viel"
+      },
+      "questions": [
+        {
+          "q": "¿Qué le reprochó Raúl a Marta?",
+          "qde": "Was warf Raúl Marta vor?",
+          "o": [
+            "que no había entregado su parte",
+            "que llegaba tarde",
+            "que había gritado"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Por qué estaba nervioso Raúl?",
+          "qde": "Warum war Raúl nervös?",
+          "o": [
+            "El cliente amenazó con cancelar el contrato.",
+            "Tenía problemas en casa.",
+            "Marta le había insultado."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué propone Dani?",
+          "qde": "Was schlägt Dani vor?",
+          "o": [
+            "una reunión para aclarar las responsabilidades",
+            "despedir a Raúl",
+            "cambiar a Marta de departamento"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "B2-K14-S43-lesen",
+      "scen": 43,
+      "kind": "read",
+      "genre": "Ratgeberartikel",
+      "title": "Cinco errores en la carta de presentación",
+      "es": "Muchos candidatos dedican horas a su currículum y escriben la carta de presentación en cinco minutos. Es un error, porque la carta es lo primero que lee el reclutador. El primer error es enviar la misma carta a todas las empresas: hay que adaptarla a cada vacante y explicar por qué te interesa ese puesto concreto. El segundo es repetir el currículum; la carta debe contar lo que no aparece en él, por ejemplo tu motivación o cómo resolviste un problema difícil. El tercero es hablar solo de tus necesidades: a la empresa le interesa saber qué valor puedes aportar. El cuarto error es exagerar. Si dices que dominas tres idiomas, en la entrevista te lo comprobarán. Es mejor mostrar tus puntos fuertes con ejemplos concretos que usar palabras vacías como «dinámico» o «proactivo». Por último, muchos candidatos olvidan revisar la ortografía. Una carta con errores da la impresión de que no te importa el puesto. Antes de enviarla, pídele a otra persona que la lea. Y no olvides terminar con una fórmula de cortesía y tus datos de contacto. Una buena carta no te dará el trabajo, pero sí puede abrirte la puerta de la entrevista. Y un detalle práctico: si el anuncio pide la expectativa salarial, inclúyela de forma breve y realista.",
+      "de": "Ratgeber: Fünf Fehler beim Anschreiben – dasselbe Schreiben an alle Firmen schicken, den Lebenslauf wiederholen, nur über eigene Bedürfnisse reden, übertreiben und Rechtschreibfehler. Besser: auf die Stelle zuschneiden, mit konkreten Beispielen zeigen, was man beitragen kann, und gegenlesen lassen.",
+      "gloss": {
+        "adaptarla": "sie anpassen",
+        "concreto": "konkret",
+        "resolviste": "du löstest",
+        "vacías": "leer",
+        "dinámico": "dynamisch",
+        "proactivo": "proaktiv",
+        "impresión": "Eindruck",
+        "cortesía": "Höflichkeit",
+        "contacto": "Kontakt",
+        "exagerar": "übertreiben",
+        "mostrar": "zeigen",
+        "ortografía": "Rechtschreibung",
+        "dedican": "widmen",
+        "ejemplos": "Beispiele",
+        "fórmula": "Formel",
+        "salariales": "Gehalts-",
+        "detalle": "Detail",
+        "práctico": "praktisch",
+        "realista": "realistisch",
+        "inclúyela": "gib sie an",
+        "breve": "kurz"
+      },
+      "questions": [
+        {
+          "q": "¿Por qué es importante la carta de presentación?",
+          "qde": "Warum ist das Anschreiben wichtig?",
+          "o": [
+            "Es lo primero que lee el reclutador.",
+            "Sustituye al currículum.",
+            "Es obligatoria por ley."
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué debe contar la carta?",
+          "qde": "Was soll das Anschreiben erzählen?",
+          "o": [
+            "lo que no aparece en el currículum",
+            "toda tu trayectoria",
+            "tus expectativas salariales"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué consejo da el texto sobre la ortografía?",
+          "qde": "Welchen Rat gibt der Text zur Rechtschreibung?",
+          "o": [
+            "pedir a otra persona que la lea",
+            "usar palabras sencillas",
+            "escribirla a mano"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "B2-K14-S44-lesen",
+      "scen": 44,
+      "kind": "read",
+      "genre": "Elternbrief",
+      "title": "Carta a las familias: reunión del segundo trimestre",
+      "es": "Estimadas familias: les convocamos a la reunión de padres del segundo trimestre, que tendrá lugar el jueves 14 de marzo a las 17:30 en el aula de 3.º B. En la reunión, la tutora presentará los resultados de la primera evaluación y las calificaciones de cada asignatura, y explicará el plan de refuerzo para los alumnos que necesitan apoyo en matemáticas y lengua. También hablaremos de un tema que nos preocupa: en las últimas semanas ha aumentado el absentismo y varios alumnos han faltado a clase sin justificar la falta. Les recordamos que cualquier ausencia debe justificarse por escrito en un plazo de tres días. Por otro lado, queremos informarles de que el consejo escolar ha aprobado un programa de convivencia para prevenir el acoso escolar. Los alumnos participarán en talleres sobre respeto y comunicación, y habrá un buzón anónimo para comunicar cualquier problema. Les agradeceríamos que hablaran con sus hijos sobre este tema en casa. Si no pueden asistir a la reunión, pueden pedir una tutoría individual con la tutora. Atentamente, el equipo directivo Además, les informamos de que el horario de tutorías ha cambiado: a partir del próximo mes será los martes de 16:00 a 17:00. Para pedir cita, escriban a la tutora a través de la plataforma escolar o llamen a la secretaría del centro.",
+      "de": "Elternbrief: Einladung zum Elternabend am 14. März mit Zeugnisbesprechung und Förderplan. Die Schule weist auf zunehmende unentschuldigte Fehlzeiten hin (Entschuldigung binnen drei Tagen schriftlich) und stellt ein Programm gegen Mobbing mit Workshops und anonymem Briefkasten vor.",
+      "gloss": {
+        "aula": "Klassenzimmer",
+        "apoyo": "Unterstützung",
+        "matemáticas": "Mathematik",
+        "ausencia": "Fehlen",
+        "prevenir": "vorbeugen",
+        "talleres": "Workshops",
+        "anónimo": "anonym",
+        "individual": "Einzel-",
+        "directivo": "Leitung",
+        "estimadas": "liebe (formell)",
+        "segundo": "zweite",
+        "aumentado": "zugenommen",
+        "comunicar": "mitteilen",
+        "participarán": "werden teilnehmen",
+        "atentamente": "mit freundlichen Grüßen",
+        "3.º B": "3B",
+        "b": "B",
+        "secretaría": "Sekretariat",
+        "a través de": "über",
+        "plataforma": "Plattform"
+      },
+      "questions": [
+        {
+          "q": "¿Qué presentará la tutora?",
+          "qde": "Was stellt die Klassenlehrerin vor?",
+          "o": [
+            "los resultados de la primera evaluación",
+            "el nuevo horario",
+            "las actividades extraescolares"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿En qué plazo hay que justificar una ausencia?",
+          "qde": "Bis wann muss ein Fehlen entschuldigt werden?",
+          "o": [
+            "tres días",
+            "una semana",
+            "el mismo día"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué ha aprobado el consejo escolar?",
+          "qde": "Was hat der Schulrat beschlossen?",
+          "o": [
+            "un programa contra el acoso escolar",
+            "un comedor nuevo",
+            "más horas de matemáticas"
+          ],
+          "a": 0
+        }
+      ]
+    },
+    {
+      "id": "B2-K14-S48-lesen",
+      "scen": 48,
+      "kind": "read",
+      "genre": "Verbraucherinfo",
+      "title": "Tus derechos cuando compras por internet",
+      "es": "Cuando compras por internet tienes los mismos derechos que en una tienda física, y algunos más. El más importante es el derecho de desistimiento: puedes devolver casi cualquier producto en un plazo de catorce días desde que lo recibes, sin tener que dar explicaciones. La tienda debe devolverte el dinero, incluidos los gastos de envío normales, en un máximo de catorce días. Hay excepciones, como los productos personalizados o los alimentos. Además, todos los productos tienen una garantía legal de tres años. Si el producto tiene un defecto o una falta de conformidad, puedes exigir que lo reparen o que lo sustituyan sin coste; si no es posible, tienes derecho a una rebaja del precio o a la resolución del contrato. Cuidado con las suscripciones con renovación automática: la empresa debe informarte claramente antes de cobrarte. Si te cobran algo indebido o la tienda no responde, presenta una queja formal por escrito y guarda una copia. Si no hay solución, puedes acudir a la oficina de consumo de tu ayuntamiento o a una asociación de consumidores, que te ayudará gratis. La vía judicial es el último paso. Un último consejo: antes de comprar en una tienda que no conoces, busca opiniones de otros clientes y comprueba que tiene una dirección y un teléfono de contacto reales.",
+      "de": "Verbraucherinfo: Beim Onlinekauf gilt ein 14-tägiges Widerrufsrecht mit Erstattung inkl. Versand, dazu drei Jahre gesetzliche Gewährleistung (Reparatur, Ersatz, Preisminderung oder Rücktritt). Vorsicht bei Abos mit automatischer Verlängerung; bei Problemen erst schriftlich beschweren, dann Verbraucherstelle, zuletzt Gericht.",
+      "gloss": {
+        "física": "physisch",
+        "explicaciones": "Erklärungen",
+        "personalizados": "personalisiert",
+        "alimentos": "Lebensmittel",
+        "coste": "Kosten",
+        "claramente": "klar",
+        "solución": "Lösung",
+        "máximo": "höchstens",
+        "consumidores": "Verbraucher",
+        "suscripciones": "Abonnements",
+        "excepciones": "Ausnahmen",
+        "excepción": "Ausnahme",
+        "contacto": "Kontakt",
+        "reales": "echt"
+      },
+      "questions": [
+        {
+          "q": "¿Cuánto dura el derecho de desistimiento?",
+          "qde": "Wie lange gilt das Widerrufsrecht?",
+          "o": [
+            "catorce días",
+            "tres años",
+            "un mes"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué productos son una excepción?",
+          "qde": "Welche Produkte sind eine Ausnahme?",
+          "o": [
+            "los personalizados y los alimentos",
+            "los electrónicos",
+            "la ropa"
+          ],
+          "a": 0
+        },
+        {
+          "q": "¿Qué hay que hacer primero si la tienda no responde?",
+          "qde": "Was soll man zuerst tun, wenn der Shop nicht antwortet?",
+          "o": [
+            "presentar una queja formal por escrito",
+            "ir a juicio",
+            "no pagar nada más"
+          ],
+          "a": 0
+        }
+      ]
+    }
+  ]
+}

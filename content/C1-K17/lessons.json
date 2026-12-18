@@ -1,0 +1,1437 @@
+{
+ "cl": "C1-K17",
+ "lessons": [
+  {
+   "id": "L34",
+   "block": 0,
+   "title": "Nominalstil und Fachsprache: Behördenbrief und Fachtext",
+   "emoji": "📑",
+   "can": "Ich kann Amts- und Fachtexte verstehen und selbst im Nominalstil schreiben – und ihn bei Bedarf auflösen.",
+   "parrot": [
+    "Se procede a la revisión del expediente. | Die Akte wird geprüft.",
+    "Tras la presentación de la solicitud… | Nach Einreichung des Antrags…",
+    "La subida de los precios provocó un aumento de la inflación. | Der Preisanstieg führte zu höherer Inflation."
+   ],
+   "merk": {
+    "f": "Verb → Nomen: revisar → la revisión · presentar → la presentación · aumentar → el aumento · Präposition statt Nebensatz: tras, mediante, ante",
+    "b": "Nominalstil packt Handlungen in Nomen. Zum Verstehen: Nomen zurück in ein Verb übersetzen."
+   },
+   "words": [
+    "requerimiento_oficial",
+    "alegacion",
+    "subsanacion",
+    "denegacion",
+    "citacion",
+    "recurso_de_apelacion",
+    "poder_notarial",
+    "traduccion_jurada",
+    "investigacion",
+    "correlacion",
+    "relacion_causal",
+    "descubrimiento",
+    "calentamiento_global",
+    "medicion",
+    "desviacion",
+    "innovacion",
+    "declaracion_de_la_renta",
+    "deduccion",
+    "desgravacion",
+    "exencion_fiscal",
+    "recaudacion_fiscal",
+    "amortizacion",
+    "inflacion",
+    "poder_adquisitivo",
+    "legislacion",
+    "vulneracion",
+    "infundado",
+    "excepcion",
+    "desestimar_peticion",
+    "vencimiento_del_plazo"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Nominalstil"
+      ],
+      [
+       "",
+       " verwandelt Verben in Nomen. Typisch für Amt, Recht, Wissenschaft und Wirtschaft."
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Verbalstil"
+       ]
+      ],
+      [
+       [
+        "",
+        "Nominalstil"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "Cuando presente la solicitud…"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Tras la presentación"
+        ],
+        [
+         "",
+         " de la solicitud…"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Porque no ha pagado…"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Debido al impago"
+        ],
+        [
+         "",
+         "…"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Revisaremos el expediente."
+        ]
+       ],
+       [
+        [
+         "b",
+         "Se procederá a la revisión"
+        ],
+        [
+         "",
+         " del expediente."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "Si no lo subsana…"
+        ]
+       ],
+       [
+        [
+         "b",
+         "En caso de no subsanación"
+        ],
+        [
+         "",
+         "…"
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Wortbildung:"
+      ],
+      [
+       "",
+       " -ción / -sión (presentar → presentación) · -miento (cumplir → cumplimiento) · -ncia (residir → residencia) · -aje · -ura · Nullableitung (pagar → el pago, aumentar → el aumento)."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Typische Verbindungen:"
+      ],
+      [
+       "",
+       " "
+      ],
+      [
+       "i",
+       "proceder a, llevar a cabo, dar lugar a, tener lugar, efectuar, realizar"
+      ],
+      [
+       "",
+       " + Nomen · Präpositionen "
+      ],
+      [
+       "i",
+       "tras, mediante, ante, conforme a, en virtud de, a efectos de"
+      ],
+      [
+       "",
+       "."
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Verständlich bleiben:"
+      ],
+      [
+       "",
+       " Ein Satz mit vier Nomen hintereinander ("
+      ],
+      [
+       "i",
+       "la revisión de la denegación de la solicitud de exención"
+      ],
+      [
+       "",
+       ") lässt sich auflösen: "
+      ],
+      [
+       "i",
+       "Revisan por qué rechazaron mi solicitud de exención."
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Beide Sprachen kennen den Amtsstil, aber Spanisch hängt Nomen mit "
+      ],
+      [
+       "i",
+       "de"
+      ],
+      [
+       "",
+       " aneinander, wo Deutsch Komposita bildet: "
+      ],
+      [
+       "i",
+       "Steuerbefreiungsantrag"
+      ],
+      [
+       "",
+       " = "
+      ],
+      [
+       "i",
+       "la solicitud "
+      ],
+      [
+       "i",
+       "de"
+      ],
+      [
+       "i",
+       " exención fiscal"
+      ],
+      [
+       "",
+       ". Die Reihenfolge ist umgekehrt: Das Wichtigste steht vorn."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Tras la revisión de su expediente, le comunicamos la denegación de la exención fiscal solicitada. Dispone de un plazo de diez días para la presentación de alegaciones. En caso de no subsanación, se procederá al archivo de la solicitud.",
+    "targets": [
+     "revisión",
+     "denegación",
+     "presentación",
+     "subsanación",
+     "archivo"
+    ],
+    "q": {
+     "q": "Was bedeutet „en caso de no subsanación“?",
+     "o": [
+      "wenn Sie den Mangel nicht beheben",
+      "nach der Prüfung",
+      "wenn Sie zahlen"
+     ],
+     "a": 0,
+     "why": "subsanar = einen Mangel beheben; Nomen zurück ins Verb übersetzen."
+    }
+   },
+   "choice": [
+    {
+     "s": "Tras la presentación de la solicitud…",
+     "q": "Verbal ausgedrückt:",
+     "o": [
+      "Después de presentar la solicitud…",
+      "Antes de presentar la solicitud…",
+      "Para presentar la solicitud…"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "tras = nach."
+    },
+    {
+     "s": "revisar → ?",
+     "q": "Nomen?",
+     "o": [
+      "la revisión",
+      "el revisamiento",
+      "la revisura"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "-ión."
+    },
+    {
+     "s": "cumplir → ?",
+     "q": "Nomen?",
+     "o": [
+      "el cumplimiento",
+      "la cumplición",
+      "el cumplo"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "-miento."
+    },
+    {
+     "s": "Se procederá al cobro de la deuda.",
+     "q": "Was heißt das?",
+     "o": [
+      "Die Schuld wird eingezogen.",
+      "Die Schuld wird erlassen.",
+      "Die Schuld wurde bezahlt."
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "proceder a + Nomen = (etwas) durchführen."
+    },
+    {
+     "s": "La alegación fue desestimada por infundada.",
+     "q": "Was ist passiert?",
+     "o": [
+      "Der Einspruch wurde abgelehnt.",
+      "Der Einspruch wurde angenommen.",
+      "Der Einspruch wurde verschoben."
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "desestimar = abweisen."
+    }
+   ],
+   "type": [
+    {
+     "s": "aumentar → el ___",
+     "h": "Nomen",
+     "a": [
+      "aumento"
+     ],
+     "code": "LEX",
+     "rule": "Nullableitung: el aumento."
+    },
+    {
+     "s": "investigar → la ___",
+     "h": "Nomen",
+     "a": [
+      "investigación"
+     ],
+     "code": "ORT",
+     "rule": "-ción.",
+     "accent": "investigación"
+    },
+    {
+     "s": "Se llevó a ___ una medición de las temperaturas.",
+     "h": "durchführen",
+     "a": [
+      "cabo"
+     ],
+     "code": "LEX",
+     "rule": "llevar a cabo."
+    },
+    {
+     "s": "___ el pago de la tasa, se tramita el recurso. (nach)",
+     "h": "Präposition",
+     "a": [
+      "tras"
+     ],
+     "code": "PRE",
+     "rule": "tras = nach.",
+     "accent": "Tras"
+    },
+    {
+     "s": "La subida de precios dio ___ a una protesta.",
+     "h": "führte zu",
+     "a": [
+      "lugar"
+     ],
+     "code": "LEX",
+     "rule": "dar lugar a = verursachen."
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Le comunicamos ___ denegación de su solicitud.",
+     "o": [
+      "la",
+      "el"
+     ],
+     "a": 0,
+     "code": "GEN",
+     "why": "-ción → feminin."
+    },
+    {
+     "s": "El descubrimiento ___ publicado en una revista científica.",
+     "o": [
+      "fue",
+      "estuvo"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "Vorgangspassiv → ser."
+    },
+    {
+     "s": "Es imprescindible que ___ la traducción jurada.",
+     "o": [
+      "aporte",
+      "aporta"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "es imprescindible que → Subjuntivo."
+    },
+    {
+     "s": "La inflación reduce ___ poder adquisitivo.",
+     "o": [
+      "el",
+      "la"
+     ],
+     "a": 0,
+     "code": "GEN",
+     "why": "el poder."
+    },
+    {
+     "s": "___ el vencimiento del plazo, no se admitirán alegaciones.",
+     "o": [
+      "Tras",
+      "Mediante"
+     ],
+     "a": 0,
+     "code": "PRE",
+     "why": "tras = nach."
+    }
+   ],
+   "read": {
+    "title": "Un requerimiento de Hacienda",
+    "text": "Tras la revisión de su declaración de la renta, la Agencia Tributaria ha detectado una deducción indebida por vivienda. En virtud de la legislación vigente, procede corregir el importe. Usted dispone de diez días para la presentación de alegaciones. En caso de no presentación, se procederá a la liquidación con un recargo del cinco por ciento.",
+    "q": [
+     {
+      "q": "¿Qué ha detectado la Agencia Tributaria?",
+      "o": [
+       "una deducción indebida",
+       "un pago doble",
+       "una exención fiscal"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Cuánto tiempo hay para presentar alegaciones?",
+      "o": [
+       "diez días",
+       "un mes",
+       "cinco días"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué pasa si no se presentan alegaciones?",
+      "o": [
+       "Se liquida con un recargo.",
+       "Se archiva el caso.",
+       "Se devuelve el dinero."
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Formuliere einen kurzen Behördentext (5 Sätze) im Nominalstil – und schreib danach in 2–3 Sätzen, was er in normaler Sprache bedeutet.",
+    "minSent": 6,
+    "req": [
+     {
+      "label": "Nomen auf -ción / -sión / -miento",
+      "re": "\\b\\w+(ción|sión|miento)\\b",
+      "min": 4
+     },
+     {
+      "label": "Präposition statt Nebensatz",
+      "re": "\\b(tras|mediante|ante|en caso de|debido a)\\b",
+      "min": 2
+     },
+     {
+      "label": "Auflösung",
+      "re": "\\b(es decir|o sea|en otras palabras|dicho de otro modo)\\b"
+     }
+    ],
+    "model": "Tras la revisión de su solicitud, se ha detectado la falta de un documento. Debido a la ausencia del certificado de empadronamiento, no es posible tramitar la solicitud. Se requiere la presentación del documento en un plazo de diez días. En caso de no subsanación, se procederá al archivo del expediente. Es decir, tienen que enviar el certificado en diez días. Si no lo envían, cierran el caso.",
+    "codes": [
+     "LEX",
+     "REG",
+     "GEN",
+     "PRE"
+    ]
+   },
+   "srs": [
+    {
+     "p": "nach Einreichung des Antrags → ?",
+     "a": [
+      "tras la presentación de la solicitud"
+     ],
+     "code": "LEX"
+    },
+    {
+     "p": "die Prüfung der Akte → ?",
+     "a": [
+      "la revisión del expediente"
+     ],
+     "code": "LEX"
+    },
+    {
+     "p": "durchführen (Nominalstil) → ?",
+     "a": [
+      "llevar a cabo",
+      "proceder a",
+      "efectuar",
+      "realizar"
+     ],
+     "code": "LEX"
+    },
+    {
+     "p": "führte zu (Nominalstil) → ?",
+     "a": [
+      "dio lugar a"
+     ],
+     "code": "LEX"
+    },
+    {
+     "vars": [
+      [
+       "presentar → la ___",
+       "presentación"
+      ],
+      [
+       "cumplir → el ___",
+       "cumplimiento"
+      ],
+      [
+       "pagar → el ___",
+       "pago"
+      ],
+      [
+       "___ la revisión (nach)",
+       "tras"
+      ]
+     ],
+     "code": "LEX"
+    }
+   ],
+   "fast": [
+    [
+     "revisar → ?",
+     [
+      "la revisión",
+      "el revisado"
+     ],
+     0
+    ],
+    [
+     "tras = ?",
+     [
+      "nach",
+      "vor"
+     ],
+     0
+    ],
+    [
+     "cumplir → ?",
+     [
+      "el cumplimiento",
+      "la cumplición"
+     ],
+     0
+    ],
+    [
+     "dar lugar a = ?",
+     [
+      "führen zu",
+      "stattfinden"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Hacienda",
+    "Agencia",
+    "Tributaria"
+   ],
+   "cluster": "C1-K17"
+  },
+  {
+   "id": "L35",
+   "block": 1,
+   "title": "Aspekt und Modalität: deber de, soler, llevar + Gerundium",
+   "emoji": "🎚️",
+   "can": "Ich kann Wahrscheinlichkeit, Pflicht, Gewohnheit und Dauer präzise ausdrücken.",
+   "parrot": [
+    "Debe de haber un error. | Da muss (wohl) ein Fehler vorliegen.",
+    "Llevo tres años investigando este tema. | Ich erforsche das Thema seit drei Jahren.",
+    "Suelo revisar los datos dos veces. | Normalerweise prüfe ich die Daten zweimal."
+   ],
+   "merk": {
+    "f": "deber + Inf. = müssen (Pflicht) · deber de + Inf. = wohl, wahrscheinlich · soler = gewöhnlich · llevar + Zeit + Gerundium = seit",
+    "b": "Die Verbketten färben die Aussage: wie sicher, wie nötig, wie oft, wie lange schon."
+   },
+   "words": [
+    "investigacion",
+    "equipo_de_investigacion",
+    "revision_por_pares",
+    "medicion",
+    "correlacion",
+    "reaccion",
+    "extincion",
+    "erupcion",
+    "innovacion",
+    "manipulacion_genetica",
+    "clonacion",
+    "aportacion_cientifica",
+    "dotacion",
+    "soler",
+    "globalizacion",
+    "exportacion",
+    "importacion",
+    "riqueza",
+    "interes_compuesto",
+    "comision_porcentaje",
+    "domiciliacion",
+    "prestacion",
+    "presupuestos_pl",
+    "abogar_por",
+    "bloquear",
+    "quebrar"
+   ],
+   "theory": [
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Modalität – wie sicher, wie nötig?"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Form"
+       ]
+      ],
+      [
+       [
+        "",
+        "Bedeutung"
+       ]
+      ],
+      [
+       [
+        "",
+        "Beispiel"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "deber + Inf."
+        ]
+       ],
+       [
+        [
+         "",
+         "Pflicht (müssen, sollen)"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Debes"
+        ],
+        [
+         "",
+         " revisar los datos."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "deber de + Inf."
+        ]
+       ],
+       [
+        [
+         "",
+         "Vermutung (wohl)"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Debe de"
+        ],
+        [
+         "",
+         " haber un error."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "tener que + Inf."
+        ]
+       ],
+       [
+        [
+         "",
+         "Notwendigkeit von außen"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Tengo que"
+        ],
+        [
+         "",
+         " entregar el informe."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "haber de + Inf."
+        ]
+       ],
+       [
+        [
+         "",
+         "formell: zu tun haben"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Ha de"
+        ],
+        [
+         "",
+         " tenerse en cuenta…"
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "poder + Inf."
+        ]
+       ],
+       [
+        [
+         "",
+         "Möglichkeit"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Puede"
+        ],
+        [
+         "",
+         " que llueva / "
+        ],
+        [
+         "b",
+         "Puede"
+        ],
+        [
+         "",
+         " ser un error."
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "p",
+     "c": [
+      [
+       "b",
+       "Aspekt – wie verläuft die Handlung?"
+      ]
+     ]
+    },
+    {
+     "t": "table",
+     "head": [
+      [
+       [
+        "",
+        "Form"
+       ]
+      ],
+      [
+       [
+        "",
+        "Bedeutung"
+       ]
+      ],
+      [
+       [
+        "",
+        "Beispiel"
+       ]
+      ]
+     ],
+     "rows": [
+      [
+       [
+        [
+         "",
+         "soler + Inf."
+        ]
+       ],
+       [
+        [
+         "",
+         "gewöhnlich tun"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Suelo"
+        ],
+        [
+         "",
+         " trabajar de noche. · "
+        ],
+        [
+         "b",
+         "Solía"
+        ],
+        [
+         "",
+         " viajar mucho."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "llevar + Zeit + Gerundium"
+        ]
+       ],
+       [
+        [
+         "",
+         "seit (bis jetzt)"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Llevo"
+        ],
+        [
+         "",
+         " dos años "
+        ],
+        [
+         "b",
+         "investigando"
+        ],
+        [
+         "",
+         "."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "llevar sin + Inf."
+        ]
+       ],
+       [
+        [
+         "",
+         "seit … nicht mehr"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Llevo"
+        ],
+        [
+         "",
+         " un mes "
+        ],
+        [
+         "b",
+         "sin"
+        ],
+        [
+         "",
+         " fumar."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "ir + Gerundium"
+        ]
+       ],
+       [
+        [
+         "",
+         "allmählich"
+        ]
+       ],
+       [
+        [
+         "",
+         "Los resultados "
+        ],
+        [
+         "b",
+         "van mejorando"
+        ],
+        [
+         "",
+         "."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "venir + Gerundium"
+        ]
+       ],
+       [
+        [
+         "",
+         "schon länger, wiederholt"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Vengo"
+        ],
+        [
+         "",
+         " diciéndolo desde hace meses."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "andar + Gerundium"
+        ]
+       ],
+       [
+        [
+         "",
+         "herum-, ständig (abwertend)"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Anda"
+        ],
+        [
+         "",
+         " quejándose de todo."
+        ]
+       ]
+      ],
+      [
+       [
+        [
+         "",
+         "acabar + Gerundium"
+        ]
+       ],
+       [
+        [
+         "",
+         "am Ende doch"
+        ]
+       ],
+       [
+        [
+         "b",
+         "Acabó"
+        ],
+        [
+         "",
+         " aceptando la propuesta."
+        ]
+       ]
+      ]
+     ]
+    },
+    {
+     "t": "note",
+     "c": [
+      [
+       "b",
+       "Kontrast zum Deutschen:"
+      ],
+      [
+       "",
+       " Deutsch sagt „Ich forsche "
+      ],
+      [
+       "i",
+       "seit"
+      ],
+      [
+       "",
+       " drei Jahren“ mit Präsens. Spanisch hat dafür eine eigene Kette: "
+      ],
+      [
+       "b",
+       "*Llevo"
+      ],
+      [
+       "",
+       " tres años investigando."
+      ],
+      [
+       "i",
+       " Und „er "
+      ],
+      [
+       "",
+       "muss"
+      ],
+      [
+       "i",
+       " krank sein“ (Vermutung) ist "
+      ],
+      [
+       "b",
+       "debe de"
+      ],
+      [
+       "",
+       " estar enfermo"
+      ],
+      [
+       "i",
+       " – ohne "
+      ],
+      [
+       "",
+       "de* würde es zur Pflicht."
+      ]
+     ]
+    }
+   ],
+   "notice": {
+    "text": "Llevo tres años investigando la extinción de especies. Suelo hacer las mediciones por la mañana. Los resultados van mejorando, aunque debe de haber algún error en los datos de marzo. Tengo que revisarlos.",
+    "targets": [
+     "llevo",
+     "investigando",
+     "suelo",
+     "van",
+     "mejorando",
+     "debe",
+     "tengo"
+    ],
+    "q": {
+     "q": "Was bedeutet „debe de haber algún error“?",
+     "o": [
+      "Es gibt wohl einen Fehler.",
+      "Es muss einen Fehler geben (Pflicht).",
+      "Es gab einen Fehler."
+     ],
+     "a": 0,
+     "why": "deber de = Vermutung."
+    }
+   },
+   "choice": [
+    {
+     "s": "Llevo dos años viviendo en Madrid.",
+     "q": "Seit wann wohnt die Person in Madrid?",
+     "o": [
+      "seit zwei Jahren",
+      "vor zwei Jahren",
+      "in zwei Jahren"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "llevar + Zeit + Gerundium = seit."
+    },
+    {
+     "s": "No contesta. ___ estar en una reunión.",
+     "q": "Vermutung:",
+     "o": [
+      "Debe de",
+      "Debe"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "deber de = wohl."
+    },
+    {
+     "s": "Los médicos ___ informar a los pacientes.",
+     "q": "Pflicht:",
+     "o": [
+      "deben",
+      "deben de"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "deber + Inf. = Pflicht."
+    },
+    {
+     "s": "Solía viajar mucho por trabajo.",
+     "q": "Was heißt das?",
+     "o": [
+      "Früher reiste ich gewöhnlich viel.",
+      "Ich reise gern.",
+      "Ich werde viel reisen."
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "soler im Imperfecto = früher gewöhnlich."
+    },
+    {
+     "s": "Al final acabó aceptando la propuesta.",
+     "q": "Was ist passiert?",
+     "o": [
+      "Er hat am Ende doch zugestimmt.",
+      "Er hat abgelehnt.",
+      "Er wird zustimmen."
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "acabar + Gerundium = am Ende doch."
+    }
+   ],
+   "type": [
+    {
+     "s": "___ cinco años trabajando en este laboratorio. (yo, llevar)",
+     "h": "seit",
+     "a": [
+      "llevo"
+     ],
+     "code": "PER",
+     "rule": "llevar → llevo."
+    },
+    {
+     "s": "Los domingos ___ dormir hasta tarde. (yo, soler)",
+     "h": "gewöhnlich",
+     "a": [
+      "suelo"
+     ],
+     "code": "PER",
+     "rule": "soler: o→ue."
+    },
+    {
+     "s": "Debe ___ haber un problema con la medición.",
+     "h": "Vermutung",
+     "a": [
+      "de"
+     ],
+     "code": "LEX",
+     "rule": "deber de."
+    },
+    {
+     "s": "Los precios van ___ poco a poco. (subir)",
+     "h": "Gerundium",
+     "a": [
+      "subiendo"
+     ],
+     "code": "PER",
+     "rule": "ir + Gerundium."
+    },
+    {
+     "s": "Llevo un año ___ fumar.",
+     "h": "seit … nicht",
+     "a": [
+      "sin"
+     ],
+     "code": "LEX",
+     "rule": "llevar sin + Infinitiv."
+    }
+   ],
+   "mixed": [
+    {
+     "s": "Es necesario que ___ los resultados.",
+     "o": [
+      "revisemos",
+      "revisamos"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "es necesario que → Subj."
+    },
+    {
+     "s": "El estudio ___ publicado el año pasado.",
+     "o": [
+      "fue",
+      "era"
+     ],
+     "a": 0,
+     "code": "SE",
+     "why": "Vorgangspassiv → fue."
+    },
+    {
+     "s": "Si ___ más financiación, ampliaríamos el equipo.",
+     "o": [
+      "tuviéramos",
+      "tendríamos"
+     ],
+     "a": 0,
+     "code": "TEM",
+     "why": "si + Subj. imperfecto."
+    },
+    {
+     "s": "Vengo ___ lo mismo desde hace meses.",
+     "o": [
+      "diciendo",
+      "decir"
+     ],
+     "a": 0,
+     "code": "PER",
+     "why": "venir + Gerundium."
+    },
+    {
+     "s": "Puede ___ la empresa quiebre.",
+     "o": [
+      "que",
+      "de"
+     ],
+     "a": 0,
+     "code": "LEX",
+     "why": "puede que + Subjuntivo = vielleicht."
+    }
+   ],
+   "read": {
+    "title": "Diez años de investigación",
+    "text": "El equipo de la doctora Ruiz lleva diez años investigando la relación entre el calor y la extinción de algunas especies de animales. Suelen hacer mediciones cada primavera. Los datos van confirmando la hipótesis, aunque, según la doctora, debe de haber otros factores. El estudio ha de pasar todavía una revisión por pares. Si se confirma, acabará cambiando muchas políticas sobre el medio ambiente.",
+    "q": [
+     {
+      "q": "¿Cuánto tiempo lleva investigando el equipo?",
+      "o": [
+       "diez años",
+       "una primavera",
+       "dos años"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué cree la doctora?",
+      "o": [
+       "que debe de haber otros factores",
+       "que el estudio está terminado",
+       "que no hay relación"
+      ],
+      "a": 0
+     },
+     {
+      "q": "¿Qué tiene que pasar todavía el estudio?",
+      "o": [
+       "una revisión por pares",
+       "una votación",
+       "una exportación"
+      ],
+      "a": 0
+     }
+    ]
+   },
+   "write": {
+    "prompt": "Beschreib in 6 Sätzen deine Arbeit oder ein Projekt: wie lange schon, was du gewöhnlich tust, was du tun musst, eine Vermutung und eine allmähliche Entwicklung.",
+    "minSent": 6,
+    "req": [
+     {
+      "label": "llevar + Gerundium",
+      "re": "\\bllev(o|as|a|amos|an) .+?\\w+(ando|iendo|yendo)\\b"
+     },
+     {
+      "label": "soler",
+      "re": "\\bsu(elo|eles|ele|elen)|sol(emos|ía|ían)\\b"
+     },
+     {
+      "label": "deber de",
+      "re": "\\bdeb(e|en|ía) de\\b"
+     },
+     {
+      "label": "ir + Gerundium",
+      "re": "\\b(voy|va|vamos|van) \\w+(ando|iendo)\\b"
+     }
+    ],
+    "model": "Llevo cuatro años trabajando en una empresa de exportación. Suelo empezar a las ocho. Tengo que revisar los pedidos cada día. Las ventas van creciendo poco a poco. Mi jefe no ha contestado: debe de estar de viaje. Al final acabaremos abriendo una oficina en México.",
+    "codes": [
+     "LEX",
+     "PER",
+     "TEM"
+    ]
+   },
+   "srs": [
+    {
+     "p": "Ich forsche seit drei Jahren. → ?",
+     "a": [
+      "llevo tres años investigando"
+     ],
+     "code": "LEX"
+    },
+    {
+     "p": "Da ist wohl ein Fehler. → ?",
+     "a": [
+      "debe de haber un error"
+     ],
+     "code": "LEX"
+    },
+    {
+     "p": "Normalerweise prüfe ich zweimal. → ?",
+     "a": [
+      "suelo revisar dos veces",
+      "suelo revisarlo dos veces"
+     ],
+     "code": "LEX"
+    },
+    {
+     "p": "Er hat am Ende doch zugestimmt. → ?",
+     "a": [
+      "acabó aceptando"
+     ],
+     "code": "LEX"
+    },
+    {
+     "vars": [
+      [
+       "___ dos años aquí viviendo. (yo, llevar)",
+       "llevo"
+      ],
+      [
+       "___ de estar cansado. (deber, él)",
+       "debe"
+      ],
+      [
+       "___ leer por la noche. (yo, soler)",
+       "suelo"
+      ],
+      [
+       "Va ___ el calor. (aumentar)",
+       "aumentando"
+      ]
+     ],
+     "code": "LEX"
+    }
+   ],
+   "fast": [
+    [
+     "Vermutung → ?",
+     [
+      "deber de",
+      "deber"
+     ],
+     0
+    ],
+    [
+     "Pflicht → ?",
+     [
+      "deber",
+      "deber de"
+     ],
+     0
+    ],
+    [
+     "seit 2 Jahren: ___ dos años aquí",
+     [
+      "llevo",
+      "soy"
+     ],
+     0
+    ],
+    [
+     "gewöhnlich → ?",
+     [
+      "soler",
+      "acabar"
+     ],
+     0
+    ]
+   ],
+   "names": [
+    "Ruiz",
+    "Madrid",
+    "México"
+   ],
+   "cluster": "C1-K17"
+  }
+ ]
+}

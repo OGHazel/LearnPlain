@@ -2852,6 +2852,103 @@
   ]
  },
  {
+  "id": "estimado",
+  "es": "estimado",
+  "de": [
+   "geehrt (Anrede)"
+  ],
+  "wt": "Adj",
+  "f": "estimada",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Estimada señora:",
+   "Sehr geehrte Dame,"
+  ]
+ },
+ {
+  "id": "atentamente",
+  "es": "atentamente",
+  "de": [
+   "mit freundlichen Grüßen"
+  ],
+  "wt": "Adv",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Quedo a la espera. Atentamente, Ana",
+   "Ich warte auf Ihre Antwort. Mit freundlichen Grüßen, Ana"
+  ]
+ },
+ {
+  "id": "asimismo",
+  "es": "asimismo",
+  "de": [
+   "ebenso, außerdem (formell)"
+  ],
+  "wt": "Chunk",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Asimismo, domino el inglés.",
+   "Außerdem spreche ich fließend Englisch."
+  ]
+ },
+ {
+  "id": "rogar",
+  "es": "rogar",
+  "de": [
+   "(förmlich) bitten"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Le ruego que me conteste.",
+   "Ich bitte Sie, mir zu antworten."
+  ]
+ },
+ {
+  "id": "encajar",
+  "es": "encajar",
+  "de": [
+   "passen (zu)"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Mi perfil encaja con el puesto.",
+   "Mein Profil passt zur Stelle."
+  ]
+ },
+ {
   "id": "centro_educativo",
   "es": "el centro educativo",
   "de": [

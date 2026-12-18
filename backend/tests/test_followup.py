@@ -107,7 +107,8 @@ def test_new_material_of_todays_lesson_loads_nothing(client, learned_l01):
 
 def test_yes_makes_the_lesson_next_daily_lesson(client, learned_l01):
     LessonState.objects.create(user=learned_l01, lesson_id="L02", status=LessonState.SKIPPED, day=DAY)
-    assert client.get("/api/learning/today").json()["plan"]["lesson"]["id"] == "L03"
+    nxt = next(L["id"] for L in catalog.lessons() if L["id"] not in ("L01", "L02"))  # Kursreihenfolge, nicht Nummer
+    assert client.get("/api/learning/today").json()["plan"]["lesson"]["id"] == nxt
     r = post(client, "/api/learning/lessons/L01/repeat")
     assert r.status_code == 200, r.content
     assert not LessonState.objects.filter(user=learned_l01, lesson_id="L01").exists()

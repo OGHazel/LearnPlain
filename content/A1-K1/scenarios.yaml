@@ -116,7 +116,7 @@ scenarios:
         hint: mit Karte = con tarjeta
       - say: "Sí, vale. | Ja, okay."
       - type: Bedanke dich und verabschiede dich.
-        acc: ["gracias"]
+        acc: ["gracias", "adios|hasta (luego|pronto|manana)|chao|nos vemos"]
         model: ¡Gracias! ¡Adiós!
         hint: danke = gracias, tschüss = adiós
     test:
@@ -190,7 +190,7 @@ scenarios:
     test:
       - say: "¡Hola! ¿Te va bien quedar el viernes? | Hallo! Passt es dir, dich am Freitag zu treffen?"
       - type: Sag, dass Freitag perfekt ist.
-        acc: ["perfecto|vale|si"]
+        acc: ["perfecto|genial|viernes"]
         model: ¡Sí, perfecto!
       - say: "¿A qué hora? | Um wie viel Uhr?"
       - type: Schlag halb acht abends vor.
