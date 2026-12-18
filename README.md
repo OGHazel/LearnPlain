@@ -159,7 +159,17 @@ und jede Wortform daraus fürs Antippen in einem Rutsch (~19.000 Clips). Die Sti
 die Dauer hängt stark von den CPU-Kernen ab, die Docker zur Verfügung hat.
 Der Dateiname ist ein Hash aus Engine, Stimme und Text; ein zweiter Lauf rendert nur Neues.
 Nützlich: `--only word` (Arten: word, example, puzzle, sentence, form), `--limit 50`, `--engine dummy` (Testtöne ohne Stimmen).
-Kokoro ist vorbereitet (`--engine kokoro`), braucht aber `pip install kokoro soundfile` im Backend.
+
+Kokoro (klingt natürlicher als Piper) läuft in einem eigenen Render-Container mit Python 3.12,
+weil kokoro kein Python 3.14 unterstützt. Der erste Lauf lädt das Modell (~330 MB) in das Volume `hfcache`:
+
+```bash
+docker compose --profile kokoro run --rm kokoro                                   # alles, Stimme ef_dora
+docker compose --profile kokoro run --rm kokoro python manage.py render_audio --engine kokoro --voice em_alex --limit 200
+```
+
+Spanische Stimmen: `ef_dora`, `em_alex`, `em_santa`. Nur CPU; auf einem Laptop dauert alles mehrere Stunden.
+
 Das Sprechtempo der Diktat-Jagd regelt der Browser (`playbackRate`), es gibt pro Satz nur eine Datei.
 
 ## Entwicklung ohne Docker

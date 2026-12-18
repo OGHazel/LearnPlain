@@ -3,7 +3,7 @@
 # Feste Version: Formatierung und Regeln ändern sich zwischen Versionen (CI nutzt dieselbe)
 required-version = "==0.17.7"
 line-length = 120
-target-version = "py314"
+target-version = "py312"   # Backend läuft auch im Kokoro-Render-Container (Python 3.12): keine 3.14-Syntax
 extend-exclude = ["**/migrations/**"]
 
 [lint]

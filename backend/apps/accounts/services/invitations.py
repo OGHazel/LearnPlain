@@ -69,7 +69,7 @@ def send_invite(user) -> str:
 def user_from_token(uid: str, token: str):
     try:
         user = User.objects.get(pk=force_str(urlsafe_base64_decode(uid)))
-    except User.DoesNotExist, ValueError, TypeError, OverflowError:
+    except (User.DoesNotExist, ValueError, TypeError, OverflowError):
         return None
     if not user.is_active or not _generator(user).check_token(user, token):
         return None
