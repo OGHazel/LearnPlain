@@ -47,7 +47,9 @@ export default function HomeView() {
           {v.sites.length ? v.sites.map(s => (
             <div key={s.code} className="row site">
               <div className="grow">{s.label} <span className="muted small">· {s.count}×</span></div>
-              <a className="linkbtn" href={`/lernen?art=repair&code=${s.code}`}>Reparieren · 5 Min</a>
+              {s.repairable
+                ? <a className="linkbtn" href={`/lernen?art=repair&code=${s.code}`}>Reparieren · 5 Min</a>
+                : <span className="muted small">Übungsstoff kommt mit den nächsten Lektionen</span>}
             </div>)) : <div className="muted">Keine Baustellen. 👷 Alles im grünen Bereich.</div>}
         </div>
 

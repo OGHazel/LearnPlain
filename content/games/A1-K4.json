@@ -3468,7 +3468,39 @@
     "nodes": 4,
     "answer": "wählen"
    },
-   "status": "Autorenarbeit nötig: Dialogbäume je Szenario (dialogs/<n>.json, noch zu schreiben)"
+   "pool": {
+    "1": [
+     "A1-K4-S3",
+     "A1-K4-S9",
+     "A1-K4-S11",
+     "A1-K4-S12"
+    ],
+    "2": [
+     "A1-K1-S1",
+     "A1-K1-S2",
+     "A1-K2-S4",
+     "A1-K2-S5",
+     "A1-K3-S7",
+     "A1-K3-S8",
+     "A1-K4-S3",
+     "A1-K4-S9",
+     "A1-K4-S11",
+     "A1-K4-S12"
+    ],
+    "3": [
+     "A1-K1-S1",
+     "A1-K1-S2",
+     "A1-K2-S4",
+     "A1-K2-S5",
+     "A1-K3-S7",
+     "A1-K3-S8",
+     "A1-K4-S3",
+     "A1-K4-S9",
+     "A1-K4-S11",
+     "A1-K4-S12"
+    ]
+   },
+   "warn": []
   }
  ]
 }

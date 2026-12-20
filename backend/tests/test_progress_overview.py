@@ -71,7 +71,7 @@ def test_sites_from_last_14_days(client, user):
     errors(user, "GEN", 1)
     errors(user, "PER", 5, days_ago=20)  # zu alt
     sites = overview(client)["sites"]
-    assert sites == [{"code": "SE", "label": "ser oder estar", "count": 3}]
+    assert sites == [{"code": "SE", "label": "ser oder estar", "count": 3, "repairable": False}]  # L01–L03 üben SE nicht
 
 
 def test_numbers(client, user):
@@ -103,6 +103,56 @@ def test_repair_session_practices_one_code_from_done_lessons(client, user):
 
 def test_repair_without_material_is_409(client, user):
     assert post(client, "/api/learning/sessions", {"kind": "repair", "code": "PP"}).status_code == 409
+
+
+def _learn_words(user, ids):
+    for wid in ids:
+        ReviewState.objects.create(user=user, item_kind="word", item_id=wid, due=DAY)
+
+
+def test_repair_lex_uses_learned_words_when_lessons_have_too_little(client, user):
+    """LEX-Fehler entstehen bei Vokabeln und Szenarien; L01–L03 haben keine LEX-Aufgaben.
+    Reparieren übt dann gelernte Wörter, statt mit 409 abzubrechen."""
+    _learn_words(user, ["hola", "buenos_dias", "adios", "por_favor", "gracias"])
+    errors(user, "LEX", 3)
+    r = post(client, "/api/learning/sessions", {"kind": "repair", "code": "LEX"})
+    assert r.status_code == 200, r.content
+    tasks = LearnSession.objects.get(id=r.json()["id"]).tasks
+    assert len(tasks) >= 3
+    assert {t["type"] for t in tasks} <= {"choice", "type", "vmc", "vtype"}
+    assert any(t["type"] in ("vmc", "vtype") for t in tasks)
+
+
+def test_repair_ort_types_learned_words_with_accents(client, user):
+    _learn_words(user, ["adios", "buenos_dias", "por_favor", "hasta_manana", "que_tal", "cafe"])
+    errors(user, "ORT", 3)
+    r = post(client, "/api/learning/sessions", {"kind": "repair", "code": "ORT"})
+    assert r.status_code == 200, r.content
+    tasks = LearnSession.objects.get(id=r.json()["id"]).tasks
+    assert len(tasks) >= 3 and all(t["type"] in ("type", "vtype") for t in tasks)
+    words = catalog.words()
+    for t in tasks:
+        if t["type"] == "vtype":
+            assert any(c in words[t["item"]["id"]]["es"] for c in "áéíóúñü¿¡")
+
+
+def test_repair_includes_practice_of_started_scenarios(client, user):
+    sc = catalog.scenarios()[0]
+    ScenarioState.objects.create(user=user, scenario_id=sc["id"], unit=2)
+    codes = [x["code"] for u in sc["units"] if u["kind"] == "practice" for x in u.get("choice", []) + u.get("type", [])]
+    code = max(set(codes), key=codes.count)
+    errors(user, code, 3)
+    s = post(client, "/api/learning/sessions", {"kind": "repair", "code": code}).json()
+    tasks = LearnSession.objects.get(id=s["id"]).tasks
+    assert any(t.get("lk") == sc["id"] for t in tasks)
+
+
+def test_sites_say_whether_repair_has_material(client, user):
+    errors(user, "GEN", 3)
+    errors(user, "PP", 3)
+    sites = {s["code"]: s for s in overview(client)["sites"]}
+    assert sites["GEN"]["repairable"] is True
+    assert sites["PP"]["repairable"] is False
 
 
 def test_repair_unknown_code_422(client, user):

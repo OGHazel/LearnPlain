@@ -13,7 +13,491 @@
    "params": {
     "shift": "mit Zeitverschiebung"
    },
-   "status": "Autorenarbeit nötig: Direkte Sätze mit Musterlösung (reported.json, noch zu schreiben)"
+   "items": {
+    "B1-K12-RP1": {
+     "who": "Ana",
+     "direct": "Estoy cansada.",
+     "de": "Ana: „Ich bin müde.“",
+     "model": "Ana dice que está cansada.",
+     "trap": [
+      "estoy"
+     ],
+     "why": "Ich-Form wird zur 3. Person: estoy → está."
+    },
+    "B1-K12-RP2": {
+     "who": "Luis",
+     "direct": "Tengo hambre.",
+     "de": "Luis: „Ich habe Hunger.“",
+     "model": "Luis dice que tiene hambre.",
+     "trap": [
+      "tengo"
+     ],
+     "why": "Ich-Form wird zur 3. Person: tengo → tiene."
+    },
+    "B1-K12-RP3": {
+     "who": "Marta",
+     "direct": "¿Tienes tiempo mañana?",
+     "de": "Marta (zu mir): „Hast du morgen Zeit?“",
+     "model": "Marta me pregunta si tengo tiempo mañana.",
+     "trap": [
+      "tienes"
+     ],
+     "why": "Ja/Nein-Frage mit si; du-Form wird zu meiner Ich-Form: tienes → tengo."
+    },
+    "B1-K12-RP4": {
+     "who": "Pedro",
+     "direct": "Cierra la ventana.",
+     "de": "Pedro (zu mir): „Mach das Fenster zu.“",
+     "model": "Pedro me pide que cierre la ventana.",
+     "trap": [
+      "cierro"
+     ],
+     "why": "Aufforderung: pedir que + Subjuntivo, nicht Indikativ."
+    },
+    "B1-K12-RP5": {
+     "who": "Mamá",
+     "direct": "Comed la verdura.",
+     "de": "Mama (zu uns): „Esst das Gemüse.“",
+     "model": "Mamá nos pide que comamos la verdura.",
+     "trap": [
+      "comemos"
+     ],
+     "why": "Imperativ wird zu pedir que + Subjuntivo: comed → comamos."
+    },
+    "B1-K12-RP6": {
+     "who": "Carlos",
+     "direct": "Mi hermano vive en Sevilla.",
+     "de": "Carlos: „Mein Bruder wohnt in Sevilla.“",
+     "model": "Carlos dice que su hermano vive en Sevilla.",
+     "trap": [
+      "mi"
+     ],
+     "why": "Possessiv wechselt zur 3. Person: mi → su."
+    },
+    "B1-K12-RP7": {
+     "who": "Elena",
+     "direct": "¿Dónde está la estación?",
+     "de": "Elena: „Wo ist der Bahnhof?“",
+     "model": "Elena pregunta dónde está la estación.",
+     "trap": [
+      "si"
+     ],
+     "why": "Bei W-Fragen bleibt das Fragewort, kein si."
+    },
+    "B1-K12-RP8": {
+     "who": "El profesor",
+     "direct": "Abrid los libros.",
+     "de": "Der Lehrer (zu uns): „Macht die Bücher auf.“",
+     "model": "El profesor nos pide que abramos los libros.",
+     "trap": [
+      "abrimos"
+     ],
+     "why": "Aufforderung: pedir que + Subjuntivo: abrid → abramos."
+    },
+    "B1-K12-RP9": {
+     "who": "Sara",
+     "direct": "Me gusta este barrio.",
+     "de": "Sara: „Mir gefällt dieses Viertel.“",
+     "model": "Sara dice que le gusta este barrio.",
+     "trap": [
+      "me"
+     ],
+     "why": "Pronomen wechselt zur 3. Person: me → le."
+    },
+    "B1-K12-RP10": {
+     "who": "Javier",
+     "direct": "¿Qué quieres comer?",
+     "de": "Javier (zu mir): „Was willst du essen?“",
+     "model": "Javier me pregunta qué quiero comer.",
+     "trap": [
+      "quieres"
+     ],
+     "why": "W-Frage bleibt; du-Form wird zu meiner Ich-Form: quieres → quiero."
+    },
+    "B1-K12-RP11": {
+     "who": "Lucía",
+     "direct": "Reciclamos todo el plástico.",
+     "de": "Lucía: „Wir recyceln das ganze Plastik.“",
+     "model": "Lucía dice que reciclan todo el plástico.",
+     "trap": [
+      "reciclamos"
+     ],
+     "why": "Wir-Form wird zur 3. Person Plural: reciclamos → reciclan."
+    },
+    "B1-K12-RP12": {
+     "who": "El vecino",
+     "direct": "Baja la música, por favor.",
+     "de": "Der Nachbar (zu mir): „Mach bitte die Musik leiser.“",
+     "model": "El vecino me pide que baje la música.",
+     "trap": [
+      "bajo"
+     ],
+     "why": "Aufforderung: pedir que + Subjuntivo: baja → baje."
+    },
+    "B1-K12-RP13": {
+     "who": "Raúl",
+     "direct": "Te espero en la puerta.",
+     "de": "Raúl (zu mir): „Ich warte an der Tür auf dich.“",
+     "model": "Raúl dice que me espera en la puerta.",
+     "trap": [
+      "te"
+     ],
+     "why": "Pronomen aus meiner Sicht: te → me; Verb in 3. Person: espera."
+    },
+    "B1-K12-RP14": {
+     "who": "La dependienta",
+     "direct": "¿Tiene usted el tique?",
+     "de": "Die Verkäuferin (zu mir): „Haben Sie den Kassenbon?“",
+     "model": "La dependienta me pregunta si tengo el tique.",
+     "trap": [
+      "tiene"
+     ],
+     "why": "usted bin ich: tiene → tengo; Ja/Nein-Frage mit si."
+    },
+    "B1-K12-RP15": {
+     "who": "Andrea",
+     "direct": "Os invito a mi casa.",
+     "de": "Andrea (zu uns): „Ich lade euch zu mir nach Hause ein.“",
+     "model": "Andrea dice que nos invita a su casa.",
+     "trap": [
+      "os",
+      "mi"
+     ],
+     "why": "Aus unserer Sicht: os → nos, mi → su."
+    },
+    "B1-K12-RP16": {
+     "who": "El periodista",
+     "direct": "La huelga empieza mañana.",
+     "de": "Der Journalist: „Der Streik beginnt morgen.“",
+     "model": "El periodista dice que la huelga empieza mañana.",
+     "trap": [
+      "empezaba"
+     ],
+     "why": "Einleitung im Präsens: keine Zeitverschiebung, Zeitwort bleibt."
+    },
+    "B1-K12-RP17": {
+     "who": "La abuela",
+     "direct": "No toquéis los dulces.",
+     "de": "Oma (zu uns): „Fasst die Süßigkeiten nicht an.“",
+     "model": "La abuela nos pide que no toquemos los dulces.",
+     "trap": [
+      "tocamos"
+     ],
+     "why": "Verbot: pedir que no + Subjuntivo: no toquéis → no toquemos."
+    },
+    "B1-K12-RP18": {
+     "who": "Daniel",
+     "direct": "¿Conoces a mis padres?",
+     "de": "Daniel (zu mir): „Kennst du meine Eltern?“",
+     "model": "Daniel me pregunta si conozco a sus padres.",
+     "trap": [
+      "conoces",
+      "mis"
+     ],
+     "why": "conoces → conozco (ich), mis → sus (seine)."
+    },
+    "B2-K14-RP1": {
+     "who": "Ana",
+     "direct": "Estoy muy nerviosa por la entrevista.",
+     "de": "Ana: „Ich bin wegen des Vorstellungsgesprächs sehr nervös.“",
+     "model": "Ana dijo que estaba muy nerviosa por la entrevista.",
+     "trap": [
+      "estoy",
+      "está"
+     ],
+     "why": "dijo que: Presente → Imperfecto (estoy → estaba)."
+    },
+    "B2-K14-RP2": {
+     "who": "Jorge",
+     "direct": "Envié el currículum ayer.",
+     "de": "Jorge: „Ich habe den Lebenslauf gestern geschickt.“",
+     "model": "Jorge dijo que había enviado el currículum el día anterior.",
+     "trap": [
+      "envié",
+      "ayer"
+     ],
+     "why": "Indefinido → Pluscuamperfecto; ayer → el día anterior."
+    },
+    "B2-K14-RP3": {
+     "who": "La directora",
+     "direct": "Mañana hablaremos con los padres.",
+     "de": "Die Direktorin: „Morgen sprechen wir mit den Eltern.“",
+     "model": "La directora dijo que al día siguiente hablarían con los padres.",
+     "alt": [
+      "La directora dijo que hablarían con los padres al día siguiente."
+     ],
+     "trap": [
+      "mañana",
+      "hablaremos"
+     ],
+     "why": "Futuro → Condicional; mañana → al día siguiente."
+    },
+    "B2-K14-RP4": {
+     "who": "La entrevistadora",
+     "direct": "¿Tiene experiencia en ventas?",
+     "de": "Die Interviewerin (zu mir): „Haben Sie Erfahrung im Verkauf?“",
+     "model": "La entrevistadora me preguntó si tenía experiencia en ventas.",
+     "trap": [
+      "tiene",
+      "tengo"
+     ],
+     "why": "preguntó si: Presente → Imperfecto (tenía)."
+    },
+    "B2-K14-RP5": {
+     "who": "El cliente",
+     "direct": "Quiero hablar con el encargado.",
+     "de": "Der Kunde: „Ich will mit dem Filialleiter sprechen.“",
+     "model": "El cliente dijo que quería hablar con el encargado.",
+     "trap": [
+      "quiero"
+     ],
+     "why": "dijo que: Presente → Imperfecto (quiero → quería)."
+    },
+    "B2-K14-RP6": {
+     "who": "Mi jefe",
+     "direct": "Termina el informe hoy.",
+     "de": "Mein Chef (zu mir): „Mach den Bericht heute fertig.“",
+     "model": "Mi jefe me pidió que terminara el informe ese día.",
+     "trap": [
+      "termine",
+      "hoy"
+     ],
+     "why": "pidió que + Imperfecto de subj.; hoy → ese día."
+    },
+    "B2-K14-RP7": {
+     "who": "Lola",
+     "direct": "Aquí no funciona nada.",
+     "de": "Lola: „Hier funktioniert nichts.“",
+     "model": "Lola dijo que allí no funcionaba nada.",
+     "trap": [
+      "aquí",
+      "funciona"
+     ],
+     "why": "aquí → allí; Presente → Imperfecto."
+    },
+    "B2-K14-RP8": {
+     "who": "El técnico",
+     "direct": "Vendré la semana que viene.",
+     "de": "Der Techniker: „Ich komme nächste Woche.“",
+     "model": "El técnico dijo que vendría la semana siguiente.",
+     "trap": [
+      "vendré",
+      "viene"
+     ],
+     "why": "Futuro → Condicional; la semana que viene → la semana siguiente."
+    },
+    "B2-K14-RP9": {
+     "who": "Mi compañera",
+     "direct": "No he recibido el correo.",
+     "de": "Meine Kollegin: „Ich habe die Mail nicht bekommen.“",
+     "model": "Mi compañera dijo que no había recibido el correo.",
+     "trap": [
+      "he"
+     ],
+     "why": "Perfecto → Pluscuamperfecto (he → había)."
+    },
+    "B2-K14-RP10": {
+     "who": "El tutor",
+     "direct": "¿Por qué llegaste tarde?",
+     "de": "Der Klassenlehrer (zu mir): „Warum bist du zu spät gekommen?“",
+     "model": "El tutor me preguntó por qué había llegado tarde.",
+     "trap": [
+      "llegaste",
+      "si"
+     ],
+     "why": "W-Frage ohne si; Indefinido → Pluscuamperfecto."
+    },
+    "B2-K14-RP11": {
+     "who": "La abogada",
+     "direct": "Tienen derecho a una indemnización.",
+     "de": "Die Anwältin (zu uns): „Sie haben Anspruch auf eine Entschädigung.“",
+     "model": "La abogada nos dijo que teníamos derecho a una indemnización.",
+     "trap": [
+      "tienen",
+      "tenemos"
+     ],
+     "why": "ustedes sind wir: tienen → teníamos (mit Zeitverschiebung)."
+    },
+    "B2-K14-RP12": {
+     "who": "Raquel",
+     "direct": "Mi jefa no me escucha nunca.",
+     "de": "Raquel: „Meine Chefin hört mir nie zu.“",
+     "model": "Raquel dijo que su jefa no la escuchaba nunca.",
+     "trap": [
+      "me",
+      "escucha"
+     ],
+     "why": "mi → su, me → la; Presente → Imperfecto."
+    },
+    "B2-K14-RP13": {
+     "who": "El vendedor",
+     "direct": "Le devolveremos el dinero.",
+     "de": "Der Verkäufer (zu mir): „Wir erstatten Ihnen das Geld.“",
+     "model": "El vendedor me dijo que me devolverían el dinero.",
+     "trap": [
+      "devolveremos",
+      "le"
+     ],
+     "why": "le (usted) bin ich → me; Futuro → Condicional."
+    },
+    "B2-K14-RP14": {
+     "who": "Mis padres",
+     "direct": "Llama cuando llegues.",
+     "de": "Meine Eltern (zu mir): „Ruf an, wenn du ankommst.“",
+     "model": "Mis padres me pidieron que llamara cuando llegara.",
+     "trap": [
+      "llama",
+      "llegues"
+     ],
+     "why": "Beide Verben → Imperfecto de subj.: llamara, llegara."
+    },
+    "B2-K14-RP15": {
+     "who": "Inés",
+     "direct": "Ayer me despidieron.",
+     "de": "Inés: „Gestern haben sie mich entlassen.“",
+     "model": "Inés dijo que la habían despedido el día anterior.",
+     "alt": [
+      "Inés dijo que el día anterior la habían despedido."
+     ],
+     "trap": [
+      "ayer",
+      "despidieron"
+     ],
+     "why": "me → la; Indefinido → Pluscuamperfecto; ayer → el día anterior."
+    },
+    "B2-K14-RP16": {
+     "who": "El profesor",
+     "direct": "No uséis el móvil en clase.",
+     "de": "Der Lehrer (zu uns): „Benutzt im Unterricht nicht das Handy.“",
+     "model": "El profesor nos pidió que no usáramos el móvil en clase.",
+     "trap": [
+      "uséis",
+      "usemos"
+     ],
+     "why": "pidió que + Imperfecto de subj.: usáramos, nicht usemos."
+    },
+    "B2-K14-RP17": {
+     "who": "Marcos",
+     "direct": "¿Dónde está la sala de reuniones?",
+     "de": "Marcos: „Wo ist der Besprechungsraum?“",
+     "model": "Marcos preguntó dónde estaba la sala de reuniones.",
+     "trap": [
+      "está",
+      "si"
+     ],
+     "why": "W-Frage ohne si; Presente → Imperfecto."
+    },
+    "B2-K14-RP18": {
+     "who": "La candidata",
+     "direct": "Hablo tres idiomas.",
+     "de": "Die Bewerberin: „Ich spreche drei Sprachen.“",
+     "model": "La candidata dijo que hablaba tres idiomas.",
+     "trap": [
+      "hablo",
+      "habla"
+     ],
+     "why": "dijo que: Presente → Imperfecto (hablo → hablaba)."
+    }
+   },
+   "pool": {
+    "1": [
+     "B2-K14-RP1",
+     "B2-K14-RP2",
+     "B2-K14-RP3",
+     "B2-K14-RP4",
+     "B2-K14-RP5",
+     "B2-K14-RP6",
+     "B2-K14-RP7",
+     "B2-K14-RP8",
+     "B2-K14-RP9",
+     "B2-K14-RP10",
+     "B2-K14-RP11",
+     "B2-K14-RP12",
+     "B2-K14-RP13",
+     "B2-K14-RP14",
+     "B2-K14-RP15",
+     "B2-K14-RP16",
+     "B2-K14-RP17",
+     "B2-K14-RP18"
+    ],
+    "2": [
+     "B1-K12-RP1",
+     "B1-K12-RP2",
+     "B1-K12-RP3",
+     "B1-K12-RP4",
+     "B1-K12-RP5",
+     "B1-K12-RP6",
+     "B1-K12-RP7",
+     "B1-K12-RP8",
+     "B1-K12-RP9",
+     "B1-K12-RP10",
+     "B1-K12-RP11",
+     "B1-K12-RP12",
+     "B1-K12-RP13",
+     "B1-K12-RP14",
+     "B1-K12-RP15",
+     "B1-K12-RP16",
+     "B1-K12-RP17",
+     "B1-K12-RP18",
+     "B2-K14-RP1",
+     "B2-K14-RP2",
+     "B2-K14-RP3",
+     "B2-K14-RP4",
+     "B2-K14-RP5",
+     "B2-K14-RP6",
+     "B2-K14-RP7",
+     "B2-K14-RP8",
+     "B2-K14-RP9",
+     "B2-K14-RP10",
+     "B2-K14-RP11",
+     "B2-K14-RP12",
+     "B2-K14-RP13",
+     "B2-K14-RP14",
+     "B2-K14-RP15",
+     "B2-K14-RP16",
+     "B2-K14-RP17",
+     "B2-K14-RP18"
+    ],
+    "3": [
+     "B1-K12-RP1",
+     "B1-K12-RP2",
+     "B1-K12-RP3",
+     "B1-K12-RP4",
+     "B1-K12-RP5",
+     "B1-K12-RP6",
+     "B1-K12-RP7",
+     "B1-K12-RP8",
+     "B1-K12-RP9",
+     "B1-K12-RP10",
+     "B1-K12-RP11",
+     "B1-K12-RP12",
+     "B1-K12-RP13",
+     "B1-K12-RP14",
+     "B1-K12-RP15",
+     "B1-K12-RP16",
+     "B1-K12-RP17",
+     "B1-K12-RP18",
+     "B2-K14-RP1",
+     "B2-K14-RP2",
+     "B2-K14-RP3",
+     "B2-K14-RP4",
+     "B2-K14-RP5",
+     "B2-K14-RP6",
+     "B2-K14-RP7",
+     "B2-K14-RP8",
+     "B2-K14-RP9",
+     "B2-K14-RP10",
+     "B2-K14-RP11",
+     "B2-K14-RP12",
+     "B2-K14-RP13",
+     "B2-K14-RP14",
+     "B2-K14-RP15",
+     "B2-K14-RP16",
+     "B2-K14-RP17",
+     "B2-K14-RP18"
+    ]
+   },
+   "warn": []
   },
   {
    "game": "satzpuzzle",
@@ -572,7 +1056,179 @@
     "bins": 2,
     "items": 12
    },
-   "status": "Autorenarbeit nötig: Wörter/Chunks mit reg = coll|neutral|formal"
+   "items": {
+    "B2-K14-RG1": {
+     "es": "Le agradecería que me enviara la información.",
+     "de": "Ich wäre Ihnen dankbar, wenn Sie mir die Informationen schickten.",
+     "reg": "formal",
+     "why": "Konditional, usted und Subjuntivo: höfliche Distanz."
+    },
+    "B2-K14-RG2": {
+     "es": "Estimado señor López:",
+     "de": "Sehr geehrter Herr López,",
+     "reg": "formal",
+     "why": "„Estimado/a“ mit Doppelpunkt ist die förmliche Briefanrede."
+    },
+    "B2-K14-RG3": {
+     "es": "Me dirijo a ustedes para presentar una reclamación.",
+     "de": "Ich wende mich an Sie, um eine Beschwerde einzureichen.",
+     "reg": "formal",
+     "why": "„Me dirijo a ustedes“ ist eine feste Formel in offiziellen Briefen."
+    },
+    "B2-K14-RG4": {
+     "es": "Quedo a la espera de su respuesta.",
+     "de": "Ich erwarte Ihre Antwort.",
+     "reg": "formal",
+     "why": "Briefschlussformel mit „su“ (usted)."
+    },
+    "B2-K14-RG5": {
+     "es": "Adjunto le remito mi currículum.",
+     "de": "Anbei übersende ich Ihnen meinen Lebenslauf.",
+     "reg": "formal",
+     "why": "„Adjunto“ und „remitir“ gehören zum Bewerbungs- und Behördenstil."
+    },
+    "B2-K14-RG6": {
+     "es": "Atentamente,",
+     "de": "Mit freundlichen Grüßen,",
+     "reg": "formal",
+     "why": "Feste förmliche Grußformel am Briefende."
+    },
+    "B2-K14-RG7": {
+     "es": "¿Sería tan amable de revisar la factura?",
+     "de": "Wären Sie so freundlich, die Rechnung zu prüfen?",
+     "reg": "formal",
+     "why": "„Sería tan amable de“ ist eine sehr höfliche Bitte mit usted."
+    },
+    "B2-K14-RG8": {
+     "es": "Solicito la devolución del importe abonado.",
+     "de": "Ich beantrage die Rückerstattung des gezahlten Betrags.",
+     "reg": "formal",
+     "why": "„Solicitar“, „importe“, „abonado“: Wörter aus Amts- und Vertragssprache."
+    },
+    "B2-K14-RG9": {
+     "es": "Le ruego que disculpe las molestias.",
+     "de": "Ich bitte Sie, die Unannehmlichkeiten zu entschuldigen.",
+     "reg": "formal",
+     "why": "„Rogar que“ mit usted ist eine förmliche Entschuldigungsformel."
+    },
+    "B2-K14-RG10": {
+     "es": "¿Me dices cuándo es la reunión?",
+     "de": "Sagst du mir, wann das Treffen ist?",
+     "reg": "neutral",
+     "why": "Duzen und einfache Frage ohne Höflichkeitsformel."
+    },
+    "B2-K14-RG11": {
+     "es": "Te mando el documento ahora.",
+     "de": "Ich schicke dir das Dokument jetzt.",
+     "reg": "neutral",
+     "why": "„Mandar“ statt „remitir“, dazu Duzen: alltäglicher Ton."
+    },
+    "B2-K14-RG12": {
+     "es": "Creo que hay un error en la factura.",
+     "de": "Ich glaube, die Rechnung enthält einen Fehler.",
+     "reg": "neutral",
+     "why": "Sachliche Aussage mit Alltagswörtern, ohne Formel."
+    },
+    "B2-K14-RG13": {
+     "es": "Quiero devolver estos zapatos.",
+     "de": "Ich möchte diese Schuhe zurückgeben.",
+     "reg": "neutral",
+     "why": "Direkter Wunsch mit „quiero“, ohne höfliche Abschwächung."
+    },
+    "B2-K14-RG14": {
+     "es": "No estoy de acuerdo con esa idea.",
+     "de": "Mit dieser Idee bin ich nicht einverstanden.",
+     "reg": "neutral",
+     "why": "Klare Meinung in Alltagssprache, weder Slang noch Formel."
+    },
+    "B2-K14-RG15": {
+     "es": "Un saludo,",
+     "de": "Viele Grüße,",
+     "reg": "neutral",
+     "why": "Üblicher E-Mail-Gruß, weniger steif als „Atentamente“."
+    },
+    "B2-K14-RG16": {
+     "es": "Hola, Marta:",
+     "de": "Hallo Marta,",
+     "reg": "neutral",
+     "why": "„Hola“ mit Vornamen: freundliche, aber normale Anrede."
+    },
+    "B2-K14-RG17": {
+     "es": "¿Puedes ayudarme con este informe?",
+     "de": "Kannst du mir bei diesem Bericht helfen?",
+     "reg": "neutral",
+     "why": "Bitte mit „puedes“ unter Kollegen, ohne Konditional."
+    },
+    "B2-K14-RG18": {
+     "es": "Tengo experiencia en atención al cliente.",
+     "de": "Ich habe Erfahrung im Kundenservice.",
+     "reg": "neutral",
+     "why": "Sachliche Aussage über sich selbst ohne Formel oder Fachstil."
+    }
+   },
+   "pool": {
+    "1": [
+     "B2-K14-RG1",
+     "B2-K14-RG2",
+     "B2-K14-RG3",
+     "B2-K14-RG4",
+     "B2-K14-RG5",
+     "B2-K14-RG6",
+     "B2-K14-RG7",
+     "B2-K14-RG8",
+     "B2-K14-RG9",
+     "B2-K14-RG10",
+     "B2-K14-RG11",
+     "B2-K14-RG12",
+     "B2-K14-RG13",
+     "B2-K14-RG14",
+     "B2-K14-RG15",
+     "B2-K14-RG16",
+     "B2-K14-RG17",
+     "B2-K14-RG18"
+    ],
+    "2": [
+     "B2-K14-RG1",
+     "B2-K14-RG2",
+     "B2-K14-RG3",
+     "B2-K14-RG4",
+     "B2-K14-RG5",
+     "B2-K14-RG6",
+     "B2-K14-RG7",
+     "B2-K14-RG8",
+     "B2-K14-RG9",
+     "B2-K14-RG10",
+     "B2-K14-RG11",
+     "B2-K14-RG12",
+     "B2-K14-RG13",
+     "B2-K14-RG14",
+     "B2-K14-RG15",
+     "B2-K14-RG16",
+     "B2-K14-RG17",
+     "B2-K14-RG18"
+    ],
+    "3": [
+     "B2-K14-RG1",
+     "B2-K14-RG2",
+     "B2-K14-RG3",
+     "B2-K14-RG4",
+     "B2-K14-RG5",
+     "B2-K14-RG6",
+     "B2-K14-RG7",
+     "B2-K14-RG8",
+     "B2-K14-RG9",
+     "B2-K14-RG10",
+     "B2-K14-RG11",
+     "B2-K14-RG12",
+     "B2-K14-RG13",
+     "B2-K14-RG14",
+     "B2-K14-RG15",
+     "B2-K14-RG16",
+     "B2-K14-RG17",
+     "B2-K14-RG18"
+    ]
+   },
+   "warn": []
   },
   {
    "game": "chunk_domino",
@@ -1957,7 +2613,103 @@
     "answer": "sprechen",
     "mood": true
    },
-   "status": "Autorenarbeit nötig: Dialogbäume je Szenario (dialogs/<n>.json, noch zu schreiben)"
+   "pool": {
+    "1": [
+     "B2-K14-S42",
+     "B2-K14-S43",
+     "B2-K14-S44",
+     "B2-K14-S48"
+    ],
+    "2": [
+     "A1-K1-S1",
+     "A1-K1-S2",
+     "A1-K2-S4",
+     "A1-K2-S5",
+     "A1-K3-S7",
+     "A1-K3-S8",
+     "A1-K4-S3",
+     "A1-K4-S9",
+     "A1-K4-S11",
+     "A1-K4-S12",
+     "A2-K5-S14",
+     "A2-K5-S19",
+     "A2-K5-S23",
+     "A2-K6-S13",
+     "A2-K6-S15",
+     "A2-K6-S21",
+     "A2-K6-S24",
+     "A2-K7-S16",
+     "A2-K7-S20",
+     "A2-K7-S25",
+     "A2-K7-S26",
+     "A2-K8-S17",
+     "A2-K8-S18",
+     "A2-K8-S22",
+     "B1-K9-S27",
+     "B1-K9-S28",
+     "B1-K9-S39",
+     "B1-K10-S32",
+     "B1-K10-S33",
+     "B1-K10-S34",
+     "B1-K11-S30",
+     "B1-K11-S31",
+     "B1-K11-S35",
+     "B1-K12-S29",
+     "B1-K12-S40",
+     "B2-K13-S41",
+     "B2-K13-S45",
+     "B2-K13-S51",
+     "B2-K14-S42",
+     "B2-K14-S43",
+     "B2-K14-S44",
+     "B2-K14-S48"
+    ],
+    "3": [
+     "A1-K1-S1",
+     "A1-K1-S2",
+     "A1-K2-S4",
+     "A1-K2-S5",
+     "A1-K3-S7",
+     "A1-K3-S8",
+     "A1-K4-S3",
+     "A1-K4-S9",
+     "A1-K4-S11",
+     "A1-K4-S12",
+     "A2-K5-S14",
+     "A2-K5-S19",
+     "A2-K5-S23",
+     "A2-K6-S13",
+     "A2-K6-S15",
+     "A2-K6-S21",
+     "A2-K6-S24",
+     "A2-K7-S16",
+     "A2-K7-S20",
+     "A2-K7-S25",
+     "A2-K7-S26",
+     "A2-K8-S17",
+     "A2-K8-S18",
+     "A2-K8-S22",
+     "B1-K9-S27",
+     "B1-K9-S28",
+     "B1-K9-S39",
+     "B1-K10-S32",
+     "B1-K10-S33",
+     "B1-K10-S34",
+     "B1-K11-S30",
+     "B1-K11-S31",
+     "B1-K11-S35",
+     "B1-K12-S29",
+     "B1-K12-S40",
+     "B2-K13-S41",
+     "B2-K13-S45",
+     "B2-K13-S51",
+     "B2-K14-S42",
+     "B2-K14-S43",
+     "B2-K14-S44",
+     "B2-K14-S48"
+    ]
+   },
+   "warn": []
   }
  ]
 }

@@ -1,6 +1,7 @@
 """Auswertungen des Lernstands für die Fortschrittsseite (gelesen vom Modul progress):
 Kann-Sätze, Spickzettel, Gedächtnis-Stufen, Baustellen und Zahlen."""
 
+import random
 from datetime import timedelta
 
 from django.db.models import Count
@@ -8,7 +9,7 @@ from django.db.models import Count
 from apps.content.services import catalog
 
 from ..models import SoundStat, DayLog, ErrorLog, LearnerProfile, LearnSession, LessonState, ReviewState, ScenarioState
-from . import clock, tasks
+from . import clock, session_builder, tasks
 
 SITE_DAYS = 14
 SITE_MIN = 2  # ab so vielen Fehlern in 14 Tagen gilt ein Fehlercode als Baustelle
@@ -61,7 +62,16 @@ def sites(user) -> list[dict]:
         .filter(n__gte=SITE_MIN)
         .order_by("-n", "code")
     )
-    return [{"code": r["code"], "label": tasks.CODES.get(r["code"], r["code"]), "count": r["n"]} for r in rows[:5]]
+    rng = random.Random(0)  # nur gezählt, nicht ausgeliefert
+    return [
+        {
+            "code": r["code"],
+            "label": tasks.CODES.get(r["code"], r["code"]),
+            "count": r["n"],
+            "repairable": len(session_builder.repair_tasks(user, r["code"], rng)) >= session_builder.REPAIR_MIN,
+        }
+        for r in rows[:5]
+    ]
 
 
 def numbers(user, last_speed: int | None) -> dict:

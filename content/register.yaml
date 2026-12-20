@@ -1,0 +1,85 @@
+# Wendungen mit eindeutigem Sprachregister je Cluster (coll = umgangssprachlich, neutral, formal).
+# Speist das Minispiel „Register-Waage“: Lernende sortieren jede Wendung ihrem Register zu.
+
+B2-K14:          # neutral vs. formell (Bewerbung, Verbraucherrechte, Teamkonflikt)
+  - {es: "Le agradecería que me enviara la información.", de: "Ich wäre Ihnen dankbar, wenn Sie mir die Informationen schickten.", reg: "formal", why: "Konditional, usted und Subjuntivo: höfliche Distanz."}
+  - {es: "Estimado señor López:", de: "Sehr geehrter Herr López,", reg: "formal", why: "„Estimado/a“ mit Doppelpunkt ist die förmliche Briefanrede."}
+  - {es: "Me dirijo a ustedes para presentar una reclamación.", de: "Ich wende mich an Sie, um eine Beschwerde einzureichen.", reg: "formal", why: "„Me dirijo a ustedes“ ist eine feste Formel in offiziellen Briefen."}
+  - {es: "Quedo a la espera de su respuesta.", de: "Ich erwarte Ihre Antwort.", reg: "formal", why: "Briefschlussformel mit „su“ (usted)."}
+  - {es: "Adjunto le remito mi currículum.", de: "Anbei übersende ich Ihnen meinen Lebenslauf.", reg: "formal", why: "„Adjunto“ und „remitir“ gehören zum Bewerbungs- und Behördenstil."}
+  - {es: "Atentamente,", de: "Mit freundlichen Grüßen,", reg: "formal", why: "Feste förmliche Grußformel am Briefende."}
+  - {es: "¿Sería tan amable de revisar la factura?", de: "Wären Sie so freundlich, die Rechnung zu prüfen?", reg: "formal", why: "„Sería tan amable de“ ist eine sehr höfliche Bitte mit usted."}
+  - {es: "Solicito la devolución del importe abonado.", de: "Ich beantrage die Rückerstattung des gezahlten Betrags.", reg: "formal", why: "„Solicitar“, „importe“, „abonado“: Wörter aus Amts- und Vertragssprache."}
+  - {es: "Le ruego que disculpe las molestias.", de: "Ich bitte Sie, die Unannehmlichkeiten zu entschuldigen.", reg: "formal", why: "„Rogar que“ mit usted ist eine förmliche Entschuldigungsformel."}
+  - {es: "¿Me dices cuándo es la reunión?", de: "Sagst du mir, wann das Treffen ist?", reg: "neutral", why: "Duzen und einfache Frage ohne Höflichkeitsformel."}
+  - {es: "Te mando el documento ahora.", de: "Ich schicke dir das Dokument jetzt.", reg: "neutral", why: "„Mandar“ statt „remitir“, dazu Duzen: alltäglicher Ton."}
+  - {es: "Creo que hay un error en la factura.", de: "Ich glaube, die Rechnung enthält einen Fehler.", reg: "neutral", why: "Sachliche Aussage mit Alltagswörtern, ohne Formel."}
+  - {es: "Quiero devolver estos zapatos.", de: "Ich möchte diese Schuhe zurückgeben.", reg: "neutral", why: "Direkter Wunsch mit „quiero“, ohne höfliche Abschwächung."}
+  - {es: "No estoy de acuerdo con esa idea.", de: "Mit dieser Idee bin ich nicht einverstanden.", reg: "neutral", why: "Klare Meinung in Alltagssprache, weder Slang noch Formel."}
+  - {es: "Un saludo,", de: "Viele Grüße,", reg: "neutral", why: "Üblicher E-Mail-Gruß, weniger steif als „Atentamente“."}
+  - {es: "Hola, Marta:", de: "Hallo Marta,", reg: "neutral", why: "„Hola“ mit Vornamen: freundliche, aber normale Anrede."}
+  - {es: "¿Puedes ayudarme con este informe?", de: "Kannst du mir bei diesem Bericht helfen?", reg: "neutral", why: "Bitte mit „puedes“ unter Kollegen, ohne Konditional."}
+  - {es: "Tengo experiencia en atención al cliente.", de: "Ich habe Erfahrung im Kundenservice.", reg: "neutral", why: "Sachliche Aussage über sich selbst ohne Formel oder Fachstil."}
+
+B2-K15:          # umgangssprachlich vs. neutral (Freunde, Umgangssprache in Spanien)
+  - {es: "¡Qué guay!", de: "Wie cool!", reg: "coll", why: "„Guay“ ist Slang in Spanien, vor allem unter Jüngeren."}
+  - {es: "Tío, ¿qué pasa?", de: "Alter, was geht?", reg: "coll", why: "„Tío“ als Anrede unter Freunden ist rein umgangssprachlich."}
+  - {es: "Estoy hecho polvo.", de: "Ich bin fix und fertig.", reg: "coll", why: "Bildliche Wendung „hecho polvo“ nur im lockeren Gespräch."}
+  - {es: "Me mola mucho esta serie.", de: "Die Serie finde ich echt klasse.", reg: "coll", why: "„Molar“ ist Slang für „gustar“."}
+  - {es: "Es un rollo.", de: "Das ist total öde.", reg: "coll", why: "„Rollo“ für etwas Langweiliges ist umgangssprachlich."}
+  - {es: "Me he quedado flipando.", de: "Ich war total baff.", reg: "coll", why: "„Flipar“ ist Jugendsprache für staunen."}
+  - {es: "¡Qué pasada de concierto!", de: "Was für ein Wahnsinnskonzert!", reg: "coll", why: "„Una pasada“ ist Slang für etwas Großartiges."}
+  - {es: "Estoy sin blanca.", de: "Ich bin pleite.", reg: "coll", why: "Redewendung „sin blanca“ nur im lockeren Ton."}
+  - {es: "Mañana tengo que currar.", de: "Morgen muss ich malochen.", reg: "coll", why: "„Currar“ ist umgangssprachlich für „trabajar“."}
+  - {es: "¡Qué bien!", de: "Wie schön!", reg: "neutral", why: "Standardausdruck der Freude, passt überall."}
+  - {es: "Hola, ¿qué tal?", de: "Hallo, wie geht's?", reg: "neutral", why: "Übliche Begrüßung ohne Slang."}
+  - {es: "Estoy muy cansado.", de: "Ich bin sehr müde.", reg: "neutral", why: "Standardwort „cansado“ statt Redewendung."}
+  - {es: "Me gusta mucho esta serie.", de: "Die Serie gefällt mir sehr.", reg: "neutral", why: "„Gustar“ ist das neutrale Standardverb."}
+  - {es: "Es muy aburrido.", de: "Das ist sehr langweilig.", reg: "neutral", why: "„Aburrido“ ist das neutrale Standardwort."}
+  - {es: "Me he quedado muy sorprendido.", de: "Ich war sehr überrascht.", reg: "neutral", why: "„Sorprendido“ ist neutral, „flipando“ wäre Slang."}
+  - {es: "¡Qué concierto tan bueno!", de: "Was für ein gutes Konzert!", reg: "neutral", why: "Ausruf mit Standardadjektiv „bueno“."}
+  - {es: "No tengo dinero.", de: "Ich habe kein Geld.", reg: "neutral", why: "Sachliche Aussage ohne Redewendung."}
+  - {es: "Mañana tengo que trabajar.", de: "Morgen muss ich arbeiten.", reg: "neutral", why: "„Trabajar“ ist das neutrale Standardverb."}
+
+C1-K16:          # umgangssprachlich, neutral, formell (Verhandlung, Sitzung)
+  - {es: "Venga, lo dejamos aquí.", de: "Komm, wir hören hier auf.", reg: "coll", why: "Interjektion „venga“ ist locker-umgangssprachlich."}
+  - {es: "Eso no cuela.", de: "Das kauft dir keiner ab.", reg: "coll", why: "„Colar“ im Sinn von „durchgehen“ ist Umgangssprache."}
+  - {es: "Nos están tomando el pelo.", de: "Die nehmen uns auf den Arm.", reg: "coll", why: "Redewendung „tomar el pelo“ gehört ins lockere Gespräch."}
+  - {es: "¡Menudo marrón nos ha caído!", de: "Da haben wir ja was an der Backe!", reg: "coll", why: "„Marrón“ für ein lästiges Problem ist Slang."}
+  - {es: "El director pasa de nosotros.", de: "Der Direktor pfeift auf uns.", reg: "coll", why: "„Pasar de alguien“ für ignorieren ist umgangssprachlich."}
+  - {es: "Lo tenemos chupado.", de: "Das ist für uns ein Klacks.", reg: "coll", why: "„Chupado“ für sehr leicht ist Slang."}
+  - {es: "No me rayes con los números.", de: "Nerv mich nicht mit den Zahlen.", reg: "coll", why: "„Rayar“ für nerven ist Jugendsprache."}
+  - {es: "Ahora terminamos la reunión.", de: "Jetzt beenden wir die Besprechung.", reg: "neutral", why: "Alltagswörter, keine Protokollformel."}
+  - {es: "Te envío el acta de la reunión.", de: "Ich schicke dir das Protokoll der Besprechung.", reg: "neutral", why: "Duzen mit normalem Verb „enviar“, sachlich."}
+  - {es: "Tenemos otra propuesta.", de: "Wir haben einen anderen Vorschlag.", reg: "neutral", why: "Schlichte Aussage ohne Höflichkeitsform."}
+  - {es: "Creo que hay que revisar este punto.", de: "Ich finde, wir müssen diesen Punkt überprüfen.", reg: "neutral", why: "Meinung in Alltagssprache, ohne Slang oder Formel."}
+  - {es: "Gracias por venir a la reunión.", de: "Danke, dass ihr zur Besprechung gekommen seid.", reg: "neutral", why: "Üblicher Dank ohne förmliche Nominalform."}
+  - {es: "¿Podemos hablar del sueldo?", de: "Können wir über das Gehalt sprechen?", reg: "neutral", why: "„Sueldo“ ist das Alltagswort, „retribución“ wäre formell."}
+  - {es: "Por favor, sed puntuales.", de: "Seid bitte pünktlich.", reg: "neutral", why: "Direkter Imperativ mit vosotros, freundlich und normal."}
+  - {es: "Procedemos a levantar la sesión.", de: "Hiermit schließen wir die Sitzung.", reg: "formal", why: "„Proceder a“ und „levantar la sesión“: Sitzungsformel."}
+  - {es: "Conforme a lo acordado, se remite el acta.", de: "Wie vereinbart, wird das Protokoll übersandt.", reg: "formal", why: "„Conforme a lo acordado“ und unpersönliches „se remite“."}
+  - {es: "Quisiéramos plantear una contrapropuesta.", de: "Wir möchten ein Gegenangebot unterbreiten.", reg: "formal", why: "Höfliches „quisiéramos“ und Fachwort „contrapropuesta“."}
+  - {es: "Solicito que conste en acta mi objeción.", de: "Ich beantrage, meinen Einwand ins Protokoll aufzunehmen.", reg: "formal", why: "„Que conste en acta“ ist eine feste Protokollformel."}
+  - {es: "Agradecemos su disposición a negociar.", de: "Wir danken Ihnen für Ihre Verhandlungsbereitschaft.", reg: "formal", why: "Nominalstil und „su“ (usted): förmlicher Dank."}
+  - {es: "En lo que respecta a la retribución, mantenemos nuestra oferta.", de: "Was die Vergütung betrifft, halten wir an unserem Angebot fest.", reg: "formal", why: "„En lo que respecta a“ und „retribución“: gehobener Stil."}
+  - {es: "Se ruega puntualidad.", de: "Um Pünktlichkeit wird gebeten.", reg: "formal", why: "Unpersönliches „se ruega“ mit Nomen: Aushang- und Amtsstil."}
+
+C1-K17:          # neutral vs. formell (Amtssprache, Behördenpost, Steuern)
+  - {es: "Se le notifica la apertura de un expediente.", de: "Ihnen wird die Eröffnung eines Verfahrens mitgeteilt.", reg: "formal", why: "Unpersönliches „se le notifica“ und Nominalstil: Behördenbrief."}
+  - {es: "El abajo firmante declara que los datos son ciertos.", de: "Der Unterzeichnende erklärt, dass die Angaben wahr sind.", reg: "formal", why: "„El abajo firmante“ steht nur in Formularen und Erklärungen."}
+  - {es: "Deberá aportar la documentación en un plazo de diez días hábiles.", de: "Sie haben die Unterlagen binnen zehn Werktagen einzureichen.", reg: "formal", why: "Futur „deberá“, „aportar“ und „días hábiles“: Amtssprache."}
+  - {es: "Contra la presente resolución cabe interponer recurso.", de: "Gegen diesen Bescheid kann Widerspruch eingelegt werden.", reg: "formal", why: "Rechtsbehelfsbelehrung: „la presente“, „cabe interponer recurso“."}
+  - {es: "En virtud del artículo 12, procede la devolución.", de: "Gemäß Artikel 12 ist die Erstattung vorzunehmen.", reg: "formal", why: "„En virtud de“ und „procede“: juristische Wendungen."}
+  - {es: "El contribuyente deberá liquidar el impuesto.", de: "Der Steuerpflichtige hat die Steuer zu entrichten.", reg: "formal", why: "Fachwörter „contribuyente“ und „liquidar“, dritte Person."}
+  - {es: "A los efectos oportunos, se expide el presente certificado.", de: "Zur Vorlage bei den zuständigen Stellen wird diese Bescheinigung ausgestellt.", reg: "formal", why: "Feste Schlussformel amtlicher Bescheinigungen."}
+  - {es: "Le comunicamos que su solicitud ha sido desestimada.", de: "Wir teilen Ihnen mit, dass Ihr Antrag abgelehnt wurde.", reg: "formal", why: "Passiv und „desestimar“: typische Ablehnung im Bescheid."}
+  - {es: "Rogamos acuse de recibo.", de: "Wir bitten um Empfangsbestätigung.", reg: "formal", why: "„Acuse de recibo“ ist ein Fachbegriff der Amtspost."}
+  - {es: "Tienes que traer los papeles en diez días.", de: "Du musst die Unterlagen in zehn Tagen bringen.", reg: "neutral", why: "Duzen und Alltagswörter „traer“, „papeles“."}
+  - {es: "Puedes reclamar si no estás de acuerdo.", de: "Du kannst dich beschweren, wenn du nicht einverstanden bist.", reg: "neutral", why: "Einfacher Satz mit „puedes“ statt „cabe interponer recurso“."}
+  - {es: "¿Cuándo tengo que presentar la declaración?", de: "Wann muss ich die Steuererklärung abgeben?", reg: "neutral", why: "Alltägliche Frage mit „tengo que“, ohne Amtsformel."}
+  - {es: "Tienes que pagar el impuesto.", de: "Du musst die Steuer zahlen.", reg: "neutral", why: "„Pagar“ statt „liquidar“, dazu Duzen."}
+  - {es: "Me han dicho que no a la solicitud.", de: "Mein Antrag wurde abgelehnt.", reg: "neutral", why: "Alltägliches „decir que no“ statt „desestimar“."}
+  - {es: "Todos los datos son correctos.", de: "Alle Angaben stimmen.", reg: "neutral", why: "Schlichte Aussage ohne Formularformel."}
+  - {es: "Aquí tienes el certificado.", de: "Hier ist die Bescheinigung.", reg: "neutral", why: "„Aquí tienes“ ist die normale Übergabeformel unter Bekannten."}
+  - {es: "¿Me confirmas que te ha llegado la carta?", de: "Bestätigst du mir, dass der Brief angekommen ist?", reg: "neutral", why: "Duzen und „llegar“ statt „acuse de recibo“."}
+  - {es: "Este año Hacienda me devuelve dinero.", de: "Dieses Jahr bekomme ich Geld vom Finanzamt zurück.", reg: "neutral", why: "Alltagssatz über die Steuer, ohne Fachstil."}

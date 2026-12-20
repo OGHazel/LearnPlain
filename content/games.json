@@ -212,7 +212,7 @@
    "skill": "Hören+Aussprache",
    "input": "tap+speak",
    "auto": true,
-   "source": "Minimalpaarliste (minimal_pairs unten)",
+   "source": "Minimalpaare aus speech.yaml (mit Lauten für die Laut-Baustellen)",
    "levels": [
     "A1",
     "A2",
@@ -277,8 +277,8 @@
    "name": "Dialog-Abzweig",
    "skill": "Kommunikation",
    "input": "tap/speak",
-   "auto": false,
-   "source": "Dialogbäume je Szenario (dialogs/<n>.json, noch zu schreiben)",
+   "auto": true,
+   "source": "Rollenspiele der Szenarien (scenarios.yaml, Einheit role)",
    "levels": [
     "A1",
     "A2",
@@ -317,8 +317,8 @@
    "name": "Register-Waage",
    "skill": "Register",
    "input": "drag",
-   "auto": false,
-   "source": "Wörter/Chunks mit reg = coll|neutral|formal",
+   "auto": true,
+   "source": "register.yaml (Wendungen mit reg = coll|neutral|formal)",
    "levels": [
     "B2",
     "C1"
@@ -339,8 +339,8 @@
    "name": "Subjuntivo-Ampel",
    "skill": "Modus",
    "input": "tap",
-   "auto": false,
-   "source": "Auslöser-Liste (triggers unten) + Verben",
+   "auto": true,
+   "source": "subjuntivo.yaml (Sätze mit Auslöser, Form im Subjuntivo und im Indikativ)",
    "levels": [
     "B1",
     "B2",
@@ -376,8 +376,8 @@
    "name": "Stille Post",
    "skill": "Indirekte Rede",
    "input": "tiles/speak",
-   "auto": false,
-   "source": "Direkte Sätze mit Musterlösung (reported.json, noch zu schreiben)",
+   "auto": true,
+   "source": "reported.yaml (direkte Rede mit Musterlösung in indirekter Rede)",
    "levels": [
     "B1",
     "B2",

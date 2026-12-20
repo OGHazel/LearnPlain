@@ -30,7 +30,6 @@ class Conflict(Exception):
 
 DAILY = ("lesson", "consolidate", "review", "check")  # Tagessitzung: höchstens eine pro Tag
 EXTRA = ("entry", "scenario", "prep", "repair", "pick")  # zusätzlich möglich, zählen nicht als Tagessitzung
-REPAIR_MIN = 3
 
 
 ADAPT_MIN_ANSWERS = 4
@@ -139,7 +138,7 @@ def start(
         if open_:
             return open_
         built = session_builder.repair_tasks(user, code, random.Random(f"{user.id}:{day}:repair:{code}"))
-        if len(built) < REPAIR_MIN:
+        if len(built) < session_builder.REPAIR_MIN:
             raise Conflict("Für diese Baustelle gibt es noch zu wenig Übungsstoff aus deinen Lektionen.")
         # Fehlercode steht in lesson_id (kein eigenes Feld nötig)
         return LearnSession.objects.create(
