@@ -82,6 +82,6 @@ def forward(path: str, fields: dict, audio) -> dict:
 def health() -> dict:
     try:
         h = _get("/api/health")
-    except urllib.error.URLError, OSError, ServiceError, ValueError:
+    except (urllib.error.URLError, OSError, ServiceError, ValueError):
         return {"available": False, "assess": False, "stt": False}
     return {"available": True, "assess": h.get("phon") == "bereit", "stt": bool(h.get("stt"))}

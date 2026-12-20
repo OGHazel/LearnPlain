@@ -535,7 +535,7 @@ def card_item(card: str) -> dict | None:
                 "src": "deinen Fehlern",
             }
         x = lesson["srs"][int(parts[1])]
-    except KeyError, IndexError, ValueError:
+    except (KeyError, IndexError, ValueError):
         return None
     if x.get("vars"):
         return {"vars": x["vars"], "code": x["code"], "card": card, "src": lesson["id"]}

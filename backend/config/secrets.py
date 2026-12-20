@@ -27,7 +27,7 @@ def read_secret(name: str, default: str = "", required: bool = False) -> str:
     for p in candidates:
         try:
             value = p.read_text(encoding="utf-8").strip()
-        except FileNotFoundError, IsADirectoryError, PermissionError:
+        except (FileNotFoundError, IsADirectoryError, PermissionError):
             continue
         if value:
             return value

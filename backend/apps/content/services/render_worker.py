@@ -1,0 +1,43 @@
+"""Arbeitsprozess für render_audio --workers (Aufgabe 15). Bewusst ohne Modelle: der Prozess startet frisch
+(spawn), richtet Django ein, lädt die Stimme einmal und rendert dann Clip für Clip; die Datenbank schreibt
+nur der Hauptprozess."""
+
+import os
+from pathlib import Path
+
+from .tts import ENGINES, Engine, to_opus
+
+_tts: Engine | None = None
+
+
+def render_file(tts: Engine, root: Path, h: str, text: str) -> Path:
+    """Ein Clip: WAV rendern, nach Opus wandeln. Gibt die fertige Datei zurück."""
+    sub = root / h[:2]
+    sub.mkdir(exist_ok=True)
+    wav, opus = sub / f"{h}.wav", sub / f"{h}.opus"
+    tts.render(text, wav)
+    return opus if to_opus(wav, opus) else wav
+
+
+def start(engine: str, voice: str, threads: int) -> None:
+    """Initialisierung je Prozess: Rechen-Threads begrenzen, dann Stimme laden."""
+    for var in ("OMP_NUM_THREADS", "MKL_NUM_THREADS"):
+        os.environ[var] = str(threads)
+    import django  # noqa: PLC0415
+
+    django.setup()
+    try:
+        import torch  # noqa: PLC0415  (nur im Kokoro-Container vorhanden)
+
+        torch.set_num_threads(threads)
+    except ImportError:
+        pass
+    global _tts
+    _tts = ENGINES[engine](voice)
+
+
+def work(job: tuple[str, str, str]) -> tuple[str, str]:
+    root, h, text = job
+    if _tts is None:
+        raise RuntimeError("Arbeitsprozess ohne Stimme: start() lief nicht")
+    return h, render_file(_tts, Path(root), h, text).name

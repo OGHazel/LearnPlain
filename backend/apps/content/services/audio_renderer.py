@@ -5,13 +5,16 @@ Hashes werden übersprungen; ein zweiter Lauf erzeugt nur Neues oder Geändertes
 """
 
 import hashlib
+import multiprocessing as mp
+import os
 import time
 from pathlib import Path
 
 from ..models import AudioClip, Puzzle, Word
 from . import audio, spanish
 from .audio import spoken
-from .tts import DEFAULT_VOICE, ENGINES, to_opus
+from . import render_worker
+from .tts import DEFAULT_VOICE, ENGINES
 
 VERSION = "v2"  # v2: Opus 48 kbit/s statt 24 kbit/s voip – alle Clips neu
 KINDS = ("word", "example", "puzzle", "sentence", "form")
@@ -39,7 +42,14 @@ def clip_hash(engine: str, voice: str, text: str) -> str:
     return hashlib.sha1(f"{engine}|{voice}|{text}|{VERSION}".encode(), usedforsecurity=False).hexdigest()[:24]
 
 
-def render(root: Path, engine: str, voice: str | None = None, only=KINDS, limit: int = 0, log=print) -> dict:
+def threads_per_worker(workers: int, cpus: int | None = None) -> int:
+    """Rechen-Threads je Arbeitsprozess: die Kerne gleichmäßig aufteilen, mindestens einer."""
+    return max(1, (cpus or os.cpu_count() or 1) // max(1, workers))
+
+
+def render(
+    root: Path, engine: str, voice: str | None = None, only=KINDS, limit: int = 0, log=print, workers: int = 1
+) -> dict:
     voice = voice or DEFAULT_VOICE[engine]
     root = Path(root)
     root.mkdir(parents=True, exist_ok=True)
@@ -54,18 +64,28 @@ def render(root: Path, engine: str, voice: str | None = None, only=KINDS, limit:
     log(f"{len(todo)} von {len(queue)} werden gerendert (Rest {rest})")
     every = max(1, min(200, len(todo) // 10))
     t0, done = time.time(), 0
-    if todo:  # Engine nur laden, wenn es etwas zu rendern gibt (Piper braucht ein paar Sekunden)
+
+    def progress():
+        if done % every == 0:
+            rate = done / max(time.time() - t0, 1e-6)
+            log(f"  {done}/{len(todo)} · {rate:.1f} Clips/s · noch ~{(len(todo) - done) / rate / 60:.0f} min")
+
+    workers = max(1, min(workers, len(todo)))
+    if todo and workers == 1:  # Engine nur laden, wenn es etwas zu rendern gibt (Piper braucht ein paar Sekunden)
         tts = ENGINES[engine](voice)
         for h, text in todo.items():
-            sub = root / h[:2]
-            sub.mkdir(exist_ok=True)
-            wav, opus = sub / f"{h}.wav", sub / f"{h}.opus"
-            tts.render(text, wav)
-            existing[h] = opus if to_opus(wav, opus) else wav
+            existing[h] = render_worker.render_file(tts, root, h, text)
             done += 1
-            if done % every == 0:
-                rate = done / (time.time() - t0)
-                log(f"  {done}/{len(todo)} · {rate:.1f} Clips/s · noch ~{(len(todo) - done) / rate / 60:.0f} min")
+            progress()
+    elif todo:  # mehrere Prozesse teilen sich die Warteschlange; jeder lädt die Stimme einmal
+        threads = threads_per_worker(workers)
+        log(f"{workers} Prozesse mit je {threads} Threads")
+        jobs = [(str(root), h, text) for h, text in todo.items()]
+        with mp.get_context("spawn").Pool(workers, render_worker.start, (engine, voice, threads)) as pool:
+            for h, name in pool.imap_unordered(render_worker.work, jobs, chunksize=4):
+                existing[h] = root / h[:2] / name
+                done += 1
+                progress()
 
     rows = [
         AudioClip(item_kind=k, item_id=i, text=t, voice=f"{engine}:{voice}", hash=h, file=f"{h[:2]}/{existing[h].name}")

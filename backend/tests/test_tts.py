@@ -36,6 +36,44 @@ def test_piper_loads_voice_once_for_many_clips(tmp_path, settings, monkeypatch):
             assert w.getnframes() == 100
 
 
+class FakePipeline:
+    """Wie kokoro.KPipeline: liefert je Satzteil (Grapheme, Laute, Audio als Float -1..1, 24 kHz)."""
+
+    loads = 0
+
+    def __init__(self, lang_code, repo_id=None):
+        FakePipeline.loads += 1
+        self.lang_code = lang_code
+
+    def __call__(self, text, voice):
+        import numpy as np
+
+        yield text, "", np.array([0.0, 0.5, -0.5], dtype=np.float32)
+        yield text, "", np.array([1.5, -1.5], dtype=np.float32)  # Übersteuerung wird begrenzt
+
+
+def test_kokoro_writes_wav_without_extra_packages(tmp_path, monkeypatch):
+    # Kokoro-Engine schreibt WAV mit der Standardbibliothek (kein soundfile nötig), Spanisch, Modell einmal geladen
+    import sys
+    import types
+
+    FakePipeline.loads = 0
+    monkeypatch.setitem(sys.modules, "kokoro", types.SimpleNamespace(KPipeline=FakePipeline))
+    monkeypatch.setitem(sys.modules, "soundfile", None)  # Import von soundfile würde scheitern
+
+    engine = tts.KokoroEngine("ef_dora")
+    for i in range(2):
+        engine.render("hola", tmp_path / f"{i}.wav")
+
+    assert FakePipeline.loads == 1
+    assert engine.pipe.lang_code == "e"
+    with wave.open(str(tmp_path / "0.wav")) as w:
+        assert (w.getnchannels(), w.getsampwidth(), w.getframerate()) == (1, 2, 24000)
+        frames = w.readframes(w.getnframes())
+    samples = [int.from_bytes(frames[i : i + 2], "little", signed=True) for i in range(0, len(frames), 2)]
+    assert samples == [0, 16383, -16383, 32767, -32767]
+
+
 def test_opus_keeps_speech_clear(tmp_path, monkeypatch):
     calls = []
     monkeypatch.setattr(tts.shutil, "which", lambda name: "/usr/bin/ffmpeg")
@@ -60,3 +98,24 @@ def test_render_reports_what_it_will_render(client, tmp_path, settings):
     audio_renderer.render(tmp_path, "dummy", only=("word",), limit=3, log=lines.append)
     assert any(line.startswith("3 von ") and "werden gerendert" in line for line in lines), lines
     assert sum("/3" in line for line in lines) == 3  # Fortschritt auch bei kleinen Mengen
+
+
+def test_parallel_workers_render_the_same_clips(client, tmp_path, settings):
+    # Aufgabe 15: mehrere Arbeitsprozesse teilen sich die Warteschlange, jeder lädt die Stimme einmal
+    from apps.content.models import AudioClip
+
+    one, two = tmp_path / "eins", tmp_path / "zwei"
+    lines: list[str] = []
+    s1 = audio_renderer.render(one, "dummy", only=("word",), limit=6)
+    clips1 = dict(AudioClip.objects.values_list("item_id", "file"))
+    s2 = audio_renderer.render(two, "dummy", only=("word",), limit=6, workers=2, log=lines.append)
+    assert s1["rendered"] == s2["rendered"] == 6
+    assert dict(AudioClip.objects.values_list("item_id", "file")) == clips1  # gleiche Hashes, gleiche Zuordnung
+    assert sorted(p.name for p in two.glob("*/*")) == sorted(p.name for p in one.glob("*/*"))
+    assert any("2 Prozesse" in line for line in lines), lines
+
+
+def test_threads_are_split_between_workers():
+    assert audio_renderer.threads_per_worker(4, cpus=16) == 4
+    assert audio_renderer.threads_per_worker(3, cpus=16) == 5
+    assert audio_renderer.threads_per_worker(32, cpus=16) == 1
