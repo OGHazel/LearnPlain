@@ -36,6 +36,44 @@ def test_piper_loads_voice_once_for_many_clips(tmp_path, settings, monkeypatch):
             assert w.getnframes() == 100
 
 
+class FakePipeline:
+    """Wie kokoro.KPipeline: liefert je Satzteil (Grapheme, Laute, Audio als Float -1..1, 24 kHz)."""
+
+    loads = 0
+
+    def __init__(self, lang_code, repo_id=None):
+        FakePipeline.loads += 1
+        self.lang_code = lang_code
+
+    def __call__(self, text, voice):
+        import numpy as np
+
+        yield text, "", np.array([0.0, 0.5, -0.5], dtype=np.float32)
+        yield text, "", np.array([1.5, -1.5], dtype=np.float32)  # Übersteuerung wird begrenzt
+
+
+def test_kokoro_writes_wav_without_extra_packages(tmp_path, monkeypatch):
+    # Kokoro-Engine schreibt WAV mit der Standardbibliothek (kein soundfile nötig), Spanisch, Modell einmal geladen
+    import sys
+    import types
+
+    FakePipeline.loads = 0
+    monkeypatch.setitem(sys.modules, "kokoro", types.SimpleNamespace(KPipeline=FakePipeline))
+    monkeypatch.setitem(sys.modules, "soundfile", None)  # Import von soundfile würde scheitern
+
+    engine = tts.KokoroEngine("ef_dora")
+    for i in range(2):
+        engine.render("hola", tmp_path / f"{i}.wav")
+
+    assert FakePipeline.loads == 1
+    assert engine.pipe.lang_code == "e"
+    with wave.open(str(tmp_path / "0.wav")) as w:
+        assert (w.getnchannels(), w.getsampwidth(), w.getframerate()) == (1, 2, 24000)
+        frames = w.readframes(w.getnframes())
+    samples = [int.from_bytes(frames[i : i + 2], "little", signed=True) for i in range(0, len(frames), 2)]
+    assert samples == [0, 16383, -16383, 32767, -32767]
+
+
 def test_opus_keeps_speech_clear(tmp_path, monkeypatch):
     calls = []
     monkeypatch.setattr(tts.shutil, "which", lambda name: "/usr/bin/ffmpeg")

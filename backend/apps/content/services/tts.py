@@ -48,22 +48,28 @@ class PiperEngine(Engine):
 
 
 class KokoroEngine(Engine):
-    """Kokoro (GPU oder CPU). Stimme z. B. ef_dora, em_alex. Braucht `pip install kokoro soundfile`."""
+    """Kokoro (CPU). Stimme z. B. ef_dora, em_alex, em_santa. Läuft im eigenen Render-Container
+    (backend/Dockerfile.kokoro, Python 3.12), weil kokoro kein Python 3.14 unterstützt."""
 
     name = "kokoro"
+    RATE = 24000
 
     def __init__(self, voice):
         super().__init__(voice)
         from kokoro import KPipeline  # noqa: PLC0415  (optional, schwere Abhängigkeit)
 
-        self.pipe = KPipeline(lang_code="e")
+        self.pipe = KPipeline(lang_code="e", repo_id="hexgrad/Kokoro-82M")  # e = Spanisch
 
     def render(self, text, out_wav):
-        import numpy as np
-        import soundfile as sf
+        import numpy as np  # noqa: PLC0415  (kommt mit piper-tts bzw. kokoro)
 
-        parts = [a for _, _, a in self.pipe(text, voice=self.voice)]
-        sf.write(str(out_wav), np.concatenate(parts), 24000)
+        audio = np.concatenate([np.asarray(a, dtype=np.float32) for _, _, a in self.pipe(text, voice=self.voice)])
+        pcm = (np.clip(audio, -1.0, 1.0) * 32767).astype("<i2")
+        with wave.open(str(out_wav), "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(self.RATE)
+            w.writeframes(pcm.tobytes())
 
 
 class DummyEngine(Engine):

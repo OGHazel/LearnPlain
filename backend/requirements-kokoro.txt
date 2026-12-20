@@ -1,0 +1,5 @@
+# Nur für den Kokoro-Render-Container (backend/Dockerfile.kokoro, Python 3.12):
+# kokoro 0.9 verlangt Python < 3.13, das Backend läuft mit 3.14.
+# torch installiert das Dockerfile vorher als CPU-Build (ohne CUDA, spart mehrere GB).
+-r requirements.txt
+kokoro>=0.9.4,<0.10

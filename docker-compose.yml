@@ -3,6 +3,7 @@
 #   backend  Django + Django Ninja (API, Admin, Import, Audio-Rendering)
 #   speech   Aussprache-Dienst (wav2vec2, Whisper), optional: nur mit --profile speech
 #            Standard CPU; mit NVIDIA-Karte zusätzlich -f docker-compose.gpu.yml
+#   kokoro   Audio-Rendering mit Kokoro (Python 3.12), optional: nur mit --profile kokoro
 #   frontend Next.js (einziger Port nach außen: 3000)
 services:
   db:
@@ -59,6 +60,31 @@ services:
     volumes:
       - hfcache:/models
     restart: unless-stopped
+
+  # Audio mit Kokoro rendern, nur auf Abruf (Profil kokoro), läuft durch und beendet sich:
+  #   docker compose --profile kokoro run --rm kokoro
+  kokoro:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.kokoro
+    profiles: ["kokoro"]
+    env_file: .env
+    environment:
+      POSTGRES_HOST: db
+      CONTENT_DIR: /content
+      AUDIO_DIR: /audio
+      HF_HOME: /models
+    secrets:
+      - postgres_password
+      - django_secret_key
+      - email_host_password
+    volumes:
+      - ./content:/content:ro
+      - ./audio:/audio
+      - hfcache:/models
+    depends_on:
+      db:
+        condition: service_healthy
 
   frontend:
     build: ./frontend
