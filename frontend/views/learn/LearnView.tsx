@@ -48,6 +48,7 @@ function RepeatSheet({ offer, decide, note }: RepeatProps) {
 }
 
 const KINDS: SessionKind[] = ["daily", "scenario", "prep", "repair", "pick", "words"];
+const FROM_PROGRESS: SessionKind[] = ["repair"];   // dort gestartet, dorthin zurück
 
 export default function LearnView({ art = "daily", scenario = "", code = "", lektion = "" }:
   { art?: string; scenario?: string; code?: string; lektion?: string }) {
@@ -106,20 +107,25 @@ export default function LearnView({ art = "daily", scenario = "", code = "", lek
     const r = s.result;
     return (
       <main>
-        <div className="done-hero" aria-hidden>{r.check ? (r.check.passed ? "🏆" : "💪") : "🎉"}</div>
+        <div className="done-hero" aria-hidden>{r.repair && !r.repair.done ? "🔧" : r.check ? (r.check.passed ? "🏆" : "💪") : "🎉"}</div>
         <h1 className="center">{r.check ? (r.check.passed ? "Nachprüfung bestanden!" : "Fast – nächste Woche nochmal")
-          : s.session?.kind === "repair" ? `Baustelle bearbeitet: ${s.session.repair?.label ?? ""}` : "¡Hecho!"}</h1>
+          : r.repair ? `${r.repair.done ? "Baustelle abgehakt" : "Fast repariert"}: ${s.session.repair?.label ?? ""}` : "¡Hecho!"}</h1>
         <div className="stat-row">
           <div className="stat"><b>{r.pct} %</b>richtig</div>
           <div className="stat"><b>{r.new_cards}</b>neue Karten</div>
           <div className="stat"><b>{r.due_tomorrow}</b>morgen fällig</div>
         </div>
         {r.can && <div className="card" style={{ marginTop: 12 }}>✅ <b>Neu freigeschaltet:</b> {r.can}</div>}
+        {r.repair && !r.repair.done && <>
+          <p>Zum Abhaken brauchst du {r.repair.goal} % richtig, und genau dieser Fehler darf kaum noch vorkommen.</p>
+          <a className="primary" href={`/lernen?art=repair&code=${s.session.repair?.code}`} style={{ textAlign: "center" }}>🔧 Nochmal reparieren</a></>}
         {r.check && <p className="muted">Ziel waren {r.check.goal} %, du hattest {r.check.pct} %.</p>}
         {r.top_error && <div className="card">🔧 Häufigster Fehler heute: <b>{r.top_error.code} · {ERROR_CODES[r.top_error.code] ?? r.top_error.label}</b> ({r.top_error.count}×)</div>}
         {r.consolidate && <p>Morgen festigen wir diese Lektion noch einmal, bevor Neues kommt.</p>}
         <RepeatSheet offer={s.offer} decide={s.decide} note={s.repeatNote} />
-        <a className="primary" href="/" style={{ textAlign: "center" }}>Fertig</a>
+        {FROM_PROGRESS.includes(kind)
+          ? <a className={r.repair && !r.repair.done ? "secondary" : "primary"} href="/fortschritt" style={{ textAlign: "center" }}>Zum Fortschritt</a>
+          : <a className="primary" href="/" style={{ textAlign: "center" }}>Fertig</a>}
       </main>
     );
   }
@@ -131,7 +137,7 @@ export default function LearnView({ art = "daily", scenario = "", code = "", lek
   return (
     <main>
       <div className="topbar">
-        <a className="x" href={session.kind === "words" ? "/woerter" : "/"} aria-label="Pause – später weitermachen">✕</a>
+        <a className="x" href={kind === "words" ? "/woerter" : FROM_PROGRESS.includes(kind) ? "/fortschritt" : "/"} aria-label="Pause – später weitermachen">✕</a>
         <div className="dots">{session.chapters.map((c, k) => <span key={c} className={`dot ${c === nowCh ? "now" : k < idx ? "past" : ""}`}>
           {CHAPTERS[c].e}{c === nowCh ? ` ${CHAPTERS[c].n}` : ""}</span>)}</div>
       </div>

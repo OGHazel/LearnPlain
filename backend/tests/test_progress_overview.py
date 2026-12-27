@@ -71,7 +71,7 @@ def test_sites_from_last_14_days(client, user):
     errors(user, "GEN", 1)
     errors(user, "PER", 5, days_ago=20)  # zu alt
     sites = overview(client)["sites"]
-    assert sites == [{"code": "SE", "label": "ser oder estar", "count": 3}]
+    assert len(sites) == 1 and {"code": "SE", "label": "ser oder estar", "count": 3}.items() <= sites[0].items()
 
 
 def test_numbers(client, user):
@@ -99,6 +99,66 @@ def test_repair_session_practices_one_code_from_done_lessons(client, user):
     assert DayLog.objects.filter(user=user, day=DAY).exists()
     # zählt nicht als Tagessitzung
     assert post(client, "/api/learning/sessions").status_code == 200
+
+
+def repair(client, user, code, wrong=0):
+    """Reparatur spielen, dabei die ersten `wrong` Aufgaben falsch."""
+    s = post(client, "/api/learning/sessions", {"kind": "repair", "code": code}).json()
+    i = s["pos"]
+    while True:
+        if wrong:
+            wrong -= 1
+            LearnSession.objects.filter(id=s["id"]).update(stats=failed(s["id"], code))
+        r = solve(client, s["id"], i).json()
+        if r["finished"]:
+            return r["result"]
+        i = r["next"]
+
+
+def failed(sid, code):
+    """Ein Fehler mehr in der Statistik dieser Sitzung."""
+    st = LearnSession.objects.get(id=sid).stats
+    return {**st, "total": st["total"] + 1, "errors": {**st["errors"], code: st["errors"].get(code, 0) + 1}}
+
+
+def test_a_successful_repair_ticks_the_site_off(client, user):
+    """Baustellen verschwanden bisher erst nach 14 Tagen, egal wie oft man sie reparierte."""
+    errors(user, "GEN", 3)
+    errors(user, "SE", 2)
+    assert repair(client, user, "GEN")["repair"] == {"done": True, "goal": 80}
+    v = overview(client)
+    assert [x["code"] for x in v["sites"]] == ["SE"]
+    assert v["sites_done"] == [{"code": "GEN", "label": "Genus und Artikel"}]
+    errors(user, "GEN", 1, days_ago=0)
+    assert [x["code"] for x in overview(client)["sites"]] == ["SE"]  # ein einzelner Ausrutscher ist keine Baustelle
+    errors(user, "GEN", 1, days_ago=0)
+    v = overview(client)
+    assert {"code": "GEN", "count": 2}.items() <= v["sites"][0].items() and v["sites_done"] == []
+
+
+def test_a_weak_repair_leaves_the_site_open(client, user):
+    errors(user, "GEN", 3)
+    assert repair(client, user, "GEN", wrong=5)["repair"]["done"] is False
+    v = overview(client)
+    assert [x["code"] for x in v["sites"]] == ["GEN"] and v["sites_done"] == []
+
+
+@pytest.mark.parametrize("code, words", [("LEX", ["mesa", "casa", "libro"]), ("ORT", ["jardin", "arbol", "avion"])])
+def test_word_sites_are_repaired_with_own_words(client, user, code, words):
+    """Regression: Für Wortschatz und Akzente fehlten am Anfang die Aufgaben, „Reparieren“ sprang nur auf „Heute“."""
+    LessonState.objects.exclude(lesson_id="L01").delete()
+    accented = [w["id"] for w in catalog.words().values() if set("áéíóú") & set(w["es"]) and " " in w["es"]][:4]
+    for wid in accented if code == "ORT" else words:
+        reviews.add_new(user, "word", wid, reviews.PRODUCE, clock.day_offset(0))
+    errors(user, code, 2)
+    assert overview(client)["sites"][0]["repairable"] is True
+    assert repair(client, user, code)["repair"]["done"] is True
+    assert overview(client)["sites"] == []
+
+
+def test_site_without_material_says_so(client, user):
+    errors(user, "PP", 2)
+    assert overview(client)["sites"][0]["repairable"] is False
 
 
 def test_repair_without_material_is_409(client, user):
