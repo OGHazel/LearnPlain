@@ -26,7 +26,7 @@ export function useLearnSession(kind: SessionKind = "daily", scenario = "", code
   const load = useCallback(() => {
     setError("");
     speechWay().then(w => { setWay(w); return learning.startSession(kind, scenario, code, w !== "none", lesson); }).then(setSession).catch(e => {
-      if (e.status === 409) { window.location.href = kind === "words" ? "/woerter" : "/"; return; }
+      if (e.status === 409) { window.location.href = kind === "words" ? "/woerter" : ["repair", "rule", "relearn"].includes(kind) ? "/fortschritt" : "/"; return; }
       setError(e.message);
     });
   }, [kind, scenario, code, lesson]);

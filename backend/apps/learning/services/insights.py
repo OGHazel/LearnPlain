@@ -7,7 +7,7 @@ from datetime import timedelta
 from apps.content.services import catalog
 
 from ..models import SoundStat, DayLog, ErrorLog, LearnerProfile, LearnSession, LessonState, ReviewState, ScenarioState
-from . import clock, session_builder, tasks
+from . import clock, reviews, session_builder, tasks
 
 SITE_DAYS = 14
 REPAIR_PASS = 0.8  # so viel richtig: Baustelle abgehakt
@@ -37,11 +37,30 @@ def can(user) -> list[dict]:
 
 
 def cheat(user) -> list[dict]:
-    return [
-        {"id": L["id"], "title": L["title"], "emoji": L.get("emoji", ""), "merk": L.get("merk")}
-        for L in done_lessons(user)
-        if L.get("merk")
-    ]
+    """Spickzettel mit Größe (Abstand der schwächsten Regelkarte, None = noch nicht gepflanzt) und ob er dran ist."""
+    cards = {
+        i: (interval, due)
+        for i, interval, due in ReviewState.objects.filter(user=user, item_kind="rule").values_list(
+            "item_id", "interval", "due"
+        )
+    }
+    tomorrow = clock.day_offset(1)
+    out = []
+    for L in done_lessons(user):
+        if not L.get("merk"):
+            continue
+        own = [cards[i] for i in reviews.rule_ids(L) if i in cards]
+        out.append(
+            {
+                "id": L["id"],
+                "title": L["title"],
+                "emoji": L.get("emoji", ""),
+                "merk": L.get("merk"),
+                "interval": min((interval for interval, _ in own), default=None),
+                "due": any(due < tomorrow for _, due in own),
+            }
+        )
+    return out
 
 
 def memory(user) -> dict:

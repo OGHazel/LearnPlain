@@ -247,3 +247,68 @@ def test_speed_counts_the_real_time(client, user):
     SpeedRun.objects.filter(id=rd["id"]).update(created=timezone.now() - timedelta(seconds=90))
     res = post(client, f"/api/learning/speed/{rd['id']}", {"answers": speed.solutions(rd["id"])[:12]}).json()
     assert res["correct"] == 12 and res["per_min"] == 8  # 12 richtige in 90 s, nicht in 45 s
+
+
+# ---------- Spickzettel ----------
+
+
+def rule_cards(user, lid):
+    return ReviewState.objects.filter(user=user, item_kind="rule", item_id__startswith=f"{lid}:")
+
+
+def play(client, kind, lid):
+    s = post(client, "/api/learning/sessions", {"kind": kind, "lesson": lid}).json()
+    i = s["pos"]
+    while not (r := solve(client, s["id"], i).json())["finished"]:
+        i = r["next"]
+    return s, r["result"]
+
+
+def sheet(client, lid):
+    return next(c for c in overview(client)["cheat"] if c["id"] == lid)
+
+
+def test_cheat_sheet_grows_like_a_word(client, user):
+    """Ein Spickzettel ist so groß wie seine schwächste Karte; ohne Karten ist er noch nicht gepflanzt."""
+    assert sheet(client, "L01")["interval"] is None and sheet(client, "L01")["due"] is False
+    for k, iv in enumerate((30, 10, 4)):
+        ReviewState.objects.create(
+            user=user, item_kind="rule", item_id=f"L01:{k}", skill="rule", interval=iv, due=clock.day_offset(k)
+        )
+    assert sheet(client, "L01")["interval"] == 4 and sheet(client, "L01")["due"] is True
+    assert sheet(client, "L02")["interval"] is None
+
+
+def test_practice_a_cheat_sheet(client, user):
+    """Üben pflanzt fehlende Karten und lässt sie wachsen, auch bei erkannten Lektionen."""
+    s, result = play(client, "rule", "L03")
+    assert s["kind"] == "rule" and s["lesson"]["id"] == "L03" and 5 <= len(s["tasks"]) <= 12
+    cards = rule_cards(user, "L03")
+    assert cards.count() == len(catalog.lesson("L03")["srs"]) and set(cards.values_list("reps", flat=True)) == {1}
+    assert sheet(client, "L03")["interval"] == 1 and sheet(client, "L03")["due"] is False
+    assert LessonState.objects.get(user=user, lesson_id="L03").status == "skipped"  # nur geübt, nicht neu gelernt
+    assert post(client, "/api/learning/sessions").status_code == 200  # Tagessitzung bleibt möglich
+
+
+def test_learn_a_done_lesson_again(client, user):
+    ReviewState.objects.create(
+        user=user, item_kind="rule", item_id="L01:0", skill="rule", interval=30, reps=5, due=clock.day_offset(20)
+    )
+    before = LessonState.objects.get(user=user, lesson_id="L01").day
+    s, result = play(client, "relearn", "L01")
+    assert {t["ch"] for t in s["tasks"]} >= {"neu", "practice", "apply"} and "theory" in {t["type"] for t in s["tasks"]}
+    old = ReviewState.objects.get(user=user, item_id="L01:0")
+    assert old.interval == 30 and clock.local_date(old.due) == DAY + timedelta(days=1)  # bleibt groß, morgen geprüft
+    assert rule_cards(user, "L01").count() == len(catalog.lesson("L01")["srs"])
+    assert LessonState.objects.get(user=user, lesson_id="L01").day == before  # zählt nicht als Neustoff
+    assert result["can"] is None
+    play(client, "relearn", "L03")
+    assert LessonState.objects.get(user=user, lesson_id="L03").status == "learned"  # jetzt wirklich gelernt
+
+
+@pytest.mark.parametrize("kind", ["rule", "relearn"])
+def test_only_done_lessons_can_be_repeated(client, user, kind):
+    assert post(client, "/api/learning/sessions", {"kind": kind, "lesson": "L99"}).status_code == 404
+    assert post(client, "/api/learning/sessions", {"kind": kind, "lesson": "L05"}).status_code == 409
+    a = post(client, "/api/learning/sessions", {"kind": kind, "lesson": "L01"}).json()
+    assert post(client, "/api/learning/sessions", {"kind": kind, "lesson": "L01"}).json()["id"] == a["id"]

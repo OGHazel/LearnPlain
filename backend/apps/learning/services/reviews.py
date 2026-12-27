@@ -41,6 +41,19 @@ def add_new(user, item_kind: str, item_id: str, skill: str, due) -> bool:
     return created
 
 
+def rule_ids(lesson: dict) -> list[str]:
+    """Regelkarten einer Lektion (ihr Spickzettel)."""
+    return [f"{lesson['id']}:{n}" for n in range(len(lesson.get("srs", [])))]
+
+
+def rule_states(user, lesson: dict):
+    return ReviewState.objects.filter(user=user, item_kind="rule", item_id__in=rule_ids(lesson))
+
+
+def add_rules(user, lesson: dict, due) -> int:
+    return sum(add_new(user, "rule", i, RULE, due) for i in rule_ids(lesson))
+
+
 def due_ids(user, item_kind: str, candidates=None, limit: int = 50) -> list[str]:
     """Fällige IDs für Spiele. Bei Wörtern zählt nur „Erkennen“ (Spiele üben das Erkennen)."""
     qs = ReviewState.objects.filter(user=user, item_kind=item_kind, due__lte=timezone.now()).order_by("due")

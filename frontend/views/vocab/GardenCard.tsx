@@ -1,14 +1,7 @@
 "use client";
 // Wortgarten: Wie viele Wörter heute wirklich dran wären, wie weit sie gewachsen sind und warum mehr Wörter
 // mehr Pflege brauchen. Die Tagessitzung bleibt kurz, geübt wird hier in Runden.
-import { words, type Garden } from "@/models";
-
-const STAGES = [
-  { e: "🌱", n: "Setzling", every: "fast täglich" },
-  { e: "🌿", n: "Jungpflanze", every: "alle paar Tage" },
-  { e: "🌳", n: "Jungbaum", every: "alle 1 bis 3 Wochen" },
-  { e: "🌲", n: "Großer Baum", every: "ab 3 Wochen" },
-];
+import { STAGES, words, type Garden } from "@/models";
 
 export default function GardenCard({ g }: { g: Garden }) {
   if (!g.total) return null;

@@ -54,13 +54,13 @@ export type ScenarioSummary = { id: string; title: string; emoji: string; level:
 export type MissingWord = { id: string; es: string; de: string };
 export type ScenarioDetail = ScenarioSummary & { missing: MissingWord[]; missing_more: MissingWord[] };
 export type CurrentScenario = { id: string; title: string; emoji: string; unit: number; units: number; next: string };
-export type SessionKind = "daily" | "scenario" | "prep" | "repair" | "pick" | "words";
+export type SessionKind = "daily" | "scenario" | "prep" | "repair" | "pick" | "words" | "rule" | "relearn";
 
 // Fortschrittsseite
 export type Merk = { f?: string; b?: string } | string | null;
 export type Overview = {
   can: { text: string; source: "lesson" | "scenario" | "check"; placed: boolean; emoji?: string }[];
-  cheat: { id: string; title: string; emoji: string; merk: Merk }[];
+  cheat: { id: string; title: string; emoji: string; merk: Merk; interval: number | null; due: boolean }[];
   memory: { neu: number; waechst: number; sitzt: number; fest: number; total: number };
   sites: { code: string; label: string; count: number; repairable: boolean }[];
   sites_done: { code: string; label: string }[];   // durch eine gelungene Reparatur abgehakt
@@ -83,7 +83,7 @@ export type WordCard = { id: string; es: string; de: string[]; wt: string; emoji
 export type Help = { first: string; len: number };
 export type TaskItem = Record<string, any>;
 export type LearnTask = { ch: Chapter; type: string; item: TaskItem; test?: boolean; info?: string; again?: boolean; repeat?: boolean };
-export type LearnSessionData = { id: number; kind: Plan["kind"] | "scenario" | "prep" | "repair" | "pick" | "words"; pos: number;
+export type LearnSessionData = { id: number; kind: Plan["kind"] | "scenario" | "prep" | "repair" | "pick" | "words" | "rule" | "relearn"; pos: number;
   repair?: { code: string; label: string } | null;
   scenario: { id: string; title: string; unit?: number; units?: number } | null; finished: boolean; lesson: LessonRef | null; chapters: Chapter[]; tasks: LearnTask[] };
 
@@ -106,6 +106,14 @@ export type AnswerResult = { ok: boolean | null; done: boolean; feedback: Feedba
 
 export type Memory = { interval: number; reps: number; due: string } | null;
 export type VocabEntry = { id: string; es: string; de: string[]; wt: string; emoji: string; recognize: Memory; produce: Memory };
+// Vom Setzling zum Baum: Stufe nach dem Abstand der Wiederholungen in Tagen (Grenzen wie STAGES in garden.py)
+export const STAGES = [
+  { from: 0, e: "🌱", n: "Setzling", every: "fast täglich" },
+  { from: 3, e: "🌿", n: "Jungpflanze", every: "alle paar Tage" },
+  { from: 7, e: "🌳", n: "Jungbaum", every: "alle 1 bis 3 Wochen" },
+  { from: 21, e: "🌲", n: "Großer Baum", every: "ab 3 Wochen" },
+];
+export const stage = (interval: number) => STAGES.findLast(s => interval >= s.from) ?? STAGES[0];
 // Wortgarten: Wörter je Stufe (🌱🌿🌳🌲), heute fällige, Anteil der Tagessitzung, Rundengröße, Pflege pro Tag
 export type Garden = { stages: number[]; total: number; due: number; daily: number; round: number; per_day: number };
 export const words = (n: number) => `${n} ${n === 1 ? "Wort" : "Wörter"}`;

@@ -47,14 +47,14 @@ function RepeatSheet({ offer, decide, note }: RepeatProps) {
   );
 }
 
-const KINDS: SessionKind[] = ["daily", "scenario", "prep", "repair", "pick", "words"];
-const FROM_PROGRESS: SessionKind[] = ["repair"];   // dort gestartet, dorthin zurück
+const KINDS: SessionKind[] = ["daily", "scenario", "prep", "repair", "pick", "words", "rule", "relearn"];
+const FROM_PROGRESS: SessionKind[] = ["repair", "rule", "relearn"];   // dort gestartet, dorthin zurück
 
 export default function LearnView({ art = "daily", scenario = "", code = "", lektion = "" }:
   { art?: string; scenario?: string; code?: string; lektion?: string }) {
   const kind = KINDS.includes(art as SessionKind) ? (art as SessionKind) : "daily";
   const s = useLearnSession(kind, kind === "scenario" || kind === "prep" ? scenario.slice(0, 24) : "",
-                            kind === "repair" ? code.slice(0, 8) : "", kind === "pick" ? lektion.slice(0, 16) : "");
+                            kind === "repair" ? code.slice(0, 8) : "", ["pick", "rule", "relearn"].includes(kind) ? lektion.slice(0, 16) : "");
   if (s.error && !s.session) return <main><Failed message={s.error} retry={s.reload} /></main>;
   if (!s.session) return <main><Loading /></main>;
   if (s.result?.entry) {
