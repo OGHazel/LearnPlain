@@ -193,3 +193,50 @@ def test_same_day_repetition_does_not_grow_a_seedling(client, user):
     assert [reviews.record(user, "word", wid, 2)["interval"] for _ in range(3)] == [1, 1, 1]
     ReviewState.objects.update(updated=clock.day_offset(-1))
     assert reviews.record(user, "word", wid, 2)["interval"] == 3
+
+
+def warm_words(sid):
+    s = LearnSession.objects.get(id=sid)
+    return [t["item"]["id"] for t in s.tasks[s.pos :] if t.get("review") and t["type"] in ("vflip", "vtype")]
+
+
+def water(user, ids):
+    for wid in ids:
+        reviews.record(user, "word", wid, 2)
+
+
+def test_resumed_round_skips_words_answered_elsewhere(client, user):
+    """Regression (Review): Eine pausierte Runde fragte die Wörter der Tagessitzung noch einmal ab."""
+    ids = plant(user, 12, skills=("recognize",))
+    sid = post(client, "/api/learning/sessions", {"kind": "words"}).json()["id"]
+    first = server_task(sid, 0)["item"]["id"]
+    answer_right(client, sid)
+    done = [i for i in ids if i != first][:8]
+    water(user, done)
+    s = post(client, "/api/learning/sessions", {"kind": "words"}).json()
+    assert s["id"] == sid and s["pos"] == 1 and len(s["tasks"]) == 4
+    assert set(warm_words(sid)) == set(ids) - set(done) - {first}
+    assert finish_round(client, sid)["result"]["words_left"] == 0
+
+
+@pytest.mark.parametrize("answered", [0, 1])
+def test_round_with_nothing_left_makes_room_for_a_new_one(client, user, answered):
+    ids = plant(user, 3, skills=("recognize",))
+    sid = post(client, "/api/learning/sessions", {"kind": "words"}).json()["id"]
+    for _ in range(answered):
+        answer_right(client, sid)
+    water(user, ids)
+    assert post(client, "/api/learning/sessions", {"kind": "words"}).status_code == 409  # nichts mehr zu üben
+    more = plant(user, 2, skills=("recognize",), start=3)
+    s = post(client, "/api/learning/sessions", {"kind": "words"}).json()
+    assert s["id"] != sid and s["pos"] == 0 and set(warm_words(s["id"])) == set(more)
+
+
+def test_resumed_daily_session_skips_words_answered_in_a_round(client, user):
+    plant(user, 12, skills=("recognize",))
+    sid = post(client, "/api/learning/sessions").json()["id"]
+    words = warm_words(sid)
+    water(user, words[:10])
+    s = post(client, "/api/learning/sessions").json()
+    assert s["id"] == sid and warm_words(sid) == words[10:]
+    assert {t["ch"] for t in s["tasks"]} >= {"neu", "practice", "apply"}  # die Lektion bleibt vollständig

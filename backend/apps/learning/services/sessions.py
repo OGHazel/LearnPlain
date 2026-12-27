@@ -147,7 +147,11 @@ def start(
     if kind == "words":  # Übungsrunde aus dem Wörterbuch
         open_ = LearnSession.objects.filter(user=user, finished_at__isnull=True, kind="words").order_by("-id").first()
         if open_:
-            return open_
+            _skip_watered(user, open_)
+            if open_.pos < len(open_.tasks):
+                return open_
+            open_.finished_at = timezone.now()  # alles Übrige ist schon erledigt: neue Runde statt einer leeren
+            open_.save()
         built = session_builder.word_round(user, random.Random(f"{user.id}:{timezone.now().timestamp()}"))
         if not built:
             raise Conflict("Heute sind alle Wörter gegossen.")
@@ -162,6 +166,7 @@ def start(
         .first()
     )
     if open_:
+        _skip_watered(user, open_)
         return open_
     # Ein Einstiegs-Check oder ein Szenario zählt nicht als Tagessitzung
     if planner.daily_done(user):
@@ -175,6 +180,19 @@ def start(
         tasks=session_builder.build(user, plan, speak),
         stats=_fresh_stats(),
     )
+
+
+def _skip_watered(user, s: LearnSession) -> None:
+    """Beim Fortsetzen: Wörter weglassen, die inzwischen anderswo dran waren (Wortrunde oder Tagessitzung)."""
+    due = {st.item_id for st in garden.due_words(user)}
+    rest = [
+        t
+        for t in s.tasks[s.pos :]
+        if not (t.get("review") and t["type"] in ("vflip", "vtype")) or t["item"]["id"] in due
+    ]
+    if len(rest) < len(s.tasks) - s.pos:
+        s.tasks = s.tasks[: s.pos] + rest
+        s.save()
 
 
 def _fresh_stats() -> dict:
