@@ -38,8 +38,16 @@ def start(engine: str, voice: str, threads: int) -> None:
     _tts = ENGINES[engine](voice)
 
 
-def work(root: str, batch: list[tuple[str, str]]) -> list[tuple[str, str]]:
-    """Ein Paket Clips rendern; gibt (Hash, Dateiname) je Clip zurück."""
+def try_file(tts: Engine, root: Path, h: str, text: str) -> tuple[str, str, str]:
+    """Wie render_file, aber ein Fehler betrifft nur diesen Clip: (Hash, Dateiname oder "", Fehlertext)."""
+    try:
+        return h, render_file(tts, root, h, text).name, ""
+    except Exception as ex:  # noqa: BLE001  (Stimmen werfen beliebige Fehler; der Lauf nennt sie am Ende)
+        return h, "", f"{type(ex).__name__}: {ex}"
+
+
+def work(root: str, batch: list[tuple[str, str]]) -> list[tuple[str, str, str]]:
+    """Ein Paket Clips rendern."""
     if _tts is None:
         raise RuntimeError("Arbeitsprozess ohne Stimme: start() lief nicht")
-    return [(h, render_file(_tts, Path(root), h, text).name) for h, text in batch]
+    return [try_file(_tts, Path(root), h, text) for h, text in batch]

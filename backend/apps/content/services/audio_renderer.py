@@ -21,6 +21,7 @@ from .tts import DEFAULT_VOICE, ENGINES
 VERSION = "v2"  # v2: Opus 48 kbit/s statt 24 kbit/s voip – alle Clips neu
 KINDS = ("word", "example", "puzzle", "sentence", "form")
 BATCH = 16  # Clips je Auftrag an einen Arbeitsprozess
+MAX_FAILED = 20  # so viele fehlerhafte Clips werden übersprungen, danach bricht der Lauf ab
 
 
 def targets(only: set[str]):
@@ -68,7 +69,17 @@ def render(
     every = max(1, min(200, len(todo) // 10))
     t0, done = time.time(), 0
 
-    def progress():
+    failed: list[str] = []  # „Text: Fehler“ je übersprungenem Clip
+
+    def finish(h: str, name: str, error: str):
+        nonlocal done
+        if error:
+            failed.append(f"„{todo[h][:60]}“: {error}")
+            if len(failed) > MAX_FAILED:
+                raise RuntimeError(f"Mehr als {MAX_FAILED} Clips gescheitert, zuletzt {failed[-1]}")
+            return
+        existing[h] = root / h[:2] / name
+        done += 1
         if done % every == 0:
             rate = done / max(time.time() - t0, 1e-6)
             log(f"  {done}/{len(todo)} · {rate:.1f} Clips/s · noch ~{(len(todo) - done) / rate / 60:.0f} min")
@@ -78,9 +89,7 @@ def render(
         if todo and workers == 1:  # Engine nur laden, wenn es etwas zu rendern gibt (Piper braucht ein paar Sekunden)
             tts = ENGINES[engine](voice)
             for h, text in todo.items():
-                existing[h] = render_worker.render_file(tts, root, h, text)
-                done += 1
-                progress()
+                finish(*render_worker.try_file(tts, root, h, text))
         elif todo:  # mehrere Prozesse teilen sich die Warteschlange; jeder lädt die Stimme einmal
             threads = threads_per_worker(workers)
             log(f"{workers} Prozesse mit je {threads} Threads")
@@ -97,10 +106,8 @@ def render(
                 futures = [pool.submit(render_worker.work, str(root), b) for b in batches]
                 try:
                     for f in as_completed(futures):
-                        for h, name in f.result():
-                            existing[h] = root / h[:2] / name
-                            done += 1
-                            progress()
+                        for res in f.result():
+                            finish(*res)
                 except BrokenProcessPool as ex:
                     pool.shutdown(cancel_futures=True)
                     raise RuntimeError(
@@ -122,4 +129,4 @@ def render(
             update_fields=["text", "voice", "hash", "file"],
         )
         audio.bump()
-    return {"rendered": done, "assigned": len(rows), "seconds": round(time.time() - t0)}
+    return {"rendered": done, "assigned": len(rows), "seconds": round(time.time() - t0), "failed": failed}

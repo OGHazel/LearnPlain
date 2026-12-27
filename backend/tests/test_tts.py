@@ -161,15 +161,12 @@ def test_clips_finished_before_an_abort_are_still_assigned(client, tmp_path, set
     def flaky(tts, root, h, text):
         calls.append(h)
         if len(calls) == 3:
-            raise RuntimeError("Stimme abgestürzt")
+            raise KeyboardInterrupt
         return real(tts, root, h, text)
 
     monkeypatch.setattr(render_worker, "render_file", flaky)
-    try:
+    with pytest.raises(KeyboardInterrupt):  # Strg+C; ein einzelner Fehler überspringt nur den Clip
         audio_renderer.render(tmp_path, "dummy", only=("word",), limit=5)
-        raise AssertionError("Fehler wurde verschluckt")
-    except RuntimeError:
-        pass
     assert AudioClip.objects.filter(hash__in=calls[:2]).count() == 2
 
 
@@ -196,3 +193,51 @@ def test_half_written_files_are_rendered_again(client, tmp_path, settings, monke
     files = [p for p in tmp_path.glob("*/*")]
     assert len(files) == 1 and files[0].stat().st_size > 100  # auch kein Rest von vorher
     assert set(AudioClip.objects.values_list("file", flat=True)) == {f"{files[0].parent.name}/{files[0].name}"}
+
+
+class PickyEngine(tts.DummyEngine):
+    """Scheitert an bestimmten Texten."""
+
+    bad: set[str] = set()
+
+    def render(self, text, out_wav):
+        if text in self.bad or "*" in self.bad:
+            raise ValueError("kein Ton")
+        super().render(text, out_wav)
+
+
+def test_one_bad_clip_is_skipped_and_named(client, tmp_path, settings, monkeypatch, capsys):
+    # Changes after CR 15: ein Text, an dem die Stimme scheitert, ließ den ganzen Lauf scheitern
+    from django.core.management import call_command
+
+    from apps.content.models import AudioClip
+
+    settings.AUDIO_DIR = tmp_path
+    monkeypatch.setitem(tts.ENGINES, "dummy", PickyEngine)
+    first = [t for _, _, t in audio_renderer.targets({"word"})][:5]
+    monkeypatch.setattr(PickyEngine, "bad", {first[2]})
+    call_command("render_audio", engine="dummy", only="word", limit=5)
+    out = capsys.readouterr()
+    assert AudioClip.objects.filter(text__in=first).values("text").distinct().count() == 4
+    assert first[2] in out.err and "kein Ton" in out.err
+
+
+def test_worker_returns_errors_instead_of_losing_the_batch(tmp_path, monkeypatch):
+    from apps.content.services import render_worker
+
+    monkeypatch.setattr(PickyEngine, "bad", {"malo"})
+    monkeypatch.setattr(render_worker, "_tts", PickyEngine("ton"))
+    res = render_worker.work(str(tmp_path), [("aa1", "bueno"), ("aa2", "malo"), ("aa3", "otro")])
+    assert [(h, bool(name), err) for h, name, err in res] == [
+        ("aa1", True, ""),
+        ("aa2", False, "ValueError: kein Ton"),
+        ("aa3", True, ""),
+    ]
+
+
+def test_many_errors_stop_the_run(client, tmp_path, settings, monkeypatch):
+    # Platte voll oder Stimme kaputt: nicht tausende Clips lang weiterscheitern
+    monkeypatch.setitem(tts.ENGINES, "dummy", PickyEngine)
+    monkeypatch.setattr(PickyEngine, "bad", {"*"})
+    with pytest.raises(RuntimeError, match="kein Ton"):
+        audio_renderer.render(tmp_path, "dummy", only=("word",), limit=200)

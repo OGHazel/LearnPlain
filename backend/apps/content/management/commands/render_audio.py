@@ -38,3 +38,7 @@ class Command(BaseCommand):
                 f"Fertig: {s['rendered']} neu gerendert in {s['seconds']} s, {s['assigned']} Clips zugeordnet"
             )
         )
+        if s["failed"]:
+            self.stderr.write(f"{len(s['failed'])} Clips übersprungen (dort liest der Browser vor):")
+            for line in s["failed"]:
+                self.stderr.write(f"  {line}")
