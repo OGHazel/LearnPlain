@@ -2,7 +2,9 @@
 egal ob richtig oder falsch. „Weiß ich nicht“ oder zweimal hintereinander falsch beendet die Lektion, sie
 gilt als nicht gekonnt. Erkannt ist eine Lektion mit mindestens zwei richtigen Antworten."""
 
+from collections import Counter
 from datetime import date, timedelta
+from types import SimpleNamespace
 
 import pytest
 from django.contrib.auth import get_user_model
@@ -82,13 +84,15 @@ def test_question_shows_no_solution(client):
 
 def test_options_are_shuffled_but_stay_put(client):
     """Die richtige Antwort steht in der Quelle fast immer vorn; angezeigt wird gemischt, beim Neuladen gleich."""
-    first = 0
+    places: Counter[int] = Counter()
+    learners = [SimpleNamespace(id=n) for n in range(1, 51)]  # feste Nutzer: das Ergebnis hängt nicht am Zufall
     for it in catalog.placement():
-        shown = placement.shown_options(user(), it)
-        assert sorted(shown) == sorted(it["o"]) and shown == placement.shown_options(user(), it)
-        first += shown[0] == it["o"][it["a"]]
-    share = first / len(catalog.placement())
-    assert 0.3 < share < 0.7
+        for u in learners:
+            shown = placement.shown_options(u, it)
+            assert sorted(shown) == sorted(it["o"]) and shown == placement.shown_options(u, it)
+            places[shown.index(it["o"][it["a"]])] += 1
+    total = sum(places.values())
+    assert len(places) == 3 and all(0.3 < n / total < 0.37 for n in places.values())  # drei Plätze, gleich oft
 
 
 def test_quick_run_ends_after_two_unknown_lessons_in_a_row(client):
