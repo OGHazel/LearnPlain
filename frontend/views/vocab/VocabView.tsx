@@ -16,6 +16,7 @@ export default function VocabView() {
     <>
       <main>
         <h1>Wörter</h1>
+        {v.gardenError && <Failed message={v.gardenError} retry={v.loadGarden} />}
         {v.garden && !v.q && <GardenCard g={v.garden} />}
         <input type="search" placeholder="Suchen – auch „tengo“ oder „mesas“" aria-label="Wörter suchen" lang="es"
           value={v.q} onChange={e => v.setQ(e.target.value)} />
@@ -23,7 +24,8 @@ export default function VocabView() {
           {FILTERS.map(f => <button key={f} className={v.wt === f ? "on" : ""} aria-pressed={v.wt === f} onClick={() => v.setWt(f)}>{f ? WT_NAMES[f] : "Alle"}</button>)}
         </div>
         <p className="muted small">👁 erkennen · 🗣 selbst sagen · 🌱 neu → 🌿 → 🌳 → 🌲 sitzt · Wort antippen zeigt alle Formen</p>
-        {v.error ? <Failed message={v.error} retry={() => v.setQ(v.q)} /> : !v.items ? <Loading /> : v.items.length === 0
+        {v.cardError && <div className="error" role="alert">{v.cardError}</div>}
+        {v.error ? <Failed message={v.error} retry={v.retry} /> : !v.items ? <Loading /> : v.items.length === 0
           ? <p className="muted">{v.q || v.wt ? "Nicht in deinem Vokabelheft – vielleicht kommt das Wort noch." : "Noch keine Wörter – starte deine erste Sitzung unter „Heute“."}</p>
           : <div className="card">{v.items.map(w => (
             <div key={w.id} className="vocab-row">
