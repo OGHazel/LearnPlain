@@ -1,0 +1,16 @@
+# Versionen
+
+Zählweise: `Hauptversion.Aufgabe.Korrektur`. Eine neue Aufgabe erhöht die mittlere Zahl (1.1.0), Korrekturen
+nach Review oder Fehlern die letzte (1.0.1). Die Version steht in der App unter „Fortschritt“ und auf der
+Anmeldeseite. Neue Version zuoberst.
+
+## 1.0.0 – 2026-12-27
+
+Erste gezählte Version, enthält die Aufgaben 1 bis 15 und 17 sowie den Zwischenstand der Minispiele (16).
+
+Neu mit Aufgabe 14:
+- Wortkarte: alle Zeiten und Personen, Mehrzahl, vier Adjektivformen, gebeugte Wendungen
+- Formenverzeichnis neu: über 1.000 erfundene Formen entfernt, jedes Wort aus Texten und Aufgaben steht im Wörterbuch
+- Angetippte Wörter kommen als schwache Wörter ins Vokabelheft, selbst richtig geschriebene als geübte
+- Szenarien zählen alle Wörter, die wirklich vorkommen
+- Versionsanzeige mit Datum des letzten Inhaltsimports

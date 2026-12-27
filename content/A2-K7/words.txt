@@ -172,3 +172,5 @@ los sábados | samstags | Ch | 20 | Los sábados salgo con amigos. | Samstags ge
 # ---- False Friends
 el chiste | der Witz | N | 20 | Mi amigo cuenta un chiste. | Mein Freund erzählt einen Witz. | ff=Nicht „Kiste“: el chiste = Witz. Die Kiste heißt la caja.
 la vela | die Kerze, das Segel | N | 20 | Hay velas en la mesa. | Auf dem Tisch stehen Kerzen. | ff=Nicht „Welle“: la vela = Kerze oder Segel. Die Welle heißt la ola.
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+la bicicleta | das Fahrrad | N | 25 | La bicicleta está en el sótano. | Das Fahrrad steht im Keller. | t

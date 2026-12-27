@@ -11799,5 +11799,818 @@
    "No tires la toalla todavía.",
    "Wirf das Handtuch noch nicht."
   ]
+ },
+ {
+  "id": "linguista",
+  "es": "el lingüista",
+  "de": [
+   "der Sprachwissenschaftler"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la lingüista",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El lingüista estudia los acentos.",
+   "Der Sprachwissenschaftler erforscht die Akzente."
+  ]
+ },
+ {
+  "id": "incitar",
+  "es": "incitar",
+  "de": [
+   "anstiften",
+   "aufhetzen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "No se debe incitar al odio.",
+   "Man darf nicht zu Hass aufhetzen."
+  ]
+ },
+ {
+  "id": "incitacion",
+  "es": "la incitación",
+  "de": [
+   "die Anstiftung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las incitaciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La incitación al odio es delito.",
+   "Die Anstiftung zu Hass ist strafbar."
+  ]
+ },
+ {
+  "id": "extremo_k18",
+  "es": "el extremo",
+  "de": [
+   "das Extrem"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "No me gustan los extremos.",
+   "Ich mag keine Extreme."
+  ]
+ },
+ {
+  "id": "aceptable",
+  "es": "aceptable",
+  "de": [
+   "annehmbar"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una solución aceptable.",
+   "Es ist eine annehmbare Lösung."
+  ]
+ },
+ {
+  "id": "desconfianza",
+  "es": "la desconfianza",
+  "de": [
+   "das Misstrauen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hay mucha desconfianza.",
+   "Es gibt viel Misstrauen."
+  ]
+ },
+ {
+  "id": "restriccion",
+  "es": "la restricción",
+  "de": [
+   "die Einschränkung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las restricciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una restricción necesaria.",
+   "Es ist eine nötige Einschränkung."
+  ]
+ },
+ {
+  "id": "abstracto",
+  "es": "abstracto",
+  "de": [
+   "abstrakt"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es un concepto abstracto.",
+   "Es ist ein abstrakter Begriff."
+  ]
+ },
+ {
+  "id": "preceder",
+  "es": "preceder",
+  "de": [
+   "vorausgehen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El silencio precede a la crisis.",
+   "Die Stille geht der Krise voraus."
+  ]
+ },
+ {
+  "id": "igualmente",
+  "es": "igualmente",
+  "de": [
+   "ebenso"
+  ],
+  "wt": "Adv",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es igualmente importante.",
+   "Es ist ebenso wichtig."
+  ]
+ },
+ {
+  "id": "ofensivo",
+  "es": "ofensivo",
+  "de": [
+   "beleidigend"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Fue una broma ofensiva.",
+   "Es war ein beleidigender Witz."
+  ]
+ },
+ {
+  "id": "imperfecto",
+  "es": "imperfecto",
+  "de": [
+   "unvollkommen"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Vivimos en un mundo imperfecto.",
+   "Wir leben in einer unvollkommenen Welt."
+  ]
+ },
+ {
+  "id": "peligro",
+  "es": "el peligro",
+  "de": [
+   "die Gefahr"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hay peligro de censura.",
+   "Es besteht die Gefahr der Zensur."
+  ]
+ },
+ {
+  "id": "autocensura",
+  "es": "la autocensura",
+  "de": [
+   "die Selbstzensur"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La autocensura es un problema.",
+   "Selbstzensur ist ein Problem."
+  ]
+ },
+ {
+  "id": "linchamiento",
+  "es": "el linchamiento",
+  "de": [
+   "der Lynchmord",
+   "die Hetzjagd"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Sufrió un linchamiento digital.",
+   "Er erlebte eine Hetzjagd im Netz."
+  ]
+ },
+ {
+  "id": "capaz",
+  "es": "capaz",
+  "de": [
+   "fähig"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Somos capaces de dialogar.",
+   "Wir sind fähig, miteinander zu reden."
+  ]
+ },
+ {
+  "id": "posicion",
+  "es": "la posición",
+  "de": [
+   "die Position"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las posiciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   56
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Mi posición es clara.",
+   "Meine Position ist klar."
+  ]
+ },
+ {
+  "id": "imperativo",
+  "es": "el imperativo",
+  "de": [
+   "der Imperativ"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El imperativo cambia en Argentina.",
+   "Der Imperativ ist in Argentinien anders."
+  ]
+ },
+ {
+  "id": "culto",
+  "es": "culto",
+  "de": [
+   "gebildet"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es la norma culta.",
+   "Es ist die gebildete Norm."
+  ]
+ },
+ {
+  "id": "universitario",
+  "es": "el universitario",
+  "de": [
+   "der Akademiker",
+   "der Student"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la universitaria",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Muchos universitarios hablan así.",
+   "Viele Studierende sprechen so."
+  ]
+ },
+ {
+  "id": "cotidiano",
+  "es": "cotidiano",
+  "de": [
+   "alltäglich"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Son palabras cotidianas.",
+   "Es sind alltägliche Wörter."
+  ]
+ },
+ {
+  "id": "atento",
+  "es": "atento",
+  "de": [
+   "aufmerksam"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hizo una lectura atenta.",
+   "Er las aufmerksam."
+  ]
+ },
+ {
+  "id": "valer",
+  "es": "valer",
+  "de": [
+   "gelten",
+   "wert sein"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Todas las variantes valen.",
+   "Alle Varianten gelten."
+  ]
+ },
+ {
+  "id": "universal",
+  "es": "universal",
+  "de": [
+   "universell"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es un tema universal.",
+   "Es ist ein universelles Thema."
+  ]
+ },
+ {
+  "id": "generacion",
+  "es": "la generación",
+  "de": [
+   "die Generation"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las generaciones",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es la voz de una generación.",
+   "Es ist die Stimme einer Generation."
+  ]
+ },
+ {
+  "id": "imaginario",
+  "es": "imaginario",
+  "de": [
+   "erfunden",
+   "imaginär"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es un pueblo imaginario.",
+   "Es ist ein erfundenes Dorf."
+  ]
+ },
+ {
+  "id": "naturalidad",
+  "es": "la naturalidad",
+  "de": [
+   "die Natürlichkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Lo cuenta con naturalidad.",
+   "Er erzählt es ganz selbstverständlich."
+  ]
+ },
+ {
+  "id": "tender",
+  "es": "tender",
+  "de": [
+   "neigen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Tiende a exagerar.",
+   "Er neigt zum Übertreiben."
+  ]
+ },
+ {
+  "id": "fantastico",
+  "es": "fantástico",
+  "de": [
+   "fantastisch"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es un relato fantástico.",
+   "Es ist eine fantastische Erzählung."
+  ]
+ },
+ {
+  "id": "prodigio",
+  "es": "el prodigio",
+  "de": [
+   "das Wunder"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Nadie se sorprende ante el prodigio.",
+   "Niemand wundert sich über das Wunder."
+  ]
+ },
+ {
+  "id": "serenidad",
+  "es": "la serenidad",
+  "de": [
+   "die Gelassenheit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Habla con serenidad.",
+   "Sie spricht mit Gelassenheit."
+  ]
+ },
+ {
+  "id": "familiar",
+  "es": "familiar",
+  "de": [
+   "Familien-",
+   "vertraut"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una historia familiar.",
+   "Es ist eine Familiengeschichte."
+  ]
+ },
+ {
+  "id": "seriedad",
+  "es": "la seriedad",
+  "de": [
+   "die Ernsthaftigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Lo dijo con seriedad.",
+   "Er sagte es mit Ernst."
+  ]
+ },
+ {
+  "id": "magia",
+  "es": "la magia",
+  "de": [
+   "die Magie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La magia es cotidiana.",
+   "Die Magie ist alltäglich."
+  ]
+ },
+ {
+  "id": "bananero",
+  "es": "bananero",
+  "de": [
+   "Bananen-"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Trabajaba en una compañía bananera.",
+   "Er arbeitete bei einer Bananenfirma."
+  ]
+ },
+ {
+  "id": "extranjero_adj",
+  "es": "extranjero (adj)",
+  "de": [
+   "ausländisch"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una empresa extranjera.",
+   "Es ist eine ausländische Firma."
+  ]
+ },
+ {
+  "id": "matanza",
+  "es": "la matanza",
+  "de": [
+   "das Massaker"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La novela habla de una matanza.",
+   "Der Roman spricht von einem Massaker."
+  ]
+ },
+ {
+  "id": "continente",
+  "es": "el continente",
+  "de": [
+   "der Kontinent"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Recorrió todo el continente.",
+   "Er bereiste den ganzen Kontinent."
+  ]
+ },
+ {
+  "id": "mitico",
+  "es": "mítico",
+  "de": [
+   "mythisch",
+   "legendär"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es un lugar mítico.",
+   "Es ist ein mythischer Ort."
+  ]
+ },
+ {
+  "id": "influencia",
+  "es": "la influencia",
+  "de": [
+   "der Einfluss"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   60
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Tuvo mucha influencia.",
+   "Es hatte großen Einfluss."
+  ]
+ },
+ {
+  "id": "muchisimo",
+  "es": "muchísimo",
+  "de": [
+   "sehr viel"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K18",
+  "scen": [
+   59
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hay muchísimas palabras distintas.",
+   "Es gibt sehr viele verschiedene Wörter."
+  ]
  }
 ]

@@ -7583,7 +7583,7 @@
    "erwerben"
   ],
   "wt": "V",
-  "vt": "e→ie",
+  "vt": "i→ie",
   "forms": [
    "adquiero",
    "adquieres",
@@ -12076,5 +12076,939 @@
    "Ich arbeite in einer Kanzlei."
   ],
   "ff": "Nicht „Büfett“: el bufete = Anwaltskanzlei. Das Büfett heißt el bufé."
+ },
+ {
+  "id": "episodio",
+  "es": "el episodio",
+  "de": [
+   "die Episode",
+   "der Vorfall"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Fue un episodio breve.",
+   "Es war ein kurzer Vorfall."
+  ]
+ },
+ {
+  "id": "marino",
+  "es": "marino",
+  "de": [
+   "Meeres-"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Estudio las especies marinas.",
+   "Ich erforsche Meeresarten."
+  ]
+ },
+ {
+  "id": "residir",
+  "es": "residir",
+  "de": [
+   "wohnhaft sein"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Reside en Valencia.",
+   "Er ist in Valencia wohnhaft."
+  ]
+ },
+ {
+  "id": "representacion",
+  "es": "la representación",
+  "de": [
+   "die Vertretung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las representaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Actúo en representación de mi clienta.",
+   "Ich handle in Vertretung meiner Mandantin."
+  ]
+ },
+ {
+  "id": "dona",
+  "es": "doña",
+  "de": [
+   "Frau (höflich)"
+  ],
+  "wt": "Chunk",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Le atiende doña Clara.",
+   "Frau Clara kümmert sich um Sie."
+  ]
+ },
+ {
+  "id": "situar",
+  "es": "situar",
+  "de": [
+   "legen",
+   "sich befinden"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La casa está situada en el centro.",
+   "Das Haus liegt im Zentrum."
+  ]
+ },
+ {
+  "id": "documentacion",
+  "es": "la documentación",
+  "de": [
+   "die Unterlagen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las documentaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Falta la documentación.",
+   "Es fehlen die Unterlagen."
+  ]
+ },
+ {
+  "id": "inicio",
+  "es": "el inicio",
+  "de": [
+   "der Beginn"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es el inicio del contrato.",
+   "Es ist der Vertragsbeginn."
+  ]
+ },
+ {
+  "id": "carecer",
+  "es": "carecer",
+  "de": [
+   "nicht haben",
+   "entbehren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Carece de valor legal.",
+   "Es hat keinen rechtlichen Wert."
+  ]
+ },
+ {
+  "id": "probatorio",
+  "es": "probatorio",
+  "de": [
+   "Beweis-"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "No tiene valor probatorio.",
+   "Es hat keinen Beweiswert."
+  ]
+ },
+ {
+  "id": "formalmente",
+  "es": "formalmente",
+  "de": [
+   "förmlich"
+  ],
+  "wt": "Adv",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Lo solicito formalmente.",
+   "Ich beantrage es förmlich."
+  ]
+ },
+ {
+  "id": "correspondiente",
+  "es": "correspondiente",
+  "de": [
+   "entsprechend"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Pago la cuota correspondiente.",
+   "Ich zahle den entsprechenden Beitrag."
+  ]
+ },
+ {
+  "id": "conveniencia",
+  "es": "la conveniencia",
+  "de": [
+   "die Zweckmäßigkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Valoro la conveniencia del acuerdo.",
+   "Ich prüfe, ob die Einigung sinnvoll ist."
+  ]
+ },
+ {
+  "id": "cordial",
+  "es": "cordial",
+  "de": [
+   "herzlich"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Reciba un cordial saludo.",
+   "Mit freundlichen Grüßen."
+  ]
+ },
+ {
+  "id": "fenomeno",
+  "es": "el fenómeno",
+  "de": [
+   "das Phänomen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es un fenómeno natural.",
+   "Es ist ein Naturphänomen."
+  ]
+ },
+ {
+  "id": "oceano",
+  "es": "el océano",
+  "de": [
+   "der Ozean"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El océano se calienta.",
+   "Der Ozean erwärmt sich."
+  ]
+ },
+ {
+  "id": "boya",
+  "es": "la boya",
+  "de": [
+   "die Boje"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La boya mide la temperatura.",
+   "Die Boje misst die Temperatur."
+  ]
+ },
+ {
+  "id": "satelite",
+  "es": "el satélite",
+  "de": [
+   "der Satellit"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El satélite envía datos.",
+   "Der Satellit sendet Daten."
+  ]
+ },
+ {
+  "id": "extremo",
+  "es": "extremo",
+  "de": [
+   "extrem"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Fue un calor extremo.",
+   "Es war extreme Hitze."
+  ]
+ },
+ {
+  "id": "geografia",
+  "es": "la geografía",
+  "de": [
+   "die Geografie"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Estudia geografía.",
+   "Sie studiert Geografie."
+  ]
+ },
+ {
+  "id": "estrecho",
+  "es": "el estrecho",
+  "de": [
+   "die Meerenge"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Cruzamos el estrecho.",
+   "Wir überquerten die Meerenge."
+  ]
+ },
+ {
+  "id": "dispersar",
+  "es": "dispersar",
+  "de": [
+   "zerstreuen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El viento dispersa las nubes.",
+   "Der Wind zerstreut die Wolken."
+  ]
+ },
+ {
+  "id": "atmosferico",
+  "es": "atmosférico",
+  "de": [
+   "atmosphärisch"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La presión atmosférica baja.",
+   "Der Luftdruck sinkt."
+  ]
+ },
+ {
+  "id": "intenso",
+  "es": "intenso",
+  "de": [
+   "intensiv",
+   "stark"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hubo lluvias intensas.",
+   "Es gab starke Regenfälle."
+  ]
+ },
+ {
+  "id": "sur",
+  "es": "el sur",
+  "de": [
+   "der Süden"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hace calor en el sur.",
+   "Im Süden ist es heiß."
+  ]
+ },
+ {
+  "id": "superficie",
+  "es": "la superficie",
+  "de": [
+   "die Oberfläche"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La superficie está caliente.",
+   "Die Oberfläche ist warm."
+  ]
+ },
+ {
+  "id": "necesariamente",
+  "es": "necesariamente",
+  "de": [
+   "unbedingt"
+  ],
+  "wt": "Adv",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "No es necesariamente malo.",
+   "Es ist nicht unbedingt schlecht."
+  ]
+ },
+ {
+  "id": "variabilidad",
+  "es": "la variabilidad",
+  "de": [
+   "die Schwankung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hay mucha variabilidad.",
+   "Es gibt starke Schwankungen."
+  ]
+ },
+ {
+  "id": "revista",
+  "es": "la revista",
+  "de": [
+   "die Zeitschrift"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Leo una revista científica.",
+   "Ich lese eine Fachzeitschrift."
+  ]
+ },
+ {
+  "id": "visible",
+  "es": "visible",
+  "de": [
+   "sichtbar"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Los efectos son visibles.",
+   "Die Folgen sind sichtbar."
+  ]
+ },
+ {
+  "id": "pez",
+  "es": "el pez",
+  "de": [
+   "der Fisch (lebend)"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los peces",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Los peces se desplazan al norte.",
+   "Die Fische wandern nach Norden."
+  ]
+ },
+ {
+  "id": "desplazar",
+  "es": "desplazar",
+  "de": [
+   "verdrängen",
+   "verschieben"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La nueva especie desplaza a otras.",
+   "Die neue Art verdrängt andere."
+  ]
+ },
+ {
+  "id": "invasor",
+  "es": "invasor",
+  "de": [
+   "eindringend"
+  ],
+  "wt": "Adj",
+  "f": "invasora",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Son especies invasoras.",
+   "Es sind invasive Arten."
+  ]
+ },
+ {
+  "id": "torrencial",
+  "es": "torrencial",
+  "de": [
+   "sintflutartig"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Cayó una lluvia torrencial.",
+   "Es fiel sintflutartiger Regen."
+  ]
+ },
+ {
+  "id": "mediterraneo",
+  "es": "mediterráneo",
+  "de": [
+   "mediterran",
+   "Mittelmeer-"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Me gusta el clima mediterráneo.",
+   "Ich mag das Mittelmeerklima."
+  ]
+ },
+ {
+  "id": "costero",
+  "es": "costero",
+  "de": [
+   "Küsten-"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una zona costera.",
+   "Es ist ein Küstengebiet."
+  ]
+ },
+ {
+  "id": "pradera",
+  "es": "la pradera",
+  "de": [
+   "die Wiese"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hay praderas en el fondo del mar.",
+   "Am Meeresgrund gibt es Wiesen."
+  ]
+ },
+ {
+  "id": "absorber",
+  "es": "absorber",
+  "de": [
+   "aufnehmen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Las plantas absorben carbono.",
+   "Pflanzen nehmen Kohlenstoff auf."
+  ]
+ },
+ {
+  "id": "carbono",
+  "es": "el carbono",
+  "de": [
+   "der Kohlenstoff"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El carbono está en el aire.",
+   "Der Kohlenstoff ist in der Luft."
+  ]
+ },
+ {
+  "id": "adaptacion",
+  "es": "la adaptación",
+  "de": [
+   "die Anpassung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las adaptaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La adaptación es lenta.",
+   "Die Anpassung ist langsam."
+  ]
+ },
+ {
+  "id": "prediccion",
+  "es": "la predicción",
+  "de": [
+   "die Vorhersage"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las predicciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   57
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La predicción se cumplió.",
+   "Die Vorhersage traf ein."
+  ]
+ },
+ {
+  "id": "contribuyente",
+  "es": "el contribuyente",
+  "de": [
+   "der Steuerzahler"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la contribuyente",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El contribuyente presenta la declaración.",
+   "Der Steuerzahler gibt die Erklärung ab."
+  ]
+ },
+ {
+  "id": "proporcional",
+  "es": "proporcional",
+  "de": [
+   "proportional",
+   "anteilig"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El pago es proporcional.",
+   "Die Zahlung ist anteilig."
+  ]
+ },
+ {
+  "id": "complementario",
+  "es": "complementario",
+  "de": [
+   "ergänzend"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hice una declaración complementaria.",
+   "Ich gab eine ergänzende Erklärung ab."
+  ]
+ },
+ {
+  "id": "creacion",
+  "es": "la creación",
+  "de": [
+   "die Schaffung",
+   "die Gründung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las creaciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una ayuda a la creación de empresas.",
+   "Es ist eine Hilfe zur Firmengründung."
+  ]
+ },
+ {
+  "id": "costoso",
+  "es": "costoso",
+  "de": [
+   "kostspielig"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es un error costoso.",
+   "Es ist ein kostspieliger Fehler."
+  ]
+ },
+ {
+  "id": "reduccion",
+  "es": "la reducción",
+  "de": [
+   "die Ermäßigung",
+   "die Senkung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las reducciones",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   58
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hay una reducción fiscal.",
+   "Es gibt eine Steuerermäßigung."
+  ]
  }
 ]

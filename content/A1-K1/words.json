@@ -4143,5 +4143,47 @@
    "Ana ist meine Freundin."
   ],
   "mn": "amigo = guter Bekannter/Freund; für den Partner sagt man novio/novia."
+ },
+ {
+  "id": "ficha",
+  "es": "la ficha",
+  "de": [
+   "das Formular",
+   "das Datenblatt"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Escribo mi nombre en la ficha.",
+   "Ich schreibe meinen Namen ins Formular."
+  ]
+ },
+ {
+  "id": "profesion",
+  "es": "la profesión",
+  "de": [
+   "der Beruf"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las profesiones",
+  "lvl": "A1",
+  "cl": "A1-K1",
+  "scen": [
+   1
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "¿Cuál es tu profesión?",
+   "Was ist dein Beruf?"
+  ]
  }
 ]

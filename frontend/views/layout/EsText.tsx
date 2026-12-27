@@ -27,6 +27,7 @@ export default function EsText({ text, speak, tap = true }: Props) {
                 : !w.data ? <span className="muted">…</span>
                 : w.data.entries.length === 0 ? <span className="muted">Keine Übersetzung gefunden</span>
                 : w.data.entries.map(e => <span key={e.es} className="tapw-entry"><b>{e.es}</b><span>{e.de.join(", ")}</span></span>)}
+              {w.noted && <span className="tapw-noted small">🌱 {w.noted} ist jetzt im Vokabelheft</span>}
             </span>)}
         </span>))}
     </span>

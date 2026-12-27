@@ -80,7 +80,9 @@
      "cumpleanos",
      "fecha",
      "mensaje",
-     "amigo"
+     "amigo",
+     "ficha",
+     "profesion"
     ],
     "2": [
      "nombre",
@@ -147,7 +149,9 @@
      "cumpleanos",
      "fecha",
      "mensaje",
-     "amigo"
+     "amigo",
+     "ficha",
+     "profesion"
     ],
     "3": [
      "agua",
@@ -267,7 +271,9 @@
      "quedar",
      "perfecto",
      "mensaje",
-     "amigo"
+     "amigo",
+     "ficha",
+     "profesion"
     ],
     "2": [
      "ser",
@@ -366,7 +372,9 @@
      "quedar",
      "perfecto",
      "mensaje",
-     "amigo"
+     "amigo",
+     "ficha",
+     "profesion"
     ],
     "3": [
      "ser",
@@ -465,7 +473,9 @@
      "quedar",
      "perfecto",
      "mensaje",
-     "amigo"
+     "amigo",
+     "ficha",
+     "profesion"
     ]
    },
    "warn": []
@@ -853,6 +863,8 @@
      "nos_vemos",
      "mensaje",
      "amigo",
+     "ficha",
+     "profesion",
      "A1-K1-S1-lesen#0",
      "A1-K1-S1-lesen#1",
      "A1-K1-S1-lesen#2",
@@ -1018,6 +1030,8 @@
      "nos_vemos",
      "mensaje",
      "amigo",
+     "ficha",
+     "profesion",
      "A1-K1-S1-lesen#0",
      "A1-K1-S1-lesen#1",
      "A1-K1-S1-lesen#2",
@@ -1183,6 +1197,8 @@
      "nos_vemos",
      "mensaje",
      "amigo",
+     "ficha",
+     "profesion",
      "A1-K1-S1-lesen#0",
      "A1-K1-S1-lesen#1",
      "A1-K1-S1-lesen#2",

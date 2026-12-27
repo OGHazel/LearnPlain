@@ -154,3 +154,5 @@ treinta y cinco | fünfunddreißig | Num | 9 | Tengo la talla treinta y cinco. |
 doscientos | zweihundert | Num | 9 | Cuesta doscientos euros. | Es kostet zweihundert Euro. | f=doscientas
 quinientos | fünfhundert | Num | 9 | El abrigo cuesta quinientos euros. | Der Mantel kostet fünfhundert Euro. | f=quinientas
 mil | tausend | Num | 9 | Son mil euros. | Das macht tausend Euro. | mn=mil hat nie einen Plural: dos mil.
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+la oliva | die Olive | N | 11 | Quiero aceite de oliva. | Ich möchte Olivenöl. | t

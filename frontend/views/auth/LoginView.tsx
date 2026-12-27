@@ -1,5 +1,6 @@
 "use client";
 import { useLogin } from "@/controllers/useLogin";
+import VersionInfo from "@/views/layout/VersionInfo";
 
 export default function LoginView() {
   const c = useLogin();
@@ -12,6 +13,7 @@ export default function LoginView() {
         {c.error && <div className="bad small">{c.error}</div>}
         <button className="primary" type="submit">Los geht's</button>
       </form>
+      <VersionInfo />
     </main>
   );
 }

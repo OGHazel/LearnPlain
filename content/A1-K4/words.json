@@ -3095,5 +3095,25 @@
    "Das macht tausend Euro."
   ],
   "mn": "mil hat nie einen Plural: dos mil."
+ },
+ {
+  "id": "oliva",
+  "es": "la oliva",
+  "de": [
+   "die Olive"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K4",
+  "scen": [
+   11
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Quiero aceite de oliva.",
+   "Ich möchte Olivenöl."
+  ]
  }
 ]

@@ -294,3 +294,7 @@ exactamente | genau | Adv | 28 | Exactamente eso necesito. | Genau das brauche i
 especialmente | besonders | Adv | 39 | Me gusta especialmente la pronunciación. | Besonders mag ich die Aussprache.
 la verdad | die Wahrheit | N | 27 | Dime la verdad. | Sag mir die Wahrheit. | mn=de verdad = wirklich.
 la culpa | die Schuld | N | 28 | No es mi culpa. | Es ist nicht meine Schuld.
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+la molestia | die Unannehmlichkeit | N | 28 | Perdone las molestias. | Entschuldigen Sie die Unannehmlichkeiten. | t
+nativo | muttersprachlich | Adj | 39 | Hablo con un profesor nativo. | Ich spreche mit einem muttersprachlichen Lehrer. | t
+de antemano | im Voraus | Ch | 27 | Gracias de antemano. | Vielen Dank im Voraus. | t

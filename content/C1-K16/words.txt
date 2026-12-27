@@ -539,7 +539,7 @@ conferir | verleihen | V | 53 | Eso confiere validez. | Das verleiht Gültigkeit
 confirmar | bestätigen | V | 53 | Confirmo la cita. | Ich bestätige den Termin.
 consistir en | bestehen in | Ch | 54 | La tarea consiste en leer. | Die Aufgabe besteht im Lesen. | id=consistir_en
 contemplar | vorsehen | V | 53 | El contrato contempla una prórroga. | Der Vertrag sieht eine Verlängerung vor.
-contrastar | gegenüberstellen | V | 54 | Quiero contrastar los datos. | Ich will die Daten gegenüberstellen. | vt=o→ue | fm=contrastar,contrasto,contrastamos
+contrastar | gegenüberstellen | V | 54 | Quiero contrastar los datos. | Ich will die Daten gegenüberstellen. | fm=contrastar,contrasto,contrastamos
 contribuir | beitragen | V | 62 | Contribuyo al proyecto. | Ich trage zum Projekt bei. | fm=contribuyo,contribuyes,contribuye,contribuimos,contribuyen
 corroborar | bestätigen | V | 54 | Los datos corroboran la hipótesis. | Die Daten bestätigen die Hypothese.
 cubrir | decken | V | 53 | El seguro cubre el daño. | Die Versicherung deckt den Schaden. | fm=cubierto
@@ -802,3 +802,47 @@ sustancial | wesentlich | Adj | 54 | Es un cambio sustancial. | Es ist eine wese
 tácito | stillschweigend | Adj | 53 | Es un acuerdo tácito. | Es ist eine stillschweigende Vereinbarung. | f=tácita
 transitorio | vorübergehend | Adj | 53 | Es una medida transitoria. | Es ist eine vorübergehende Maßnahme. | f=transitoria
 vigoroso | kräftig | Adj | 54 | Es un crecimiento vigoroso. | Es ist ein kräftiges Wachstum. | f=vigorosa
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+la organización | die Organisation | N | 62 | La organización ayuda a familias. | Die Organisation hilft Familien. | t
+inicial | anfänglich ; erster | Adj | 53 | La oferta inicial era baja. | Das erste Angebot war niedrig. | t
+vegetal | pflanzlich ; begrünt | Adj | 54 | Hay una cubierta vegetal. | Es gibt ein begrüntes Dach. | t
+consultar | nachschlagen ; um Rat fragen | V | 54 | Puede consultar el informe. | Sie können den Bericht einsehen. | t
+la ola | die Welle | N | 54 | Hubo una ola de calor. | Es gab eine Hitzewelle. | t
+expresamente | ausdrücklich | Adv | 61 | Lo agradeció expresamente. | Sie dankte ausdrücklich dafür. | t
+incómodo | unbequem ; unangenehm | Adj | 53 | Fue un silencio incómodo. | Es war ein unangenehmes Schweigen. | t
+reforzar | stärken | V | 54 | Eso refuerza mi argumento. | Das stärkt mein Argument. | vt=o→ue | t
+la imagen | das Bild | N | 54 | La imagen es muy clara. | Das Bild ist sehr klar. | t
+aplicable | anwendbar | Adj | 53 | La norma no es aplicable. | Die Regel ist nicht anwendbar. | t
+difícilmente | kaum | Adv | 53 | Difícilmente lo aceptarán. | Sie werden es kaum annehmen. | t
+vago | vage ; faul | Adj | 53 | Dio una respuesta vaga. | Er gab eine vage Antwort. | t
+negociable | verhandelbar | Adj | 53 | El sueldo es negociable. | Das Gehalt ist verhandelbar. | t
+interno | intern | Adj | 53 | Es una norma interna. | Es ist eine interne Regel. | t
+el ultimátum | das Ultimatum | N | 53 | No aceptamos ultimátums. | Wir akzeptieren keine Ultimaten. | t
+la búsqueda | die Suche | N | 53 | La búsqueda fue larga. | Die Suche war lang. | t
+medible | messbar | Adj | 53 | Son resultados medibles. | Es sind messbare Ergebnisse. | t
+la confrontación | die Konfrontation | N | 53 | Evita la confrontación. | Vermeide die Konfrontation. | t
+combinar | verbinden ; kombinieren | V | 54 | Combinamos dos métodos. | Wir kombinieren zwei Methoden. | t
+la especialización | die Spezialisierung | N | 53 | Tengo una especialización. | Ich habe eine Spezialisierung. | t
+dividir | teilen ; gliedern | V | 54 | He dividido el informe en tres partes. | Ich habe den Bericht in drei Teile gegliedert. | t
+brevemente | kurz | Adv | 54 | Lo explico brevemente. | Ich erkläre es kurz. | t
+plantar | pflanzen | V | 54 | Plantaron cien árboles. | Sie pflanzten hundert Bäume. | t
+la percepción | die Wahrnehmung | N | 54 | La percepción ha cambiado. | Die Wahrnehmung hat sich geändert. | t
+agradable | angenehm | Adj | 54 | El barrio es agradable. | Das Viertel ist angenehm. | t
+la prudencia | die Vorsicht | N | 54 | Actúa con prudencia. | Geh mit Vorsicht vor. | t
+replantear | überdenken | V | 54 | Hay que replantear el plan. | Man muss den Plan überdenken. | t
+municipal | städtisch ; Gemeinde- | Adj | 61 | Es una subvención municipal. | Es ist ein städtischer Zuschuss. | t
+el jardinero | der Gärtner | N | 54 | El jardinero cuida el parque. | Der Gärtner pflegt den Park. | f=la jardinera | t
+regar | gießen | V | 54 | Riego las plantas. | Ich gieße die Pflanzen. | vt=e→ie | t
+ambiental | Umwelt- | Adj | 54 | Es un problema ambiental. | Es ist ein Umweltproblem. | t
+el aliado | der Verbündete | N | 54 | Es nuestro mejor aliado. | Er ist unser bester Verbündeter. | f=la aliada | t
+el lujo | der Luxus | N | 54 | No es un lujo. | Es ist kein Luxus. | t
+presidir | leiten (Sitzung) | V | 61 | Ella preside la reunión. | Sie leitet die Sitzung. | t
+la aprobación | die Genehmigung | N | 61 | Falta la aprobación del acta. | Es fehlt die Genehmigung des Protokolls. | t
+la modificación | die Änderung | N | 61 | No hubo modificaciones. | Es gab keine Änderungen. | t
+la preocupación | die Sorge | N | 61 | Expresó su preocupación. | Er äußerte seine Sorge. | t
+comenzar | beginnen | V | 61 | Las obras comienzan en enero. | Die Bauarbeiten beginnen im Januar. | vt=e→ie | t
+la tonelada | die Tonne (Gewicht) | N | 61 | Repartieron tres toneladas. | Sie verteilten drei Tonnen. | t
+la frustración | die Frustration | N | 53 | Siento mucha frustración. | Ich bin sehr frustriert. | t
+preferible | besser ; vorzuziehen | Adj | 53 | Es preferible esperar. | Es ist besser zu warten. | t
+la celebración | die Durchführung ; die Feier | N | 61 | La celebración fue en junio. | Die Feier war im Juni. | t
+complementar | ergänzen | V | 53 | Esto complementa la oferta. | Das ergänzt das Angebot. | t

@@ -241,6 +241,9 @@ mit Suche nach Formen. Bewertet wird auf dem Server, jede Antwort ist sofort ges
 - **Einstufung im Schnelldurchlauf:** 15 über den Kurs verteilte Lektionen, bis zu drei Fragen je Lektion. Erkannt ab zwei richtigen; „Weiß ich nicht“ oder zweimal hintereinander falsch beendet die Lektion.
   Lektionen ohne Frage bekommen einen Einstiegs-Check, wenn sie dran sind (4 von 5 = überspringen).
   Der Test lässt sich unter „Fortschritt“ mit allen offenen Fragen wiederholen.
+- **Wörter:** Vokabelheft mit Wortkarte (alle Zeiten und Personen, Mehrzahl, Adjektivformen, gebeugte Wendungen).
+  Angetippte Wörter kommen als schwache Wörter hinein, selbst richtig geschriebene als geübte.
+- **Version:** steht unter „Fortschritt“ und auf der Anmeldeseite, mit Datum des Inhaltsimports. Änderungen: `CHANGELOG.md`.
 - **Tempo:** spätestens alle 3 Tage eine neue Lektion, auch bei vielen fälligen Karten. Offene Lektionen
   lassen sich auf dem Weg selbst wählen („Jetzt lernen“, zusätzlich zur Tagessitzung).
 - **Nachschub:** Ein Fehler beim Wiederholen lädt 5 Aufgaben zur selben Lektion nach; ab 3 falschen

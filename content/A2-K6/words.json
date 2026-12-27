@@ -4006,5 +4006,46 @@
    "Wir bestellen ein paar Häppchen."
   ],
   "ff": "Nicht „Tapete“: la tapa = Häppchen oder Deckel."
+ },
+ {
+  "id": "gazpacho",
+  "es": "el gazpacho",
+  "de": [
+   "die kalte Tomatensuppe"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K6",
+  "scen": [
+   13,
+   21
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El gazpacho lleva tomate.",
+   "In den Gazpacho kommen Tomaten."
+  ]
+ },
+ {
+  "id": "ingenieria",
+  "es": "la ingeniería",
+  "de": [
+   "das Ingenieurwesen"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K6",
+  "scen": [
+   24
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Estudio ingeniería.",
+   "Ich studiere Ingenieurwesen."
+  ]
  }
 ]

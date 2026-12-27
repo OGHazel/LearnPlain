@@ -4980,5 +4980,229 @@
    "Conviene llegar temprano.",
    "Es empfiehlt sich, früh zu kommen."
   ]
+ },
+ {
+  "id": "local",
+  "es": "el local",
+  "de": [
+   "das Lokal",
+   "der Laden"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El local está en el centro.",
+   "Das Lokal liegt im Zentrum."
+  ]
+ },
+ {
+  "id": "local_b",
+  "es": "local",
+  "de": [
+   "örtlich"
+  ],
+  "wt": "Adj",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Compro productos locales.",
+   "Ich kaufe Produkte aus der Region."
+  ]
+ },
+ {
+  "id": "experto",
+  "es": "el experto",
+  "de": [
+   "der Experte"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la experta",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Los expertos lo recomiendan.",
+   "Die Experten empfehlen es."
+  ]
+ },
+ {
+  "id": "comerciante",
+  "es": "el comerciante",
+  "de": [
+   "der Händler"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la comerciante",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Los comerciantes no están contentos.",
+   "Die Händler sind nicht zufrieden."
+  ]
+ },
+ {
+  "id": "par",
+  "es": "el par",
+  "de": [
+   "das Paar"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los pares",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   29
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Compré un par de zapatos.",
+   "Ich habe ein Paar Schuhe gekauft."
+  ]
+ },
+ {
+  "id": "carpintero",
+  "es": "el carpintero",
+  "de": [
+   "der Tischler"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la carpintera",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El carpintero trabaja con madera.",
+   "Der Tischler arbeitet mit Holz."
+  ]
+ },
+ {
+  "id": "enorme",
+  "es": "enorme",
+  "de": [
+   "riesig"
+  ],
+  "wt": "Adj",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es un monumento enorme.",
+   "Es ist ein riesiges Denkmal."
+  ]
+ },
+ {
+  "id": "torre",
+  "es": "la torre",
+  "de": [
+   "der Turm"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Subimos a la torre.",
+   "Wir stiegen auf den Turm."
+  ]
+ },
+ {
+  "id": "petardo",
+  "es": "el petardo",
+  "de": [
+   "der Knallkörper"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   37
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Los petardos hacen mucho ruido.",
+   "Die Knallkörper machen viel Lärm."
+  ]
+ },
+ {
+  "id": "texto",
+  "es": "el texto",
+  "de": [
+   "der Text"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Leo el texto otra vez.",
+   "Ich lese den Text noch einmal."
+  ]
+ },
+ {
+  "id": "carril",
+  "es": "el carril",
+  "de": [
+   "die Spur",
+   "der Fahrstreifen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K12",
+  "scen": [
+   38
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El carril está cerrado.",
+   "Die Spur ist gesperrt."
+  ]
  }
 ]

@@ -30,6 +30,10 @@ class PlacementOut(Schema):
     start: str | None
 
 
+class TapIn(Schema):
+    form: str = Field(min_length=1, max_length=40)
+
+
 class AnswerIn(Schema):
     index: int
     answer: dict = {}

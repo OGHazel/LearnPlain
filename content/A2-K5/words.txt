@@ -167,3 +167,9 @@ pronto | bald, früh | Adv | 14 | Llegamos pronto. | Wir kamen früh an.
 enseguida | sofort | Adv | 14 | Salgo enseguida. | Ich gehe sofort los.
 justo | genau, gerade | Adv | 14 | Llegué justo a tiempo. | Ich kam gerade rechtzeitig an. | id=justo_adv
 a tiempo | rechtzeitig | Ch | 14 | Llegué a tiempo. | Ich kam rechtzeitig an. | id=a_tiempo
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+el norte | der Norden | N | 23 | En el norte llueve mucho. | Im Norden regnet es viel. | t
+la región | die Region | N | 23 | Es una región muy bonita. | Es ist eine sehr schöne Region. | t
+la cafetería | das Café | N | 14 | Te espero en la cafetería. | Ich warte im Café auf dich. | t
+sacar | herausholen ; machen (Fotos) | V | 19 | Saqué muchas fotos en el viaje. | Ich habe auf der Reise viele Fotos gemacht. | t
+haber | haben (Hilfsverb) ; geben (es gibt) | V | 14 | Hubo una fiesta en la playa. | Es gab eine Party am Strand. | t

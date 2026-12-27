@@ -1,0 +1,55 @@
+"""Wörter, die beim Üben nebenbei auftauchen: angetippte kommen als schwache Wörter ins Vokabelheft, selbst
+geschriebene als geübte. So steht dort alles, womit jemand gearbeitet hat, nicht nur die Wörter der Lektionen."""
+
+from django.db import transaction
+
+from apps.content.services import catalog
+
+from ..models import ReviewState
+from . import clock, reviews
+
+SEEN_DAYS = 3  # richtig geschrieben: nächste Wiederholung frühestens in drei Tagen
+PER_ANSWER = 8  # ein langer Aufsatz füllt das Heft nicht auf einmal
+
+
+def _cards(user, wid: str):
+    return ReviewState.objects.filter(user=user, item_kind="word", item_id=wid)
+
+
+@transaction.atomic
+def tap(user, form: str) -> dict:
+    """Angetippt heißt nachgeschlagen. Neu: schwaches Wort, ab morgen in der Wiederholung. Schon im Heft: der
+    Lernstand bleibt, die nächste Wiederholung rückt aber vor, meist auf morgen (oft wird nur zum Anhören getippt)."""
+    wid = catalog.word_id(form)
+    if wid is None:
+        return {"word": None, "new": False}
+    cards = _cards(user, wid)
+    new = not cards.exists()
+    if new:
+        reviews.add_new(user, "word", wid, reviews.RECOGNIZE, clock.day_offset(reviews.free_day(user, 1)))
+        reviews.add_new(user, "word", wid, reviews.PRODUCE, clock.day_offset(reviews.free_day(user, 2)))
+    else:
+        due = clock.day_offset(reviews.free_day(user, 1))
+        cards.filter(due__gt=due).update(due=due)
+    return {"word": {"id": wid, "es": catalog.words()[wid]["es"]}, "new": new}
+
+
+def practiced(user, text: str, skip=()) -> int:
+    """Selbst richtig geschriebene Wörter, die noch nicht im Heft stehen, als geübt anlegen."""
+    ids = [i for i in catalog.word_ids(text) if i not in skip]
+    known = set(
+        ReviewState.objects.filter(user=user, item_kind="word", item_id__in=ids).values_list("item_id", flat=True)
+    )
+    n = 0
+    for wid in [i for i in ids if i not in known][:PER_ANSWER]:
+        due = clock.day_offset(reviews.free_day(user, SEEN_DAYS))
+        for skill in (reviews.RECOGNIZE, reviews.PRODUCE):
+            ReviewState.objects.get_or_create(
+                user=user,
+                item_kind="word",
+                item_id=wid,
+                skill=skill,
+                defaults={"due": due, "interval": SEEN_DAYS, "reps": 1, "last_grade": 2},
+            )
+        n += 1
+    return n

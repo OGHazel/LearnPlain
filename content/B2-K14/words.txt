@@ -450,3 +450,16 @@ sospechoso | verdächtig | Adj | 48 | Es muy sospechoso. | Das ist sehr verdäch
 tenso | angespannt | Adj | 42 | El ambiente está tenso. | Die Stimmung ist angespannt. | f=tensa
 terco | stur | Adj | 42 | Eres muy terco. | Du bist sehr stur. | f=terca
 torpe | ungeschickt | Adj | 42 | Soy muy torpe. | Ich bin sehr ungeschickt. | fm=torpes
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+breve | kurz | Adj | 43 | Fue una entrevista breve. | Es war ein kurzes Gespräch. | t
+la claridad | die Klarheit | N | 42 | Habla con claridad. | Er spricht klar und deutlich. | t
+el ejemplo | das Beispiel | N | 43 | Dame un ejemplo. | Gib mir ein Beispiel. | t
+alzar | heben ; erheben | V | 42 | No hace falta alzar la voz. | Man muss nicht laut werden. | t
+dinámico | dynamisch | Adj | 43 | Buscan un equipo dinámico. | Sie suchen ein dynamisches Team. | t
+proactivo | aus eigenem Antrieb | Adj | 43 | Soy una persona proactiva. | Ich werde von selbst aktiv. | t
+la impresión | der Eindruck ; der Ausdruck | N | 43 | Causó buena impresión. | Er machte einen guten Eindruck. | t
+la cortesía | die Höflichkeit | N | 48 | Lo hizo por cortesía. | Er tat es aus Höflichkeit. | t
+realista | realistisch | Adj | 43 | Tengo objetivos realistas. | Ich habe realistische Ziele. | t
+las matemáticas | die Mathematik | N | 44 | Las matemáticas le cuestan. | Mathematik fällt ihm schwer. | g=f | t
+la explicación | die Erklärung | N | 48 | Quiero una explicación. | Ich möchte eine Erklärung. | t
+personalizado | individuell angepasst | Adj | 43 | Escribe una carta personalizada. | Schreib ein persönliches Anschreiben. | t

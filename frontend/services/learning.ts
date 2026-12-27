@@ -1,4 +1,4 @@
-import type { AnswerResult, LookupResult, Simulation, SpeedResult, SpeedRound, ScenarioDetail, ScenarioSummary, SessionKind, LearnSessionData, LessonStatus, PlacementMode, PlacementNext, PlacementResult, Today, VocabEntry, WordCard } from "@/models";
+import type { AnswerResult, LookupResult, Simulation, SpeedResult, SpeedRound, TapResult, WordDetail, ScenarioDetail, ScenarioSummary, SessionKind, LearnSessionData, LessonStatus, PlacementMode, PlacementNext, PlacementResult, Today, VocabEntry, WordCard } from "@/models";
 import { request } from "./http";
 import { tempo } from "./tempo";
 
@@ -133,4 +133,6 @@ function speakBrowser(text: string, wait: boolean): Promise<void> {
 }
 
 // Wort antippen
+export const tapWord = (form: string) => request<TapResult>("/learning/taps", { method: "POST", body: { form } });
+export const wordCard = (id: string) => request<WordDetail>(`/learning/vocab/${encodeURIComponent(id)}`);
 export const lookup = (form: string) => request<LookupResult>(`/content/lookup?form=${encodeURIComponent(form)}`);

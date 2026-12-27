@@ -109,7 +109,7 @@ def test_build_forms_contains_conjugations():
         check=True,
     ).stdout
     forms = json.loads(out)
-    assert "tengo" in forms["tener"] and "mesas" in forms["mesa"]
+    assert "tengo" in forms["tener"]["flat"] and "mesas" in forms["mesa"]["flat"]
 
 
 @pytest.mark.parametrize("q,wid", [("tengo", "tener"), ("mesas", "mesa"), ("Mesa", "mesa"), ("hablamos", "hablar")])

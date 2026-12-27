@@ -3359,5 +3359,106 @@
    "Llegué a tiempo.",
    "Ich kam rechtzeitig an."
   ]
+ },
+ {
+  "id": "norte",
+  "es": "el norte",
+  "de": [
+   "der Norden"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "En el norte llueve mucho.",
+   "Im Norden regnet es viel."
+  ]
+ },
+ {
+  "id": "region",
+  "es": "la región",
+  "de": [
+   "die Region"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las regiones",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   23
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una región muy bonita.",
+   "Es ist eine sehr schöne Region."
+  ]
+ },
+ {
+  "id": "cafeteria",
+  "es": "la cafetería",
+  "de": [
+   "das Café"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Te espero en la cafetería.",
+   "Ich warte im Café auf dich."
+  ]
+ },
+ {
+  "id": "sacar",
+  "es": "sacar",
+  "de": [
+   "herausholen",
+   "machen (Fotos)"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   19
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Saqué muchas fotos en el viaje.",
+   "Ich habe auf der Reise viele Fotos gemacht."
+  ]
+ },
+ {
+  "id": "haber",
+  "es": "haber",
+  "de": [
+   "haben (Hilfsverb)",
+   "geben (es gibt)"
+  ],
+  "wt": "V",
+  "lvl": "A2",
+  "cl": "A2-K5",
+  "scen": [
+   14
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hubo una fiesta en la playa.",
+   "Es gab eine Party am Strand."
+  ]
  }
 ]

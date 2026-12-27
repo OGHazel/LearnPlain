@@ -1,9 +1,13 @@
 """Lernstände lesen und schreiben. Andere Module nutzen nur diese Funktionen."""
 
+from collections import Counter
+from datetime import timedelta
+
 from django.db.models import Max
 from django.utils import timezone
 
 from ..models import ReviewState
+from . import clock
 from .srs import MASTERED_DAYS, schedule
 
 
@@ -34,6 +38,20 @@ def add_new(user, item_kind: str, item_id: str, skill: str, due) -> bool:
         user=user, item_kind=item_kind, item_id=item_id, skill=skill, defaults={"due": due}
     )
     return created
+
+
+DAY_LOAD = 12  # so viele Karten je Tag, bevor Zusatzwörter auf den nächsten Tag rutschen
+
+
+def free_day(user, first: int) -> int:
+    """Erster Tag ab heute + first, an dem noch Platz ist: Viele angetippte Wörter sollen keine Lawine auslösen
+    (ab MAX_DUE_FOR_NEW fälligen Karten gäbe es keinen neuen Stoff)."""
+    dues = ReviewState.objects.filter(user=user, due__gte=clock.day_offset(first)).values_list("due", flat=True)
+    load = Counter(clock.local_date(d) for d in dues)
+    day = first
+    while load[clock.today() + timedelta(days=day)] >= DAY_LOAD:
+        day += 1
+    return day
 
 
 def due_ids(user, item_kind: str, candidates=None, limit: int = 50) -> list[str]:

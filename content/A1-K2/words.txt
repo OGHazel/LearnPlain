@@ -158,3 +158,5 @@ cada día | jeden Tag | Ch | 10 | Trabajo cada día. | Ich arbeite jeden Tag.
 por la mañana | morgens | Ch | 10 | Trabajo por la mañana. | Ich arbeite morgens. | id=por_la_manana
 por la tarde | nachmittags | Ch | 10 | Descanso por la tarde. | Ich ruhe mich nachmittags aus.
 por la noche | abends, nachts | Ch | 10 | Ceno por la noche. | Ich esse abends zu Abend.
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+la nevera | der Kühlschrank | N | 4 | El agua está en la nevera. | Das Wasser ist im Kühlschrank. | t

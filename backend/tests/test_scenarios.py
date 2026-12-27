@@ -102,16 +102,18 @@ def test_list_shows_progress_and_word_readiness(client, user):
         [x["level"] for x in lst], key=["A1", "A2", "B1", "B2", "C1"].index
     )
     cafe = next(x for x in lst if x["id"] == CAFE)
-    n = len(catalog.scenario(CAFE)["units"][0]["words"])
+    unit = catalog.scenario(CAFE)["units"][0]  # Aufgabe 14: gezählt wird alles, was vorkommt, nicht nur die Liste
+    key, n = len(unit["words"]), len(unit["words"]) + len(unit["more"])
     assert (
         cafe["unit"] == 0
         and cafe["done"] is False
         and cafe["units"] == ["Wörter", "Sprachmittel", "Rollenspiel", "Generalprobe – ohne Hilfen", "Lesen"]
     )
-    assert cafe["words"] == {"ok": 0, "prac": 0, "miss": n, "total": n}
+    assert cafe["words"] == {"ok": 0, "prac": 0, "miss": n, "total": n, "key_miss": key}
     vocab.add_words(user, catalog.scenario(CAFE)["units"][0]["words"][:3])
     cafe = client.get(f"/api/learning/scenarios/{CAFE}").json()
-    assert cafe["words"]["prac"] == 3 and cafe["words"]["miss"] == n - 3 and len(cafe["missing"]) == n - 3
+    assert cafe["words"]["prac"] == 3 and cafe["words"]["miss"] == n - 3 and len(cafe["missing"]) == key - 3
+    assert cafe["words"]["key_miss"] == key - 3 and len(cafe["missing_more"]) == n - key
     assert all(m["es"] for m in cafe["missing"])
 
 

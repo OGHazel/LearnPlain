@@ -145,7 +145,7 @@ def clitic_ok(t):
     """Imperativ/Infinitiv/Gerundium mit angehängten Pronomen (llámame, dámelo, verlo) gilt als bekannt, wenn der Stamm bekannt ist."""
     for _ in range(2):
         for c in sorted(CLIT, key=len, reverse=True):
-            if t.endswith(c) and len(t) > len(c) + 2:
+            if t.endswith(c) and len(t) > len(c) + 1:
                 b = t[: -len(c)]
                 if b in known or strip_acc(b) in known_na:
                     return True
@@ -332,11 +332,6 @@ for c in clusters:
                 form_owner.setdefault(f_, set()).add(w["id"])
     for fs in new_forms.values():
         known |= fs
-    known_na |= {strip_acc(x) for x in known}
-    fa = load(os.path.join(folder, "forms_add.json")) or {}  # zusätzliche Formen bekannter Verben (id -> Liste)
-    for _id, lst in fa.items():
-        for x in lst:
-            known |= set(tokens(x))
     known_na |= {strip_acc(x) for x in known}
     # Beispielsätze: unbekannte Wörter (Namen aus texts.json ausgenommen)
     names = {n.lower() for n in (texts or {}).get("names", [])}

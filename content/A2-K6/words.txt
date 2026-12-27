@@ -201,3 +201,6 @@ embarazada | schwanger | Adj | 15 | Mi hermana está embarazada. | Meine Schwest
 constipado | erkältet | Adj | 15 | Estoy constipado. | Ich bin erkältet. | f=constipada | ff=Nicht „verstopft“: constipado = erkältet.
 el mantel | die Tischdecke | N | 21 | El mantel está en la mesa. | Die Tischdecke liegt auf dem Tisch. | pl=los manteles | ff=Nicht „Mantel“: el mantel = Tischdecke. Der Mantel heißt el abrigo.
 la tapa | das Häppchen, der Deckel | N | 13 | Pedimos unas tapas. | Wir bestellen ein paar Häppchen. | ff=Nicht „Tapete“: la tapa = Häppchen oder Deckel.
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+el gazpacho | die kalte Tomatensuppe | N | 13,21 | El gazpacho lleva tomate. | In den Gazpacho kommen Tomaten. | t
+la ingeniería | das Ingenieurwesen | N | 24 | Estudio ingeniería. | Ich studiere Ingenieurwesen. | t
