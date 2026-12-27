@@ -40,7 +40,7 @@ export type PlacementMode = "quick" | "open";
 export type PlacementResult = { start: string | null; recognized: string[] };
 
 export type LessonRef = { id: string; title: string; emoji: string };
-export type Plan = { kind: "lesson" | "consolidate" | "review" | "check" | "entry"; label: string; due: number; new_words: number; chapters: Chapter[]; lesson: LessonRef | null };
+export type Plan = { kind: "lesson" | "consolidate" | "review" | "check" | "entry"; label: string; due: number; due_words: number; more_words: number; new_words: number; chapters: Chapter[]; lesson: LessonRef | null };
 export type WeekDay = { date: string; learned: boolean; today: boolean };
 export type Today =
   | { needs_placement: true }
@@ -54,7 +54,7 @@ export type ScenarioSummary = { id: string; title: string; emoji: string; level:
 export type MissingWord = { id: string; es: string; de: string };
 export type ScenarioDetail = ScenarioSummary & { missing: MissingWord[]; missing_more: MissingWord[] };
 export type CurrentScenario = { id: string; title: string; emoji: string; unit: number; units: number; next: string };
-export type SessionKind = "daily" | "scenario" | "prep" | "repair" | "pick";
+export type SessionKind = "daily" | "scenario" | "prep" | "repair" | "pick" | "words";
 
 // Fortschrittsseite
 export type Merk = { f?: string; b?: string } | string | null;
@@ -82,7 +82,7 @@ export type WordCard = { id: string; es: string; de: string[]; wt: string; emoji
 export type Help = { first: string; len: number };
 export type TaskItem = Record<string, any>;
 export type LearnTask = { ch: Chapter; type: string; item: TaskItem; test?: boolean; info?: string; again?: boolean; repeat?: boolean };
-export type LearnSessionData = { id: number; kind: Plan["kind"] | "scenario" | "prep" | "repair" | "pick"; pos: number;
+export type LearnSessionData = { id: number; kind: Plan["kind"] | "scenario" | "prep" | "repair" | "pick" | "words"; pos: number;
   repair?: { code: string; label: string } | null;
   scenario: { id: string; title: string; unit?: number; units?: number } | null; finished: boolean; lesson: LessonRef | null; chapters: Chapter[]; tasks: LearnTask[] };
 
@@ -94,7 +94,7 @@ export type Feedback = { exact?: string; why?: string; hint?: string; rule?: str
   // Sprechen: Punkte, Wörter mit Ampel, Laut-Hinweise des Aussprache-Dienstes; Gehörtes
   score?: number; words?: { w: string; score: number; status: "g" | "y" | "r" }[];
   issues?: { id: string; word: string; g: string; exp: string; got: string }[]; heard?: string | null; unsure?: boolean };
-export type SessionResult = { pct: number; new_cards: number; can: string | null; consolidate: boolean; due_tomorrow: number;
+export type SessionResult = { pct: number; new_cards: number; can: string | null; consolidate: boolean; due_tomorrow: number; words_left?: number;
   check: { passed: boolean; pct: number; goal: number } | null;
   entry?: { lesson: string; passed: boolean; right: number; total: number };
   scenario?: { id: string; unit: number; units: number; done: boolean }; top_error: { code: string; label: string; count: number } | null };
@@ -104,6 +104,9 @@ export type AnswerResult = { ok: boolean | null; done: boolean; feedback: Feedba
 
 export type Memory = { interval: number; reps: number; due: string } | null;
 export type VocabEntry = { id: string; es: string; de: string[]; wt: string; emoji: string; recognize: Memory; produce: Memory };
+// Wortgarten: Wörter je Stufe (🌱🌿🌳🌲), heute fällige, Anteil der Tagessitzung, Rundengröße, Pflege pro Tag
+export type Garden = { stages: number[]; total: number; due: number; daily: number; round: number; per_day: number };
+export const words = (n: number) => `${n} ${n === 1 ? "Wort" : "Wörter"}`;
 export const WT_NAMES: Record<string, string> = { N: "Nomen", V: "Verb", Adj: "Adjektiv", Adv: "Adverb", Chunk: "Wendung", "Präp": "Präposition", Konj: "Konjunktion", Pron: "Pronomen", Num: "Zahl", FW: "Fragewort", Interj: "Ausruf" };
 export const ERROR_CODES: Record<string, string> = { GEN: "Genus und Artikel", KON: "Adjektiv-Anpassung", PER: "Verbendung / Person", TEM: "Zeitform", MOD: "Modus", SE: "ser oder estar", PP: "por oder para", PRE: "Präpositionen", PRO: "Pronomen", ORD: "Wortstellung", LEX: "Wortschatz", REG: "Register", ORT: "Akzente und Schreibung" };
 

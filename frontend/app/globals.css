@@ -188,3 +188,10 @@ input:focus, textarea:focus { outline:none; border-color:var(--accent); }
 .forms tr + tr { border-top: 1px solid #eee; }
 .tapw-noted { display: block; margin-top: 6px; color: var(--muted); }
 
+
+/* Wortgarten */
+.garden-title { margin:0 0 8px; font-size:18px; }
+.garden { display:grid; grid-template-columns:repeat(4,1fr); gap:6px; text-align:center; }
+.garden > div { display:flex; flex-direction:column; align-items:center; }
+.garden > div > span:first-child { font-size:26px; }
+.garden b { font-size:20px; }

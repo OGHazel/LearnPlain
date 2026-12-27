@@ -11,10 +11,11 @@ from apps.content.services import catalog
 
 from ..models import LessonState
 from . import clock, reviews, tasks, vocab
+from .garden import DAILY_WORDS, WORD_ROUND, due_words
 
 MAX_RULE_CARDS = 15
-MAX_WARM = 28
 NEW_WORDS = 8
+SPOKEN = 2  # davon laut gesagt, wenn das Mikrofon an ist
 
 
 def shuffled(q: dict, options="o", right="a") -> dict:
@@ -41,11 +42,19 @@ def done_lessons(user) -> list[dict]:
     return [L for L in catalog.lessons() if L["id"] in ids]
 
 
-def warm_tasks(user, rng) -> list[dict]:
-    until = clock.day_offset(1)
-    due = list(reviews.due_until(user, until).order_by("due"))
+def due_rules(user) -> list:
+    return list(reviews.due_until(user, clock.day_offset(1)).filter(item_kind="rule").order_by("due")[:MAX_RULE_CARDS])
+
+
+def _word_card(st) -> dict | None:
+    w = vocab.task_item(st.item_id)
+    return _t("warm", "vflip" if st.skill == reviews.RECOGNIZE else "vtype", w, review=True) if w else None
+
+
+def warm_tasks(user, rng, words: int = DAILY_WORDS) -> list[dict]:
+    """Aufwärmen: fällige Regelkarten und höchstens `words` Wörter (der Rest wartet im Wörterbuch)."""
     out = []
-    for st in [s for s in due if s.item_kind == "rule"][:MAX_RULE_CARDS]:
+    for st in due_rules(user):
         it = tasks.card_item(st.item_id)
         if not it:
             continue
@@ -53,16 +62,17 @@ def warm_tasks(user, rng) -> list[dict]:
             p, a = it["vars"][st.reps % len(it["vars"])]
             it = {**{k: v for k, v in it.items() if k != "vars"}, "p": p, "a": [a], "accent": a}
         out.append(_t("warm", "review", it, lk=st.item_id.split(":")[0]))
-    words = []
-    for st in [s for s in due if s.item_kind == "word"]:
-        w = vocab.task_item(st.item_id)
-        if w:
-            words.append(_t("warm", "vflip" if st.skill == reviews.RECOGNIZE else "vtype", w, review=True))
-    rng.shuffle(words)
-    out += words[: max(0, MAX_WARM - len(out))]
+    out += [t for st in due_words(user, words) if (t := _word_card(st))]
     syn = vocab.syn_candidates(user)
     if syn:
         out.append(_t("warm", "vsyn", vocab.syn_item(rng.choice(syn))))
+    rng.shuffle(out)
+    return out
+
+
+def word_round(user, rng) -> list[dict]:
+    """Übungsrunde aus dem Wörterbuch: die nächsten fälligen Wörter."""
+    out = [t for st in due_words(user, WORD_ROUND) if (t := _word_card(st))]
     rng.shuffle(out)
     return out
 
@@ -139,16 +149,20 @@ def speaking_tasks(user, lesson: dict | None, rng, speak: bool) -> tuple[list[di
     pairs.sort(key=lambda p: p["s"] not in weak)
     for p in pairs[:1]:
         practice.append(_t("practice", "pair", {**p, "target": rng.choice(["a", "b"])}))
-    known = sorted(vocab.known_ids(user))
+    # zwei Wörter laut statt getippt: die nächsten fälligen nach denen des Aufwärmens, sonst irgendwelche bekannten
+    due = [st.item_id for st in due_words(user, DAILY_WORDS)]
+    known = sorted(vocab.known_ids(user) - set(due))
     rng.shuffle(known)
-    warm = [_t("warm", "vsay", w) for w in (vocab.task_item(i) for i in known[:2]) if w]
+    say = (due[DAILY_WORDS - SPOKEN :] + known)[:SPOKEN]
+    warm = [_t("warm", "vsay", w) for w in (vocab.task_item(i) for i in say) if w]
     return warm, practice
 
 
 def build(user, plan: dict, speak: bool = False) -> list[dict]:
     rng = random.Random(f"{user.id}:{clock.today()}:{plan['kind']}")
-    out = warm_tasks(user, rng) if "warm" in plan["chapters"] else []
     kind = plan["kind"]
+    spoken = SPOKEN if speak and kind in ("lesson", "consolidate", "review") else 0
+    out = warm_tasks(user, rng, DAILY_WORDS - spoken) if "warm" in plan["chapters"] else []
     lesson = (
         (catalog.check if kind == "check" else catalog.lesson)(plan["lesson"]["id"]) if plan.get("lesson") else None
     )

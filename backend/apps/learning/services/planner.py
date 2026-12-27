@@ -6,7 +6,7 @@ from typing import Any
 from apps.content.services import catalog
 
 from ..models import DayLog, LearnerProfile, LessonState
-from . import clock, reviews, scenarios, vocab
+from . import clock, garden, scenarios, vocab
 
 MAX_DUE_FOR_NEW = 45  # mehr fällige Karten: heute kein neuer Stoff …
 MAX_DAYS_WITHOUT_NEW = 3  # … außer die letzte neue Lektion ist so lange her: dann trotzdem Neues
@@ -55,13 +55,11 @@ def days_since_new(user, profile) -> int:
     return (clock.today() - last).days
 
 
-def due_today(user) -> int:
-    return reviews.due_until(user, clock.day_offset(1)).count()
-
-
 def plan(user, profile) -> dict[str, Any]:
     """Art der heutigen Sitzung mit Kapiteln; Grundlage für Anzeige und Sitzungsaufbau."""
-    due = due_today(user)
+    rules, words = garden.daily_load(user)
+    today_words = min(words, garden.DAILY_WORDS)
+    due = rules + today_words
     nxt = next_lesson(user)
     kind: str = "review"
     lesson: dict | None = None
@@ -96,6 +94,8 @@ def plan(user, profile) -> dict[str, Any]:
         "kind": kind,
         "label": label.strip(),
         "due": due,
+        "due_words": today_words,
+        "more_words": words - today_words,  # warten im Wörterbuch
         "new_words": new_words,
         "chapters": (["warm"] if due and kind != "entry" else []) + CHAPTERS[kind],
         "lesson": {"id": lesson["id"], "title": lesson["title"], "emoji": lesson.get("emoji", "")} if lesson else None,
@@ -125,6 +125,6 @@ def today(user) -> dict:
         "done": DayLog.objects.filter(user=user, day=t).exists(),
         "week": week(user),
         "plan": plan(user, profile),
-        "due_tomorrow": reviews.due_until(user, clock.day_offset(2)).count(),
+        "due_tomorrow": garden.due_tomorrow(user),
         "scenario": scenarios.current(user),
     }

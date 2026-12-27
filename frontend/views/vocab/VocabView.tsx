@@ -4,6 +4,7 @@ import { memoryIcon, useVocab } from "@/controllers/useVocab";
 import { WT_NAMES } from "@/models";
 import { Art } from "@/views/layout/Rich";
 import TabBar from "@/views/layout/TabBar";
+import GardenCard from "@/views/vocab/GardenCard";
 import WordCard from "@/views/vocab/WordCard";
 import { Failed, Loading } from "@/views/layout/Status";
 
@@ -15,6 +16,7 @@ export default function VocabView() {
     <>
       <main>
         <h1>Wörter</h1>
+        {v.garden && !v.q && <GardenCard g={v.garden} />}
         <input type="search" placeholder="Suchen – auch „tengo“ oder „mesas“" aria-label="Wörter suchen" lang="es"
           value={v.q} onChange={e => v.setQ(e.target.value)} />
         <div className="seg" style={{ marginTop: 10 }} role="group" aria-label="Wortart">

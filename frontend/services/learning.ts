@@ -1,4 +1,4 @@
-import type { AnswerResult, LookupResult, Simulation, SpeedResult, SpeedRound, TapResult, WordDetail, ScenarioDetail, ScenarioSummary, SessionKind, LearnSessionData, LessonStatus, PlacementMode, PlacementNext, PlacementResult, Today, VocabEntry, WordCard } from "@/models";
+import type { AnswerResult, Garden, LookupResult, Simulation, SpeedResult, SpeedRound, TapResult, WordDetail, ScenarioDetail, ScenarioSummary, SessionKind, LearnSessionData, LessonStatus, PlacementMode, PlacementNext, PlacementResult, Today, VocabEntry, WordCard } from "@/models";
 import { request } from "./http";
 import { tempo } from "./tempo";
 
@@ -30,6 +30,7 @@ export function vocab(params: { wt?: string; q?: string }) {
   const qs = new URLSearchParams(Object.entries(params).filter(([, v]) => v) as [string, string][]).toString();
   return request<VocabEntry[]>(`/learning/vocab${qs ? `?${qs}` : ""}`);
 }
+export const garden = () => request<Garden>("/learning/garden");
 export const searchWords = (q: string) => request<WordCard[]>(`/content/words?q=${encodeURIComponent(q)}`);
 
 // Vorlesen: vorgerenderte Datei, sonst spanische Browserstimme. Bringt die Aufgabe keine Clip-Adresse mit,

@@ -81,7 +81,11 @@ def test_cards_due_later_today_count_but_tomorrow_not(client, placed):
         user=placed, item_kind="word", item_id="mesa", skill="produce", due=clock.start_of(MONDAY) + timedelta(hours=23)
     )
     ReviewState.objects.create(
-        user=placed, item_kind="word", item_id="mesa", skill="recognize", due=clock.start_of(MONDAY + timedelta(days=1))
+        user=placed,
+        item_kind="word",
+        item_id="libro",
+        skill="recognize",
+        due=clock.start_of(MONDAY + timedelta(days=1)),
     )
     t = today(client)
     assert t["plan"]["due"] == 1 and t["due_tomorrow"] == 2

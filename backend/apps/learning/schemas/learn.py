@@ -40,7 +40,7 @@ class AnswerIn(Schema):
 
 
 class StartIn(Schema):
-    kind: Literal["daily", "scenario", "prep", "repair", "pick"] = "daily"
+    kind: Literal["daily", "scenario", "prep", "repair", "pick", "words"] = "daily"
     lesson: str = Field(default="", max_length=16)  # pick: selbst gewählte offene Lektion
     scenario: str = Field(default="", max_length=24)
     code: str = Field(default="", max_length=8)

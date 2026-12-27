@@ -13,4 +13,6 @@ Neu mit Aufgabe 14:
 - Formenverzeichnis neu: über 1.000 erfundene Formen entfernt, jedes Wort aus Texten und Aufgaben steht im Wörterbuch
 - Angetippte Wörter kommen als schwache Wörter ins Vokabelheft, selbst richtig geschriebene als geübte
 - Szenarien zählen alle Wörter, die wirklich vorkommen
+- Wortgarten: Die Tagessitzung nimmt höchstens 12 Wörter; alle empfohlenen stehen unter „Wörter“ und lassen sich dort
+  in Runden üben. Viele Wörter halten neue Lektionen nicht mehr auf
 - Versionsanzeige mit Datum des letzten Inhaltsimports

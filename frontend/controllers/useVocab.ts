@@ -1,7 +1,7 @@
 "use client";
 // Vokabelheft: eigene Wörter mit Gedächtnisstand, Filter nach Wortart, Suche auch nach Formen (tengo -> tener).
 import { useEffect, useState } from "react";
-import type { VocabEntry, WordDetail } from "@/models";
+import type { Garden, VocabEntry, WordDetail } from "@/models";
 import * as learning from "@/services/learning";
 
 export function memoryIcon(m: VocabEntry["recognize"]) {
@@ -15,6 +15,8 @@ export function useVocab() {
   const [q, setQ] = useState("");
   const [error, setError] = useState("");
   const [card, setCard] = useState<WordDetail | null>(null);
+  const [garden, setGarden] = useState<Garden | null>(null);
+  useEffect(() => { learning.garden().then(setGarden).catch(e => setError(e.message)); }, []);
   async function open(id: string) {
     setError("");
     try { setCard(await learning.wordCard(id)); } catch (e: any) { setError(e.message); }
@@ -27,5 +29,5 @@ export function useVocab() {
     }, query ? 250 : 0);
     return () => clearTimeout(t);
   }, [wt, q]);
-  return { items, wt, setWt, q, setQ, error, speak: learning.speak, card, open, close: () => setCard(null) };
+  return { garden, items, wt, setWt, q, setQ, error, speak: learning.speak, card, open, close: () => setCard(null) };
 }
