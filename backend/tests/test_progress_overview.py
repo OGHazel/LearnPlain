@@ -8,7 +8,7 @@ from django.contrib.auth import get_user_model
 
 from apps.content.services import catalog
 from apps.learning.models import DayLog, ErrorLog, LearnerProfile, LearnSession, LessonState, ReviewState, ScenarioState
-from apps.learning.services import clock, reviews, speed
+from apps.learning.services import clock, reviews, scenarios, speed
 
 from .conftest import post
 from .test_session import solve
@@ -302,8 +302,17 @@ def test_learn_a_done_lesson_again(client, user):
     assert rule_cards(user, "L01").count() == len(catalog.lesson("L01")["srs"])
     assert LessonState.objects.get(user=user, lesson_id="L01").day == before  # zählt nicht als Neustoff
     assert result["can"] is None
+
+
+def test_learning_again_keeps_known_words_known(client, user):
+    """Regression (Review): Nochmal gelernt galt eine eingestufte Lektion als „gelernt“, und alle ihre Wörter ohne
+    Karte fehlten plötzlich in den Szenarien."""
+    missing = lambda: {s["id"]: s["words"]["miss"] for s in scenarios.list_for(user)}  # noqa: E731
+    before = missing()
     play(client, "relearn", "L03")
-    assert LessonState.objects.get(user=user, lesson_id="L03").status == "learned"  # jetzt wirklich gelernt
+    after = missing()
+    assert all(after[k] <= before[k] for k in before)
+    assert LessonState.objects.get(user=user, lesson_id="L03").status == "skipped"
 
 
 @pytest.mark.parametrize("kind", ["rule", "relearn"])
