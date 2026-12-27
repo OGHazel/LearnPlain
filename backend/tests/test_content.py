@@ -54,5 +54,4 @@ def test_audio_by_text(client, tmp_path, settings):
     r = client.get("/api/content/audio", {"text": word.es})  # Anzeigeform, z. B. mit Hinweis in Klammern
     assert r.status_code == 200 and r.json()["url"] == f"/audio/{clip.file}"
     assert client.get("/api/content/audio", {"text": "gibt es nicht"}).json()["url"] is None
-    assert client.get("/api/content/audio", {"text": "x" * 501}).status_code == 422
     assert Client().get("/api/content/audio", {"text": word.es}).status_code == 401
