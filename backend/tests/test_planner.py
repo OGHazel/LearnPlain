@@ -77,7 +77,8 @@ def test_skipped_lessons_are_not_planned(client, placed):
 def test_too_many_due_cards_only_review(client, placed):
     make_due(placed, 46)
     p = today(client)["plan"]
-    assert p["kind"] == "review" and p["chapters"] == ["warm", "practice", "apply"] and p["due"] == 46
+    assert p["kind"] == "review" and p["chapters"] == ["warm", "practice", "apply"]
+    assert p["due"] == 15  # 46 fällig, so viele Regelkarten nimmt die Sitzung (sperren tun alle 46)
 
 
 def test_cards_due_later_today_count_but_tomorrow_not(client, placed):

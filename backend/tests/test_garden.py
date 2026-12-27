@@ -240,3 +240,24 @@ def test_resumed_daily_session_skips_words_answered_in_a_round(client, user):
     s = post(client, "/api/learning/sessions").json()
     assert s["id"] == sid and warm_words(sid) == words[10:]
     assert {t["ch"] for t in s["tasks"]} >= {"neu", "practice", "apply"}  # die Lektion bleibt vollständig
+
+
+def test_all_pages_tell_the_same_numbers(client, user):
+    """Regression (Review): 30 fällige Wörter waren auf „Fortschritt“ 60; 40 Regelkarten wurden angekündigt, 15 kamen."""
+    plant(user, 30)
+    for k in range(40):
+        ReviewState.objects.create(
+            user=user, item_kind="rule", item_id=f"L01:{k}", skill="rule", due=clock.day_offset(0)
+        )
+    ReviewState.objects.create(user=user, item_kind="sentence", item_id="p1", due=clock.day_offset(0))  # nur Spiele
+    t = client.get("/api/learning/today").json()
+    assert t["plan"]["due"] == t["due_tomorrow"] == 15 + 12
+    assert garden(client)["due"] == 30
+    assert client.get("/api/progress/summary").json()["due"] == 30 + 40
+
+
+def test_progress_counts_due_cards_fresh_each_day(client, user, monkeypatch):
+    plant(user, 3, late=-1)
+    assert client.get("/api/progress/summary").json()["due"] == 0
+    monkeypatch.setattr(clock, "today", lambda: DAY + timedelta(days=1))
+    assert client.get("/api/progress/summary").json()["due"] == 3
