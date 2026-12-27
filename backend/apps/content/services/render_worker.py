@@ -11,12 +11,14 @@ _tts: Engine | None = None
 
 
 def render_file(tts: Engine, root: Path, h: str, text: str) -> Path:
-    """Ein Clip: WAV rendern, nach Opus wandeln. Gibt die fertige Datei zurück."""
+    """Ein Clip: WAV rendern, nach Opus wandeln. Gibt die fertige Datei zurück. Geschrieben wird unter einem
+    vorläufigen Namen: Stirbt der Prozess dabei, hält der nächste Lauf den Rest nicht für einen fertigen Clip."""
     sub = root / h[:2]
     sub.mkdir(exist_ok=True)
-    wav, opus = sub / f"{h}.wav", sub / f"{h}.opus"
+    wav, opus = sub / f"{h}.part.wav", sub / f"{h}.part.opus"
     tts.render(text, wav)
-    return opus if to_opus(wav, opus) else wav
+    part = opus if to_opus(wav, opus) else wav
+    return part.replace(sub / f"{h}{part.suffix}")
 
 
 def start(engine: str, voice: str, threads: int) -> None:

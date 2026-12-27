@@ -2,6 +2,8 @@
 
 import wave
 
+import pytest
+
 from apps.content.services import audio_renderer, tts
 
 
@@ -169,3 +171,28 @@ def test_clips_finished_before_an_abort_are_still_assigned(client, tmp_path, set
     except RuntimeError:
         pass
     assert AudioClip.objects.filter(hash__in=calls[:2]).count() == 2
+
+
+class HalfWrittenEngine(tts.Engine):
+    """Stirbt mitten im Schreiben, wie ein Prozess, dem der Speicher ausgeht."""
+
+    name = "halb"
+
+    def render(self, text, out_wav):
+        out_wav.write_bytes(b"RIFF" + b"\0" * 16)
+        raise KeyboardInterrupt
+
+
+def test_half_written_files_are_rendered_again(client, tmp_path, settings, monkeypatch):
+    # Changes after CR 15: abgeschnittene Dateien galten als fertig und landeten in der App
+    from apps.content.models import AudioClip
+
+    monkeypatch.setitem(tts.ENGINES, "dummy", HalfWrittenEngine)
+    with pytest.raises(KeyboardInterrupt):
+        audio_renderer.render(tmp_path, "dummy", only=("word",), limit=1)
+    assert not AudioClip.objects.exists()
+    monkeypatch.undo()
+    assert audio_renderer.render(tmp_path, "dummy", only=("word",), limit=1)["rendered"] == 1
+    files = [p for p in tmp_path.glob("*/*")]
+    assert len(files) == 1 and files[0].stat().st_size > 100  # auch kein Rest von vorher
+    assert set(AudioClip.objects.values_list("file", flat=True)) == {f"{files[0].parent.name}/{files[0].name}"}
