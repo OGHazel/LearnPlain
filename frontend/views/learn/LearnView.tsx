@@ -3,7 +3,7 @@
 import type { ComponentType } from "react";
 import { useLearnSession } from "@/controllers/useLearnSession";
 import { learnHref } from "@/controllers/useScenarios";
-import { CHAPTERS, ERROR_CODES } from "@/models";
+import { CHAPTERS, ERROR_CODES, words } from "@/models";
 import type { SessionKind } from "@/models";
 import { Failed, Loading } from "@/views/layout/Status";
 import ChoiceTask from "./ChoiceTask";
@@ -47,7 +47,7 @@ function RepeatSheet({ offer, decide, note }: RepeatProps) {
   );
 }
 
-const KINDS: SessionKind[] = ["daily", "scenario", "prep", "repair", "pick"];
+const KINDS: SessionKind[] = ["daily", "scenario", "prep", "repair", "pick", "words"];
 
 export default function LearnView({ art = "daily", scenario = "", code = "", lektion = "" }:
   { art?: string; scenario?: string; code?: string; lektion?: string }) {
@@ -87,6 +87,21 @@ export default function LearnView({ art = "daily", scenario = "", code = "", lek
       </main>
     );
   }
+  if (s.result && s.session.kind === "words") {
+    const r = s.result, left = r.words_left ?? 0;
+    return (
+      <main>
+        <div className="done-hero" aria-hidden>{left ? "💧" : "🌳"}</div>
+        <h1 className="center">{left ? "Runde geschafft!" : "Alles gegossen!"}</h1>
+        <p className="center muted">{r.pct} % richtig</p>
+        <p className="center">{left ? <>Heute noch empfohlen: <b>{words(left)}</b>. Du kannst jederzeit aufhören, sie laufen nicht weg.</>
+          : "Heute ist kein Wort mehr dran."}</p>
+        <RepeatSheet offer={s.offer} decide={s.decide} note={s.repeatNote} />
+        {left > 0 && <a className="primary" href="/lernen?art=words" style={{ textAlign: "center" }}>💧 Nächste Runde</a>}
+        <a className={left ? "secondary" : "primary"} href="/woerter" style={{ textAlign: "center" }}>Zu den Wörtern</a>
+      </main>
+    );
+  }
   if (s.result) {
     const r = s.result;
     return (
@@ -116,7 +131,7 @@ export default function LearnView({ art = "daily", scenario = "", code = "", lek
   return (
     <main>
       <div className="topbar">
-        <a className="x" href="/" aria-label="Pause – später weitermachen">✕</a>
+        <a className="x" href={session.kind === "words" ? "/woerter" : "/"} aria-label="Pause – später weitermachen">✕</a>
         <div className="dots">{session.chapters.map((c, k) => <span key={c} className={`dot ${c === nowCh ? "now" : k < idx ? "past" : ""}`}>
           {CHAPTERS[c].e}{c === nowCh ? ` ${CHAPTERS[c].n}` : ""}</span>)}</div>
       </div>

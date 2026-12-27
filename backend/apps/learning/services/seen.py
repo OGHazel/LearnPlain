@@ -1,5 +1,6 @@
 """Wörter, die beim Üben nebenbei auftauchen: angetippte kommen als schwache Wörter ins Vokabelheft, selbst
-geschriebene als geübte. So steht dort alles, womit jemand gearbeitet hat, nicht nur die Wörter der Lektionen."""
+geschriebene als geübte. So steht dort alles, womit jemand gearbeitet hat, nicht nur die Wörter der Lektionen.
+Wie viele es sind, spielt für die Tagessitzung keine Rolle: Sie nimmt höchstens DAILY_WORDS (siehe garden.py)."""
 
 from django.db import transaction
 
@@ -19,18 +20,17 @@ def _cards(user, wid: str):
 @transaction.atomic
 def tap(user, form: str) -> dict:
     """Angetippt heißt nachgeschlagen. Neu: schwaches Wort, ab morgen in der Wiederholung. Schon im Heft: der
-    Lernstand bleibt, die nächste Wiederholung rückt aber vor, meist auf morgen (oft wird nur zum Anhören getippt)."""
+    Lernstand bleibt, die nächste Wiederholung rückt aber auf morgen vor (oft wird nur zum Anhören getippt)."""
     wid = catalog.word_id(form)
     if wid is None:
         return {"word": None, "new": False}
     cards = _cards(user, wid)
     new = not cards.exists()
     if new:
-        reviews.add_new(user, "word", wid, reviews.RECOGNIZE, clock.day_offset(reviews.free_day(user, 1)))
-        reviews.add_new(user, "word", wid, reviews.PRODUCE, clock.day_offset(reviews.free_day(user, 2)))
+        reviews.add_new(user, "word", wid, reviews.RECOGNIZE, clock.day_offset(1))
+        reviews.add_new(user, "word", wid, reviews.PRODUCE, clock.day_offset(2))
     else:
-        due = clock.day_offset(reviews.free_day(user, 1))
-        cards.filter(due__gt=due).update(due=due)
+        cards.filter(due__gt=clock.day_offset(1)).update(due=clock.day_offset(1))
     return {"word": {"id": wid, "es": catalog.words()[wid]["es"]}, "new": new}
 
 
@@ -42,7 +42,7 @@ def practiced(user, text: str, skip=()) -> int:
     )
     n = 0
     for wid in [i for i in ids if i not in known][:PER_ANSWER]:
-        due = clock.day_offset(reviews.free_day(user, SEEN_DAYS))
+        due = clock.day_offset(SEEN_DAYS)
         for skill in (reviews.RECOGNIZE, reviews.PRODUCE):
             ReviewState.objects.get_or_create(
                 user=user,

@@ -1,7 +1,7 @@
 "use client";
 import { useSpeakingSwitch } from "@/controllers/useSpeaking";
 import { useToday } from "@/controllers/useToday";
-import { CHAPTERS } from "@/models";
+import { CHAPTERS, words } from "@/models";
 import TabBar from "@/views/layout/TabBar";
 import { Failed, Loading } from "@/views/layout/Status";
 
@@ -21,13 +21,15 @@ export default function TodayView() {
                 <div className="ring-inner"><div className="big">✅</div><div className="lbl" style={{ color: "#2e7d32" }}>Geschafft!</div></div>
               </div>
               <p>Für heute ist alles erledigt. ¡Muy bien!</p>
-              <p className="muted">Morgen fällig: {data.due_tomorrow} Karten</p>
+              <p className="muted">Morgen: {data.due_tomorrow} Wiederholungen</p>
+              {data.plan.due_words + data.plan.more_words > 0 && <p><a href="/woerter">💧 Noch Lust? {words(data.plan.due_words + data.plan.more_words)} im Wortgarten üben</a></p>}
             </> : <>
               <a className="ring" href="/lernen" aria-label="Heute lernen" style={{ background: "conic-gradient(#c0392b 100%, #e6e2da 0)" }}>
                 <div className="ring-inner"><div className="big">▶️</div><div className="lbl">Heute lernen</div><div className="muted small">ca. 15 Min</div></div>
               </a>
               <p><b>{data.plan.label}</b></p>
-              {data.plan.due > 0 && <p className="muted">{data.plan.due} Wiederholungen fällig</p>}
+              {data.plan.due > 0 && <p className="muted">{data.plan.due} Wiederholungen</p>}
+              {data.plan.more_words > 0 && <p className="small"><a href="/woerter">💧 {data.plan.more_words} {data.plan.more_words === 1 ? "weiteres Wort wartet" : "weitere Wörter warten"} im Wortgarten</a></p>}
               <div className="chapters-preview">
                 {data.plan.chapters.map(c => <div key={c}><span aria-hidden>{CHAPTERS[c].e}</span>{CHAPTERS[c].n}</div>)}
               </div>

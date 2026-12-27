@@ -13,7 +13,6 @@ from ..models import DayLog, LearnerProfile, LessonState
 from . import clock, insights, planner, reviews, session_builder, srs, vocab
 
 MAX_DAYS = 42
-REVIEWS_PER_DAY = session_builder.MAX_WARM  # so viele fällige Karten nimmt auch eine echte Sitzung
 
 
 class _Rollback(Exception):
@@ -27,10 +26,9 @@ class NotPlaced(Exception):
 def _review_day(user, day, rng) -> tuple[int, int]:
     """Fällige Karten beantworten: Trefferchance steigt mit dem Intervall (wie im Prototyp)."""
     now = clock.start_of(day) + timedelta(hours=12)
-    due = list(reviews.due_until(user, clock.start_of(day + timedelta(days=1))))
-    rng.shuffle(due)
+    due = session_builder.due_rules(user) + session_builder.due_words(user, session_builder.DAILY_WORDS)
     old = grown = 0
-    for st in due[:REVIEWS_PER_DAY]:
+    for st in due:  # so viel wie in einer echten Tagessitzung
         old += 1
         ok = rng.random() < 0.7 + 0.05 * min(st.interval, 6)
         before = st.interval

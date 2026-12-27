@@ -7,7 +7,7 @@ from django.contrib.auth import get_user_model
 
 from apps.content.services import catalog
 from apps.learning.models import LearnerProfile, LessonState, ReviewState
-from apps.learning.services import clock, planner, reviews, scenarios, seen, tasks
+from apps.learning.services import clock, scenarios, seen, tasks
 
 from .conftest import post
 from .test_session import answer, server_task, solve
@@ -95,17 +95,6 @@ def test_tap_input_is_checked(client, user):
     from django.test import Client
 
     assert Client().post(TAPS, "{}", content_type="application/json").status_code in (401, 403)
-
-
-def test_many_taps_do_not_block_new_lessons(client, user):
-    """60 angetippte Wörter an einem Tag verteilen sich; mehr als MAX_DUE_FOR_NEW fällige gäbe keinen Neustoff."""
-    for w in [w for w in catalog.words().values() if w["wt"] == "N"][:60]:
-        seen.tap(user, catalog.ARTICLE.sub("", w["es"]).split(" ")[0])
-    per_day: dict[date, int] = {}
-    for st in ReviewState.objects.filter(user=user):
-        d = clock.local_date(st.due)
-        per_day[d] = per_day.get(d, 0) + 1
-    assert max(per_day.values()) <= reviews.DAY_LOAD < planner.MAX_DUE_FOR_NEW
 
 
 def test_words_of_a_written_sentence_enter_the_notebook(client, user):

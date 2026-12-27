@@ -13,7 +13,7 @@ from django.utils import timezone
 from apps.content.services import catalog
 
 from ..models import Answer, DayLog, ErrorLog, LearnerProfile, LearnSession, LessonState, SoundStat
-from . import clock, planner, reviews, seen, scenarios, session_builder, tasks, vocab
+from . import clock, garden, planner, reviews, seen, scenarios, session_builder, tasks, vocab
 
 
 class NotPlaced(Exception):
@@ -29,7 +29,7 @@ class Conflict(Exception):
 
 
 DAILY = ("lesson", "consolidate", "review", "check")  # Tagessitzung: höchstens eine pro Tag
-EXTRA = ("entry", "scenario", "prep", "repair", "pick")  # zusätzlich möglich, zählen nicht als Tagessitzung
+EXTRA = ("entry", "scenario", "prep", "repair", "pick", "words")  # zusätzlich möglich, zählen nicht als Tagessitzung
 REPAIR_MIN = 3
 
 
@@ -145,6 +145,14 @@ def start(
         return LearnSession.objects.create(
             user=user, day=day, kind="repair", lesson_id=code, tasks=built, stats=_fresh_stats()
         )
+    if kind == "words":  # Übungsrunde aus dem Wörterbuch
+        open_ = LearnSession.objects.filter(user=user, finished_at__isnull=True, kind="words").order_by("-id").first()
+        if open_:
+            return open_
+        built = session_builder.word_round(user, random.Random(f"{user.id}:{timezone.now().timestamp()}"))
+        if not built:
+            raise Conflict("Heute sind alle Wörter gegossen.")
+        return LearnSession.objects.create(user=user, day=day, kind="words", tasks=built, stats=_fresh_stats())
     if kind != "daily":
         raise ValueError(f"Unbekannte Art: {kind}")
     # Tagessitzung oder Einstiegs-Check (beides startet über den Tagesplan) fortsetzen
@@ -304,7 +312,7 @@ def _finish_entry(user, s: LearnSession, profile: LearnerProfile, result: dict) 
     profile.save()
     result["entry"] = {"lesson": s.lesson_id, "passed": passed, "right": st["right"], "total": st["total"]}
     result["top_error"] = None
-    result["due_tomorrow"] = reviews.due_until(user, clock.day_offset(2)).count()
+    result["due_tomorrow"] = garden.due_tomorrow(user)
     return result
 
 
@@ -401,5 +409,7 @@ def finish(user, s: LearnSession) -> dict:
 
     top = max(st["errors"].items(), key=lambda kv: kv[1], default=None)
     result["top_error"] = {"code": top[0], "label": tasks.CODES.get(top[0], top[0]), "count": top[1]} if top else None
-    result["due_tomorrow"] = reviews.due_until(user, clock.day_offset(2)).count()
+    if s.kind == "words":
+        result["words_left"] = garden.count_due(user)
+    result["due_tomorrow"] = garden.due_tomorrow(user)
     return result

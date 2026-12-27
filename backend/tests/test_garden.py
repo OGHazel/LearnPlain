@@ -1,0 +1,148 @@
+"""Wortgarten: Die Tagessitzung nimmt höchstens zwölf Wörter, alle übrigen fälligen stehen im Wörterbuch bereit.
+Mehr Wörter heißt mehr Wiederholungen, und das zeigt die App ehrlich."""
+
+from datetime import date, timedelta
+
+import pytest
+from django.contrib.auth import get_user_model
+
+from apps.content.services import catalog
+from apps.learning.models import LearnerProfile, ReviewState
+from apps.learning.services import clock, planner, session_builder
+
+from .conftest import post
+from .test_session import answer, server_task
+
+DAY = date.today()
+
+
+@pytest.fixture
+def user(client):
+    u = get_user_model().objects.get(username="max")
+    LearnerProfile.objects.create(user=u, placed_on=DAY)
+    return u
+
+
+def plant(user, n, interval=0.0, late=0, skills=("recognize", "produce"), start=0):
+    ids = [w["id"] for w in catalog.words().values() if w["wt"] == "N"][start : start + n]
+    for wid in ids:
+        for skill in skills:
+            ReviewState.objects.create(
+                user=user, item_kind="word", item_id=wid, skill=skill, interval=interval, due=clock.day_offset(-late)
+            )
+    return ids
+
+
+def garden(client):
+    return client.get("/api/learning/garden").json()
+
+
+def words_in(session_id, n):
+    return [
+        t["item"]["id"] for i in range(n) if (t := server_task(session_id, i))["type"] in ("vflip", "vtype", "vsay")
+    ]
+
+
+def test_daily_session_takes_twelve_words(client, user):
+    plant(user, 40)
+    s = post(client, "/api/learning/sessions").json()
+    warm = [t for t in s["tasks"] if t["ch"] == "warm"]
+    ids = words_in(s["id"], len(warm))
+    assert len(ids) == len(set(ids)) == session_builder.DAILY_WORDS == 12  # jedes Wort nur einmal
+
+
+def test_spoken_words_count_towards_the_twelve(client, user):
+    plant(user, 40)
+    s = post(client, "/api/learning/sessions", {"speak": True}).json()
+    assert len(words_in(s["id"], sum(t["ch"] == "warm" for t in s["tasks"]))) == 12
+
+
+def test_a_big_garden_does_not_block_new_lessons(client, user):
+    plant(user, 100)
+    plan = planner.plan(user, LearnerProfile.objects.get(user=user))
+    assert plan["kind"] == "lesson"
+    assert plan["due"] == plan["due_words"] == 12 and plan["more_words"] == 88
+
+
+def test_dictionary_shows_the_real_number(client, user):
+    plant(user, 30)
+    plant(user, 5, interval=4, start=30)
+    plant(user, 3, interval=10, start=35)
+    plant(user, 2, interval=40, start=38)
+    g = garden(client)
+    assert g["stages"] == [30, 5, 3, 2] and g["total"] == 40
+    assert g["due"] == 40 and g["daily"] == 12
+
+
+def test_a_word_is_as_big_as_its_weaker_skill(client, user):
+    wid = plant(user, 1, interval=30, skills=("recognize",))[0]
+    ReviewState.objects.create(user=user, item_kind="word", item_id=wid, skill="produce", interval=1)
+    assert garden(client)["stages"] == [1, 0, 0, 0]
+
+
+def test_more_words_mean_more_repetitions(client, user):
+    """Setzlinge kosten fast täglich eine Wiederholung, große Bäume kaum noch."""
+    plant(user, 10, interval=1)
+    seedlings = garden(client)["per_day"]
+    ReviewState.objects.update(interval=40)
+    trees = garden(client)["per_day"]
+    assert seedlings == 10 and trees == 1  # jedes Wort höchstens einmal am Tag
+    assert garden(client)["total"] == 10
+
+
+def test_empty_garden(client, user):
+    assert garden(client) == {"stages": [0, 0, 0, 0], "total": 0, "due": 0, "daily": 12, "round": 20, "per_day": 0}
+
+
+def test_practice_round_from_the_dictionary(client, user):
+    plant(user, 30)
+    s = post(client, "/api/learning/sessions", {"kind": "words"}).json()
+    assert s["kind"] == "words" and len(s["tasks"]) == session_builder.WORD_ROUND == 20
+    again = post(client, "/api/learning/sessions", {"kind": "words"}).json()
+    assert again["id"] == s["id"]  # angefangene Runde geht weiter
+    r = None
+    for i in range(20):
+        t = server_task(s["id"], i)
+        value = {"knew": True} if t["type"] == "vflip" else {"text": t["item"]["a"][0]}
+        r = answer(client, s["id"], i, value).json()
+    assert r["finished"] is True and r["result"]["words_left"] == 10  # jedes Wort höchstens einmal am Tag
+    assert ReviewState.objects.filter(user=user, reps=1).count() == 20
+    # die Tagessitzung bleibt davon unberührt
+    assert post(client, "/api/learning/sessions").json()["kind"] == "lesson"
+
+
+def test_a_failed_word_stays_due(client, user):
+    plant(user, 1)
+    s = post(client, "/api/learning/sessions", {"kind": "words"}).json()
+    r = answer(client, s["id"], 0, {"knew": False}).json()
+    i = 1
+    while not r["finished"]:  # die Wiederholung in derselben Runde geht auch daneben
+        r = answer(client, s["id"], i, {"knew": False}).json()
+        i += 1
+    assert garden(client)["due"] == 1
+
+
+def test_tomorrow_shows_what_the_session_will_take(client, user):
+    plant(user, 40)
+    ReviewState.objects.create(user=user, item_kind="rule", item_id="L01:0", skill="rule", due=clock.day_offset(1))
+    assert client.get("/api/learning/today").json()["due_tomorrow"] == 13
+
+
+def test_practice_without_due_words(client, user):
+    r = post(client, "/api/learning/sessions", {"kind": "words"})
+    assert r.status_code == 409 and "gegossen" in r.json()["detail"]
+
+
+def test_long_overdue_seedlings_come_first(client, user):
+    trees = plant(user, 12, interval=40, late=1)
+    young = plant(user, 12, interval=1, late=3, start=12)
+    picked = [st.item_id for st in session_builder.due_words(user, 12)]
+    assert set(picked) == set(young) and not set(picked) & set(trees)
+
+
+def test_tapped_words_are_due_tomorrow_however_many(client, user, monkeypatch):
+    for w in [w for w in catalog.words().values() if w["wt"] == "N" and w["es"].count(" ") == 1][:40]:
+        post(client, "/api/learning/taps", {"form": w["es"].split(" ")[1]})
+    monkeypatch.setattr(clock, "today", lambda: DAY + timedelta(days=1))
+    g = garden(client)
+    assert g["due"] == g["total"] > 30

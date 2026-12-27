@@ -32,8 +32,13 @@ def learned(user, lid, days_ago):
 
 
 def many_due(user, n=60):
+    """Viele fällige Regelkarten. Wörter bremsen neuen Stoff nicht mehr: Die Tagessitzung nimmt höchstens zwölf
+    davon, der Rest wartet im Wörterbuch (test_garden.py)."""
     ReviewState.objects.bulk_create(
-        [ReviewState(user=user, item_kind="word", item_id=f"w{k}", due=clock.start_of(DAY)) for k in range(n)]
+        [
+            ReviewState(user=user, item_kind="rule", item_id=f"X:{k}", skill="rule", due=clock.start_of(DAY))
+            for k in range(n)
+        ]
     )
 
 

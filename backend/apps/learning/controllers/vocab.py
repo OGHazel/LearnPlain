@@ -4,7 +4,7 @@ from ninja import Query, Router
 from ninja.errors import HttpError
 
 from ..schemas import TapIn
-from ..services import seen, vocab, wordcard
+from ..services import garden, seen, vocab, wordcard
 
 router = Router(tags=["learning"])
 
@@ -14,6 +14,12 @@ def notebook(
     request, wt: str | None = Query(None, max_length=8), q: str | None = Query(None, min_length=2, max_length=60)
 ):
     return vocab.notebook(request.user, wt=wt, q=q)
+
+
+@router.get("/garden")
+def word_garden(request):
+    """Wortgarten: Stufen, heute fällige Wörter und wie viel Pflege der Wortschatz kostet."""
+    return garden.summary(request.user)
 
 
 @router.get("/vocab/{wid}")
