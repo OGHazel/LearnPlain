@@ -273,3 +273,22 @@ def test_progress_counts_due_cards_fresh_each_day(client, user, monkeypatch):
     assert client.get("/api/progress/summary").json()["due"] == 0
     monkeypatch.setattr(clock, "today", lambda: DAY + timedelta(days=1))
     assert client.get("/api/progress/summary").json()["due"] == 3
+
+
+def test_resumed_daily_session_skips_spoken_words_too(client, user):
+    """Regression (Review): Die zwei gesprochenen Wörter kamen beim Fortsetzen trotzdem noch einmal."""
+    plant(user, 12, skills=("recognize",))
+    said = lambda sid: [t["item"]["id"] for t in LearnSession.objects.get(id=sid).tasks if t["type"] == "vsay"]  # noqa: E731
+    sid = post(client, "/api/learning/sessions", {"speak": True}).json()["id"]
+    first, second = said(sid)
+    water(user, [first])
+    assert post(client, "/api/learning/sessions", {"speak": True}).json()["id"] == sid
+    assert said(sid) == [second]
+
+
+def test_resumed_daily_session_keeps_spoken_words_that_were_never_due(client, user):
+    ReviewState.objects.create(user=user, item_kind="word", item_id="mesa", interval=9, reps=3, due=clock.day_offset(5))
+    speak = {"speak": True}
+    a = post(client, "/api/learning/sessions", speak).json()
+    b = post(client, "/api/learning/sessions", speak).json()
+    assert sum(t["type"] == "vsay" for t in a["tasks"]) == sum(t["type"] == "vsay" for t in b["tasks"]) == 1

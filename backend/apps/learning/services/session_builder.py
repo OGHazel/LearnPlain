@@ -153,7 +153,8 @@ def speaking_tasks(user, lesson: dict | None, rng, speak: bool) -> tuple[list[di
     known = sorted(vocab.known_ids(user) - set(due))
     rng.shuffle(known)
     say = (due[DAILY_WORDS - SPOKEN :] + known)[:SPOKEN]
-    warm = [_t("warm", "vsay", w) for w in (vocab.task_item(i) for i in say) if w]
+    # review: war fällig und fällt weg, wenn es beim Fortsetzen schon anderswo geübt ist
+    warm = [_t("warm", "vsay", w, review=w["id"] in due) for w in (vocab.task_item(i) for i in say) if w]
     return warm, practice
 
 
