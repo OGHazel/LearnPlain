@@ -1723,7 +1723,8 @@
   "id": "cristal",
   "es": "el cristal",
   "de": [
-   "das Glas"
+   "das Glas",
+   "die Glasscheibe"
   ],
   "wt": "N",
   "g": "m",
@@ -1736,8 +1737,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "El cristal va en el contenedor verde.",
-   "Das Glas kommt in die grüne Tonne."
+   "El cristal de la ventana está roto.",
+   "Die Fensterscheibe ist kaputt."
   ]
  },
  {
@@ -2095,7 +2096,7 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Tiro la basura por la noche.",
+   "Saco la basura por la noche.",
    "Ich bringe abends den Müll raus."
   ]
  },
@@ -2820,7 +2821,7 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Quiero la baja.",
+   "Quiero darme de baja.",
    "Ich möchte kündigen."
   ]
  },
@@ -2960,12 +2961,11 @@
  },
  {
   "id": "sotano_garaje",
-  "es": "el sótano (garaje)",
+  "es": "el aparcamiento subterráneo",
   "de": [
    "die Tiefgarage"
   ],
-  "wt": "N",
-  "g": "m",
+  "wt": "Chunk",
   "lvl": "A2",
   "cl": "A2-K7",
   "scen": [
@@ -2974,8 +2974,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "El garaje está en el sótano.",
-   "Die Garage ist im Keller."
+   "El edificio tiene aparcamiento subterráneo.",
+   "Das Gebäude hat eine Tiefgarage."
   ]
  },
  {
@@ -3101,7 +3101,7 @@
  },
  {
   "id": "los_lunes",
-  "es": "el lunes (clase)",
+  "es": "los lunes",
   "de": [
    "montags"
   ],
@@ -3219,7 +3219,7 @@
  },
  {
   "id": "los_sabados",
-  "es": "el sábado (planes)",
+  "es": "los sábados",
   "de": [
    "samstags"
   ],

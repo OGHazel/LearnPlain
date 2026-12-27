@@ -522,8 +522,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Mi padre está en la jubilación.",
-   "Mein Vater ist im Ruhestand."
+   "Mi padre disfruta de la jubilación.",
+   "Mein Vater genießt den Ruhestand."
   ]
  },
  {
@@ -860,8 +860,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Una ventaja es el horario.",
-   "Ein Vorteil ist die Arbeitszeit."
+   "La ventaja del trabajo es el horario.",
+   "Der Vorteil der Arbeit ist die Arbeitszeit."
   ]
  },
  {
@@ -1162,8 +1162,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Es una ventaja para la empresa.",
-   "Es ist ein Vorteil für die Firma."
+   "El precio es nuestra ventaja competitiva.",
+   "Der Preis ist unser Wettbewerbsvorteil."
   ]
  },
  {
@@ -3014,7 +3014,8 @@
   "id": "dato",
   "es": "el dato",
   "de": [
-   "die Angabe, das Datum"
+   "die Angabe",
+   "die Information"
   ],
   "wt": "N",
   "g": "m",
@@ -3157,7 +3158,8 @@
   "id": "reciente",
   "es": "reciente",
   "de": [
-   "kürzlich"
+   "aktuell",
+   "neu"
   ],
   "wt": "Adj",
   "forms": [

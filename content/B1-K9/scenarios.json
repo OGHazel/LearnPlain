@@ -477,7 +477,7 @@
      "steps": [
       {
        "you": "type",
-       "q": "Melde, dass die Waschbecken-Abfluss verstopft ist.",
+       "q": "Melde, dass der Waschbecken-Abfluss verstopft ist.",
        "acc": [
         "(?<!\\w)(?:atascad\\w*)(?!\\w)"
        ],

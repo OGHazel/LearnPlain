@@ -163,7 +163,7 @@
       },
       {
        "you": "type",
-       "q": "Sag, dass es wichtig ist, dass ihr am Freitag liefert.",
+       "q": "Sag, dass es wichtig ist, dass wir am Freitag liefern.",
        "acc": [
         "(?<!\\w)(?:importante)(?!\\w)",
         "(?<!\\w)(?:entreguemos)(?!\\w)"

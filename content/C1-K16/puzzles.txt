@@ -17,4 +17,4 @@
 62 | Buscamos voluntarios que puedan dedicar dos horas a la semana al banco de alimentos. | Wir suchen Freiwillige, die der Tafel zwei Stunden pro Woche widmen können. | pueden,podían
 62 | Sea cual sea el resultado, seguiremos ayudando a las familias necesitadas. | Wie auch immer das Ergebnis ausfällt, wir helfen den bedürftigen Familien weiter. | es,fue
 62 | Quien quiera colaborar con la asociación puede escribirnos un correo. | Wer mit dem Verein zusammenarbeiten möchte, kann uns eine Mail schreiben. | quiere,quería
-62 | No creo que la campaña tenga éxito si no hacemos más difusión. | Ich glaube nicht, dass die Kampagne Erfolg hat, wenn wir sie nicht mehr verbreiten. | tiene,tuvo
+62 | No creo que la campaña tenga éxito si no hacemos más difusión. | Ich glaube nicht, dass die Kampagne Erfolg hat, wenn wir sie nicht stärker bekannt machen. | tiene,tuvo

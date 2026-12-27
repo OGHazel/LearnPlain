@@ -1,7 +1,7 @@
-# Einstufung: drei Fragen je Lektion, in Lektionsreihenfolge.
-# Der Schnelldurchlauf stellt 15 davon, gleichmäßig über die Lektionen verteilt; jede Lektion wird
-# einzeln entschieden (alle gestellten Fragen richtig = erkannt). Der Test mit allen offenen Fragen
-# lässt sich in der App wiederholen. Die IDs (L01-1 …) vergibt der Builder.
+# Einstufung: genau drei Fragen je Lektion, in Lektionsreihenfolge. Der Server stellt sie einzeln: Erkannt ist
+# eine Lektion ab zwei richtigen Antworten; „Weiß ich nicht“ oder zweimal hintereinander falsch beendet sie.
+# Der Schnelldurchlauf nimmt 15 über den Kurs verteilte Lektionen, die Wiederholung alle noch offenen.
+# Die Antworten mischt die App. Es darf nur eine Option richtig sein. Die IDs (L01-1 …) vergibt der Builder.
 # Bauen: python tools/build_lessons.py --placement
 items:
 - {s: "___ problema es grande.", o: [El, La], a: 0, code: GEN, lesson: L01}
@@ -18,7 +18,7 @@ items:
 - {s: "(ellos) ___ alemán.", o: [estudian, estudias], a: 0, code: PER, lesson: L03}
 - {s: "(ellos) ___ en Madrid.", o: [viven, vivan], a: 0, code: PER, lesson: L04}
 - {s: "(yo) ___ agua.", o: [bebo, bebe], a: 0, code: PER, lesson: L04}
-- {s: "(nosotros) ___ a las dos.", o: [comemos, comimos], a: 0, code: TEM, lesson: L04}
+- {s: "Todos los días ___ a las dos. (nosotros)", o: [comemos, comimos], a: 0, code: TEM, lesson: L04}
 - {s: "La sopa ___ fría.", o: [es, está], a: 1, code: SE, lesson: L05}
 - {s: "(yo) ___ de Berlín.", o: [Soy, Estoy], a: 0, code: SE, lesson: L05}
 - {s: "Ana ___ en casa.", o: [es, está], a: 1, code: SE, lesson: L05}
@@ -37,7 +37,7 @@ items:
 - {s: "Esta semana ___ mucho.", o: ["he trabajado", "trabajé"], a: 0, code: TEM, lesson: L10}
 - {s: "El año pasado ___ a Italia.", o: ["viajé", "he viajado"], a: 0, code: TEM, lesson: L10}
 - {s: "¿___ alguna vez en Cuba?", o: ["Has estado", "Estuviste"], a: 0, code: TEM, lesson: L10}
-- {s: "De pequeño ___ en un pueblo. (yo)", o: ["vivía", "viví"], a: 0, code: TEM, lesson: L11}
+- {s: "De pequeño siempre ___ en la calle. (yo)", o: ["jugaba", "jugué"], a: 0, code: TEM, lesson: L11}
 - {s: "Cuando ___ niña, me gustaba bailar. (yo)", o: ["era", "fui"], a: 0, code: TEM, lesson: L11}
 - {s: "Todos los días ___ al colegio. (nosotros)", o: ["íbamos", "fuimos"], a: 0, code: TEM, lesson: L11}
 - {s: "___ la cebolla. (tú, cortar)", o: ["Corta", "Corte"], a: 0, code: PER, lesson: L12}
@@ -80,7 +80,7 @@ items:
 - {s: "En ___, prefiero la bici.", o: ["conclusión", "parte"], a: 0, code: LEX, lesson: L24}
 - {s: "Uso la bici ___ es más sano.", o: ["porque", "aunque"], a: 0, code: LEX, lesson: L24}
 - {s: "Quería que ___ el contrato. (tú)", o: ["firmaras", "firmes"], a: 0, code: TEM, lesson: L25}
-- {s: "Me pidió que ___ paciencia.", o: ["tuviera", "tenga"], a: 0, code: TEM, lesson: L25}
+- {s: "Me pidió que ___ paciencia.", o: ["tuviera", "tenía"], a: 0, code: TEM, lesson: L25}
 - {s: "___ una cita, por favor. (höflich)", o: ["Quisiera", "Quiera"], a: 0, code: REG, lesson: L25}
 - {s: "Me alegro de que ___ venido.", o: ["hayas", "has"], a: 0, code: TEM, lesson: L26}
 - {s: "¡Ojalá ___ ido antes al médico!", o: ["hubiera", "haya"], a: 0, code: TEM, lesson: L26}
@@ -88,13 +88,13 @@ items:
 - {s: "Si ___ más dinero, compraría la casa.", o: ["tuviera", "tendría"], a: 0, code: TEM, lesson: L27}
 - {s: "Si lo hubiera sabido, no lo ___ firmado.", o: ["habría", "había"], a: 0, code: TEM, lesson: L27}
 - {s: "Si ___ mañana, me quedo en casa.", o: ["llueve", "lloverá"], a: 0, code: TEM, lesson: L27}
-- {s: "«Estoy cansado.» → Dijo que ___ cansado.", o: ["estaba", "está"], a: 0, code: TEM, lesson: L28}
-- {s: "«Lo haré.» → Dijo que lo ___.", o: ["haría", "hará"], a: 0, code: TEM, lesson: L28}
+- {s: "«Estoy cansado.» → Dijo que aquel día ___ cansado.", o: ["estaba", "está"], a: 0, code: TEM, lesson: L28}
+- {s: "«Lo haré.» → Dijo que lo ___.", o: ["haría", "hiciera"], a: 0, code: TEM, lesson: L28}
 - {s: "«Ven.» → Me pidió que ___.", o: ["fuera", "vaya"], a: 0, code: TEM, lesson: L28}
 - {s: "No he recibido respuesta; ___, vuelvo a escribir.", o: ["por lo tanto", "sin embargo"], a: 0, code: LEX, lesson: L29}
 - {s: "Le agradecería que me ___ pronto.", o: ["contestara", "contesta"], a: 0, code: TEM, lesson: L29}
 - {s: "Me dirijo a usted ___ solicitar información.", o: ["para", "por"], a: 0, code: PP, lesson: L29}
-- {s: "Para el lunes ___ terminado. (yo)", o: ["habré", "había"], a: 0, code: TEM, lesson: L30}
+- {s: "Mañana a las ocho ya ___ terminado. (yo)", o: ["habré", "había"], a: 0, code: TEM, lesson: L30}
 - {s: "Yo, en tu lugar, ___ votado en contra.", o: ["habría", "habré"], a: 0, code: TEM, lesson: L30}
 - {s: "No contesta: ___ salido. (Vermutung)", o: ["habrá", "había"], a: 0, code: TEM, lesson: L30}
 - {s: "La ley ___ aprobada ayer.", o: ["fue", "estuvo"], a: 0, code: SE, lesson: L31}
@@ -102,7 +102,7 @@ items:
 - {s: "Aquí se ___ español.", o: ["habla", "hablan"], a: 0, code: PER, lesson: L31}
 - {s: "Buscamos a alguien que ___ alemán.", o: ["hable", "habla"], a: 0, code: TEM, lesson: L32}
 - {s: "Aunque ___ caro, lo compraré. (selbst wenn)", o: ["sea", "es"], a: 0, code: TEM, lesson: L32}
-- {s: "El hecho de que no ___ me preocupa.", o: ["conteste", "contesta"], a: 0, code: TEM, lesson: L32}
+- {s: "El hecho de que no ___ me preocupa.", o: ["conteste", "contestar"], a: 0, code: TEM, lesson: L32}
 - {s: "Las ventas subieron, ___ cual supera el objetivo.", o: ["lo", "la"], a: 0, code: PRO, lesson: L33}
 - {s: "En primer ___, presentaré los datos.", o: ["lugar", "parte"], a: 0, code: LEX, lesson: L33}
 - {s: "No solo crecimos, ___ también ahorramos.", o: ["sino", "pero"], a: 0, code: LEX, lesson: L33}

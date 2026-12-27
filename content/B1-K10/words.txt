@@ -75,7 +75,7 @@ operar | operieren | V | 33 | Lo operaron ayer. | Man operierte ihn gestern.
 el ingreso | die Aufnahme | N | 33 | El ingreso fue por la noche. | Die Aufnahme war nachts.
 ingresar | einliefern, einzahlen | V | 33 | Lo ingresaron en el hospital. | Man lieferte ihn ins Krankenhaus ein.
 dar de alta | entlassen | Ch | 33 | Me dieron de alta hoy. | Man entließ mich heute. | id=dar_de_alta
-la baja | die Krankschreibung | N | 33 | Tengo la baja por enfermedad. | Ich bin krankgeschrieben. | mn=estar de baja = krankgeschrieben sein.
+la baja | die Krankschreibung | N | 33 | Estoy de baja por enfermedad. | Ich bin krankgeschrieben. | mn=estar de baja = krankgeschrieben sein.
 la enfermedad | die Krankheit | N | 33 | La enfermedad es leve. | Die Krankheit ist leicht. | pl=las enfermedades
 el informe médico | der Arztbericht | Ch | 33 | Necesito el informe médico. | Ich brauche den Arztbericht. | id=informe_medico
 el informe | der Bericht | N | 33 | El informe llega mañana. | Der Bericht kommt morgen. | pl=los informes
@@ -110,7 +110,7 @@ el parte | die Meldung, das Protokoll | N | 33 | Relleno el parte del accidente.
 el seguro del coche | die Autoversicherung | Ch | 33 | El seguro del coche cubre el daño. | Die Autoversicherung deckt den Schaden. | id=seguro_del_coche
 la compañía de seguros | die Versicherungsgesellschaft | Ch | 33 | Llamo a la compañía de seguros. | Ich rufe die Versicherung an. | id=compania_de_seguros
 la tarjeta sanitaria | die Gesundheitskarte | Ch | 33 | Tengo la tarjeta sanitaria. | Ich habe die Gesundheitskarte. | id=tarjeta_sanitaria
-el mareo | der Schwindel | N | 33 | Tengo un mareo. | Mir ist schwindlig.
+el mareo | der Schwindel | N | 33 | Me dio un mareo. | Mir wurde schwindlig.
 las náuseas | die Übelkeit | N | 33 | Tengo náuseas. | Mir ist übel. | g=f | na | id=nauseas
 vomitar | sich übergeben | V | 33 | Vomité por la noche. | Ich übergab mich nachts.
 la herida grave | die schwere Verletzung | Ch | 33 | No es una herida grave. | Es ist keine schwere Verletzung. | id=herida_grave
@@ -154,7 +154,7 @@ sobre las | gegen (Uhrzeit) | Ch | 34 | Llego sobre las seis. | Ich komme gegen 
 más o menos | ungefähr | Ch | 34 | Son más o menos las diez. | Es ist ungefähr zehn.
 retrasarse | sich verspäten | V | 34 | Me retraso diez minutos. | Ich verspäte mich zehn Minuten.
 llegar tarde | zu spät kommen | Ch | 34 | Siento llegar tarde. | Entschuldige, dass ich zu spät komme. | id=llegar_tarde
-el recado de voz | die Sprachnotiz | Ch | 34 | Te mando un recado de voz. | Ich schicke dir eine Sprachnotiz. | id=recado_de_voz
+la nota de voz | die Sprachnotiz | Ch | 34 | Te mando una nota de voz. | Ich schicke dir eine Sprachnotiz. | id=recado_de_voz
 # ---- Reisen, Geld, Verlust (32)
 el director | der Direktor, Leiter | N | 34 | El director no está. | Der Direktor ist nicht da. | f=la directora
 el viajero | der Reisende | N | 32 | Los viajeros esperan en la puerta. | Die Reisenden warten am Gate. | f=la viajera
@@ -196,7 +196,7 @@ la rotonda | der Kreisverkehr | N | 32 | En la rotonda, la segunda salida. | Im 
 # ---- Körper und Gefühle (33)
 el cuerpo | der Körper | N | 33 | Me duele todo el cuerpo. | Mir tut der ganze Körper weh.
 la cara | das Gesicht | N | 33 | Tiene la cara roja. | Er hat ein rotes Gesicht.
-la frente | die Stirn | N | 33 | Tengo fiebre en la frente. | Meine Stirn ist heiß.
+la frente | die Stirn | N | 33 | Tienes la frente muy caliente. | Deine Stirn ist sehr heiß.
 el dedo | der Finger | N | 33 | Me duele un dedo. | Mir tut ein Finger weh.
 la rodilla | das Knie | N | 33 | Me duele la rodilla. | Mir tut das Knie weh.
 el tobillo | der Knöchel | N | 33 | Me duele el tobillo. | Mir tut der Knöchel weh.
@@ -239,7 +239,7 @@ organizar | organisieren | V | 32 | Organizo el viaje. | Ich organisiere die Rei
 preparar | vorbereiten | V | 32 | Preparo la maleta. | Ich packe den Koffer.
 planear | planen | V | 32 | Planeamos un viaje. | Wir planen eine Reise.
 arrepentirse | bereuen | V | 34 | Me arrepiento mucho. | Ich bereue es sehr. | vt=e→ie
-darse prisa | sich beeilen | Ch | 32 | Tengo prisa, por favor. | Ich habe es eilig, bitte. | id=darse_prisa | fm=date
+darse prisa | sich beeilen | Ch | 32 | Tenemos que darnos prisa. | Wir müssen uns beeilen. | id=darse_prisa | fm=date
 dejar de | aufhören zu | Ch | 33 | He dejado de fumar. | Ich habe aufgehört zu rauchen. | id=dejar_de
 ponerse a | anfangen zu | Ch | 33 | Se puso a llover. | Es begann zu regnen. | id=ponerse_a
 echar de menos | vermissen | Ch | 34 | Te echo de menos. | Ich vermisse dich. | id=echar_de_menos

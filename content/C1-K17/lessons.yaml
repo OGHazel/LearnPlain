@@ -355,7 +355,7 @@ lessons:
     | andar + Gerundium | herum-, ständig (abwertend) | **Anda** quejándose de todo. |
     | acabar + Gerundium | am Ende doch | **Acabó** aceptando la propuesta. |
 
-    > **Kontrast zum Deutschen:** Deutsch sagt „Ich forsche *seit* drei Jahren“ mit Präsens. Spanisch hat dafür eine eigene Kette: ***Llevo** tres años investigando.* Und „er *muss* krank sein“ (Vermutung) ist ***debe de** estar enfermo* – ohne *de* würde es zur Pflicht.
+    > **Kontrast zum Deutschen:** Deutsch sagt „Ich forsche *seit* drei Jahren“ mit Präsens. Spanisch hat dafür eine eigene Kette: ***Llevo** tres años investigando.* Und „er *muss* krank sein“ (Vermutung) ist ***debe de** estar enfermo*. Ohne *de* denkt man zuerst an eine Pflicht; als Vermutung kommt es aber auch vor.
   notice:
     text: Llevo tres años investigando la extinción de especies. Suelo hacer las mediciones por la mañana. Los resultados
       van mejorando, aunque debe de haber algún error en los datos de marzo. Tengo que revisarlos.
@@ -389,7 +389,7 @@ lessons:
     q: 'Vermutung:'
     o:
     - Debe de
-    - Debe
+    - Tiene de
     a: 0
     code: LEX
     why: deber de = wohl.
@@ -550,7 +550,7 @@ lessons:
     - acabó aceptando
     code: LEX
   - vars:
-    - - ___ dos años aquí viviendo. (yo, llevar)
+    - - ___ dos años viviendo aquí. (yo, llevar)
       - llevo
     - - ___ de estar cansado. (deber, él)
       - debe

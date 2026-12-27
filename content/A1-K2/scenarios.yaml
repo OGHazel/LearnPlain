@@ -24,9 +24,9 @@ scenarios:
       - say: "¡Hola, Jonas! Necesito tu pasaporte, por favor. | Hallo Jonas! Ich brauche deinen Pass, bitte."
       - choice: Gib ihm den Pass.
         o:
-          - "+Aquí tiene."
-          - "Aquí tengo. | Beim Überreichen: aquí tiene. | PER"
-          - "Aquí es. | Beim Überreichen: aquí tiene. | SE"
+          - "+Aquí tienes."
+          - "Aquí tengo. | Beim Überreichen: aquí tienes. | PER"
+          - "Aquí es. | Beim Überreichen: aquí tienes. | SE"
       - say: "Gracias. El piso está en la segunda planta. Aquí tienes la llave. | Danke. Die Wohnung ist im zweiten Stock. Hier ist der Schlüssel."
       - type: Frag nach dem Passwort für das WLAN.
         acc: ["contrasena"]
@@ -126,7 +126,7 @@ scenarios:
     partner: "👩 Ana"
     practice:
       choice:
-        - "Normalmente ___ a las siete. | me levanto / levanto | 0 | PRO | sich aufstehen = levantarse: me levanto."
+        - "Normalmente ___ a las siete. | me levanto / levanto | 0 | PRO | aufstehen = levantarse: me levanto."
         - "Por la mañana ___ café. | tomo / toma | 0 | PER | yo → -o."
         - "Después ___ en la oficina. | trabajo / trabaja | 0 | PER | yo → -o."
         - "___ ceno tarde. | Siempre / Nunca no | 0 | ORD | nunca braucht kein zweites no vor dem Verb."

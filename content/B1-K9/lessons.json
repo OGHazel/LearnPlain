@@ -603,7 +603,7 @@
      "why": "ayer → Indefinido."
     },
     {
-     "s": "El fontanero ___ a las diez, más o menos.",
+     "s": "Mañana el fontanero ___ a las diez, más o menos.",
      "o": [
       "vendrá",
       "vino"
@@ -616,7 +616,7 @@
      "s": "¿___ ayudarme, por favor?",
      "o": [
       "Podría",
-      "Podrá"
+      "Podré"
      ],
      "a": 0,
      "code": "REG",
@@ -772,7 +772,7 @@
      "¿___ ayudarme? (höflich)",
      [
       "Podría",
-      "Puede"
+      "Podré"
      ],
      0
     ],

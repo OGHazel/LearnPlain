@@ -1595,7 +1595,7 @@
   "pcic": [],
   "ex": [
    "Leo un cuento.",
-   "Ich lese ein Märchen."
+   "Ich lese eine Kurzgeschichte."
   ]
  },
  {
@@ -1763,7 +1763,7 @@
   "id": "contraportada",
   "es": "la contraportada",
   "de": [
-   "der Klappentext"
+   "die Rückseite"
   ],
   "wt": "N",
   "g": "f",
@@ -1775,8 +1775,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Leo la contraportada.",
-   "Ich lese den Klappentext."
+   "Leo el texto de la contraportada.",
+   "Ich lese den Text auf der Rückseite."
   ]
  },
  {
@@ -2462,7 +2462,7 @@
   "id": "error_tecnico",
   "es": "el error (técnico)",
   "de": [
-   "die Fehlermeldung"
+   "der Fehler"
   ],
   "wt": "N",
   "g": "m",
@@ -2474,8 +2474,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Aparece un mensaje de error.",
-   "Es erscheint eine Fehlermeldung."
+   "El programa da un error.",
+   "Das Programm zeigt einen Fehler."
   ]
  },
  {
@@ -3140,13 +3140,15 @@
   "ex": [
    "Joder, qué mal.",
    "Verdammt, wie schlecht."
-  ]
+  ],
+  "mn": "Derb. Unter Freunden häufig, sonst besser nicht benutzen."
  },
  {
   "id": "hostia",
   "es": "hostia",
   "de": [
-   "Mensch"
+   "verdammt",
+   "krass"
   ],
   "wt": "Interj",
   "lvl": "B2",
@@ -3158,8 +3160,9 @@
   "pcic": [],
   "ex": [
    "¡Hostia!",
-   "Mensch!"
-  ]
+   "Verdammt!"
+  ],
+  "mn": "Derb und für manche beleidigend. Verstehen ja, benutzen lieber nicht."
  },
  {
   "id": "anda",
@@ -3310,7 +3313,7 @@
   "pcic": [],
   "ex": [
    "Está en plan tranquilo.",
-   "Er ist so auf ruhig."
+   "Er macht gerade auf ruhig."
   ]
  },
  {
@@ -3593,7 +3596,8 @@
   "ex": [
    "Uso la compu.",
    "Ich benutze den Computer."
-  ]
+  ],
+  "mn": "Umgangssprachlich in Lateinamerika. In Spanien: el ordenador."
  },
  {
   "id": "insti",
@@ -3724,7 +3728,8 @@
   "id": "friki",
   "es": "friki",
   "de": [
-   "verrückt"
+   "nerdig",
+   "freakig"
   ],
   "wt": "Adj",
   "forms": [
@@ -3739,7 +3744,7 @@
   "pcic": [],
   "ex": [
    "Es muy friki.",
-   "Er ist ein Freak."
+   "Er ist ein ziemlicher Nerd."
   ]
  },
  {
@@ -4417,8 +4422,8 @@
   "kind": "topic",
   "pcic": [],
   "ex": [
-   "Habrán terminado a las ocho.",
-   "Sie werden um acht fertig sein."
+   "«Habré terminado» es futuro perfecto.",
+   "„Habré terminado“ ist Futur II."
   ]
  },
  {
@@ -4998,11 +5003,15 @@
  },
  {
   "id": "constar",
-  "es": "constar",
+  "es": "constar de",
   "de": [
    "bestehen aus"
   ],
   "wt": "V",
+  "forms": [
+   "consta",
+   "constan"
+  ],
   "lvl": "B2",
   "cl": "B2-K15",
   "scen": [
@@ -5121,7 +5130,7 @@
   "pcic": [],
   "ex": [
    "Quiero oponerme a la obra.",
-   "Ich will mich der Baustelle widersetzen."
+   "Ich will mich gegen das Bauvorhaben wehren."
   ]
  },
  {
@@ -5643,7 +5652,7 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "El decreto entra hoy.",
+   "El decreto entra en vigor hoy.",
    "Die Verordnung tritt heute in Kraft."
   ]
  },
@@ -6232,13 +6241,11 @@
  },
  {
   "id": "bandeja",
-  "es": "el bandeja",
+  "es": "la bandeja de entrada",
   "de": [
-   "das Postfach"
+   "der Posteingang"
   ],
-  "wt": "N",
-  "g": "m",
-  "noart": true,
+  "wt": "Chunk",
   "lvl": "B2",
   "cl": "B2-K15",
   "scen": [

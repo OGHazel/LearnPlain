@@ -210,8 +210,8 @@ el campesino | der Landwirt | N | 59 | El campesino trabaja la tierra. | Der Bau
 la tierra | das Land | N | 59 | La tierra es fértil. | Das Land ist fruchtbar. | id=tierra_campo
 el mestizaje | die Vermischung | N | 59 | El mestizaje es histórico. | Die Vermischung ist historisch.
 el mestizo | der Mestize | N | 59 | Es mestizo. | Er ist Mestize. | f=la mestiza
-el criollo | der Kreole | N | 59 | El criollo es de Madrid. | Der Kreole ist aus Madrid. | f=la criolla
-el afrodescendiente | der Afrodescendent | N | 59 | Es afrodescendiente. | Er ist Afrodescendent. | f=la afrodescendiente
+el criollo | der Kreole | N | 59 | El criollo nació en América. | Der Kreole wurde in Amerika geboren. | f=la criolla
+el afrodescendiente | der Mensch afrikanischer Abstammung | N | 59 | Es afrodescendiente. | Er ist afrikanischer Abstammung. | f=la afrodescendiente
 la diáspora | die Diaspora | N | 59 | Hay una diáspora grande. | Es gibt eine große Diaspora.
 la emigración | die Auswanderung | N | 59 | La emigración es alta. | Die Auswanderung ist hoch.
 emigrar | auswandern | V | 59 | Muchos emigran. | Viele wandern aus.
@@ -248,7 +248,7 @@ el aguacate | die Avocado | N | 59 | El aguacate es sano. | Die Avocado ist gesu
 el chile | die Chili | N | 59 | El chile es picante. | Die Chili ist scharf.
 picante | scharf | Adj | 59 | La salsa es picante. | Die Soße ist scharf. | fm=picantes
 el cacao | der Kakao | N | 59 | El cacao es de América. | Kakao kommt aus Amerika.
-la yuca | die Maniok | N | 59 | La yuca es básica. | Maniok ist grundlegend.
+la yuca | der Maniok | N | 59 | La yuca es básica. | Maniok ist grundlegend.
 el mate | der Mate | N | 59 | Tomo mate. | Ich trinke Mate.
 el ceviche | der Ceviche | N | 59 | El ceviche es peruano. | Ceviche ist peruanisch.
 la empanada | die Empanada | N | 59 | Como una empanada. | Ich esse eine Empanada.
@@ -467,7 +467,7 @@ el secreto | das Geheimnis | N | 60 | Es un secreto. | Es ist ein Geheimnis.
 el misterio | das Rätsel | N | 60 | Es un misterio. | Es ist ein Rätsel.
 misterioso | geheimnisvoll | Adj | 60 | Es un personaje misterioso. | Es ist eine geheimnisvolle Figur. | f=misteriosa
 el enigma | das Rätsel | N | 60 | Es un enigma. | Es ist ein Rätsel.
-la intriga | die Intrige | N | 60 | La intriga es fuerte. | Die Spannung ist stark.
+la intriga | die Spannung ; die Intrige | N | 60 | La intriga es fuerte. | Die Spannung ist stark.
 el detective | der Detektiv | N | 60 | El detective investiga. | Der Detektiv ermittelt. | f=la detective
 la novela negra | der Krimi | Ch | 60 | Leo una novela negra. | Ich lese einen Krimi. | id=novela_negra
 la novela histórica | der historische Roman | Ch | 60 | Leo una novela histórica. | Ich lese einen historischen Roman. | id=novela_historica
@@ -512,8 +512,8 @@ el predicado | das Prädikat | N | 60 | El predicado es largo. | Das Prädikat i
 el complemento | das Objekt | N | 60 | El complemento es directo. | Das Objekt ist direkt. | id=complemento_gramatica
 la subordinada | der Nebensatz | N | 60 | Hay una subordinada. | Es gibt einen Nebensatz.
 la oración subordinada | der Nebensatz | Ch | 60 | Es una oración subordinada. | Es ist ein Nebensatz. | id=oracion_subordinada
-el modo subjuntivo | der Konjunktiv | Ch | 60 | Uso el modo subjuntivo. | Ich benutze den Konjunktiv. | id=modo_subjuntivo
-el subjuntivo | der Subjunktiv | N | 60 | El subjuntivo es difícil. | Der Subjunktiv ist schwierig.
+el modo subjuntivo | der Subjuntivo | Ch | 60 | Uso el modo subjuntivo. | Ich benutze den Subjuntivo. | id=modo_subjuntivo
+el subjuntivo | der Subjuntivo | N | 60 | El subjuntivo es difícil. | Der Subjuntivo ist schwierig.
 el pretérito | das Präteritum | N | 60 | El pretérito es difícil. | Das Präteritum ist schwierig.
 el verbo irregular | das unregelmäßige Verb | Ch | 60 | Es un verbo irregular. | Es ist ein unregelmäßiges Verb. | id=verbo_irregular
 el tiempo verbal | die Zeitform | Ch | 60 | El tiempo verbal es el pasado. | Die Zeitform ist die Vergangenheit. | id=tiempo_verbal
@@ -532,7 +532,7 @@ el mecenas | der Mäzen | N | 60 | El mecenas paga. | Der Mäzen zahlt. | f=la m
 el mecenazgo | das Mäzenatentum | N | 60 | Hay mecenazgo. | Es gibt Mäzenatentum.
 el crowdfunding | das Crowdfunding | N | 60 | Hay un crowdfunding. | Es gibt ein Crowdfunding. | t
 la autoedición | das Selbstverlegen | N | 60 | La autoedición crece. | Selbstverlegen wächst.
-la derechos de autor | das Urheberrecht | Ch | 60 | Los derechos de autor son importantes. | Das Urheberrecht ist wichtig. | id=derechos_de_autor
+los derechos de autor | das Urheberrecht | Ch | 60 | Los derechos de autor son importantes. | Das Urheberrecht ist wichtig. | id=derechos_de_autor
 el plagio | das Plagiat | N | 60 | Es un plagio. | Es ist ein Plagiat.
 plagiar | plagiieren | V | 60 | No hay que plagiar. | Man darf nicht plagiieren.
 la autoría | die Urheberschaft | N | 60 | La autoría es clara. | Die Urheberschaft ist klar.
@@ -563,7 +563,7 @@ el barrio popular | das Arbeiterviertel | Ch | 59 | Vivo en un barrio popular. |
 la favela | die Favela | N | 59 | Es una favela. | Es ist eine Favela. | t
 el mercado | der Markt | N | 59 | El mercado es grande. | Der Markt ist groß. | id=mercado_calle
 el mercado callejero | der Straßenmarkt | Ch | 59 | Voy al mercado callejero. | Ich gehe zum Straßenmarkt. | id=mercado_callejero
-el vendedor ambulante | der Straßenhändler | Ch | 59 | Hay vendedores en la calle. | Es gibt Händler auf der Straße. | id=vendedor_ambulante
+el vendedor ambulante | der Straßenhändler | Ch | 59 | Un vendedor ambulante vende fruta. | Ein Straßenhändler verkauft Obst. | id=vendedor_ambulante
 el regateo | das Feilschen | N | 59 | El regateo es normal. | Feilschen ist normal.
 regatear | feilschen | V | 59 | Regateo el precio. | Ich feilsche um den Preis.
 la economía informal | die Schattenwirtschaft | Ch | 59 | Hay economía informal. | Es gibt Schattenwirtschaft. | id=economia_informal

@@ -24,7 +24,7 @@ la nómina | die Gehaltsabrechnung | N | 30 | Recibo la nómina cada mes. | Ich 
 el contrato (trabajo) | der Arbeitsvertrag | N | 30 | Mi contrato es indefinido. | Mein Vertrag ist unbefristet. | id=contrato_trabajo
 indefinido | unbefristet | Adj | 30 | El contrato es indefinido. | Der Vertrag ist unbefristet. | f=indefinida | t
 temporal | befristet | Adj | 30 | Tengo un contrato temporal. | Ich habe einen befristeten Vertrag. | fm=temporales
-la jubilación | der Ruhestand | N | 30 | Mi padre está en la jubilación. | Mein Vater ist im Ruhestand.
+la jubilación | der Ruhestand | N | 30 | Mi padre disfruta de la jubilación. | Mein Vater genießt den Ruhestand.
 el paro | die Arbeitslosigkeit | N | 30 | Estoy en el paro. | Ich bin arbeitslos.
 el currículum vitae | der Lebenslauf | Ch | 30 | Envío mi currículum vitae. | Ich schicke meinen Lebenslauf. | id=curriculum_vitae
 la entrevista | das Vorstellungsgespräch | N | 30 | Tengo una entrevista mañana. | Ich habe morgen ein Vorstellungsgespräch.
@@ -41,7 +41,7 @@ tener prisa por | es eilig haben | Ch | 30 | Tengo prisa por terminar. | Ich hab
 estar de vacaciones | im Urlaub sein | Ch | 30 | Mi jefe está de vacaciones. | Mein Chef ist im Urlaub. | id=estar_de_vacaciones
 estar de baja | krankgeschrieben sein | Ch | 30 | Mi colega está de baja. | Mein Kollege ist krankgeschrieben. | id=estar_de_baja
 estar en paro | arbeitslos sein | Ch | 30 | Estoy en paro desde mayo. | Ich bin seit Mai arbeitslos. | id=estar_en_paro
-la ventaja del trabajo | der Vorteil der Arbeit | Ch | 30 | Una ventaja es el horario. | Ein Vorteil ist die Arbeitszeit. | id=ventaja_trabajo
+la ventaja del trabajo | der Vorteil der Arbeit | Ch | 30 | La ventaja del trabajo es el horario. | Der Vorteil der Arbeit ist die Arbeitszeit. | id=ventaja_trabajo
 # ---- Meeting und Meinung (31)
 la reunión (trabajo) | die Sitzung | N | 31 | La reunión empieza a las diez. | Die Sitzung beginnt um zehn. | id=reunion_trabajo
 el orden del día | die Tagesordnung | Ch | 31 | El orden del día tiene cinco puntos. | Die Tagesordnung hat fünf Punkte. | id=orden_del_dia
@@ -57,7 +57,7 @@ el presupuesto (empresa) | das Budget | N | 31 | El presupuesto es pequeño. | D
 el objetivo (empresa) | das Unternehmensziel | N | 31 | Nuestro objetivo es crecer. | Unser Ziel ist zu wachsen. | id=objetivo_empresa
 la estrategia | die Strategie | N | 31 | Necesitamos una estrategia nueva. | Wir brauchen eine neue Strategie.
 la prioridad | die Priorität | N | 31 | La prioridad es el cliente. | Die Priorität ist der Kunde. | pl=las prioridades
-la ventaja competitiva | der Wettbewerbsvorteil | Ch | 31 | Es una ventaja para la empresa. | Es ist ein Vorteil für die Firma. | id=ventaja_empresa
+la ventaja competitiva | der Wettbewerbsvorteil | Ch | 31 | El precio es nuestra ventaja competitiva. | Der Preis ist unser Wettbewerbsvorteil. | id=ventaja_empresa
 el mercado (economía) | der Markt (Wirtschaft) | N | 31 | El mercado cambia rápido. | Der Markt ändert sich schnell. | id=mercado_economia
 el beneficio | der Gewinn, Nutzen | N | 31 | La empresa tiene beneficios. | Die Firma macht Gewinne.
 la pérdida | der Verlust | N | 31 | Hay pérdidas este año. | Dieses Jahr gibt es Verluste. | pl=las pérdidas
@@ -153,14 +153,14 @@ el coste | die Kosten | N | 31 | El coste es alto. | Die Kosten sind hoch. | pl=
 el valor | der Wert | N | 31 | El valor es alto. | Der Wert ist hoch. | pl=los valores
 la cifra | die Zahl, Ziffer | N | 31 | Las cifras son buenas. | Die Zahlen sind gut.
 el porcentaje | der Prozentsatz | N | 31 | El porcentaje es alto. | Der Prozentsatz ist hoch.
-el dato | die Angabe, das Datum | N | 31 | Necesito más datos. | Ich brauche mehr Daten. | id=dato
+el dato | die Angabe ; die Information | N | 31 | Necesito más datos. | Ich brauche mehr Daten. | id=dato
 el estudio | die Studie | N | 31 | El estudio dice que sí. | Die Studie sagt ja.
 la encuesta | die Umfrage | N | 31 | Hacemos una encuesta. | Wir machen eine Umfrage.
 la noticia | die Nachricht (News) | N | 35 | Tengo una buena noticia. | Ich habe eine gute Nachricht.
 el periódico | die Zeitung | N | 35 | Leo el periódico cada día. | Ich lese jeden Tag die Zeitung.
 el artículo | der Artikel | N | 35 | Leí un artículo interesante. | Ich las einen interessanten Artikel.
 actual | aktuell | Adj | 31 | La situación actual es difícil. | Die aktuelle Lage ist schwierig. | fm=actuales | ff=actual heißt aktuell, nicht „tatsächlich“ (das ist real).
-reciente | kürzlich | Adj | 31 | Es una noticia reciente. | Es ist eine aktuelle Nachricht. | fm=recientes
+reciente | aktuell ; neu | Adj | 31 | Es una noticia reciente. | Es ist eine aktuelle Nachricht. | fm=recientes
 anterior | vorherig | Adj | 31 | La reunión anterior fue larga. | Das vorherige Meeting war lang. | fm=anteriores
 siguiente | folgend | Adj | 31 | El punto siguiente es el presupuesto. | Der nächste Punkt ist das Budget. | fm=siguientes
 propio | eigen | Adj | 31 | Tengo mi propio negocio. | Ich habe mein eigenes Geschäft. | f=propia

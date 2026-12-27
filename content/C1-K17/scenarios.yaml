@@ -45,7 +45,7 @@ scenarios:
         acc: ["adjunto", "compulsada"]
         model: Adjunto una copia compulsada del pasaporte.
       - type: Bitte um eine Empfangsbestätigung.
-        acc: ["acuse de recibo"]
+        acc: ["acuse de recibo|confirm\\w*"]
         model: Les ruego que me manden un acuse de recibo.
 
   - n: 57
@@ -128,7 +128,7 @@ scenarios:
         model: ¿Qué otros gastos son deducibles?
         hint: absetzbar = deducible
       - say: "Las donaciones a ONG y algunos seguros, por ejemplo. | Zum Beispiel Spenden an NGOs und einige Versicherungen."
-      - type: Sag, dass du hättest mehr sparen können, wenn du die Quittungen aufbewahrt hättest.
+      - type: Sag, dass du mehr hättest sparen können, wenn du die Quittungen aufbewahrt hättest.
         acc: ["si hubiera|si hubiese", "habria"]
         model: Si hubiera guardado los recibos, habría podido ahorrar más.
         hint: si + Pluscuamperfecto de subjuntivo
@@ -137,6 +137,6 @@ scenarios:
         acc: ["hasta cuando|plazo|cuando"]
         model: ¿Hasta cuándo hay que presentar la declaración?
       - say: "Hasta finales de junio. | Bis Ende Juni."
-      - type: Frag, ob es dir passt, eine gemeinsame Erklärung zu machen.
+      - type: Frag, ob es sich für dich lohnt, eine gemeinsame Erklärung zu machen.
         acc: ["conjunta"]
         model: ¿Me conviene hacer la declaración conjunta?

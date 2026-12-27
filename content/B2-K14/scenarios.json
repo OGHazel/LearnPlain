@@ -184,7 +184,7 @@
        "you": "type",
        "q": "Schlag vor, dass ihr die Aufgaben künftig besser verteilt.",
        "acc": [
-        "(?<!\\w)(?:repart\\w*)(?!\\w)"
+        "(?<!\\w)(?:repart\\w*|distribu\\w*)(?!\\w)"
        ],
        "model": "Propongo que repartamos mejor las tareas.",
        "hint": "verteilen = repartir"
@@ -700,7 +700,7 @@
       {
        "who": "👩 Tutora",
        "es": "En inglés va bien, pero en lengua le cuesta.",
-       "de": "In Englisch läuft es gut, aber in Sprache tut er sich schwer."
+       "de": "In Englisch läuft es gut, aber im Spanischunterricht tut er sich schwer."
       },
       {
        "you": "choice",
@@ -773,7 +773,7 @@
        "you": "type",
        "q": "Bitte um eine Sprechstunde nächste Woche.",
        "acc": [
-        "(?<!\\w)(?:tutoria|reunion)(?!\\w)"
+        "(?<!\\w)(?:tutoria|reunion|cita)(?!\\w)"
        ],
        "model": "¿Podemos tener una tutoría la semana que viene?",
        "hint": ""
@@ -785,7 +785,7 @@
      "title": "Lesen",
      "item": {
       "title": "Carta a las familias: reunión del segundo trimestre",
-      "text": "Estimadas familias: les convocamos a la reunión de padres del segundo trimestre, que tendrá lugar el jueves 14 de marzo a las 17:30 en el aula de 3.º B. En la reunión, la tutora presentará los resultados de la primera evaluación y las calificaciones de cada asignatura, y explicará el plan de refuerzo para los alumnos que necesitan apoyo en matemáticas y lengua. También hablaremos de un tema que nos preocupa: en las últimas semanas ha aumentado el absentismo y varios alumnos han faltado a clase sin justificar la falta. Les recordamos que cualquier ausencia debe justificarse por escrito en un plazo de tres días. Por otro lado, queremos informarles de que el consejo escolar ha aprobado un programa de convivencia para prevenir el acoso escolar. Los alumnos participarán en talleres sobre respeto y comunicación, y habrá un buzón anónimo para comunicar cualquier problema. Les agradeceríamos que hablaran con sus hijos sobre este tema en casa. Si no pueden asistir a la reunión, pueden pedir una tutoría individual con la tutora. Atentamente, el equipo directivo Además, les informamos de que el horario de tutorías ha cambiado: a partir del próximo mes será los martes de 16:00 a 17:00. Para pedir cita, escriban a la tutora a través de la plataforma escolar o llamen a la secretaría del centro.",
+      "text": "Estimadas familias: les convocamos a la reunión de padres del segundo trimestre, que tendrá lugar el jueves 14 de marzo a las 17:30 en el aula de 3.º B. En la reunión, la tutora presentará los resultados de la primera evaluación y las calificaciones de cada asignatura, y explicará el plan de refuerzo para los alumnos que necesitan apoyo en matemáticas y lengua. También hablaremos de un tema que nos preocupa: en las últimas semanas ha aumentado el absentismo y varios alumnos han faltado a clase sin justificar la falta. Les recordamos que cualquier ausencia debe justificarse por escrito en un plazo de tres días. Por otro lado, queremos informarles de que el consejo escolar ha aprobado un programa de convivencia para prevenir el acoso escolar. Los alumnos participarán en talleres sobre respeto y comunicación, y habrá un buzón anónimo para comunicar cualquier problema. Les agradeceríamos que hablaran con sus hijos sobre este tema en casa. Si no pueden asistir a la reunión, pueden pedir una tutoría individual con la tutora. Además, les informamos de que el horario de tutorías ha cambiado: a partir del próximo mes será los martes de 16:00 a 17:00. Para pedir cita, escriban a la tutora a través de la plataforma escolar o llamen a la secretaría del centro. Atentamente, el equipo directivo",
       "gloss": {
        "aula": "Klassenzimmer",
        "apoyo": "Unterstützung",

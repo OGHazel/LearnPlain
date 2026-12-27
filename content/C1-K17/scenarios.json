@@ -17,14 +17,14 @@
      "words": [
       "escrito_k17",
       "acuse_de_recibo",
+      "certificado_k17",
       "certificado_empadronamiento",
       "permiso_de_residencia",
       "copia_compulsada",
       "requerimiento_oficial",
       "oficio",
       "instancia_solicitud",
-      "solicitante",
-      "interesado"
+      "solicitante"
      ]
     },
     {
@@ -222,7 +222,7 @@
        "you": "type",
        "q": "Bitte um eine Empfangsbestätigung.",
        "acc": [
-        "(?<!\\w)(?:acuse de recibo)(?!\\w)"
+        "(?<!\\w)(?:acuse de recibo|confirm\\w*)(?!\\w)"
        ],
        "model": "Les ruego que me manden un acuse de recibo.",
        "hint": ""
@@ -234,7 +234,7 @@
      "title": "Lesen",
      "item": {
       "title": "Contestación al requerimiento del arrendador",
-      "text": "Estimado señor Ferrer: en nombre y representación de mi clienta, doña Clara Vidal, arrendataria de la vivienda situada en la calle Cuba, número 14, me dirijo a usted en relación con su escrito del pasado 5 de marzo, en el que le requería el pago de 2.400 euros en concepto de reparación de desperfectos y le comunicaba su intención de no devolver la fianza. Tras el estudio de la documentación aportada por ambas partes, debo comunicarle que mi clienta no está conforme con dicho requerimiento, por los motivos que expongo a continuación. En primer lugar, el inventario firmado por usted el día de la entrega de llaves recoge expresamente que la pintura de las paredes presentaba manchas y que la cocina tenía una avería en el horno. Por lo tanto, no puede atribuirse a mi clienta un daño que ya existía al inicio del arrendamiento. En segundo lugar, conforme a la normativa vigente, el desgaste derivado del uso normal de la vivienda corre a cargo del arrendador, no del arrendatario. Las pequeñas marcas en el suelo que menciona en su escrito encajan claramente en este supuesto. En tercer lugar, el presupuesto que adjunta no detalla las reparaciones ni está firmado por ningún profesional, por lo que carece de valor probatorio. En virtud de lo anterior, le requiero formalmente para que, en un plazo de diez días desde la recepción de este escrito, proceda a la devolución íntegra de la fianza, que asciende a 850 euros. En caso de no recibir respuesta en dicho plazo, mi clienta se reserva el derecho de acudir a la vía judicial y reclamar, además de la fianza, los intereses correspondientes y las costas del procedimiento. No obstante, quedo a su disposición para buscar una solución amistosa, si así lo desea, mediante una reunión o una mediación. Sin otro particular, reciba un cordial saludo. Le recuerdo, asimismo, que la ley establece un plazo de un mes desde la entrega de llaves para devolver la fianza, plazo que en este caso ya ha vencido. A partir de ese momento, la cantidad debida genera intereses legales a favor de mi clienta. Le ruego, por tanto, que tenga en cuenta esta circunstancia a la hora de valorar la conveniencia de llegar a un acuerdo antes de que el asunto llegue al juzgado.",
+      "text": "Estimado señor Ferrer: en nombre y representación de mi clienta, doña Clara Vidal, arrendataria de la vivienda situada en la calle Cuba, número 14, me dirijo a usted en relación con su escrito del pasado 5 de marzo, en el que le requería el pago de 2.400 euros en concepto de reparación de desperfectos y le comunicaba su intención de no devolver la fianza. Tras el estudio de la documentación aportada por ambas partes, debo comunicarle que mi clienta no está conforme con dicho requerimiento, por los motivos que expongo a continuación. En primer lugar, el inventario firmado por usted el día de la entrega de llaves recoge expresamente que la pintura de las paredes presentaba manchas y que la cocina tenía una avería en el horno. Por lo tanto, no puede atribuirse a mi clienta un daño que ya existía al inicio del arrendamiento. En segundo lugar, conforme a la normativa vigente, el desgaste derivado del uso normal de la vivienda corre a cargo del arrendador, no del arrendatario. Las pequeñas marcas en el suelo que menciona en su escrito encajan claramente en este supuesto. En tercer lugar, el presupuesto que adjunta no detalla las reparaciones ni está firmado por ningún profesional, por lo que carece de valor probatorio. En virtud de lo anterior, le requiero formalmente para que, en un plazo de diez días desde la recepción de este escrito, proceda a la devolución íntegra de la fianza, que asciende a 850 euros. En caso de no recibir respuesta en dicho plazo, mi clienta se reserva el derecho de acudir a la vía judicial y reclamar, además de la fianza, los intereses correspondientes y las costas del procedimiento. Le recuerdo, asimismo, que la ley establece un plazo de un mes desde la entrega de llaves para devolver la fianza, plazo que en este caso ya ha vencido. A partir de ese momento, la cantidad debida genera intereses legales a favor de mi clienta. Le ruego, por tanto, que tenga en cuenta esta circunstancia a la hora de valorar la conveniencia de llegar a un acuerdo antes de que el asunto llegue al juzgado. No obstante, quedo a su disposición para buscar una solución amistosa, si así lo desea, mediante una reunión o una mediación. Sin otro particular, reciba un cordial saludo.",
       "gloss": {
        "en nombre y representación de": "im Namen und Auftrag von",
        "doña": "Frau",
@@ -810,7 +810,7 @@
       },
       {
        "you": "type",
-       "q": "Sag, dass du hättest mehr sparen können, wenn du die Quittungen aufbewahrt hättest.",
+       "q": "Sag, dass du mehr hättest sparen können, wenn du die Quittungen aufbewahrt hättest.",
        "acc": [
         "(?<!\\w)(?:si hubiera|si hubiese)(?!\\w)",
         "(?<!\\w)(?:habria)(?!\\w)"
@@ -841,7 +841,7 @@
       },
       {
        "you": "type",
-       "q": "Frag, ob es dir passt, eine gemeinsame Erklärung zu machen.",
+       "q": "Frag, ob es sich für dich lohnt, eine gemeinsame Erklärung zu machen.",
        "acc": [
         "(?<!\\w)(?:conjunta)(?!\\w)"
        ],

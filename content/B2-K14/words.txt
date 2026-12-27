@@ -156,7 +156,7 @@ la tutoría | das Elterngespräch | N | 44 | Tengo tutoría el lunes. | Ich habe
 el maestro | der Lehrer (Grundschule) | N | 44 | La maestra es muy buena. | Die Lehrerin ist sehr gut. | f=la maestra
 el profesorado | das Lehrerkollegium | N | 44 | El profesorado está de acuerdo. | Das Kollegium ist einverstanden.
 el AMPA | der Elternverein | N | 44 | Soy miembro del AMPA. | Ich bin Mitglied im Elternverein. | g=m | t | id=ampa
-el consejo escolar | der Schulrat | Ch | 44 | El consejo escolar decide. | Der Schulrat entscheidet. | id=consejo_escolar
+el consejo escolar | die Schulkonferenz | Ch | 44 | El consejo escolar decide. | Die Schulkonferenz entscheidet. | id=consejo_escolar
 escolar | schulisch | Adj | 44 | El año escolar empieza en septiembre. | Das Schuljahr beginnt im September. | fm=escolares
 la reunión de padres | der Elternabend | Ch | 44 | La reunión de padres es el jueves. | Der Elternabend ist am Donnerstag. | id=reunion_de_padres
 el boletín de notas | das Zeugnis | Ch | 44 | Recibimos el boletín de notas. | Wir bekamen das Zeugnis. | id=boletin_de_notas
@@ -165,7 +165,7 @@ el rendimiento escolar | die Schulleistung | Ch | 44 | El rendimiento escolar me
 el fracaso escolar | das Scheitern in der Schule | Ch | 44 | El fracaso escolar es un problema. | Schulversagen ist ein Problem. | id=fracaso_escolar
 el absentismo | das Fehlen | N | 44 | El absentismo es alto. | Die Fehlzeiten sind hoch.
 la asistencia | die Anwesenheit | N | 44 | La asistencia es obligatoria. | Die Anwesenheit ist Pflicht.
-faltar a clase | den Unterricht schwänzen | Ch | 44 | No quiero faltar a clase. | Ich will den Unterricht nicht versäumen. | id=faltar_a_clase
+faltar a clase | im Unterricht fehlen | Ch | 44 | No quiero faltar a clase. | Ich will nicht im Unterricht fehlen. | id=faltar_a_clase
 justificar la falta | das Fehlen entschuldigen | Ch | 44 | Tengo que justificar la falta. | Ich muss das Fehlen entschuldigen. | id=justificar_la_falta
 el horario escolar | der Stundenplan | Ch | 44 | El horario escolar es de nueve a cinco. | Der Stundenplan geht von neun bis fünf. | id=horario_escolar
 el comedor escolar | die Schulkantine | Ch | 44 | Mi hijo come en el comedor escolar. | Mein Sohn isst in der Schulkantine. | id=comedor_escolar
@@ -211,7 +211,7 @@ el niño con necesidades | das Kind mit Förderbedarf | Ch | 44 | Hay niños con
 la necesidad | die Notwendigkeit | N | 44 | Hay necesidad de refuerzo. | Es besteht Förderbedarf. | pl=las necesidades
 # ---- Verbraucherrechte (48)
 la ley de consumo | das Verbraucherrecht | Ch | 48 | La ley de consumo protege al comprador. | Das Verbraucherrecht schützt den Käufer. | id=ley_de_consumo
-la garantía legal | die gesetzliche Gewährleistung | Ch | 48 | La garantía legal es de dos años. | Die gesetzliche Gewährleistung beträgt zwei Jahre. | id=garantia_legal
+la garantía legal | die gesetzliche Gewährleistung | Ch | 48 | La garantía legal es de tres años. | Die gesetzliche Gewährleistung beträgt drei Jahre. | id=garantia_legal
 la conformidad | die Vertragsmäßigkeit | N | 48 | Hay falta de conformidad. | Es liegt ein Mangel vor.
 la falta de conformidad | der Mangel | Ch | 48 | El producto tiene falta de conformidad. | Das Produkt hat einen Mangel. | id=falta_de_conformidad
 el derecho de desistimiento | das Widerrufsrecht | Ch | 48 | Tengo derecho de desistimiento. | Ich habe ein Widerrufsrecht. | id=derecho_de_desistimiento
@@ -223,7 +223,7 @@ la tienda virtual | der Webshop | Ch | 48 | Compro en una tienda virtual. | Ich 
 virtual | virtuell | Adj | 48 | La reunión es virtual. | Das Meeting ist virtuell. | fm=virtuales
 el servicio técnico | der technische Kundendienst | Ch | 48 | Llamo al servicio técnico. | Ich rufe den Kundendienst an. | id=servicio_tecnico
 el servicio posventa | der Kundendienst nach dem Kauf | Ch | 48 | El servicio posventa es malo. | Der Kundendienst ist schlecht. | id=servicio_posventa
-los gastos de envío | die Versandkosten | Ch | 48 | Los gastos de envío son gratis. | Die Versandkosten sind gratis. | id=gastos_de_envio
+los gastos de envío | die Versandkosten | Ch | 48 | Los gastos de envío son cinco euros. | Die Versandkosten betragen fünf Euro. | id=gastos_de_envio
 el transportista | der Spediteur | N | 48 | El transportista llega mañana. | Der Spediteur kommt morgen. | f=la transportista
 la mensajería | der Kurierdienst | N | 48 | Uso una mensajería. | Ich nutze einen Kurierdienst.
 el repartidor | der Zusteller | N | 48 | El repartidor llamó al timbre. | Der Zusteller klingelte. | f=la repartidora
@@ -300,7 +300,7 @@ curar | heilen | V | 42 | El tratamiento cura la infección. | Die Behandlung he
 dedicarse a | sich widmen | Ch | 43 | Me dedico a la enseñanza. | Ich arbeite im Bildungsbereich. | id=dedicarse_a | fm=me dedico
 describir | beschreiben | V | 43 | Describo mi experiencia. | Ich beschreibe meine Erfahrung. | fm=descrito
 destruir | zerstören | V | 48 | El fuego destruyó la casa. | Das Feuer zerstörte das Haus. | fm=destruyo,destruyes,destruye,destruimos,destruyen,destruyó
-detener | anhalten | V | 48 | La policía detuvo al ladrón. | Die Polizei hielt den Dieb an. | fm=detengo,detienes,detiene,detenemos,detienen,detuvo
+detener | festnehmen ; anhalten | V | 48 | La policía detuvo al ladrón. | Die Polizei nahm den Dieb fest. | fm=detengo,detienes,detiene,detenemos,detienen,detuvo
 dibujar | zeichnen | V | 44 | Mi hijo dibuja muy bien. | Mein Sohn zeichnet sehr gut.
 eliminar | beseitigen | V | 48 | Hay que eliminar la cláusula. | Man muss die Klausel streichen.
 empeorar | schlechter werden | V | 42 | La situación empeora. | Die Lage wird schlechter.
@@ -419,7 +419,7 @@ el sentimiento | das Gefühl | N | 42 | Es un sentimiento fuerte. | Es ist ein s
 la voluntad | der Wille | N | 43 | Tengo voluntad. | Ich habe Willen.
 ajeno | fremd | Adj | 42 | Es un problema ajeno. | Es ist ein fremdes Problem. | f=ajena
 amargo | bitter | Adj | 42 | El café está amargo. | Der Kaffee ist bitter. | f=amarga
-ansioso | ängstlich | Adj | 42 | Estoy ansioso. | Ich bin ängstlich. | f=ansiosa
+ansioso | unruhig ; nervös | Adj | 42 | Estoy ansioso. | Ich bin unruhig. | f=ansiosa
 apasionado | leidenschaftlich | Adj | 43 | Es un profesor apasionado. | Er ist ein leidenschaftlicher Lehrer. | f=apasionada
 avergonzado | beschämt | Adj | 42 | Estoy avergonzado. | Ich schäme mich. | f=avergonzada
 cercano | nah | Adj | 42 | Es un amigo cercano. | Er ist ein enger Freund. | f=cercana

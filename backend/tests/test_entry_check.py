@@ -10,7 +10,7 @@ from apps.content.services import catalog
 from apps.learning.models import DayLog, LearnerProfile, LearnSession, LessonState, ReviewState
 from apps.learning.services import clock, sessions
 
-from .conftest import post
+from .conftest import post, run_placement
 from .test_session import answer, server_task, solve
 
 DAY = date(2026, 3, 2)
@@ -32,9 +32,7 @@ def placed_two(client, monkeypatch):
     (Aufgabe 9: früher über QUICK_COUNT=2; seit die Fragen gestreut werden, träfe das L01 und L07.)"""
     alle = catalog.placement()
     monkeypatch.setattr(catalog, "placement", lambda: [it for it in alle if it["lesson"] in ("L01", "L02")])
-    qs = client.get("/api/learning/placement").json()
-    sol = {it["id"]: it for it in alle}
-    r = post(client, "/api/learning/placement", {"answers": {q["id"]: sol[q["id"]]["a"] for q in qs}})
+    r, _ = run_placement(client, lambda it, k: True)
     assert r.json() == {"recognized": ["L01", "L02"], "start": third()}
     return get_user_model().objects.get(username="max")
 
@@ -98,9 +96,7 @@ def test_entry_check_is_not_a_learning_day(client, placed_two):
 
 
 def test_lessons_asked_in_placement_get_no_entry_check(client):
-    qs = client.get("/api/learning/placement").json()
-    sol = {it["id"]: it for it in catalog.placement()}
-    post(client, "/api/learning/placement", {"answers": {q["id"]: (1 - sol[q["id"]]["a"]) for q in qs}})
+    run_placement(client, lambda it, k: False)
     p = plan(client)
     assert p["kind"] == "lesson" and p["lesson"]["id"] == "L01"
 

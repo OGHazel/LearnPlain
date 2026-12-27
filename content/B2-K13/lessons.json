@@ -458,11 +458,11 @@
      "q": "Welche Form passt?",
      "o": [
       "guardara",
-      "guarde"
+      "guardaba"
      ],
      "a": 0,
      "code": "TEM",
-     "why": "pidió (Vergangenheit) → guardara."
+     "why": "pedir que → Subjuntivo, pidió (Vergangenheit) → guardara."
     },
     {
      "s": "Quiero que me ___ al especialista.",
@@ -493,7 +493,7 @@
      "o": [
       "revisara",
       "revisa",
-      "revise"
+      "revisaba"
      ],
      "a": 0,
      "code": "TEM",
@@ -1386,7 +1386,9 @@
     {
      "p": "Schön, dass du gekommen bist. → ?",
      "a": [
-      "me alegro de que hayas venido"
+      "me alegro de que hayas venido",
+      "me alegra que hayas venido",
+      "qué bien que hayas venido"
      ],
      "code": "TEM"
     },

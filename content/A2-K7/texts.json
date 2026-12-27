@@ -69,8 +69,8 @@
       "kind": "read",
       "genre": "Einladung",
       "title": "¡Fiesta de cumpleaños!",
-      "es": "¡Hola a todos! El sábado 20 voy a celebrar mi cumpleaños en casa. La fiesta empieza a las nueve. Voy a hacer una cena, pero si queréis, podéis traer algo para beber. No hace falta traer regalo, de verdad. Por favor, confirmad antes del jueves para saber cuántos somos. ¡Os espero! Lucía Vivo en la calle Sagunto, 8. ¡Va a ser una noche genial!",
-      "de": "Hallo zusammen! Am Samstag, dem 20., feiere ich meinen Geburtstag zu Hause. Die Party beginnt um neun. Ich mache ein Abendessen, aber wenn ihr wollt, könnt ihr etwas zu trinken mitbringen. Ihr müsst wirklich kein Geschenk mitbringen. Bitte sagt bis Donnerstag zu, damit ich weiß, wie viele wir sind. Ich freue mich auf euch! Lucía Ich wohne in der Calle Sagunto 8. Das wird ein toller Abend!",
+      "es": "¡Hola a todos! El sábado 20 voy a celebrar mi cumpleaños en casa. La fiesta empieza a las nueve. Voy a hacer una cena, pero si queréis, podéis traer algo para beber. No hace falta traer regalo, de verdad. Por favor, confirmad antes del jueves para saber cuántos somos. Vivo en la calle Sagunto, 8. ¡Va a ser una noche genial! ¡Os espero! Lucía",
+      "de": "Hallo zusammen! Am Samstag, dem 20., feiere ich meinen Geburtstag zu Hause. Die Party beginnt um neun. Ich mache ein Abendessen, aber wenn ihr wollt, könnt ihr etwas zu trinken mitbringen. Ihr müsst wirklich kein Geschenk mitbringen. Bitte sagt bis Donnerstag zu, damit ich weiß, wie viele wir sind. Ich wohne in der Calle Sagunto 8. Das wird ein toller Abend! Ich freue mich auf euch! Lucía",
       "gloss": {
         "no hace falta": "es ist nicht nötig",
         "de verdad": "wirklich",
@@ -118,8 +118,8 @@
       "kind": "read",
       "genre": "Aushang",
       "title": "Normas de la comunidad",
-      "es": "Estimados vecinos: les recordamos algunas normas. Por favor, saquen la basura entre las ocho y las diez de la noche y separen el papel, el plástico y el cristal. Está prohibido hacer ruido después de las once. Las bicicletas no pueden estar en el portal. Si hay una avería, avisen al portero. Gracias. La administración Tampoco se puede fumar en la escalera.",
-      "de": "Liebe Nachbarn, wir erinnern Sie an einige Regeln. Bitte bringen Sie den Müll zwischen acht und zehn Uhr abends hinaus und trennen Sie Papier, Plastik und Glas. Nach elf Uhr ist Lärm verboten. Fahrräder dürfen nicht im Hauseingang stehen. Wenn etwas kaputt ist, sagen Sie dem Hausmeister Bescheid. Danke. Die Verwaltung Auch im Treppenhaus darf man nicht rauchen.",
+      "es": "Estimados vecinos: les recordamos algunas normas. Por favor, saquen la basura entre las ocho y las diez de la noche y separen el papel, el plástico y el cristal. Está prohibido hacer ruido después de las once. Las bicicletas no pueden estar en el portal. Tampoco se puede fumar en la escalera. Si hay una avería, avisen al portero. Gracias. La administración",
+      "de": "Liebe Nachbarn, wir erinnern Sie an einige Regeln. Bitte bringen Sie den Müll zwischen acht und zehn Uhr abends hinaus und trennen Sie Papier, Plastik und Glas. Nach elf Uhr ist Lärm verboten. Fahrräder dürfen nicht im Hauseingang stehen. Auch im Treppenhaus darf man nicht rauchen. Wenn etwas kaputt ist, sagen Sie dem Hausmeister Bescheid. Danke. Die Verwaltung",
       "gloss": {
         "estimados": "liebe (formell)",
         "separen": "trennen Sie",

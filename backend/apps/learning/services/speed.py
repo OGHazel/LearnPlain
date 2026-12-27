@@ -9,6 +9,7 @@ from django.utils import timezone
 from ..models import SpeedRun
 from . import clock
 from .insights import done_lessons
+from .session_builder import shuffled
 
 SECONDS = 45
 ITEMS = 40
@@ -30,7 +31,7 @@ def new_round(user) -> dict:
     pool = [x for L in done for x in L.get("mixed", []) + L.get("choice", []) if len(x.get("o", [])) <= 3]
     rng = random.Random()
     rng.shuffle(pool)
-    run = SpeedRun.objects.create(user=user, day=clock.today(), items=pool[:ITEMS])
+    run = SpeedRun.objects.create(user=user, day=clock.today(), items=[shuffled(x) for x in pool[:ITEMS]])
     return {"id": run.id, "seconds": SECONDS, "items": [{"s": x["s"], "o": x["o"]} for x in run.items]}
 
 

@@ -99,7 +99,7 @@ scenarios:
         acc: ["tostada"]
         model: Sí, una tostada, por favor.
         hint: la tostada → una tostada
-      - say: "¡Aquí tiene! Un café con leche y una tostada. | Bitte schön! Ein Milchkaffee und ein Toast."
+      - say: "¡Aquí tienes! Un café con leche y una tostada. | Bitte schön! Ein Milchkaffee und ein Toast."
       - type: Du möchtest bezahlen. Bitte um die Rechnung.
         acc: ["cuenta"]
         model: La cuenta, por favor.

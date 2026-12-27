@@ -55,7 +55,7 @@ scenarios:
         - "En Argentina se usa ___ en vez de tú. | vos / vosotros | 0 | PRO | voseo: vos."
         - "En Latinoamérica no se usa ___; se dice ustedes. | vosotros / usted | 0 | PRO | vosotros nur in Spanien."
         - "Me sorprendió que en algunos países ___ coger de otra forma. | entendieran / entendían | 0 | MOD | Gefühl in der Vergangenheit + Imperf. Subj."
-        - "El español ___ América tiene muchas variantes. | de / en | 0 | PRE | el español de América."
+        - "El español ___ América tiene muchas variantes. | de / a | 0 | PRE | el español de América."
       type:
         - "Muchos ___ viven en América. (Spanischsprachige) | Spanischsprachige | hispanohablantes | LEX | el hispanohablante"
         - "Viví un año en la ___ de los Andes. (Gebirge) | Gebirge | cordillera | LEX | la cordillera"

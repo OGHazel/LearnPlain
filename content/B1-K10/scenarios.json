@@ -788,7 +788,7 @@
       },
       {
        "you": "type",
-       "q": "Bitte, eine Nachricht für Herrn García zu hinterlassen.",
+       "q": "Bitte darum, eine Nachricht für Herrn García zu hinterlassen.",
        "acc": [
         "(?<!\\w)(?:recado|mensaje)(?!\\w)"
        ],

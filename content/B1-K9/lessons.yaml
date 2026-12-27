@@ -174,7 +174,7 @@ lessons:
     a: 0
     code: TEM
     why: ayer → Indefinido.
-  - s: El fontanero ___ a las diez, más o menos.
+  - s: Mañana el fontanero ___ a las diez, más o menos.
     o:
     - vendrá
     - vino
@@ -184,7 +184,7 @@ lessons:
   - s: ¿___ ayudarme, por favor?
     o:
     - Podría
-    - Podrá
+    - Podré
     a: 0
     code: REG
     why: Bitte → Condicional.
@@ -284,7 +284,7 @@ lessons:
     - 0
   - - ¿___ ayudarme? (höflich)
     - - Podría
-      - Puede
+      - Podré
     - 0
   - - decir → él ___ (Futuro)
     - - dirá

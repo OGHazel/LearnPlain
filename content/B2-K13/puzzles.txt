@@ -2,7 +2,7 @@
 41 | El dueño quería que firmáramos el contrato antes del lunes. | Der Eigentümer wollte, dass wir den Vertrag vor Montag unterschreiben. | firmamos,firmemos
 41 | Si hubiera leído la cláusula, no habría aceptado esas condiciones. | Hätte ich die Klausel gelesen, hätte ich diese Bedingungen nicht akzeptiert. | había,he
 41 | Me pidió que le enviara una copia del contrato por correo. | Er bat mich, ihm eine Kopie des Vertrags per Mail zu schicken. | envío,enviaba
-41 | Aunque el precio fuera alto, el piso me gustaba mucho. | Auch wenn der Preis hoch war, gefiel mir die Wohnung sehr. | era,es
+41 | Aunque el precio fuera más alto, alquilaría el piso. | Selbst wenn der Preis höher wäre, würde ich die Wohnung mieten. | ser,siendo
 41 | Buscaba un piso que estuviera cerca del trabajo y fuera barato. | Ich suchte eine Wohnung, die nah an der Arbeit und günstig wäre. | está,es
 41 | Como si fuera su casa, el dueño entró sin llamar a la puerta. | Als wäre es sein Haus, kam der Eigentümer herein, ohne zu klopfen. | era,es
 45 | El médico me recomendó que tomara el medicamento después de comer. | Der Arzt empfahl mir, das Medikament nach dem Essen zu nehmen. | tomo,tome

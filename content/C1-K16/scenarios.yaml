@@ -32,7 +32,7 @@ scenarios:
         acc: ["seguro medico|plan de pensiones"]
         model: ¿Y qué hay de la retribución en especie, como el seguro médico o el plan de pensiones?
         hint: Sachleistungen = la retribución en especie
-      - choice: Sag, dass du hättest zusagen können, wenn sie dir das früher angeboten hätten.
+      - choice: Sag, dass du zugesagt hättest, wenn sie dir das früher angeboten hätten.
         o:
           - "+Si me lo hubieran ofrecido antes, habría aceptado sin dudarlo."
           - "Si me lo hubieran ofrecido antes, había aceptado sin dudarlo. | irreale Folge: habría aceptado. | MOD"
@@ -181,7 +181,7 @@ scenarios:
           - "+Quiero ayudar para que los que acaban de llegar se integren más rápido."
           - "Quiero ayudar para que los que acaban de llegar se integran más rápido. | para que + Subjuntivo: se integren. | MOD"
           - "Quiero ayudar por que los que acaban de llegar se integren más rápido. | Zweck → para que. | PP"
-      - say: "Tenemos un comedor social y clases de español. ¿Qué prefieres? | Wir haben eine Tafel und Spanischkurse. Was ist dir lieber?"
+      - say: "Tenemos un comedor social y clases de español. ¿Qué prefieres? | Wir haben eine Suppenküche und Spanischkurse. Was ist dir lieber?"
       - type: Sag, dass du lieber Kurse gibst, weil du weißt, wie schwer eine neue Sprache ist.
         acc: ["clases", "dificil"]
         model: Prefiero dar clases, porque sé lo difícil que es aprender un idioma nuevo.

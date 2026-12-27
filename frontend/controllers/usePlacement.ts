@@ -1,50 +1,38 @@
 "use client";
-// Einstufung: Schnelldurchlauf (15 Fragen) beim Start oder Wiederholung mit allen offenen Fragen.
-// Jede Lektion entscheidet der Server einzeln.
+// Einstufung: Schnelldurchlauf beim Start oder Wiederholung mit allen offenen Lektionen. Der Server gibt nach
+// jeder Antwort die nächste Frage vor, weil davon abhängt, ob eine Lektion schon entschieden ist.
 import { useState } from "react";
-import type { PlacementMode, PlacementQuestion, PlacementResult } from "@/models";
+import type { PlacementMode, PlacementNext, PlacementResult } from "@/models";
 import * as learning from "@/services/learning";
+
+type Answers = Record<string, number | null>;
+const SHOW_PICK_MS = 300;
 
 export function usePlacement(mode: PlacementMode = "quick") {
   const [phase, setPhase] = useState<"intro" | "quiz" | "result">("intro");
-  const [questions, setQuestions] = useState<PlacementQuestion[]>([]);
-  const [answers, setAnswers] = useState<(number | null)[]>([]);
+  const [now, setNow] = useState<PlacementNext | null>(null);
+  const [answers, setAnswers] = useState<Answers>({});
   const [picked, setPicked] = useState<number | null>(null);
   const [result, setResult] = useState<PlacementResult | null>(null);
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
 
-  async function begin() {
-    setError(""); setBusy(true);
+  async function advance(all: Answers) {
+    setBusy(true); setError(""); setAnswers(all);
     try {
-      const qs = await learning.placementQuestions(mode);
-      setQuestions(qs); setAnswers([]);
-      if (qs.length) setPhase("quiz"); else setError("Keine offenen Fragen: alle Lektionen sind gelernt oder erkannt.");
-    }
-    catch (e: any) { setError(e.message); }
-    finally { setBusy(false); }
-  }
-  async function submit(all: (number | null)[]) {
-    setBusy(true); setError("");
-    try {
-      setResult(await learning.place(mode, Object.fromEntries(questions.map((q, k) => [q.id, all[k]]))));
-      setPhase("result");
-    }
-    catch (e: any) {
+      const [n] = await Promise.all([learning.placementNext(mode, all), new Promise(r => setTimeout(r, SHOW_PICK_MS))]);
+      if (n.question) { setNow(n); setPhase("quiz"); setPicked(null); }
+      else if (!Object.keys(all).length) setError("Keine offenen Fragen: alle Lektionen sind gelernt oder erkannt.");
+      else { setResult(await learning.place(mode, all)); setPhase("result"); }
+    } catch (e: any) {
       if (e.status === 409) { window.location.href = mode === "quick" ? "/" : "/start"; return; }
       setError(e.message);
     } finally { setBusy(false); }
   }
   function choose(k: number | null) {
-    if (picked !== null || busy) return;
+    if (picked !== null || busy || !now?.question) return;
     setPicked(k ?? -1);
-    setTimeout(() => {
-      const next = [...answers, k];
-      setAnswers(next); setPicked(null);
-      if (next.length === questions.length) submit(next);
-    }, 300);
+    advance({ ...answers, [now.question.id]: k });
   }
-  const index = answers.length;
-  return { phase, question: questions[index], index, total: questions.length, picked, result, error, busy, begin, choose,
-           retry: () => submit(answers) };
+  return { phase, now, picked, result, error, busy, begin: () => advance({}), choose, retry: () => advance(answers) };
 }

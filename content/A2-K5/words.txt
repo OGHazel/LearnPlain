@@ -121,15 +121,15 @@ la ruta | die Route | N | 23 | La ruta es muy larga. | Die Route ist sehr lang.
 el camino | der Weg | N | 23 | El camino es difícil. | Der Weg ist schwierig.
 el sendero | der Wanderpfad | N | 23 | El sendero está cerrado. | Der Wanderpfad ist gesperrt. | t
 la mochila | der Rucksack | N | 23 | Llevé una mochila pequeña. | Ich trug einen kleinen Rucksack.
-la bolsa de agua | die Trinkflasche | Ch | 23 | Llevo mucha agua. | Ich habe viel Wasser dabei. | id=bolsa_de_agua
+la cantimplora | die Trinkflasche | N | 23 | Llevo agua en la cantimplora. | Ich habe Wasser in der Trinkflasche. | id=bolsa_de_agua
 la cima | der Gipfel | N | 23 | Llegamos a la cima a las doce. | Wir erreichten den Gipfel um zwölf. | t
 subir (montaña) | besteigen | V | 23 | Subimos la montaña. | Wir bestiegen den Berg. | id=subir_montana
 sacar fotos | Fotos machen | Ch | 23 | Saqué muchas fotos. | Ich machte viele Fotos. | id=sacar_fotos
-mojarse | nass werden | V | 23 | Me mojé en la lluvia. | Ich wurde im Regen nass.
+mojarse | nass werden | V | 23 | Me mojé con la lluvia. | Ich wurde im Regen nass.
 cansarse | müde werden | V | 23 | Me cansé mucho. | Ich wurde sehr müde.
 perderse | sich verirren | V | 23 | Nos perdimos en el bosque. | Wir verirrten uns im Wald. | vt=e→ie
 empezar a | anfangen zu | Ch | 23 | Empezó a llover. | Es fing an zu regnen. | id=empezar_a
-volver a | wieder tun | Ch | 23 | Volvimos a casa tarde. | Wir kamen spät nach Hause. | id=volver_a
+volver a | wieder tun | Ch | 23 | Volvimos a perder el tren. | Wir verpassten schon wieder den Zug. | id=volver_a
 tener que | müssen | Ch | 14 | Tengo que coger el tren. | Ich muss den Zug nehmen. | id=tener_que | mn=tener que + Infinitiv = müssen.
 hay que | man muss | Ch | 14 | Hay que validar el billete. | Man muss die Fahrkarte entwerten. | id=hay_que
 tener prisa | es eilig haben | Ch | 14 | Tengo prisa. | Ich habe es eilig. | id=tener_prisa

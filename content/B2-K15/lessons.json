@@ -205,12 +205,16 @@
        ],
        [
         [
+         "",
+         "No contestó: ya "
+        ],
+        [
          "b",
-         "Habrían sido"
+         "habría salido"
         ],
         [
          "",
-         " las diez cuando llegó."
+         "."
         ]
        ]
       ],
@@ -342,11 +346,15 @@
       ],
       [
        "i",
-       " – nicht "
+       " – gleichwertig ist "
+      ],
+      [
+       "b",
+       "hubiera votado"
       ],
       [
        "",
-       "hubiera votado* im Hauptsatz (das hört man umgangssprachlich, gilt aber als weniger formell)."
+       "*, auch im Hauptsatz."
       ]
      ]
     }
@@ -504,14 +512,14 @@
      "why": "Vermutung jetzt → habrá."
     },
     {
-     "s": "El concejal dijo que ___ más zonas verdes.",
+     "s": "El concejal prometió que al año siguiente ___ más zonas verdes.",
      "o": [
       "habría",
       "habrá"
      ],
      "a": 0,
      "code": "TEM",
-     "why": "dijo → Condicional."
+     "why": "prometió + Zukunft von damals → Condicional."
     },
     {
      "s": "Es posible que la propuesta ya ___ aprobada.",

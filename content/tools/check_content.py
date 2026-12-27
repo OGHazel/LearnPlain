@@ -40,6 +40,41 @@ EL_FEM = {
     "aguila",
     "hampa",
 }
+# Männliche Nomen auf -a, die keine der Endungen in EL_A haben
+EL_MASC_A = {
+    "ampa",
+    "iva",
+    "mediodía",
+    "colega",
+    "giga",
+    "guía",
+    "mapa",
+    "pediatra",
+    "pesticida",
+    "quechua",
+    "tequila",
+    "tranvía",
+    "yoga",
+    "día",
+}
+EL_A = re.compile(r"(ma|ista|asta|eta|euta|crata|pata)$")
+LA_S = re.compile(r"(is|us|tos|betes)$")  # la crisis, la tos, la diabetes: Einzahl
+
+
+def article_problem(es):
+    """Artikel und Endung passen nicht zusammen („el bandeja“, „la derechos de autor“)."""
+    m = re.match(r"(el|la) (\w+)", es.lower())
+    if not m:
+        return None
+    art, noun = m.groups()
+    if art == "el" and noun not in EL_FEM | EL_MASC_A:
+        if re.search(r"(ción|sión|dad|tad|tud)$", noun) or (noun.endswith("a") and not EL_A.search(noun)):
+            return "Endung spricht für la"
+    if art == "la" and re.search(r"[aeo]s$", noun) and not LA_S.search(noun):
+        return "Mehrzahl braucht los oder las"
+    return None
+
+
 # Planwerte für Lesetexte (Wörter) je Stufe
 READ_LEN = {"A1": (25, 90), "A2": (60, 160), "B1": (120, 260), "B2": (200, 420), "C1": (350, 750)}
 COVER = {"read": 0.95, "listen": 0.95, "role": 0.98, "parrot": 1.0}  # Anteil bekannter Wörter (ohne Glossar)
@@ -64,6 +99,13 @@ def E(where, msg):
 
 def W(where, msg):
     warn.append(f"Warnung {where}: {msg}")
+
+
+def no_brackets(where, answers):
+    """Was in Klammern steht, tippt niemand mit ein."""
+    for a in answers:
+        if "(" in a:
+            E(where, f"Klammerzusatz in der Lösung: {a}")
 
 
 from forms import bare, strip_acc, tokens, word_forms  # tools/ liegt beim Aufruf im Suchpfad
@@ -164,6 +206,7 @@ def check_lesson(L, where, n_blocks):
         n_gap = it["s"].count("___")
         if n_gap > 1 and any(len(a.split()) != n_gap for a in it["a"]):
             E(where, f"{n_gap} Lücken, aber die Antwort hat eine andere Wortzahl: {it['s']}")
+        no_brackets(where, it["a"])
         sp.append(it["s"].replace("___", it["a"][0]))
         sp += it["a"]
     for it in L.get("order", []):
@@ -173,6 +216,7 @@ def check_lesson(L, where, n_blocks):
         code(it.get("code"))
         sp += [v[1] for v in it.get("vars", [])]
         if not any(a.startswith("-") for a in it.get("a", [])):  # gefragt ist eine Endung („-amos“), kein Wort
+            no_brackets(where, it.get("a", []))
             sp += it.get("a", [])
     n = L.get("notice")
     if n:
@@ -252,6 +296,8 @@ for c in clusters:
                 E(where, f"Szenario {sorted(bad)} gehört nicht zu diesem Cluster")
             if not isinstance(w.get("de"), list) or not w.get("de"):
                 E(where, "de muss eine nicht-leere Liste sein")
+            if problem := article_problem(w.get("es", "")):
+                E(where, f"„{w['es']}“: {problem}")
             ex = w.get("ex")
             if not (isinstance(ex, list) and len(ex) == 2 and all(isinstance(x, str) and x for x in ex)):
                 E(where, "ex muss [Spanisch, Deutsch] sein")
@@ -415,6 +461,7 @@ for c in clusters:
                     if it.get("code") not in CODES:
                         E(where, f"unbekannter Code {it.get('code')}")
                 for it in u.get("type", []):
+                    no_brackets(where, it["a"])
                     spanish += [it["s"]] + it["a"]
                     if it.get("code") not in CODES:
                         E(where, f"unbekannter Code {it.get('code')}")
@@ -526,6 +573,9 @@ if len(set(pl_ids)) != len(pl_ids) or None in pl_ids:
     E("placement", "Einstufung: IDs fehlen oder doppelt (Builder laufen lassen)")
 for lid in sorted(lesson_ids - check_ids - {it.get("lesson") for it in (pl or {}).get("items", [])}):
     E("placement", f"Einstufung: keine Frage für Lektion {lid}")
+for lid, n in Counter(it.get("lesson") for it in (pl or {}).get("items", [])).items():
+    if n != 3:  # erkannt ab zwei richtigen von drei Antworten
+        E("placement", f"Einstufung: Lektion {lid} braucht 3 Fragen, hat {n}")
 for it in (pl or {}).get("items", []):
     if it.get("lesson") not in lesson_ids:
         E("placement", f"Einstufung: Lektion {it.get('lesson')} gibt es nicht")

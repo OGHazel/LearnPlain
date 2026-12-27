@@ -155,7 +155,7 @@
    "id": "L04-2"
   },
   {
-   "s": "(nosotros) ___ a las dos.",
+   "s": "Todos los días ___ a las dos. (nosotros)",
    "o": [
     "comemos",
     "comimos"
@@ -364,10 +364,10 @@
    "id": "L10-3"
   },
   {
-   "s": "De pequeño ___ en un pueblo. (yo)",
+   "s": "De pequeño siempre ___ en la calle. (yo)",
    "o": [
-    "vivía",
-    "viví"
+    "jugaba",
+    "jugué"
    ],
    "a": 0,
    "code": "TEM",
@@ -840,7 +840,7 @@
    "s": "Me pidió que ___ paciencia.",
    "o": [
     "tuviera",
-    "tenga"
+    "tenía"
    ],
    "a": 0,
    "code": "TEM",
@@ -925,7 +925,7 @@
    "id": "L27-3"
   },
   {
-   "s": "«Estoy cansado.» → Dijo que ___ cansado.",
+   "s": "«Estoy cansado.» → Dijo que aquel día ___ cansado.",
    "o": [
     "estaba",
     "está"
@@ -939,7 +939,7 @@
    "s": "«Lo haré.» → Dijo que lo ___.",
    "o": [
     "haría",
-    "hará"
+    "hiciera"
    ],
    "a": 0,
    "code": "TEM",
@@ -991,7 +991,7 @@
    "id": "L29-3"
   },
   {
-   "s": "Para el lunes ___ terminado. (yo)",
+   "s": "Mañana a las ocho ya ___ terminado. (yo)",
    "o": [
     "habré",
     "había"
@@ -1082,7 +1082,7 @@
    "s": "El hecho de que no ___ me preocupa.",
    "o": [
     "conteste",
-    "contesta"
+    "contestar"
    ],
    "a": 0,
    "code": "TEM",

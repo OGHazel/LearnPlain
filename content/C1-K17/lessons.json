@@ -1089,11 +1089,11 @@
       ],
       [
        "i",
-       " – ohne "
+       ". Ohne "
       ],
       [
        "",
-       "de* würde es zur Pflicht."
+       "de* denkt man zuerst an eine Pflicht; als Vermutung kommt es aber auch vor."
       ]
      ]
     }
@@ -1138,7 +1138,7 @@
      "q": "Vermutung:",
      "o": [
       "Debe de",
-      "Debe"
+      "Tiene de"
      ],
      "a": 0,
      "code": "LEX",
@@ -1373,7 +1373,7 @@
     {
      "vars": [
       [
-       "___ dos años aquí viviendo. (yo, llevar)",
+       "___ dos años viviendo aquí. (yo, llevar)",
        "llevo"
       ],
       [

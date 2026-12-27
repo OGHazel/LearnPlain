@@ -2418,11 +2418,12 @@
  },
  {
   "id": "bolsa_de_agua",
-  "es": "la bolsa de agua",
+  "es": "la cantimplora",
   "de": [
    "die Trinkflasche"
   ],
-  "wt": "Chunk",
+  "wt": "N",
+  "g": "f",
   "lvl": "A2",
   "cl": "A2-K5",
   "scen": [
@@ -2431,8 +2432,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Llevo mucha agua.",
-   "Ich habe viel Wasser dabei."
+   "Llevo agua en la cantimplora.",
+   "Ich habe Wasser in der Trinkflasche."
   ]
  },
  {
@@ -2508,7 +2509,7 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Me mojé en la lluvia.",
+   "Me mojé con la lluvia.",
    "Ich wurde im Regen nass."
   ]
  },
@@ -2585,8 +2586,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Volvimos a casa tarde.",
-   "Wir kamen spät nach Hause."
+   "Volvimos a perder el tren.",
+   "Wir verpassten schon wieder den Zug."
   ]
  },
  {

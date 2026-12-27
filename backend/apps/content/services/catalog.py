@@ -13,6 +13,7 @@ from typing import Any
 from django.conf import settings
 
 from ..models import Cluster, ContentImport, GameSlot, Lesson, PlacementItem, Puzzle, Scenario, SpeechSet, Word
+from .audio import spoken
 
 
 def version() -> int:
@@ -21,6 +22,7 @@ def version() -> int:
 
 def invalidate() -> None:
     _words.cache_clear()
+    _by_meaning.cache_clear()
     _puzzles.cache_clear()
     _clusters.cache_clear()
     _lessons.cache_clear()
@@ -32,7 +34,25 @@ def invalidate() -> None:
 
 @lru_cache(maxsize=4)
 def _words(ver: int) -> dict:
-    return {w["id"]: w for w in Word.objects.values()}
+    """Ohne den Zusatz in Klammern („la cocina (cocina)“): Er trennt in den Quelldaten nur gleich geschriebene
+    Einträge und ist weder zum Anzeigen noch zum Eintippen gedacht."""
+    return {w["id"]: {**w, "es": spoken(w["es"])} for w in Word.objects.values()}
+
+
+@lru_cache(maxsize=4)
+def _by_meaning(ver: int) -> dict:
+    """Deutsche Bedeutung (klein) -> spanische Wörter."""
+    out: dict[str, set[str]] = {}
+    for w in _words(ver).values():
+        for de in w["de"]:
+            out.setdefault(de.lower(), set()).add(w["es"])
+    return out
+
+
+def same_meaning(wid: str) -> list[str]:
+    """Andere Wörter mit derselben Hauptbedeutung („antworten“: contestar, responder)."""
+    w = words()[wid]
+    return sorted(_by_meaning(version()).get(w["de"][0].lower(), set()) - {w["es"]})
 
 
 @lru_cache(maxsize=4)
@@ -166,7 +186,7 @@ def _forms(ver: int) -> dict:
 
 
 def is_word_form(form: str) -> bool:
-    return form.lower() in _forms(version())
+    return form.lower() in _forms(version()) or form.lower() in _glossary(version())
 
 
 def _plain(s: str) -> str:

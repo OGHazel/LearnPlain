@@ -1,5 +1,6 @@
-"""Einstufung im Schnelldurchlauf: 15 ausgewählte Fragen ab Lektion 1, jede Lektion wird einzeln
-entschieden. Der Test lässt sich später mit allen offenen Fragen wiederholen."""
+"""Einstufung Frage für Frage (Aufgabe 17, Regel von Maurice): je Lektion eine Frage und danach zwei weitere,
+egal ob richtig oder falsch. „Weiß ich nicht“ oder zweimal hintereinander falsch beendet die Lektion, sie
+gilt als nicht gekonnt. Erkannt ist eine Lektion mit mindestens zwei richtigen Antworten."""
 
 from datetime import date, timedelta
 
@@ -10,9 +11,11 @@ from apps.content.services import catalog
 from apps.learning.models import LessonState, ReviewState
 from apps.learning.services import clock, placement
 
-from .conftest import post
+from .conftest import post, run_placement
 
 DAY = date(2026, 3, 2)  # ein Montag
+NEXT = "/api/learning/placement/next"
+PLACE = "/api/learning/placement"
 
 
 @pytest.fixture(autouse=True)
@@ -20,11 +23,9 @@ def fixed_day(monkeypatch):
     monkeypatch.setattr(clock, "today", lambda: DAY)
 
 
-@pytest.fixture(autouse=True)
+@pytest.fixture
 def a1_only(db, monkeypatch):
-    """Die Tests hier beschreiben das Verfahren bis 15 Lektionen (jede Lektion einzeln entschieden). Seit
-    Aufgabe 10 hat der Kurs mehr Lektionen und streut; darum laufen sie auf dem A1-Ausschnitt. Die Streuung
-    prüfen die Tests mit fake_catalog und test_real_course_spreads."""
+    """Bis 15 Lektionen fragt der Schnelldurchlauf alle ab; darüber streut er."""
     lessons, items = catalog.lessons(), catalog.placement()
     a1 = [L for L in lessons if L["cluster"].startswith("A1-")]
     ids = {L["id"] for L in a1}
@@ -36,96 +37,91 @@ def user():
     return get_user_model().objects.get(username="max")
 
 
-def solutions():
-    return {it["id"]: it for it in catalog.placement()}
+def script(**lessons):
+    """Je Lektion eine Folge aus r (richtig), f (falsch), w (weiß ich nicht); alle anderen richtig."""
+    val = {"r": True, "f": False, "w": None}
+    return lambda it, k: val[lessons.get(it["lesson"], "rrr")[k]]
 
 
-def answer(qs, wrong_lessons=(), skip_lessons=()):
-    """Antworten auf die gestellten Fragen: richtig, außer in wrong_lessons (falsch) bzw. skip_lessons (weiß nicht)."""
-    sol = solutions()
-    out = {}
-    for q in qs:
-        it = sol[q["id"]]
-        out[q["id"]] = (
-            None if it["lesson"] in skip_lessons else (1 - it["a"] if it["lesson"] in wrong_lessons else it["a"])
-        )
-    return out
-
-
-def quick(client):
-    return client.get("/api/learning/placement").json()
+def count(asked, lesson):
+    return sum(it["lesson"] == lesson for it in asked)
 
 
 def test_new_user_needs_placement(client):
     assert client.get("/api/learning/today").json()["needs_placement"] is True
 
 
-def test_quick_run_asks_15_questions_from_lesson_1_on(client):
-    qs = quick(client)
-    assert len(qs) == placement.QUICK_COUNT == 15
-    assert all(q["id"] and q["s"] and q["o"] for q in qs)
-    assert all("a" not in q and "lesson" not in q for q in qs)
-    sol = solutions()
-    seqs = [catalog.lesson(sol[q["id"]]["lesson"])["seq"] for q in qs]
-    assert seqs == sorted(seqs) and sol[qs[0]["id"]]["lesson"] == "L01"
-    # gleichmäßig verteilt: jede Lektion kommt vor, keine mehr als einmal öfter als eine andere
-    per = {}
-    for q in qs:
-        per[sol[q["id"]]["lesson"]] = per.get(sol[q["id"]]["lesson"], 0) + 1
-    assert set(per) == {L["id"] for L in catalog.lessons()} and max(per.values()) - min(per.values()) <= 1
-
-
-def fake_catalog(monkeypatch, n_lessons):
-    lessons = [{"id": f"L{k:02d}", "seq": k} for k in range(1, n_lessons + 1)]
-    items = [
-        {"id": f"L{k:02d}-{j}", "lesson": f"L{k:02d}", "s": "x", "o": ["a", "b"], "a": 0}
-        for k in range(1, n_lessons + 1)
-        for j in range(1, 4)
-    ]
-    monkeypatch.setattr(catalog, "lessons", lambda: lessons)
-    monkeypatch.setattr(catalog, "placement", lambda: items)
-
-
-def test_quick_run_spreads_over_all_lessons_when_there_are_more_than_15(db, monkeypatch):
-    """Aufgabe 9: Bei 37 Lektionen fragte der Schnelldurchlauf nur L01–L15 ab, alles ab B1 blieb
-    unerreichbar. Jetzt je eine Frage aus 15 gleichmäßig verteilten Lektionen, erste und letzte dabei."""
-    fake_catalog(monkeypatch, 37)
-    picked = placement.items(None, "quick")
-    lessons = [it["lesson"] for it in picked]
-    assert len(picked) == 15 and len(set(lessons)) == 15
-    assert lessons[0] == "L01" and lessons[-1] == "L37" and lessons == sorted(lessons)
-    gaps = [int(b[1:]) - int(a[1:]) for a, b in zip(lessons, lessons[1:], strict=False)]
-    assert max(gaps) - min(gaps) <= 1  # gleichmäßig
-
-
-def test_spread_run_recognizes_only_up_to_the_first_mistake(client, monkeypatch):
-    """Review Aufgabe 9: Gestreut entscheidet eine Frage mit oft zwei Optionen über eine Lektion; ein
-    Glückstreffer bei L37 hinter einem Fehler bei L08 darf L37 nicht überspringen."""
-    fake_catalog(monkeypatch, 37)
-    qs = quick(client)
-    asked = [q["id"].split("-")[0] for q in qs]
-    wrong = asked[3]
-    r = post(
-        client, "/api/learning/placement", {"answers": {q["id"]: (1 if q["id"].startswith(wrong) else 0) for q in qs}}
-    )
+@pytest.mark.parametrize(
+    ("answers", "recognized"),
+    [
+        ("rrr", True),  # auch nach zwei richtigen kommt die dritte Frage
+        ("rrf", True),
+        ("rfr", True),
+        ("frr", True),
+        ("rff", False),  # zweimal hintereinander falsch
+        ("ff", False),  # sofort abgebrochen
+        ("w", False),  # weiß ich nicht: sofort abgebrochen
+        ("rw", False),
+        ("fw", False),
+        ("rrw", False),
+    ],
+)
+def test_one_lesson_needs_two_right_answers(client, a1_only, answers, recognized):
+    r, asked = run_placement(client, script(L02=answers))
     assert r.status_code == 200, r.content
-    assert r.json()["recognized"] == asked[:3]
+    assert count(asked, "L02") == len(answers)
+    assert ("L02" in r.json()["recognized"]) is recognized
+    assert r.json()["start"] == (None if recognized else "L02")
 
 
-def test_quick_run_with_few_lessons_still_asks_several_per_lesson(db, monkeypatch):
-    fake_catalog(monkeypatch, 5)
-    per: dict[str, int] = {}
-    for it in placement.items(None, "quick"):
-        per[it["lesson"]] = per.get(it["lesson"], 0) + 1
-    assert per == {f"L{k:02d}": 3 for k in range(1, 6)}
+def test_question_shows_no_solution(client):
+    body = post(client, NEXT, {"answers": {}}).json()
+    assert set(body["question"]) == {"id", "s", "o"}
+    assert (body["lesson"], body["lessons"], body["number"], body["per_lesson"]) == (1, 15, 1, 3)
 
 
-def test_each_lesson_is_decided_on_its_own(client):
-    qs = quick(client)
-    r = post(client, "/api/learning/placement", {"answers": answer(qs, wrong_lessons=["L03"], skip_lessons=["L05"])})
-    assert r.status_code == 200, r.content
+def test_options_are_shuffled_but_stay_put(client):
+    """Die richtige Antwort steht in der Quelle fast immer vorn; angezeigt wird gemischt, beim Neuladen gleich."""
+    first = 0
+    for it in catalog.placement():
+        shown = placement.shown_options(user(), it)
+        assert sorted(shown) == sorted(it["o"]) and shown == placement.shown_options(user(), it)
+        first += shown[0] == it["o"][it["a"]]
+    share = first / len(catalog.placement())
+    assert 0.3 < share < 0.7
+
+
+def test_quick_run_ends_after_two_unknown_lessons_in_a_row(client):
+    r, asked = run_placement(client, lambda it, k: None)
+    assert len(asked) == 2 and r.json() == {"recognized": [], "start": "L01"}
+    assert not ReviewState.objects.filter(user=user()).exists()
+    # Nur Gefragtes gilt als geprüft, alles andere bekommt später seinen Einstiegs-Check
+    assert user().learner.tested == sorted({it["lesson"] for it in asked})
+
+
+def test_quick_run_goes_on_after_a_single_gap(client):
+    ids = [L["id"] for L in catalog.lessons()]
+    r, asked = run_placement(client, script(L01="ff"))
+    assert len({it["lesson"] for it in asked}) == 15
+    assert "L01" not in r.json()["recognized"] and ids[-1] in r.json()["recognized"]
+
+
+def test_quick_run_spreads_over_the_whole_course(client):
+    """15 Lektionen von der ersten bis zur letzten, gleichmäßig verteilt."""
+    ids = [L["id"] for L in catalog.lessons()]
+    assert len(ids) > placement.QUICK_LESSONS == 15
+    _, asked = run_placement(client, lambda it, k: True)
+    order = list(dict.fromkeys(it["lesson"] for it in asked))
+    pos = [ids.index(x) for x in order]
+    assert len(order) == 15 and pos == sorted(pos) and pos[0] == 0 and pos[-1] == len(ids) - 1
+    gaps = [b - a for a, b in zip(pos, pos[1:], strict=False)]
+    assert max(gaps) - min(gaps) <= 1
+    assert len(asked) == 45
+
+
+def test_each_lesson_is_decided_on_its_own(client, a1_only):
+    r, _ = run_placement(client, script(L03="ff", L05="w"))
     body = r.json()
-    # Aufgabe 10: alle außer den falsch bzw. mit „weiß nicht“ beantworteten, wie viele Lektionen es auch gibt
     assert body["recognized"] == [L["id"] for L in catalog.lessons() if L["id"] not in ("L03", "L05")]
     assert body["start"] == "L03"
     states = dict(LessonState.objects.filter(user=user()).values_list("lesson_id", "status"))
@@ -133,22 +129,22 @@ def test_each_lesson_is_decided_on_its_own(client):
     # Regelkarten erkannter Lektionen kommen verteilt ab morgen in die Wiederholung, keine Wörter
     rules = ReviewState.objects.filter(user=user(), item_kind="rule")
     assert {r.item_id.split(":")[0] for r in rules} == set(body["recognized"])
-    per_day = {}
-    for r in rules:
-        d = clock.local_date(r.due)
+    per_day: dict[date, int] = {}
+    for x in rules:
+        d = clock.local_date(x.due)
         per_day[d] = per_day.get(d, 0) + 1
     assert min(per_day) == DAY + timedelta(days=1) and max(per_day.values()) <= placement.RULES_PER_DAY
     assert not ReviewState.objects.filter(user=user(), item_kind="word").exists()
     assert client.get("/api/learning/today").json()["needs_placement"] is False
 
 
-def test_advanced_learner_gets_new_lesson_every_day(client, monkeypatch):
+def test_advanced_learner_gets_new_lesson_every_day(client, a1_only, monkeypatch):
     """Regression (Review PR #9): Einstieg bei L07 darf keine Wiederholungslawine auslösen."""
     from .test_session import solve
 
     state = {"d": DAY}
     monkeypatch.setattr(clock, "today", lambda: state["d"])
-    post(client, "/api/learning/placement", {"answers": answer(quick(client), wrong_lessons=["L07"])})
+    run_placement(client, script(L07="ff"))
     for k in range(1, 4):
         state["d"] = DAY + timedelta(days=k)
         plan = client.get("/api/learning/today").json()["plan"]
@@ -161,94 +157,64 @@ def test_advanced_learner_gets_new_lesson_every_day(client, monkeypatch):
             i = r["next"]
 
 
-def test_one_wrong_answer_keeps_the_lesson_open(client):
-    qs = quick(client)
-    sol = solutions()
-    a = answer(qs)
-    first_l01 = next(q["id"] for q in qs if sol[q["id"]]["lesson"] == "L01")
-    a[first_l01] = 1 - sol[first_l01]["a"]
-    body = post(client, "/api/learning/placement", {"answers": a}).json()
-    assert "L01" not in body["recognized"] and body["start"] == "L01"
-
-
-def test_all_correct_recognizes_everything_and_schedules_check(client):
-    body = post(client, "/api/learning/placement", {"answers": answer(quick(client))}).json()
-    assert body["start"] is None and len(body["recognized"]) == len(catalog.lessons())
+def test_all_correct_recognizes_everything_and_schedules_check(client, a1_only):
+    r, _ = run_placement(client, lambda it, k: True)
+    assert r.json()["start"] is None and len(r.json()["recognized"]) == len(catalog.lessons())
     assert user().learner.check_after == DAY + timedelta(days=placement.CHECK_DELAY_DAYS)
 
 
-def test_nothing_known_starts_at_lesson_1(client):
-    qs = quick(client)
-    body = post(client, "/api/learning/placement", {"answers": {q["id"]: None for q in qs}}).json()
-    assert body == {"recognized": [], "start": "L01"}
-    assert not ReviewState.objects.filter(user=user()).exists()
+def test_place_needs_a_finished_test(client):
+    q = post(client, NEXT, {"answers": {}}).json()["question"]
+    assert post(client, PLACE, {"answers": {}}).status_code == 422
+    assert post(client, PLACE, {"answers": {q["id"]: 0}}).status_code == 422
+    assert not hasattr(user(), "learner")
 
 
-def test_answers_must_match_the_asked_questions(client):
-    qs = quick(client)
-    a = answer(qs)
-    a.pop(qs[0]["id"])
-    assert post(client, "/api/learning/placement", {"answers": a}).status_code == 422
-    a = answer(qs)
-    a["L01-99"] = 0
-    assert post(client, "/api/learning/placement", {"answers": a}).status_code == 422
-
-
-def test_answer_out_of_range(client):
-    qs = quick(client)
-    a = answer(qs)
-    a[qs[0]["id"]] = 7
-    assert post(client, "/api/learning/placement", {"answers": a}).status_code == 422
+def test_answers_must_follow_the_asked_questions(client):
+    first = catalog.placement()[0]["id"]
+    for bad in ({"L01-99": 0}, {"L38-1": 0}, {first: 7}, {first: -1}):
+        assert post(client, NEXT, {"answers": bad}).status_code == 422, bad
+        assert post(client, PLACE, {"answers": bad}).status_code == 422, bad
 
 
 def test_second_quick_run_rejected(client):
-    qs = quick(client)
-    assert post(client, "/api/learning/placement", {"answers": answer(qs)}).status_code == 200
-    assert post(client, "/api/learning/placement", {"answers": answer(qs)}).status_code == 409
+    r, _ = run_placement(client, lambda it, k: None)
+    assert r.status_code == 200
+    r, _ = run_placement(client, lambda it, k: None)
+    assert r.status_code == 409
 
 
-def test_retest_asks_all_open_questions_and_recognizes_more(client):
-    qs = quick(client)
-    post(client, "/api/learning/placement", {"answers": answer(qs, wrong_lessons=["L03", "L05"])})
-    open_qs = client.get("/api/learning/placement?mode=open").json()
-    sol = solutions()
-    assert {sol[q["id"]]["lesson"] for q in open_qs} == {"L03", "L05"}
-    # alle Fragen dieser Lektionen, nicht nur die aus dem Schnelldurchlauf
-    assert len(open_qs) == sum(1 for it in catalog.placement() if it["lesson"] in ("L03", "L05"))
-    r = post(client, "/api/learning/placement", {"mode": "open", "answers": answer(open_qs, wrong_lessons=["L05"])})
+def test_retest_asks_every_open_lesson_and_recognizes_more(client, a1_only):
+    run_placement(client, script(L03="ff", L05="ff"))
+    r, asked = run_placement(client, script(L05="ff"), mode="open")
+    assert list(dict.fromkeys(it["lesson"] for it in asked)) == ["L03", "L05"]
     assert r.status_code == 200, r.content
     assert r.json() == {"recognized": ["L03"], "start": "L05"}
     assert LessonState.objects.get(user=user(), lesson_id="L03").status == "skipped"
 
 
-def test_retest_leaves_learned_lessons_alone(client):
-    qs = quick(client)
-    post(client, "/api/learning/placement", {"answers": answer(qs, wrong_lessons=["L01"])})
+def test_retest_does_not_stop_early(client, a1_only):
+    """Die Wiederholung soll alle offenen Lektionen prüfen, auch nach mehreren Lücken."""
+    run_placement(client, lambda it, k: None)
+    _, asked = run_placement(client, lambda it, k: None, mode="open")
+    assert len(asked) == len(catalog.lessons())
+
+
+def test_retest_leaves_learned_lessons_alone(client, a1_only):
+    run_placement(client, script(L01="ff"))
     LessonState.objects.create(user=user(), lesson_id="L01", status=LessonState.LEARNED, day=DAY)
-    sol = solutions()
-    assert all(sol[q["id"]]["lesson"] != "L01" for q in client.get("/api/learning/placement?mode=open").json())
+    assert post(client, NEXT, {"mode": "open", "answers": {}}).json()["question"] is None
 
 
 def test_retest_needs_quick_run_first(client):
-    assert post(client, "/api/learning/placement", {"mode": "open", "answers": {}}).status_code == 409
+    assert post(client, PLACE, {"mode": "open", "answers": {}}).status_code == 409
 
 
 def test_unknown_mode(client):
-    assert client.get("/api/learning/placement?mode=alles").status_code == 422
+    assert post(client, NEXT, {"mode": "alles", "answers": {}}).status_code == 422
 
 
 def test_placement_needs_login(db):
     from django.test import Client
 
-    assert Client().get("/api/learning/placement").status_code == 401
-
-
-def test_real_course_spreads(client, monkeypatch):
-    """Der echte Kurs hat mehr als 15 Lektionen: je eine Frage aus 15 Lektionen von der ersten bis zur letzten."""
-    monkeypatch.undo()  # ohne A1-Ausschnitt
-    monkeypatch.setattr(clock, "today", lambda: DAY)
-    ids = [L["id"] for L in catalog.lessons()]
-    assert len(ids) > placement.QUICK_COUNT
-    sol = solutions()
-    lessons = [sol[q["id"]]["lesson"] for q in quick(client)]
-    assert len(lessons) == 15 == len(set(lessons)) and lessons[0] == ids[0] and lessons[-1] == ids[-1]
+    assert Client().post(NEXT, "{}", content_type="application/json").status_code in (401, 403)

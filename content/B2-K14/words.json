@@ -3073,7 +3073,7 @@
   "id": "consejo_escolar",
   "es": "el consejo escolar",
   "de": [
-   "der Schulrat"
+   "die Schulkonferenz"
   ],
   "wt": "Chunk",
   "lvl": "B2",
@@ -3085,7 +3085,7 @@
   "pcic": [],
   "ex": [
    "El consejo escolar decide.",
-   "Der Schulrat entscheidet."
+   "Die Schulkonferenz entscheidet."
   ]
  },
  {
@@ -3251,7 +3251,7 @@
   "id": "faltar_a_clase",
   "es": "faltar a clase",
   "de": [
-   "den Unterricht schwänzen"
+   "im Unterricht fehlen"
   ],
   "wt": "Chunk",
   "lvl": "B2",
@@ -3263,7 +3263,7 @@
   "pcic": [],
   "ex": [
    "No quiero faltar a clase.",
-   "Ich will den Unterricht nicht versäumen."
+   "Ich will nicht im Unterricht fehlen."
   ]
  },
  {
@@ -4162,8 +4162,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "La garantía legal es de dos años.",
-   "Die gesetzliche Gewährleistung beträgt zwei Jahre."
+   "La garantía legal es de tres años.",
+   "Die gesetzliche Gewährleistung beträgt drei Jahre."
   ]
  },
  {
@@ -4395,8 +4395,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Los gastos de envío son gratis.",
-   "Die Versandkosten sind gratis."
+   "Los gastos de envío son cinco euros.",
+   "Die Versandkosten betragen fünf Euro."
   ]
  },
  {
@@ -5914,6 +5914,7 @@
   "id": "detener",
   "es": "detener",
   "de": [
+   "festnehmen",
    "anhalten"
   ],
   "wt": "V",
@@ -5934,7 +5935,7 @@
   "pcic": [],
   "ex": [
    "La policía detuvo al ladrón.",
-   "Die Polizei hielt den Dieb an."
+   "Die Polizei nahm den Dieb fest."
   ]
  },
  {
@@ -8280,7 +8281,8 @@
   "id": "ansioso",
   "es": "ansioso",
   "de": [
-   "ängstlich"
+   "unruhig",
+   "nervös"
   ],
   "wt": "Adj",
   "f": "ansiosa",
@@ -8293,7 +8295,7 @@
   "pcic": [],
   "ex": [
    "Estoy ansioso.",
-   "Ich bin ängstlich."
+   "Ich bin unruhig."
   ]
  },
  {

@@ -2,7 +2,7 @@
 56 | Por mucho que discrepemos, debemos respetar la dignidad de cada ser humano. | So sehr wir auch anderer Meinung sind, müssen wir die Würde jedes Menschen achten. | discrepamos,discrepábamos
 56 | El debate sobre la eutanasia sigue siendo muy polémico en nuestra sociedad. | Die Debatte über Sterbehilfe ist in unserer Gesellschaft weiterhin sehr umstritten. | siga,siguió
 56 | No se trata de imponer valores, sino de fomentar el diálogo entre todos. | Es geht nicht darum, Werte aufzuzwingen, sondern den Dialog zwischen allen zu fördern. | impone,imponía
-56 | Aunque el tema sea delicado, hay que hablar de él con respeto. | Auch wenn das Thema heikel ist, muss man respektvoll darüber sprechen. | es,fue
+56 | Aunque el tema sea delicado, hay que hablar de él con respeto. | Auch wenn das Thema heikel ist, muss man respektvoll darüber sprechen. | ser,siendo
 56 | Hay que tener en cuenta el contexto histórico antes de juzgar a nadie. | Man muss den historischen Kontext berücksichtigen, bevor man über jemanden urteilt. | tiene,tenga
 59 | En Argentina se usa el vos en lugar del tú en casi todo el país. | In Argentinien benutzt man fast im ganzen Land vos statt tú. | usan,usó
 59 | El locutor hablaba tan rápido que me costaba entender las noticias de la radio. | Der Sprecher redete so schnell, dass ich die Radionachrichten kaum verstand. | habla,hable

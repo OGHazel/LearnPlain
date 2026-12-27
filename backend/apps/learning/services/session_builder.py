@@ -17,7 +17,22 @@ MAX_WARM = 28
 NEW_WORDS = 8
 
 
+def shuffled(q: dict, options="o", right="a") -> dict:
+    """Frage mit gemischten Antworten, die Lösung zieht mit. In den Quelldaten steht sie meist vorn."""
+    order = list(range(len(q[options])))
+    random.Random(f"{clock.today()}:{q.get('s') or q.get('q')}:{q[options]}").shuffle(order)
+    return {**q, options: [q[options][k] for k in order], right: order.index(q[right])}
+
+
 def _t(ch, typ, item, **kw):
+    if typ == "choice":
+        item = shuffled(item)
+        if item.get("r"):  # Begründungen
+            item = shuffled(item, "r", "ra")
+    elif typ == "read":
+        item = {**item, "q": [shuffled(q) for q in item["q"]]}
+    elif typ == "notice":
+        item = {**item, "q": shuffled(item["q"])}
     return {"ch": ch, "type": typ, "item": item, **kw}
 
 
@@ -290,7 +305,8 @@ def followup_tasks(lesson: dict, code: str | None, ch: str, rng, skip=None) -> l
     Fehlercode zuerst, ohne die gerade verpatzte Aufgabe."""
     pool = [("choice", x) for x in lesson.get("choice", []) + lesson.get("mixed", [])]
     pool += [("type", x) for x in lesson.get("type", [])]
-    pool = [p for p in pool if p[1] is not skip and p[1] != skip]
+    same = (skip or {}).get("s")  # am Satz erkennen: die Antworten der gestellten Aufgabe sind gemischt
+    pool = [p for p in pool if not same or p[1].get("s") != same]
     rng.shuffle(pool)
     pool.sort(key=lambda p: p[1].get("code") != code)
     info = f"Noch mal genauer hin: {lesson['title']}"

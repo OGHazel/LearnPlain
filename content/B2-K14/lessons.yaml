@@ -89,8 +89,8 @@ lessons:
     q: Welche Form passt?
     o:
     - tenía
-    - tiene
     - tuviera
+    - tuvo
     a: 0
     code: TEM
     why: Präsens → Imperfecto.
@@ -131,7 +131,7 @@ lessons:
     code: LEX
     why: Ja/Nein-Frage → si.
   type:
-  - s: «Estoy cansado.» → Dijo que ___ cansado.
+  - s: «Estoy cansado.» → Dijo que aquel día ___ cansado.
     h: estar
     a:
     - estaba
@@ -267,23 +267,23 @@ lessons:
     - al día siguiente
     code: LEX
   - vars:
-    - - «Estoy bien.» → Dijo que ___ bien.
+    - - «Estoy bien.» → Dijo que entonces ___ bien.
       - estaba
     - - «Iré.» → Dijo que ___.
       - iría
     - - «Lo he visto.» → Dijo que lo ___ visto.
       - había
-    - - «Ven.» → Me pidió que ___.
+    - - «Vete.» → Me pidió que me ___.
       - fuera
     code: TEM
   fast:
   - - «Es tarde.» → Dijo que ___ tarde.
     - - era
-      - es
+      - sea
     - 0
   - - «Lo haré.» → Dijo que lo ___.
     - - haría
-      - hará
+      - hiciera
     - 0
   - - «Espera.» → Me pidió que ___.
     - - esperara
@@ -492,13 +492,13 @@ lessons:
     a: 0
     code: LEX
     why: Einräumung + Nomen → a pesar de.
-  - s: Dijo que ___ la carta el lunes.
+  - s: Prometió que ___ la carta al día siguiente.
     o:
     - enviaría
     - enviará
     a: 0
     code: TEM
-    why: dijo → Condicional.
+    why: prometió + Zukunft von damals → Condicional.
   read:
     title: Una reclamación formal
     text: 'Estimados señores: me dirijo a ustedes con motivo de un cobro indebido. El 3 de marzo compré un portátil

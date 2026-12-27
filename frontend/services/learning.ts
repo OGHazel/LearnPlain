@@ -1,10 +1,11 @@
-import type { AnswerResult, LookupResult, Simulation, SpeedResult, SpeedRound, ScenarioDetail, ScenarioSummary, SessionKind, LearnSessionData, LessonStatus, PlacementMode, PlacementQuestion, PlacementResult, Today, VocabEntry, WordCard } from "@/models";
+import type { AnswerResult, LookupResult, Simulation, SpeedResult, SpeedRound, ScenarioDetail, ScenarioSummary, SessionKind, LearnSessionData, LessonStatus, PlacementMode, PlacementNext, PlacementResult, Today, VocabEntry, WordCard } from "@/models";
 import { request } from "./http";
 import { tempo } from "./tempo";
 
 export const today = () => request<Today>("/learning/today");
 export const lessons = () => request<LessonStatus[]>("/learning/lessons");
-export const placementQuestions = (mode: PlacementMode) => request<PlacementQuestion[]>(`/learning/placement?mode=${mode}`);
+export const placementNext = (mode: PlacementMode, answers: Record<string, number | null>) =>
+  request<PlacementNext>("/learning/placement/next", { method: "POST", body: { mode, answers } });
 export const place = (mode: PlacementMode, answers: Record<string, number | null>) =>
   request<PlacementResult>("/learning/placement", { method: "POST", body: { mode, answers } });
 export const repeatLesson = (id: string) => request<{ next: string | null }>(`/learning/lessons/${id}/repeat`, { method: "POST" });

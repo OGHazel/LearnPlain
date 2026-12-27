@@ -331,7 +331,7 @@ lessons:
     | maskulin | el coche rojo | los coches rojos |
     | feminin | la casa roja | las casas rojas |
 
-    Adjektive auf -e oder Konsonant ändern nur die Zahl: la casa grande → las casas grandes · el libro azul → los libros azules.
+    Adjektive auf -e oder Konsonant ändern nur die Zahl: la casa grande → las casas grandes · el libro azul → los libros azules. Ausnahme: Nationalitäten und Wörter auf -or bekommen auch ein -a: español → española, alemán → alemana, trabajador → trabajadora.
 
     > **Kontrast zum Deutschen:** Im Deutschen steht das Adjektiv vor dem Nomen und ändert sich nach dem Fall (ein roter Wagen, mit einem roten Wagen). Im Spanischen steht es danach und kennt keinen Fall – nur Genus und Zahl.
   notice:
@@ -692,7 +692,7 @@ lessons:
     a: 0
     code: PER
     why: ab zwei → son.
-  - s: El lunes ___ trabajo.
+  - s: El lunes ___ trabajo. (yo)
     o:
     - tengo
     - tiene

@@ -450,7 +450,7 @@
      ],
      "a": 0,
      "code": "SE",
-     "why": "Zustand → estar: estaba pinchada."
+     "why": "Zustand → estar: estaba rota."
     },
     {
      "s": "Ya ___ llamado a la policía cuando llegó el seguro.",
@@ -548,10 +548,10 @@
      "why": "Handlung → Indefinido."
     },
     {
-     "s": "___ mucho tráfico en la carretera.",
+     "s": "Cuando salimos, ___ mucho tráfico en la carretera.",
      "o": [
-      "Había",
-      "Hubo"
+      "había",
+      "hubo"
      ],
      "a": 0,
      "code": "TEM",

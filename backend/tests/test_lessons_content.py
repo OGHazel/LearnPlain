@@ -88,6 +88,7 @@ def test_real_lessons_have_no_errors():
         (lambda L: L["choice"][0].update(a=5), "Lösung zeigt auf keine Option"),
         (lambda L: L["write"]["req"][0].update(re=r"\bnunca\b"), "passt nicht auf die Musterlösung"),
         (lambda L: L["words"].append("gibtsnicht"), "unbekannte Wort-ID gibtsnicht"),
+        (lambda L: L["type"][0].update(a=["la cocina (cocina)"]), "Klammerzusatz in der Lösung"),
     ],
 )
 def test_checker_finds_lesson_errors(content_copy, change, message):
@@ -108,6 +109,27 @@ def test_checker_placement_needs_known_lesson(content_copy):
         capture_output=True,
     )
     assert "Einstufung: Lektion L99 gibt es nicht" in run_checker(content_copy)
+
+
+def test_checker_finds_wrong_article(content_copy):
+    """Regression Aufgabe 17: „el bandeja“ und „la derechos de autor“ standen im Wörterbuch."""
+    p = content_copy / "A1-K1" / "words.json"
+    words = json.loads(p.read_text(encoding="utf-8"))
+    mesa = next(w for w in words if w["es"] == "la mesa")
+    mesa.update(es="el mesa", g="m")
+    next(w for w in words if w["es"] == "la naranja").update(es="la naranjas")
+    p.write_text(json.dumps(words, ensure_ascii=False), encoding="utf-8")
+    out = run_checker(content_copy)
+    assert "„el mesa“: Endung spricht für la" in out and "„la naranjas“: Mehrzahl braucht los oder las" in out
+
+
+def test_checker_placement_needs_three_questions(content_copy):
+    """Eine Lektion gilt ab zwei richtigen von drei Antworten als erkannt."""
+    p = content_copy / "placement.json"
+    doc = json.loads(p.read_text(encoding="utf-8"))
+    doc["items"] = doc["items"][1:]
+    p.write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+    assert "Einstufung: Lektion L01 braucht 3 Fragen, hat 2" in run_checker(content_copy)
 
 
 def test_checker_placement_needs_question_per_lesson(content_copy):

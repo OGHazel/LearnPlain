@@ -769,7 +769,8 @@
   "id": "juicio",
   "es": "el juicio",
   "de": [
-   "die Verhandlung, das Urteil"
+   "die Verhandlung",
+   "der Prozess"
   ],
   "wt": "N",
   "g": "m",
@@ -2211,7 +2212,7 @@
   "id": "antiinflamatorio",
   "es": "el antiinflamatorio",
   "de": [
-   "das Entzündungshemmende"
+   "der Entzündungshemmer"
   ],
   "wt": "N",
   "g": "m",
@@ -2224,7 +2225,7 @@
   "pcic": [],
   "ex": [
    "El antiinflamatorio ayuda.",
-   "Das Entzündungshemmende hilft."
+   "Der Entzündungshemmer hilft."
   ]
  },
  {
@@ -4514,8 +4515,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "El coche resbaló en la lluvia.",
-   "Das Auto rutschte im Regen."
+   "El coche resbaló por la lluvia.",
+   "Das Auto rutschte wegen des Regens."
   ]
  },
  {
@@ -4694,7 +4695,7 @@
   "pcic": [],
   "ex": [
    "Si hubiera frenado, no habría chocado.",
-   "Wäre ich gebremst, wäre ich nicht gestoßen."
+   "Hätte ich gebremst, hätte es nicht gekracht."
   ]
  },
  {
@@ -8279,7 +8280,7 @@
   "id": "ahora_bien",
   "es": "ahora bien",
   "de": [
-   "nun"
+   "allerdings"
   ],
   "wt": "Chunk",
   "lvl": "B2",
@@ -8291,7 +8292,7 @@
   "pcic": [],
   "ex": [
    "Ahora bien, hay un problema.",
-   "Nun, es gibt ein Problem."
+   "Allerdings gibt es ein Problem."
   ]
  },
  {

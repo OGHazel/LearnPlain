@@ -85,7 +85,7 @@ ruidoso | laut | Adj | 8 | La calle es ruidosa. | Die Straße ist laut. | f=ruid
 barato | billig | Adj | 8 | El piso es barato. | Die Wohnung ist günstig. | f=barata
 caro | teuer | Adj | 8 | El alquiler es caro. | Die Miete ist teuer. | f=cara
 largo | lang | Adj | 8 | La calle es larga. | Die Straße ist lang. | f=larga | ff=Nicht „groß“ (engl. large): largo = lang. Groß heißt grande.
-corto | kurz | Adj | 8 | La mesa es corta. | Der Tisch ist kurz. | f=corta
+corto | kurz | Adj | 8 | La cama es corta. | Das Bett ist kurz. | f=corta
 alquilar | mieten, vermieten | V | 8 | Alquilo un piso en el centro. | Ich miete eine Wohnung im Zentrum.
 compartir | teilen | V | 8 | Comparto el piso con Ana. | Ich teile die Wohnung mit Ana.
 cocinar | kochen | V | 8 | Cocino en casa. | Ich koche zuhause.
@@ -99,7 +99,7 @@ a la izquierda de | links von | Ch | 8 | La mesa está a la izquierda del sofá.
 el zapato | der Schuh | N | 8 | Los zapatos están en el armario. | Die Schuhe sind im Schrank. | e=👞
 # ---- Fragen, Verneinung, Verbinder
 por qué | warum | Ch | 7,8 | ¿Por qué vives en Madrid? | Warum wohnst du in Madrid? | id=por_que | mn=por qué (Frage) getrennt, porque (weil) zusammen.
-cuánto tiempo | wie lange | Ch | 8 | ¿Cuánto tiempo vives aquí? | Wie lange wohnst du hier? | id=cuanto_tiempo
+cuánto tiempo | wie lange | Ch | 8 | ¿Cuánto tiempo llevas aquí? | Wie lange bist du schon hier? | id=cuanto_tiempo
 algo | etwas | Pn | 8 | ¿Quieres algo? | Willst du etwas?
 nada | nichts | Pn | 8 | No tengo nada. | Ich habe nichts. | mn=No … nada: doppelte Verneinung ist im Spanischen richtig.
 nadie | niemand | Pn | 8 | Aquí no vive nadie. | Hier wohnt niemand. | mn=No … nadie.

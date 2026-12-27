@@ -1177,7 +1177,7 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "¿Ya está atendido?",
+   "¿Ya está siendo atendido?",
    "Werden Sie schon bedient?"
   ]
  },
@@ -2597,8 +2597,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "¿Puede pasar mañana?",
-   "Können Sie morgen vorbeikommen?"
+   "¿Puede pasar a verlo mañana?",
+   "Können Sie morgen vorbeikommen und es sich ansehen?"
   ]
  },
  {
@@ -2782,7 +2782,7 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "La duración del curso es tres meses.",
+   "La duración del curso es de tres meses.",
    "Die Dauer des Kurses beträgt drei Monate."
   ]
  },
@@ -5836,7 +5836,7 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Especialmente me gusta la pronunciación.",
+   "Me gusta especialmente la pronunciación.",
    "Besonders mag ich die Aussprache."
   ]
  },

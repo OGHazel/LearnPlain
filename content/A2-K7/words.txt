@@ -90,7 +90,7 @@ el contenedor | die Mülltonne | N | 25 | El contenedor está en la calle. | Die
 el reciclaje | das Recycling | N | 25 | Hacemos reciclaje en casa. | Wir recyceln zuhause.
 reciclar | recyceln | V | 25 | Reciclamos el papel. | Wir recyceln das Papier.
 el papel | das Papier | N | 25 | El papel va en el contenedor azul. | Das Papier kommt in die blaue Tonne. | pl=los papeles
-el cristal | das Glas | N | 25 | El cristal va en el contenedor verde. | Das Glas kommt in die grüne Tonne. | pl=los cristales
+el cristal | das Glas ; die Glasscheibe | N | 25 | El cristal de la ventana está roto. | Die Fensterscheibe ist kaputt. | pl=los cristales
 la norma | die Regel | N | 25 | Hay normas en el edificio. | Es gibt Hausregeln im Gebäude.
 el silencio | die Stille | N | 25 | A las diez hay silencio. | Um zehn herrscht Ruhe.
 el portero | der Hausmeister, Pförtner | N | 25 | El portero es muy simpático. | Der Hausmeister ist sehr nett. | f=la portera
@@ -108,7 +108,7 @@ molestar | stören | V | 25 | El ruido me molesta. | Der Lärm stört mich.
 respetar | respektieren | V | 25 | Hay que respetar las normas. | Man muss die Regeln respektieren.
 quejarse | sich beschweren | V | 25 | Me quejé al portero. | Ich beschwerte mich beim Hausmeister.
 tirar | wegwerfen | V | 25 | Tiro la basura. | Ich werfe den Müll weg.
-sacar la basura | den Müll rausbringen | Ch | 25 | Tiro la basura por la noche. | Ich bringe abends den Müll raus. | id=sacar_basura
+sacar la basura | den Müll rausbringen | Ch | 25 | Saco la basura por la noche. | Ich bringe abends den Müll raus. | id=sacar_basura
 fregar | spülen | V | 25 | Friego los platos. | Ich spüle das Geschirr. | vt=e→ie
 funcionar | funktionieren | V | 25 | El ascensor no funciona. | Der Aufzug funktioniert nicht.
 arreglar | reparieren | V | 25 | Quiero arreglar la lámpara. | Ich will die Lampe reparieren.
@@ -145,7 +145,7 @@ mensual | monatlich | Adj | 26 | La cuota es mensual. | Der Beitrag ist monatlic
 anual | jährlich | Adj | 26 | El abono es anual. | Das Abo ist jährlich. | fm=anuales
 entrenar | trainieren | V | 26 | Entreno tres días por semana. | Ich trainiere drei Tage pro Woche.
 apuntarse | sich anmelden | V | 26 | Me apunto al gimnasio. | Ich melde mich im Fitnessstudio an.
-darse de baja | kündigen, sich abmelden | Ch | 26 | Quiero la baja. | Ich möchte kündigen. | id=darse_de_baja | fm=baja
+darse de baja | kündigen, sich abmelden | Ch | 26 | Quiero darme de baja. | Ich möchte kündigen. | id=darse_de_baja | fm=baja
 estirar | dehnen | V | 26 | Estiro las piernas. | Ich dehne die Beine.
 sudar | schwitzen | V | 26 | Sudo mucho. | Ich schwitze viel.
 adelgazar | abnehmen | V | 26 | Quiero adelgazar. | Ich möchte abnehmen.
@@ -154,20 +154,20 @@ tres veces por semana | dreimal pro Woche | Ch | 26 | Entreno tres veces por sem
 por semana | pro Woche | Ch | 26 | Voy dos veces por semana. | Ich gehe zweimal pro Woche. | id=por_semana
 # ---- Ergänzungen
 la terraza (piso) | der Balkon, die Dachterrasse | N | 16 | El piso tiene una terraza grande. | Die Wohnung hat eine große Terrasse. | id=terraza_piso
-el sótano (garaje) | die Tiefgarage | N | 16 | El garaje está en el sótano. | Die Garage ist im Keller. | id=sotano_garaje
+el aparcamiento subterráneo | die Tiefgarage | Ch | 16 | El edificio tiene aparcamiento subterráneo. | Das Gebäude hat eine Tiefgarage. | id=sotano_garaje
 la vivienda | die Wohnung, das Wohnen | N | 16 | La vivienda es cara en Madrid. | Wohnen ist in Madrid teuer. | t
 la mudanza | der Umzug | N | 16 | La mudanza es el sábado. | Der Umzug ist am Samstag.
 el depósito | die Kaution | N | 16 | El depósito son dos meses. | Die Kaution beträgt zwei Monate. | syn=la fianza
 la visita (piso) | die Besichtigung | N | 16 | La visita es a las cinco. | Die Besichtigung ist um fünf. | id=visita_piso
 la reserva (cena) | die Tischreservierung | N | 20 | Hice una reserva para ocho. | Ich machte eine Reservierung für acht. | id=reserva_cena
 el vecino (fiesta) | der Nachbar | N | 25 | Los vecinos hacen una fiesta. | Die Nachbarn machen eine Party. | id=vecino_fiesta
-el lunes (clase) | montags | Ch | 26 | Los lunes tengo yoga. | Montags habe ich Yoga. | id=los_lunes
+los lunes | montags | Ch | 26 | Los lunes tengo yoga. | Montags habe ich Yoga. | id=los_lunes
 la ropa de deporte | die Sportkleidung | Ch | 26 | Necesito ropa de deporte. | Ich brauche Sportkleidung. | id=ropa_de_deporte
 la botella de agua | die Wasserflasche | Ch | 26 | Llevo una botella de agua. | Ich habe eine Wasserflasche dabei. | id=botella_de_agua
 el principiante | der Anfänger | N | 26 | Soy principiante. | Ich bin Anfänger. | f=la principiante
 avanzado | fortgeschritten | Adj | 26 | La clase es para nivel avanzado. | Der Kurs ist für Fortgeschrittene. | f=avanzada
 la prueba | die Probe, der Test | N | 26 | Hay una clase de prueba. | Es gibt eine Probestunde.
-el sábado (planes) | samstags | Ch | 20 | Los sábados salgo con amigos. | Samstags gehe ich mit Freunden aus. | id=los_sabados
+los sábados | samstags | Ch | 20 | Los sábados salgo con amigos. | Samstags gehe ich mit Freunden aus. | id=los_sabados
 
 # ---- False Friends
 el chiste | der Witz | N | 20 | Mi amigo cuenta un chiste. | Mein Freund erzählt einen Witz. | ff=Nicht „Kiste“: el chiste = Witz. Die Kiste heißt la caja.

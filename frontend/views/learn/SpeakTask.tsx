@@ -61,6 +61,7 @@ export default function SpeakTask({ kind, item, last, busy, send, cont, speak, w
         {f.score === undefined && <div className={`fb ${last.ok ? "ok" : done ? "bad" : "hint"}`}>
           {last.ok ? "¡Muy bien! " : f.unsure ? "Nicht eindeutig – nochmal deutlich. " : "Noch nicht. "}
           {f.heard && <>Verstanden: <b>{f.heard}</b>. </>}
+          {last.ok && f.other && f.exact && <>Passt auch. Gesucht war: <b>{f.exact}</b></>}
           {!last.ok && done && f.exact && <>Richtig: <b>{f.exact}</b></>}
         </div>}
         {!last.ok && !done && <p className="small muted">Nochmal aufnehmen – hör dir das Vorbild mit 🔊 an.</p>}

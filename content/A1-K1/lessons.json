@@ -680,7 +680,7 @@
      "c": [
       [
        "",
-       "Adjektive auf -e oder Konsonant ändern nur die Zahl: la casa grande → las casas grandes · el libro azul → los libros azules."
+       "Adjektive auf -e oder Konsonant ändern nur die Zahl: la casa grande → las casas grandes · el libro azul → los libros azules. Ausnahme: Nationalitäten und Wörter auf -or bekommen auch ein -a: español → española, alemán → alemana, trabajador → trabajadora."
       ]
      ]
     },
@@ -1567,7 +1567,7 @@
      "why": "ab zwei → son."
     },
     {
-     "s": "El lunes ___ trabajo.",
+     "s": "El lunes ___ trabajo. (yo)",
      "o": [
       "tengo",
       "tiene"

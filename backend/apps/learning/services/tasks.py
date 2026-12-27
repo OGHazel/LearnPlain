@@ -20,6 +20,7 @@ import re
 from apps.content.services import catalog, spanish
 
 from . import grading
+from .numbers_es import digits_to_words
 
 CODES = {
     "GEN": "Genus und Artikel",
@@ -43,10 +44,11 @@ HIDDEN = {
     "review": {"a", "accent"},
     "write": {"model"},
     "vmc": {"a"},
-    "vtype": {"a", "accent", "es", "id"},
+    "vtype": {"a", "accent", "alt", "es", "id"},
     "vsyn": {"a", "accent"},
     "pair": {"target"},
-    "vsay": {"a", "accent", "es", "ex", "id"},
+    "vsay": {"a", "accent", "alt", "es", "ex", "id"},
+    "vflip": {"a", "accent", "alt"},
 }  # id ist der spanische Wortstamm
 
 
@@ -300,9 +302,19 @@ def h_vflip(task, it, st, ans, is_word):
     return _res(knew, True, [knew], srs=[("word", it["id"], "recognize", 2 if knew else 0)])
 
 
+def _check_word(raw: str, it: dict, is_word) -> dict:
+    """Wie check_text; zusätzlich zählt ein anderes Wort mit derselben Bedeutung (other)."""
+    r = grading.check_text(raw, it["a"], it.get("accent"), is_word)
+    if (not r["ok"] or r["near"]) and it.get("alt"):
+        alt = grading.check_text(raw, it["alt"], None, is_word)
+        if alt["ok"] and not alt["near"]:
+            return {**r, "ok": True, "accent": False, "near": False, "other": True}
+    return r
+
+
 def h_vtype(task, it, st, ans, is_word):
-    r = grading.check_text(_text(ans), it["a"], it.get("accent"), is_word)
-    grade = (1 if r["accent"] else 2) if r["ok"] else 0
+    r = _check_word(_text(ans), it, is_word)
+    grade = (1 if r["accent"] or r.get("other") else 2) if r["ok"] else 0
     srs = [("word", it["id"], "produce", grade)]
     if r["ok"]:
         return _res(True, True, [True], ["ORT"] if r["accent"] else [], feedback=r, srs=srs)
@@ -337,7 +349,8 @@ def role_norm(text: str) -> str:
 def _role_hit(step: dict, text: str) -> bool:
     n = role_norm(text)
     if step["you"] == "type":
-        return all(re.search(p, n) for p in step["acc"])
+        spelled = role_norm(digits_to_words(text))  # „2 veces“ wie „dos veces“
+        return any(all(re.search(p, t) for p in step["acc"]) for t in (n, spelled))
     right = role_norm(next(o["t"] for o in step["o"] if o.get("ok")))
     return bool(re.search(rf"(?<!\w){re.escape(right)}(?!\w)", n))
 
@@ -409,7 +422,7 @@ def _transcript(ans: dict) -> str | None:
 
 def _words_hit(target: str, heard: str) -> float:
     want = role_norm(target).split()
-    got = set(role_norm(heard).split())
+    got = {*role_norm(heard).split(), *role_norm(digits_to_words(heard)).split()}  # Erkennung schreibt gern Ziffern
     return sum(w in got for w in want) / max(1, len(want))
 
 
@@ -463,12 +476,12 @@ def h_vsay(task, it, st, ans, is_word):
     text = s_.get("text", "") if s_ is not None else _transcript(ans)
     if text is None:
         raise BadAnswer("Aufnahme oder Transkript fehlt")
-    r = grading.check_text(text, [it["es"]], None, is_word)
+    r = _check_word(text, it, is_word)
     first = st["tries"] == 0
     st["tries"] += 1
     ok = bool(r["ok"])
     done = ok or st["tries"] >= SAY_TRIES
-    grade = 2 if ok and first else 1 if ok else 0
+    grade = 2 if ok and first and not r.get("other") else 1 if ok else 0
     return _res(
         ok,
         done,

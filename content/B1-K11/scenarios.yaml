@@ -28,7 +28,7 @@ scenarios:
           - "Sí, necesito que me mandas los datos de ventas. | necesito que + Subjuntivo: mandes. | MOD"
           - "Sí, necesito mandarme los datos de ventas. | Jemand anderes soll es tun → que me mandes. | ORD"
       - say: "Vale, te los mando esta tarde. | Okay, ich schicke sie dir heute Nachmittag."
-      - type: Sag, dass es wichtig ist, dass ihr am Freitag liefert.
+      - type: Sag, dass es wichtig ist, dass wir am Freitag liefern.
         acc: ["importante", "entreguemos"]
         model: Es importante que entreguemos el viernes.
         hint: es importante que + Subjuntivo
