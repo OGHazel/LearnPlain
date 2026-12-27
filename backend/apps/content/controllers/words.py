@@ -22,8 +22,12 @@ def get_word(request, wid: str):
     return w
 
 
+# Längste Lesetext-Zeile hat gut 2.500 Zeichen; test_spanish prüft, dass jeder gerenderte Satz darunter bleibt
+AUDIO_TEXT_MAX = 3000
+
+
 @router.get("/audio", response=AudioOut)
-def audio_for_text(request, text: str = Query(..., min_length=1, max_length=500)):
+def audio_for_text(request, text: str = Query(..., min_length=1, max_length=AUDIO_TEXT_MAX)):
     """Gerenderter Clip zu einem Text, sonst url None (dann liest der Browser vor)."""
     return {"url": audio.url_for_text(text)}
 

@@ -114,3 +114,14 @@ def test_say_for_vocab_and_review():
 def test_no_say_for_german_answers():
     t = _task("vmc", {"es": "la mesa", "o": ["Tisch", "Stuhl"], "a": 0})
     assert "say" not in tasks.handle(t, {"o": 0})["feedback"]  # Antwort ist Deutsch, das Wort lief schon vorher
+
+
+def test_every_rendered_sentence_can_be_found(client):
+    # Changes after CR 13: lange Lesetext-Zeilen (bis über 2.500 Zeichen) wurden gerendert, die Suche lehnte sie ab
+    from apps.content.controllers.words import AUDIO_TEXT_MAX
+
+    s = spanish.sentences()
+    assert max(map(len, s)) <= AUDIO_TEXT_MAX
+    longest = max(s, key=len)
+    assert client.get("/api/content/audio", {"text": longest}).status_code == 200
+    assert client.get("/api/content/audio", {"text": "x" * (AUDIO_TEXT_MAX + 1)}).status_code == 422
