@@ -1,120 +1,120 @@
 # Einstufung: genau drei Fragen je Lektion, in Lektionsreihenfolge. Der Server stellt sie einzeln: Erkannt ist
 # eine Lektion ab zwei richtigen Antworten; „Weiß ich nicht“ oder zweimal hintereinander falsch beendet sie.
 # Der Schnelldurchlauf nimmt 15 über den Kurs verteilte Lektionen, die Wiederholung alle noch offenen.
-# Die Antworten mischt die App. Es darf nur eine Option richtig sein. Die IDs (L01-1 …) vergibt der Builder.
+# Je Frage drei Antworten, genau eine richtig; die App mischt sie. Die IDs (L01-1 …) vergibt der Builder.
 # Bauen: python tools/build_lessons.py --placement
 items:
-- {s: "___ problema es grande.", o: [El, La], a: 0, code: GEN, lesson: L01}
-- {s: "Hay ___ mano en la mesa.", o: [un, una], a: 1, code: GEN, lesson: L01}
-- {s: "___ ciudad es bonita.", o: [El, La], a: 1, code: GEN, lesson: L01}
-- {s: "Las casas son ___.", o: [blancos, blancas], a: 1, code: KON, lesson: L02}
-- {s: "Los coches ___ son caros.", o: [rojos, rojas], a: 0, code: KON, lesson: L02}
-- {s: "Las mesas son ___.", o: [grandes, grandas], a: 0, code: KON, lesson: L02}
-- {s: "___ las tres y media.", o: [Son, Es], a: 0, code: PER, lesson: L38}
-- {s: "Quedamos ___ las ocho.", o: [a, en], a: 0, code: PRE, lesson: L38}
-- {s: "Son las cuatro menos cuarto. → ?", o: ["3:45", "4:15"], a: 0, code: LEX, lesson: L38}
-- {s: "(nosotros) ___ en Berlín.", o: [trabajamos, trabajan], a: 0, code: PER, lesson: L03}
-- {s: "(tú) ___ mucho.", o: [hablas, habla], a: 0, code: PER, lesson: L03}
-- {s: "(ellos) ___ alemán.", o: [estudian, estudias], a: 0, code: PER, lesson: L03}
-- {s: "(ellos) ___ en Madrid.", o: [viven, vivan], a: 0, code: PER, lesson: L04}
-- {s: "(yo) ___ agua.", o: [bebo, bebe], a: 0, code: PER, lesson: L04}
-- {s: "Todos los días ___ a las dos. (nosotros)", o: [comemos, comimos], a: 0, code: TEM, lesson: L04}
-- {s: "La sopa ___ fría.", o: [es, está], a: 1, code: SE, lesson: L05}
-- {s: "(yo) ___ de Berlín.", o: [Soy, Estoy], a: 0, code: SE, lesson: L05}
-- {s: "Ana ___ en casa.", o: [es, está], a: 1, code: SE, lesson: L05}
-- {s: "___ vives? – En Hamburgo.", o: ["¿Dónde", "¿Cuándo"], a: 0, code: LEX, lesson: L06}
-- {s: "___ estás? – Bien, gracias.", o: ["¿Cómo", "¿Quién"], a: 0, code: LEX, lesson: L06}
-- {s: "(yo) ___ trabajo hoy.", o: ["No", "Ni"], a: 0, code: ORD, lesson: L06}
-- {s: "Me ___ los perros.", o: [gusta, gustan], a: 1, code: PER, lesson: L07}
-- {s: "¿Te ___ bailar?", o: [gusta, gustas], a: 0, code: PER, lesson: L07}
-- {s: "Nos ___ los museos.", o: [gusta, gustan], a: 1, code: PER, lesson: L07}
-- {s: "Hoy ___ comprado pan. (yo)", o: [he, ha], a: 0, code: PER, lesson: L08}
-- {s: "¿Ya ___ comido? (tú)", o: [has, he], a: 0, code: PER, lesson: L08}
-- {s: "Esta mañana hemos ___ fruta.", o: [comprado, compramos], a: 0, code: TEM, lesson: L08}
-- {s: "Ayer ___ al cine. (yo)", o: ["fui", "he ido"], a: 0, code: TEM, lesson: L09}
-- {s: "Mi hermana ___ el partido.", o: ["ganó", "gano"], a: 0, code: ORT, lesson: L09}
-- {s: "¿Qué ___ anoche? (tú)", o: ["hiciste", "hizo"], a: 0, code: PER, lesson: L09}
-- {s: "Esta semana ___ mucho.", o: ["he trabajado", "trabajé"], a: 0, code: TEM, lesson: L10}
-- {s: "El año pasado ___ a Italia.", o: ["viajé", "he viajado"], a: 0, code: TEM, lesson: L10}
-- {s: "¿___ alguna vez en Cuba?", o: ["Has estado", "Estuviste"], a: 0, code: TEM, lesson: L10}
-- {s: "De pequeño siempre ___ en la calle. (yo)", o: ["jugaba", "jugué"], a: 0, code: TEM, lesson: L11}
-- {s: "Cuando ___ niña, me gustaba bailar. (yo)", o: ["era", "fui"], a: 0, code: TEM, lesson: L11}
-- {s: "Todos los días ___ al colegio. (nosotros)", o: ["íbamos", "fuimos"], a: 0, code: TEM, lesson: L11}
-- {s: "___ la cebolla. (tú, cortar)", o: ["Corta", "Corte"], a: 0, code: PER, lesson: L12}
-- {s: "(usted) ___ aquí, por favor.", o: ["siéntese", "siéntate"], a: 0, code: REG, lesson: L12}
-- {s: "___ la mesa. (tú, poner)", o: ["Pon", "Pone"], a: 0, code: PER, lesson: L12}
-- {s: "Ahora mismo ___ cocinando.", o: ["estoy", "voy"], a: 0, code: TEM, lesson: L13}
-- {s: "Acabo ___ llegar a casa.", o: ["de", "a"], a: 0, code: PRE, lesson: L13}
-- {s: "Mañana ___ a llamar a mi madre. (yo)", o: ["voy", "acabo"], a: 0, code: TEM, lesson: L13}
-- {s: "Este piso es más grande ___ el otro.", o: ["que", "como"], a: 0, code: LEX, lesson: L14}
-- {s: "El alquiler cuesta más ___ 600 €.", o: ["de", "que"], a: 0, code: PRE, lesson: L14}
-- {s: "Es el ___ restaurante de la ciudad. (gut)", o: ["mejor", "más bueno"], a: 0, code: LEX, lesson: L14}
-- {s: "¿El paquete? ___ envío mañana.", o: ["Lo", "Le"], a: 0, code: PRO, lesson: L15}
-- {s: "Le doy el libro → ___ doy.", o: ["Se lo", "Le lo"], a: 0, code: PRO, lesson: L15}
-- {s: "A mis padres ___ escribo una carta.", o: ["les", "los"], a: 0, code: PRO, lesson: L15}
-- {s: "El móvil ___ compré es lento.", o: ["que", "donde"], a: 0, code: LEX, lesson: L16}
-- {s: "La tienda ___ trabajo está cerca.", o: ["donde", "que"], a: 0, code: LEX, lesson: L16}
-- {s: "No entiendo ___ dices.", o: ["lo que", "que"], a: 0, code: LEX, lesson: L16}
-- {s: "Mañana ___ temprano. (yo, salir)", o: ["saldré", "saliré"], a: 0, code: PER, lesson: L17}
-- {s: "¿___ ayudarme, por favor? (höflich)", o: ["Podría", "Podré"], a: 0, code: REG, lesson: L17}
-- {s: "El técnico ___ el lunes. (venir)", o: ["vendrá", "venirá"], a: 0, code: PER, lesson: L17}
-- {s: "Cuando llegué, el avión ya ___ salido.", o: ["había", "ha"], a: 0, code: TEM, lesson: L18}
-- {s: "Nunca ___ estado en un hospital. (yo)", o: ["había", "habían"], a: 0, code: PER, lesson: L18}
-- {s: "Ya habíamos ___ la denuncia. (hacer)", o: ["hecho", "hacido"], a: 0, code: PER, lesson: L18}
-- {s: "Quiero que ___ a la reunión. (tú, venir)", o: ["vengas", "vienes"], a: 0, code: TEM, lesson: L19}
-- {s: "Espero que ___ suerte. (tú)", o: ["tengas", "tienes"], a: 0, code: TEM, lesson: L19}
-- {s: "Es importante que ___ puntuales. (nosotros)", o: ["seamos", "somos"], a: 0, code: TEM, lesson: L19}
-- {s: "Cuando ___ a casa, te llamo. (yo, Zukunft)", o: ["llegue", "llegaré"], a: 0, code: TEM, lesson: L20}
-- {s: "No creo que ___ una buena idea.", o: ["sea", "es"], a: 0, code: TEM, lesson: L20}
-- {s: "Creo que ___ razón. (tú)", o: ["tienes", "tengas"], a: 0, code: TEM, lesson: L20}
-- {s: "¡No ___ la etiqueta! (tú, tirar)", o: ["tires", "tiras"], a: 0, code: PER, lesson: L21}
-- {s: "No ___ preocupes.", o: ["te", "tú"], a: 0, code: PRO, lesson: L21}
-- {s: "¿El pedido? No ___ pagues todavía.", o: ["lo", "le"], a: 0, code: PRO, lesson: L21}
-- {s: "Doy el libro a Ana → ___ doy.", o: ["Se lo", "Le lo"], a: 0, code: PRO, lesson: L22}
-- {s: "¿Me ___ explicas? (es)", o: ["lo", "le"], a: 0, code: PRO, lesson: L22}
-- {s: "Voy a ___. (decir, ihm es)", o: ["decírselo", "decirlelo"], a: 0, code: PRO, lesson: L22}
-- {s: "«Estoy cansado.» → Dice que ___ cansado.", o: ["está", "estoy"], a: 0, code: PER, lesson: L23}
-- {s: "«¿Hay descuento?» → Pregunta ___ hay descuento.", o: ["si", "que"], a: 0, code: LEX, lesson: L23}
-- {s: "«Ven.» → Te pide que ___.", o: ["vengas", "vienes"], a: 0, code: TEM, lesson: L23}
-- {s: "___ una parte, es cómodo; por otra, contamina.", o: ["Por", "En"], a: 0, code: LEX, lesson: L24}
-- {s: "En ___, prefiero la bici.", o: ["conclusión", "parte"], a: 0, code: LEX, lesson: L24}
-- {s: "Uso la bici ___ es más sano.", o: ["porque", "aunque"], a: 0, code: LEX, lesson: L24}
-- {s: "Quería que ___ el contrato. (tú)", o: ["firmaras", "firmes"], a: 0, code: TEM, lesson: L25}
-- {s: "Me pidió que ___ paciencia.", o: ["tuviera", "tenía"], a: 0, code: TEM, lesson: L25}
-- {s: "___ una cita, por favor. (höflich)", o: ["Quisiera", "Quiera"], a: 0, code: REG, lesson: L25}
-- {s: "Me alegro de que ___ venido.", o: ["hayas", "has"], a: 0, code: TEM, lesson: L26}
-- {s: "¡Ojalá ___ ido antes al médico!", o: ["hubiera", "haya"], a: 0, code: TEM, lesson: L26}
-- {s: "No creo que el perito ___ visto el coche.", o: ["haya", "ha"], a: 0, code: TEM, lesson: L26}
-- {s: "Si ___ más dinero, compraría la casa.", o: ["tuviera", "tendría"], a: 0, code: TEM, lesson: L27}
-- {s: "Si lo hubiera sabido, no lo ___ firmado.", o: ["habría", "había"], a: 0, code: TEM, lesson: L27}
-- {s: "Si ___ mañana, me quedo en casa.", o: ["llueve", "lloverá"], a: 0, code: TEM, lesson: L27}
-- {s: "«Estoy cansado.» → Dijo que aquel día ___ cansado.", o: ["estaba", "está"], a: 0, code: TEM, lesson: L28}
-- {s: "«Lo haré.» → Dijo que lo ___.", o: ["haría", "hiciera"], a: 0, code: TEM, lesson: L28}
-- {s: "«Ven.» → Me pidió que ___.", o: ["fuera", "vaya"], a: 0, code: TEM, lesson: L28}
-- {s: "No he recibido respuesta; ___, vuelvo a escribir.", o: ["por lo tanto", "sin embargo"], a: 0, code: LEX, lesson: L29}
-- {s: "Le agradecería que me ___ pronto.", o: ["contestara", "contesta"], a: 0, code: TEM, lesson: L29}
-- {s: "Me dirijo a usted ___ solicitar información.", o: ["para", "por"], a: 0, code: PP, lesson: L29}
-- {s: "Mañana a las ocho ya ___ terminado. (yo)", o: ["habré", "había"], a: 0, code: TEM, lesson: L30}
-- {s: "Yo, en tu lugar, ___ votado en contra.", o: ["habría", "habré"], a: 0, code: TEM, lesson: L30}
-- {s: "No contesta: ___ salido. (Vermutung)", o: ["habrá", "había"], a: 0, code: TEM, lesson: L30}
-- {s: "La ley ___ aprobada ayer.", o: ["fue", "estuvo"], a: 0, code: SE, lesson: L31}
-- {s: "Se ___ pisos en esta calle.", o: ["venden", "vende"], a: 0, code: PER, lesson: L31}
-- {s: "Aquí se ___ español.", o: ["habla", "hablan"], a: 0, code: PER, lesson: L31}
-- {s: "Buscamos a alguien que ___ alemán.", o: ["hable", "habla"], a: 0, code: TEM, lesson: L32}
-- {s: "Aunque ___ caro, lo compraré. (selbst wenn)", o: ["sea", "es"], a: 0, code: TEM, lesson: L32}
-- {s: "El hecho de que no ___ me preocupa.", o: ["conteste", "contestar"], a: 0, code: TEM, lesson: L32}
-- {s: "Las ventas subieron, ___ cual supera el objetivo.", o: ["lo", "la"], a: 0, code: PRO, lesson: L33}
-- {s: "En primer ___, presentaré los datos.", o: ["lugar", "parte"], a: 0, code: LEX, lesson: L33}
-- {s: "No solo crecimos, ___ también ahorramos.", o: ["sino", "pero"], a: 0, code: LEX, lesson: L33}
-- {s: "revisar → la ___", o: ["revisión", "revisura"], a: 0, code: LEX, lesson: L34}
-- {s: "___ la presentación de la solicitud… (nach)", o: ["Tras", "Ante"], a: 0, code: PRE, lesson: L34}
-- {s: "Se llevó a ___ una investigación.", o: ["cabo", "lugar"], a: 0, code: LEX, lesson: L34}
-- {s: "___ tres años trabajando aquí. (yo)", o: ["Llevo", "Soy"], a: 0, code: LEX, lesson: L35}
-- {s: "No contesta: ___ de estar ocupado.", o: ["debe", "tiene"], a: 0, code: LEX, lesson: L35}
-- {s: "Los domingos ___ dormir mucho. (yo)", o: ["suelo", "llevo"], a: 0, code: LEX, lesson: L35}
-- {s: "El piso cuesta un ___ de la cara.", o: ["ojo", "brazo"], a: 0, code: LEX, lesson: L36}
-- {s: "¿Me echas una ___?", o: ["mano", "pierna"], a: 0, code: LEX, lesson: L36}
-- {s: "El examen fue pan ___.", o: ["comido", "duro"], a: 0, code: LEX, lesson: L36}
-- {s: "vos ___ (= tú tienes)", o: ["tenés", "tienes"], a: 0, code: PER, lesson: L37}
-- {s: "En América „vosotros“ se dice ___.", o: ["ustedes", "vos"], a: 0, code: REG, lesson: L37}
-- {s: "vos ___ (= tú eres)", o: ["sos", "sois"], a: 0, code: PER, lesson: L37}
+- {s: "___ problema es grande.", o: ["El", "La", "Las"], a: 0, code: GEN, lesson: L01}
+- {s: "Hay ___ mano en la mesa.", o: ["un", "una", "unos"], a: 1, code: GEN, lesson: L01}
+- {s: "___ ciudad es bonita.", o: ["El", "La", "Los"], a: 1, code: GEN, lesson: L01}
+- {s: "Las casas son ___.", o: ["blancos", "blancas", "blanco"], a: 1, code: KON, lesson: L02}
+- {s: "Los coches ___ son caros.", o: ["rojos", "rojas", "rojo"], a: 0, code: KON, lesson: L02}
+- {s: "Las mesas son ___.", o: ["grandes", "grandas", "grande"], a: 0, code: KON, lesson: L02}
+- {s: "___ las tres y media.", o: ["Son", "Es", "Están"], a: 0, code: PER, lesson: L38}
+- {s: "Quedamos ___ las ocho.", o: ["a", "en", "de"], a: 0, code: PRE, lesson: L38}
+- {s: "Son las cuatro menos cuarto. → ?", o: ["3:45", "4:15", "4:45"], a: 0, code: LEX, lesson: L38}
+- {s: "(nosotros) ___ en Berlín.", o: ["trabajamos", "trabajan", "trabajáis"], a: 0, code: PER, lesson: L03}
+- {s: "(tú) ___ mucho.", o: ["hablas", "habla", "hablo"], a: 0, code: PER, lesson: L03}
+- {s: "(ellos) ___ alemán.", o: ["estudian", "estudias", "estudia"], a: 0, code: PER, lesson: L03}
+- {s: "(ellos) ___ en Madrid.", o: ["viven", "vivan", "vive"], a: 0, code: PER, lesson: L04}
+- {s: "(yo) ___ agua.", o: ["bebo", "bebe", "beben"], a: 0, code: PER, lesson: L04}
+- {s: "Todos los días ___ a las dos. (nosotros)", o: ["comemos", "comimos", "comen"], a: 0, code: TEM, lesson: L04}
+- {s: "La sopa ___ fría.", o: ["es", "está", "son"], a: 1, code: SE, lesson: L05}
+- {s: "(yo) ___ de Berlín.", o: ["Soy", "Estoy", "Es"], a: 0, code: SE, lesson: L05}
+- {s: "Ana ___ en casa.", o: ["es", "está", "están"], a: 1, code: SE, lesson: L05}
+- {s: "___ vives? – En Hamburgo.", o: ["¿Dónde", "¿Cuándo", "¿Qué"], a: 0, code: LEX, lesson: L06}
+- {s: "___ estás? – Bien, gracias.", o: ["¿Cómo", "¿Quién", "¿Cuál"], a: 0, code: LEX, lesson: L06}
+- {s: "(yo) ___ trabajo hoy.", o: ["No", "Ni", "Nada"], a: 0, code: ORD, lesson: L06}
+- {s: "Me ___ los perros.", o: ["gusta", "gustan", "gusto"], a: 1, code: PER, lesson: L07}
+- {s: "¿Te ___ bailar?", o: ["gusta", "gustas", "gustan"], a: 0, code: PER, lesson: L07}
+- {s: "Nos ___ los museos.", o: ["gusta", "gustan", "gustamos"], a: 1, code: PER, lesson: L07}
+- {s: "Hoy ___ comprado pan. (yo)", o: ["he", "ha", "has"], a: 0, code: PER, lesson: L08}
+- {s: "¿Ya ___ comido? (tú)", o: ["has", "he", "ha"], a: 0, code: PER, lesson: L08}
+- {s: "Esta mañana hemos ___ fruta.", o: ["comprado", "compramos", "comprar"], a: 0, code: TEM, lesson: L08}
+- {s: "Ayer ___ al cine. (yo)", o: ["fui", "he ido", "voy"], a: 0, code: TEM, lesson: L09}
+- {s: "Mi hermana ___ el partido.", o: ["ganó", "gano", "ganar"], a: 0, code: ORT, lesson: L09}
+- {s: "¿Qué ___ anoche? (tú)", o: ["hiciste", "hizo", "haces"], a: 0, code: PER, lesson: L09}
+- {s: "Esta semana ___ mucho.", o: ["he trabajado", "trabajé", "trabajado"], a: 0, code: TEM, lesson: L10}
+- {s: "El año pasado ___ a Italia.", o: ["viajé", "he viajado", "viajado"], a: 0, code: TEM, lesson: L10}
+- {s: "¿___ alguna vez en Cuba?", o: ["Has estado", "Estuviste", "Estado"], a: 0, code: TEM, lesson: L10}
+- {s: "De pequeño siempre ___ en la calle. (yo)", o: ["jugaba", "jugué", "jugar"], a: 0, code: TEM, lesson: L11}
+- {s: "Cuando ___ niña, me gustaba bailar. (yo)", o: ["era", "fui", "ser"], a: 0, code: TEM, lesson: L11}
+- {s: "Todos los días ___ al colegio. (nosotros)", o: ["íbamos", "fuimos", "iban"], a: 0, code: TEM, lesson: L11}
+- {s: "___ la cebolla. (tú, cortar)", o: ["Corta", "Corte", "Cortar"], a: 0, code: PER, lesson: L12}
+- {s: "(usted) ___ aquí, por favor.", o: ["siéntese", "siéntate", "sentarse"], a: 0, code: REG, lesson: L12}
+- {s: "___ la mesa. (tú, poner)", o: ["Pon", "Pone", "Poner"], a: 0, code: PER, lesson: L12}
+- {s: "Ahora mismo ___ cocinando.", o: ["estoy", "voy", "soy"], a: 0, code: TEM, lesson: L13}
+- {s: "Acabo ___ llegar a casa.", o: ["de", "a", "por"], a: 0, code: PRE, lesson: L13}
+- {s: "Mañana ___ a llamar a mi madre. (yo)", o: ["voy", "acabo", "estoy"], a: 0, code: TEM, lesson: L13}
+- {s: "Este piso es más grande ___ el otro.", o: ["que", "como", "de"], a: 0, code: LEX, lesson: L14}
+- {s: "El alquiler cuesta más ___ 600 €.", o: ["de", "que", "como"], a: 0, code: PRE, lesson: L14}
+- {s: "Es el ___ restaurante de la ciudad. (gut)", o: ["mejor", "más bueno", "bien"], a: 0, code: LEX, lesson: L14}
+- {s: "¿El paquete? ___ envío mañana.", o: ["Lo", "Le", "La"], a: 0, code: PRO, lesson: L15}
+- {s: "Le doy el libro → ___ doy.", o: ["Se lo", "Le lo", "Lo se"], a: 0, code: PRO, lesson: L15}
+- {s: "A mis padres ___ escribo una carta.", o: ["les", "los", "las"], a: 0, code: PRO, lesson: L15}
+- {s: "El móvil ___ compré es lento.", o: ["que", "donde", "cual"], a: 0, code: LEX, lesson: L16}
+- {s: "La tienda ___ trabajo está cerca.", o: ["donde", "que", "cual"], a: 0, code: LEX, lesson: L16}
+- {s: "No entiendo ___ dices.", o: ["lo que", "que", "el que"], a: 0, code: LEX, lesson: L16}
+- {s: "Mañana ___ temprano. (yo, salir)", o: ["saldré", "saliré", "salgaré"], a: 0, code: PER, lesson: L17}
+- {s: "¿___ ayudarme, por favor? (höflich)", o: ["Podría", "Podré", "Poder"], a: 0, code: REG, lesson: L17}
+- {s: "El técnico ___ el lunes. (venir)", o: ["vendrá", "venirá", "veniré"], a: 0, code: PER, lesson: L17}
+- {s: "Cuando llegué, el avión ya ___ salido.", o: ["había", "ha", "han"], a: 0, code: TEM, lesson: L18}
+- {s: "Nunca ___ estado en un hospital. (yo)", o: ["había", "habían", "habías"], a: 0, code: PER, lesson: L18}
+- {s: "Ya habíamos ___ la denuncia. (hacer)", o: ["hecho", "hacido", "hacer"], a: 0, code: PER, lesson: L18}
+- {s: "Quiero que ___ a la reunión. (tú, venir)", o: ["vengas", "vienes", "vendrás"], a: 0, code: TEM, lesson: L19}
+- {s: "Espero que ___ suerte. (tú)", o: ["tengas", "tienes", "tener"], a: 0, code: TEM, lesson: L19}
+- {s: "Es importante que ___ puntuales. (nosotros)", o: ["seamos", "somos", "estamos"], a: 0, code: TEM, lesson: L19}
+- {s: "Cuando ___ a casa, te llamo. (yo, Zukunft)", o: ["llegue", "llegaré", "llegaba"], a: 0, code: TEM, lesson: L20}
+- {s: "No creo que ___ una buena idea.", o: ["sea", "es", "ser"], a: 0, code: TEM, lesson: L20}
+- {s: "Creo que ___ razón. (tú)", o: ["tienes", "tengas", "tener"], a: 0, code: TEM, lesson: L20}
+- {s: "¡No ___ la etiqueta! (tú, tirar)", o: ["tires", "tiras", "tira"], a: 0, code: PER, lesson: L21}
+- {s: "No ___ preocupes.", o: ["te", "tú", "se"], a: 0, code: PRO, lesson: L21}
+- {s: "¿El pedido? No ___ pagues todavía.", o: ["lo", "le", "se"], a: 0, code: PRO, lesson: L21}
+- {s: "Doy el libro a Ana → ___ doy.", o: ["Se lo", "Le lo", "Lo le"], a: 0, code: PRO, lesson: L22}
+- {s: "¿Me ___ explicas? (es)", o: ["lo", "le", "se"], a: 0, code: PRO, lesson: L22}
+- {s: "Voy a ___. (decir, ihm es)", o: ["decírselo", "decirlelo", "decirlele"], a: 0, code: PRO, lesson: L22}
+- {s: "«Estoy cansado.» → Dice que ___ cansado.", o: ["está", "estoy", "estar"], a: 0, code: PER, lesson: L23}
+- {s: "«¿Hay descuento?» → Pregunta ___ hay descuento.", o: ["si", "que", "cuál"], a: 0, code: LEX, lesson: L23}
+- {s: "«Ven.» → Te pide que ___.", o: ["vengas", "vienes", "vendrás"], a: 0, code: TEM, lesson: L23}
+- {s: "___ una parte, es cómodo; por otra, contamina.", o: ["Por", "En", "De"], a: 0, code: LEX, lesson: L24}
+- {s: "En ___, prefiero la bici.", o: ["conclusión", "parte", "lado"], a: 0, code: LEX, lesson: L24}
+- {s: "Uso la bici ___ es más sano.", o: ["porque", "aunque", "por"], a: 0, code: LEX, lesson: L24}
+- {s: "Quería que ___ el contrato. (tú)", o: ["firmaras", "firmes", "firmar"], a: 0, code: TEM, lesson: L25}
+- {s: "Me pidió que ___ paciencia.", o: ["tuviera", "tenía", "tendrá"], a: 0, code: TEM, lesson: L25}
+- {s: "___ una cita, por favor. (höflich)", o: ["Quisiera", "Quiera", "Querer"], a: 0, code: REG, lesson: L25}
+- {s: "Me alegro de que ___ venido.", o: ["hayas", "has", "habrás"], a: 0, code: TEM, lesson: L26}
+- {s: "¡Ojalá ___ ido antes al médico!", o: ["hubiera", "haya", "habría"], a: 0, code: TEM, lesson: L26}
+- {s: "No creo que el perito ___ visto el coche.", o: ["haya", "ha", "habrá"], a: 0, code: TEM, lesson: L26}
+- {s: "Si ___ más dinero, compraría la casa.", o: ["tuviera", "tendría", "tendré"], a: 0, code: TEM, lesson: L27}
+- {s: "Si lo hubiera sabido, no lo ___ firmado.", o: ["habría", "había", "habré"], a: 0, code: TEM, lesson: L27}
+- {s: "Si ___ mañana, me quedo en casa.", o: ["llueve", "lloverá", "llueva"], a: 0, code: TEM, lesson: L27}
+- {s: "«Estoy cansado.» → Dijo que aquel día ___ cansado.", o: ["estaba", "está", "estar"], a: 0, code: TEM, lesson: L28}
+- {s: "«Lo haré.» → Dijo que lo ___.", o: ["haría", "hiciera", "hacer"], a: 0, code: TEM, lesson: L28}
+- {s: "«Ven.» → Me pidió que ___.", o: ["fuera", "voy", "iba"], a: 0, code: TEM, lesson: L28}
+- {s: "No he recibido respuesta; ___, vuelvo a escribir.", o: ["por lo tanto", "sin embargo", "a pesar de"], a: 0, code: LEX, lesson: L29}
+- {s: "Le agradecería que me ___ pronto.", o: ["contestara", "contesta", "contestar"], a: 0, code: TEM, lesson: L29}
+- {s: "Me dirijo a usted ___ solicitar información.", o: ["para", "por", "de"], a: 0, code: PP, lesson: L29}
+- {s: "Mañana a las ocho ya ___ terminado. (yo)", o: ["habré", "había", "haya"], a: 0, code: TEM, lesson: L30}
+- {s: "Yo, en tu lugar, ___ votado en contra.", o: ["habría", "habré", "haya"], a: 0, code: TEM, lesson: L30}
+- {s: "No contesta: ___ salido. (Vermutung)", o: ["habrá", "había", "haya"], a: 0, code: TEM, lesson: L30}
+- {s: "La ley ___ aprobada ayer.", o: ["fue", "estuvo", "ha"], a: 0, code: SE, lesson: L31}
+- {s: "Se ___ pisos en esta calle.", o: ["venden", "vende", "vender"], a: 0, code: PER, lesson: L31}
+- {s: "Aquí se ___ español.", o: ["habla", "hablan", "hablar"], a: 0, code: PER, lesson: L31}
+- {s: "Buscamos a alguien que ___ alemán.", o: ["hable", "habla", "hablar"], a: 0, code: TEM, lesson: L32}
+- {s: "Aunque ___ caro, lo compraré. (selbst wenn)", o: ["sea", "es", "ser"], a: 0, code: TEM, lesson: L32}
+- {s: "El hecho de que no ___ me preocupa.", o: ["conteste", "contestar", "contestando"], a: 0, code: TEM, lesson: L32}
+- {s: "Las ventas subieron, ___ cual supera el objetivo.", o: ["lo", "la", "el"], a: 0, code: PRO, lesson: L33}
+- {s: "En primer ___, presentaré los datos.", o: ["lugar", "parte", "vez"], a: 0, code: LEX, lesson: L33}
+- {s: "No solo crecimos, ___ también ahorramos.", o: ["sino", "pero", "sin"], a: 0, code: LEX, lesson: L33}
+- {s: "revisar → la ___", o: ["revisión", "revisura", "revisamiento"], a: 0, code: LEX, lesson: L34}
+- {s: "___ la presentación de la solicitud… (nach)", o: ["Tras", "Ante", "Entre"], a: 0, code: PRE, lesson: L34}
+- {s: "Se llevó a ___ una investigación.", o: ["cabo", "lugar", "parte"], a: 0, code: LEX, lesson: L34}
+- {s: "___ tres años trabajando aquí. (yo)", o: ["Llevo", "Soy", "Estoy"], a: 0, code: LEX, lesson: L35}
+- {s: "No contesta: ___ de estar ocupado.", o: ["debe", "tiene", "puede"], a: 0, code: LEX, lesson: L35}
+- {s: "Los domingos ___ dormir mucho. (yo)", o: ["suelo", "llevo", "acabo"], a: 0, code: LEX, lesson: L35}
+- {s: "El piso cuesta un ___ de la cara.", o: ["ojo", "brazo", "dedo"], a: 0, code: LEX, lesson: L36}
+- {s: "¿Me echas una ___?", o: ["mano", "pierna", "cabeza"], a: 0, code: LEX, lesson: L36}
+- {s: "El examen fue pan ___.", o: ["comido", "duro", "mojado"], a: 0, code: LEX, lesson: L36}
+- {s: "vos ___ (= tú tienes)", o: ["tenés", "tienes", "tiene"], a: 0, code: PER, lesson: L37}
+- {s: "En América „vosotros“ se dice ___.", o: ["ustedes", "vos", "ellos"], a: 0, code: REG, lesson: L37}
+- {s: "vos ___ (= tú eres)", o: ["sos", "sois", "es"], a: 0, code: PER, lesson: L37}

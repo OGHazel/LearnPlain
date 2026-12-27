@@ -132,6 +132,15 @@ def test_checker_placement_needs_three_questions(content_copy):
     assert "Einstufung: Lektion L01 braucht 3 Fragen, hat 2" in run_checker(content_copy)
 
 
+def test_checker_placement_needs_three_options(content_copy):
+    """Mit zwei Antworten bekommt eine Lektion geschenkt, wer nur rät (Chance 50 %)."""
+    p = content_copy / "placement.json"
+    doc = json.loads(p.read_text(encoding="utf-8"))
+    doc["items"][0]["o"] = doc["items"][0]["o"][:2]
+    p.write_text(json.dumps(doc, ensure_ascii=False), encoding="utf-8")
+    assert "braucht 3 verschiedene Antworten" in run_checker(content_copy)
+
+
 def test_checker_placement_needs_question_per_lesson(content_copy):
     p = content_copy / "placement.yaml"
     doc = yaml.safe_load(p.read_text(encoding="utf-8"))

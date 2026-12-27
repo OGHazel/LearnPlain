@@ -583,6 +583,8 @@ for it in (pl or {}).get("items", []):
         E("placement", f"unbekannter Code {it.get('code')}")
     if not 0 <= it.get("a", -1) < len(it.get("o", [])):
         E("placement", f"Lösung zeigt auf keine Option: {it.get('s')}")
+    if len(set(it.get("o", []))) != 3:  # bei zweien wäre Raten halb richtig
+        E("placement", f"Einstufung: {it.get('id')} braucht 3 verschiedene Antworten")
 
 # Wort antippen: jedes Funktionswort braucht eine deutsche Bedeutung (func_words_de.yaml)
 gloss = (load(os.path.join(ROOT, "glossary.json")) or {}).get("func", {})
