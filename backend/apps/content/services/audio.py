@@ -2,6 +2,7 @@
 damit alle Worker nach einem Render-Lauf die neuen Dateien sehen."""
 
 import re
+import time
 from functools import lru_cache
 
 from django.core.cache import cache
@@ -10,7 +11,12 @@ from ..models import AudioClip
 
 
 def bump() -> None:
-    cache.set("audio_version", (cache.get("audio_version") or 0) + 1, None)
+    cache.set("audio_version", time.time_ns(), None)
+
+
+def _version() -> int:
+    """Hat der Cache die Version verdrängt, gibt es eine neue: lieber einmal zu viel laden als alte Clips zeigen."""
+    return cache.get_or_set("audio_version", time.time_ns, None)
 
 
 @lru_cache(maxsize=2)
@@ -19,7 +25,7 @@ def _audio(ver: int) -> dict:
 
 
 def url(kind: str, item_id: str) -> str | None:
-    return _audio(cache.get("audio_version") or 0).get((kind, item_id))
+    return _audio(_version()).get((kind, item_id))
 
 
 @lru_cache(maxsize=2)
@@ -34,4 +40,4 @@ def spoken(es: str) -> str:
 
 def url_for_text(text: str) -> str | None:
     """Clip zu einem Text, auch in der Anzeigeform mit Hinweis in Klammern."""
-    return _by_text(cache.get("audio_version") or 0).get(spoken(text))
+    return _by_text(_version()).get(spoken(text))

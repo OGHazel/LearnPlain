@@ -150,3 +150,22 @@ def test_everything_the_app_speaks_has_a_clip(db):
     assert not {p[side]["es"] for p in catalog.speech()["pairs"] for side in "ab"} - clips
     examples = Word.objects.exclude(ex_es="").values_list("ex_es", flat=True)
     assert not {w for ex in examples for w in spanish.WORD.findall(ex.lower())} - clips
+
+
+def test_new_clips_are_found_even_if_the_cache_forgot_the_version(db):
+    """Changes after CR 15: Der Zwischenspeicher verdrängt ab rund 300 Einträgen beliebige Schlüssel. Fehlte
+    die Audio-Version, galt wieder Version 0 und damit die alte Clip-Liste ohne die neuen Dateien."""
+    from django.core.cache import cache
+
+    from apps.content.models import AudioClip
+    from apps.content.services import audio
+
+    cache.delete("audio_version")
+    assert audio.url_for_text("Frase nueva de prueba.") is None
+    AudioClip.objects.create(
+        item_kind="sentence", item_id="neu", text="Frase nueva de prueba.", voice="x", hash="ab", file="ab/ab.opus"
+    )
+    audio.bump()
+    assert audio.url_for_text("Frase nueva de prueba.") == "/audio/ab/ab.opus"
+    cache.delete("audio_version")  # verdrängt
+    assert audio.url_for_text("Frase nueva de prueba.") == "/audio/ab/ab.opus"
