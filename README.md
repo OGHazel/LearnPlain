@@ -177,17 +177,26 @@ docker compose --profile kokoro build kokoro
 docker compose --profile kokoro run --rm kokoro python manage.py render_audio --engine kokoro --voice ef_dora --only sentence --limit 10
 
 # 3. Tempo messen: 20.000 geteilt durch die Clips/s ergibt die Laufzeit in Sekunden
-docker compose --profile kokoro run --rm kokoro python manage.py render_audio --engine kokoro --voice ef_dora --workers 4 --limit 200
+docker compose --profile kokoro run --rm kokoro python manage.py render_audio --engine kokoro --voice ef_dora --workers 2 --limit 200
 
 # 4. Alles rendern
-docker compose --profile kokoro run --rm kokoro python manage.py render_audio --engine kokoro --voice ef_dora --workers 4
+docker compose --profile kokoro run --rm kokoro python manage.py render_audio --engine kokoro --voice ef_dora --workers 2
 ```
 
 Danach die App im Browser mit Strg+F5 neu laden. Die fertigen Dateien liegen in `audio/`.
 
-`--workers` startet mehrere Prozesse, die sich die Warteschlange und die CPU-Kerne teilen. Jeder Kokoro-Prozess
-braucht rund 2,5 GB RAM. Was Docker hat, zeigt `docker info --format "{{.NCPU}} {{.MemTotal}}"`; bei weniger als
-10 GB lieber `--workers 2` oder `3`. Meldet der Lauf „Arbeitsprozess abgestürzt“, war es meist zu wenig RAM.
+`--workers` startet mehrere Prozesse, die sich die Warteschlange und die CPU-Kerne teilen. Zwei passen in die 8 GB,
+die Docker Desktop auf einem Rechner mit 16 GB üblicherweise bekommt. Mehr sind schneller, brauchen aber Speicher:
+
+| Speicher für Docker | `--workers` |
+|---|---|
+| 8 GB | 2 |
+| 10 GB | 3 |
+| 12 GB und mehr | 4 |
+
+Was Docker hat, zeigt `docker info --format "{{.NCPU}} {{.MemTotal}}"`; unter Windows ändert man es in
+`%UserProfile%\.wslconfig` (`[wsl2]`, `memory=10GB`), danach `wsl --shutdown`. Meldet der Lauf „Arbeitsprozess
+abgestürzt“, war es meist zu wenig Speicher: mit weniger Prozessen neu starten.
 
 ### Piper
 
@@ -202,6 +211,8 @@ docker compose exec backend python manage.py render_audio --voice es_ES-davefx-m
 
 - Der Dateiname ist ein Hash aus Engine, Stimme und Text: Ein zweiter Lauf rendert nur, was fehlt.
 - Nach einem Abbruch (Fehler, Strg+C) sind die fertigen Clips schon zugeordnet; derselbe Befehl macht weiter.
+- Texte, an denen die Stimme scheitert, überspringt der Lauf und nennt sie am Ende.
+- Der Fortschritt erscheint bei großen Läufen alle 200 Clips; bei den langen Sätzen dauert das einige Minuten.
 - Nützlich: `--only word` (Arten: word, example, puzzle, sentence, form), `--limit 50`, `--engine dummy` (Testtöne ohne Stimmen).
 - Das Sprechtempo regelt der Browser (`playbackRate`), es gibt pro Text nur eine Datei.
 
