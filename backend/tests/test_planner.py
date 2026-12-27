@@ -6,7 +6,7 @@ import pytest
 from django.contrib.auth import get_user_model
 
 from apps.content.services import catalog
-from apps.learning.models import DayLog, LearnerProfile, LessonState, ReviewState
+from apps.learning.models import DayLog, LearnerProfile, LearnSession, LessonState, ReviewState
 from apps.learning.services import clock
 
 MONDAY = date(2026, 3, 2)
@@ -32,6 +32,10 @@ def today(client):
 
 
 def learn(user, lid, on):
+    """Eine Tageslektion abgeschlossen: Sitzung, Lektion und Lerntag wie nach finish()."""
+    LearnSession.objects.create(
+        user=user, day=on, kind="lesson", lesson_id=lid, tasks=[], finished_at=clock.start_of(on)
+    )
     LessonState.objects.create(user=user, lesson_id=lid, status=LessonState.LEARNED, day=on)
     DayLog.objects.get_or_create(user=user, day=on)
 

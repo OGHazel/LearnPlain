@@ -5,9 +5,10 @@ from typing import Any
 
 from apps.content.services import catalog
 
-from ..models import DayLog, LearnerProfile, LessonState
+from ..models import DayLog, LearnerProfile, LearnSession, LessonState
 from . import clock, garden, scenarios, vocab
 
+DAILY = ("lesson", "consolidate", "review", "check")  # Tagessitzung: höchstens eine pro Tag
 MAX_DUE_FOR_NEW = 45  # mehr fällige Karten: heute kein neuer Stoff …
 MAX_DAYS_WITHOUT_NEW = 3  # … außer die letzte neue Lektion ist so lange her: dann trotzdem Neues
 NEW_WORDS_PER_DAY = 8
@@ -102,6 +103,11 @@ def plan(user, profile) -> dict[str, Any]:
     }
 
 
+def daily_done(user) -> bool:
+    """Tagessitzung von heute abgeschlossen? Wortrunden, Szenarien und Reparaturen zählen nur als Lerntag."""
+    return LearnSession.objects.filter(user=user, day=clock.today(), kind__in=DAILY, finished_at__isnull=False).exists()
+
+
 def week(user) -> dict:
     t = clock.today()
     monday = t - timedelta(days=t.weekday())
@@ -122,7 +128,7 @@ def today(user) -> dict:
     return {
         "needs_placement": False,
         "day_no": (t - profile.placed_on).days + 1,
-        "done": DayLog.objects.filter(user=user, day=t).exists(),
+        "done": daily_done(user),
         "week": week(user),
         "plan": plan(user, profile),
         "due_tomorrow": garden.due_tomorrow(user),
