@@ -3277,5 +3277,25 @@
    "Auf dem Tisch stehen Kerzen."
   ],
   "ff": "Nicht „Welle“: la vela = Kerze oder Segel. Die Welle heißt la ola."
+ },
+ {
+  "id": "bicicleta",
+  "es": "la bicicleta",
+  "de": [
+   "das Fahrrad"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A2",
+  "cl": "A2-K7",
+  "scen": [
+   25
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La bicicleta está en el sótano.",
+   "Das Fahrrad steht im Keller."
+  ]
  }
 ]

@@ -8038,5 +8038,441 @@
    "Es muy irónico.",
    "Das ist sehr ironisch."
   ]
+ },
+ {
+  "id": "gallego",
+  "es": "gallego",
+  "de": [
+   "galicisch"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   47
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una película gallega.",
+   "Es ist ein galicischer Film."
+  ]
+ },
+ {
+  "id": "estrella",
+  "es": "la estrella",
+  "de": [
+   "der Stern"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   47
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Le doy cinco estrellas.",
+   "Ich gebe ihm fünf Sterne."
+  ]
+ },
+ {
+  "id": "mundo",
+  "es": "el mundo",
+  "de": [
+   "die Welt"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   47
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Viajó por todo el mundo.",
+   "Er reiste um die ganze Welt."
+  ]
+ },
+ {
+  "id": "ladrar",
+  "es": "ladrar",
+  "de": [
+   "bellen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   46
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El perro ladra por la noche.",
+   "Der Hund bellt nachts."
+  ]
+ },
+ {
+  "id": "millon",
+  "es": "el millón",
+  "de": [
+   "die Million"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los millones",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   46
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Costó un millón de euros.",
+   "Es kostete eine Million Euro."
+  ]
+ },
+ {
+  "id": "sombra",
+  "es": "la sombra",
+  "de": [
+   "der Schatten"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   46
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hay poca sombra en la plaza.",
+   "Auf dem Platz gibt es wenig Schatten."
+  ]
+ },
+ {
+  "id": "caluroso",
+  "es": "caluroso",
+  "de": [
+   "heiß (Wetter)"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   46
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Fue un verano caluroso.",
+   "Es war ein heißer Sommer."
+  ]
+ },
+ {
+  "id": "naufragio",
+  "es": "el naufragio",
+  "de": [
+   "der Schiffbruch"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   47
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La novela trata de un naufragio.",
+   "Der Roman handelt von einem Schiffbruch."
+  ]
+ },
+ {
+  "id": "perfectamente",
+  "es": "perfectamente",
+  "de": [
+   "perfekt",
+   "völlig"
+  ],
+  "wt": "Adv",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   49
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Funciona perfectamente.",
+   "Es funktioniert perfekt."
+  ]
+ },
+ {
+  "id": "creible",
+  "es": "creíble",
+  "de": [
+   "glaubwürdig"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   47
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El personaje es creíble.",
+   "Die Figur ist glaubwürdig."
+  ]
+ },
+ {
+  "id": "quinto",
+  "es": "quinto",
+  "de": [
+   "fünfte(r)"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   46
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Vivo en el quinto piso.",
+   "Ich wohne im fünften Stock."
+  ]
+ },
+ {
+  "id": "amante",
+  "es": "el amante",
+  "de": [
+   "der Liebhaber"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la amante",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   47
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una película para los amantes del cine.",
+   "Es ist ein Film für Kinoliebhaber."
+  ]
+ },
+ {
+  "id": "doblaje",
+  "es": "el doblaje",
+  "de": [
+   "die Synchronisation"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   47
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El doblaje no me gusta.",
+   "Die Synchronisation gefällt mir nicht."
+  ]
+ },
+ {
+  "id": "mencion",
+  "es": "la mención",
+  "de": [
+   "die Erwähnung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las menciones",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   47
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Merece una mención especial.",
+   "Es verdient eine besondere Erwähnung."
+  ]
+ },
+ {
+  "id": "pulsar",
+  "es": "pulsar",
+  "de": [
+   "drücken (Taste)"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   49
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Pulse la tecla verde.",
+   "Drücken Sie die grüne Taste."
+  ]
+ },
+ {
+  "id": "tecla",
+  "es": "la tecla",
+  "de": [
+   "die Taste"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   49
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La tecla no funciona.",
+   "Die Taste funktioniert nicht."
+  ]
+ },
+ {
+  "id": "historial",
+  "es": "el historial",
+  "de": [
+   "der Verlauf"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   49
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Borré el historial.",
+   "Ich habe den Verlauf gelöscht."
+  ]
+ },
+ {
+  "id": "pizza",
+  "es": "la pizza",
+  "de": [
+   "die Pizza"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   50
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Pedimos dos pizzas.",
+   "Wir bestellen zwei Pizzas."
+  ]
+ },
+ {
+  "id": "guarderia",
+  "es": "la guardería",
+  "de": [
+   "die Kita"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   52
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La guardería cierra a las cinco.",
+   "Die Kita schließt um fünf."
+  ]
+ },
+ {
+  "id": "canino",
+  "es": "canino",
+  "de": [
+   "Hunde-"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   52
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una guardería canina.",
+   "Es ist eine Hundetagesstätte."
+  ]
+ },
+ {
+  "id": "collar",
+  "es": "el collar",
+  "de": [
+   "das Halsband",
+   "die Halskette"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   52
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El perro lleva un collar rojo.",
+   "Der Hund trägt ein rotes Halsband."
+  ]
+ },
+ {
+  "id": "peatonalizar",
+  "es": "peatonalizar",
+  "de": [
+   "zur Fußgängerzone machen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K15",
+  "scen": [
+   46
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Quieren peatonalizar la calle.",
+   "Sie wollen die Straße zur Fußgängerzone machen."
+  ]
  }
 ]

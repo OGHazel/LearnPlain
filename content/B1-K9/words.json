@@ -5880,5 +5880,63 @@
    "No es mi culpa.",
    "Es ist nicht meine Schuld."
   ]
+ },
+ {
+  "id": "molestia",
+  "es": "la molestia",
+  "de": [
+   "die Unannehmlichkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K9",
+  "scen": [
+   28
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Perdone las molestias.",
+   "Entschuldigen Sie die Unannehmlichkeiten."
+  ]
+ },
+ {
+  "id": "nativo",
+  "es": "nativo",
+  "de": [
+   "muttersprachlich"
+  ],
+  "wt": "Adj",
+  "lvl": "B1",
+  "cl": "B1-K9",
+  "scen": [
+   39
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hablo con un profesor nativo.",
+   "Ich spreche mit einem muttersprachlichen Lehrer."
+  ]
+ },
+ {
+  "id": "de_antemano",
+  "es": "de antemano",
+  "de": [
+   "im Voraus"
+  ],
+  "wt": "Chunk",
+  "lvl": "B1",
+  "cl": "B1-K9",
+  "scen": [
+   27
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Gracias de antemano.",
+   "Vielen Dank im Voraus."
+  ]
  }
 ]

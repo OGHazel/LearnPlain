@@ -207,6 +207,8 @@
      "recordar",
      "olvidar",
      "traer",
+     "sacar",
+     "haber",
      "recomendar",
      "traer_restaurante",
      "invitar",
@@ -489,6 +491,8 @@
      "recordar",
      "olvidar",
      "traer",
+     "sacar",
+     "haber",
      "recomendar",
      "traer_restaurante",
      "invitar",
@@ -760,6 +764,7 @@
      "de_la_noche",
      "donde_quedamos",
      "te_va_bien",
+     "ficha",
      "A1-K1-S1-lesen#1",
      "A1-K1-S1-lesen#3",
      "A1-K1-S6-lesen#6",
@@ -783,6 +788,7 @@
      "cena",
      "reunion",
      "a_veces",
+     "nevera",
      "A1-K2-S4-lesen#2",
      "A1-K2-S4-lesen#3",
      "A1-K2-S4-lesen#4",
@@ -900,6 +906,8 @@
      "problema",
      "ultimo",
      "proximo",
+     "sacar",
+     "haber",
      "A2-K5-S14-lesen#4",
      "A2-K5-S14-lesen#7",
      "A2-K5-S19-lesen#2",
@@ -978,6 +986,7 @@
      "vivienda",
      "visita_piso",
      "avanzado",
+     "bicicleta",
      "A2-K7-S16-lesen#1",
      "A2-K7-S16-lesen#2",
      "A2-K7-S16-lesen#4",
@@ -1119,6 +1128,7 @@
      "de_la_noche",
      "donde_quedamos",
      "te_va_bien",
+     "ficha",
      "A1-K1-S1-lesen#1",
      "A1-K1-S1-lesen#3",
      "A1-K1-S6-lesen#6",
@@ -1142,6 +1152,7 @@
      "cena",
      "reunion",
      "a_veces",
+     "nevera",
      "A1-K2-S4-lesen#2",
      "A1-K2-S4-lesen#3",
      "A1-K2-S4-lesen#4",
@@ -1259,6 +1270,8 @@
      "problema",
      "ultimo",
      "proximo",
+     "sacar",
+     "haber",
      "A2-K5-S14-lesen#4",
      "A2-K5-S14-lesen#7",
      "A2-K5-S19-lesen#2",
@@ -1337,6 +1350,7 @@
      "vivienda",
      "visita_piso",
      "avanzado",
+     "bicicleta",
      "A2-K7-S16-lesen#1",
      "A2-K7-S16-lesen#2",
      "A2-K7-S16-lesen#4",
@@ -1514,7 +1528,8 @@
      "sobre_todo",
      "al_menos",
      "como_minimo",
-     "como_maximo"
+     "como_maximo",
+     "de_antemano"
     ],
     "2": [
      "buenos_dias",
@@ -1798,7 +1813,8 @@
      "sobre_todo",
      "al_menos",
      "como_minimo",
-     "como_maximo"
+     "como_maximo",
+     "de_antemano"
     ],
     "3": [
      "buenos_dias",
@@ -2082,7 +2098,8 @@
      "sobre_todo",
      "al_menos",
      "como_minimo",
-     "como_maximo"
+     "como_maximo",
+     "de_antemano"
     ]
    },
    "warn": []

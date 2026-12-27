@@ -196,6 +196,10 @@ add("nos vemos", "wir sehen uns", "Chunk", [6], ["Vale, nos vemos mañana.", "Ok
 add("el mensaje", "die Nachricht", "N", [6], ["Tengo un mensaje de Ana.", "Ich habe eine Nachricht von Ana."], g="m", e="💬", pcic=[9])
 add("el amigo", "der Freund (Freundschaft)", "N", [1, 6], ["Ana es mi amiga.", "Ana ist meine Freundin."], g="m", f="la amiga", mn="amigo = guter Bekannter/Freund; für den Partner sagt man novio/novia.", pcic=[4])
 
+# ---------- Aufgabe 14: kommt in Texten vor, fehlte im Wörterbuch ----------
+add("la ficha", ["das Formular", "das Datenblatt"], "N", [1], ["Escribo mi nombre en la ficha.", "Ich schreibe meinen Namen ins Formular."], g="f", kind="topic")
+add("la profesión", "der Beruf", "N", [1], ["¿Cuál es tu profesión?", "Was ist dein Beruf?"], g="f", pl="las profesiones", kind="topic")
+
 with open("words.json", "w", encoding="utf-8") as f:
     json.dump(W, f, ensure_ascii=False, indent=1)
 print(len(W), "Einträge")

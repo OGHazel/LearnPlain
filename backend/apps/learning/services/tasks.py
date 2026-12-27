@@ -159,6 +159,20 @@ def handle(task: dict, ans: dict, is_word=lambda w: False) -> dict:
     return res
 
 
+def written(task: dict, ans: dict, res: dict) -> str:
+    """Spanisch, das gerade richtig selbst geschrieben wurde (für das Vokabelheft); sonst leer."""
+    t, it = task["type"], task["item"]
+    if not res["ok"] or res["feedback"].get("near"):
+        return ""
+    if t in ("type", "review"):
+        return it["a"][0]
+    if t == "order" and res["done"]:
+        return " ".join(it["w"])
+    if t in ("role", "write") and isinstance(ans.get("text"), str):
+        return ans["text"]
+    return ""
+
+
 def _say(t: str, it: dict) -> str | None:
     """Spanischer Satz nach der Antwort: Lücken mit Lösung gefüllt. None, wenn die Antwort Deutsch ist."""
     if t in ("choice", "type") and spanish.GAP.search(it.get("s", "")):

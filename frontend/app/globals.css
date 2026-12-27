@@ -173,3 +173,18 @@ input:focus, textarea:focus { outline:none; border-color:var(--accent); }
   font-size:15px; line-height:1.35; white-space:normal; text-align:left; }
 .tapw-entry { display:block; } .tapw-entry + .tapw-entry { margin-top:4px; } .tapw-entry b { display:block; }
 .tapw-x { position:absolute; right:4px; top:4px; border:none; background:none; color:var(--muted); cursor:pointer; padding:2px 6px; }
+
+/* Wortkarte (Aufgabe 14) */
+.sheet { max-height: 90dvh; overflow-y: auto; }
+.vocab-open { display: block; background: none; border: none; padding: 0; font: inherit; color: inherit; text-align: left; cursor: pointer; min-width: 0; }
+.vocab-open span.muted { display: block; }
+.wc-head { display: flex; gap: 12px; align-items: center; }
+.wc-head h2 { margin: 0; }
+.wc-ex { margin: 8px 0; }
+.forms h3 { font-size: 16px; margin: 12px 0 4px; }
+.forms table { width: 100%; border-collapse: collapse; }
+.forms th { text-align: left; font-weight: normal; color: var(--muted); font-size: 14px; padding: 5px 8px 5px 0; width: 44%; vertical-align: top; }
+.forms td { padding: 5px 0; font-weight: bold; }
+.forms tr + tr { border-top: 1px solid #eee; }
+.tapw-noted { display: block; margin-top: 6px; color: var(--muted); }
+

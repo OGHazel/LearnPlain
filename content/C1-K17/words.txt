@@ -490,7 +490,7 @@ aceptar | akzeptieren | V | 55 | Acepto la resolución. | Ich akzeptiere den Bes
 acogerse a | sich berufen auf | Ch | 55 | Me acojo a la ley. | Ich berufe mich auf das Gesetz. | id=acogerse_a | fm=me acojo
 acumular | ansammeln | V | 58 | Acumulo deudas. | Ich häufe Schulden an.
 adherir | haften ; kleben | V | 55 | La etiqueta no adhiere bien. | Das Etikett haftet nicht gut. | id=adherir_adjuntar | fm=adhiere,adhieren
-adquirir | erwerben | V | 58 | Adquiero una vivienda. | Ich erwerbe eine Wohnung. | vt=e→ie | fm=adquiero,adquieres,adquiere,adquirimos,adquieren
+adquirir | erwerben | V | 58 | Adquiero una vivienda. | Ich erwerbe eine Wohnung. | vt=i→ie | fm=adquiero,adquieres,adquiere,adquirimos,adquieren
 afectar | betreffen | V | 55 | La ley afecta a todos. | Das Gesetz betrifft alle.
 afrontar gastos | Kosten tragen | Ch | 58 | Afronto los gastos. | Ich trage die Kosten. | id=afrontar_gastos | fm=afronto
 agilizar | beschleunigen | V | 55 | Quieren agilizar el trámite. | Man will den Vorgang beschleunigen. | fm=agilicé
@@ -733,3 +733,51 @@ verosímil | glaubhaft | Adj | 55 | La versión es verosímil. | Die Version ist
 
 # ---- False Friends
 el bufete | die Anwaltskanzlei | N | 55 | Trabajo en un bufete. | Ich arbeite in einer Kanzlei. | ff=Nicht „Büfett“: el bufete = Anwaltskanzlei. Das Büfett heißt el bufé.
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+el episodio | die Episode ; der Vorfall | N | 57 | Fue un episodio breve. | Es war ein kurzer Vorfall. | t
+marino | Meeres- | Adj | 57 | Estudio las especies marinas. | Ich erforsche Meeresarten. | t
+residir | wohnhaft sein | V | 55 | Reside en Valencia. | Er ist in Valencia wohnhaft. | t
+la representación | die Vertretung | N | 55 | Actúo en representación de mi clienta. | Ich handle in Vertretung meiner Mandantin. | t
+doña | Frau (höflich) | Ch | 55 | Le atiende doña Clara. | Frau Clara kümmert sich um Sie. | t
+situar | legen ; sich befinden | V | 55 | La casa está situada en el centro. | Das Haus liegt im Zentrum. | t
+la documentación | die Unterlagen | N | 55 | Falta la documentación. | Es fehlen die Unterlagen. | t
+el inicio | der Beginn | N | 55 | Es el inicio del contrato. | Es ist der Vertragsbeginn. | t
+carecer | nicht haben ; entbehren | V | 55 | Carece de valor legal. | Es hat keinen rechtlichen Wert. | t
+probatorio | Beweis- | Adj | 55 | No tiene valor probatorio. | Es hat keinen Beweiswert. | t
+formalmente | förmlich | Adv | 55 | Lo solicito formalmente. | Ich beantrage es förmlich. | t
+correspondiente | entsprechend | Adj | 55 | Pago la cuota correspondiente. | Ich zahle den entsprechenden Beitrag. | t
+la conveniencia | die Zweckmäßigkeit | N | 55 | Valoro la conveniencia del acuerdo. | Ich prüfe, ob die Einigung sinnvoll ist. | t
+cordial | herzlich | Adj | 55 | Reciba un cordial saludo. | Mit freundlichen Grüßen. | t
+el fenómeno | das Phänomen | N | 57 | Es un fenómeno natural. | Es ist ein Naturphänomen. | t
+el océano | der Ozean | N | 57 | El océano se calienta. | Der Ozean erwärmt sich. | t
+la boya | die Boje | N | 57 | La boya mide la temperatura. | Die Boje misst die Temperatur. | t
+el satélite | der Satellit | N | 57 | El satélite envía datos. | Der Satellit sendet Daten. | t
+extremo | extrem | Adj | 57 | Fue un calor extremo. | Es war extreme Hitze. | t
+la geografía | die Geografie | N | 57 | Estudia geografía. | Sie studiert Geografie. | t
+el estrecho | die Meerenge | N | 57 | Cruzamos el estrecho. | Wir überquerten die Meerenge. | t
+dispersar | zerstreuen | V | 57 | El viento dispersa las nubes. | Der Wind zerstreut die Wolken. | t
+atmosférico | atmosphärisch | Adj | 57 | La presión atmosférica baja. | Der Luftdruck sinkt. | t
+intenso | intensiv ; stark | Adj | 57 | Hubo lluvias intensas. | Es gab starke Regenfälle. | t
+el sur | der Süden | N | 57 | Hace calor en el sur. | Im Süden ist es heiß. | t
+la superficie | die Oberfläche | N | 57 | La superficie está caliente. | Die Oberfläche ist warm. | t
+necesariamente | unbedingt | Adv | 57 | No es necesariamente malo. | Es ist nicht unbedingt schlecht. | t
+la variabilidad | die Schwankung | N | 57 | Hay mucha variabilidad. | Es gibt starke Schwankungen. | t
+la revista | die Zeitschrift | N | 57 | Leo una revista científica. | Ich lese eine Fachzeitschrift. | t
+visible | sichtbar | Adj | 57 | Los efectos son visibles. | Die Folgen sind sichtbar. | t
+el pez | der Fisch (lebend) | N | 57 | Los peces se desplazan al norte. | Die Fische wandern nach Norden. | pl=los peces | t
+desplazar | verdrängen ; verschieben | V | 57 | La nueva especie desplaza a otras. | Die neue Art verdrängt andere. | t
+invasor | eindringend | Adj | 57 | Son especies invasoras. | Es sind invasive Arten. | f=invasora | t
+torrencial | sintflutartig | Adj | 57 | Cayó una lluvia torrencial. | Es fiel sintflutartiger Regen. | t
+mediterráneo | mediterran ; Mittelmeer- | Adj | 57 | Me gusta el clima mediterráneo. | Ich mag das Mittelmeerklima. | t
+costero | Küsten- | Adj | 57 | Es una zona costera. | Es ist ein Küstengebiet. | t
+la pradera | die Wiese | N | 57 | Hay praderas en el fondo del mar. | Am Meeresgrund gibt es Wiesen. | t
+absorber | aufnehmen | V | 57 | Las plantas absorben carbono. | Pflanzen nehmen Kohlenstoff auf. | t
+el carbono | der Kohlenstoff | N | 57 | El carbono está en el aire. | Der Kohlenstoff ist in der Luft. | t
+la adaptación | die Anpassung | N | 57 | La adaptación es lenta. | Die Anpassung ist langsam. | t
+la predicción | die Vorhersage | N | 57 | La predicción se cumplió. | Die Vorhersage traf ein. | t
+el contribuyente | der Steuerzahler | N | 58 | El contribuyente presenta la declaración. | Der Steuerzahler gibt die Erklärung ab. | f=la contribuyente | t
+proporcional | proportional ; anteilig | Adj | 58 | El pago es proporcional. | Die Zahlung ist anteilig. | t
+complementario | ergänzend | Adj | 58 | Hice una declaración complementaria. | Ich gab eine ergänzende Erklärung ab. | t
+la creación | die Schaffung ; die Gründung | N | 58 | Es una ayuda a la creación de empresas. | Es ist eine Hilfe zur Firmengründung. | t
+costoso | kostspielig | Adj | 58 | Es un error costoso. | Es ist ein kostspieliger Fehler. | t
+la reducción | die Ermäßigung ; die Senkung | N | 58 | Hay una reducción fiscal. | Es gibt eine Steuerermäßigung. | t

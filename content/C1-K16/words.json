@@ -8205,7 +8205,6 @@
    "gegenüberstellen"
   ],
   "wt": "V",
-  "vt": "o→ue",
   "forms": [
    "contrastar",
    "contrasto",
@@ -12482,6 +12481,865 @@
   "ex": [
    "Es un crecimiento vigoroso.",
    "Es ist ein kräftiges Wachstum."
+  ]
+ },
+ {
+  "id": "organizacion",
+  "es": "la organización",
+  "de": [
+   "die Organisation"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las organizaciones",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   62
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La organización ayuda a familias.",
+   "Die Organisation hilft Familien."
+  ]
+ },
+ {
+  "id": "inicial",
+  "es": "inicial",
+  "de": [
+   "anfänglich",
+   "erster"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La oferta inicial era baja.",
+   "Das erste Angebot war niedrig."
+  ]
+ },
+ {
+  "id": "vegetal",
+  "es": "vegetal",
+  "de": [
+   "pflanzlich",
+   "begrünt"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hay una cubierta vegetal.",
+   "Es gibt ein begrüntes Dach."
+  ]
+ },
+ {
+  "id": "consultar",
+  "es": "consultar",
+  "de": [
+   "nachschlagen",
+   "um Rat fragen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Puede consultar el informe.",
+   "Sie können den Bericht einsehen."
+  ]
+ },
+ {
+  "id": "ola",
+  "es": "la ola",
+  "de": [
+   "die Welle"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hubo una ola de calor.",
+   "Es gab eine Hitzewelle."
+  ]
+ },
+ {
+  "id": "expresamente",
+  "es": "expresamente",
+  "de": [
+   "ausdrücklich"
+  ],
+  "wt": "Adv",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   61
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Lo agradeció expresamente.",
+   "Sie dankte ausdrücklich dafür."
+  ]
+ },
+ {
+  "id": "incomodo",
+  "es": "incómodo",
+  "de": [
+   "unbequem",
+   "unangenehm"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Fue un silencio incómodo.",
+   "Es war ein unangenehmes Schweigen."
+  ]
+ },
+ {
+  "id": "reforzar",
+  "es": "reforzar",
+  "de": [
+   "stärken"
+  ],
+  "wt": "V",
+  "vt": "o→ue",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Eso refuerza mi argumento.",
+   "Das stärkt mein Argument."
+  ]
+ },
+ {
+  "id": "imagen",
+  "es": "la imagen",
+  "de": [
+   "das Bild"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La imagen es muy clara.",
+   "Das Bild ist sehr klar."
+  ]
+ },
+ {
+  "id": "aplicable",
+  "es": "aplicable",
+  "de": [
+   "anwendbar"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La norma no es aplicable.",
+   "Die Regel ist nicht anwendbar."
+  ]
+ },
+ {
+  "id": "dificilmente",
+  "es": "difícilmente",
+  "de": [
+   "kaum"
+  ],
+  "wt": "Adv",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Difícilmente lo aceptarán.",
+   "Sie werden es kaum annehmen."
+  ]
+ },
+ {
+  "id": "vago",
+  "es": "vago",
+  "de": [
+   "vage",
+   "faul"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Dio una respuesta vaga.",
+   "Er gab eine vage Antwort."
+  ]
+ },
+ {
+  "id": "negociable",
+  "es": "negociable",
+  "de": [
+   "verhandelbar"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El sueldo es negociable.",
+   "Das Gehalt ist verhandelbar."
+  ]
+ },
+ {
+  "id": "interno",
+  "es": "interno",
+  "de": [
+   "intern"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una norma interna.",
+   "Es ist eine interne Regel."
+  ]
+ },
+ {
+  "id": "ultimatum",
+  "es": "el ultimátum",
+  "de": [
+   "das Ultimatum"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "No aceptamos ultimátums.",
+   "Wir akzeptieren keine Ultimaten."
+  ]
+ },
+ {
+  "id": "busqueda",
+  "es": "la búsqueda",
+  "de": [
+   "die Suche"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La búsqueda fue larga.",
+   "Die Suche war lang."
+  ]
+ },
+ {
+  "id": "medible",
+  "es": "medible",
+  "de": [
+   "messbar"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Son resultados medibles.",
+   "Es sind messbare Ergebnisse."
+  ]
+ },
+ {
+  "id": "confrontacion",
+  "es": "la confrontación",
+  "de": [
+   "die Konfrontation"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las confrontaciones",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Evita la confrontación.",
+   "Vermeide die Konfrontation."
+  ]
+ },
+ {
+  "id": "combinar",
+  "es": "combinar",
+  "de": [
+   "verbinden",
+   "kombinieren"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Combinamos dos métodos.",
+   "Wir kombinieren zwei Methoden."
+  ]
+ },
+ {
+  "id": "especializacion",
+  "es": "la especialización",
+  "de": [
+   "die Spezialisierung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las especializaciones",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Tengo una especialización.",
+   "Ich habe eine Spezialisierung."
+  ]
+ },
+ {
+  "id": "dividir",
+  "es": "dividir",
+  "de": [
+   "teilen",
+   "gliedern"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "He dividido el informe en tres partes.",
+   "Ich habe den Bericht in drei Teile gegliedert."
+  ]
+ },
+ {
+  "id": "brevemente",
+  "es": "brevemente",
+  "de": [
+   "kurz"
+  ],
+  "wt": "Adv",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Lo explico brevemente.",
+   "Ich erkläre es kurz."
+  ]
+ },
+ {
+  "id": "plantar",
+  "es": "plantar",
+  "de": [
+   "pflanzen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Plantaron cien árboles.",
+   "Sie pflanzten hundert Bäume."
+  ]
+ },
+ {
+  "id": "percepcion",
+  "es": "la percepción",
+  "de": [
+   "die Wahrnehmung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las percepciones",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La percepción ha cambiado.",
+   "Die Wahrnehmung hat sich geändert."
+  ]
+ },
+ {
+  "id": "agradable",
+  "es": "agradable",
+  "de": [
+   "angenehm"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El barrio es agradable.",
+   "Das Viertel ist angenehm."
+  ]
+ },
+ {
+  "id": "prudencia",
+  "es": "la prudencia",
+  "de": [
+   "die Vorsicht"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Actúa con prudencia.",
+   "Geh mit Vorsicht vor."
+  ]
+ },
+ {
+  "id": "replantear",
+  "es": "replantear",
+  "de": [
+   "überdenken"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Hay que replantear el plan.",
+   "Man muss den Plan überdenken."
+  ]
+ },
+ {
+  "id": "municipal",
+  "es": "municipal",
+  "de": [
+   "städtisch",
+   "Gemeinde-"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   61
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una subvención municipal.",
+   "Es ist ein städtischer Zuschuss."
+  ]
+ },
+ {
+  "id": "jardinero",
+  "es": "el jardinero",
+  "de": [
+   "der Gärtner"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la jardinera",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El jardinero cuida el parque.",
+   "Der Gärtner pflegt den Park."
+  ]
+ },
+ {
+  "id": "regar",
+  "es": "regar",
+  "de": [
+   "gießen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Riego las plantas.",
+   "Ich gieße die Pflanzen."
+  ]
+ },
+ {
+  "id": "ambiental",
+  "es": "ambiental",
+  "de": [
+   "Umwelt-"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es un problema ambiental.",
+   "Es ist ein Umweltproblem."
+  ]
+ },
+ {
+  "id": "aliado",
+  "es": "el aliado",
+  "de": [
+   "der Verbündete"
+  ],
+  "wt": "N",
+  "g": "m",
+  "f": "la aliada",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es nuestro mejor aliado.",
+   "Er ist unser bester Verbündeter."
+  ]
+ },
+ {
+  "id": "lujo",
+  "es": "el lujo",
+  "de": [
+   "der Luxus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   54
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "No es un lujo.",
+   "Es ist kein Luxus."
+  ]
+ },
+ {
+  "id": "presidir",
+  "es": "presidir",
+  "de": [
+   "leiten (Sitzung)"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   61
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Ella preside la reunión.",
+   "Sie leitet die Sitzung."
+  ]
+ },
+ {
+  "id": "aprobacion",
+  "es": "la aprobación",
+  "de": [
+   "die Genehmigung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las aprobaciones",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   61
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Falta la aprobación del acta.",
+   "Es fehlt die Genehmigung des Protokolls."
+  ]
+ },
+ {
+  "id": "modificacion",
+  "es": "la modificación",
+  "de": [
+   "die Änderung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las modificaciones",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   61
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "No hubo modificaciones.",
+   "Es gab keine Änderungen."
+  ]
+ },
+ {
+  "id": "preocupacion",
+  "es": "la preocupación",
+  "de": [
+   "die Sorge"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las preocupaciones",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   61
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Expresó su preocupación.",
+   "Er äußerte seine Sorge."
+  ]
+ },
+ {
+  "id": "comenzar",
+  "es": "comenzar",
+  "de": [
+   "beginnen"
+  ],
+  "wt": "V",
+  "vt": "e→ie",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   61
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Las obras comienzan en enero.",
+   "Die Bauarbeiten beginnen im Januar."
+  ]
+ },
+ {
+  "id": "tonelada",
+  "es": "la tonelada",
+  "de": [
+   "die Tonne (Gewicht)"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   61
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Repartieron tres toneladas.",
+   "Sie verteilten drei Tonnen."
+  ]
+ },
+ {
+  "id": "frustracion",
+  "es": "la frustración",
+  "de": [
+   "die Frustration"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las frustraciones",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Siento mucha frustración.",
+   "Ich bin sehr frustriert."
+  ]
+ },
+ {
+  "id": "preferible",
+  "es": "preferible",
+  "de": [
+   "besser",
+   "vorzuziehen"
+  ],
+  "wt": "Adj",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es preferible esperar.",
+   "Es ist besser zu warten."
+  ]
+ },
+ {
+  "id": "celebracion",
+  "es": "la celebración",
+  "de": [
+   "die Durchführung",
+   "die Feier"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las celebraciones",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   61
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La celebración fue en junio.",
+   "Die Feier war im Juni."
+  ]
+ },
+ {
+  "id": "complementar",
+  "es": "complementar",
+  "de": [
+   "ergänzen"
+  ],
+  "wt": "V",
+  "lvl": "C1",
+  "cl": "C1-K16",
+  "scen": [
+   53
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Esto complementa la oferta.",
+   "Das ergänzt das Angebot."
   ]
  }
 ]

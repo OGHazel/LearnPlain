@@ -8693,5 +8693,201 @@
    "El precio varía en función del tamaño.",
    "Der Preis variiert je nach Größe."
   ]
+ },
+ {
+  "id": "menisco",
+  "es": "el menisco",
+  "de": [
+   "der Meniskus"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K13",
+  "scen": [
+   45
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Me duele el menisco.",
+   "Mir tut der Meniskus weh."
+  ]
+ },
+ {
+  "id": "delantero",
+  "es": "delantero",
+  "de": [
+   "vorder-"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K13",
+  "scen": [
+   51
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La rueda delantera está rota.",
+   "Das Vorderrad ist kaputt."
+  ]
+ },
+ {
+  "id": "junto",
+  "es": "junto",
+  "de": [
+   "zusammen"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K13",
+  "scen": [
+   41
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Vivimos juntos.",
+   "Wir wohnen zusammen."
+  ]
+ },
+ {
+  "id": "equivaler",
+  "es": "equivaler",
+  "de": [
+   "entsprechen"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K13",
+  "scen": [
+   41
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La fianza equivale a un mes de renta.",
+   "Die Kaution entspricht einer Monatsmiete."
+  ]
+ },
+ {
+  "id": "maraton",
+  "es": "el maratón",
+  "de": [
+   "der Marathon"
+  ],
+  "wt": "N",
+  "g": "m",
+  "pl": "los maratones",
+  "lvl": "B2",
+  "cl": "B2-K13",
+  "scen": [
+   45
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Quiero correr un maratón.",
+   "Ich will einen Marathon laufen."
+  ]
+ },
+ {
+  "id": "deportivo",
+  "es": "deportivo",
+  "de": [
+   "sportlich",
+   "Sport-"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K13",
+  "scen": [
+   45
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Es una lesión deportiva.",
+   "Es ist eine Sportverletzung."
+  ]
+ },
+ {
+  "id": "blando",
+  "es": "blando",
+  "de": [
+   "weich"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K13",
+  "scen": [
+   45
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El sofá es muy blando.",
+   "Das Sofa ist sehr weich."
+  ]
+ },
+ {
+  "id": "circular",
+  "es": "circular",
+  "de": [
+   "fahren (Verkehr)"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K13",
+  "scen": [
+   51
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El coche circulaba muy rápido.",
+   "Das Auto fuhr sehr schnell."
+  ]
+ },
+ {
+  "id": "avenida",
+  "es": "la avenida",
+  "de": [
+   "die Allee",
+   "die Hauptstraße"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K13",
+  "scen": [
+   51
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El accidente fue en la avenida.",
+   "Der Unfall war auf der Hauptstraße."
+  ]
+ },
+ {
+  "id": "afortunadamente",
+  "es": "afortunadamente",
+  "de": [
+   "zum Glück"
+  ],
+  "wt": "Adv",
+  "lvl": "B2",
+  "cl": "B2-K13",
+  "scen": [
+   51
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Afortunadamente, no hubo heridos.",
+   "Zum Glück gab es keine Verletzten."
+  ]
  }
 ]

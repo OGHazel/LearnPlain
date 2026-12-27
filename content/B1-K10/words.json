@@ -4946,5 +4946,123 @@
    "Die Reise war ein Erfolg."
   ],
   "ff": "Nicht „Exit“ oder „Exitus“: el éxito = Erfolg. Der Ausgang heißt la salida."
+ },
+ {
+  "id": "esqui",
+  "es": "el esquí",
+  "de": [
+   "das Skifahren"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Me gusta el esquí.",
+   "Ich mag Skifahren."
+  ]
+ },
+ {
+  "id": "submarinismo",
+  "es": "el submarinismo",
+  "de": [
+   "das Tauchen"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   32
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Practico submarinismo en verano.",
+   "Im Sommer gehe ich tauchen."
+  ]
+ },
+ {
+  "id": "dental",
+  "es": "dental",
+  "de": [
+   "Zahn-"
+  ],
+  "wt": "Adj",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   33
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Necesito un seguro dental.",
+   "Ich brauche eine Zahnversicherung."
+  ]
+ },
+ {
+  "id": "emoticono",
+  "es": "el emoticono",
+  "de": [
+   "das Emoji"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Mándame un emoticono.",
+   "Schick mir ein Emoji."
+  ]
+ },
+ {
+  "id": "tarta",
+  "es": "la tarta",
+  "de": [
+   "die Torte"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "La tarta es de chocolate.",
+   "Es ist eine Schokoladentorte."
+  ]
+ },
+ {
+  "id": "oir",
+  "es": "oír",
+  "de": [
+   "hören"
+  ],
+  "wt": "V",
+  "lvl": "B1",
+  "cl": "B1-K10",
+  "scen": [
+   34
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "No oigo nada.",
+   "Ich höre nichts."
+  ]
  }
 ]

@@ -8910,5 +8910,243 @@
    "Soy muy torpe.",
    "Ich bin sehr ungeschickt."
   ]
+ },
+ {
+  "id": "breve",
+  "es": "breve",
+  "de": [
+   "kurz"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Fue una entrevista breve.",
+   "Es war ein kurzes Gespräch."
+  ]
+ },
+ {
+  "id": "claridad",
+  "es": "la claridad",
+  "de": [
+   "die Klarheit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Habla con claridad.",
+   "Er spricht klar und deutlich."
+  ]
+ },
+ {
+  "id": "ejemplo",
+  "es": "el ejemplo",
+  "de": [
+   "das Beispiel"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Dame un ejemplo.",
+   "Gib mir ein Beispiel."
+  ]
+ },
+ {
+  "id": "alzar",
+  "es": "alzar",
+  "de": [
+   "heben",
+   "erheben"
+  ],
+  "wt": "V",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   42
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "No hace falta alzar la voz.",
+   "Man muss nicht laut werden."
+  ]
+ },
+ {
+  "id": "dinamico",
+  "es": "dinámico",
+  "de": [
+   "dynamisch"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Buscan un equipo dinámico.",
+   "Sie suchen ein dynamisches Team."
+  ]
+ },
+ {
+  "id": "proactivo",
+  "es": "proactivo",
+  "de": [
+   "aus eigenem Antrieb"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Soy una persona proactiva.",
+   "Ich werde von selbst aktiv."
+  ]
+ },
+ {
+  "id": "impresion",
+  "es": "la impresión",
+  "de": [
+   "der Eindruck",
+   "der Ausdruck"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las impresiones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Causó buena impresión.",
+   "Er machte einen guten Eindruck."
+  ]
+ },
+ {
+  "id": "cortesia",
+  "es": "la cortesía",
+  "de": [
+   "die Höflichkeit"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Lo hizo por cortesía.",
+   "Er tat es aus Höflichkeit."
+  ]
+ },
+ {
+  "id": "realista",
+  "es": "realista",
+  "de": [
+   "realistisch"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Tengo objetivos realistas.",
+   "Ich habe realistische Ziele."
+  ]
+ },
+ {
+  "id": "matematicas",
+  "es": "las matemáticas",
+  "de": [
+   "die Mathematik"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   44
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Las matemáticas le cuestan.",
+   "Mathematik fällt ihm schwer."
+  ]
+ },
+ {
+  "id": "explicacion",
+  "es": "la explicación",
+  "de": [
+   "die Erklärung"
+  ],
+  "wt": "N",
+  "g": "f",
+  "pl": "las explicaciones",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   48
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Quiero una explicación.",
+   "Ich möchte eine Erklärung."
+  ]
+ },
+ {
+  "id": "personalizado",
+  "es": "personalizado",
+  "de": [
+   "individuell angepasst"
+  ],
+  "wt": "Adj",
+  "lvl": "B2",
+  "cl": "B2-K14",
+  "scen": [
+   43
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "Escribe una carta personalizada.",
+   "Schreib ein persönliches Anschreiben."
+  ]
  }
 ]

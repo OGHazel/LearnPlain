@@ -20,6 +20,12 @@ def version() -> int:
     return ContentImport.objects.order_by("-id").values_list("id", flat=True).first() or 0
 
 
+def imported_at() -> str | None:
+    """Zeitpunkt des letzten Inhaltsimports (ISO), None ohne Inhalte."""
+    at = ContentImport.objects.order_by("-id").values_list("created", flat=True).first()
+    return at.isoformat() if at else None
+
+
 def invalidate() -> None:
     _words.cache_clear()
     _by_meaning.cache_clear()
@@ -47,6 +53,30 @@ def _by_meaning(ver: int) -> dict:
         for de in w["de"]:
             out.setdefault(de.lower(), set()).add(w["es"])
     return out
+
+
+def word_id(form: str) -> str | None:
+    """Das eine Wort, zu dem eine angetippte oder getippte Form am ehesten gehört: Grundform vor gebeugter Form,
+    früheres im Kurs vor späterem. Funktionswörter und Wendungen zählen nicht."""
+    form, ver = form.strip().lower(), version()
+    if form in _glossary(ver):
+        return None
+    words = _words(ver)
+    for _ in range(3):  # wie beim Antippen: bis zu zwei angehängte Pronomen abtrennen
+        ids = [i for i in _form_ids(form, ver) if " " not in ARTICLE.sub("", words[i]["es"])]
+        if ids:
+            return next((i for i in ids if ARTICLE.sub("", words[i]["es"]).lower() == form), ids[0])
+        shorter = ENCLITIC.sub("", form)
+        if shorter == form or len(shorter) < 2:
+            return None
+        form = shorter
+    return None
+
+
+def word_ids(text: str) -> list[str]:
+    """Inhaltswörter eines spanischen Textes, jedes einmal, in Lesereihenfolge."""
+    found = (word_id(t) for t in TOKEN.findall(text.lower()))
+    return list(dict.fromkeys(i for i in found if i))
 
 
 def same_meaning(wid: str) -> list[str]:
@@ -209,6 +239,7 @@ def _glossary(ver: int) -> dict:
     return row.data.get("func", {}) if row else {}
 
 
+TOKEN = re.compile(r"[a-záéíóúüñ]+")
 ARTICLE = re.compile(r"^(el|la|los|las) ")
 ENCLITIC = re.compile(r"(me|te|se|le|lo|la|nos|os|les|los|las)$")
 

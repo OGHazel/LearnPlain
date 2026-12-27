@@ -28,7 +28,7 @@ Erkennungsmuster gelten für ganze Wörter: der Builder schreibt jedes Muster al
 (?<!\w)(?:muster)(?!\w). „no“ passt also nicht auf „bueno“. Wortanfänge mit \w* schreiben
 („reinici\w*“). Die Optionen werden beim Bauen gemischt (fest pro Szenario, damit die
 Ausgabe stabil bleibt); im YAML steht die richtige Option der Übersicht halber vorne. Die Wortliste der Einheit
-„Wörter“ entsteht automatisch: Wörter mit diesem Szenario, die im Szenario vorkommen, zuerst.
+„Wörter“ entsteht automatisch aus dem, was im Szenario wirklich vorkommt (words: wichtige, more: übrige).
 Hat das Szenario einen Lesetext (texts.json, kind read), wird er als letzte Einheit „Lesen“ angehängt.
 """
 
@@ -37,8 +37,11 @@ import re
 import sys
 import unicodedata
 import zlib
+from functools import lru_cache
 from pathlib import Path
+
 from fileio import read_json, read_yaml, write_json  # tools/ liegt beim Aufruf im Suchpfad
+from forms import bare, clean, tokens, word_forms
 
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -137,24 +140,46 @@ def step(x, partner, key):
     raise ValueError(f"unbekannter Schritt: {x}")
 
 
+KEY_MIN, KEY_MAX = 8, 14  # Wörter der Einheit „Wörter“
+
+
+@lru_cache(maxsize=1)
+def dictionary():
+    """Alle Wörter in Kursreihenfolge mit ihren Formen (Wendungen als ganzer Text)."""
+    out = []
+    for i, c in enumerate(read_json(ROOT / "clusters.json")["clusters"]):
+        p = ROOT / c["id"] / "words.json"
+        for w in read_json(p) if p.exists() else []:
+            es = clean(w["es"]).lower()
+            phrase = " ".join(tokens(bare(es)))
+            single = " " not in phrase
+            out.append({**w, "at": i, "phrase": "" if single else phrase, "forms_": word_forms(w) if single else set()})
+    return out
+
+
 def words_for(cl, n, texts):
-    """Wörter dieses Szenarios (aus allen Clustern bis hier), die im Szenario vorkommen, zuerst."""
-    clusters = [c["id"] for c in read_json(ROOT / "clusters.json")["clusters"]]
-    pool = []
-    for c in clusters[: clusters.index(cl) + 1]:
-        p = ROOT / c / "words.json"
-        if p.exists():
-            pool += [w for w in read_json(p) if n in w.get("scen", [])]
-    blob = " " + norm(" ".join(texts)) + " "
-
-    def used(w):
-        core = norm(re.sub(r"\([^)]*\)", "", w["es"]))
-        core = re.sub(r"^(el|la|los|las) ", "", core)
-        return f" {core} " in blob
-
-    # zuerst Wörter, die im Szenario vorkommen; davon die spezifischen (wenige Szenarien) vorne
-    pool.sort(key=lambda w: (not used(w), len(w.get("scen", [])), w.get("kind") != "core"))
-    return [w["id"] for w in pool[:10]]
+    """Welche Wörter kommen im Szenario wirklich vor? words: die wichtigen für die Einheit „Wörter“ (für dieses
+    Szenario ausgezeichnet, sonst aus dem eigenen Cluster), more: alle übrigen Inhaltswörter."""
+    limit = [c["id"] for c in read_json(ROOT / "clusters.json")["clusters"]].index(cl)
+    toks = tokens(" ".join(texts))
+    blob, func = f" {' '.join(toks)} ", set(read_json(ROOT / "glossary.json")["func"])
+    pool = [w for w in dictionary() if w["at"] <= limit]
+    found = {w["id"]: w for w in pool if w["phrase"] and f" {w['phrase']} " in blob}
+    rank = lambda t, w: (t not in tokens(bare(clean(w["es"]).lower())), n not in w["scen"], -w["at"])  # noqa: E731
+    for t in dict.fromkeys(toks):
+        if t in func:
+            continue
+        hits = [w for w in pool if t in w["forms_"]]
+        if hits:  # gleich geschriebene Einträge zählen nur einmal
+            w = min(hits, key=lambda w: rank(t, w))
+            found[w["id"]] = w
+    tagged = [w for w in found.values() if n in w["scen"]]
+    tagged.sort(key=lambda w: (w["kind"] != "core", len(w["scen"]), -w["at"]))
+    own = [w for w in found.values() if n not in w["scen"] and w["at"] == limit]
+    key = tagged[:KEY_MAX]
+    key += own[: max(0, KEY_MIN - len(key))]
+    ids = [w["id"] for w in key]
+    return {"words": ids, "more": [i for i in found if i not in ids]}
 
 
 def reading(cl, n):
@@ -199,6 +224,8 @@ def build(cl):
             + [i["s"] for i in practice["choice"] + practice["type"]]
             + [i["es"] for i in practice["order"]]
         )
+        last = reading(cl, n)
+        read_text = [u["item"]["text"] for u in last]
         out.append(
             {
                 "id": f"{cl}-S{n}",
@@ -210,12 +237,12 @@ def build(cl):
                 "can": sc["can"],
                 "partner": partner,
                 "units": [
-                    {"kind": "words", "title": "Wörter", "words": words_for(cl, n, texts)},
+                    {"kind": "words", "title": "Wörter", **words_for(cl, n, texts + read_text)},
                     {"kind": "practice", "title": sc.get("practice_title", "Sprachmittel"), **practice},
                     {"kind": "role", "title": "Rollenspiel", "test": False, "steps": role},
                     {"kind": "role", "title": "Generalprobe – ohne Hilfen", "test": True, "steps": test},
                 ]
-                + reading(cl, n),
+                + last,
             }
         )
     write_json(ROOT / cl / "scenarios.json", {"cl": cl, "scenarios": out}, indent=1)

@@ -6,31 +6,49 @@ Bereitschaft wie im Prototyp: ein Wort „fehlt“ ohne Karte, ist „zu üben�
 
 from apps.content.services import catalog
 
-from ..models import ReviewState, ScenarioState
+from ..models import LessonState, ReviewState, ScenarioState
 from . import clock
 
 READY_DAYS = 3
 LEVELS = ["A1", "A2", "B1", "B2", "C1"]
 
 
-def words_of(sc: dict) -> list[str]:
+def key_words(sc: dict) -> list[str]:
+    """Die wichtigen Wörter, die die Einheit „Wörter“ einführt."""
     return [w for u in sc["units"] if u["kind"] == "words" for w in u.get("words", [])]
 
 
+def words_of(sc: dict) -> list[str]:
+    """Alle Inhaltswörter, die im Szenario vorkommen, die wichtigen zuerst."""
+    return key_words(sc) + [w for u in sc["units"] if u["kind"] == "words" for w in u.get("more", [])]
+
+
+def _skipped_words(user) -> set[str]:
+    """Wörter erkannter Lektionen: ohne Karte, aber laut Einstufung bekannt."""
+    done = set(LessonState.objects.filter(user=user, status=LessonState.SKIPPED).values_list("lesson_id", flat=True))
+    return {w for L in catalog.lessons() if L["id"] in done for w in L.get("words", [])}
+
+
 def word_state(user, ids: list[str]) -> dict[str, str]:
+    skipped = _skipped_words(user)
     worst: dict[str, float] = {}
     for wid, interval in ReviewState.objects.filter(user=user, item_kind="word", item_id__in=ids).values_list(
         "item_id", "interval"
     ):
         worst[wid] = min(interval, worst.get(wid, interval))
-    return {w: ("miss" if w not in worst else "ok" if worst[w] >= READY_DAYS else "prac") for w in ids}
+    return {
+        w: ("ok" if w in skipped else "miss") if w not in worst else "ok" if worst[w] >= READY_DAYS else "prac"
+        for w in ids
+    }
 
 
-def readiness(user, sc: dict) -> dict:
-    states = word_state(user, words_of(sc))
-    out = {"ok": 0, "prac": 0, "miss": 0, "total": len(states)}
-    for v in states.values():
-        out[v] += 1
+def count(sc: dict, states: dict[str, str]) -> dict:
+    """Wörter im Szenario nach Stand; key_miss: wichtige, die noch fehlen."""
+    out = {"ok": 0, "prac": 0, "miss": 0, "total": 0, "key_miss": 0}
+    for w in words_of(sc):
+        out[states[w]] += 1
+        out["total"] += 1
+    out["key_miss"] = sum(states[w] == "miss" for w in key_words(sc))
     return out
 
 
@@ -60,11 +78,7 @@ def list_for(user) -> list[dict]:
     ws = word_state(user, all_ids)
     out = []
     for sc in scs:
-        counts = {"ok": 0, "prac": 0, "miss": 0, "total": 0}
-        for w in words_of(sc):
-            counts[ws[w]] += 1
-            counts["total"] += 1
-        out.append(_summary(sc, states.get(sc["id"]), counts))
+        out.append(_summary(sc, states.get(sc["id"]), count(sc, ws)))
     return out
 
 
@@ -74,10 +88,15 @@ def detail(user, sid: str) -> dict | None:
         return None
     states = word_state(user, words_of(sc))
     words = catalog.words()
-    missing = [
-        {"id": w, "es": words[w]["es"], "de": words[w]["de"]} for w, v in states.items() if v == "miss" and w in words
+    show = lambda ids: [  # noqa: E731
+        {"id": w, "es": words[w]["es"], "de": words[w]["de"]} for w in ids if states[w] == "miss" and w in words
     ]
-    return {**_summary(sc, _states(user).get(sid), readiness(user, sc)), "missing": missing}
+    key = key_words(sc)
+    return {
+        **_summary(sc, _states(user).get(sid), count(sc, states)),
+        "missing": show(key),
+        "missing_more": show([w for w in words_of(sc) if w not in key]),
+    }
 
 
 def current(user) -> dict | None:

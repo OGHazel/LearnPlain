@@ -1,8 +1,10 @@
-"""Wortformen erzeugen (Konjugation, Plural, Femininum). Gemeinsam genutzt von
-check_content.py (bekannte Wörter) und build_forms.py (Suche nach Formen in der App)."""
+"""Wortformen je Eintrag: als Tabelle für die Wortkarte und als flache Menge für Suche, Antippen und Bewertung.
+Gemeinsam genutzt von build_forms.py (schreibt forms.json) und check_content.py (bekannte Wörter)."""
 
 import re
 import unicodedata
+
+from conjugate import TENSES, attach, conjugate, plain, table
 
 
 def strip_acc(s):
@@ -16,363 +18,306 @@ def tokens(s):
     return [t.lower() for t in TOKEN.findall(s)]
 
 
-# ---------------- Formen erzeugen ----------------
-END = {
-    "ar": {
-        "pres": ["o", "as", "a", "amos", "áis", "an"],
-        "indef": ["é", "aste", "ó", "amos", "asteis", "aron"],
-        "imperf": ["aba", "abas", "aba", "ábamos", "abais", "aban"],
-        "subj": ["e", "es", "e", "emos", "éis", "en"],
-        "subjimp": ["ara", "aras", "ara", "áramos", "arais", "aran"],
-        "imp": ["a", "e", "ad", "en"],
-        "part": ["ado", "ando"],
-    },
-    "er": {
-        "pres": ["o", "es", "e", "emos", "éis", "en"],
-        "indef": ["í", "iste", "ió", "imos", "isteis", "ieron"],
-        "imperf": ["ía", "ías", "ía", "íamos", "íais", "ían"],
-        "subj": ["a", "as", "a", "amos", "áis", "an"],
-        "subjimp": ["iera", "ieras", "iera", "iéramos", "ierais", "ieran"],
-        "imp": ["e", "a", "ed", "an"],
-        "part": ["ido", "iendo"],
-    },
-    "ir": {
-        "pres": ["o", "es", "e", "imos", "ís", "en"],
-        "indef": ["í", "iste", "ió", "imos", "isteis", "ieron"],
-        "imperf": ["ía", "ías", "ía", "íamos", "íais", "ían"],
-        "subj": ["a", "as", "a", "amos", "áis", "an"],
-        "subjimp": ["iera", "ieras", "iera", "iéramos", "ierais", "ieran"],
-        "imp": ["e", "a", "id", "an"],
-        "part": ["ido", "iendo"],
-    },
-}
-FUT = ["é", "ás", "á", "emos", "éis", "án"]
-COND = ["ía", "ías", "ía", "íamos", "íais", "ían"]
-
-
-# Unregelmäßige Verben: Zeiten, die hier stehen, ersetzen die regelmäßig erzeugten Formen (sonst
-# entstünden „tení“ oder „hació“). Das Präsens kommt weiter aus fm= in words.txt. Abgeleitete Verben
-# (mantener, suponer, prevenir …) bekommen die Formen ihres Grundverbs mit Vorsilbe.
-def _w(s):
-    return s.split()
-
-
-IRR = {
-    "ser": {
-        "indef": _w("fui fuiste fue fuimos fuisteis fueron"),
-        "imperf": _w("era eras era éramos erais eran"),
-        "subj": _w("sea seas sea seamos seáis sean"),
-        "subjimp": _w("fuera fueras fuera fuéramos fuerais fueran"),
-        "imp": _w("sé sea sed sean"),
-        "part": _w("sido siendo"),
-    },
-    "ir": {
-        "indef": _w("fui fuiste fue fuimos fuisteis fueron"),
-        "imperf": _w("iba ibas iba íbamos ibais iban"),
-        "subj": _w("vaya vayas vaya vayamos vayáis vayan"),
-        "subjimp": _w("fuera fueras fuera fuéramos fuerais fueran"),
-        "imp": _w("ve vaya id vayan vamos"),
-        "part": _w("ido yendo"),
-    },
-    "estar": {
-        "indef": _w("estuve estuviste estuvo estuvimos estuvisteis estuvieron"),
-        "subj": _w("esté estés esté estemos estéis estén"),
-        "subjimp": _w("estuviera estuvieras estuviera estuviéramos estuvierais estuvieran"),
-        "imp": _w("está esté estad estén"),
-    },
-    "tener": {
-        "indef": _w("tuve tuviste tuvo tuvimos tuvisteis tuvieron"),
-        "subj": _w("tenga tengas tenga tengamos tengáis tengan"),
-        "subjimp": _w("tuviera tuvieras tuviera tuviéramos tuvierais tuvieran"),
-        "imp": _w("ten tenga tened tengan"),
-        "fut": "tendr",
-    },
-    "hacer": {
-        "indef": _w("hice hiciste hizo hicimos hicisteis hicieron"),
-        "subj": _w("haga hagas haga hagamos hagáis hagan"),
-        "subjimp": _w("hiciera hicieras hiciera hiciéramos hicierais hicieran"),
-        "imp": _w("haz haga haced hagan"),
-        "part": _w("hecho haciendo"),
-        "fut": "har",
-    },
-    "poder": {
-        "indef": _w("pude pudiste pudo pudimos pudisteis pudieron"),
-        "subj": _w("pueda puedas pueda podamos podáis puedan"),
-        "subjimp": _w("pudiera pudieras pudiera pudiéramos pudierais pudieran"),
-        "part": _w("podido pudiendo"),
-        "fut": "podr",
-    },
-    "poner": {
-        "indef": _w("puse pusiste puso pusimos pusisteis pusieron"),
-        "subj": _w("ponga pongas ponga pongamos pongáis pongan"),
-        "subjimp": _w("pusiera pusieras pusiera pusiéramos pusierais pusieran"),
-        "imp": _w("pon ponga poned pongan"),
-        "part": _w("puesto poniendo"),
-        "fut": "pondr",
-    },
-    "venir": {
-        "indef": _w("vine viniste vino vinimos vinisteis vinieron"),
-        "subj": _w("venga vengas venga vengamos vengáis vengan"),
-        "subjimp": _w("viniera vinieras viniera viniéramos vinierais vinieran"),
-        "imp": _w("ven venga venid vengan"),
-        "part": _w("venido viniendo"),
-        "fut": "vendr",
-    },
-    "decir": {
-        "indef": _w("dije dijiste dijo dijimos dijisteis dijeron"),
-        "subj": _w("diga digas diga digamos digáis digan"),
-        "subjimp": _w("dijera dijeras dijera dijéramos dijerais dijeran"),
-        "imp": _w("di diga decid digan"),
-        "part": _w("dicho diciendo"),
-        "fut": "dir",
-    },
-    "dar": {
-        "indef": _w("di diste dio dimos disteis dieron"),
-        "subj": _w("dé des dé demos deis den"),
-        "subjimp": _w("diera dieras diera diéramos dierais dieran"),
-    },
-    "ver": {
-        "indef": _w("vi viste vio vimos visteis vieron"),
-        "imperf": _w("veía veías veía veíamos veíais veían"),
-        "subj": _w("vea veas vea veamos veáis vean"),
-        "subjimp": _w("viera vieras viera viéramos vierais vieran"),
-        "part": _w("visto viendo"),
-    },
-    "querer": {
-        "indef": _w("quise quisiste quiso quisimos quisisteis quisieron"),
-        "subj": _w("quiera quieras quiera queramos queráis quieran"),
-        "subjimp": _w("quisiera quisieras quisiera quisiéramos quisierais quisieran"),
-        "fut": "querr",
-    },
-    "saber": {
-        "indef": _w("supe supiste supo supimos supisteis supieron"),
-        "subj": _w("sepa sepas sepa sepamos sepáis sepan"),
-        "subjimp": _w("supiera supieras supiera supiéramos supierais supieran"),
-        "fut": "sabr",
-    },
-    "traer": {
-        "indef": _w("traje trajiste trajo trajimos trajisteis trajeron"),
-        "subj": _w("traiga traigas traiga traigamos traigáis traigan"),
-        "subjimp": _w("trajera trajeras trajera trajéramos trajerais trajeran"),
-        "part": _w("traído trayendo"),
-    },
-    "salir": {
-        "subj": _w("salga salgas salga salgamos salgáis salgan"),
-        "imp": _w("sal salga salid salgan"),
-        "fut": "saldr",
-    },
-    "andar": {
-        "indef": _w("anduve anduviste anduvo anduvimos anduvisteis anduvieron"),
-        "subjimp": _w("anduviera anduvieras anduviera anduviéramos anduvierais anduvieran"),
-    },
-    "caber": {
-        "indef": _w("cupe cupiste cupo cupimos cupisteis cupieron"),
-        "fut": "cabr",
-        "subj": _w("quepa quepas quepa quepamos quepáis quepan"),
-    },
-    "oír": {
-        "indef": _w("oí oíste oyó oímos oísteis oyeron"),
-        "subj": _w("oiga oigas oiga oigamos oigáis oigan"),
-        "subjimp": _w("oyera oyeras oyera oyéramos oyerais oyeran"),
-        "part": _w("oído oyendo"),
-        "imp": _w("oye oiga oíd oigan"),
-    },
-    "valer": {"fut": "valdr", "subj": _w("valga valgas valga valgamos valgáis valgan")},
-}
-# nur unregelmäßiges Partizip
-PART = {
-    "abrir": "abierto",
-    "escribir": "escrito",
-    "volver": "vuelto",
-    "romper": "roto",
-    "morir": "muerto",
-    "cubrir": "cubierto",
-    "solver": "suelto",
-    "imprimir": "impreso",
-    "freír": "frito",
-}
-# Grundverben, deren Ableitungen mit Vorsilbe gleich gehen (nicht „ir“: sonst wäre jedes -ir-Verb betroffen)
-DERIVE = (
-    "tener",
-    "poner",
-    "venir",
-    "hacer",
-    "decir",
-    "traer",
-    "ver",
-    "volver",
-    "escribir",
-    "cubrir",
-    "solver",
-    "abrir",
-    "salir",
-    "valer",
-)
-
-
-# einsilbige Formen bekommen mit Vorsilbe einen Akzent (vio → previó)
-MIT_VORSILBE = {"vi": "ví", "vio": "vió"}
-
-
-def _base(inf):
-    """(Vorsilbe, Grundverb) für unregelmäßige Verben und ihre Ableitungen, sonst (None, None)."""
-    if inf in IRR or inf in PART:
-        return "", inf
-    for b in sorted(DERIVE, key=len, reverse=True):
-        if inf.endswith(b) and len(inf) > len(b):
-            if b == "ver" and inf[: -len(b)] != "pre":  # mover, llover, atreverse sind keine Ableitungen von ver
-                continue
-            return inf[: -len(b)], b
-    return None, None
-
-
-def stem_change(stem, vt):
-    m = {"e→ie": ("e", "ie"), "o→ue": ("o", "ue"), "e→i": ("e", "i"), "u→ue": ("u", "ue"), "o→u": ("o", "u")}.get(vt)
-    if not m:
-        return stem
-    i = stem.rfind(m[0])
-    return stem if i < 0 else stem[:i] + m[1] + stem[i + 1 :]
-
-
-def orth(stem, e, end):
-    """Rechtschreibwechsel vor Endungen mit e/é (-ar) bzw. o/a (-er/-ir)."""
-    if end == "ar" and e[:1] in ("e", "é"):
-        if stem.endswith("g"):
-            return stem + "u" + e
-        if stem.endswith("c"):
-            return stem[:-1] + "qu" + e
-        if stem.endswith("z"):
-            return stem[:-1] + "c" + e
-        if stem.endswith("gu"):
-            return stem[:-1] + "ü" + e
-    if end in ("er", "ir") and e[:1] in ("o", "a", "á"):
-        if stem.endswith("g") and not stem.endswith("gu"):
-            return stem[:-1] + "j" + e
-        if stem.endswith("gu"):
-            return stem[:-1] + e
-        if stem.endswith("c") and len(stem) > 1 and stem[-2] not in "aeiouáéíóú":
-            return stem[:-1] + "z" + e
-    return stem + e
-
-
-def verb_forms(v):
-    inf = v["es"].split(" ")[0]
-    out = {inf}
-    refl = inf.endswith("se")
-    if refl:
-        inf = inf[:-2]
-        out.add(inf)
-    end, stem = inf[-2:], inf[:-2]
-    if inf == "oír":
-        end, stem = "ir", "o"
-    if end not in END:
-        return out | set(v.get("forms", []))
-    vt = v.get("vt")
-    pre, base = _base(inf)
-    irr = IRR.get(base, {}) if base else {}
-    # -ir mit Stammwechsel: e→i bzw. o→u in 3. Person Indefinido, Subj. imperfecto, Gerundium, nosotros/vosotros im Subj.
-    weak = stem_change(stem, {"e→ie": "e→i", "e→i": "e→i", "o→ue": "o→u"}.get(vt, "")) if end == "ir" else stem
-    vowel = end in ("er", "ir") and stem[-1:] in "aeo"  # leer, creer, caer; -uir hat eigene Regel unten
-    for tense, ends in END[end].items():
-        if tense in irr:
-            out |= {pre + (MIT_VORSILBE.get(f, f) if pre else f) for f in irr[tense]}
-            continue
-        for k, e in enumerate(ends):
-            s = stem
-            if (
-                vt in ("e→ie", "o→ue", "u→ue", "e→i")
-                and tense in ("pres", "subj", "imp")
-                and not (tense in ("pres", "subj") and k in (3, 4))
-                and not (tense == "imp" and k == 2)
-            ):
-                s = stem_change(stem, vt)
-            if weak != stem and (
-                (tense == "indef" and k in (2, 5))
-                or tense == "subjimp"
-                or (tense == "subj" and k in (3, 4))
-                or (tense == "part" and k == 1)
-            ):
-                s = weak
-            if vowel and (tense in ("indef", "subjimp") or (tense == "part" and k == 1)) and e.startswith("i"):
-                e = "y" + e[1:] if e[1:2] in ("e", "é", "ó") else "í" + e[1:]
-            if vowel and tense == "part" and k == 0:
-                e = "ído"
-            out.add(orth(s, e, end))
-    if inf.endswith("cer") and vt and not irr:  # cocer, torcer: cuezo, cueza, cozamos
-        st = stem_change(stem, vt)[:-1] + "z"
-        out |= {st + e for e in ("o", "a", "as", "an")} | {stem[:-1] + "z" + e for e in ("amos", "áis")}
-    elif inf.endswith(("cer", "cir")) and stem[-2:-1] in ("a", "e", "o", "u") and not irr and base is None:
-        st = stem[:-1] + "zc"  # ofrecer → ofrezco, ofrezca; conocer, parecer, producir
-        out |= {st + e for e in ("o", "a", "as", "amos", "áis", "an")}
-    if inf.endswith("ducir"):  # conducir → conduje, condujeron
-        st = inf[:-3] + "j"
-        out |= {st + e for e in ("e", "iste", "o", "imos", "isteis", "eron")}
-        out |= {st + e for e in ("era", "eras", "era", "éramos", "erais", "eran")}
-    if inf.endswith("uir") and not inf.endswith(("guir", "quir")):  # construir → construyo, construyó
-        st = inf[:-2]
-        out |= {st + "y" + e for e in ("o", "es", "e", "en", "a", "as", "amos", "áis", "an", "ó", "eron", "endo")}
-        out |= {st + "y" + e for e in ("era", "eras", "éramos", "erais", "eran")}
-    fut = irr.get("fut")
-    root = pre + fut if fut else inf
-    for e in FUT:
-        out.add(root + e)
-    for e in COND:
-        out.add(root + e)
-    pb = PART.get(base) if base else None
-    if pb:
-        out.add(pre + pb)
-    out |= set(f.lower() for f in v.get("forms", []))
-    # Partizipien werden wie Adjektive angeglichen (la ley fue aprobada, los coches están rotos)
-    parts = {f for f in out if f.endswith(("ado", "ido", "ído"))} | {
-        pre + p for p in (irr.get("part", [])[:1] + ([pb] if pb else []))
-    }
-    for f in parts:
-        out |= {f[:-1] + "a", f + "s", f[:-1] + "as"}
-    return out
+def clean(es):
+    """Ohne den Zusatz in Klammern, der nur gleich geschriebene Einträge trennt."""
+    return re.sub(r"\s*\([^)]*\)", "", es).strip()
 
 
 def bare(es):
     return re.sub(r"^(el|la|los|las) ", "", es)
 
 
-def word_forms(w):
-    wt, es = w["wt"], w["es"].lower()
-    f = set()
-    if wt == "V":
-        return verb_forms(w)
-    if wt == "N":
-        b = bare(es)
-        f.add(b)
-        pl = w.get("pl")
-        f.add(bare(pl.lower()) if pl else (b + "s" if re.search(r"[aeiouáéó]$", b) else b + "es"))
-        if w.get("f"):
-            fb = bare(w["f"].lower())
-            f |= {fb, fb + "s"}
-    elif wt == "Adj":
-        b = es
-        f.add(b)
-        if b.endswith("o"):
-            s = b[:-1]
-            f |= {s + "a", s + "os", s + "as"}
-        elif re.search(r"[eí]$", b):
-            f.add(b + "s")
-        else:
-            f |= {b + "es"}
-        if w.get("f"):
-            fb = w["f"].lower()
-            f |= {fb, fb + "s"}
-        # Akzentverlust im Plural: alemán → alemanes
-        f |= (
-            {strip_acc(x) for x in list(f) if x.endswith(("es", "as", "a"))} - {strip_acc(b)}
-            if re.search(r"[áéíóú]n$", b)
-            else set()
-        )
+# ---------- Mehrzahl ----------
+
+# Einzahl ohne Akzent, Mehrzahl mit (die Betonung bleibt, das Wort wird länger)
+GAINS_ACCENT = {
+    "joven": "jóvenes",
+    "examen": "exámenes",
+    "imagen": "imágenes",
+    "orden": "órdenes",
+    "origen": "orígenes",
+    "margen": "márgenes",
+    "volumen": "volúmenes",
+    "resumen": "resúmenes",
+    "dictamen": "dictámenes",
+    "crimen": "crímenes",
+    "virgen": "vírgenes",
+    "abdomen": "abdómenes",
+    "certamen": "certámenes",
+    "gravamen": "gravámenes",
+}
+SPECIAL = {
+    "régimen": "regímenes",
+    "espécimen": "especímenes",
+    "carácter": "caracteres",
+    "jersey": "jerséis",
+    "club": "clubes",
+    "seller": "sellers",
+    "guay": "guais",
+    "wifi": "wifi",
+}
+# Lehnwörter und Beifügungen, die unverändert bleiben oder nur ein -s bekommen
+FOREIGN_S = re.compile(r"[bcfghkmpqtvw]$|-in$")  # ticket -> tickets; ley -> leyes
+INVARIANT = set("SIM límite extra base posventa invernadero dominó servicios vitae online web bici ficción".split())
+
+
+def pluralize(w):
+    """Mehrzahl eines Nomens oder Adjektivs: luz -> luces, canción -> canciones, lunes -> lunes."""
+    low = w.lower()
+    if low in GAINS_ACCENT:
+        return GAINS_ACCENT[low]
+    if low in SPECIAL:
+        return SPECIAL[low]
+    if len(w) > 1 and w.isupper():  # los DNI
+        return w
+    if re.search(r"[aeiouáéó]$", low):
+        return w + "s"
+    if re.search(r"[íú]$", low):  # iraní -> iraníes, champú -> champús
+        return w + ("es" if low.endswith("í") else "s")
+    if low.endswith("z"):
+        return w[:-1] + "ces"
+    if re.search(r"[áéíóú][ns]$", low):  # canción -> canciones, inglés -> ingleses
+        stem = w[:-2] + plain(w[-2:])
+        return w[:-2] + "íses" if low.endswith("ís") and low[-3:-2] in "aeou" else stem + "es"
+    if low.endswith(("s", "x")):
+        vowels = re.findall(r"[aeiouáéíóú]+", low)
+        return w + "es" if len(vowels) == 1 else w  # mes -> meses, lunes -> lunes
+    if FOREIGN_S.search(low):
+        return w + "s"
+    return w + "es"
+
+
+STOP = {"de", "del", "a", "al", "con", "sin", "en", "por", "para", "y", "o", "contra", "entre", "sobre"}
+# Einträge ohne sinnvolle Mehrzahl
+NO_PLURAL = set(
+    "estrés natación antelación medio_ambiente seguridad_social mala_fe buena_fe fe_publica semana_santa ano_nuevo "
+    "por_ciento union_europea agencia_tributaria opinion_publica ciencia_ficcion que_viene pan_comido salud hambre sed "
+    "gente internet correos urgencias bien_comun paz_mundial calentamiento_global subjuntivo voseo seseo "
+    "cuenta_por_favor mas menos resto "
+    # Eigenschaften und Stoffe
+    "sinceridad futbol sal miel colesterol gluten humor electricidad ansiedad sostenibilidad publicidad privacidad "
+    "durabilidad bienestar malestar creatividad felicidad honestidad lealtad disponibilidad confidencialidad "
+    "exclusividad rentabilidad productividad igualdad precariedad estabilidad inseguridad solidaridad biodiversidad "
+    "inmunidad causalidad idoneidad viabilidad accesibilidad compatibilidad portabilidad reparabilidad adaptabilidad "
+    "gravedad diabetes adn pobreza riqueza paciencia dinero leche arroz basura informatica calor frio alegria_de_vivir "
+    "ropa musica economia ecologia ciberseguridad tristeza belleza pereza cansancio aburrimiento reciclaje turismo "
+    "racismo sexismo machismo feminismo desempleo paro trafico ruido_de_fondo oxigeno hidrogeno azufre energia_solar "
+    "energia_eolica yoga ingles espanol aleman resistencia_a_antibioticos".split()
+)
+PLURAL_ARTICLE = {"el": "los", "la": "las", "los": "los", "las": "las"}
+
+
+def plural_group(es, female=False):
+    """„la visita guiada“ -> „las visitas guiadas“, „el seguro de viaje“ -> „los seguros de viaje“."""
+    art, _, rest = es.partition(" ")
+    words = rest.split()
+    out, done = [], False
+    for w in words:
+        done = done or w in STOP
+        out.append(w if done or (out and w in INVARIANT) else pluralize(w))
+    return " ".join([PLURAL_ARTICLE["la" if female else art], *out])
+
+
+def noun_table(w):
+    es = clean(w["es"])
+    art = es.split(" ")[0]
+    if art not in PLURAL_ARTICLE:  # enero, Alemania, internet
+        return {"sg": es}
+    if art in ("los", "las"):
+        out = {"pl": es}
     else:
-        f.add(es)
-        if w.get("f"):
-            f.add(w["f"].lower())
-    f |= set(x.lower() for x in w.get("forms", []))
-    toks = set()
-    for x in f:
-        toks |= set(tokens(x))
-    return toks
+        out = {"sg": es}
+        proper = any(x[:1].isupper() for x in es.split()[1:]) and not es.split()[1].isupper()
+        slug = re.sub(r"[^a-z]+", "_", strip_acc(bare(es)).lower()).strip("_")
+        if w.get("pl"):
+            out["pl"] = w["pl"]
+        elif not proper and slug not in NO_PLURAL and not re.search(r"\b(pasad[oa]|que viene)$|^el que$", es):
+            out["pl"] = plural_group(es, w.get("g") == "f")  # el agua -> las aguas
+    if w.get("f"):
+        f = w["f"] if w["f"].split(" ")[0] in PLURAL_ARTICLE else f"la {w['f']}"
+        out["f"], out["fpl"] = f, plural_group(f)
+    return out
+
+
+# ---------- Adjektive ----------
+
+ONE_FORM = {"cada", "gratis", "guay", "rosa", "naranja", "varios", "unos"}
+
+
+def adj_table(w):
+    m = clean(w["es"])
+    if m in ("cada", "gratis"):
+        return {"m": m, "f": m, "mpl": m, "fpl": m}
+    if m in ("varios", "unos"):
+        return {"mpl": m, "fpl": m[:-2] + "as"}
+    f = w.get("f")
+    if not f:
+        if m.endswith("o"):
+            f = m[:-1] + "a"
+        elif re.search(r"[^aeiou](a|e|i|o)dor$|[aeiou]dor$|[aeiou]tor$|[áéíó]n$|[éó]s$", m) and m not in (
+            "marrón",
+            "afín",
+            "cortés",
+        ):
+            f = plain(m) + "a"  # trabajador, alemán, inglés
+        else:
+            f = m
+    return {"m": m, "f": f, "mpl": pluralize(m), "fpl": pluralize(f)}
+
+
+# ---------- Verben und Wendungen ----------
+
+NO_COMMAND = {"haber", "poder", "soler", "caber", "deber", "acabar de", "parecer", "costar", "gustar", "doler"}
+DATIVE = ("me", "te", "le", "nos", "os", "les")
+INF = re.compile(r"^(no )?((?:\w*(?:ar|er|ir|ír))(?:se|lo)?)(?: |$)")
+NOT_INF = {"ayer"}
+CELL = re.compile(r"\{([^}]+)\}")
+PICK = re.compile(r"\[([^|\]]+)\|([^\]]+)\]")
+
+
+def _pick(text, plural):
+    return PICK.sub(lambda m: m[2 if plural else 1], text)
+
+
+def _pattern_rows(pattern, vts):
+    """Ein Muster aus wendungen.yaml in Formen: (Art, Liste). Arten: Zeit, imp oder dat."""
+    cell = CELL.search(pattern)[1]
+    fill = lambda form, pl=False: re.sub(r"\s+", " ", _pick(CELL.sub(lambda _: form, pattern), pl)).strip()  # noqa: E731
+    if cell in ("a", "a:-1"):
+        both = [(fill(d), fill(d, True)) for d in DATIVE]
+        row = [a if a == b else f"{a} / {b}" for a, b in both]
+        return "dat", [x if cell == "a" or k not in (0, 3) else "" for k, x in enumerate(row)]
+    parts = cell.split(":")
+    verb, spec = parts[0], parts[1:]
+    refl = verb.endswith("se")
+    inf = verb[:-2] if refl else verb
+    if spec and re.fullmatch(r"imp(\+\w+)?", spec[0]):
+        pron = spec[0].partition("+")[2]
+        c = conjugate(inf, vts.get(inf))["imp"]
+        own = ("te", "se", "os", "se") if refl else ("",) * 4
+        return "imp", [fill(attach(f, o + pron), k > 1) for k, (f, o) in enumerate(zip(c, own, strict=True))]
+    if spec and spec[0] == "neg":
+        row = table(verb, vts.get(inf))["subj"]
+        return "imp", [fill(row[k], k > 2) for k in (1, 2, 4, 5)]
+    tense = spec[0] if spec and spec[0] in TENSES else "pres"
+    row = table(verb, vts.get(inf))[tense]
+    if "3" in spec:  # nur dritte Person
+        return tense, ["", "", fill(row[2]), "", "", fill(row[5], True)]
+    return tense, [fill(f, k > 2) if "-1" not in spec or k not in (0, 3) else "" for k, f in enumerate(row)]
+
+
+class Phrases:
+    """Regeln aus wendungen.yaml und die Stammwechsel aller Verben im Wörterbuch."""
+
+    def __init__(self, doc=None, words=()):
+        doc = doc or {}
+        self.patterns = doc.get("muster", {})
+        self.agree = doc.get("beigaben", {})
+        self.third = set(doc.get("nur_dritte", []))
+        self.vts = {}
+        self.verbs = {re.sub("se$", "", clean(w["es"]).split(" ")[0]) for w in words if w["wt"] == "V"}
+        for w in words:
+            if w.get("vt") and w["wt"] == "V":
+                self.vts[re.sub("se$", "", clean(w["es"]).split(" ")[0])] = w["vt"]
+
+
+def phrase_table(w, rules):
+    if w["id"] in rules.patterns:
+        kind, row = _pattern_rows(rules.patterns[w["id"]], rules.vts)
+        return {kind: row}
+    es = clean(w["es"])
+    m = INF.match(es)
+    if not m or m[2] in NOT_INF:
+        return None
+    neg, verb = bool(m[1]), m[2]
+    rest = re.sub(r"^\+ \w+$", "", es[m.end() :].strip())
+    inf = re.sub(r"(se|lo)$", "", verb)
+    out = table(verb, w.get("vt") or rules.vts.get(inf), rest, neg)
+    if rest in rules.agree:
+        for t in (*TENSES, "perf", "plusc"):
+            out[t][3:] = [x.replace(rest, rules.agree[rest]) for x in out[t][3:]]
+        out["imp"][2:] = [x.replace(rest, rules.agree[rest]) for x in out["imp"][2:]]
+    if w["id"] in rules.third:
+        for t in (*TENSES, "perf", "plusc"):
+            out[t] = [x if k in (2, 5) else "" for k, x in enumerate(out[t])]
+        out.pop("imp", None)
+    if inf in NO_COMMAND:
+        out.pop("imp", None)
+    return out
+
+
+def word_table(w, rules=None):
+    """Tabelle der Formen eines Eintrags oder None, wenn sich nichts beugt."""
+    rules = rules or Phrases()
+    wt = w["wt"]
+    if wt == "V":
+        head, _, rest = clean(w["es"]).partition(" ")
+        out = table(head, w.get("vt"), rest)
+        if head in NO_COMMAND:
+            del out["imp"]
+        return out
+    if wt == "N":
+        return noun_table(w)
+    if wt == "Adj":
+        return adj_table(w)
+    if w["id"] in rules.patterns:
+        return phrase_table(w, rules)
+    if re.match(r"(el|la|los|las) ", w["es"]):
+        return noun_table(w)
+    return phrase_table(w, rules)
+
+
+def flat(tab):
+    """Alle Formen einer Tabelle als Texte."""
+    for v in (tab or {}).values():
+        for x in [v] if isinstance(v, str) else v:
+            yield from (y for y in x.split(" / ") if y)
+
+
+def word_forms(w, rules=None):
+    """Einzelne Wörter dieses Eintrags. Wendungen liefern nur ihre Grundform: „tener prisa“ soll nicht bei jedem
+    „tengo“ auftauchen (ihre ganzen Formen stehen in phrase_forms)."""
+    wt, es = w["wt"], clean(w["es"]).lower()
+    out = {x.lower() for x in w.get("forms", [])}
+    if wt == "V":
+        head = es.split(" ")[0]
+        inf = re.sub("se$", "", head)
+        c = conjugate(inf, w.get("vt"))
+        out |= {head, inf} | {f for v in c.values() for f in ([v] if isinstance(v, str) else v)}
+        p = c["part"]  # Partizipien richten sich wie Adjektive: la ley fue aprobada
+        out |= {p[:-1] + "a", p + "s", p[:-1] + "as"}
+        if inf == "ir":
+            out.add("vamos")
+    elif wt in ("N", "Adj"):
+        for f in flat(word_table(w)):
+            out |= set(tokens(bare(f)))
+        if wt == "Adj" and es in SHORT:
+            out.add(SHORT[es])
+    else:
+        out |= set(tokens(es)) | set(tokens(w.get("f", "")))
+    return {t for x in out for t in tokens(x)}
+
+
+# Kurzformen vor dem Nomen: un buen día, el primer piso
+SHORT = {
+    "bueno": "buen",
+    "malo": "mal",
+    "grande": "gran",
+    "primero": "primer",
+    "tercero": "tercer",
+    "alguno": "algún",
+    "ninguno": "ningún",
+}
+
+
+def phrase_forms(w, rules):
+    """Ganze Formen einer Wendung („tengo prisa“, „me gustan“) für die Suche."""
+    if w["wt"] in ("V", "N", "Adj"):
+        return set()
+    out = {f.lower() for f in flat(word_table(w, rules)) if " " in f}
+    m = INF.match(clean(w["es"]))
+    inf = re.sub(r"(se|lo)$", "", m[2]) if m else ""
+    if len(inf) > 2 and inf not in rules.verbs and w["id"] not in rules.patterns:
+        # steht das Verb nur in dieser Wendung („referirse a“), führen auch seine einzelnen Formen hierher
+        out |= word_forms({"wt": "V", "es": inf, "vt": w.get("vt") or rules.vts.get(inf)})
+    return out

@@ -13,7 +13,7 @@ from django.utils import timezone
 from apps.content.services import catalog
 
 from ..models import Answer, DayLog, ErrorLog, LearnerProfile, LearnSession, LessonState, SoundStat
-from . import clock, planner, reviews, scenarios, session_builder, tasks, vocab
+from . import clock, planner, reviews, seen, scenarios, session_builder, tasks, vocab
 
 
 class NotPlaced(Exception):
@@ -260,6 +260,10 @@ def answer(user, sid: int, index: int, value: dict, trusted: bool = False) -> di
             s.stats["p_right"] += bool(ok)
     for kind, item_id, skill, grade in res.get("srs", []):
         reviews.record_if_exists(user, kind, item_id, grade, skill)
+    if text := tasks.written(task, value, res):
+        # Wörter, die diese Sitzung gerade einführt, legt erst ihr Abschluss an
+        intro = {w["id"] for t in s.tasks if t["type"] == "vintro" for w in t["item"]["words"]}
+        seen.practiced(user, text, skip=intro)
     if res.get("sounds"):
         _count_sounds(user, res["sounds"])
     if res.get("error_card"):

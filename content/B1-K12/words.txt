@@ -252,3 +252,15 @@ la recomendación | die Empfehlung | N | 40 | Te doy una recomendación. | Ich g
 imprescindible | unverzichtbar | Adj | 40 | Es imprescindible reservar. | Reservieren ist unverzichtbar. | fm=imprescindibles
 merecer la pena | sich lohnen | Ch | 40 | Merece la pena visitar el museo. | Das Museum zu besuchen lohnt sich. | id=merecer_la_pena | fm=merece
 conviene | es empfiehlt sich | Ch | 40 | Conviene llegar temprano. | Es empfiehlt sich, früh zu kommen. | id=conviene
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+el local | das Lokal ; der Laden | N | 38 | El local está en el centro. | Das Lokal liegt im Zentrum. | t
+local | örtlich | Adj | 38 | Compro productos locales. | Ich kaufe Produkte aus der Region. | t
+el experto | der Experte | N | 38 | Los expertos lo recomiendan. | Die Experten empfehlen es. | f=la experta | t
+el comerciante | der Händler | N | 38 | Los comerciantes no están contentos. | Die Händler sind nicht zufrieden. | f=la comerciante | t
+el par | das Paar | N | 29 | Compré un par de zapatos. | Ich habe ein Paar Schuhe gekauft. | pl=los pares | t
+el carpintero | der Tischler | N | 37 | El carpintero trabaja con madera. | Der Tischler arbeitet mit Holz. | f=la carpintera | t
+enorme | riesig | Adj | 37 | Es un monumento enorme. | Es ist ein riesiges Denkmal. | t
+la torre | der Turm | N | 37 | Subimos a la torre. | Wir stiegen auf den Turm. | t
+el petardo | der Knallkörper | N | 37 | Los petardos hacen mucho ruido. | Die Knallkörper machen viel Lärm. | t
+el texto | der Text | N | 38 | Leo el texto otra vez. | Ich lese den Text noch einmal. | t
+el carril | die Spur ; der Fahrstreifen | N | 38 | El carril está cerrado. | Die Spur ist gesperrt. | t

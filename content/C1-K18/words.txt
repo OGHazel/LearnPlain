@@ -674,3 +674,45 @@ estar como pez en el agua | sich pudelwohl fühlen | Ch | 60 | En la fiesta esta
 llover a cántaros | in Strömen regnen | Ch | 60 | Ayer llovía a cántaros. | Gestern hat es in Strömen geregnet.
 poner las cartas sobre la mesa | die Karten auf den Tisch legen | Ch | 60 | Vamos a poner las cartas sobre la mesa. | Legen wir die Karten auf den Tisch.
 tirar la toalla | das Handtuch werfen | Ch | 60 | No tires la toalla todavía. | Wirf das Handtuch noch nicht.
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+el lingüista | der Sprachwissenschaftler | N | 59 | El lingüista estudia los acentos. | Der Sprachwissenschaftler erforscht die Akzente. | f=la lingüista | t
+incitar | anstiften ; aufhetzen | V | 56 | No se debe incitar al odio. | Man darf nicht zu Hass aufhetzen. | t
+la incitación | die Anstiftung | N | 56 | La incitación al odio es delito. | Die Anstiftung zu Hass ist strafbar. | t
+el extremo | das Extrem | N | 56 | No me gustan los extremos. | Ich mag keine Extreme. | t
+aceptable | annehmbar | Adj | 56 | Es una solución aceptable. | Es ist eine annehmbare Lösung. | t
+la desconfianza | das Misstrauen | N | 56 | Hay mucha desconfianza. | Es gibt viel Misstrauen. | t
+la restricción | die Einschränkung | N | 56 | Es una restricción necesaria. | Es ist eine nötige Einschränkung. | t
+abstracto | abstrakt | Adj | 56 | Es un concepto abstracto. | Es ist ein abstrakter Begriff. | t
+preceder | vorausgehen | V | 56 | El silencio precede a la crisis. | Die Stille geht der Krise voraus. | t
+igualmente | ebenso | Adv | 56 | Es igualmente importante. | Es ist ebenso wichtig. | t
+ofensivo | beleidigend | Adj | 56 | Fue una broma ofensiva. | Es war ein beleidigender Witz. | t
+imperfecto | unvollkommen | Adj | 56 | Vivimos en un mundo imperfecto. | Wir leben in einer unvollkommenen Welt. | t
+el peligro | die Gefahr | N | 56 | Hay peligro de censura. | Es besteht die Gefahr der Zensur. | t
+la autocensura | die Selbstzensur | N | 56 | La autocensura es un problema. | Selbstzensur ist ein Problem. | t
+el linchamiento | der Lynchmord ; die Hetzjagd | N | 56 | Sufrió un linchamiento digital. | Er erlebte eine Hetzjagd im Netz. | t
+capaz | fähig | Adj | 56 | Somos capaces de dialogar. | Wir sind fähig, miteinander zu reden. | t
+la posición | die Position | N | 56 | Mi posición es clara. | Meine Position ist klar. | t
+el imperativo | der Imperativ | N | 59 | El imperativo cambia en Argentina. | Der Imperativ ist in Argentinien anders. | t
+culto | gebildet | Adj | 59 | Es la norma culta. | Es ist die gebildete Norm. | t
+el universitario | der Akademiker ; der Student | N | 59 | Muchos universitarios hablan así. | Viele Studierende sprechen so. | f=la universitaria | t
+cotidiano | alltäglich | Adj | 59 | Son palabras cotidianas. | Es sind alltägliche Wörter. | t
+atento | aufmerksam | Adj | 59 | Hizo una lectura atenta. | Er las aufmerksam. | t
+valer | gelten ; wert sein | V | 59 | Todas las variantes valen. | Alle Varianten gelten. | t
+universal | universell | Adj | 60 | Es un tema universal. | Es ist ein universelles Thema. | t
+la generación | die Generation | N | 60 | Es la voz de una generación. | Es ist die Stimme einer Generation. | t
+imaginario | erfunden ; imaginär | Adj | 60 | Es un pueblo imaginario. | Es ist ein erfundenes Dorf. | t
+la naturalidad | die Natürlichkeit | N | 60 | Lo cuenta con naturalidad. | Er erzählt es ganz selbstverständlich. | t
+tender | neigen | V | 60 | Tiende a exagerar. | Er neigt zum Übertreiben. | vt=e→ie | t
+fantástico | fantastisch | Adj | 60 | Es un relato fantástico. | Es ist eine fantastische Erzählung. | t
+el prodigio | das Wunder | N | 60 | Nadie se sorprende ante el prodigio. | Niemand wundert sich über das Wunder. | t
+la serenidad | die Gelassenheit | N | 60 | Habla con serenidad. | Sie spricht mit Gelassenheit. | t
+familiar | Familien- ; vertraut | Adj | 60 | Es una historia familiar. | Es ist eine Familiengeschichte. | t
+la seriedad | die Ernsthaftigkeit | N | 60 | Lo dijo con seriedad. | Er sagte es mit Ernst. | t
+la magia | die Magie | N | 60 | La magia es cotidiana. | Die Magie ist alltäglich. | t
+bananero | Bananen- | Adj | 60 | Trabajaba en una compañía bananera. | Er arbeitete bei einer Bananenfirma. | t
+extranjero (adj) | ausländisch | Adj | 60 | Es una empresa extranjera. | Es ist eine ausländische Firma. | id=extranjero_adj | t
+la matanza | das Massaker | N | 60 | La novela habla de una matanza. | Der Roman spricht von einem Massaker. | t
+el continente | der Kontinent | N | 60 | Recorrió todo el continente. | Er bereiste den ganzen Kontinent. | t
+mítico | mythisch ; legendär | Adj | 60 | Es un lugar mítico. | Es ist ein mythischer Ort. | t
+la influencia | der Einfluss | N | 60 | Tuvo mucha influencia. | Es hatte großen Einfluss. | t
+muchísimo | sehr viel | Adj | 59 | Hay muchísimas palabras distintas. | Es gibt sehr viele verschiedene Wörter. | t

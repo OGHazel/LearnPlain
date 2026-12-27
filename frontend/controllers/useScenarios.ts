@@ -4,8 +4,8 @@ import { useCallback, useEffect, useState } from "react";
 import type { ScenarioDetail, ScenarioSummary } from "@/models";
 import * as learning from "@/services/learning";
 
-/** Wie im Prototyp: Fehlen Wörter oder sind 3+ noch „zu üben“, erst die Vorbereitung empfehlen. */
-export const needsPrep = (s: ScenarioSummary) => s.words.miss > 0 || s.words.prac >= 3;
+/** Vorbereitung empfehlen, solange wichtige Wörter fehlen. Die übrigen lassen sich im Szenario antippen. */
+export const needsPrep = (s: ScenarioSummary) => s.words.key_miss > 0;
 export const learnHref = (kind: "scenario" | "prep", id: string) => `/lernen?art=${kind}&szenario=${encodeURIComponent(id)}`;
 
 export function useScenarios() {

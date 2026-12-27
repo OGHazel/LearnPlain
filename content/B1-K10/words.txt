@@ -251,3 +251,10 @@ caer mal | unsympathisch sein | Ch | 34 | Me cae mal el jefe. | Der Chef ist mir
 tener razón | Recht haben | Ch | 34 | Tienes razón. | Du hast Recht. | id=tener_razon
 tener éxito | Erfolg haben | Ch | 34 | Tuvo mucho éxito. | Er hatte viel Erfolg. | id=tener_exito
 el éxito | der Erfolg | N | 34 | El viaje fue un éxito. | Die Reise war ein Erfolg. | ff=Nicht „Exit“ oder „Exitus“: el éxito = Erfolg. Der Ausgang heißt la salida.
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+el esquí | das Skifahren | N | 32 | Me gusta el esquí. | Ich mag Skifahren. | t
+el submarinismo | das Tauchen | N | 32 | Practico submarinismo en verano. | Im Sommer gehe ich tauchen. | t
+dental | Zahn- | Adj | 33 | Necesito un seguro dental. | Ich brauche eine Zahnversicherung. | t
+el emoticono | das Emoji | N | 34 | Mándame un emoticono. | Schick mir ein Emoji. | t
+la tarta | die Torte | N | 34 | La tarta es de chocolate. | Es ist eine Schokoladentorte. | t
+oír | hören | V | 34 | No oigo nada. | Ich höre nichts. | t

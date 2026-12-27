@@ -3222,5 +3222,25 @@
    "Ceno por la noche.",
    "Ich esse abends zu Abend."
   ]
+ },
+ {
+  "id": "nevera",
+  "es": "la nevera",
+  "de": [
+   "der Kühlschrank"
+  ],
+  "wt": "N",
+  "g": "f",
+  "lvl": "A1",
+  "cl": "A1-K2",
+  "scen": [
+   4
+  ],
+  "kind": "topic",
+  "pcic": [],
+  "ex": [
+   "El agua está en la nevera.",
+   "Das Wasser ist im Kühlschrank."
+  ]
  }
 ]

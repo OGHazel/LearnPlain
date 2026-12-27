@@ -755,3 +755,26 @@ la ironía | die Ironie | N | 47 | Es una ironía. | Das ist eine Ironie.
 irónico | ironisch | Adj | 47 | Es muy irónico. | Das ist sehr ironisch. | f=irónica
 la tristeza | die Traurigkeit | N | 47 | Siento tristeza. | Ich fühle Traurigkeit.
 la sorpresa | die Überraschung | N | 47 | Es una sorpresa. | Es ist eine Überraschung.
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+gallego | galicisch | Adj | 47 | Es una película gallega. | Es ist ein galicischer Film. | t
+la estrella | der Stern | N | 47 | Le doy cinco estrellas. | Ich gebe ihm fünf Sterne. | t
+el mundo | die Welt | N | 47 | Viajó por todo el mundo. | Er reiste um die ganze Welt. | t
+ladrar | bellen | V | 46 | El perro ladra por la noche. | Der Hund bellt nachts. | t
+el millón | die Million | N | 46 | Costó un millón de euros. | Es kostete eine Million Euro. | pl=los millones | t
+la sombra | der Schatten | N | 46 | Hay poca sombra en la plaza. | Auf dem Platz gibt es wenig Schatten. | t
+caluroso | heiß (Wetter) | Adj | 46 | Fue un verano caluroso. | Es war ein heißer Sommer. | t
+el naufragio | der Schiffbruch | N | 47 | La novela trata de un naufragio. | Der Roman handelt von einem Schiffbruch. | t
+perfectamente | perfekt ; völlig | Adv | 49 | Funciona perfectamente. | Es funktioniert perfekt. | t
+creíble | glaubwürdig | Adj | 47 | El personaje es creíble. | Die Figur ist glaubwürdig. | t
+quinto | fünfte(r) | Adj | 46 | Vivo en el quinto piso. | Ich wohne im fünften Stock. | t
+el amante | der Liebhaber | N | 47 | Es una película para los amantes del cine. | Es ist ein Film für Kinoliebhaber. | f=la amante | t
+el doblaje | die Synchronisation | N | 47 | El doblaje no me gusta. | Die Synchronisation gefällt mir nicht. | t
+la mención | die Erwähnung | N | 47 | Merece una mención especial. | Es verdient eine besondere Erwähnung. | t
+pulsar | drücken (Taste) | V | 49 | Pulse la tecla verde. | Drücken Sie die grüne Taste. | t
+la tecla | die Taste | N | 49 | La tecla no funciona. | Die Taste funktioniert nicht. | t
+el historial | der Verlauf | N | 49 | Borré el historial. | Ich habe den Verlauf gelöscht. | t
+la pizza | die Pizza | N | 50 | Pedimos dos pizzas. | Wir bestellen zwei Pizzas. | t
+la guardería | die Kita | N | 52 | La guardería cierra a las cinco. | Die Kita schließt um fünf. | t
+canino | Hunde- | Adj | 52 | Es una guardería canina. | Es ist eine Hundetagesstätte. | t
+el collar | das Halsband ; die Halskette | N | 52 | El perro lleva un collar rojo. | Der Hund trägt ein rotes Halsband. | t
+peatonalizar | zur Fußgängerzone machen | V | 46 | Quieren peatonalizar la calle. | Sie wollen die Straße zur Fußgängerzone machen. | t

@@ -40,7 +40,9 @@ def _word(w: dict, cid: str, order: int, forms: dict) -> Word:
     ex = w.get("ex") or ["", ""]
     extra = {k: v for k, v in w.items() if k not in WORD_FIELDS}
     if w["id"] in forms:
-        extra["inflected"] = forms[w["id"]]  # alle Formen, für die Suche (tools/build_forms.py)
+        extra["inflected"] = forms[w["id"]]["flat"]  # alle Formen, für die Suche (tools/build_forms.py)
+        if "table" in forms[w["id"]]:
+            extra["table"] = forms[w["id"]]["table"]  # Zeiten und Personen, Mehrzahl … für die Wortkarte
     return Word(
         id=w["id"],
         cluster_id=cid,

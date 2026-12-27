@@ -3,6 +3,7 @@
 import { useHome } from "@/controllers/useHome";
 import type { Merk } from "@/models";
 import TabBar from "@/views/layout/TabBar";
+import VersionInfo from "@/views/layout/VersionInfo";
 import { Failed, Loading } from "@/views/layout/Status";
 
 function MerkBox({ m }: { m: Merk }) {
@@ -87,6 +88,7 @@ export default function HomeView() {
           </section>
         ))}
       </>}
+      <VersionInfo />
     </main>
     <TabBar active="/fortschritt" />
     </>

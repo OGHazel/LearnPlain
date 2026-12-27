@@ -436,3 +436,14 @@ de cara a | im Hinblick auf | Ch | 41 | De cara al verano, reservo ya. | Im Hinb
 tal y como | so wie | Ch | 41 | Tal y como dice el contrato. | So wie es der Vertrag sagt. | id=tal_y_como
 de acuerdo con | gemäß | Ch | 41 | De acuerdo con la ley, tienes derecho. | Gemäß dem Gesetz hast du ein Recht. | id=de_acuerdo_con
 en función de | je nach | Ch | 41 | El precio varía en función del tamaño. | Der Preis variiert je nach Größe. | id=en_funcion_de
+# ---- Aufgabe 14: kommt in Texten und Aufgaben vor, fehlte im Wörterbuch
+el menisco | der Meniskus | N | 45 | Me duele el menisco. | Mir tut der Meniskus weh. | t
+delantero | vorder- | Adj | 51 | La rueda delantera está rota. | Das Vorderrad ist kaputt. | t
+junto | zusammen | Adj | 41 | Vivimos juntos. | Wir wohnen zusammen. | t
+equivaler | entsprechen | V | 41 | La fianza equivale a un mes de renta. | Die Kaution entspricht einer Monatsmiete. | t
+el maratón | der Marathon | N | 45 | Quiero correr un maratón. | Ich will einen Marathon laufen. | t
+deportivo | sportlich ; Sport- | Adj | 45 | Es una lesión deportiva. | Es ist eine Sportverletzung. | t
+blando | weich | Adj | 45 | El sofá es muy blando. | Das Sofa ist sehr weich. | t
+circular | fahren (Verkehr) | V | 51 | El coche circulaba muy rápido. | Das Auto fuhr sehr schnell. | t
+la avenida | die Allee ; die Hauptstraße | N | 51 | El accidente fue en la avenida. | Der Unfall war auf der Hauptstraße. | t
+afortunadamente | zum Glück | Adv | 51 | Afortunadamente, no hubo heridos. | Zum Glück gab es keine Verletzten. | t

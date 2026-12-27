@@ -48,10 +48,11 @@ export type Today =
       scenario: CurrentScenario | null };
 
 // Szenarien: Bereitschaft der Wörter (fehlt / zu üben / sitzt) und Fortschritt in Einheiten
-export type ScenarioWords = { ok: number; prac: number; miss: number; total: number };
+export type ScenarioWords = { ok: number; prac: number; miss: number; total: number; key_miss: number };
 export type ScenarioSummary = { id: string; title: string; emoji: string; level: string; cluster: string; can: string;
   units: string[]; unit: number; done: boolean; words: ScenarioWords };
-export type ScenarioDetail = ScenarioSummary & { missing: { id: string; es: string; de: string }[] };
+export type MissingWord = { id: string; es: string; de: string };
+export type ScenarioDetail = ScenarioSummary & { missing: MissingWord[]; missing_more: MissingWord[] };
 export type CurrentScenario = { id: string; title: string; emoji: string; unit: number; units: number; next: string };
 export type SessionKind = "daily" | "scenario" | "prep" | "repair" | "pick";
 
@@ -107,4 +108,9 @@ export const WT_NAMES: Record<string, string> = { N: "Nomen", V: "Verb", Adj: "A
 export const ERROR_CODES: Record<string, string> = { GEN: "Genus und Artikel", KON: "Adjektiv-Anpassung", PER: "Verbendung / Person", TEM: "Zeitform", MOD: "Modus", SE: "ser oder estar", PP: "por oder para", PRE: "Präpositionen", PRO: "Pronomen", ORD: "Wortstellung", LEX: "Wortschatz", REG: "Register", ORT: "Akzente und Schreibung" };
 
 // Wort antippen (Aufgabe 13): Bedeutungen genau dieser Form, Aussprache als Clip, falls gerendert
+/** Wortkarte: alle Formen in Abschnitten; group fasst Zeiten zusammen (Vergangenheit …). */
+export type FormSection = { title: string; group: string; use: string; rows: [string, string][] };
+export type WordDetail = VocabEntry & { ex: [string, string]; mn: string; ff: string; audio: string | null; sections: FormSection[] };
+/** Angetipptes Wort: gespeichert als word, new = stand noch nicht im Heft. */
+export type TapResult = { word: { id: string; es: string } | null; new: boolean };
 export type LookupResult = { form: string; audio: string | null; entries: { es: string; de: string[] }[] };

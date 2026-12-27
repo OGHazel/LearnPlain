@@ -79,3 +79,18 @@ it("Kopfzeile: Automatisch vorlesen lässt sich ein- und ausschalten", async () 
   expect(autoplay()).toBe(false);
   expect(auto.getAttribute("aria-pressed")).toBe("false");
 });
+
+it("angetipptes Wort landet einmal im Vokabelheft (Aufgabe 14)", async () => {
+  const f = vi.fn(async (url: string) => new Response(JSON.stringify(String(url).includes("/taps")
+    ? { word: { id: "tener", es: "tener" }, new: true } : { form: "tuvieron", audio: null, entries: [{ es: "tener", de: ["haben"] }] })));
+  vi.stubGlobal("fetch", f);
+  render(<EsText text="Tuvieron prisa." speak={vi.fn()} />);
+  fireEvent.click(screen.getByRole("button", { name: "Tuvieron" }));
+  expect(await screen.findByText(/tener ist jetzt im Vokabelheft/)).toBeTruthy();
+  const taps = () => f.mock.calls.filter(c => String(c[0]).includes("/taps")).length;
+  expect(taps()).toBe(1);
+  fireEvent.click(screen.getByRole("button", { name: "Tuvieron" }));   // zu
+  fireEvent.click(screen.getByRole("button", { name: "Tuvieron" }));   // wieder auf
+  await screen.findByText("haben");
+  expect(taps()).toBe(1);
+});

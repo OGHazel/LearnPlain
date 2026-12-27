@@ -90,16 +90,25 @@ def syn_candidates(user) -> list[str]:
     return sorted(i for i in ids if words.get(i, {}).get("extra", {}).get("syn"))
 
 
-def notebook(user, wt: str | None = None, q: str | None = None) -> list[dict]:
-    """Eigene Wörter mit Gedächtnisstand je Fähigkeit (Erkennen, Sagen)."""
-    words = catalog.words()
+def states(user, ids=None) -> dict[str, dict]:
+    """Gedächtnisstand je Wort und Fähigkeit: {Wort-ID: {recognize: …, produce: …}}."""
+    qs = ReviewState.objects.filter(user=user, item_kind="word").order_by("item_id")
+    if ids is not None:
+        qs = qs.filter(item_id__in=ids)
     per: dict[str, dict] = {}
-    for st in ReviewState.objects.filter(user=user, item_kind="word").order_by("item_id"):
+    for st in qs:
         per.setdefault(st.item_id, {})[st.skill] = {
             "interval": st.interval,
             "reps": st.reps,
             "due": clock.local_date(st.due).isoformat(),
         }
+    return per
+
+
+def notebook(user, wt: str | None = None, q: str | None = None) -> list[dict]:
+    """Eigene Wörter mit Gedächtnisstand je Fähigkeit (Erkennen, Sagen)."""
+    words = catalog.words()
+    per = states(user)
     allowed = set(catalog.search(q, limit=500)) if q else None
     out = []
     for wid, skills in per.items():

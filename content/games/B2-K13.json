@@ -160,7 +160,9 @@
      "utilizar",
      "valorar",
      "variar",
-     "verificar"
+     "verificar",
+     "equivaler",
+     "circular"
     ],
     "2": [
      "ser",
@@ -277,6 +279,8 @@
      "recordar",
      "olvidar",
      "traer",
+     "sacar",
+     "haber",
      "recomendar",
      "traer_restaurante",
      "invitar",
@@ -490,6 +494,7 @@
      "preparar",
      "planear",
      "arrepentirse",
+     "oir",
      "contratar_persona",
      "despedir",
      "dimitir",
@@ -677,7 +682,9 @@
      "utilizar",
      "valorar",
      "variar",
-     "verificar"
+     "verificar",
+     "equivaler",
+     "circular"
     ],
     "3": [
      "ser",
@@ -794,6 +801,8 @@
      "recordar",
      "olvidar",
      "traer",
+     "sacar",
+     "haber",
      "recomendar",
      "traer_restaurante",
      "invitar",
@@ -1007,6 +1016,7 @@
      "preparar",
      "planear",
      "arrepentirse",
+     "oir",
      "contratar_persona",
      "despedir",
      "dimitir",
@@ -1194,7 +1204,9 @@
      "utilizar",
      "valorar",
      "variar",
-     "verificar"
+     "verificar",
+     "equivaler",
+     "circular"
     ]
    },
    "warn": []
@@ -1282,6 +1294,7 @@
      "medico_de_cabecera",
      "a_lo_largo_de",
      "de_modo_que",
+     "equivaler",
      "B2-K13-P01",
      "B2-K13-P02",
      "B2-K13-P03",
@@ -1488,6 +1501,7 @@
      "medico_de_cabecera",
      "a_lo_largo_de",
      "de_modo_que",
+     "equivaler",
      "B2-K13-P01",
      "B2-K13-P02",
      "B2-K13-P03",
@@ -1694,6 +1708,7 @@
      "medico_de_cabecera",
      "a_lo_largo_de",
      "de_modo_que",
+     "equivaler",
      "B2-K13-P01",
      "B2-K13-P02",
      "B2-K13-P03",

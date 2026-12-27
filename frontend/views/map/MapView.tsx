@@ -34,7 +34,7 @@ export default function MapView() {
                       {sc.ofCluster(c.id).map(s => (
                         <button key={s.id} className="scn" onClick={() => sc.show(s.id)}>
                           <span aria-hidden>{s.emoji}</span> {s.title}
-                          <span className="muted small"> · {s.done ? "✅ geschafft" : s.unit > 0 ? `${s.unit}/${s.units.length}` : s.words.miss ? `${s.words.miss} Wörter fehlen` : "bereit"}</span>
+                          <span className="muted small"> · {s.done ? "✅ geschafft" : s.unit > 0 ? `${s.unit}/${s.units.length}` : s.words.key_miss ? `${s.words.ok + s.words.prac} von ${s.words.total} Wörtern` : "bereit"}</span>
                         </button>))}
                     </div>
                     <a className="linkbtn small" href={`/cluster/${c.id}`}>Freies Üben →</a>
