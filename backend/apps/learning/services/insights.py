@@ -81,14 +81,17 @@ def repaired(stats: dict, code: str) -> bool:
 def sites(user) -> dict[str, list[dict]]:
     """Offene und abgehakte Baustellen. Eine gelungene Reparatur hakt ab; danach zählen nur neue Fehler."""
     since = clock.today() - timedelta(days=SITE_DAYS)
-    fixed: dict[str, int] = {}  # Fehlercode -> letzte gelungene Reparatur
+    errors = list(ErrorLog.objects.filter(user=user, day__gte=since).values_list("id", "code", "session_id"))
+    fixed: dict[str, int] = {}  # Fehlercode -> letzter Fehler, den eine gelungene Reparatur abhakt
     repairs = LearnSession.objects.filter(user=user, kind="repair", finished_at__isnull=False, day__gte=since)
     for sid, code, stats in repairs.order_by("id").values_list("id", "lesson_id", "stats"):
         if repaired(stats or {}, code):
-            fixed[code] = sid
+            # ältere Reparaturen haben sich den letzten Fehler nicht gemerkt: dann zählt, welche Sitzung früher begann
+            old = max((eid for eid, _, esid in errors if (esid or 0) <= sid), default=0)
+            fixed[code] = stats.get("errors_to", old)
     count: Counter[str] = Counter()
-    for code, sid in ErrorLog.objects.filter(user=user, day__gte=since).values_list("code", "session_id"):
-        count[code] += (sid or 0) > fixed.get(code, -1)
+    for eid, code, _ in errors:
+        count[code] += eid > fixed.get(code, 0)
     name = lambda code: {"code": code, "label": tasks.CODES.get(code, code)}  # noqa: E731
     rows = sorted(((n, code) for code, n in count.items() if n >= SITE_MIN), key=lambda x: (-x[0], x[1]))[:5]
     return {
