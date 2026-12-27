@@ -3,6 +3,7 @@
 python manage.py render_audio                  # alles mit TTS_ENGINE aus der .env
 python manage.py render_audio --only word      # nur Wörter
 python manage.py render_audio --engine dummy   # Testtöne statt Sprache
+python manage.py render_audio --workers 4      # 4 Prozesse parallel, Kerne werden aufgeteilt
 """
 
 from django.conf import settings
@@ -20,11 +21,24 @@ class Command(BaseCommand):
         parser.add_argument("--voice", default=None)
         parser.add_argument("--only", default=",".join(KINDS))
         parser.add_argument("--limit", type=int, default=0, help="höchstens so viele neue Clips (zum Testen)")
+        parser.add_argument("--workers", type=int, default=1, help="parallele Prozesse (je einmal die Stimme im RAM)")
 
     def handle(self, *args, **o):
-        s = render(settings.AUDIO_DIR, o["engine"], o["voice"], o["only"].split(","), o["limit"], log=self.stdout.write)
+        s = render(
+            settings.AUDIO_DIR,
+            o["engine"],
+            o["voice"],
+            o["only"].split(","),
+            o["limit"],
+            log=self.stdout.write,
+            workers=o["workers"],
+        )
         self.stdout.write(
             self.style.SUCCESS(
                 f"Fertig: {s['rendered']} neu gerendert in {s['seconds']} s, {s['assigned']} Clips zugeordnet"
             )
         )
+        if s["failed"]:
+            self.stderr.write(f"{len(s['failed'])} Clips übersprungen (dort liest der Browser vor):")
+            for line in s["failed"]:
+                self.stderr.write(f"  {line}")

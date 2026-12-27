@@ -32,15 +32,15 @@ export function vocab(params: { wt?: string; q?: string }) {
 export const searchWords = (q: string) => request<WordCard[]>(`/content/words?q=${encodeURIComponent(q)}`);
 
 // Vorlesen: vorgerenderte Datei, sonst spanische Browserstimme. Bringt die Aufgabe keine Clip-Adresse mit,
-// sucht der Server den Clip über den Text (einmal je Text, danach aus dem Speicher).
-const clipByText = new Map<string, string | null>();
+// sucht der Server den Clip über den Text (gefundene merken; „kein Clip“ nicht, er kann noch gerendert werden).
+const clipByText = new Map<string, string>();
 async function clipFor(text: string): Promise<string | null> {
-  if (!clipByText.has(text)) {
-    const url = await request<{ url: string | null }>(`/content/audio?text=${encodeURIComponent(text)}`, { redirectOn401: false })
-      .then(r => r.url, () => null);
-    clipByText.set(text, url);
-  }
-  return clipByText.get(text) ?? null;
+  const known = clipByText.get(text);
+  if (known) return known;
+  const url = await request<{ url: string | null }>(`/content/audio?text=${encodeURIComponent(text)}`, { redirectOn401: false })
+    .then(r => r.url, () => null);
+  if (url) clipByText.set(text, url);
+  return url;
 }
 
 let playing: HTMLAudioElement | null = null;
@@ -81,6 +81,13 @@ export function whenQuiet(pause = 250, max = 60_000): Promise<void> {
   });
 }
 
+// Vor dem ersten Klick oder Tastendruck darf eine Seite nichts abspielen (NotAllowedError): dann nachholen
+const GESTURES = ["pointerdown", "keydown"] as const;
+function onFirstGesture(run: () => void) {
+  const go = () => { for (const g of GESTURES) window.removeEventListener(g, go); run(); };
+  for (const g of GESTURES) window.addEventListener(g, go);
+}
+
 /** Spielt den Text; immer nur eine Ausgabe gleichzeitig. Mit `wait` erst fertig, wenn er zu Ende gesprochen ist. */
 export async function speak(text: string, audioUrl?: string | null, wait = false): Promise<void> {
   const searching = begin();     // schon während der Clip gesucht wird, gilt die App als „spricht“
@@ -93,7 +100,13 @@ export async function speak(text: string, audioUrl?: string | null, wait = false
     playing = a;
     let end = () => {};
     const ended = untilEnd(done => { end = done; a.onended = done; a.onerror = done; });
-    try { await a.play(); } catch { end(); return await speakBrowser(text, wait); }
+    try { await a.play(); }
+    catch (e) {   // Browserstimme nur, wenn der Clip selbst nicht geht
+      if (playing !== a) end();   // inzwischen von einer neuen Ausgabe abgelöst
+      else if ((e as Error)?.name === "NotAllowedError") {
+        onFirstGesture(() => { if (playing === a) a.play().catch(end); });
+      } else { end(); return await speakBrowser(text, wait); }
+    }
     if (wait) await ended;
   } finally { searching(); }
 }

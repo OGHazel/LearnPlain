@@ -40,6 +40,10 @@ docker compose up -d --build
 docker compose logs backend | grep -A2 Einladungslink
 ```
 
+Windows: Den Projektordner nicht in OneDrive (auch nicht auf dem Desktop, wenn OneDrive ihn sichert)
+ablegen, sondern zum Beispiel unter `C:\dev\LearnPlain`. Sonst landen `secrets/` und rund 20.000 Audiodateien in der Cloud.
+Der erste Build dauert je nach Rechner und Leitung 10 Minuten und mehr, spätere kommen aus dem Cache.
+
 Windows (PowerShell im Projektordner, nur Docker Desktop nötig; das Skript läuft in einem
 kurzlebigen Container und schreibt nach `secrets/` und `.env` im Projektordner):
 ```powershell
@@ -147,20 +151,70 @@ Zurück: `main` des alten Stands auschecken, neu bauen und das Backup einspielen
 
 ## Audio (einmal vorab rendern)
 
-Piper-Stimme herunterladen (Beispiel es_ES-davefx-medium, Dateien `.onnx` und `.onnx.json`
-von huggingface.co/rhasspy/piper-voices) und in `voices/` legen. Dann:
+Gerendert werden Wörter, Beispielsätze, Puzzles, alle spanischen Sätze aus Lektionen und Szenarien (Lücken mit
+Lösung) und jede Wortform daraus und aus den Beispielsätzen fürs Antippen, zusammen rund 20.000 Clips. Ohne Clips liest die Browserstimme vor.
+Die App muss laufen (Abschnitt Start), denn die Zuordnung Text zu Clip steht in der Datenbank.
+
+Zwei Engines stehen zur Wahl, beide laufen auf der CPU. Es gilt immer die Stimme des letzten Laufs:
+
+| | Kokoro | Piper |
+|---|---|---|
+| Klang | natürlicher | einfacher |
+| Tempo | langsamer, komplett mehrere Stunden | schneller |
+| Vorbereitung | Container bauen, Modell lädt von selbst | Stimme von Hand nach `voices/` legen |
+| Spanische Stimmen | `ef_dora` (weiblich, Standard), `em_alex`, `em_santa` (männlich) | z. B. `es_ES-davefx-medium` |
+
+### Kokoro
+
+Läuft in einem eigenen Render-Container mit Python 3.12, weil kokoro kein Python 3.14 unterstützt.
+Die Befehle sind in PowerShell und in der Linux-/macOS-Shell gleich:
 
 ```bash
-docker compose exec backend python manage.py render_audio
+# 1. Container bauen (einmalig und nach Updates; lädt PyTorch)
+docker compose --profile kokoro build kokoro
+
+# 2. Modell laden (~330 MB, bleibt im Volume hfcache) und Stimme anhören: 10 Sätze, mit em_alex und em_santa wiederholen
+docker compose --profile kokoro run --rm kokoro python manage.py render_audio --engine kokoro --voice ef_dora --only sentence --limit 10
+
+# 3. Tempo messen: 20.000 geteilt durch die Clips/s ergibt die Laufzeit in Sekunden
+docker compose --profile kokoro run --rm kokoro python manage.py render_audio --engine kokoro --voice ef_dora --workers 2 --limit 200
+
+# 4. Alles rendern
+docker compose --profile kokoro run --rm kokoro python manage.py render_audio --engine kokoro --voice ef_dora --workers 2
 ```
 
-Rendert Wörter, Beispielsätze, Puzzles, alle spanischen Sätze aus Lektionen und Szenarien (Lücken mit Lösung)
-und jede Wortform daraus fürs Antippen in einem Rutsch (~19.000 Clips). Die Stimme wird einmal geladen;
-die Dauer hängt stark von den CPU-Kernen ab, die Docker zur Verfügung hat.
-Der Dateiname ist ein Hash aus Engine, Stimme und Text; ein zweiter Lauf rendert nur Neues.
-Nützlich: `--only word` (Arten: word, example, puzzle, sentence, form), `--limit 50`, `--engine dummy` (Testtöne ohne Stimmen).
-Kokoro ist vorbereitet (`--engine kokoro`), braucht aber `pip install kokoro soundfile` im Backend.
-Das Sprechtempo der Diktat-Jagd regelt der Browser (`playbackRate`), es gibt pro Satz nur eine Datei.
+Danach die App im Browser mit Strg+F5 neu laden. Die fertigen Dateien liegen in `audio/`.
+
+`--workers` startet mehrere Prozesse, die sich die Warteschlange und die CPU-Kerne teilen. Zwei passen in die 8 GB,
+die Docker Desktop auf einem Rechner mit 16 GB üblicherweise bekommt. Mehr sind schneller, brauchen aber Speicher:
+
+| Speicher für Docker | `--workers` |
+|---|---|
+| 8 GB | 2 |
+| 10 GB | 3 |
+| 12 GB und mehr | 4 |
+
+Was Docker hat, zeigt `docker info --format "{{.NCPU}} {{.MemTotal}}"`; unter Windows ändert man es in
+`%UserProfile%\.wslconfig` (`[wsl2]`, `memory=10GB`), danach `wsl --shutdown`. Meldet der Lauf „Arbeitsprozess
+abgestürzt“, war es meist zu wenig Speicher: mit weniger Prozessen neu starten.
+
+### Piper
+
+Die Dateien `.onnx` und `.onnx.json` der Stimme (Beispiel `es_ES-davefx-medium`) von
+huggingface.co/rhasspy/piper-voices herunterladen und in `voices/` legen. Dann:
+
+```bash
+docker compose exec backend python manage.py render_audio --voice es_ES-davefx-medium --workers 4
+```
+
+### Gilt für beide
+
+- Der Dateiname ist ein Hash aus Engine, Stimme und Text: Ein zweiter Lauf rendert nur, was fehlt.
+- Nach einem Abbruch (Fehler, Strg+C) sind die fertigen Clips schon zugeordnet; derselbe Befehl macht weiter.
+- Texte, an denen die Stimme scheitert, überspringt der Lauf und nennt sie am Ende.
+- Der Fortschritt erscheint bei großen Läufen alle 200 Clips; bei den langen Sätzen dauert das einige Minuten.
+- Nützlich: `--only word` (Arten: word, example, puzzle, sentence, form), `--limit 50`, `--engine dummy` (Testtöne ohne Stimmen).
+- Das Sprechtempo regelt der Browser (`playbackRate`), es gibt pro Text nur eine Datei.
 
 ## Entwicklung ohne Docker
 
