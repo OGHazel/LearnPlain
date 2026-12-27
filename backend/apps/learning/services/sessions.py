@@ -430,11 +430,12 @@ def finish(user, s: LearnSession) -> dict:
         result["can"] = lesson.get("can")
         if planner.next_lesson(user) is None and not profile.check_passed:
             profile.check_after = day + timedelta(days=CHECK_DELAY_DAYS)
-    if s.kind == "relearn" and lesson:  # Karten behalten ihre Größe, werden aber schon morgen geprüft
+    # Karten behalten ihre Größe, werden aber schon morgen geprüft. Der Status bleibt: Bei eingestuften Lektionen
+    # gelten alle Wörter als bekannt, bei gelernten nur die mit Karte.
+    if s.kind == "relearn" and lesson:
         tomorrow = clock.day_offset(1)
         result["new_cards"] += reviews.add_rules(user, lesson, tomorrow)
         reviews.rule_states(user, lesson).filter(due__gt=tomorrow).update(due=tomorrow)
-        LessonState.objects.filter(user=user, lesson_id=lesson["id"]).update(status=LessonState.LEARNED)
         if p_acc < ADAPT_THRESHOLD:
             profile.consolidate = s.lesson_id
             result["consolidate"] = True
