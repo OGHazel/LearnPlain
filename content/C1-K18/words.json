@@ -3829,15 +3829,15 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "El criollo es de Madrid.",
-   "Der Kreole ist aus Madrid."
+   "El criollo nació en América.",
+   "Der Kreole wurde in Amerika geboren."
   ]
  },
  {
   "id": "afrodescendiente",
   "es": "el afrodescendiente",
   "de": [
-   "der Afrodescendent"
+   "der Mensch afrikanischer Abstammung"
   ],
   "wt": "N",
   "g": "m",
@@ -3851,7 +3851,7 @@
   "pcic": [],
   "ex": [
    "Es afrodescendiente.",
-   "Er ist Afrodescendent."
+   "Er ist afrikanischer Abstammung."
   ]
  },
  {
@@ -4480,7 +4480,7 @@
   "id": "yuca",
   "es": "la yuca",
   "de": [
-   "die Maniok"
+   "der Maniok"
   ],
   "wt": "N",
   "g": "f",
@@ -8249,6 +8249,7 @@
   "id": "intriga",
   "es": "la intriga",
   "de": [
+   "die Spannung",
    "die Intrige"
   ],
   "wt": "N",
@@ -9025,7 +9026,7 @@
   "id": "modo_subjuntivo",
   "es": "el modo subjuntivo",
   "de": [
-   "der Konjunktiv"
+   "der Subjuntivo"
   ],
   "wt": "Chunk",
   "lvl": "C1",
@@ -9037,14 +9038,14 @@
   "pcic": [],
   "ex": [
    "Uso el modo subjuntivo.",
-   "Ich benutze den Konjunktiv."
+   "Ich benutze den Subjuntivo."
   ]
  },
  {
   "id": "subjuntivo",
   "es": "el subjuntivo",
   "de": [
-   "der Subjunktiv"
+   "der Subjuntivo"
   ],
   "wt": "N",
   "g": "m",
@@ -9057,7 +9058,7 @@
   "pcic": [],
   "ex": [
    "El subjuntivo es difícil.",
-   "Der Subjunktiv ist schwierig."
+   "Der Subjuntivo ist schwierig."
   ]
  },
  {
@@ -9377,7 +9378,7 @@
  },
  {
   "id": "derechos_de_autor",
-  "es": "la derechos de autor",
+  "es": "los derechos de autor",
   "de": [
    "das Urheberrecht"
   ],
@@ -9879,8 +9880,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Hay vendedores en la calle.",
-   "Es gibt Händler auf der Straße."
+   "Un vendedor ambulante vende fruta.",
+   "Ein Straßenhändler verkauft Obst."
   ]
  },
  {

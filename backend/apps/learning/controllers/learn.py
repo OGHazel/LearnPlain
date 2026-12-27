@@ -1,11 +1,9 @@
 """Einstufung und Tagesplan."""
 
-from typing import Literal
-
 from ninja import Router
 from ninja.errors import HttpError
 
-from ..schemas import PlacementIn, PlacementOut, PlacementQuestionOut
+from ..schemas import PlacementIn, PlacementOut, PlacementNextOut
 from ..services import placement, planner, sessions
 
 router = Router(tags=["learning"])
@@ -31,9 +29,12 @@ def repeat_lesson(request, lesson_id: str):
         raise HttpError(409, str(ex)) from ex
 
 
-@router.get("/placement", response=list[PlacementQuestionOut])
-def placement_questions(request, mode: Literal["quick", "open"] = "quick"):
-    return placement.questions(request.user, mode)
+@router.post("/placement/next", response=PlacementNextOut)
+def placement_next(request, data: PlacementIn):
+    try:
+        return placement.next_question(request.user, data.answers, data.mode)
+    except ValueError as ex:
+        raise HttpError(422, str(ex)) from ex
 
 
 @router.post("/placement", response=PlacementOut)

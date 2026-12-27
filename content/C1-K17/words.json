@@ -140,6 +140,26 @@
   ]
  },
  {
+  "id": "certificado_k17",
+  "es": "el certificado",
+  "de": [
+   "die Bescheinigung"
+  ],
+  "wt": "N",
+  "g": "m",
+  "lvl": "C1",
+  "cl": "C1-K17",
+  "scen": [
+   55
+  ],
+  "kind": "core",
+  "pcic": [],
+  "ex": [
+   "Pido un certificado.",
+   "Ich beantrage eine Bescheinigung."
+  ]
+ },
+ {
   "id": "certificado_empadronamiento",
   "es": "el certificado de empadronamiento",
   "de": [
@@ -2035,7 +2055,7 @@
   "id": "catastro",
   "es": "el catastro",
   "de": [
-   "das Grundbuchamt"
+   "das Kataster"
   ],
   "wt": "N",
   "g": "m",
@@ -6135,7 +6155,7 @@
   "id": "domiciliacion",
   "es": "la domiciliación",
   "de": [
-   "der Dauerauftrag"
+   "die Lastschrift"
   ],
   "wt": "N",
   "g": "f",
@@ -7536,11 +7556,13 @@
   "id": "adherir_adjuntar",
   "es": "adherir",
   "de": [
-   "haften"
+   "haften",
+   "kleben"
   ],
   "wt": "V",
   "forms": [
-   "adjunto"
+   "adhiere",
+   "adhieren"
   ],
   "lvl": "C1",
   "cl": "C1-K17",
@@ -7550,8 +7572,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Adjunto el documento.",
-   "Ich füge das Dokument bei."
+   "La etiqueta no adhiere bien.",
+   "Das Etikett haftet nicht gut."
   ]
  },
  {
@@ -8599,7 +8621,8 @@
   "id": "instruir",
   "es": "instruir",
   "de": [
-   "anleiten"
+   "anleiten",
+   "schulen"
   ],
   "wt": "V",
   "forms": [
@@ -8617,8 +8640,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Instruyen un caso.",
-   "Man führt ein Verfahren."
+   "Instruyen al personal nuevo.",
+   "Man schult das neue Personal."
   ]
  },
  {

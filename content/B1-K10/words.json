@@ -1523,7 +1523,7 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Tengo la baja por enfermedad.",
+   "Estoy de baja por enfermedad.",
    "Ich bin krankgeschrieben."
   ],
   "mn": "estar de baja = krankgeschrieben sein."
@@ -2239,8 +2239,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Tengo un mareo.",
-   "Mir ist schwindlig."
+   "Me dio un mareo.",
+   "Mir wurde schwindlig."
   ]
  },
  {
@@ -3061,7 +3061,7 @@
  },
  {
   "id": "recado_de_voz",
-  "es": "el recado de voz",
+  "es": "la nota de voz",
   "de": [
    "die Sprachnotiz"
   ],
@@ -3074,7 +3074,7 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Te mando un recado de voz.",
+   "Te mando una nota de voz.",
    "Ich schicke dir eine Sprachnotiz."
   ]
  },
@@ -3878,8 +3878,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Tengo fiebre en la frente.",
-   "Meine Stirn ist heiß."
+   "Tienes la frente muy caliente.",
+   "Deine Stirn ist sehr heiß."
   ]
  },
  {
@@ -4730,8 +4730,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Tengo prisa, por favor.",
-   "Ich habe es eilig, bitte."
+   "Tenemos que darnos prisa.",
+   "Wir müssen uns beeilen."
   ]
  },
  {

@@ -141,7 +141,7 @@ la propiedad | das Eigentum | N | 55 | Es propiedad privada. | Es ist Privateige
 el propietario | der Eigentümer | N | 55 | El propietario vende. | Der Eigentümer verkauft. | f=la propietaria
 el título de propiedad | der Eigentumstitel | Ch | 55 | Tengo el título de propiedad. | Ich habe den Eigentumstitel. | id=titulo_de_propiedad
 la escritura pública | die notarielle Urkunde | Ch | 55 | Firmo la escritura pública. | Ich unterschreibe die notarielle Urkunde. | id=escritura_publica
-el catastro | das Grundbuchamt | N | 55 | Miro el catastro. | Ich schaue ins Kataster.
+el catastro | das Kataster | N | 55 | Miro el catastro. | Ich schaue ins Kataster.
 el registro de la propiedad | das Grundbuch | Ch | 55 | Miro el registro de la propiedad. | Ich schaue ins Grundbuch. | id=registro_de_la_propiedad
 la licencia | die Lizenz | N | 55 | Pido una licencia. | Ich beantrage eine Genehmigung.
 la licencia de obra | die Baugenehmigung | Ch | 55 | Pido una licencia de obra. | Ich beantrage eine Baugenehmigung. | id=licencia_de_obra
@@ -398,7 +398,7 @@ el banco central | die Zentralbank | Ch | 58 | El banco central decide. | Die Ze
 la entidad financiera | das Finanzinstitut | Ch | 58 | Es una entidad financiera. | Es ist ein Finanzinstitut. | id=entidad_financiera
 la comisión bancaria | die Bankgebühr | Ch | 58 | Pago una comisión bancaria. | Ich zahle eine Bankgebühr. | id=comision_bancaria
 la comisión (porcentaje) | die Provision | N | 58 | La comisión es alta. | Die Provision ist hoch. | id=comision_porcentaje
-la domiciliación | der Dauerauftrag | N | 58 | Hay una domiciliación. | Es gibt eine Lastschrift.
+la domiciliación | die Lastschrift | N | 58 | Hay una domiciliación. | Es gibt eine Lastschrift.
 domiciliar | per Lastschrift zahlen | V | 58 | Domicilio el recibo. | Ich lasse die Rechnung abbuchen.
 el recibo | die Quittung | N | 58 | El recibo llega mañana. | Die Rechnung kommt morgen.
 el extracto | der Auszug | N | 58 | Reviso el extracto. | Ich prüfe den Auszug.
@@ -489,7 +489,7 @@ abolir | abschaffen | V | 55 | Quieren abolir la ley. | Man will das Gesetz absc
 aceptar | akzeptieren | V | 55 | Acepto la resolución. | Ich akzeptiere den Bescheid. | id=aceptar_bescheid
 acogerse a | sich berufen auf | Ch | 55 | Me acojo a la ley. | Ich berufe mich auf das Gesetz. | id=acogerse_a | fm=me acojo
 acumular | ansammeln | V | 58 | Acumulo deudas. | Ich häufe Schulden an.
-adherir | haften | V | 55 | Adjunto el documento. | Ich füge das Dokument bei. | id=adherir_adjuntar | fm=adjunto
+adherir | haften ; kleben | V | 55 | La etiqueta no adhiere bien. | Das Etikett haftet nicht gut. | id=adherir_adjuntar | fm=adhiere,adhieren
 adquirir | erwerben | V | 58 | Adquiero una vivienda. | Ich erwerbe eine Wohnung. | vt=e→ie | fm=adquiero,adquieres,adquiere,adquirimos,adquieren
 afectar | betreffen | V | 55 | La ley afecta a todos. | Das Gesetz betrifft alle.
 afrontar gastos | Kosten tragen | Ch | 58 | Afronto los gastos. | Ich trage die Kosten. | id=afrontar_gastos | fm=afronto
@@ -545,7 +545,7 @@ incautar | beschlagnahmen | V | 55 | Incautan el material. | Man beschlagnahmt d
 incidir en | beeinflussen | Ch | 58 | Eso incide en el precio. | Das wirkt sich auf den Preis aus. | id=incidir_en | fm=incide
 incoar | einleiten | V | 55 | Incoan un expediente. | Man leitet ein Verfahren ein.
 inhabilitar | disqualifizieren | V | 55 | Lo inhabilitan para el cargo. | Man disqualifiziert ihn für das Amt.
-instruir | anleiten | V | 55 | Instruyen un caso. | Man führt ein Verfahren. | fm=instruyo,instruyes,instruye,instruimos,instruyen
+instruir | anleiten ; schulen | V | 55 | Instruyen al personal nuevo. | Man schult das neue Personal. | fm=instruyo,instruyes,instruye,instruimos,instruyen
 interceder | sich verwenden | V | 55 | Intercedo por ti. | Ich setze mich für dich ein.
 invalidar | ungültig machen | V | 55 | Invalidan el contrato. | Man erklärt den Vertrag für ungültig.
 invocar | sich berufen | V | 55 | Invoco la ley. | Ich berufe mich auf das Gesetz. | fm=invoqué

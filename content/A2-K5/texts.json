@@ -75,8 +75,8 @@
       "kind": "read",
       "genre": "Postkarte",
       "title": "Un fin de semana en Granada",
-      "es": "¡Hola, Sara! Te escribo desde Granada. El viernes llegamos tarde porque el tren tuvo retraso. El sábado visitamos la Alhambra: fue increíble. Por la noche cenamos tapas en un bar pequeño y conocimos a unos chicos muy simpáticos. Hoy hemos dado un paseo por el barrio antiguo. ¡Volvemos mañana! Besos, Clara Granada es una ciudad muy bonita y tranquila. Te traigo un regalo.",
-      "de": "Hallo Sara! Ich schreibe dir aus Granada. Am Freitag kamen wir spät an, weil der Zug Verspätung hatte. Am Samstag haben wir die Alhambra besucht: Es war unglaublich. Abends haben wir in einer kleinen Bar Tapas gegessen und ein paar sehr nette Jungs kennengelernt. Heute haben wir einen Spaziergang durch das alte Viertel gemacht. Wir fahren morgen zurück! Küsse, Clara Granada ist eine sehr schöne und ruhige Stadt. Ich bringe dir ein Geschenk mit.",
+      "es": "¡Hola, Sara! Te escribo desde Granada. El viernes llegamos tarde porque el tren tuvo retraso. El sábado visitamos la Alhambra: fue increíble. Por la noche cenamos tapas en un bar pequeño y conocimos a unos chicos muy simpáticos. Hoy hemos dado un paseo por el barrio antiguo. Granada es una ciudad muy bonita y tranquila. ¡Volvemos mañana! Te traigo un regalo. Besos, Clara",
+      "de": "Hallo Sara! Ich schreibe dir aus Granada. Am Freitag kamen wir spät an, weil der Zug Verspätung hatte. Am Samstag haben wir die Alhambra besucht: Es war unglaublich. Abends haben wir in einer kleinen Bar Tapas gegessen und ein paar sehr nette Jungs kennengelernt. Heute haben wir einen Spaziergang durch das alte Viertel gemacht. Granada ist eine sehr schöne und ruhige Stadt. Wir fahren morgen zurück! Ich bringe dir ein Geschenk mit. Küsse, Clara",
       "gloss": {
         "besos": "Küsse",
         "antiguo": "alt",
@@ -122,19 +122,18 @@
       "kind": "read",
       "genre": "Wetterbericht",
       "title": "El tiempo para el fin de semana",
-      "es": "Previsión para el fin de semana: el sábado hará sol en toda la costa, con temperaturas de 28 grados. En la montaña habrá nubes por la tarde y puede llover. El domingo llegará viento del norte y bajarán las temperaturas. Si van de excursión, lleven paraguas y una chaqueta. El lunes volverá el buen tiempo en toda la región. Buen fin de semana.",
+      "es": "Previsión para el fin de semana: el sábado va a hacer sol en toda la costa, con temperaturas de 28 grados. En la montaña hay nubes por la tarde y puede llover. El domingo llega viento del norte y bajan las temperaturas. Si van de excursión, lleven paraguas y una chaqueta. El lunes vuelve el buen tiempo en toda la región. Buen fin de semana.",
       "de": "Vorhersage fürs Wochenende: Am Samstag scheint an der ganzen Küste die Sonne, bei 28 Grad. In den Bergen gibt es nachmittags Wolken und es kann regnen. Am Sonntag kommt Nordwind und die Temperaturen sinken. Wenn Sie einen Ausflug machen, nehmen Sie Regenschirm und Jacke mit. Am Montag kommt das gute Wetter in der ganzen Region zurück. Schönes Wochenende.",
       "gloss": {
         "costa": "Küste",
         "norte": "Norden",
-        "bajarán": "werden sinken",
+        "bajan": "sinken",
         "lleven": "nehmen Sie mit",
-        "habrá": "es wird geben",
         "región": "Region"
       },
       "questions": [
         {
-          "q": "¿Qué tiempo hará el sábado en la costa?",
+          "q": "¿Qué tiempo va a hacer el sábado en la costa?",
           "qde": "Wie wird das Wetter am Samstag an der Küste?",
           "o": [
             "sol",
@@ -154,12 +153,12 @@
           "a": 0
         },
         {
-          "q": "¿Qué pasará el domingo?",
+          "q": "¿Qué pasa el domingo?",
           "qde": "Was passiert am Sonntag?",
           "o": [
-            "Bajarán las temperaturas.",
-            "Hará más calor.",
-            "Nevará."
+            "Bajan las temperaturas.",
+            "Hace más calor.",
+            "Nieva."
           ],
           "a": 0
         }

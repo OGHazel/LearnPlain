@@ -97,7 +97,7 @@
    "es": "Me dijeron que el periodo de prueba era de seis meses.",
    "de": "Man sagte mir, die Probezeit betrage sechs Monate.",
    "traps": [
-    "es",
+    "ser",
     "sea"
    ]
   },
@@ -137,7 +137,7 @@
    "es": "El director comentó que la asistencia era obligatoria para todos.",
    "de": "Der Direktor bemerkte, die Anwesenheit sei für alle Pflicht.",
    "traps": [
-    "es",
+    "ser",
     "sea"
    ]
   },
@@ -177,7 +177,7 @@
    "es": "Le expliqué que el producto tenía un defecto desde el primer día.",
    "de": "Ich erklärte ihm, das Produkt habe seit dem ersten Tag einen Mangel.",
    "traps": [
-    "tiene",
+    "tener",
     "tenga"
    ]
   },

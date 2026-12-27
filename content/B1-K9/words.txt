@@ -57,7 +57,7 @@ caducado | abgelaufen | Adj | 27 | El pasaporte está caducado. | Der Pass ist a
 obligatorio | verpflichtend | Adj | 27 | La cita previa es obligatoria. | Der Termin ist Pflicht. | f=obligatoria
 gratuito | kostenlos | Adj | 27 | El trámite es gratuito. | Der Vorgang ist kostenlos. | f=gratuita
 oficial | amtlich | Adj | 27 | Es un documento oficial. | Es ist ein amtliches Dokument. | fm=oficiales
-estar atendido | bedient werden | Ch | 27 | ¿Ya está atendido? | Werden Sie schon bedient? | id=estar_atendido
+estar atendido | bedient werden | Ch | 27 | ¿Ya está siendo atendido? | Werden Sie schon bedient? | id=estar_atendido
 a partir de | ab | Ch | 27 | A partir de mañana abre a las nueve. | Ab morgen öffnet es um neun. | id=a_partir_de
 dentro de (Zeit) | in (zeitlich) | Ch | 27 | Dentro de una semana tendré la respuesta. | In einer Woche habe ich die Antwort. | id=dentro_de_tiempo
 pasado mañana | übermorgen | Ch | 27 | Pasado mañana tengo cita. | Übermorgen habe ich einen Termin. | id=pasado_manana
@@ -129,7 +129,7 @@ lo antes posible | so schnell wie möglich | Ch | 28 | Necesito el técnico lo a
 desde que | seit (Zeitpunkt) | Ch | 28 | Desde que llegué, no funciona. | Seit ich ankam, funktioniert es nicht. | id=desde_que
 hace una semana que | seit einer Woche | Ch | 28 | Hace una semana que no hay agua caliente. | Seit einer Woche gibt es kein warmes Wasser. | id=hace_que
 agua caliente | warmes Wasser | Ch | 28 | No hay agua caliente. | Es gibt kein warmes Wasser. | id=agua_caliente
-pasar a ver | vorbeikommen | Ch | 28 | ¿Puede pasar mañana? | Können Sie morgen vorbeikommen? | id=pasar_a_ver
+pasar a ver | vorbeikommen | Ch | 28 | ¿Puede pasar a verlo mañana? | Können Sie morgen vorbeikommen und es sich ansehen? | id=pasar_a_ver
 # ---- Kurs und Weiterbildung (39)
 la matrícula (curso) | die Einschreibung | N | 39 | La matrícula está abierta. | Die Einschreibung ist offen. | id=matricula_curso
 matricularse | sich einschreiben | V | 39 | Quiero matricularme en el curso. | Ich möchte mich für den Kurs einschreiben. | fm=matricularme
@@ -139,7 +139,7 @@ la academia | die Sprachschule, Akademie | N | 39 | Estudio en una academia. | I
 la escuela de idiomas | die Sprachschule | Ch | 39 | La escuela de idiomas es grande. | Die Sprachschule ist groß. | id=escuela_de_idiomas
 el grupo | die Gruppe | N | 39 | Mi grupo tiene diez alumnos. | Meine Gruppe hat zehn Schüler.
 el alumno | der Schüler | N | 39 | Los alumnos son muy simpáticos. | Die Schüler sind sehr nett. | f=la alumna
-la duración | die Dauer | N | 39 | La duración del curso es tres meses. | Die Dauer des Kurses beträgt drei Monate.
+la duración | die Dauer | N | 39 | La duración del curso es de tres meses. | Die Dauer des Kurses beträgt drei Monate.
 el máster | der Master | N | 39 | Quiero hacer un máster. | Ich möchte einen Master machen. | pl=los másteres
 la historia | die Geschichte | N | 39 | Me gusta la historia. | Ich mag Geschichte.
 la asignatura | das Fach | N | 39 | Mi asignatura es la historia. | Mein Fach ist Geschichte.
@@ -291,6 +291,6 @@ al menos | zumindest | Ch | 27 | Al menos es gratis. | Zumindest ist es gratis. 
 como mínimo | mindestens | Ch | 27 | Hay que esperar como mínimo una hora. | Man muss mindestens eine Stunde warten. | id=como_minimo
 como máximo | höchstens | Ch | 27 | Tarda una semana como máximo. | Es dauert höchstens eine Woche. | id=como_maximo
 exactamente | genau | Adv | 28 | Exactamente eso necesito. | Genau das brauche ich.
-especialmente | besonders | Adv | 39 | Especialmente me gusta la pronunciación. | Besonders mag ich die Aussprache.
+especialmente | besonders | Adv | 39 | Me gusta especialmente la pronunciación. | Besonders mag ich die Aussprache.
 la verdad | die Wahrheit | N | 27 | Dime la verdad. | Sag mir die Wahrheit. | mn=de verdad = wirklich.
 la culpa | die Schuld | N | 28 | No es mi culpa. | Es ist nicht meine Schuld.

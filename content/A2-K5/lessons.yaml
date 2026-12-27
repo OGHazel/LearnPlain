@@ -80,7 +80,7 @@ lessons:
       - Es passiert gerade
       - Es passiert immer
       a: 0
-      why: Ein vorbeiger Zeitpunkt (el sábado pasado) → Indefinido.
+      why: Ein vergangener Zeitpunkt (el sábado pasado) → Indefinido.
   choice:
   - s: Ayer visitó a su abuela.
     q: Wer hat die Oma besucht?

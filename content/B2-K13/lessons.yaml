@@ -85,10 +85,10 @@ lessons:
     q: Welche Form passt?
     o:
     - guardara
-    - guarde
+    - guardaba
     a: 0
     code: TEM
-    why: pidió (Vergangenheit) → guardara.
+    why: pedir que → Subjuntivo, pidió (Vergangenheit) → guardara.
   - s: Quiero que me ___ al especialista.
     q: Welche Form passt?
     o:
@@ -111,7 +111,7 @@ lessons:
     o:
     - revisara
     - revisa
-    - revise
+    - revisaba
     a: 0
     code: TEM
     why: mandé … para que → revisara.
@@ -520,6 +520,8 @@ lessons:
   - p: Schön, dass du gekommen bist. → ?
     a:
     - me alegro de que hayas venido
+    - me alegra que hayas venido
+    - qué bien que hayas venido
     code: TEM
   - p: Hätte ich doch das Kleingedruckte gelesen! → ?
     a:

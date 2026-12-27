@@ -155,3 +155,15 @@ it("„kein Clip da“ wird nicht gemerkt: nach dem Rendern kommt der Clip ohne 
   expect(said).toEqual(["Recién hecho."]);
   expect(played).toEqual(["/audio/ab/neu.opus"]);
 });
+
+it("Handy: beim Aufsetzen des Fingers noch gesperrt, beim Loslassen kommt der Clip", async () => {
+  const locked = () => Promise.reject(new DOMException("erst klicken", "NotAllowedError"));
+  clipsAndVoice(locked, locked);     // Laden und pointerdown scheitern, pointerup klappt (so verhält sich Chrome bei Touch)
+  await speak("Hola.", "/audio/a.opus");
+  window.dispatchEvent(new Event("pointerdown")); await tick();
+  window.dispatchEvent(new Event("pointerup")); await tick();
+  expect(FakeClip.all[0].calls).toBe(3);
+  window.dispatchEvent(new Event("click")); await tick();
+  expect(FakeClip.all[0].calls).toBe(3);        // läuft, also nicht nochmal
+  expect(said).toEqual([]);
+});

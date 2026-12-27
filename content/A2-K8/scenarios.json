@@ -52,7 +52,7 @@
        "why": "la tarjeta → la."
       },
       {
-       "s": "El cargador que ___ compré ayer (bei dir) no funciona.",
+       "s": "El cargador que ___ compré ayer no funciona. (bei dir gekauft)",
        "o": [
         "me",
         "te"
@@ -691,7 +691,7 @@
        "you": "type",
        "q": "Sag, dass du dir die Haare schneiden lassen möchtest.",
        "acc": [
-        "(?<!\\w)(?:cortar\\w*)(?!\\w)",
+        "(?<!\\w)(?:cort\\w*)(?!\\w)",
         "(?<!\\w)(?:pelo)(?!\\w)"
        ],
        "model": "Quiero cortarme el pelo.",

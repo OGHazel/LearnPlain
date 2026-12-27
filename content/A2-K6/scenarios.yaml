@@ -161,7 +161,7 @@ scenarios:
         hint: suchen, holen = buscar → busca
       - say: "¡Ya está! Mi abuela siempre la hacía así. | Fertig! Meine Oma hat sie immer so gemacht."
       - type: Sag, dass sie sehr gut ist.
-        acc: ["buena"]
+        acc: ["buen[ao]|ric[ao]|delicios[ao]"]
         model: ¡Está muy buena!
         hint: lecker = buena (mit estar)
     test:

@@ -182,7 +182,7 @@ válido | gültig | Adj | 53 | La razón es válida. | Der Grund ist gültig. | 
 nulo | nichtig | Adj | 53 | El contrato es nulo. | Der Vertrag ist nichtig. | f=nula
 caducar | ablaufen | V | 53 | El contrato caduca. | Der Vertrag läuft ab.
 la caducidad | der Ablauf | N | 53 | La fecha de caducidad es hoy. | Das Ablaufdatum ist heute.
-prescribir | verjähren | V | 53 | El plazo prescribe. | Die Frist verjährt.
+prescribir | verjähren | V | 53 | El delito prescribe. | Die Straftat verjährt.
 la prescripción | die Verjährung | N | 53 | Hay prescripción. | Es gibt Verjährung.
 la jurisdicción | die Zuständigkeit | N | 53 | Es otra jurisdicción. | Es ist eine andere Zuständigkeit.
 competente | zuständig | Adj | 53 | El tribunal es competente. | Das Gericht ist zuständig. | fm=competentes
@@ -192,7 +192,7 @@ la presentación | die Präsentation | N | 54 | La presentación es mañana. | D
 la diapositiva | die Folie | N | 54 | La diapositiva es buena. | Die Folie ist gut.
 el ponente | der Referent | N | 54 | El ponente habla. | Der Referent spricht. | f=la ponente
 la ponencia | der Vortrag | N | 54 | La ponencia dura veinte minutos. | Der Vortrag dauert zwanzig Minuten.
-la conferencia | die Konferenz | N | 54 | La conferencia es en Madrid. | Die Konferenz ist in Madrid. | ff=la conferencia ist oft ein Vortrag, nicht nur eine Konferenz.
+la conferencia | der Vortrag ; die Konferenz | N | 54 | Doy una conferencia en Madrid. | Ich halte einen Vortrag in Madrid. | ff=la conferencia ist meist ein Vortrag. Die Tagung heißt el congreso.
 el congreso | der Kongress | N | 54 | El congreso es internacional. | Der Kongress ist international.
 internacional | international | Adj | 54 | Es un congreso internacional. | Es ist ein internationaler Kongress. | fm=internacionales
 el auditorio | das Publikum | N | 54 | El auditorio escucha. | Das Publikum hört zu.
@@ -346,7 +346,7 @@ ausente | abwesend | Adj | 61 | El presidente está ausente. | Der Vorsitzende i
 excusar | entschuldigen | V | 61 | Excusamos su ausencia. | Wir entschuldigen sein Fehlen.
 la ausencia | die Abwesenheit | N | 61 | Hay una ausencia. | Es gibt eine Abwesenheit. | pl=las ausencias
 el voto | die Stimme | N | 61 | Hay diez votos a favor. | Es gibt zehn Ja-Stimmen.
-el voto en blanco | die ungültige Stimme | Ch | 61 | Hay un voto en blanco. | Es gibt eine leere Stimme. | id=voto_en_blanco
+el voto en blanco | die leere Stimme | Ch | 61 | Hay un voto en blanco. | Es gibt eine leere Stimme. | mn=Leer abgegeben, aber gültig. Ungültig ist el voto nulo. | id=voto_en_blanco
 el recuento | die Auszählung | N | 61 | Hacemos el recuento. | Wir zählen aus.
 el escrutinio | die Stimmenauszählung | N | 61 | Termina el escrutinio. | Die Auszählung endet.
 por unanimidad | einstimmig | Ch | 61 | Se aprueba por unanimidad. | Es wird einstimmig angenommen. | id=por_unanimidad
@@ -571,11 +571,11 @@ estimar | schätzen | V | 54 | Estimo el coste. | Ich schätze die Kosten.
 evaluar | bewerten | V | 53 | Evalúo el rendimiento. | Ich bewerte die Leistung. | fm=evalúo,evalúas,evalúa,evaluamos,evalúan
 exceder | übersteigen | V | 53 | El gasto excede el presupuesto. | Die Ausgabe übersteigt das Budget.
 exhortar | auffordern | V | 62 | Exhorto a los socios a participar. | Ich fordere die Mitglieder zur Teilnahme auf.
-exponer (riesgo) | aussetzen | V | 53 | Quiero exponerme a un riesgo. | Ich will mich einem Risiko aussetzen. | id=exponer_riesgo | fm=exponerme
+exponer (riesgo) | aussetzen | V | 53 | No quiero exponerme a un riesgo. | Ich will mich keinem Risiko aussetzen. | id=exponer_riesgo | fm=exponerme
 fundamentar | begründen | V | 54 | Fundamento mi postura. | Ich begründe meine Haltung.
 fundar | gründen | V | 62 | Fundamos una asociación. | Wir gründen einen Verein.
 gravar | besteuern | V | 53 | Gravan el consumo. | Man besteuert den Konsum.
-habilitar | befähigen | V | 53 | Habilitan una oficina. | Man richtet ein Büro ein.
+habilitar | einrichten ; befähigen | V | 53 | Habilitan una oficina. | Man richtet ein Büro ein.
 hacer frente a | bewältigen | Ch | 62 | Hacemos frente a la crisis. | Wir bewältigen die Krise. | id=hacer_frente_a
 hacer valer | geltend machen | Ch | 53 | Hago valer mis derechos. | Ich mache meine Rechte geltend. | id=hacer_valer
 hacerse cargo | übernehmen | Ch | 61 | Me hago cargo del acta. | Ich übernehme das Protokoll. | id=hacerse_cargo
@@ -603,7 +603,7 @@ matizar (idea) | nuancieren | V | 54 | Matizo la idea. | Ich nuanciere die Idee.
 mermar | schmälern | V | 53 | Eso merma los beneficios. | Das schmälert die Gewinne.
 nombrar | ernennen | V | 61 | Nombran a un presidente. | Man ernennt einen Vorsitzenden.
 notificar | benachrichtigen | V | 53 | Me notifican el cambio. | Man benachrichtigt mich über die Änderung.
-objetar | einwenden | V | 61 | Objeto a la propuesta. | Ich erhebe Einwand gegen den Vorschlag.
+objetar | einwenden | V | 61 | No tengo nada que objetar. | Ich habe nichts einzuwenden.
 obligar | verpflichten | V | 53 | El contrato me obliga. | Der Vertrag verpflichtet mich. | fm=obligué
 obtener | erhalten | V | 53 | Obtengo un resultado. | Ich erhalte ein Ergebnis. | fm=obtengo,obtienes,obtiene,obtenemos,obtienen,obtuve,obtuvo
 otorgar | gewähren | V | 53 | Me otorgan un permiso. | Man gewährt mir eine Genehmigung.
@@ -761,7 +761,7 @@ cierto | gewiss | Adj | 54 | Es cierto. | Es stimmt. | f=cierta
 claro | klar | Adj | 54 | La respuesta es clara. | Die Antwort ist klar. | f=clara
 coherente con | im Einklang mit | Ch | 54 | Es coherente con el plan. | Es ist stimmig mit dem Plan. | id=coherente_con
 conjunto | gemeinsam | Adj | 61 | Es una decisión conjunta. | Es ist eine gemeinsame Entscheidung. | f=conjunta
-consiguiente | folglich | Adj | 54 | Es la consecuencia consiguiente. | Es ist die daraus folgende Konsequenz. | fm=consiguientes
+consiguiente | daraus folgend | Adj | 54 | Es la consecuencia consiguiente. | Es ist die daraus folgende Konsequenz. | fm=consiguientes
 contundente | schlagkräftig | Adj | 54 | Es un argumento contundente. | Es ist ein schlagkräftiges Argument. | fm=contundentes
 crucial | entscheidend | Adj | 54 | Es un momento crucial. | Es ist ein entscheidender Moment. | fm=cruciales
 decisivo | entscheidend | Adj | 54 | Es un factor decisivo. | Es ist ein entscheidender Faktor. | f=decisiva

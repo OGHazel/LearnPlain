@@ -146,7 +146,7 @@ scenarios:
         acc: ["oye|corta"]
         model: Perdone, no se oye bien.
       - say: "¿Ahora mejor? | Jetzt besser?"
-      - type: Bitte, eine Nachricht für Herrn García zu hinterlassen.
+      - type: Bitte darum, eine Nachricht für Herrn García zu hinterlassen.
         acc: ["recado|mensaje"]
         model: Sí. ¿Puedo dejar un recado para el señor García?
       - say: "Claro, dígame. | Natürlich, bitte."

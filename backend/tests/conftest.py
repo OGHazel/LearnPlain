@@ -31,6 +31,27 @@ def client(db):
     return c
 
 
+def run_placement(c, decide, mode="quick"):
+    """Einstufung Frage für Frage spielen. decide(Frage mit Lösung, wievielte ihrer Lektion ab 0) sagt
+    True (richtig), False (falsch) oder None (weiß ich nicht). Gibt (Antwort des Servers, Fragen) zurück."""
+    from apps.content.services import catalog
+
+    sol = {it["id"]: it for it in catalog.placement()}
+    answers: dict[str, int | None] = {}
+    asked: list[dict] = []
+    while True:
+        r = post(c, "/api/learning/placement/next", {"mode": mode, "answers": answers})
+        assert r.status_code == 200, r.content
+        q = r.json()["question"]
+        if q is None:
+            return post(c, "/api/learning/placement", {"mode": mode, "answers": answers}), asked
+        it = sol[q["id"]]
+        asked.append(it)
+        k = q["o"].index(it["o"][it["a"]])
+        verdict = decide(it, sum(x["lesson"] == it["lesson"] for x in asked) - 1)
+        answers[q["id"]] = None if verdict is None else k if verdict else (k + 1) % len(q["o"])
+
+
 def pytest_sessionfinish(session, exitstatus):
     """Pflicht-Tests: Ein übersprungener Test ist ein Fehlschlag. Sonst wird unbemerkt grün,
     was gar nicht geprüft hat (z. B. fehlende Abhängigkeit, vergessenes skip)."""

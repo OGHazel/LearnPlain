@@ -51,7 +51,7 @@ el envío | die Sendung | N | 18 | El envío tarda tres días. | Die Sendung bra
 la entrega | die Zustellung | N | 18 | La entrega es mañana. | Die Zustellung ist morgen.
 el seguimiento | die Sendungsverfolgung | N | 18 | Tengo el número de seguimiento. | Ich habe die Sendungsnummer. | t
 el aviso | die Benachrichtigung | N | 18 | Recibí un aviso de correos. | Ich bekam eine Benachrichtigung von der Post.
-el certificado | das Einschreiben | N | 18 | Es un envío certificado. | Es ist eine Einschreiben-Sendung. | t
+el envío certificado | das Einschreiben | Ch | 18 | Es un envío certificado. | Es ist eine Einschreiben-Sendung. | id=certificado | t
 el extranjero | das Ausland | N | 18 | Envío un paquete al extranjero. | Ich schicke ein Paket ins Ausland. | mn=en el extranjero = im Ausland.
 la devolución | die Rücksendung | N | 18 | Quiero hacer una devolución. | Ich möchte etwas zurückschicken. | pl=las devoluciones
 el embalaje | die Verpackung | N | 18 | El embalaje es muy grande. | Die Verpackung ist sehr groß. | t
@@ -72,11 +72,11 @@ ausente | abwesend | Adj | 18 | Estoy ausente. | Ich bin nicht da. | fm=ausentes
 la peluquería | der Friseursalon | N | 22 | La peluquería está cerca. | Der Friseursalon ist in der Nähe.
 el peluquero | der Friseur | N | 22 | El peluquero es muy simpático. | Der Friseur ist sehr nett. | f=la peluquera
 el corte | der Haarschnitt | N | 22 | Quiero un corte nuevo. | Ich möchte einen neuen Haarschnitt. | pl=los cortes
-el flequillo | der Pony | N | 22 | Quiero cortar el flequillo. | Ich möchte den Pony schneiden.
+el flequillo | der Pony | N | 22 | Quiero cortarme el flequillo. | Ich möchte mir den Pony schneiden lassen.
 las puntas | die Spitzen | N | 22 | Solo las puntas, por favor. | Nur die Spitzen, bitte. | g=f | na | id=puntas
 el tinte | die Haarfarbe | N | 22 | Quiero un tinte rubio. | Ich möchte eine blonde Haarfarbe.
 el champú | das Shampoo | N | 22 | Uso un champú suave. | Ich benutze ein mildes Shampoo. | pl=los champús
-la barba | der Bart | N | 22 | Quiero cortar la barba. | Ich möchte den Bart schneiden.
+la barba | der Bart | N | 22 | Quiero cortarme la barba. | Ich möchte mir den Bart schneiden lassen.
 el secador | der Föhn | N | 22 | Uso el secador. | Ich benutze den Föhn.
 el peine | der Kamm | N | 22 | Necesito un peine. | Ich brauche einen Kamm.
 la cabeza (pelo) | der Kopf | N | 22 | Me lavo la cabeza. | Ich wasche mir die Haare. | id=cabeza_pelo
@@ -89,9 +89,9 @@ calvo | kahl | Adj | 22 | Mi padre es calvo. | Mein Vater ist kahl. | f=calva
 seco | trocken | Adj | 22 | Tengo el pelo seco. | Ich habe trockenes Haar. | f=seca
 mojado | nass | Adj | 22 | El pelo está mojado. | Das Haar ist nass. | f=mojada
 suave | weich, mild | Adj | 22 | El champú es suave. | Das Shampoo ist mild. | fm=suaves
-secar | trocknen | V | 22 | Seco el pelo. | Ich trockne das Haar.
+secar | trocknen | V | 22 | Seco los platos. | Ich trockne die Teller ab.
 peinar | kämmen | V | 22 | Me peino por la mañana. | Ich kämme mich morgens.
-teñir | färben | V | 22 | Quiero teñir el pelo. | Ich möchte die Haare färben. | vt=e→i | fm=tiño,tiñes,tiñe,teñimos,teñís,tiñen
+teñir | färben | V | 22 | Quiero teñirme el pelo. | Ich möchte mir die Haare färben. | vt=e→i | fm=tiño,tiñes,tiñe,teñimos,teñís,tiñen
 afeitar | rasieren | V | 22 | Me afeito cada día. | Ich rasiere mich jeden Tag.
 cortarse el pelo | sich die Haare schneiden lassen | Ch | 22 | Me corto el pelo cada mes. | Ich lasse mir jeden Monat die Haare schneiden. | id=cortarse_el_pelo
 un poco más corto | ein bisschen kürzer | Ch | 22 | Un poco más corto, por favor. | Ein bisschen kürzer, bitte. | id=un_poco_mas_corto
@@ -164,7 +164,7 @@ seguro (adj) | sicher | Adj | 17 | ¿Estás seguro? — Sí, seguro. | Bist du s
 la tienda de móviles | der Handyshop | Ch | 17 | La tienda de móviles está cerca. | Der Handyshop ist in der Nähe. | id=tienda_de_moviles
 el contrato de móvil | der Handyvertrag | Ch | 17 | Tengo un contrato de móvil. | Ich habe einen Handyvertrag. | id=contrato_de_movil
 el paquete (correos) | das Paket | N | 18 | Recibí un paquete. | Ich bekam ein Paket. | id=paquete_correos
-el peso del paquete | das Paketgewicht | Ch | 18 | El peso del paquete es dos kilos. | Das Paketgewicht beträgt zwei Kilo. | id=peso_paquete
+el peso del paquete | das Paketgewicht | Ch | 18 | El peso del paquete es de dos kilos. | Das Paketgewicht beträgt zwei Kilo. | id=peso_paquete
 la cita en la peluquería | der Friseurtermin | Ch | 22 | Tengo cita en la peluquería. | Ich habe einen Friseurtermin. | id=cita_peluqueria
 el señor | der Herr | N | 18 | El señor espera en la cola. | Der Herr wartet in der Schlange. | f=la señora | mn=señor/señora: höfliche Anrede, auch Herr/Frau.
 

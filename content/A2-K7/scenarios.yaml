@@ -74,7 +74,7 @@ scenarios:
         model: ¡Sí, me encanta la idea!
         hint: gern = sí, me encanta
       - type: Frag, was du mitbringen sollst.
-        acc: ["llevo|traigo"]
+        acc: ["llevo|traigo|lleve|traiga|(puedo|podria|debo|necesito|tengo que|hay que) (llevar|traer)"]
         model: ¿Qué llevo?
         hint: Was bringe ich mit? = ¿Qué llevo?
       - say: "Puedes llevar algo de beber. | Du kannst etwas zu trinken mitbringen."
@@ -179,7 +179,7 @@ scenarios:
     role:
       - say: "¡Hola! ¿En qué puedo ayudarte? | Hallo! Wie kann ich dir helfen?"
       - type: Sag, dass du dich anmelden möchtest.
-        acc: ["apunt\\w*"]
+        acc: ["apunt\\w*|inscrib\\w*|matricul\\w*"]
         model: Quiero apuntarme al gimnasio.
         hint: sich anmelden = apuntarse
       - say: "La cuota mensual es de sesenta euros y la anual de seiscientos. | Der Monatsbeitrag ist 60 Euro und der Jahresbeitrag 600."
@@ -200,7 +200,7 @@ scenarios:
         hint: die Kurse = las clases
     test:
       - type: Sag, dass du dich anmelden möchtest.
-        acc: ["apunt\\w*"]
+        acc: ["apunt\\w*|inscrib\\w*|matricul\\w*"]
         model: Hola, quiero apuntarme.
       - say: "Muy bien. ¿Mensual o anual? | Sehr gut. Monatlich oder jährlich?"
       - type: Frag, was billiger ist.

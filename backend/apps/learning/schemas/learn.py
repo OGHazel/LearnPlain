@@ -17,6 +17,14 @@ class PlacementIn(Schema):
     answers: dict[Annotated[str, Field(max_length=16)], int | None] = Field(max_length=200)
 
 
+class PlacementNextOut(Schema):
+    question: PlacementQuestionOut | None  # None: fertig, Antworten jetzt abschicken
+    lesson: int = 0
+    lessons: int = 0
+    number: int = 0
+    per_lesson: int = 0
+
+
 class PlacementOut(Schema):
     recognized: list[str]
     start: str | None

@@ -2481,8 +2481,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "El plazo prescribe.",
-   "Die Frist verjährt."
+   "El delito prescribe.",
+   "Die Straftat verjährt."
   ]
  },
  {
@@ -2634,6 +2634,7 @@
   "id": "conferencia",
   "es": "la conferencia",
   "de": [
+   "der Vortrag",
    "die Konferenz"
   ],
   "wt": "N",
@@ -2646,10 +2647,10 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "La conferencia es en Madrid.",
-   "Die Konferenz ist in Madrid."
+   "Doy una conferencia en Madrid.",
+   "Ich halte einen Vortrag in Madrid."
   ],
-  "ff": "la conferencia ist oft ein Vortrag, nicht nur eine Konferenz."
+  "ff": "la conferencia ist meist ein Vortrag. Die Tagung heißt el congreso."
  },
  {
   "id": "congreso",
@@ -4942,7 +4943,7 @@
   "id": "voto_en_blanco",
   "es": "el voto en blanco",
   "de": [
-   "die ungültige Stimme"
+   "die leere Stimme"
   ],
   "wt": "Chunk",
   "lvl": "C1",
@@ -4955,7 +4956,8 @@
   "ex": [
    "Hay un voto en blanco.",
    "Es gibt eine leere Stimme."
-  ]
+  ],
+  "mn": "Leer abgegeben, aber gültig. Ungültig ist el voto nulo."
  },
  {
   "id": "recuento",
@@ -8699,8 +8701,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Quiero exponerme a un riesgo.",
-   "Ich will mich einem Risiko aussetzen."
+   "No quiero exponerme a un riesgo.",
+   "Ich will mich keinem Risiko aussetzen."
   ]
  },
  {
@@ -8764,6 +8766,7 @@
   "id": "habilitar",
   "es": "habilitar",
   "de": [
+   "einrichten",
    "befähigen"
   ],
   "wt": "V",
@@ -9196,8 +9199,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Objeto a la propuesta.",
-   "Ich erhebe Einwand gegen den Vorschlag."
+   "No tengo nada que objetar.",
+   "Ich habe nichts einzuwenden."
   ]
  },
  {
@@ -11772,7 +11775,7 @@
   "id": "consiguiente",
   "es": "consiguiente",
   "de": [
-   "folglich"
+   "daraus folgend"
   ],
   "wt": "Adj",
   "forms": [

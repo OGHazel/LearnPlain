@@ -12,7 +12,7 @@ scenarios:
         - "Me ___ las uvas. | gustan / gusta | 0 | PER | Was gefällt, bestimmt die Endung: las uvas → gustan."
       type:
         - "Una ___ de huevos. | Dutzend | docena | LEX | la docena = das Dutzend"
-        - "¿Me ___ medio kilo de queso? | geben, Sie | pone | LEX | ¿Me pone …? = Geben Sie mir …?"
+        - "¿Me ___ medio kilo de queso? | geben, Sie | pone / da | LEX | ¿Me pone …? = Geben Sie mir …? Auch richtig: ¿Me da …?"
       order:
         - "Póngame un kilo de patatas, por favor. | Geben Sie mir bitte ein Kilo Kartoffeln. | ORD | Póngame zuerst, dann die Menge."
     role:
@@ -106,7 +106,7 @@ scenarios:
       - say: "Aquí tiene la talla cuarenta. | Hier ist Größe 40."
       - type: Sag, dass es gut passt und du es nimmst.
         acc: ["queda bien|me queda", "llevo|compro"]
-        model: Me queda bien. Me lo llevo.
+        model: Me queda bien. Me la llevo.
         hint: passt gut = me queda bien
       - say: "Muy bien. Son quince euros. Hoy hay un descuento del diez por ciento. | Sehr gut. Das macht fünfzehn Euro. Heute gibt es zehn Prozent Rabatt."
       - type: Frag, ob du mit Karte zahlen kannst.

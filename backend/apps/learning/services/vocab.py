@@ -21,9 +21,16 @@ def task_item(wid: str) -> dict | None:
         "de": w["de"],
         "wt": w["wt"],
         "emoji": w["emoji"],
-        "a": [w["es"]],
+        "a": [w["es"], *_without_article(w)],
         "accent": w["es"],
+        "alt": catalog.same_meaning(wid),
     }
+
+
+def _without_article(w: dict) -> list[str]:
+    """„lunes“ statt „el lunes“ reicht, wenn auch das Deutsche keinen Artikel hat (Montag)."""
+    bare = catalog.ARTICLE.sub("", w["es"])
+    return [bare] if w["wt"] == "N" and bare != w["es"] and not re.match(r"(der|die|das) ", w["de"][0]) else []
 
 
 def intro_item(wid: str) -> dict:
@@ -52,10 +59,10 @@ def mc_item(wid: str, pool: list[str], rng) -> dict:
         for x in words.values()
         if x["cluster_id"] == w["cluster_id"] and x["wt"] == w["wt"] and x["kind"] == "core"
     ]
-    distract = [d for d in dict.fromkeys(same) if d != right]
+    distract = [d for d in dict.fromkeys(same) if d not in w["de"]]
     distract = rng.sample(distract, min(2, len(distract)))
     if len(distract) < 2:
-        more = [d for d in dict.fromkeys(rest) if d != right and d not in distract]
+        more = [d for d in dict.fromkeys(rest) if d not in w["de"] and d not in distract]
         distract += rng.sample(more, min(2 - len(distract), len(more)))
     opts = [right] + distract
     rng.shuffle(opts)

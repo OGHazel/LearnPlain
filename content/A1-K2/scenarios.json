@@ -138,16 +138,16 @@
        "o": [
         {
          "t": "Aquí tengo.",
-         "fb": "Beim Überreichen: aquí tiene.",
+         "fb": "Beim Überreichen: aquí tienes.",
          "code": "PER"
         },
         {
          "t": "Aquí es.",
-         "fb": "Beim Überreichen: aquí tiene.",
+         "fb": "Beim Überreichen: aquí tienes.",
          "code": "SE"
         },
         {
-         "t": "Aquí tiene.",
+         "t": "Aquí tienes.",
          "ok": true
         }
        ],
@@ -649,7 +649,7 @@
        ],
        "a": 1,
        "code": "PRO",
-       "why": "sich aufstehen = levantarse: me levanto."
+       "why": "aufstehen = levantarse: me levanto."
       },
       {
        "s": "Por la mañana ___ café.",

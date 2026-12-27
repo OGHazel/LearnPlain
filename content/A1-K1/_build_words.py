@@ -43,8 +43,8 @@ add("lo siento", "es tut mir leid", "Chunk", [6], ["Lo siento, el sábado no pue
 add("qué tal", "wie geht's?", "Chunk", [1, 6], ["Hola, Ana, ¿qué tal?", "Hallo Ana, wie geht's?"], id="que_tal", pcic=[2])
 add("bien", "gut", "Adv", [1, 6], ["¿Qué tal? — Bien, gracias.", "Wie geht's? — Gut, danke."], pcic=[2])
 add("muy bien", "sehr gut", "Chunk", [1], ["¿Qué tal? — Muy bien.", "Wie geht's? — Sehr gut."], pcic=[2])
-add("encantado", "freut mich", "Chunk", [1], ["Me llamo Jonas. — Encantada.", "Ich heiße Jonas. — Freut mich."], f="encantada", mn="Ein Mann sagt encantado, eine Frau encantada.", pcic=[4])
-add("mucho gusto", "sehr erfreut", "Chunk", [1], ["Soy Lucía. — Mucho gusto.", "Ich bin Lucía. — Sehr erfreut."], pcic=[4])
+add("encantado", ["freut mich", "sehr erfreut"], "Chunk", [1], ["Me llamo Jonas. — Encantada.", "Ich heiße Jonas. — Freut mich."], f="encantada", mn="Ein Mann sagt encantado, eine Frau encantada.", pcic=[4])
+add("mucho gusto", ["sehr erfreut", "freut mich"], "Chunk", [1], ["Soy Lucía. — Mucho gusto.", "Ich bin Lucía. — Sehr erfreut."], pcic=[4])
 add("sí", "ja", "Adv", [1, 2, 6], ["¿Eres de Alemania? — Sí.", "Bist du aus Deutschland? — Ja."], mn="Mit Akzent heißt es ja; si ohne Akzent heißt wenn.", pcic=[2])
 add("vale", "okay / in Ordnung", "Chunk", [2, 6], ["¿A las cinco? — Vale.", "Um fünf? — Okay."], e="👍", mn="Typisch Spanien; in Lateinamerika eher bueno oder dale.", pcic=[2])
 

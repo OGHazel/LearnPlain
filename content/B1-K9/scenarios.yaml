@@ -90,7 +90,7 @@ scenarios:
         hint: wer = quién
       - say: "Yo me hago cargo, no se preocupe. | Ich übernehme das, keine Sorge."
     test:
-      - type: Melde, dass die Waschbecken-Abfluss verstopft ist.
+      - type: Melde, dass der Waschbecken-Abfluss verstopft ist.
         acc: ["atascad\\w*"]
         model: El lavabo está atascado.
       - say: "¿Desde cuándo? | Seit wann?"

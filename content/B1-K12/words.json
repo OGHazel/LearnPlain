@@ -739,7 +739,7 @@
   "pcic": [],
   "ex": [
    "No lo hagas ahora.",
-   "Tu es nicht jetzt."
+   "Tu es jetzt nicht."
   ]
  },
  {
@@ -3384,8 +3384,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Es el día del santo.",
-   "Es ist der Namenstag."
+   "Es el día de mi santo.",
+   "Es ist mein Namenstag."
   ]
  },
  {

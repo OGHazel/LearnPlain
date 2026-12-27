@@ -108,7 +108,7 @@ listo | fertig, bereit | Adj | 21 | ¿Está lista la cena? | Ist das Abendessen 
 crudo | roh | Adj | 21 | El pescado está crudo. | Der Fisch ist roh. | f=cruda
 suficiente | genug | Adj | 21 | Es suficiente. | Das reicht. | fm=suficientes
 la receta (cocina) | das Kochrezept | N | 21 | Es una receta fácil. | Es ist ein einfaches Rezept. | id=receta_cocina
-el delantal | die Schürze | N | 21 | Pon el delantal. | Zieh die Schürze an. | t
+el delantal | die Schürze | N | 21 | Ponte el delantal. | Zieh die Schürze an. | t
 # ---- Kindheit und Lebenslauf (24)
 la infancia | die Kindheit | N | 24 | Mi infancia fue feliz. | Meine Kindheit war glücklich.
 de pequeño | als Kind | Ch | 24 | De pequeño vivía en un pueblo. | Als Kind wohnte ich in einem Dorf. | id=de_pequeno | f=de pequeña
@@ -116,7 +116,7 @@ el colegio | die Schule | N | 24 | Iba al colegio a pie. | Ich ging zu Fuß zur 
 la escuela | die Schule | N | 24 | Mi escuela estaba cerca. | Meine Schule war in der Nähe. | mn=el colegio = Schule allgemein; la escuela = Grundschule oder Fachschule.
 el instituto | das Gymnasium | N | 24 | Estudié en el instituto de mi barrio. | Ich besuchte das Gymnasium in meinem Viertel. | mn=el instituto (Sekundarstufe) in Spanien. | ff=Nicht „Institut“: el instituto = weiterführende Schule (Gymnasium).
 la universidad | die Universität | N | 24 | Estudié en la universidad. | Ich studierte an der Universität.
-la carrera | das Studium, die Laufbahn | N | 24 | Hice la carrera de ingeniero. | Ich studierte Ingenieurwesen. | mn=hacer la carrera = studieren. | ff=Nicht „Karriere“: la carrera = Studium oder Rennen. Die Karriere heißt la trayectoria.
+la carrera | das Studium, die Laufbahn | N | 24 | Hice la carrera de ingeniería. | Ich studierte Ingenieurwesen. | mn=hacer la carrera = studieren. | ff=Nicht „Karriere“: la carrera = Studium oder Rennen. Die Karriere heißt la trayectoria.
 el título | der Abschluss, der Titel | N | 24 | Tengo el título de ingeniero. | Ich habe den Abschluss als Ingenieur.
 el recuerdo | die Erinnerung | N | 24 | Tengo buenos recuerdos. | Ich habe gute Erinnerungen. | mn=el recuerdo = Erinnerung; als Mitbringsel auch Souvenir.
 la vida | das Leben | N | 24 | Mi vida es muy tranquila. | Mein Leben ist sehr ruhig.

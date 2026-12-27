@@ -55,7 +55,7 @@
        "s": "El contrato se puede rescindir con dos meses de ___.",
        "o": [
         "preaviso",
-        "plazo"
+        "fianza"
        ],
        "a": 0,
        "code": "LEX",
@@ -135,7 +135,7 @@
       {
        "who": "👩 Agente inmobiliaria",
        "es": "No, no están incluidos. Y la renta se actualiza cada año.",
-       "de": "Nein, die zahlt man extra. Und die Miete wird jedes Jahr angepasst."
+       "de": "Nein, die sind nicht inbegriffen. Und die Miete wird jedes Jahr angepasst."
       },
       {
        "you": "choice",

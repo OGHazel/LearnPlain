@@ -55,12 +55,12 @@ lessons:
     | Futuro perfecto | bis zu einem Zeitpunkt erledigt | **Para junio habremos terminado** la obra. |
     | Futuro perfecto | Vermutung über Vergangenes (eben/heute) | No contesta: **habrá salido**. |
     | Condicional compuesto | was gewesen wäre (irreal) | Yo **habría votado** en contra. |
-    | Condicional compuesto | Vermutung über damals | **Habrían sido** las diez cuando llegó. |
+    | Condicional compuesto | Vermutung über damals | No contestó: ya **habría salido**. |
     | Condicional compuesto | Zukunft in der Vergangenheit | Dijo que para el lunes **habría terminado**. |
 
     **Vermutungs-Treppe:** jetzt → *estará en casa* · eben / heute → *habrá salido* · damals → *estaría / habría salido*.
 
-    > **Kontrast zum Deutschen:** „Er *wird* den Bus *verpasst haben*“ klingt im Deutschen umständlich, im Spanischen ist ***habrá perdido** el autobús* die normale Art zu vermuten. Und „ich *hätte* … *gestimmt*“ heißt ***habría votado*** – nicht *hubiera votado* im Hauptsatz (das hört man umgangssprachlich, gilt aber als weniger formell).
+    > **Kontrast zum Deutschen:** „Er *wird* den Bus *verpasst haben*“ klingt im Deutschen umständlich, im Spanischen ist ***habrá perdido** el autobús* die normale Art zu vermuten. Und „ich *hätte* … *gestimmt*“ heißt ***habría votado*** – gleichwertig ist ***hubiera votado***, auch im Hauptsatz.
   notice:
     text: La asamblea empieza a las siete. Para entonces el concejal ya habrá leído las objeciones de los vecinos.
       Yo habría preferido una votación online, pero en cualquier caso iré. ¿Dónde está Pepa? Habrá olvidado la hora.
@@ -172,13 +172,13 @@ lessons:
     a: 0
     code: TEM
     why: Vermutung jetzt → habrá.
-  - s: El concejal dijo que ___ más zonas verdes.
+  - s: El concejal prometió que al año siguiente ___ más zonas verdes.
     o:
     - habría
     - habrá
     a: 0
     code: TEM
-    why: dijo → Condicional.
+    why: prometió + Zukunft von damals → Condicional.
   - s: Es posible que la propuesta ya ___ aprobada.
     o:
     - haya sido

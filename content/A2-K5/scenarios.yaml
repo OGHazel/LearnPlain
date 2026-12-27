@@ -29,7 +29,7 @@ scenarios:
           - "Solo ida, por favor. | solo ida = nur hin. | LEX"
       - say: "Son cuarenta y cinco euros. El tren sale a las diez y cuarto. | Das macht 45 Euro. Der Zug fährt um Viertel nach zehn."
       - type: Frag, von welchem Gleis er abfährt.
-        acc: ["anden"]
+        acc: ["anden|via"]
         model: ¿De qué andén sale?
         hint: das Gleis = el andén
       - say: "Del andén tres. | Von Gleis drei."

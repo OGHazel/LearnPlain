@@ -34,6 +34,8 @@ export const CHAPTERS: Record<Chapter, { e: string; n: string }> = {
 };
 
 export type PlacementQuestion = { id: string; s: string; o: string[] };
+/** Nächste Frage der Einstufung; question null heißt fertig. */
+export type PlacementNext = { question: PlacementQuestion | null; lesson: number; lessons: number; number: number; per_lesson: number };
 export type PlacementMode = "quick" | "open";
 export type PlacementResult = { start: string | null; recognized: string[] };
 
@@ -84,6 +86,7 @@ export type LearnSessionData = { id: number; kind: Plan["kind"] | "scenario" | "
   scenario: { id: string; title: string; unit?: number; units?: number } | null; finished: boolean; lesson: LessonRef | null; chapters: Chapter[]; tasks: LearnTask[] };
 
 export type Feedback = { exact?: string; why?: string; hint?: string; rule?: string; accent?: boolean; near?: boolean; note?: string;
+  other?: boolean;  // anderes Wort mit derselben Bedeutung, exact ist das gesuchte
   ask_reason?: boolean; next?: string; answer?: number; checks?: { ok: boolean; label: string }[]; model?: string; codes?: string[];
   fb?: string; step_done?: boolean; next_step?: number | null;
   say?: string;  // vollständiger spanischer Satz nach der Antwort (Aufgabe 13)

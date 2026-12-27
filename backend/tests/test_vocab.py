@@ -11,7 +11,7 @@ from django.test import Client
 
 from apps.content.services import catalog
 from apps.learning.models import ErrorLog, LearnerProfile, ReviewState
-from apps.learning.services import clock
+from apps.learning.services import clock, tasks, vocab
 
 from .conftest import post
 from .test_lessons_content import CONTENT, TOOLS
@@ -153,3 +153,56 @@ def test_games_only_get_words_due_for_recognition(client, placed):
     due_word(placed, "hablar", "produce")
     assert reviews.due_ids(placed, "word") == ["mesa"]
     assert [w["id"] for w in client.get("/api/learning/due").json()] == ["mesa"]
+
+
+# ---------- Aufgabe 17: gleiche Bedeutung, Zusätze in Klammern, Artikel ----------
+
+
+def by_es(es):
+    return next(w["id"] for w in catalog.words().values() if w["es"] == es)
+
+
+def vtype(wid, text):
+    task = {"ch": "practice", "type": "vtype", "item": vocab.task_item(wid)}
+    return tasks.handle(task, {"text": text}, catalog.is_word_form)
+
+
+def test_words_never_show_the_internal_hint(db):
+    """„la cocina (cocina)“: Der Zusatz trennt nur gleich geschriebene Einträge, er gehört nicht auf den Schirm."""
+    assert not [w["es"] for w in catalog.words().values() if "(" in w["es"]]
+
+
+def test_word_with_the_same_meaning_counts(db):
+    r = vtype(by_es("mucho gusto"), "encantado")
+    assert r["ok"] is True and r["feedback"]["other"] is True and r["feedback"]["exact"] == "mucho gusto"
+    assert r["srs"][0][3] == 1  # gesucht war das andere Wort: etwas früher wieder zeigen, nicht zurücksetzen
+    assert vtype(by_es("contestar"), "responder")["ok"] is True
+    assert vtype(by_es("contestar"), "comer")["ok"] is False
+
+
+def test_same_meaning_never_reaches_the_client(db):
+    t = {"ch": "practice", "type": "vtype", "item": vocab.task_item(by_es("contestar"))}
+    assert "alt" not in tasks.public(t)["item"]
+
+
+def test_article_is_only_required_when_the_german_has_one(db):
+    assert vtype(by_es("el lunes"), "lunes")["ok"] is True
+    assert vtype(by_es("la mesa"), "mesa")["ok"] is False
+
+
+def test_no_second_right_option_in_vocab_choice(db):
+    """Ablenker dürfen keine weitere Bedeutung des gefragten Wortes sein."""
+    import random
+
+    for w in list(catalog.words().values())[:1500]:
+        it = vocab.mc_item(w["id"], [], random.Random(1))
+        assert not [o for k, o in enumerate(it["o"]) if k != it["a"] and o in w["de"]], w["id"]
+
+
+def test_tapped_word_shows_each_meaning_once(db):
+    """Review Aufgabe 17: Ohne Klammerzusatz sahen zwei Einträge gleich aus und erschienen doppelt."""
+    hits = catalog.lookup("fianza")
+    assert hits == [{"es": "la fianza", "de": ["die Kaution"]}]
+    for form in catalog._forms(catalog.version()):
+        seen = [(h["es"], tuple(h["de"])) for h in catalog.lookup(form)]
+        assert len(seen) == len(set(seen)), form

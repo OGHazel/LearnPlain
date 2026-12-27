@@ -26,6 +26,7 @@ export function FeedbackBox({ last, cont }: { last: AnswerResult | null; cont: (
     <div role="status" aria-live="polite">
       <div className={`fb ${cls}`}>
         {last.ok === true && <b>{f.near ? "Fast – kleiner Tippfehler. " : f.accent ? "Richtig – achte auf die Akzente. " : "¡Correcto! "}</b>}
+        {last.ok === true && f.other && f.exact && <>Passt auch. Gesucht war: <b>{f.exact}</b>. </>}
         {last.ok === true && (f.accent || f.near) && f.exact && <>Genau: <b>{f.exact}</b>. </>}
         {last.ok === false && last.done && f.exact && <>Richtig wäre: <b>{f.exact}</b>. </>}
         {f.hint && <span>{f.hint} </span>}

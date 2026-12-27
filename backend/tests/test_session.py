@@ -337,3 +337,40 @@ def test_answer_of_only_punctuation_is_422_not_500(client, placed):
     r = answer(client, s["id"], i, {"text": "¿?"})
     assert r.status_code == 422
     assert LearnSession.objects.get(id=s["id"]).pos == i  # kein Versuch verbraucht
+
+
+# ---------- Aufgabe 17: Antworten mischen ----------
+
+
+def test_right_answer_is_not_always_first(client, monkeypatch):
+    """In den Quelldaten steht die Lösung fast immer an erster Stelle; angezeigt wird gemischt."""
+    from apps.learning.services import session_builder
+
+    at = []
+    for L in catalog.lessons():
+        for x in L.get("choice", []) + L.get("mixed", []):
+            it = session_builder._t("practice", "choice", x)["item"]
+            assert sorted(it["o"]) == sorted(x["o"]) and it["o"][it["a"]] == x["o"][x["a"]]
+            if x.get("r"):
+                assert it["r"][it["ra"]] == x["r"][x["ra"]]
+            at.append(it["a"] == 0)
+        for q, src in zip(session_builder._t("apply", "read", L["read"])["item"]["q"], L["read"]["q"], strict=True):
+            assert q["o"][q["a"]] == src["o"][src["a"]]
+            at.append(q["a"] == 0)
+        n = session_builder._t("neu", "notice", L["notice"])["item"]["q"]
+        assert n["o"][n["a"]] == L["notice"]["q"]["o"][L["notice"]["q"]["a"]]
+    assert 0.3 < sum(at) / len(at) < 0.55
+
+
+def test_mixing_leaves_the_catalog_alone_and_changes_from_day_to_day(client, monkeypatch):
+    from datetime import date
+
+    from apps.learning.services import clock, session_builder
+
+    src = [x for L in catalog.lessons() for x in L.get("choice", [])]
+    before = [list(x["o"]) for x in src]
+    seen = set()
+    for d in range(1, 9):
+        monkeypatch.setattr(clock, "today", lambda d=d: date(2026, 3, d))
+        seen.add(tuple(session_builder._t("practice", "choice", src[0])["item"]["o"]))
+    assert len(seen) > 1 and [x["o"] for x in src] == before

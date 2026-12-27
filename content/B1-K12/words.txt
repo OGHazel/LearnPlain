@@ -35,7 +35,7 @@ agotado | ausverkauft, erschöpft | Adj | 29 | El modelo está agotado. | Das Mo
 hacer un pedido | bestellen | Ch | 29 | Hice un pedido ayer. | Ich bestellte gestern. | id=hacer_un_pedido
 no me lo des | gib es mir nicht | Ch | 29 | No me lo des así. | Gib es mir nicht so. | id=no_me_lo_des
 no se lo digas | sag es ihm nicht | Ch | 29 | No se lo digas a nadie. | Sag es niemandem. | id=no_se_lo_digas
-no lo hagas | tu es nicht | Ch | 29 | No lo hagas ahora. | Tu es nicht jetzt. | id=no_lo_hagas
+no lo hagas | tu es nicht | Ch | 29 | No lo hagas ahora. | Tu es jetzt nicht. | id=no_lo_hagas
 no hables | sprich nicht | Ch | 29 | No hables tan rápido. | Sprich nicht so schnell. | id=no_hables
 no vengas | komm nicht | Ch | 29 | No vengas tarde. | Komm nicht spät. | id=no_vengas
 no te vayas | geh nicht weg | Ch | 29 | No te vayas todavía. | Geh noch nicht weg. | id=no_te_vayas
@@ -170,7 +170,7 @@ el aniversario | der Jahrestag | N | 37 | Celebramos nuestro aniversario. | Wir 
 el brindis | der Trinkspruch | N | 37 | Hacemos un brindis. | Wir stoßen an.
 brindar | anstoßen | V | 37 | Brindamos por ti. | Wir stoßen auf dich an.
 el patrón | der Schutzpatron | N | 37 | Es la fiesta del patrón. | Es ist das Fest des Schutzpatrons. | f=la patrona
-el santo | der Heilige | N | 37 | Es el día del santo. | Es ist der Namenstag. | f=la santa
+el santo | der Heilige | N | 37 | Es el día de mi santo. | Es ist mein Namenstag. | f=la santa
 # ---- Umwelt im Alltag (38)
 el medio ambiente | die Umwelt | Ch | 38 | Hay que cuidar el medio ambiente. | Man muss die Umwelt schützen. | id=medio_ambiente
 el clima | das Klima | N | 38 | El clima de Valencia es suave. | Das Klima in Valencia ist mild.

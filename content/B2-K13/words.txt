@@ -37,7 +37,7 @@ demandar | verklagen | V | 41 | Voy a demandar al propietario. | Ich werde den E
 el juez | der Richter | N | 41 | El juez decide el caso. | Der Richter entscheidet den Fall. | f=la jueza | pl=los jueces
 el abogado | der Anwalt | N | 41 | Hablo con un abogado. | Ich spreche mit einem Anwalt. | f=la abogada
 el tribunal | das Gericht | N | 41 | El caso está en el tribunal. | Der Fall ist vor Gericht. | pl=los tribunales
-el juicio | die Verhandlung, das Urteil | N | 41 | El juicio es en mayo. | Die Verhandlung ist im Mai.
+el juicio | die Verhandlung ; der Prozess | N | 41 | El juicio es en mayo. | Die Verhandlung ist im Mai.
 la normativa | die Vorschriften | N | 41 | La normativa cambia. | Die Vorschriften ändern sich.
 el inventario | die Bestandsliste | N | 41 | Hacemos un inventario del piso. | Wir machen eine Bestandsliste der Wohnung.
 el desgaste | die Abnutzung | N | 41 | Es un desgaste normal. | Es ist normale Abnutzung.
@@ -111,7 +111,7 @@ el virus | das Virus | N | 45 | Es un virus. | Es ist ein Virus. | pl=los virus
 la bacteria | das Bakterium | N | 45 | Es una bacteria. | Es ist ein Bakterium.
 el antibiótico | das Antibiotikum | N | 45 | Tomo un antibiótico. | Ich nehme ein Antibiotikum.
 el analgésico | das Schmerzmittel | N | 45 | Tomo un analgésico. | Ich nehme ein Schmerzmittel.
-el antiinflamatorio | das Entzündungshemmende | N | 45 | El antiinflamatorio ayuda. | Das Entzündungshemmende hilft.
+el antiinflamatorio | der Entzündungshemmer | N | 45 | El antiinflamatorio ayuda. | Der Entzündungshemmer hilft.
 la fisioterapia | die Physiotherapie | N | 45 | Hago fisioterapia dos veces por semana. | Ich mache zweimal pro Woche Physiotherapie.
 el fisioterapeuta | der Physiotherapeut | N | 45 | El fisioterapeuta es muy bueno. | Der Physiotherapeut ist sehr gut. | f=la fisioterapeuta
 la rehabilitación | die Reha | N | 45 | La rehabilitación dura tres meses. | Die Reha dauert drei Monate.
@@ -226,7 +226,7 @@ girar (coche) | abbiegen | V | 51 | Giré a la izquierda. | Ich bog links ab. | 
 dar marcha atrás | rückwärtsfahren | Ch | 51 | Di marcha atrás y choqué. | Ich fuhr rückwärts und stieß an. | id=dar_marcha_atras
 la visibilidad | die Sicht | N | 51 | La visibilidad era mala. | Die Sicht war schlecht.
 la niebla | der Nebel | N | 51 | Había mucha niebla. | Es gab viel Nebel.
-resbalar | rutschen | V | 51 | El coche resbaló en la lluvia. | Das Auto rutschte im Regen.
+resbalar | rutschen | V | 51 | El coche resbaló por la lluvia. | Das Auto rutschte wegen des Regens.
 el hielo | das Eis (gefroren) | N | 51 | Hay hielo en la carretera. | Auf der Straße ist Eis.
 la nieve | der Schnee | N | 51 | Hay nieve en la montaña. | Auf dem Berg liegt Schnee.
 la distancia de seguridad | der Sicherheitsabstand | Ch | 51 | Respeta la distancia de seguridad. | Halte den Sicherheitsabstand ein. | id=distancia_de_seguridad
@@ -235,7 +235,7 @@ la imprudencia | die Unvorsichtigkeit | N | 51 | Fue una imprudencia. | Es war e
 el descuido | die Unachtsamkeit | N | 51 | Fue un descuido. | Es war ein Versehen.
 distraído | abgelenkt | Adj | 51 | Estaba distraído con el móvil. | Ich war mit dem Handy abgelenkt. | f=distraída
 la causa del accidente | die Unfallursache | Ch | 51 | La causa del accidente fue la lluvia. | Die Unfallursache war der Regen. | id=causa_del_accidente
-si hubiera frenado | wenn ich gebremst hätte | Ch | 51 | Si hubiera frenado, no habría chocado. | Wäre ich gebremst, wäre ich nicht gestoßen. | id=si_hubiera_frenado
+si hubiera frenado | wenn ich gebremst hätte | Ch | 51 | Si hubiera frenado, no habría chocado. | Hätte ich gebremst, hätte es nicht gekracht. | id=si_hubiera_frenado
 tuviera cuidado | vorsichtig wäre | Ch | 51 | Si tuviera cuidado, no chocaría. | Wenn ich vorsichtig wäre, würde ich nicht stoßen. | id=si_tuviera_cuidado
 # ---- Allgemeinwortschatz B2: Verben
 abandonar | verlassen, aufgeben | V | 41 | Abandono el proyecto. | Ich gebe das Projekt auf.
@@ -414,7 +414,7 @@ evidentemente | offensichtlich | Adv | 41 | Evidentemente, hay un problema. | Of
 básicamente | im Grunde | Adv | 41 | Básicamente, es lo mismo. | Im Grunde ist es dasselbe.
 incluso | sogar | Adv | 41 | Incluso el portero lo sabe. | Sogar der Hausmeister weiß es.
 no obstante | dennoch | Ch | 41 | No obstante, voy a firmar. | Dennoch werde ich unterschreiben. | id=no_obstante
-ahora bien | nun | Ch | 41 | Ahora bien, hay un problema. | Nun, es gibt ein Problem. | id=ahora_bien
+ahora bien | allerdings | Ch | 41 | Ahora bien, hay un problema. | Allerdings gibt es ein Problem. | id=ahora_bien
 por tanto | folglich | Ch | 41 | Por tanto, no pago. | Folglich zahle ich nicht. | id=por_tanto
 de hecho | tatsächlich | Ch | 41 | De hecho, no lo sabía. | Tatsächlich wusste ich es nicht. | id=de_hecho
 en efecto | in der Tat | Ch | 41 | En efecto, es así. | In der Tat ist es so. | id=en_efecto

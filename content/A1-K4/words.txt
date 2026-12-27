@@ -63,7 +63,7 @@ la camisa | das Hemd | N | 9 | La camisa es blanca. | Das Hemd ist weiß.
 el pantalón | die Hose | N | 9 | El pantalón es muy largo. | Die Hose ist sehr lang. | pl=los pantalones | mn=Meist Plural: los pantalones.
 la falda | der Rock | N | 9 | La falda es corta. | Der Rock ist kurz.
 el vestido | das Kleid | N | 9 | El vestido es muy bonito. | Das Kleid ist sehr schön. | e=👗
-la chaqueta | die Jacke | N | 9 | La chaqueta es verde. | Die Jacke ist grün. | mn=la chaqueta ist die Jacke, nicht „Jacket“-Sakko.
+la chaqueta | die Jacke | N | 9 | La chaqueta es verde. | Die Jacke ist grün. | mn=la chaqueta ist die Jacke, auch die Anzugjacke (das Sakko).
 el abrigo | der Mantel | N | 9 | El abrigo es caro. | Der Mantel ist teuer.
 el jersey | der Pullover | N | 9 | Un jersey gris, por favor. | Einen grauen Pullover, bitte. | pl=los jerséis
 las zapatillas | die Turnschuhe | N | 9 | Quiero unas zapatillas negras. | Ich möchte schwarze Turnschuhe. | g=f | na | id=zapatillas | e=👟

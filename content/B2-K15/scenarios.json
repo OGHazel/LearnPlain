@@ -45,7 +45,7 @@
        "s": "Votaré a favor ___ se haga una zona verde.",
        "o": [
         "siempre que",
-        "aunque"
+        "a pesar de"
        ],
        "a": 0,
        "code": "KON",
@@ -156,7 +156,7 @@
       {
        "who": "👨 Presidente de la comunidad",
        "es": "Pero la obra es necesaria.",
-       "de": "Aber die Baustelle ist notwendig."
+       "de": "Aber die Bauarbeiten sind notwendig."
       },
       {
        "you": "type",
@@ -1144,14 +1144,14 @@
      "title": "Sprachmittel",
      "choice": [
       {
-       "s": "Entiendo que ___ enfadada, pero escúchalo.",
+       "s": "Es normal que ___ enfadada, pero escúchalo.",
        "o": [
         "estás",
         "estés"
        ],
        "a": 1,
        "code": "MOD",
-       "why": "entiendo que (Verständnis) + Subjuntivo."
+       "why": "es normal que + Subjuntivo."
       },
       {
        "s": "Pablo dice que no ___ hacerte daño.",

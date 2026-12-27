@@ -390,8 +390,8 @@
      "q": "Welche Form passt?",
      "o": [
       "tenía",
-      "tiene",
-      "tuviera"
+      "tuviera",
+      "tuvo"
      ],
      "a": 0,
      "code": "TEM",
@@ -448,7 +448,7 @@
    ],
    "type": [
     {
-     "s": "«Estoy cansado.» → Dijo que ___ cansado.",
+     "s": "«Estoy cansado.» → Dijo que aquel día ___ cansado.",
      "h": "estar",
      "a": [
       "estaba"
@@ -645,7 +645,7 @@
     {
      "vars": [
       [
-       "«Estoy bien.» → Dijo que ___ bien.",
+       "«Estoy bien.» → Dijo que entonces ___ bien.",
        "estaba"
       ],
       [
@@ -657,7 +657,7 @@
        "había"
       ],
       [
-       "«Ven.» → Me pidió que ___.",
+       "«Vete.» → Me pidió que me ___.",
        "fuera"
       ]
      ],
@@ -669,7 +669,7 @@
      "«Es tarde.» → Dijo que ___ tarde.",
      [
       "era",
-      "es"
+      "sea"
      ],
      0
     ],
@@ -677,7 +677,7 @@
      "«Lo haré.» → Dijo que lo ___.",
      [
       "haría",
-      "hará"
+      "hiciera"
      ],
      0
     ],
@@ -1227,14 +1227,14 @@
      "why": "Einräumung + Nomen → a pesar de."
     },
     {
-     "s": "Dijo que ___ la carta el lunes.",
+     "s": "Prometió que ___ la carta al día siguiente.",
      "o": [
       "enviaría",
       "enviará"
      ],
      "a": 0,
      "code": "TEM",
-     "why": "dijo → Condicional."
+     "why": "prometió + Zukunft von damals → Condicional."
     }
    ],
    "read": {

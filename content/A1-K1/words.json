@@ -361,7 +361,8 @@
   "id": "encantado",
   "es": "encantado",
   "de": [
-   "freut mich"
+   "freut mich",
+   "sehr erfreut"
   ],
   "wt": "Chunk",
   "f": "encantada",
@@ -384,7 +385,8 @@
   "id": "mucho_gusto",
   "es": "mucho gusto",
   "de": [
-   "sehr erfreut"
+   "sehr erfreut",
+   "freut mich"
   ],
   "wt": "Chunk",
   "lvl": "A1",

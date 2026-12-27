@@ -1775,8 +1775,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "La mesa es corta.",
-   "Der Tisch ist kurz."
+   "La cama es corta.",
+   "Das Bett ist kurz."
   ]
  },
  {
@@ -2026,8 +2026,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "¿Cuánto tiempo vives aquí?",
-   "Wie lange wohnst du hier?"
+   "¿Cuánto tiempo llevas aquí?",
+   "Wie lange bist du schon hier?"
   ]
  },
  {

@@ -812,7 +812,7 @@
        "you": "type",
        "q": "Sag, dass sie sehr gut ist.",
        "acc": [
-        "(?<!\\w)(?:buena)(?!\\w)"
+        "(?<!\\w)(?:buen[ao]|ric[ao]|delicios[ao])(?!\\w)"
        ],
        "model": "¡Está muy buena!",
        "hint": "lecker = buena (mit estar)"

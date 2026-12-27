@@ -44,11 +44,11 @@
   {
    "id": "B2-K13-P05",
    "scen": 41,
-   "es": "Aunque el precio fuera alto, el piso me gustaba mucho.",
-   "de": "Auch wenn der Preis hoch war, gefiel mir die Wohnung sehr.",
+   "es": "Aunque el precio fuera más alto, alquilaría el piso.",
+   "de": "Selbst wenn der Preis höher wäre, würde ich die Wohnung mieten.",
    "traps": [
-    "era",
-    "es"
+    "ser",
+    "siendo"
    ]
   },
   {

@@ -8,7 +8,7 @@ scenarios:
       choice:
         - "Si me ___ la renta, firmaría hoy mismo. | rebajaran / rebajan | 0 | MOD | irrealer Fall: si + Imperfecto de subjuntivo, dann Condicional."
         - "Le pedí que ___ la cláusula. | cambiara / cambia | 0 | MOD | pedir que in der Vergangenheit → Imperfecto de subjuntivo."
-        - "El contrato se puede rescindir con dos meses de ___. | preaviso / plazo | 0 | LEX | el preaviso = die Kündigungsfrist."
+        - "El contrato se puede rescindir con dos meses de ___. | preaviso / fianza | 0 | LEX | el preaviso = die Kündigungsfrist."
         - "Aceptaría la subida ___ incluyeran los suministros. | siempre que / siempre | 0 | KON | siempre que + Subjuntivo = sofern."
       type:
         - "Quería que el arrendador ___ la prórroga. (aceptar) | aceptar, Imperf. Subj. | aceptara / aceptase | MOD | aceptar → aceptara"
@@ -21,7 +21,7 @@ scenarios:
         acc: ["suministros", "inclu\\w*"]
         model: ¿Los suministros están incluidos?
         hint: inbegriffen = incluido
-      - say: "No, no están incluidos. Y la renta se actualiza cada año. | Nein, die zahlt man extra. Und die Miete wird jedes Jahr angepasst."
+      - say: "No, no están incluidos. Y la renta se actualiza cada año. | Nein, die sind nicht inbegriffen. Und die Miete wird jedes Jahr angepasst."
       - choice: Sag, dass du unterschreiben würdest, wenn sie die Miete senken würden.
         o:
           - "+Si rebajaran la renta, firmaría el contrato."

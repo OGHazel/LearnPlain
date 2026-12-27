@@ -4,7 +4,8 @@
    "s": "___ problema es grande.",
    "o": [
     "El",
-    "La"
+    "La",
+    "Las"
    ],
    "a": 0,
    "code": "GEN",
@@ -15,7 +16,8 @@
    "s": "Hay ___ mano en la mesa.",
    "o": [
     "un",
-    "una"
+    "una",
+    "unos"
    ],
    "a": 1,
    "code": "GEN",
@@ -26,7 +28,8 @@
    "s": "___ ciudad es bonita.",
    "o": [
     "El",
-    "La"
+    "La",
+    "Los"
    ],
    "a": 1,
    "code": "GEN",
@@ -37,7 +40,8 @@
    "s": "Las casas son ___.",
    "o": [
     "blancos",
-    "blancas"
+    "blancas",
+    "blanco"
    ],
    "a": 1,
    "code": "KON",
@@ -48,7 +52,8 @@
    "s": "Los coches ___ son caros.",
    "o": [
     "rojos",
-    "rojas"
+    "rojas",
+    "rojo"
    ],
    "a": 0,
    "code": "KON",
@@ -59,7 +64,8 @@
    "s": "Las mesas son ___.",
    "o": [
     "grandes",
-    "grandas"
+    "grandas",
+    "grande"
    ],
    "a": 0,
    "code": "KON",
@@ -70,7 +76,8 @@
    "s": "___ las tres y media.",
    "o": [
     "Son",
-    "Es"
+    "Es",
+    "Están"
    ],
    "a": 0,
    "code": "PER",
@@ -81,7 +88,8 @@
    "s": "Quedamos ___ las ocho.",
    "o": [
     "a",
-    "en"
+    "en",
+    "de"
    ],
    "a": 0,
    "code": "PRE",
@@ -92,7 +100,8 @@
    "s": "Son las cuatro menos cuarto. → ?",
    "o": [
     "3:45",
-    "4:15"
+    "4:15",
+    "4:45"
    ],
    "a": 0,
    "code": "LEX",
@@ -103,7 +112,8 @@
    "s": "(nosotros) ___ en Berlín.",
    "o": [
     "trabajamos",
-    "trabajan"
+    "trabajan",
+    "trabajáis"
    ],
    "a": 0,
    "code": "PER",
@@ -114,7 +124,8 @@
    "s": "(tú) ___ mucho.",
    "o": [
     "hablas",
-    "habla"
+    "habla",
+    "hablo"
    ],
    "a": 0,
    "code": "PER",
@@ -125,7 +136,8 @@
    "s": "(ellos) ___ alemán.",
    "o": [
     "estudian",
-    "estudias"
+    "estudias",
+    "estudia"
    ],
    "a": 0,
    "code": "PER",
@@ -136,7 +148,8 @@
    "s": "(ellos) ___ en Madrid.",
    "o": [
     "viven",
-    "vivan"
+    "vivan",
+    "vive"
    ],
    "a": 0,
    "code": "PER",
@@ -147,7 +160,8 @@
    "s": "(yo) ___ agua.",
    "o": [
     "bebo",
-    "bebe"
+    "bebe",
+    "beben"
    ],
    "a": 0,
    "code": "PER",
@@ -155,10 +169,11 @@
    "id": "L04-2"
   },
   {
-   "s": "(nosotros) ___ a las dos.",
+   "s": "Todos los días ___ a las dos. (nosotros)",
    "o": [
     "comemos",
-    "comimos"
+    "comimos",
+    "comen"
    ],
    "a": 0,
    "code": "TEM",
@@ -169,7 +184,8 @@
    "s": "La sopa ___ fría.",
    "o": [
     "es",
-    "está"
+    "está",
+    "son"
    ],
    "a": 1,
    "code": "SE",
@@ -180,7 +196,8 @@
    "s": "(yo) ___ de Berlín.",
    "o": [
     "Soy",
-    "Estoy"
+    "Estoy",
+    "Es"
    ],
    "a": 0,
    "code": "SE",
@@ -191,7 +208,8 @@
    "s": "Ana ___ en casa.",
    "o": [
     "es",
-    "está"
+    "está",
+    "están"
    ],
    "a": 1,
    "code": "SE",
@@ -202,7 +220,8 @@
    "s": "___ vives? – En Hamburgo.",
    "o": [
     "¿Dónde",
-    "¿Cuándo"
+    "¿Cuándo",
+    "¿Qué"
    ],
    "a": 0,
    "code": "LEX",
@@ -213,7 +232,8 @@
    "s": "___ estás? – Bien, gracias.",
    "o": [
     "¿Cómo",
-    "¿Quién"
+    "¿Quién",
+    "¿Cuál"
    ],
    "a": 0,
    "code": "LEX",
@@ -224,7 +244,8 @@
    "s": "(yo) ___ trabajo hoy.",
    "o": [
     "No",
-    "Ni"
+    "Ni",
+    "Nada"
    ],
    "a": 0,
    "code": "ORD",
@@ -235,7 +256,8 @@
    "s": "Me ___ los perros.",
    "o": [
     "gusta",
-    "gustan"
+    "gustan",
+    "gusto"
    ],
    "a": 1,
    "code": "PER",
@@ -246,7 +268,8 @@
    "s": "¿Te ___ bailar?",
    "o": [
     "gusta",
-    "gustas"
+    "gustas",
+    "gustan"
    ],
    "a": 0,
    "code": "PER",
@@ -257,7 +280,8 @@
    "s": "Nos ___ los museos.",
    "o": [
     "gusta",
-    "gustan"
+    "gustan",
+    "gustamos"
    ],
    "a": 1,
    "code": "PER",
@@ -268,7 +292,8 @@
    "s": "Hoy ___ comprado pan. (yo)",
    "o": [
     "he",
-    "ha"
+    "ha",
+    "has"
    ],
    "a": 0,
    "code": "PER",
@@ -279,7 +304,8 @@
    "s": "¿Ya ___ comido? (tú)",
    "o": [
     "has",
-    "he"
+    "he",
+    "ha"
    ],
    "a": 0,
    "code": "PER",
@@ -290,7 +316,8 @@
    "s": "Esta mañana hemos ___ fruta.",
    "o": [
     "comprado",
-    "compramos"
+    "compramos",
+    "comprar"
    ],
    "a": 0,
    "code": "TEM",
@@ -301,7 +328,8 @@
    "s": "Ayer ___ al cine. (yo)",
    "o": [
     "fui",
-    "he ido"
+    "he ido",
+    "voy"
    ],
    "a": 0,
    "code": "TEM",
@@ -312,7 +340,8 @@
    "s": "Mi hermana ___ el partido.",
    "o": [
     "ganó",
-    "gano"
+    "gano",
+    "ganar"
    ],
    "a": 0,
    "code": "ORT",
@@ -323,7 +352,8 @@
    "s": "¿Qué ___ anoche? (tú)",
    "o": [
     "hiciste",
-    "hizo"
+    "hizo",
+    "haces"
    ],
    "a": 0,
    "code": "PER",
@@ -334,7 +364,8 @@
    "s": "Esta semana ___ mucho.",
    "o": [
     "he trabajado",
-    "trabajé"
+    "trabajé",
+    "trabajado"
    ],
    "a": 0,
    "code": "TEM",
@@ -345,7 +376,8 @@
    "s": "El año pasado ___ a Italia.",
    "o": [
     "viajé",
-    "he viajado"
+    "he viajado",
+    "viajado"
    ],
    "a": 0,
    "code": "TEM",
@@ -356,7 +388,8 @@
    "s": "¿___ alguna vez en Cuba?",
    "o": [
     "Has estado",
-    "Estuviste"
+    "Estuviste",
+    "Estado"
    ],
    "a": 0,
    "code": "TEM",
@@ -364,10 +397,11 @@
    "id": "L10-3"
   },
   {
-   "s": "De pequeño ___ en un pueblo. (yo)",
+   "s": "De pequeño siempre ___ en la calle. (yo)",
    "o": [
-    "vivía",
-    "viví"
+    "jugaba",
+    "jugué",
+    "jugar"
    ],
    "a": 0,
    "code": "TEM",
@@ -378,7 +412,8 @@
    "s": "Cuando ___ niña, me gustaba bailar. (yo)",
    "o": [
     "era",
-    "fui"
+    "fui",
+    "ser"
    ],
    "a": 0,
    "code": "TEM",
@@ -389,7 +424,8 @@
    "s": "Todos los días ___ al colegio. (nosotros)",
    "o": [
     "íbamos",
-    "fuimos"
+    "fuimos",
+    "iban"
    ],
    "a": 0,
    "code": "TEM",
@@ -400,7 +436,8 @@
    "s": "___ la cebolla. (tú, cortar)",
    "o": [
     "Corta",
-    "Corte"
+    "Corte",
+    "Cortar"
    ],
    "a": 0,
    "code": "PER",
@@ -411,7 +448,8 @@
    "s": "(usted) ___ aquí, por favor.",
    "o": [
     "siéntese",
-    "siéntate"
+    "siéntate",
+    "sentarse"
    ],
    "a": 0,
    "code": "REG",
@@ -422,7 +460,8 @@
    "s": "___ la mesa. (tú, poner)",
    "o": [
     "Pon",
-    "Pone"
+    "Pone",
+    "Poner"
    ],
    "a": 0,
    "code": "PER",
@@ -433,7 +472,8 @@
    "s": "Ahora mismo ___ cocinando.",
    "o": [
     "estoy",
-    "voy"
+    "voy",
+    "soy"
    ],
    "a": 0,
    "code": "TEM",
@@ -444,7 +484,8 @@
    "s": "Acabo ___ llegar a casa.",
    "o": [
     "de",
-    "a"
+    "a",
+    "por"
    ],
    "a": 0,
    "code": "PRE",
@@ -455,7 +496,8 @@
    "s": "Mañana ___ a llamar a mi madre. (yo)",
    "o": [
     "voy",
-    "acabo"
+    "acabo",
+    "estoy"
    ],
    "a": 0,
    "code": "TEM",
@@ -466,7 +508,8 @@
    "s": "Este piso es más grande ___ el otro.",
    "o": [
     "que",
-    "como"
+    "como",
+    "de"
    ],
    "a": 0,
    "code": "LEX",
@@ -477,7 +520,8 @@
    "s": "El alquiler cuesta más ___ 600 €.",
    "o": [
     "de",
-    "que"
+    "que",
+    "como"
    ],
    "a": 0,
    "code": "PRE",
@@ -488,7 +532,8 @@
    "s": "Es el ___ restaurante de la ciudad. (gut)",
    "o": [
     "mejor",
-    "más bueno"
+    "más bueno",
+    "bien"
    ],
    "a": 0,
    "code": "LEX",
@@ -499,7 +544,8 @@
    "s": "¿El paquete? ___ envío mañana.",
    "o": [
     "Lo",
-    "Le"
+    "Le",
+    "La"
    ],
    "a": 0,
    "code": "PRO",
@@ -510,7 +556,8 @@
    "s": "Le doy el libro → ___ doy.",
    "o": [
     "Se lo",
-    "Le lo"
+    "Le lo",
+    "Lo se"
    ],
    "a": 0,
    "code": "PRO",
@@ -521,7 +568,8 @@
    "s": "A mis padres ___ escribo una carta.",
    "o": [
     "les",
-    "los"
+    "los",
+    "las"
    ],
    "a": 0,
    "code": "PRO",
@@ -532,7 +580,8 @@
    "s": "El móvil ___ compré es lento.",
    "o": [
     "que",
-    "donde"
+    "donde",
+    "cual"
    ],
    "a": 0,
    "code": "LEX",
@@ -543,7 +592,8 @@
    "s": "La tienda ___ trabajo está cerca.",
    "o": [
     "donde",
-    "que"
+    "que",
+    "cual"
    ],
    "a": 0,
    "code": "LEX",
@@ -554,7 +604,8 @@
    "s": "No entiendo ___ dices.",
    "o": [
     "lo que",
-    "que"
+    "que",
+    "el que"
    ],
    "a": 0,
    "code": "LEX",
@@ -565,7 +616,8 @@
    "s": "Mañana ___ temprano. (yo, salir)",
    "o": [
     "saldré",
-    "saliré"
+    "saliré",
+    "salgaré"
    ],
    "a": 0,
    "code": "PER",
@@ -576,7 +628,8 @@
    "s": "¿___ ayudarme, por favor? (höflich)",
    "o": [
     "Podría",
-    "Podré"
+    "Podré",
+    "Poder"
    ],
    "a": 0,
    "code": "REG",
@@ -587,7 +640,8 @@
    "s": "El técnico ___ el lunes. (venir)",
    "o": [
     "vendrá",
-    "venirá"
+    "venirá",
+    "veniré"
    ],
    "a": 0,
    "code": "PER",
@@ -598,7 +652,8 @@
    "s": "Cuando llegué, el avión ya ___ salido.",
    "o": [
     "había",
-    "ha"
+    "ha",
+    "han"
    ],
    "a": 0,
    "code": "TEM",
@@ -609,7 +664,8 @@
    "s": "Nunca ___ estado en un hospital. (yo)",
    "o": [
     "había",
-    "habían"
+    "habían",
+    "habías"
    ],
    "a": 0,
    "code": "PER",
@@ -620,7 +676,8 @@
    "s": "Ya habíamos ___ la denuncia. (hacer)",
    "o": [
     "hecho",
-    "hacido"
+    "hacido",
+    "hacer"
    ],
    "a": 0,
    "code": "PER",
@@ -631,7 +688,8 @@
    "s": "Quiero que ___ a la reunión. (tú, venir)",
    "o": [
     "vengas",
-    "vienes"
+    "vienes",
+    "vendrás"
    ],
    "a": 0,
    "code": "TEM",
@@ -642,7 +700,8 @@
    "s": "Espero que ___ suerte. (tú)",
    "o": [
     "tengas",
-    "tienes"
+    "tienes",
+    "tener"
    ],
    "a": 0,
    "code": "TEM",
@@ -653,7 +712,8 @@
    "s": "Es importante que ___ puntuales. (nosotros)",
    "o": [
     "seamos",
-    "somos"
+    "somos",
+    "estamos"
    ],
    "a": 0,
    "code": "TEM",
@@ -664,7 +724,8 @@
    "s": "Cuando ___ a casa, te llamo. (yo, Zukunft)",
    "o": [
     "llegue",
-    "llegaré"
+    "llegaré",
+    "llegaba"
    ],
    "a": 0,
    "code": "TEM",
@@ -675,7 +736,8 @@
    "s": "No creo que ___ una buena idea.",
    "o": [
     "sea",
-    "es"
+    "es",
+    "ser"
    ],
    "a": 0,
    "code": "TEM",
@@ -686,7 +748,8 @@
    "s": "Creo que ___ razón. (tú)",
    "o": [
     "tienes",
-    "tengas"
+    "tengas",
+    "tener"
    ],
    "a": 0,
    "code": "TEM",
@@ -697,7 +760,8 @@
    "s": "¡No ___ la etiqueta! (tú, tirar)",
    "o": [
     "tires",
-    "tiras"
+    "tiras",
+    "tira"
    ],
    "a": 0,
    "code": "PER",
@@ -708,7 +772,8 @@
    "s": "No ___ preocupes.",
    "o": [
     "te",
-    "tú"
+    "tú",
+    "se"
    ],
    "a": 0,
    "code": "PRO",
@@ -719,7 +784,8 @@
    "s": "¿El pedido? No ___ pagues todavía.",
    "o": [
     "lo",
-    "le"
+    "le",
+    "se"
    ],
    "a": 0,
    "code": "PRO",
@@ -730,7 +796,8 @@
    "s": "Doy el libro a Ana → ___ doy.",
    "o": [
     "Se lo",
-    "Le lo"
+    "Le lo",
+    "Lo le"
    ],
    "a": 0,
    "code": "PRO",
@@ -741,7 +808,8 @@
    "s": "¿Me ___ explicas? (es)",
    "o": [
     "lo",
-    "le"
+    "le",
+    "se"
    ],
    "a": 0,
    "code": "PRO",
@@ -752,7 +820,8 @@
    "s": "Voy a ___. (decir, ihm es)",
    "o": [
     "decírselo",
-    "decirlelo"
+    "decirlelo",
+    "decirlele"
    ],
    "a": 0,
    "code": "PRO",
@@ -763,7 +832,8 @@
    "s": "«Estoy cansado.» → Dice que ___ cansado.",
    "o": [
     "está",
-    "estoy"
+    "estoy",
+    "estar"
    ],
    "a": 0,
    "code": "PER",
@@ -774,7 +844,8 @@
    "s": "«¿Hay descuento?» → Pregunta ___ hay descuento.",
    "o": [
     "si",
-    "que"
+    "que",
+    "cuál"
    ],
    "a": 0,
    "code": "LEX",
@@ -785,7 +856,8 @@
    "s": "«Ven.» → Te pide que ___.",
    "o": [
     "vengas",
-    "vienes"
+    "vienes",
+    "vendrás"
    ],
    "a": 0,
    "code": "TEM",
@@ -796,7 +868,8 @@
    "s": "___ una parte, es cómodo; por otra, contamina.",
    "o": [
     "Por",
-    "En"
+    "En",
+    "De"
    ],
    "a": 0,
    "code": "LEX",
@@ -807,7 +880,8 @@
    "s": "En ___, prefiero la bici.",
    "o": [
     "conclusión",
-    "parte"
+    "parte",
+    "lado"
    ],
    "a": 0,
    "code": "LEX",
@@ -818,7 +892,8 @@
    "s": "Uso la bici ___ es más sano.",
    "o": [
     "porque",
-    "aunque"
+    "aunque",
+    "por"
    ],
    "a": 0,
    "code": "LEX",
@@ -829,7 +904,8 @@
    "s": "Quería que ___ el contrato. (tú)",
    "o": [
     "firmaras",
-    "firmes"
+    "firmes",
+    "firmar"
    ],
    "a": 0,
    "code": "TEM",
@@ -840,7 +916,8 @@
    "s": "Me pidió que ___ paciencia.",
    "o": [
     "tuviera",
-    "tenga"
+    "tenía",
+    "tendrá"
    ],
    "a": 0,
    "code": "TEM",
@@ -851,7 +928,8 @@
    "s": "___ una cita, por favor. (höflich)",
    "o": [
     "Quisiera",
-    "Quiera"
+    "Quiera",
+    "Querer"
    ],
    "a": 0,
    "code": "REG",
@@ -862,7 +940,8 @@
    "s": "Me alegro de que ___ venido.",
    "o": [
     "hayas",
-    "has"
+    "has",
+    "habrás"
    ],
    "a": 0,
    "code": "TEM",
@@ -873,7 +952,8 @@
    "s": "¡Ojalá ___ ido antes al médico!",
    "o": [
     "hubiera",
-    "haya"
+    "haya",
+    "habría"
    ],
    "a": 0,
    "code": "TEM",
@@ -884,7 +964,8 @@
    "s": "No creo que el perito ___ visto el coche.",
    "o": [
     "haya",
-    "ha"
+    "ha",
+    "habrá"
    ],
    "a": 0,
    "code": "TEM",
@@ -895,7 +976,8 @@
    "s": "Si ___ más dinero, compraría la casa.",
    "o": [
     "tuviera",
-    "tendría"
+    "tendría",
+    "tendré"
    ],
    "a": 0,
    "code": "TEM",
@@ -906,7 +988,8 @@
    "s": "Si lo hubiera sabido, no lo ___ firmado.",
    "o": [
     "habría",
-    "había"
+    "había",
+    "habré"
    ],
    "a": 0,
    "code": "TEM",
@@ -917,7 +1000,8 @@
    "s": "Si ___ mañana, me quedo en casa.",
    "o": [
     "llueve",
-    "lloverá"
+    "lloverá",
+    "llueva"
    ],
    "a": 0,
    "code": "TEM",
@@ -925,10 +1009,11 @@
    "id": "L27-3"
   },
   {
-   "s": "«Estoy cansado.» → Dijo que ___ cansado.",
+   "s": "«Estoy cansado.» → Dijo que aquel día ___ cansado.",
    "o": [
     "estaba",
-    "está"
+    "está",
+    "estar"
    ],
    "a": 0,
    "code": "TEM",
@@ -939,7 +1024,8 @@
    "s": "«Lo haré.» → Dijo que lo ___.",
    "o": [
     "haría",
-    "hará"
+    "hiciera",
+    "hacer"
    ],
    "a": 0,
    "code": "TEM",
@@ -950,7 +1036,8 @@
    "s": "«Ven.» → Me pidió que ___.",
    "o": [
     "fuera",
-    "vaya"
+    "voy",
+    "iba"
    ],
    "a": 0,
    "code": "TEM",
@@ -961,7 +1048,8 @@
    "s": "No he recibido respuesta; ___, vuelvo a escribir.",
    "o": [
     "por lo tanto",
-    "sin embargo"
+    "sin embargo",
+    "a pesar de"
    ],
    "a": 0,
    "code": "LEX",
@@ -972,7 +1060,8 @@
    "s": "Le agradecería que me ___ pronto.",
    "o": [
     "contestara",
-    "contesta"
+    "contesta",
+    "contestar"
    ],
    "a": 0,
    "code": "TEM",
@@ -983,7 +1072,8 @@
    "s": "Me dirijo a usted ___ solicitar información.",
    "o": [
     "para",
-    "por"
+    "por",
+    "de"
    ],
    "a": 0,
    "code": "PP",
@@ -991,10 +1081,11 @@
    "id": "L29-3"
   },
   {
-   "s": "Para el lunes ___ terminado. (yo)",
+   "s": "Mañana a las ocho ya ___ terminado. (yo)",
    "o": [
     "habré",
-    "había"
+    "había",
+    "haya"
    ],
    "a": 0,
    "code": "TEM",
@@ -1005,7 +1096,8 @@
    "s": "Yo, en tu lugar, ___ votado en contra.",
    "o": [
     "habría",
-    "habré"
+    "habré",
+    "haya"
    ],
    "a": 0,
    "code": "TEM",
@@ -1016,7 +1108,8 @@
    "s": "No contesta: ___ salido. (Vermutung)",
    "o": [
     "habrá",
-    "había"
+    "había",
+    "haya"
    ],
    "a": 0,
    "code": "TEM",
@@ -1027,7 +1120,8 @@
    "s": "La ley ___ aprobada ayer.",
    "o": [
     "fue",
-    "estuvo"
+    "estuvo",
+    "ha"
    ],
    "a": 0,
    "code": "SE",
@@ -1038,7 +1132,8 @@
    "s": "Se ___ pisos en esta calle.",
    "o": [
     "venden",
-    "vende"
+    "vende",
+    "vender"
    ],
    "a": 0,
    "code": "PER",
@@ -1049,7 +1144,8 @@
    "s": "Aquí se ___ español.",
    "o": [
     "habla",
-    "hablan"
+    "hablan",
+    "hablar"
    ],
    "a": 0,
    "code": "PER",
@@ -1060,7 +1156,8 @@
    "s": "Buscamos a alguien que ___ alemán.",
    "o": [
     "hable",
-    "habla"
+    "habla",
+    "hablar"
    ],
    "a": 0,
    "code": "TEM",
@@ -1071,7 +1168,8 @@
    "s": "Aunque ___ caro, lo compraré. (selbst wenn)",
    "o": [
     "sea",
-    "es"
+    "es",
+    "ser"
    ],
    "a": 0,
    "code": "TEM",
@@ -1082,7 +1180,8 @@
    "s": "El hecho de que no ___ me preocupa.",
    "o": [
     "conteste",
-    "contesta"
+    "contestar",
+    "contestando"
    ],
    "a": 0,
    "code": "TEM",
@@ -1093,7 +1192,8 @@
    "s": "Las ventas subieron, ___ cual supera el objetivo.",
    "o": [
     "lo",
-    "la"
+    "la",
+    "el"
    ],
    "a": 0,
    "code": "PRO",
@@ -1104,7 +1204,8 @@
    "s": "En primer ___, presentaré los datos.",
    "o": [
     "lugar",
-    "parte"
+    "parte",
+    "vez"
    ],
    "a": 0,
    "code": "LEX",
@@ -1115,7 +1216,8 @@
    "s": "No solo crecimos, ___ también ahorramos.",
    "o": [
     "sino",
-    "pero"
+    "pero",
+    "sin"
    ],
    "a": 0,
    "code": "LEX",
@@ -1126,7 +1228,8 @@
    "s": "revisar → la ___",
    "o": [
     "revisión",
-    "revisura"
+    "revisura",
+    "revisamiento"
    ],
    "a": 0,
    "code": "LEX",
@@ -1137,7 +1240,8 @@
    "s": "___ la presentación de la solicitud… (nach)",
    "o": [
     "Tras",
-    "Ante"
+    "Ante",
+    "Entre"
    ],
    "a": 0,
    "code": "PRE",
@@ -1148,7 +1252,8 @@
    "s": "Se llevó a ___ una investigación.",
    "o": [
     "cabo",
-    "lugar"
+    "lugar",
+    "parte"
    ],
    "a": 0,
    "code": "LEX",
@@ -1159,7 +1264,8 @@
    "s": "___ tres años trabajando aquí. (yo)",
    "o": [
     "Llevo",
-    "Soy"
+    "Soy",
+    "Estoy"
    ],
    "a": 0,
    "code": "LEX",
@@ -1170,7 +1276,8 @@
    "s": "No contesta: ___ de estar ocupado.",
    "o": [
     "debe",
-    "tiene"
+    "tiene",
+    "puede"
    ],
    "a": 0,
    "code": "LEX",
@@ -1181,7 +1288,8 @@
    "s": "Los domingos ___ dormir mucho. (yo)",
    "o": [
     "suelo",
-    "llevo"
+    "llevo",
+    "acabo"
    ],
    "a": 0,
    "code": "LEX",
@@ -1192,7 +1300,8 @@
    "s": "El piso cuesta un ___ de la cara.",
    "o": [
     "ojo",
-    "brazo"
+    "brazo",
+    "dedo"
    ],
    "a": 0,
    "code": "LEX",
@@ -1203,7 +1312,8 @@
    "s": "¿Me echas una ___?",
    "o": [
     "mano",
-    "pierna"
+    "pierna",
+    "cabeza"
    ],
    "a": 0,
    "code": "LEX",
@@ -1214,7 +1324,8 @@
    "s": "El examen fue pan ___.",
    "o": [
     "comido",
-    "duro"
+    "duro",
+    "mojado"
    ],
    "a": 0,
    "code": "LEX",
@@ -1225,7 +1336,8 @@
    "s": "vos ___ (= tú tienes)",
    "o": [
     "tenés",
-    "tienes"
+    "tienes",
+    "tiene"
    ],
    "a": 0,
    "code": "PER",
@@ -1236,7 +1348,8 @@
    "s": "En América „vosotros“ se dice ___.",
    "o": [
     "ustedes",
-    "vos"
+    "vos",
+    "ellos"
    ],
    "a": 0,
    "code": "REG",
@@ -1247,7 +1360,8 @@
    "s": "vos ___ (= tú eres)",
    "o": [
     "sos",
-    "sois"
+    "sois",
+    "es"
    ],
    "a": 0,
    "code": "PER",

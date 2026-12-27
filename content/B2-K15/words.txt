@@ -129,7 +129,7 @@ el escritor | der Schriftsteller | N | 47 | Es un escritor famoso. | Er ist ein 
 el narrador | der Erzähler | N | 47 | El narrador cuenta la historia. | Der Erzähler erzählt die Geschichte. | f=la narradora
 narrar | erzählen | V | 47 | El autor narra su vida. | Der Autor erzählt sein Leben.
 el relato | die Erzählung | N | 47 | El relato es corto. | Die Erzählung ist kurz.
-el cuento | die Kurzgeschichte | N | 47 | Leo un cuento. | Ich lese ein Märchen.
+el cuento | die Kurzgeschichte | N | 47 | Leo un cuento. | Ich lese eine Kurzgeschichte.
 la biografía | die Biografie | N | 47 | Leo una biografía. | Ich lese eine Biografie.
 el ensayo | der Essay | N | 47 | Escribo un ensayo. | Ich schreibe einen Essay.
 la poesía | die Dichtung | N | 47 | Me gusta la poesía. | Ich mag Dichtung.
@@ -138,7 +138,7 @@ el verso | die Verszeile | N | 47 | Leo un verso. | Ich lese eine Verszeile.
 la editorial | der Verlag | N | 47 | La editorial publica el libro. | Der Verlag veröffentlicht das Buch.
 la edición | die Ausgabe | N | 47 | Tengo la primera edición. | Ich habe die Erstausgabe. | pl=las ediciones
 la portada | das Cover | N | 47 | La portada es bonita. | Das Cover ist schön.
-la contraportada | der Klappentext | N | 47 | Leo la contraportada. | Ich lese den Klappentext.
+la contraportada | die Rückseite | N | 47 | Leo el texto de la contraportada. | Ich lese den Text auf der Rückseite.
 el lector | der Leser | N | 47 | Soy un lector fiel. | Ich bin ein treuer Leser. | f=la lectora
 el ejemplar | das Exemplar | N | 47 | Compro un ejemplar. | Ich kaufe ein Exemplar.
 el best seller | der Bestseller | N | 47 | Es un best seller. | Es ist ein Bestseller. | pl=los best sellers
@@ -215,7 +215,7 @@ el sistema | das System | N | 49 | El sistema es lento. | Das System ist langsam
 la versión | die Version | N | 49 | Es la última versión. | Es ist die letzte Version. | pl=las versiones
 la configuración | die Einstellung | N | 49 | Cambio la configuración. | Ich ändere die Einstellung. | pl=las configuraciones
 configurar | einstellen | V | 49 | Configuro el router. | Ich konfiguriere den Router.
-el error (técnico) | die Fehlermeldung | N | 49 | Aparece un mensaje de error. | Es erscheint eine Fehlermeldung. | id=error_tecnico
+el error (técnico) | der Fehler | N | 49 | El programa da un error. | Das Programm zeigt einen Fehler. | id=error_tecnico
 el mensaje de error | die Fehlermeldung | Ch | 49 | Leo el mensaje de error. | Ich lese die Fehlermeldung. | id=mensaje_de_error
 la solución | die Lösung | N | 49 | Busco una solución. | Ich suche eine Lösung. | pl=las soluciones
 resolver | lösen | V | 49 | Quiero resolver el problema. | Ich will das Problem lösen. | vt=o→ue | fm=resuelvo,resuelves,resuelve,resolvemos,resuelven,resuelto
@@ -260,8 +260,8 @@ fatal (adv) | schlecht | Adv | 50 | Duermo fatal. | Ich schlafe schlecht. | id=f
 mogollón | massenhaft | Adv | 50 | Hay mogollón de gente. | Es sind massenhaft Leute da. | t
 un montón | ein Haufen | Ch | 50 | Tengo un montón de trabajo. | Ich habe einen Haufen Arbeit. | id=un_monton
 vale | okay | Int | 50 | Vale, vamos. | Okay, los geht's. | id=vale_interj | na
-joder | verdammt | Int | 50 | Joder, qué mal. | Verdammt, wie schlecht. | t
-hostia | Mensch | Int | 50 | ¡Hostia! | Mensch! | t
+joder | verdammt | Int | 50 | Joder, qué mal. | Verdammt, wie schlecht. | mn=Derb. Unter Freunden häufig, sonst besser nicht benutzen. | t
+hostia | verdammt ; krass | Int | 50 | ¡Hostia! | Verdammt! | mn=Derb und für manche beleidigend. Verstehen ja, benutzen lieber nicht. | t
 anda | na | Int | 50 | Anda, qué dices. | Na, was sagst du. | t
 venga | los | Int | 50 | Venga, vamos. | Los, gehen wir.
 qué va | ach was | Ch | 50 | ¡Qué va! | Ach was! | id=que_va | t
@@ -269,7 +269,7 @@ ni de broma | auf keinen Fall | Ch | 50 | Ni de broma. | Auf keinen Fall. | id=n
 no pasa nada | kein Problem | Ch | 50 | No pasa nada. | Kein Problem. | id=no_pasa_nada
 ni idea | keine Ahnung | Ch | 50 | Ni idea. | Keine Ahnung. | id=ni_idea
 de verdad | wirklich | Ch | 50 | ¿De verdad? | Wirklich? | id=de_verdad
-en plan | so nach dem Motto | Ch | 50 | Está en plan tranquilo. | Er ist so auf ruhig. | id=en_plan | t
+en plan | so nach dem Motto | Ch | 50 | Está en plan tranquilo. | Er macht gerade auf ruhig. | id=en_plan | t
 tal cual | genau so | Ch | 50 | Te lo digo tal cual. | Ich sage es dir genau so. | id=tal_cual
 a tope | voll | Ch | 50 | Estoy a tope. | Ich bin voll dabei. | id=a_tope | t
 de pena | miserabel | Ch | 50 | Lo pasé de pena. | Es war miserabel. | id=de_pena | t
@@ -286,7 +286,7 @@ la peli | der Film (umg.) | N | 50 | Vemos una peli. | Wir sehen einen Film. | t
 la tele | der Fernseher | N | 50 | Veo la tele. | Ich sehe fern.
 el cole | die Schule (umg.) | N | 50 | Voy al cole. | Ich gehe zur Schule. | t
 la uni | die Uni | N | 50 | Voy a la uni. | Ich gehe zur Uni. | t
-la compu | der Computer | N | 50 | Uso la compu. | Ich benutze den Computer. | t
+la compu | der Computer | N | 50 | Uso la compu. | Ich benutze den Computer. | mn=Umgangssprachlich in Lateinamerika. In Spanien: el ordenador. | t
 el insti | die Schule (Gymnasium) | N | 50 | Voy al insti. | Ich gehe zur Schule. | t
 el profe | der Lehrer (umg.) | N | 50 | El profe es majo. | Der Lehrer ist nett. | f=la profe | t
 majo | nett | Adj | 50 | Es muy majo. | Er ist sehr nett. | f=maja
@@ -294,7 +294,7 @@ borde | zickig | Adj | 50 | Es muy borde. | Er ist sehr unfreundlich. | fm=borde
 pesado | nervig | Adj | 50 | Eres muy pesado. | Du bist sehr nervig. | f=pesada
 cutre | schäbig | Adj | 50 | El sitio es cutre. | Der Ort ist schäbig. | fm=cutres | t
 pijo | schnöselig | Adj | 50 | Es muy pijo. | Er ist sehr schnöselig. | f=pija | t
-friki | verrückt | Adj | 50 | Es muy friki. | Er ist ein Freak. | fm=frikis | t
+friki | nerdig ; freakig | Adj | 50 | Es muy friki. | Er ist ein ziemlicher Nerd. | fm=frikis | t
 enrollarse | quatschen | V | 50 | No te enrolles. | Quatsch nicht so viel. | fm=enrolles | t
 chulearse | angeben | V | 50 | No te chulees. | Gib nicht an. | fm=chulees | t
 cabrearse | sauer werden | V | 50 | Me cabreo. | Ich werde sauer. | t
@@ -359,7 +359,7 @@ el favor | der Gefallen | N | 52 | Te pido un favor. | Ich bitte dich um einen G
 colaborar | zusammenarbeiten | V | 52 | Colaboramos con ellos. | Wir arbeiten mit ihnen zusammen.
 reconocer | anerkennen | V | 52 | Reconozco mi error. | Ich erkenne meinen Fehler an. | fm=reconozco,reconoces,reconoce,reconocemos,reconocen
 admitir | zugeben | V | 52 | Admito que tienes razón. | Ich gebe zu, dass du recht hast.
-el futuro perfecto | das Futur II | Ch | 52 | Habrán terminado a las ocho. | Sie werden um acht fertig sein. | id=futuro_perfecto_hint | t
+el futuro perfecto | das Futur II | Ch | 52 | «Habré terminado» es futuro perfecto. | „Habré terminado“ ist Futur II. | id=futuro_perfecto_hint | t
 # ---- Allgemeinwortschatz B2/Konnektoren, Passiv, Futuro perfecto
 además | außerdem | Adv | 52 | Además, tienes razón. | Außerdem hast du recht.
 sin embargo | trotzdem | Ch | 52 | Sin embargo, no estoy de acuerdo. | Trotzdem bin ich nicht einverstanden. | id=sin_embargo
@@ -448,7 +448,7 @@ la comparación | der Vergleich | N | 47 | Es una buena comparación. | Das ist 
 comprobar | prüfen | V | 49 | Compruebo la conexión. | Ich prüfe die Verbindung. | vt=o→ue
 conservar | bewahren | V | 46 | Queremos conservar el parque. | Wir wollen den Park bewahren.
 considerar | betrachten | V | 52 | Considero que es justo. | Ich finde, dass es gerecht ist.
-constar | bestehen aus | V | 46 | El plan consta de tres puntos. | Der Plan besteht aus drei Punkten.
+constar de | bestehen aus | V | 46 | El plan consta de tres puntos. | Der Plan besteht aus drei Punkten. | id=constar | fm=consta,constan
 contar con | rechnen mit | Ch | 46 | Cuento con tu apoyo. | Ich zähle auf deine Unterstützung. | id=contar_con | fm=cuento con
 convertirse en | werden zu | Ch | 47 | Se convierte en un éxito. | Es wird zu einem Erfolg. | id=convertirse_en | vt=e→ie | fm=se convierte
 criticar | kritisieren | V | 47 | Critico la serie. | Ich kritisiere die Serie. | fm=critiqué
@@ -487,7 +487,7 @@ mejorar | verbessern | V | 46 | Hay que mejorar el servicio. | Man muss den Serv
 la mejora | die Verbesserung | N | 46 | Hay una mejora. | Es gibt eine Verbesserung.
 mostrar | zeigen | V | 47 | Muestro las fotos. | Ich zeige die Fotos. | vt=o→ue
 ocurrir | geschehen | V | 52 | Ocurre algo raro. | Es passiert etwas Seltsames.
-oponerse | sich widersetzen | V | 46 | Quiero oponerme a la obra. | Ich will mich der Baustelle widersetzen. | fm=oponerme,opongo,opone,opuso,oponen,oponemos
+oponerse | sich widersetzen | V | 46 | Quiero oponerme a la obra. | Ich will mich gegen das Bauvorhaben wehren. | fm=oponerme,opongo,opone,opuso,oponen,oponemos
 la oposición política | die politische Opposition | Ch | 46 | La oposición política critica. | Die politische Opposition kritisiert. | id=oposicion_politica
 organizar | organisieren | V | 46 | Organizamos una asamblea. | Wir organisieren eine Versammlung. | fm=organicé
 pertenecer | gehören | V | 46 | Pertenezco a la comunidad. | Ich gehöre zur Gemeinschaft. | fm=pertenezco,perteneces,pertenece,pertenecemos,pertenecen
@@ -563,7 +563,7 @@ insuficiente | unzureichend | Adj | 46 | El presupuesto es insuficiente. | Das B
 imprescindible | unverzichtbar | Adj | 46 | Es imprescindible. | Es ist unverzichtbar. | fm=imprescindibles
 inevitable | unvermeidlich | Adj | 52 | Es inevitable. | Es ist unvermeidlich. | fm=inevitables
 habitual | gewöhnlich | Adj | 52 | Es algo habitual. | Es ist etwas Gewöhnliches. | fm=habituales
-reciente | kürzlich | Adj | 47 | Es una película reciente. | Es ist ein neuer Film. | fm=recientes
+reciente | aktuell ; neu | Adj | 47 | Es una película reciente. | Es ist ein neuer Film. | fm=recientes
 anterior | vorherig | Adj | 52 | Es la reunión anterior. | Es ist das vorherige Treffen. | fm=anteriores
 posterior | später | Adj | 52 | Es una fecha posterior. | Es ist ein späteres Datum. | fm=posteriores
 # ---- Weitere Themenwörter
@@ -577,7 +577,7 @@ la tercera parte | das Drittel | Ch | 46 | La tercera parte vota en contra. | Ei
 el sufragio | das Wahlrecht | N | 46 | El sufragio es importante. | Das Wahlrecht ist wichtig.
 el escaño | der Sitz | N | 46 | Tiene tres escaños. | Sie haben drei Sitze.
 la ley | das Gesetz | N | 46 | La ley es nueva. | Das Gesetz ist neu.
-el decreto | die Verordnung | N | 46 | El decreto entra hoy. | Die Verordnung tritt heute in Kraft.
+el decreto | die Verordnung | N | 46 | El decreto entra en vigor hoy. | Die Verordnung tritt heute in Kraft.
 la constitución | die Verfassung | N | 46 | La constitución protege los derechos. | Die Verfassung schützt die Rechte.
 el derecho | das Recht | N | 46 | Tenemos derecho a opinar. | Wir haben das Recht, uns zu äußern. | id=derecho_ley
 el deber cívico | die Bürgerpflicht | Ch | 46 | Votar es un deber cívico. | Wählen ist eine Bürgerpflicht. | id=deber_civico
@@ -621,7 +621,7 @@ el correo electrónico | die E-Mail | Ch | 49 | Envío un correo electrónico. |
 el adjunto | der Anhang | N | 49 | Abro el adjunto. | Ich öffne den Anhang.
 adjuntar | anhängen | V | 49 | Adjunto el archivo. | Ich hänge die Datei an.
 reenviar | weiterleiten | V | 49 | Reenvío el mensaje. | Ich leite die Nachricht weiter. | fm=reenvío,reenvías,reenvía,reenviamos,reenvían
-el bandeja | das Postfach | N | 49 | Reviso la bandeja de entrada. | Ich prüfe den Posteingang. | id=bandeja | na
+la bandeja de entrada | der Posteingang | Ch | 49 | Reviso la bandeja de entrada. | Ich prüfe den Posteingang. | id=bandeja
 la videollamada | der Videoanruf | N | 49 | Hacemos una videollamada. | Wir machen einen Videoanruf.
 la cámara | die Kamera | N | 49 | La cámara no funciona. | Die Kamera funktioniert nicht.
 el micrófono | das Mikrofon | N | 49 | El micrófono no funciona. | Das Mikrofon funktioniert nicht.

@@ -7,7 +7,7 @@ scenarios:
     practice:
       choice:
         - "El vendedor me dijo que ___ cambiarlo. | podía / pueda | 0 | MOD | decir (Information) + Indikativ: podía."
-        - "¿Me lo ___ cambiar? | puede / pueden ustedes | 0 | PER | usted → puede."
+        - "Perdone, ¿me lo ___ cambiar? | puede / puedes | 0 | PER | usted → puede."
         - "Quiero que me ___ el dinero. | devuelvan / devuelven | 0 | MOD | querer que + Subjuntivo."
         - "Lo compré hace una semana, ___ estoy dentro del plazo. | así que / aunque | 0 | LEX | así que = also, deshalb."
       type:

@@ -86,10 +86,11 @@
        "s": "¿Me ___ medio kilo de queso?",
        "h": "geben, Sie",
        "a": [
-        "pone"
+        "pone",
+        "da"
        ],
        "code": "LEX",
-       "rule": "¿Me pone …? = Geben Sie mir …?"
+       "rule": "¿Me pone …? = Geben Sie mir …? Auch richtig: ¿Me da …?"
       }
      ],
      "order": [
@@ -513,7 +514,7 @@
         "(?<!\\w)(?:queda bien|me queda)(?!\\w)",
         "(?<!\\w)(?:llevo|compro)(?!\\w)"
        ],
-       "model": "Me queda bien. Me lo llevo.",
+       "model": "Me queda bien. Me la llevo.",
        "hint": "passt gut = me queda bien"
       },
       {

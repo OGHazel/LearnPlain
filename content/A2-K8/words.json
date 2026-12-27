@@ -1026,12 +1026,11 @@
  },
  {
   "id": "certificado",
-  "es": "el certificado",
+  "es": "el envío certificado",
   "de": [
    "das Einschreiben"
   ],
-  "wt": "N",
-  "g": "m",
+  "wt": "Chunk",
   "lvl": "A2",
   "cl": "A2-K8",
   "scen": [
@@ -1463,8 +1462,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Quiero cortar el flequillo.",
-   "Ich möchte den Pony schneiden."
+   "Quiero cortarme el flequillo.",
+   "Ich möchte mir den Pony schneiden lassen."
   ]
  },
  {
@@ -1545,8 +1544,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Quiero cortar la barba.",
-   "Ich möchte den Bart schneiden."
+   "Quiero cortarme la barba.",
+   "Ich möchte mir den Bart schneiden lassen."
   ]
  },
  {
@@ -1808,8 +1807,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Seco el pelo.",
-   "Ich trockne das Haar."
+   "Seco los platos.",
+   "Ich trockne die Teller ab."
   ]
  },
  {
@@ -1855,8 +1854,8 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "Quiero teñir el pelo.",
-   "Ich möchte die Haare färben."
+   "Quiero teñirme el pelo.",
+   "Ich möchte mir die Haare färben."
   ]
  },
  {
@@ -3234,7 +3233,7 @@
   "kind": "core",
   "pcic": [],
   "ex": [
-   "El peso del paquete es dos kilos.",
+   "El peso del paquete es de dos kilos.",
    "Das Paketgewicht beträgt zwei Kilo."
   ]
  },

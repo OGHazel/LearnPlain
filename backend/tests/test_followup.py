@@ -52,7 +52,8 @@ def test_wrong_review_loads_five_tasks_of_that_lesson(client, learned_l01):
     assert [k for k, _ in fu] == list(range(1, 1 + sessions.FOLLOWUP_TASKS))  # direkt im Anschluss
     l01 = catalog.lesson("L01")
     pool = l01.get("choice", []) + l01.get("mixed", []) + l01.get("type", [])
-    assert all(t["followup"] == "L01" and t.get("test") and t["item"] in pool for _, t in fu)
+    of_lesson = {x["s"] for x in pool}  # Antworten sind gemischt (Aufgabe 17), darum am Satz erkennen
+    assert all(t["followup"] == "L01" and t.get("test") and t["item"]["s"] in of_lesson for _, t in fu)
     code = catalog.lesson("L01")["srs"][0].get("code")
     if code and any(x.get("code") == code for x in pool):
         assert fu[0][1]["item"]["code"] == code  # gleicher Fehlercode zuerst

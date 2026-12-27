@@ -1,6 +1,6 @@
 """Ein- und Ausgabeformate der Lern-API."""
 
-from .learn import AnswerIn, PlacementIn, PlacementOut, PlacementQuestionOut, SpeedIn, StartIn
+from .learn import AnswerIn, PlacementIn, PlacementOut, PlacementNextOut, SpeedIn, StartIn
 from .reviews import DueWordOut, ReviewIn, ReviewOut
 
 __all__ = [
@@ -8,7 +8,7 @@ __all__ = [
     "DueWordOut",
     "PlacementIn",
     "PlacementOut",
-    "PlacementQuestionOut",
+    "PlacementNextOut",
     "ReviewIn",
     "ReviewOut",
     "SpeedIn",

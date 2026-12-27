@@ -238,7 +238,7 @@ Täglich lernen wie im Prototyp: „Heute“ mit Tagesplan und Wochenziel, Tages
 Anwenden, Nachprüfung) mit den 7 Lektionen für A1, Vokabeln getrennt nach Erkennen und Sagen, Vokabelheft
 mit Suche nach Formen. Bewertet wird auf dem Server, jede Antwort ist sofort gespeichert.
 
-- **Einstufung im Schnelldurchlauf:** 15 Fragen ab Lektion 1, jede Lektion wird einzeln entschieden.
+- **Einstufung im Schnelldurchlauf:** 15 über den Kurs verteilte Lektionen, bis zu drei Fragen je Lektion. Erkannt ab zwei richtigen; „Weiß ich nicht“ oder zweimal hintereinander falsch beendet die Lektion.
   Lektionen ohne Frage bekommen einen Einstiegs-Check, wenn sie dran sind (4 von 5 = überspringen).
   Der Test lässt sich unter „Fortschritt“ mit allen offenen Fragen wiederholen.
 - **Tempo:** spätestens alle 3 Tage eine neue Lektion, auch bei vielen fälligen Karten. Offene Lektionen

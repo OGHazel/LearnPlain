@@ -297,7 +297,6 @@
      "title": "Wörter",
      "words": [
       "ahora_mismo",
-      "los_sabados",
       "ir_a",
       "acabar_de",
       "acabar",
@@ -305,7 +304,8 @@
       "seguir_gerundio",
       "ya_adv",
       "todavia_no",
-      "invitacion"
+      "invitacion",
+      "regalo"
      ]
     },
     {
@@ -418,7 +418,7 @@
        "you": "type",
        "q": "Frag, was du mitbringen sollst.",
        "acc": [
-        "(?<!\\w)(?:llevo|traigo)(?!\\w)"
+        "(?<!\\w)(?:llevo|traigo|lleve|traiga|(puedo|podria|debo|necesito|tengo que|hay que) (llevar|traer))(?!\\w)"
        ],
        "model": "¿Qué llevo?",
        "hint": "Was bringe ich mit? = ¿Qué llevo?"
@@ -525,7 +525,7 @@
      "title": "Lesen",
      "item": {
       "title": "¡Fiesta de cumpleaños!",
-      "text": "¡Hola a todos! El sábado 20 voy a celebrar mi cumpleaños en casa. La fiesta empieza a las nueve. Voy a hacer una cena, pero si queréis, podéis traer algo para beber. No hace falta traer regalo, de verdad. Por favor, confirmad antes del jueves para saber cuántos somos. ¡Os espero! Lucía Vivo en la calle Sagunto, 8. ¡Va a ser una noche genial!",
+      "text": "¡Hola a todos! El sábado 20 voy a celebrar mi cumpleaños en casa. La fiesta empieza a las nueve. Voy a hacer una cena, pero si queréis, podéis traer algo para beber. No hace falta traer regalo, de verdad. Por favor, confirmad antes del jueves para saber cuántos somos. Vivo en la calle Sagunto, 8. ¡Va a ser una noche genial! ¡Os espero! Lucía",
       "gloss": {
        "no hace falta": "es ist nicht nötig",
        "de verdad": "wirklich",
@@ -807,7 +807,7 @@
      "title": "Lesen",
      "item": {
       "title": "Normas de la comunidad",
-      "text": "Estimados vecinos: les recordamos algunas normas. Por favor, saquen la basura entre las ocho y las diez de la noche y separen el papel, el plástico y el cristal. Está prohibido hacer ruido después de las once. Las bicicletas no pueden estar en el portal. Si hay una avería, avisen al portero. Gracias. La administración Tampoco se puede fumar en la escalera.",
+      "text": "Estimados vecinos: les recordamos algunas normas. Por favor, saquen la basura entre las ocho y las diez de la noche y separen el papel, el plástico y el cristal. Está prohibido hacer ruido después de las once. Las bicicletas no pueden estar en el portal. Tampoco se puede fumar en la escalera. Si hay una avería, avisen al portero. Gracias. La administración",
       "gloss": {
        "estimados": "liebe (formell)",
        "separen": "trennen Sie",
@@ -973,7 +973,7 @@
        "you": "type",
        "q": "Sag, dass du dich anmelden möchtest.",
        "acc": [
-        "(?<!\\w)(?:apunt\\w*)(?!\\w)"
+        "(?<!\\w)(?:apunt\\w*|inscrib\\w*|matricul\\w*)(?!\\w)"
        ],
        "model": "Quiero apuntarme al gimnasio.",
        "hint": "sich anmelden = apuntarse"
@@ -1039,7 +1039,7 @@
        "you": "type",
        "q": "Sag, dass du dich anmelden möchtest.",
        "acc": [
-        "(?<!\\w)(?:apunt\\w*)(?!\\w)"
+        "(?<!\\w)(?:apunt\\w*|inscrib\\w*|matricul\\w*)(?!\\w)"
        ],
        "model": "Hola, quiero apuntarme.",
        "hint": ""

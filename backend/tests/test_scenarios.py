@@ -9,7 +9,7 @@ from django.contrib.auth import get_user_model
 
 from apps.content.services import catalog
 from apps.learning.models import ErrorLog, LearnerProfile, LearnSession, ReviewState, ScenarioState
-from apps.learning.services import clock, vocab
+from apps.learning.services import clock, tasks, vocab
 
 from .conftest import post
 from .test_session import answer, solve
@@ -317,3 +317,45 @@ def test_progress_from_four_units_survives_the_new_unit(client, user):
     assert ScenarioState.objects.get(user=user, scenario_id=CAFE).done_on == old_day
     # das angefangene Szenario geht mit der Generalprobe weiter
     assert start(client, sid="A1-K1-S1")["scenario"]["unit"] == 3
+
+
+@pytest.mark.parametrize(
+    ("sid", "model", "said"),
+    [
+        ("A2-K5-S14", "andén", "¿De qué vía sale?"),
+        ("A2-K6-S21", "¡Está muy buena!", "¡Está muy rica!"),
+        ("A2-K6-S21", "¡Está muy buena!", "Está deliciosa."),
+        ("A2-K7-S20", "¿Qué llevo?", "¿Qué puedo llevar?"),
+        ("A2-K7-S26", "Quiero apuntarme al gimnasio.", "Quiero inscribirme."),
+        ("A2-K8-S22", "Quiero cortarme el pelo.", "Quiero un corte de pelo."),
+        ("B2-K14-S42", "Propongo que repartamos", "Propongo que distribuyamos mejor las tareas."),
+        ("B2-K14-S44", "¿Podemos tener una tutoría", "¿Podemos tener una cita la semana que viene?"),
+        ("B2-K15-S49", "Lo he reiniciado dos veces", "Lo he reiniciado 2 veces."),
+        ("C1-K17-S55", "un acuse de recibo", "Les pido una confirmación de recepción."),
+    ],
+)
+def test_common_alternatives_count_in_role_plays(db, sid, model, said):
+    """Aufgabe 17: Gängige Antworten, die das Erkennungsmuster bisher ablehnte."""
+    steps = [
+        st for u in catalog.need_scenario(sid)["units"] for st in u.get("steps", []) if model in st.get("model", "")
+    ]
+    assert steps, "Schritt nicht gefunden"
+    assert all(tasks._role_hit(st, said) for st in steps)
+
+
+@pytest.mark.parametrize(
+    ("sid", "model", "said", "ok"),
+    [
+        ("A2-K7-S20", "¿Qué llevo?", "¿Qué llevas?", False),
+        ("A2-K7-S20", "¿Qué llevo?", "¿Qué trae?", False),
+        ("A2-K7-S20", "¿Qué llevo?", "¿Qué traigo?", True),
+        ("A2-K7-S20", "¿Qué llevo?", "¿Tengo que traer algo?", True),
+        ("C1-K17-S55", "un acuse de recibo", "Confirmo su cita.", False),
+        ("C1-K17-S55", "un acuse de recibo", "Le ruego que confirme la recepción.", True),
+    ],
+)
+def test_role_play_alternatives_are_not_too_generous(db, sid, model, said, ok):
+    steps = [
+        st for u in catalog.need_scenario(sid)["units"] for st in u.get("steps", []) if model in st.get("model", "")
+    ]
+    assert steps and all(tasks._role_hit(st, said) is ok for st in steps)

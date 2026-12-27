@@ -7,7 +7,7 @@ scenarios:
     practice:
       choice:
         - "Estoy en contra de que ___ el parque. | cierren / cierran | 0 | MOD | estar en contra de que + Subjuntivo."
-        - "Votaré a favor ___ se haga una zona verde. | siempre que / aunque | 0 | KON | Bedingung → siempre que."
+        - "Votaré a favor ___ se haga una zona verde. | siempre que / a pesar de | 0 | KON | Bedingung → siempre que."
         - "La votación fue ___. | unánime / unánimes | 0 | KON | la votación → Singular: unánime."
         - "Pido el turno ___ palabra. | de / a | 0 | PRE | el turno de palabra."
       type:
@@ -26,7 +26,7 @@ scenarios:
           - "+Estoy en contra de que se suban las cuotas."
           - "Estoy en contra de que se suben las cuotas. | en contra de que + Subjuntivo: suban. | MOD"
           - "Estoy en contra que se suban las cuotas. | estar en contra de que. | PRE"
-      - say: "Pero la obra es necesaria. | Aber die Baustelle ist notwendig."
+      - say: "Pero la obra es necesaria. | Aber die Bauarbeiten sind notwendig."
       - type: Schlag vor, beim Rathaus einen Zuschuss zu beantragen.
         acc: ["subvencion"]
         model: Propongo que solicitemos una subvención al ayuntamiento.
@@ -190,7 +190,7 @@ scenarios:
     partner: "👩 Ana"
     practice:
       choice:
-        - "Entiendo que ___ enfadada, pero escúchalo. | estés / estás | 0 | MOD | entiendo que (Verständnis) + Subjuntivo."
+        - "Es normal que ___ enfadada, pero escúchalo. | estés / estás | 0 | MOD | es normal que + Subjuntivo."
         - "Pablo dice que no ___ hacerte daño. | quería / quiera | 0 | TEM | indirekte Rede, Vergangenheit."
         - "Ponte en su ___. | lugar / sitio de | 0 | LEX | ponerse en el lugar de alguien."
         - "Sería bueno que ___ los dos. | hablarais / habláis | 0 | MOD | sería bueno que + Imperf. Subj."
