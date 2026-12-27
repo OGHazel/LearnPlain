@@ -119,3 +119,53 @@ def test_threads_are_split_between_workers():
     assert audio_renderer.threads_per_worker(4, cpus=16) == 4
     assert audio_renderer.threads_per_worker(3, cpus=16) == 5
     assert audio_renderer.threads_per_worker(32, cpus=16) == 1
+
+
+def _run_with_deadline(fn, seconds=60):
+    """Führt fn in einem Thread aus; hängt es, schlägt der Test fehl statt ewig zu warten."""
+    import threading
+
+    box: dict = {}
+
+    def target():
+        try:
+            box["result"] = fn()
+        except Exception as ex:  # noqa: BLE001  (der Test prüft die Ausnahme)
+            box["error"] = ex
+
+    t = threading.Thread(target=target, daemon=True)
+    t.start()
+    t.join(seconds)
+    assert not t.is_alive(), f"render_audio hängt nach {seconds} s"
+    return box
+
+
+def test_workers_stop_with_an_error_when_the_voice_is_missing(client, tmp_path, settings):
+    # Changes after CR 15: der Pool startete scheiternde Arbeitsprozesse endlos neu, der Lauf hing
+    box = _run_with_deadline(
+        lambda: audio_renderer.render(tmp_path, "piper", "gibtsnicht", only=("word",), limit=4, workers=2)
+    )
+    assert "error" in box, box
+    assert "Arbeitsprozess" in str(box["error"])
+
+
+def test_clips_finished_before_an_abort_are_still_assigned(client, tmp_path, settings, monkeypatch):
+    # Changes after CR 15: bricht der Lauf ab, landen die fertigen Clips trotzdem in der App
+    from apps.content.models import AudioClip
+    from apps.content.services import render_worker
+
+    real, calls = render_worker.render_file, []
+
+    def flaky(tts, root, h, text):
+        calls.append(h)
+        if len(calls) == 3:
+            raise RuntimeError("Stimme abgestürzt")
+        return real(tts, root, h, text)
+
+    monkeypatch.setattr(render_worker, "render_file", flaky)
+    try:
+        audio_renderer.render(tmp_path, "dummy", only=("word",), limit=5)
+        raise AssertionError("Fehler wurde verschluckt")
+    except RuntimeError:
+        pass
+    assert AudioClip.objects.filter(hash__in=calls[:2]).count() == 2

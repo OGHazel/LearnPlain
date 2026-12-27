@@ -8,6 +8,8 @@ import hashlib
 import multiprocessing as mp
 import os
 import time
+from concurrent.futures import ProcessPoolExecutor, as_completed
+from concurrent.futures.process import BrokenProcessPool
 from pathlib import Path
 
 from ..models import AudioClip, Puzzle, Word
@@ -18,6 +20,7 @@ from .tts import DEFAULT_VOICE, ENGINES
 
 VERSION = "v2"  # v2: Opus 48 kbit/s statt 24 kbit/s voip – alle Clips neu
 KINDS = ("word", "example", "puzzle", "sentence", "form")
+BATCH = 16  # Clips je Auftrag an einen Arbeitsprozess
 
 
 def targets(only: set[str]):
@@ -71,32 +74,52 @@ def render(
             log(f"  {done}/{len(todo)} · {rate:.1f} Clips/s · noch ~{(len(todo) - done) / rate / 60:.0f} min")
 
     workers = max(1, min(workers, len(todo)))
-    if todo and workers == 1:  # Engine nur laden, wenn es etwas zu rendern gibt (Piper braucht ein paar Sekunden)
-        tts = ENGINES[engine](voice)
-        for h, text in todo.items():
-            existing[h] = render_worker.render_file(tts, root, h, text)
-            done += 1
-            progress()
-    elif todo:  # mehrere Prozesse teilen sich die Warteschlange; jeder lädt die Stimme einmal
-        threads = threads_per_worker(workers)
-        log(f"{workers} Prozesse mit je {threads} Threads")
-        jobs = [(str(root), h, text) for h, text in todo.items()]
-        with mp.get_context("spawn").Pool(workers, render_worker.start, (engine, voice, threads)) as pool:
-            for h, name in pool.imap_unordered(render_worker.work, jobs, chunksize=4):
-                existing[h] = root / h[:2] / name
+    try:
+        if todo and workers == 1:  # Engine nur laden, wenn es etwas zu rendern gibt (Piper braucht ein paar Sekunden)
+            tts = ENGINES[engine](voice)
+            for h, text in todo.items():
+                existing[h] = render_worker.render_file(tts, root, h, text)
                 done += 1
                 progress()
-
-    rows = [
-        AudioClip(item_kind=k, item_id=i, text=t, voice=f"{engine}:{voice}", hash=h, file=f"{h[:2]}/{existing[h].name}")
-        for k, i, t, h in queue
-        if h in existing
-    ]
-    AudioClip.objects.bulk_create(
-        rows,
-        update_conflicts=True,
-        unique_fields=["item_kind", "item_id"],
-        update_fields=["text", "voice", "hash", "file"],
-    )
-    audio.bump()
+        elif todo:  # mehrere Prozesse teilen sich die Warteschlange; jeder lädt die Stimme einmal
+            threads = threads_per_worker(workers)
+            log(f"{workers} Prozesse mit je {threads} Threads")
+            items = list(todo.items())
+            batches = [items[k : k + BATCH] for k in range(0, len(items), BATCH)]
+            # ProcessPoolExecutor statt multiprocessing.Pool: stirbt ein Prozess oder scheitert das Laden der
+            # Stimme, bricht er mit BrokenProcessPool ab, statt Prozesse endlos neu zu starten oder zu hängen
+            with ProcessPoolExecutor(
+                workers,
+                mp_context=mp.get_context("spawn"),
+                initializer=render_worker.start,
+                initargs=(engine, voice, threads),
+            ) as pool:
+                futures = [pool.submit(render_worker.work, str(root), b) for b in batches]
+                try:
+                    for f in as_completed(futures):
+                        for h, name in f.result():
+                            existing[h] = root / h[:2] / name
+                            done += 1
+                            progress()
+                except BrokenProcessPool as ex:
+                    pool.shutdown(cancel_futures=True)
+                    raise RuntimeError(
+                        "Arbeitsprozess abgestürzt oder Stimme nicht ladbar (Stimme vorhanden? genug RAM für "
+                        f"{workers} Prozesse?). Ohne --workers zeigt der Lauf die genaue Meldung."
+                    ) from ex
+    finally:  # auch bei Abbruch (Fehler, Strg+C): was fertig ist, kommt in die App
+        rows = [
+            AudioClip(
+                item_kind=k, item_id=i, text=t, voice=f"{engine}:{voice}", hash=h, file=f"{h[:2]}/{existing[h].name}"
+            )
+            for k, i, t, h in queue
+            if h in existing
+        ]
+        AudioClip.objects.bulk_create(
+            rows,
+            update_conflicts=True,
+            unique_fields=["item_kind", "item_id"],
+            update_fields=["text", "voice", "hash", "file"],
+        )
+        audio.bump()
     return {"rendered": done, "assigned": len(rows), "seconds": round(time.time() - t0)}

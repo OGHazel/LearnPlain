@@ -36,8 +36,8 @@ def start(engine: str, voice: str, threads: int) -> None:
     _tts = ENGINES[engine](voice)
 
 
-def work(job: tuple[str, str, str]) -> tuple[str, str]:
-    root, h, text = job
+def work(root: str, batch: list[tuple[str, str]]) -> list[tuple[str, str]]:
+    """Ein Paket Clips rendern; gibt (Hash, Dateiname) je Clip zurück."""
     if _tts is None:
         raise RuntimeError("Arbeitsprozess ohne Stimme: start() lief nicht")
-    return h, render_file(_tts, Path(root), h, text).name
+    return [(h, render_file(_tts, Path(root), h, text).name) for h, text in batch]
