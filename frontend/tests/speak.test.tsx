@@ -110,6 +110,26 @@ function clipsAndVoice(...plays: (() => Promise<void>)[]) {
 }
 const tick = (ms = 0) => new Promise(r => setTimeout(r, ms));
 
+it("neu geladene Seite darf noch nicht abspielen: Clip wartet auf den ersten Klick, keine Browserstimme", async () => {
+  clipsAndVoice(() => Promise.reject(new DOMException("erst klicken", "NotAllowedError")));
+  await speak("Hola.", "/audio/a.opus");
+  expect(said).toEqual([]);
+  expect(FakeClip.all[0].calls).toBe(1);
+  window.dispatchEvent(new Event("pointerdown")); await tick();
+  expect(FakeClip.all[0].calls).toBe(2);
+  window.dispatchEvent(new Event("pointerdown")); await tick();
+  expect(FakeClip.all[0].calls).toBe(2);        // nur einmal nachholen
+  expect(said).toEqual([]);
+});
+
+it("wartender Clip verfällt, wenn inzwischen etwas anderes gesprochen wird", async () => {
+  clipsAndVoice(() => Promise.reject(new DOMException("erst klicken", "NotAllowedError")));
+  await speak("Uno.", "/audio/a.opus");
+  await speak("Dos.", "/audio/b.opus");
+  window.dispatchEvent(new Event("keydown")); await tick();
+  expect(FakeClip.all.map(c => c.calls)).toEqual([1, 1]);
+});
+
 it("Doppelklick auf Vorlesen: der abgebrochene Clip löst keine Browserstimme aus", async () => {
   clipsAndVoice(() => new Promise<void>(() => {}));    // lädt noch
   const first = speak("Hola.", "/audio/a.opus");
