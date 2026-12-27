@@ -228,7 +228,11 @@ def lookup(form: str) -> list[dict]:
         ids = _form_ids(stem, ver)
         if ids:
             words = _words(ver)
-            hits = [{"es": words[i]["es"], "de": words[i]["de"]} for i in ids]
+            hits = []
+            for i in ids:  # gleiche Schreibung und Bedeutung nur einmal
+                hit = {"es": words[i]["es"], "de": words[i]["de"]}
+                if hit not in hits:
+                    hits.append(hit)
             single = [h for h in hits if " " not in ARTICLE.sub("", h["es"])]  # Wendungen nur, wenn sonst nichts
             return single or hits[:3]
         shorter = ENCLITIC.sub("", stem)

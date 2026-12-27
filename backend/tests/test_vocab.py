@@ -197,3 +197,12 @@ def test_no_second_right_option_in_vocab_choice(db):
     for w in list(catalog.words().values())[:1500]:
         it = vocab.mc_item(w["id"], [], random.Random(1))
         assert not [o for k, o in enumerate(it["o"]) if k != it["a"] and o in w["de"]], w["id"]
+
+
+def test_tapped_word_shows_each_meaning_once(db):
+    """Review Aufgabe 17: Ohne Klammerzusatz sahen zwei Einträge gleich aus und erschienen doppelt."""
+    hits = catalog.lookup("fianza")
+    assert hits == [{"es": "la fianza", "de": ["die Kaution"]}]
+    for form in catalog._forms(catalog.version()):
+        seen = [(h["es"], tuple(h["de"])) for h in catalog.lookup(form)]
+        assert len(seen) == len(set(seen)), form
