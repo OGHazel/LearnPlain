@@ -93,7 +93,11 @@ export async function speak(text: string, audioUrl?: string | null, wait = false
     playing = a;
     let end = () => {};
     const ended = untilEnd(done => { end = done; a.onended = done; a.onerror = done; });
-    try { await a.play(); } catch { end(); return await speakBrowser(text, wait); }
+    try { await a.play(); }
+    catch (e) {   // Browserstimme nur, wenn der Clip selbst nicht geht
+      if (playing !== a) end();   // inzwischen von einer neuen Ausgabe abgelöst
+      else { end(); return await speakBrowser(text, wait); }
+    }
     if (wait) await ended;
   } finally { searching(); }
 }

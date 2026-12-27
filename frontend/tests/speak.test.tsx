@@ -86,3 +86,43 @@ it("whenQuiet wartet, bis der Clip zu Ende ist, und auch über die Lücke zwisch
   await new Promise(r => setTimeout(r, 250));
   expect(quiet).toBe(true);
 });
+
+// ---------- Changes after CR 15: Browserstimme nur, wenn es wirklich keinen Clip gibt ----------
+class FakeClip {
+  static all: FakeClip[] = [];
+  static plays: (() => Promise<void>)[] = [];   // Antwort je play()-Aufruf, danach klappt es
+  playbackRate = 1; paused = false; calls = 0;
+  onended: (() => void) | null = null; onerror: (() => void) | null = null;
+  private abort: ((e: Error) => void) | null = null;
+  constructor(public src: string) { FakeClip.all.push(this); }
+  play() {
+    this.calls++;
+    const next = FakeClip.plays.shift();
+    if (next) return Promise.race([next(), new Promise<void>((_, no) => { this.abort = no; })]);
+    return Promise.resolve();
+  }
+  pause() { this.paused = true; this.abort?.(new DOMException("pause", "AbortError")); }
+}
+function clipsAndVoice(...plays: (() => Promise<void>)[]) {
+  fakeAudioAndVoice();
+  FakeClip.all = []; FakeClip.plays = plays;
+  vi.stubGlobal("Audio", FakeClip);
+}
+const tick = (ms = 0) => new Promise(r => setTimeout(r, ms));
+
+it("Doppelklick auf Vorlesen: der abgebrochene Clip löst keine Browserstimme aus", async () => {
+  clipsAndVoice(() => new Promise<void>(() => {}));    // lädt noch
+  const first = speak("Hola.", "/audio/a.opus");
+  await tick();
+  await speak("Hola.", "/audio/a.opus");
+  await first;
+  expect(FakeClip.all[0].paused).toBe(true);
+  expect(said).toEqual([]);
+});
+
+it("kaputte Clip-Datei: weiter die Browserstimme", async () => {
+  clipsAndVoice(() => Promise.reject(new DOMException("404", "NotSupportedError")));
+  await speak("Hola.", "/audio/weg.opus");
+  expect(said).toEqual(["Hola."]);
+});
+
