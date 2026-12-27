@@ -327,6 +327,20 @@ def test_learn_a_done_lesson_again(client, user):
     assert result["can"] is None
 
 
+@pytest.mark.parametrize("planned, want", [("L02", "L02"), ("", "L01")])
+def test_weak_relearning_does_not_push_out_a_planned_lesson(client, user, planned, want):
+    """Regression (Review): L02 war zum Festigen vorgemerkt und wurde stillschweigend durch L01 ersetzt."""
+    LearnerProfile.objects.filter(user=user).update(consolidate=planned)
+    s = post(client, "/api/learning/sessions", {"kind": "relearn", "lesson": "L01"}).json()
+    row = LearnSession.objects.get(id=s["id"])
+    row.pos = len(row.tasks) - 1
+    row.stats = {**row.stats, "p_right": 1, "p_total": 10}
+    row.save()
+    result = solve(client, row.id, row.pos).json()["result"]
+    assert LearnerProfile.objects.get(user=user).consolidate == want
+    assert result["consolidate"] is (want == "L01")  # nur ankündigen, was wirklich kommt
+
+
 def test_learning_again_keeps_known_words_known(client, user):
     """Regression (Review): Nochmal gelernt galt eine eingestufte Lektion als „gelernt“, und alle ihre Wörter ohne
     Karte fehlten plötzlich in den Szenarien."""
