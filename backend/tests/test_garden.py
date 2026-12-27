@@ -180,11 +180,23 @@ def test_looked_up_words_do_not_race_away(client, user):
         user=user, item_kind="word", item_id="mesa", interval=20, reps=4, due=clock.day_offset(19)
     )
     post(client, "/api/learning/taps", {"form": "mesa"})
-    for days_ago, want in ((1, 20), (10, 25), (20, 50)):  # so lange liegt die letzte Wiederholung zurück
+    for days_ago, want in ((0, 20), (1, 21.5), (10, 35), (20, 50)):  # so lange liegt die letzte Wiederholung zurück
         ReviewState.objects.filter(id=st.id).update(
             interval=20, reps=4, ease=2.5, updated=clock.day_offset(-days_ago), due=clock.day_offset(0)
         )
         assert reviews.record(user, "word", "mesa", 2)["interval"] == want
+
+
+def test_daily_practice_still_grows_a_tree(client, user):
+    """Regression (Review): Wer ein Wort täglich richtig übte, blieb für immer bei drei Tagen Abstand."""
+    plant(user, 1, skills=("recognize",))
+    st = ReviewState.objects.get(user=user)
+    seen = []
+    for _ in range(16):
+        seen.append(reviews.record(user, "word", st.item_id, 2)["interval"])
+        ReviewState.objects.filter(id=st.id).update(updated=clock.day_offset(-1))
+    assert seen[:4] == [1, 3, 4.5, 6]
+    assert seen == sorted(seen) and 21 <= seen[-1] <= 25  # nach gut zwei Wochen täglicher Übung ein großer Baum
 
 
 def test_same_day_repetition_does_not_grow_a_seedling(client, user):

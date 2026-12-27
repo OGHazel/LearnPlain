@@ -12,9 +12,11 @@ MASTERED_DAYS = 21
 
 def schedule(state, grade: int, now=None, elapsed: int | None = None):
     """elapsed: Kalendertage seit der letzten Wiederholung. Kam die Karte früher dran als geplant (angetippt oder
-    am selben Tag noch einmal), wächst der Abstand nur aus der wirklich vergangenen Zeit und schrumpft nicht."""
+    am selben Tag noch einmal), wächst der Abstand nur anteilig zur wirklich vergangenen Zeit: am selben Tag gar
+    nicht, zur Hälfte der Zeit halb so viel wie sonst."""
     now = now or timezone.now()
     grade = max(0, min(3, grade))
+    factor = {0: 0, 1: 1.2, 2: state.ease, 3: state.ease * 1.3}[grade]
     if grade == 0:
         state.lapses += 1
         state.reps = 0
@@ -22,7 +24,7 @@ def schedule(state, grade: int, now=None, elapsed: int | None = None):
         state.ease = max(1.3, state.ease - 0.2)
         state.due = now + timedelta(minutes=10)
     elif elapsed is not None and state.reps and elapsed < int(state.interval):
-        state.interval = max(state.interval, round(elapsed * state.ease, 1))
+        state.interval = round(state.interval + elapsed * (factor - 1), 1)
         state.due = now + timedelta(days=state.interval)
     else:
         state.reps += 1
@@ -31,7 +33,6 @@ def schedule(state, grade: int, now=None, elapsed: int | None = None):
         elif state.reps == 2:
             state.interval = 3 if grade < 3 else 6
         else:
-            factor = {1: 1.2, 2: state.ease, 3: state.ease * 1.3}[grade]
             state.interval = round(state.interval * factor, 1)
         state.ease = max(1.3, state.ease + {1: -0.15, 2: 0, 3: 0.15}[grade])
         state.due = now + timedelta(days=state.interval)

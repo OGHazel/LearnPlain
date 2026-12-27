@@ -8,7 +8,8 @@ Anmeldeseite. Neue Version zuoberst.
 
 Korrekturen nach dem Review von Aufgabe 14:
 - Eine Wortrunde (oder ein Szenario) beendet den Lerntag nicht mehr, die Tageslektion bleibt erreichbar
-- Angetippte und am selben Tag wiederholte Wörter lassen den Abstand nicht mehr davonlaufen
+- Angetippte und am selben Tag wiederholte Wörter lassen den Abstand nicht mehr davonlaufen; er wächst
+  anteilig zur vergangenen Zeit
 - Fortgesetzte Sitzungen fragen heute schon geübte Wörter nicht noch einmal ab
 - Lädt der Wortgarten oder eine Wortkarte nicht, bleibt die Wortliste stehen
 - „Heute“, „Wörter“ und „Fortschritt“ nennen dieselben Zahlen
