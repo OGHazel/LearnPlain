@@ -2,11 +2,11 @@
 // Vokabelheft: eigene Wörter mit Gedächtnisstand, Filter nach Wortart, Suche auch nach Formen (tengo -> tener).
 import { useCallback, useEffect, useState } from "react";
 import type { Garden, VocabEntry, WordDetail } from "@/models";
+import { stage } from "@/models";
 import * as learning from "@/services/learning";
 
 export function memoryIcon(m: VocabEntry["recognize"]) {
-  if (!m) return "·";
-  return m.interval < 3 ? "🌱" : m.interval < 7 ? "🌿" : m.interval < 21 ? "🌳" : "🌲";
+  return m ? stage(m.interval).e : "·";
 }
 
 export function useVocab() {

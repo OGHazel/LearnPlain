@@ -51,3 +51,23 @@ it("schwache Reparatur nennt das Ziel und bietet die nächste an", async () => {
   expect(await screen.findByText(/80 %/)).toBeTruthy();
   expect(screen.getByRole("link", { name: /Nochmal reparieren/ }).getAttribute("href")).toBe("/lernen?art=repair&code=GEN");
 });
+
+const sheet = { id: "L01", title: "Artikel", emoji: "📗", merk: { f: "-o meist el", b: "" }, interval: 4, due: true };
+it("Spickzettel zeigt seine Größe und lässt sich üben oder neu lernen", async () => {
+  server({ cheat: [sheet, { ...sheet, id: "L02", title: "Plural", interval: null, due: false }] });
+  render(<HomeView />);
+  expect(await screen.findByText(/🌿 Jungpflanze/)).toBeTruthy();
+  expect(screen.getByText(/noch nicht gepflanzt/)).toBeTruthy();
+  expect(screen.getAllByText(/💧 heute dran/)).toHaveLength(1);
+  expect(screen.getAllByRole("link", { name: /Üben/, hidden: true })[0].getAttribute("href")).toBe("/lernen?art=rule&lektion=L01");
+  expect(screen.getAllByRole("link", { name: /Nochmal lernen/, hidden: true })[0].getAttribute("href")).toBe("/lernen?art=relearn&lektion=L01");
+});
+
+it.each(["rule", "relearn"])("%s schickt die Lektion mit und führt zurück zum Fortschritt", async kind => {
+  finished(kind, {});
+  render(<LearnView art={kind} lektion="L01" />);
+  await play();
+  expect((await screen.findByRole("link", { name: "Zum Fortschritt" })).getAttribute("href")).toBe("/fortschritt");
+  const start = vi.mocked(fetch).mock.calls.find(([u]) => String(u).endsWith("/learning/sessions"))!;
+  expect(JSON.parse(String(start[1]?.body))).toMatchObject({ kind, lesson: "L01" });
+});

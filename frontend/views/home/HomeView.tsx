@@ -1,7 +1,7 @@
 "use client";
 // Fortschritt: was du kannst, Spickzettel, Gedächtnis, Baustellen mit Reparatur, Zahlen, Tempo und Zeitraffer.
 import { useHome } from "@/controllers/useHome";
-import type { Merk } from "@/models";
+import { stage, type Merk } from "@/models";
 import TabBar from "@/views/layout/TabBar";
 import VersionInfo from "@/views/layout/VersionInfo";
 import { Failed, Loading } from "@/views/layout/Status";
@@ -30,7 +30,13 @@ export default function HomeView() {
         {v.cheat.length > 0 && <>
           <h2 className="sec">🧠 Spickzettel</h2>
           <div className="card">{v.cheat.map(c => (
-            <details key={c.id} className="cheat"><summary><b>{c.emoji} {c.title}</b></summary><MerkBox m={c.merk} /></details>))}
+            <details key={c.id} className="cheat"><summary><b>{c.emoji} {c.title}</b>
+              <span className="muted small"> · {c.interval === null ? "noch nicht gepflanzt" : `${stage(c.interval).e} ${stage(c.interval).n}`}{c.due && " · 💧 heute dran"}</span></summary>
+              <MerkBox m={c.merk} />
+              <div className="cheat-do"><a className="linkbtn" href={`/lernen?art=rule&lektion=${c.id}`}>💧 Üben · 5 Min</a>
+                <a className="linkbtn" href={`/lernen?art=relearn&lektion=${c.id}`}>🔁 Nochmal lernen</a></div>
+            </details>))}
+            <div className="muted small">Jede Regel wächst vom Setzling 🌱 zum Baum 🌲, je länger du sie sicher kannst. Ihre schwächste Karte bestimmt die Größe.</div>
           </div>
         </>}
 
@@ -49,7 +55,7 @@ export default function HomeView() {
             <div key={s.code} className="row site">
               <div className="grow">{s.label} <span className="muted small">· {s.count}×</span></div>
               {s.repairable ? <a className="linkbtn" href={`/lernen?art=repair&code=${s.code}`}>Reparieren · 5 Min</a>
-                : <span className="muted small">noch zu wenig Übungsstoff, kommt mit den nächsten Lektionen</span>}
+                : <span className="muted small">noch zu wenig Übungsstoff · verschwindet nach 14 Tagen ohne neue Fehler</span>}
             </div>)) : <div className="muted">Keine Baustellen. 👷 Alles im grünen Bereich.</div>}
           {v.sites_done.map(s => <div key={s.code} className="site muted">✅ {s.label} <span className="small">· repariert</span></div>)}
           {v.sites.length > 0 && <div className="muted small">Ab 80 % richtig ist eine Baustelle abgehakt. Neue Fehler können sie wieder öffnen.</div>}

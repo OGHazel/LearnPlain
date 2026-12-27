@@ -289,6 +289,20 @@ def prep_tasks(user, sc: dict, rng) -> list[dict]:
     return w_neu + w_practice + again
 
 
+RULE_EXTRA = 5  # Aufgaben der Lektion zusätzlich zu ihren Regelkarten
+
+
+def rule_tasks(user, lesson: dict, rng) -> list[dict]:
+    """Spickzettel üben: alle Regelkarten der Lektion, dazu ein paar ihrer Aufgaben."""
+    reps = dict(reviews.rule_states(user, lesson).values_list("item_id", "reps"))
+    cards = [_t("warm", "review", it) for i in reviews.rule_ids(lesson) if (it := _card(i, reps.get(i, 0)))]
+    more = [("choice", x) for x in lesson.get("choice", []) + lesson.get("mixed", [])]
+    more += [("type", x) for x in lesson.get("type", [])]
+    rng.shuffle(cards)
+    rng.shuffle(more)
+    return cards + [_t("practice", typ, x) for typ, x in more[:RULE_EXTRA]]
+
+
 REPAIR_TASKS = 10  # etwa 5 Minuten
 
 

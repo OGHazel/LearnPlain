@@ -252,7 +252,8 @@ mit Suche nach Formen. Bewertet wird auf dem Server, jede Antwort ist sofort ges
   bietet die App an, die Lektion als nächste Tageslektion zu wiederholen.
 - **Szenarien:** alle 62 spielbar (Wörter, Sprachmittel, Rollenspiel, Generalprobe ohne Hilfen), mit
   Wort-Bereitschaft und „Erst Wörter üben“. Laufendes Szenario als zweiter Knopf auf „Heute“.
-- **Fortschritt:** Kann-Sätze, Spickzettel, Gedächtnis-Stufen, Baustellen mit 5-Minuten-Reparatur,
+- **Fortschritt:** Kann-Sätze, Spickzettel (vom Setzling zum Baum, einzeln üben oder nochmal lernen), Gedächtnis-Stufen,
+  Baustellen mit 5-Minuten-Reparatur (ab 80 % abgehakt),
   Laut-Baustellen, Tempo-Runde (45 s), Zeitraffer des echten Planers (rechnet auf einer Kopie).
 - **Sprechen:** Nachsprechen, Minimalpaar-Duell, Wort sagen, Rollenspiel per Stimme. Mit Aussprache-Dienst
   bewertet der Server die Aufnahme; ohne ihn hilft die Spracherkennung des Browsers, ohne Mikrofon

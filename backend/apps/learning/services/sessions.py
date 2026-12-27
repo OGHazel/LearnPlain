@@ -28,7 +28,7 @@ class Conflict(Exception):
     pass
 
 
-EXTRA = ("entry", "scenario", "prep", "repair", "pick", "words")  # zusätzlich möglich, zählen nicht als Tagessitzung
+EXTRA = ("entry", "scenario", "prep", "repair", "pick", "words", "rule", "relearn")  # zählen nicht als Tagessitzung
 ADAPT_MIN_ANSWERS = 4
 ADAPT_THRESHOLD = 0.7  # darunter: Zusatzaufgaben bzw. am Folgetag festigen
 CHECK_PASS = 0.85
@@ -114,7 +114,7 @@ def start(
         if open_:
             return open_
         if LessonState.objects.filter(user=user, lesson_id=lesson_id).exists():
-            raise Conflict("Diese Lektion hast du schon. Wiederholen geht über „Lektion wiederholen“.")
+            raise Conflict("Diese Lektion hast du schon. Wiederholen geht unter „Fortschritt“ über den Spickzettel.")
         plan: dict[str, Any] = {"kind": "lesson", "lesson": {"id": lesson_id}, "chapters": planner.CHAPTERS["lesson"]}
         return LearnSession.objects.create(
             user=user,
@@ -123,6 +123,28 @@ def start(
             lesson_id=lesson_id,
             tasks=session_builder.build(user, plan, speak),
             stats=_fresh_stats(),
+        )
+    if kind in ("rule", "relearn"):  # Spickzettel: Regel üben oder die ganze Lektion noch einmal
+        lesson = catalog.lesson(lesson_id)
+        if lesson is None:
+            raise LookupError()
+        if not LessonState.objects.filter(user=user, lesson_id=lesson_id).exists():
+            raise Conflict("Diese Lektion hast du noch nicht gelernt.")
+        open_ = (
+            LearnSession.objects.filter(user=user, finished_at__isnull=True, kind=kind, lesson_id=lesson_id)
+            .order_by("-id")
+            .first()
+        )
+        if open_:
+            return open_
+        if kind == "rule":
+            reviews.add_rules(user, lesson, clock.day_offset(0))  # noch nicht gepflanzt, z. B. erkannte Lektion
+            built = session_builder.rule_tasks(user, lesson, random.Random(f"{user.id}:{timezone.now().timestamp()}"))
+        else:
+            again: dict[str, Any] = {"kind": "lesson", "lesson": lesson, "chapters": planner.CHAPTERS["lesson"]}
+            built = session_builder.build(user, again, speak)
+        return LearnSession.objects.create(
+            user=user, day=day, kind=kind, lesson_id=lesson_id, tasks=built, stats=_fresh_stats()
         )
     if kind == "repair":
         if code not in tasks.CODES:
@@ -401,16 +423,21 @@ def finish(user, s: LearnSession) -> dict:
     DayLog.objects.get_or_create(user=user, day=day)
     result["new_cards"] += vocab.add_words(user, words)
     if s.kind in ("lesson", "pick") and lesson:
-        for i, _ in enumerate(lesson.get("srs", [])):
-            result["new_cards"] += reviews.add_new(
-                user, "rule", f"{lesson['id']}:{i}", reviews.RULE, clock.day_offset(1)
-            )
+        result["new_cards"] += reviews.add_rules(user, lesson, clock.day_offset(1))
         LessonState.objects.update_or_create(
             user=user, lesson_id=lesson["id"], defaults={"status": LessonState.LEARNED, "day": day}
         )
         result["can"] = lesson.get("can")
         if planner.next_lesson(user) is None and not profile.check_passed:
             profile.check_after = day + timedelta(days=CHECK_DELAY_DAYS)
+    if s.kind == "relearn" and lesson:  # Karten behalten ihre Größe, werden aber schon morgen geprüft
+        tomorrow = clock.day_offset(1)
+        result["new_cards"] += reviews.add_rules(user, lesson, tomorrow)
+        reviews.rule_states(user, lesson).filter(due__gt=tomorrow).update(due=tomorrow)
+        LessonState.objects.filter(user=user, lesson_id=lesson["id"]).update(status=LessonState.LEARNED)
+        if p_acc < ADAPT_THRESHOLD:
+            profile.consolidate = s.lesson_id
+            result["consolidate"] = True
     if s.kind in ("lesson", "pick", "consolidate"):
         profile.consolidate = s.lesson_id if p_acc < ADAPT_THRESHOLD else ""
         result["consolidate"] = bool(profile.consolidate)

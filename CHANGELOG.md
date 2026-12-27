@@ -13,6 +13,8 @@ Korrekturen nach dem Review von Aufgabe 14:
 - Fortgesetzte Sitzungen fragen heute schon geübte Wörter nicht noch einmal ab
 - Lädt der Wortgarten oder eine Wortkarte nicht, bleibt die Wortliste stehen
 - „Heute“, „Wörter“ und „Fortschritt“ nennen dieselben Zahlen
+- Baustellen lassen sich abhaken: ab 80 % richtig bei der Reparatur
+- Spickzettel wachsen vom Setzling zum Baum und lassen sich einzeln üben oder nochmal lernen
 - Eigennamen landen nicht mehr als Vokabeln im Heft
 
 ## 1.0.0 – 2026-12-27
