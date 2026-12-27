@@ -80,17 +80,18 @@ def _drop_subject(v: str, target: str) -> str:
 def _is_typo(v: str, o: str, is_word) -> bool:
     """Höchstens zwei Buchstaben daneben (kurze Antworten: einer), und zwar innerhalb eines Wortes, aus dem dabei
     kein anderes echtes Wort wird. „es“ statt „sea“ oder eine fehlende Präposition ist kein Tippfehler."""
+    typed = v.split()  # is_word sieht das Wort, wie es getippt wurde: „comió“ ist echt, „comio“ nicht
     v, o = strip_accents(v), strip_accents(o)
     if len(o) <= 2 or levenshtein(v, o) > (2 if len(o) > 8 else 1):
         return False
     a, b = v.split(), o.split()
     if len(a) != len(b):
         return "".join(a) == "".join(b)  # nur ein Leerzeichen zu viel oder zu wenig
-    for x, y in zip(a, b, strict=True):
+    for x, y, raw in zip(a, b, typed, strict=True):
         if x == y:
             continue
         swapped = sorted(x) == sorted(y)  # Buchstabendreher
-        if re.search(r"\d", x + y) or len(y) <= 2 or is_word(x):
+        if re.search(r"\d", x + y) or len(y) <= 2 or is_word(raw):
             return False
         if levenshtein(x, y) > (2 if len(y) > 8 or swapped else 1):
             return False
@@ -106,12 +107,13 @@ def check_text(raw: str, accepted: list[str], accent: str | None = None, is_word
     ok = [norm(a) for a in accepted]
     if v in ok:
         return {"ok": True, "accent": bool(accent) and v != norm(exact), "near": False, "exact": exact}
-    pairs = [(_canon(_drop_subject(_plain(v), _plain(o))), _canon(o)) for o in ok]
+    plain = [(_drop_subject(_plain(v), _plain(o)), _plain(o)) for o in ok]
+    pairs = [(_canon(a), _canon(b)) for a, b in plain]
     if any(a == b for a, b in pairs):
         return {"ok": True, "accent": False, "near": False, "exact": exact}
     if any(strip_accents(a) == strip_accents(b) for a, b in pairs):
         return {"ok": True, "accent": True, "near": False, "exact": exact}
-    if any(_is_typo(a, b, is_word) for a, b in pairs):
+    if any(_is_typo(a, b, is_word) for a, b in plain):
         return {"ok": True, "accent": True, "near": True, "exact": exact}
     return {"ok": False, "accent": False, "near": False, "exact": exact}
 

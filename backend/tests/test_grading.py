@@ -104,3 +104,44 @@ def test_wrong_form_in_a_sentence_is_not_a_typo():
     assert ok("viajé italia", "viajé a italia") is False  # fehlende Präposition
     assert ok("no creo que sea buena idae", "no creo que sea buena idea") is True
     assert ok("nocreo que sea buena idea", "no creo que sea buena idea") is True
+
+
+def test_wrong_verb_form_is_never_a_typo(db):
+    """Review Aufgabe 17: „comió“ statt „comía“ galt als Tippfehler, weil die Wortprüfung nur die Fassung ohne
+    Akzente sah. Jede andere Form desselben Worts muss in jeder Tippaufgabe falsch bleiben."""
+    from collections import defaultdict
+
+    from apps.content.services import catalog
+
+    forms: dict[str, set[str]] = defaultdict(set)
+    ids = catalog._forms(catalog.version())
+    for f, wids in ids.items():
+        for wid in wids:
+            forms[wid].add(f)
+    same = lambda a, b: grading.strip_accents(grading._canon(a)) == grading.strip_accents(grading._canon(b))  # noqa: E731
+    bad, checked = [], 0
+    for L in catalog.lessons() + catalog.checks():
+        for x in L.get("type", []):
+            for f in {f for a in x["a"] for wid in ids.get(a.lower(), []) for f in forms[wid]}:
+                if any(same(f, a) for a in x["a"]):  # nur Akzent oder -se/-ra anders
+                    continue
+                checked += 1
+                if grading.check_text(f, x["a"], x.get("accent"), catalog.is_word_form)["ok"]:
+                    bad.append((L["id"], x["s"], x["a"][0], f))
+    assert checked > 1000 and bad == []
+
+
+@pytest.mark.parametrize(
+    ("raw", "accepted"),
+    [
+        ("comió", "comía"),
+        ("comio", "comía"),  # falsche Zeit, Akzent dazu vergessen
+        ("regrese", "regresa"),
+        ("ayer comía paella", "ayer comió paella"),
+    ],
+)
+def test_wrong_tense_examples(db, raw, accepted):
+    from apps.content.services import catalog
+
+    assert grading.check_text(raw, [accepted], None, catalog.is_word_form)["ok"] is False
+    assert grading.check_text("comáa", ["comía"], None, catalog.is_word_form)["near"] is True  # echter Vertipper

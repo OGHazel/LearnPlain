@@ -186,7 +186,9 @@ def _forms(ver: int) -> dict:
 
 
 def is_word_form(form: str) -> bool:
-    return form.lower() in _forms(version()) or form.lower() in _glossary(version())
+    """Auch mit vergessenem Akzent: „comio“ ist die falsche Zeit zu „comía“, kein Tippfehler."""
+    form, ver = form.lower(), version()
+    return form in _forms(ver) or form in _glossary(ver) or _plain(form) in _forms_plain(ver)
 
 
 def _plain(s: str) -> str:
