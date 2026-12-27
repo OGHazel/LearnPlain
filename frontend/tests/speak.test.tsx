@@ -146,3 +146,12 @@ it("kaputte Clip-Datei: weiter die Browserstimme", async () => {
   expect(said).toEqual(["Hola."]);
 });
 
+it("„kein Clip da“ wird nicht gemerkt: nach dem Rendern kommt der Clip ohne Neuladen", async () => {
+  fakeAudioAndVoice();
+  answer(null);
+  await speak("Recién hecho.");
+  answer("/audio/ab/neu.opus");
+  await speak("Recién hecho.");
+  expect(said).toEqual(["Recién hecho."]);
+  expect(played).toEqual(["/audio/ab/neu.opus"]);
+});

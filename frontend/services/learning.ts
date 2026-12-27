@@ -32,15 +32,15 @@ export function vocab(params: { wt?: string; q?: string }) {
 export const searchWords = (q: string) => request<WordCard[]>(`/content/words?q=${encodeURIComponent(q)}`);
 
 // Vorlesen: vorgerenderte Datei, sonst spanische Browserstimme. Bringt die Aufgabe keine Clip-Adresse mit,
-// sucht der Server den Clip über den Text (einmal je Text, danach aus dem Speicher).
-const clipByText = new Map<string, string | null>();
+// sucht der Server den Clip über den Text (gefundene merken; „kein Clip“ nicht, er kann noch gerendert werden).
+const clipByText = new Map<string, string>();
 async function clipFor(text: string): Promise<string | null> {
-  if (!clipByText.has(text)) {
-    const url = await request<{ url: string | null }>(`/content/audio?text=${encodeURIComponent(text)}`, { redirectOn401: false })
-      .then(r => r.url, () => null);
-    clipByText.set(text, url);
-  }
-  return clipByText.get(text) ?? null;
+  const known = clipByText.get(text);
+  if (known) return known;
+  const url = await request<{ url: string | null }>(`/content/audio?text=${encodeURIComponent(text)}`, { redirectOn401: false })
+    .then(r => r.url, () => null);
+  if (url) clipByText.set(text, url);
+  return url;
 }
 
 let playing: HTMLAudioElement | null = null;
