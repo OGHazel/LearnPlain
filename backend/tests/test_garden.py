@@ -8,7 +8,7 @@ from django.contrib.auth import get_user_model
 
 from apps.content.services import catalog
 from apps.learning.models import LearnerProfile, LearnSession, ReviewState
-from apps.learning.services import clock, planner, session_builder
+from apps.learning.services import clock, planner, reviews, session_builder
 
 from .conftest import post
 from .test_session import answer, server_task
@@ -171,3 +171,25 @@ def test_a_word_round_does_not_close_the_day(client, user):
     assert client.get("/api/learning/today").json()["done"] is False  # nur angefangen
     LearnSession.objects.filter(id=daily["id"]).update(finished_at=clock.day_offset(0))
     assert client.get("/api/learning/today").json()["done"] is True
+
+
+def test_looked_up_words_do_not_race_away(client, user):
+    """Regression (Review): Antippen zog die Wiederholung vor, die richtige Antwort vervielfachte trotzdem den alten
+    Abstand (20 -> 50 -> 125 Tage in drei Tagen)."""
+    st = ReviewState.objects.create(
+        user=user, item_kind="word", item_id="mesa", interval=20, reps=4, due=clock.day_offset(19)
+    )
+    post(client, "/api/learning/taps", {"form": "mesa"})
+    for days_ago, want in ((1, 20), (10, 25), (20, 50)):  # so lange liegt die letzte Wiederholung zurück
+        ReviewState.objects.filter(id=st.id).update(
+            interval=20, reps=4, ease=2.5, updated=clock.day_offset(-days_ago), due=clock.day_offset(0)
+        )
+        assert reviews.record(user, "word", "mesa", 2)["interval"] == want
+
+
+def test_same_day_repetition_does_not_grow_a_seedling(client, user):
+    plant(user, 1, skills=("recognize",))
+    wid = ReviewState.objects.get(user=user).item_id
+    assert [reviews.record(user, "word", wid, 2)["interval"] for _ in range(3)] == [1, 1, 1]
+    ReviewState.objects.update(updated=clock.day_offset(-1))
+    assert reviews.record(user, "word", wid, 2)["interval"] == 3

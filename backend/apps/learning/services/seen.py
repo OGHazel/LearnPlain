@@ -20,7 +20,8 @@ def _cards(user, wid: str):
 @transaction.atomic
 def tap(user, form: str) -> dict:
     """Angetippt heißt nachgeschlagen. Neu: schwaches Wort, ab morgen in der Wiederholung. Schon im Heft: der
-    Lernstand bleibt, die nächste Wiederholung rückt aber auf morgen vor (oft wird nur zum Anhören getippt)."""
+    Lernstand bleibt, die nächste Wiederholung rückt aber auf morgen vor (oft wird nur zum Anhören getippt).
+    Der Abstand wächst dabei nur aus der wirklich vergangenen Zeit (srs.schedule)."""
     wid = catalog.word_id(form)
     if wid is None:
         return {"word": None, "new": False}
