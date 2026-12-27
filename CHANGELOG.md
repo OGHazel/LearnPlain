@@ -4,6 +4,16 @@ Zählweise: `Hauptversion.Aufgabe.Korrektur`. Eine neue Aufgabe erhöht die mitt
 nach Review oder Fehlern die letzte (1.0.1). Die Version steht in der App unter „Fortschritt“ und auf der
 Anmeldeseite. Neue Version zuoberst.
 
+## 1.0.1 – 2026-12-27
+
+Korrekturen nach dem Review von Aufgabe 14:
+- Eine Wortrunde (oder ein Szenario) beendet den Lerntag nicht mehr, die Tageslektion bleibt erreichbar
+- Angetippte und am selben Tag wiederholte Wörter lassen den Abstand nicht mehr davonlaufen
+- Fortgesetzte Sitzungen fragen heute schon geübte Wörter nicht noch einmal ab
+- Lädt der Wortgarten oder eine Wortkarte nicht, bleibt die Wortliste stehen
+- „Heute“, „Wörter“ und „Fortschritt“ nennen dieselben Zahlen
+- Eigennamen landen nicht mehr als Vokabeln im Heft
+
 ## 1.0.0 – 2026-12-27
 
 Erste gezählte Version, enthält die Aufgaben 1 bis 15 und 17 sowie den Zwischenstand der Minispiele (16).
