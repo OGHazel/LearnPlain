@@ -441,7 +441,7 @@ def finish(user, s: LearnSession) -> dict:
         tomorrow = clock.day_offset(1)
         result["new_cards"] += reviews.add_rules(user, lesson, tomorrow)
         reviews.rule_states(user, lesson).filter(due__gt=tomorrow).update(due=tomorrow)
-        if p_acc < ADAPT_THRESHOLD:
+        if p_acc < ADAPT_THRESHOLD and not profile.consolidate:  # Vorgemerktes nicht verdrängen
             profile.consolidate = s.lesson_id
             result["consolidate"] = True
     if s.kind in ("lesson", "pick", "consolidate"):
