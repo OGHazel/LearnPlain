@@ -89,6 +89,7 @@ def start(
             .first()
         )
         if open_:
+            _skip_watered(user, open_)
             return open_
         rng = random.Random(f"{user.id}:{day}:{kind}:{sc['id']}")
         unit = scenarios.unit_to_play(user, sc) if kind == "scenario" else None
@@ -204,13 +205,16 @@ def start(
 
 
 def _skip_watered(user, s: LearnSession) -> None:
-    """Beim Fortsetzen: Wörter weglassen, die inzwischen anderswo dran waren (Wortrunde oder Tagessitzung)."""
-    due = {st.item_id for st in garden.due_words(user)}
-    rest = [
-        t
-        for t in s.tasks[s.pos :]
-        if not (t.get("review") and t["type"] in ("vflip", "vtype", "vsay")) or t["item"]["id"] in due
-    ]
+    """Beim Fortsetzen: fällige Wörter und Regelkarten weglassen, die inzwischen anderswo dran waren."""
+    words = {st.item_id for st in garden.due_words(user)}
+    rules = set(reviews.due_until(user, clock.day_offset(1)).filter(item_kind="rule").values_list("item_id", flat=True))
+
+    def still_due(t: dict) -> bool:
+        if t["type"] == "review":
+            return t["item"]["card"] in rules
+        return not t.get("review") or t["item"]["id"] in words  # review: war als fälliges Wort eingeplant
+
+    rest = [t for t in s.tasks[s.pos :] if still_due(t)]
     if len(rest) < len(s.tasks) - s.pos:
         s.tasks = s.tasks[: s.pos] + rest
         s.save()
