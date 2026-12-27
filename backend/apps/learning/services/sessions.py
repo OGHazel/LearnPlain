@@ -8,6 +8,7 @@ from datetime import timedelta
 from typing import Any
 
 from django.db import transaction
+from django.db.models import Max
 from django.utils import timezone
 
 from apps.content.services import catalog
@@ -452,7 +453,8 @@ def finish(user, s: LearnSession) -> dict:
 
     top = max(st["errors"].items(), key=lambda kv: kv[1], default=None)
     result["top_error"] = {"code": top[0], "label": tasks.CODES.get(top[0], top[0]), "count": top[1]} if top else None
-    if s.kind == "repair":
+    if s.kind == "repair":  # bis hierher gelten Fehler als repariert (insights.sites)
+        st["errors_to"] = ErrorLog.objects.filter(user=user).aggregate(m=Max("id"))["m"] or 0
         result["repair"] = {"done": insights.repaired(st, s.lesson_id), "goal": round(100 * insights.REPAIR_PASS)}
     if s.kind == "words":
         result["words_left"] = garden.count_due(user)

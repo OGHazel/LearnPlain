@@ -136,6 +136,29 @@ def test_a_successful_repair_ticks_the_site_off(client, user):
     assert {"code": "GEN", "count": 2}.items() <= v["sites"][0].items() and v["sites_done"] == []
 
 
+def test_new_errors_in_an_older_open_session_reopen_the_site(client, user):
+    """Regression (Review): Ob ein Fehler neu ist, hing am Beginn seiner Sitzung, nicht am Zeitpunkt des Fehlers."""
+    errors(user, "GEN", 3)
+    daily = post(client, "/api/learning/sessions").json()["id"]
+    repair(client, user, "GEN")
+    assert overview(client)["sites"] == []
+    for _ in range(2):
+        ErrorLog.objects.create(user=user, code="GEN", day=DAY, session_id=daily)
+    v = overview(client)
+    assert [(x["code"], x["count"]) for x in v["sites"]] == [("GEN", 2)] and v["sites_done"] == []
+
+
+def test_repairs_from_before_the_update_count_too(client, user):
+    errors(user, "GEN", 3)
+    LearnSession.objects.create(
+        user=user, day=DAY, kind="repair", lesson_id="GEN", finished_at=clock.day_offset(0),
+        stats={"right": 9, "total": 10, "errors": {"GEN": 1}},
+    )  # fmt: skip
+    assert overview(client)["sites"] == []
+    errors(user, "GEN", 2, days_ago=0)
+    assert overview(client)["sites"][0]["count"] == 2
+
+
 def test_a_weak_repair_leaves_the_site_open(client, user):
     errors(user, "GEN", 3)
     assert repair(client, user, "GEN", wrong=5)["repair"]["done"] is False
