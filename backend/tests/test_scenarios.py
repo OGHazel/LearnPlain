@@ -341,3 +341,21 @@ def test_common_alternatives_count_in_role_plays(db, sid, model, said):
     ]
     assert steps, "Schritt nicht gefunden"
     assert all(tasks._role_hit(st, said) for st in steps)
+
+
+@pytest.mark.parametrize(
+    ("sid", "model", "said", "ok"),
+    [
+        ("A2-K7-S20", "¿Qué llevo?", "¿Qué llevas?", False),
+        ("A2-K7-S20", "¿Qué llevo?", "¿Qué trae?", False),
+        ("A2-K7-S20", "¿Qué llevo?", "¿Qué traigo?", True),
+        ("A2-K7-S20", "¿Qué llevo?", "¿Tengo que traer algo?", True),
+        ("C1-K17-S55", "un acuse de recibo", "Confirmo su cita.", False),
+        ("C1-K17-S55", "un acuse de recibo", "Le ruego que confirme la recepción.", True),
+    ],
+)
+def test_role_play_alternatives_are_not_too_generous(db, sid, model, said, ok):
+    steps = [
+        st for u in catalog.need_scenario(sid)["units"] for st in u.get("steps", []) if model in st.get("model", "")
+    ]
+    assert steps and all(tasks._role_hit(st, said) is ok for st in steps)

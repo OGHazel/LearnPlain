@@ -74,7 +74,7 @@ scenarios:
         model: ¡Sí, me encanta la idea!
         hint: gern = sí, me encanta
       - type: Frag, was du mitbringen sollst.
-        acc: ["llev[oa]\\w*|tra[ei]\\w*"]
+        acc: ["llevo|traigo|lleve|traiga|(puedo|podria|debo|necesito|tengo que|hay que) (llevar|traer)"]
         model: ¿Qué llevo?
         hint: Was bringe ich mit? = ¿Qué llevo?
       - say: "Puedes llevar algo de beber. | Du kannst etwas zu trinken mitbringen."

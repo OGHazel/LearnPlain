@@ -418,7 +418,7 @@
        "you": "type",
        "q": "Frag, was du mitbringen sollst.",
        "acc": [
-        "(?<!\\w)(?:llev[oa]\\w*|tra[ei]\\w*)(?!\\w)"
+        "(?<!\\w)(?:llevo|traigo|lleve|traiga|(puedo|podria|debo|necesito|tengo que|hay que) (llevar|traer))(?!\\w)"
        ],
        "model": "¿Qué llevo?",
        "hint": "Was bringe ich mit? = ¿Qué llevo?"

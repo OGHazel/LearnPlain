@@ -45,7 +45,7 @@ scenarios:
         acc: ["adjunto", "compulsada"]
         model: Adjunto una copia compulsada del pasaporte.
       - type: Bitte um eine Empfangsbestätigung.
-        acc: ["acuse de recibo|confirm\\w*"]
+        acc: ["acuse de recibo|confirm\\w* (de |del |de la |la |el )?(recepcion|recibo|entrega)"]
         model: Les ruego que me manden un acuse de recibo.
 
   - n: 57

@@ -222,7 +222,7 @@
        "you": "type",
        "q": "Bitte um eine Empfangsbestätigung.",
        "acc": [
-        "(?<!\\w)(?:acuse de recibo|confirm\\w*)(?!\\w)"
+        "(?<!\\w)(?:acuse de recibo|confirm\\w* (de |del |de la |la |el )?(recepcion|recibo|entrega))(?!\\w)"
        ],
        "model": "Les ruego que me manden un acuse de recibo.",
        "hint": ""
