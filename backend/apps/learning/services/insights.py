@@ -1,16 +1,16 @@
 """Auswertungen des Lernstands für die Fortschrittsseite (gelesen vom Modul progress):
 Kann-Sätze, Spickzettel, Gedächtnis-Stufen, Baustellen und Zahlen."""
 
+from collections import Counter
 from datetime import timedelta
-
-from django.db.models import Count
 
 from apps.content.services import catalog
 
 from ..models import SoundStat, DayLog, ErrorLog, LearnerProfile, LearnSession, LessonState, ReviewState, ScenarioState
-from . import clock, tasks
+from . import clock, session_builder, tasks
 
 SITE_DAYS = 14
+REPAIR_PASS = 0.8  # so viel richtig: Baustelle abgehakt
 SITE_MIN = 2  # ab so vielen Fehlern in 14 Tagen gilt ein Fehlercode als Baustelle
 STAGES = [("neu", 2), ("waechst", 7), ("sitzt", 21), ("fest", None)]  # Intervall in Tagen, obere Grenze
 
@@ -52,16 +52,30 @@ def memory(user) -> dict:
     return out
 
 
-def sites(user) -> list[dict]:
+def repaired(stats: dict, code: str) -> bool:
+    """Reparatur gelungen: genug richtig, und der Fehler selbst kam kaum noch vor (fehlende Akzente gelten als richtig)."""
+    total = stats.get("total", 0)
+    slips = stats.get("errors", {}).get(code, 0)
+    return total > 0 and stats["right"] / total >= REPAIR_PASS and slips / total <= 1 - REPAIR_PASS
+
+
+def sites(user) -> dict[str, list[dict]]:
+    """Offene und abgehakte Baustellen. Eine gelungene Reparatur hakt ab; danach zählen nur neue Fehler."""
     since = clock.today() - timedelta(days=SITE_DAYS)
-    rows = (
-        ErrorLog.objects.filter(user=user, day__gte=since)
-        .values("code")
-        .annotate(n=Count("id"))
-        .filter(n__gte=SITE_MIN)
-        .order_by("-n", "code")
-    )
-    return [{"code": r["code"], "label": tasks.CODES.get(r["code"], r["code"]), "count": r["n"]} for r in rows[:5]]
+    fixed: dict[str, int] = {}  # Fehlercode -> letzte gelungene Reparatur
+    repairs = LearnSession.objects.filter(user=user, kind="repair", finished_at__isnull=False, day__gte=since)
+    for sid, code, stats in repairs.order_by("id").values_list("id", "lesson_id", "stats"):
+        if repaired(stats or {}, code):
+            fixed[code] = sid
+    count: Counter[str] = Counter()
+    for code, sid in ErrorLog.objects.filter(user=user, day__gte=since).values_list("code", "session_id"):
+        count[code] += (sid or 0) > fixed.get(code, -1)
+    name = lambda code: {"code": code, "label": tasks.CODES.get(code, code)}  # noqa: E731
+    rows = sorted(((n, code) for code, n in count.items() if n >= SITE_MIN), key=lambda x: (-x[0], x[1]))[:5]
+    return {
+        "open": [{**name(code), "count": n, "repairable": session_builder.can_repair(user, code)} for n, code in rows],
+        "done": [name(code) for code in sorted(fixed) if count[code] < SITE_MIN],
+    }
 
 
 def numbers(user, last_speed: int | None) -> dict:

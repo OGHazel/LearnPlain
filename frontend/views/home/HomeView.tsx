@@ -48,8 +48,11 @@ export default function HomeView() {
           {v.sites.length ? v.sites.map(s => (
             <div key={s.code} className="row site">
               <div className="grow">{s.label} <span className="muted small">· {s.count}×</span></div>
-              <a className="linkbtn" href={`/lernen?art=repair&code=${s.code}`}>Reparieren · 5 Min</a>
+              {s.repairable ? <a className="linkbtn" href={`/lernen?art=repair&code=${s.code}`}>Reparieren · 5 Min</a>
+                : <span className="muted small">noch zu wenig Übungsstoff, kommt mit den nächsten Lektionen</span>}
             </div>)) : <div className="muted">Keine Baustellen. 👷 Alles im grünen Bereich.</div>}
+          {v.sites_done.map(s => <div key={s.code} className="site muted">✅ {s.label} <span className="small">· repariert</span></div>)}
+          {v.sites.length > 0 && <div className="muted small">Ab 80 % richtig ist eine Baustelle abgehakt. Neue Fehler können sie wieder öffnen.</div>}
         </div>
 
         {v.sound_sites.length > 0 && <>

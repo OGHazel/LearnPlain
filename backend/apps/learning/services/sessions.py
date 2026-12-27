@@ -13,7 +13,7 @@ from django.utils import timezone
 from apps.content.services import catalog
 
 from ..models import Answer, DayLog, ErrorLog, LearnerProfile, LearnSession, LessonState, SoundStat
-from . import clock, garden, planner, reviews, seen, scenarios, session_builder, tasks, vocab
+from . import clock, garden, insights, planner, reviews, seen, scenarios, session_builder, tasks, vocab
 
 
 class NotPlaced(Exception):
@@ -29,9 +29,6 @@ class Conflict(Exception):
 
 
 EXTRA = ("entry", "scenario", "prep", "repair", "pick", "words")  # zusätzlich möglich, zählen nicht als Tagessitzung
-REPAIR_MIN = 3
-
-
 ADAPT_MIN_ANSWERS = 4
 ADAPT_THRESHOLD = 0.7  # darunter: Zusatzaufgaben bzw. am Folgetag festigen
 CHECK_PASS = 0.85
@@ -137,8 +134,9 @@ def start(
         )
         if open_:
             return open_
-        built = session_builder.repair_tasks(user, code, random.Random(f"{user.id}:{day}:repair:{code}"))
-        if len(built) < REPAIR_MIN:
+        nr = LearnSession.objects.filter(user=user, kind="repair", lesson_id=code).count()  # jedes Mal andere Aufgaben
+        built = session_builder.repair_tasks(user, code, random.Random(f"{user.id}:{nr}:repair:{code}"))
+        if len(built) < session_builder.REPAIR_MIN:
             raise Conflict("Für diese Baustelle gibt es noch zu wenig Übungsstoff aus deinen Lektionen.")
         # Fehlercode steht in lesson_id (kein eigenes Feld nötig)
         return LearnSession.objects.create(
@@ -426,6 +424,8 @@ def finish(user, s: LearnSession) -> dict:
 
     top = max(st["errors"].items(), key=lambda kv: kv[1], default=None)
     result["top_error"] = {"code": top[0], "label": tasks.CODES.get(top[0], top[0]), "count": top[1]} if top else None
+    if s.kind == "repair":
+        result["repair"] = {"done": insights.repaired(st, s.lesson_id), "goal": round(100 * insights.REPAIR_PASS)}
     if s.kind == "words":
         result["words_left"] = garden.count_due(user)
     result["due_tomorrow"] = garden.due_tomorrow(user)

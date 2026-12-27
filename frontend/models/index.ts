@@ -62,7 +62,8 @@ export type Overview = {
   can: { text: string; source: "lesson" | "scenario" | "check"; placed: boolean; emoji?: string }[];
   cheat: { id: string; title: string; emoji: string; merk: Merk }[];
   memory: { neu: number; waechst: number; sitzt: number; fest: number; total: number };
-  sites: { code: string; label: string; count: number }[];
+  sites: { code: string; label: string; count: number; repairable: boolean }[];
+  sites_done: { code: string; label: string }[];   // durch eine gelungene Reparatur abgehakt
   sound_sites: { id: string; e?: string; t?: string; tip?: string; n: number; ok: number; rate: number }[];
   numbers: { days: number; rate: number | null; speed: number | null };
 };
@@ -95,6 +96,7 @@ export type Feedback = { exact?: string; why?: string; hint?: string; rule?: str
   score?: number; words?: { w: string; score: number; status: "g" | "y" | "r" }[];
   issues?: { id: string; word: string; g: string; exp: string; got: string }[]; heard?: string | null; unsure?: boolean };
 export type SessionResult = { pct: number; new_cards: number; can: string | null; consolidate: boolean; due_tomorrow: number; words_left?: number;
+  repair?: { done: boolean; goal: number };
   check: { passed: boolean; pct: number; goal: number } | null;
   entry?: { lesson: string; passed: boolean; right: number; total: number };
   scenario?: { id: string; unit: number; units: number; done: boolean }; top_error: { code: string; label: string; count: number } | null };

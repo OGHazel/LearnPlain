@@ -6,6 +6,7 @@ practice (Tippen, Satzbau, Gemischtes mit Altem, Wörter) · apply (Lesen, Schre
 
 import math
 import random
+import re
 
 from apps.content.services import catalog
 
@@ -14,6 +15,7 @@ from . import clock, reviews, tasks, vocab
 from .garden import DAILY_WORDS, MAX_RULE_CARDS, WORD_ROUND, due_words
 
 NEW_WORDS = 8
+ACCENT = re.compile("[áéíóú]")
 SPOKEN = 2  # davon laut gesagt, wenn das Mikrofon an ist
 
 
@@ -45,6 +47,15 @@ def due_rules(user) -> list:
     return list(reviews.due_until(user, clock.day_offset(1)).filter(item_kind="rule").order_by("due")[:MAX_RULE_CARDS])
 
 
+def _card(card: str, reps: int) -> dict | None:
+    """Regelkarte als Aufgabe; hat sie Varianten, kommt jedes Mal ein anderer Satz zur gleichen Regel."""
+    it = tasks.card_item(card)
+    if it and it.get("vars"):
+        p, a = it["vars"][reps % len(it["vars"])]
+        it = {**{k: v for k, v in it.items() if k != "vars"}, "p": p, "a": [a], "accent": a}
+    return it
+
+
 def _word_card(st) -> dict | None:
     w = vocab.task_item(st.item_id)
     return _t("warm", "vflip" if st.skill == reviews.RECOGNIZE else "vtype", w, review=True) if w else None
@@ -54,13 +65,9 @@ def warm_tasks(user, rng, words: int = DAILY_WORDS) -> list[dict]:
     """Aufwärmen: fällige Regelkarten und höchstens `words` Wörter (der Rest wartet im Wörterbuch)."""
     out = []
     for st in due_rules(user):
-        it = tasks.card_item(st.item_id)
-        if not it:
-            continue
-        if it.get("vars"):  # Karte mit Varianten: jedes Mal ein anderer Satz zur gleichen Regel
-            p, a = it["vars"][st.reps % len(it["vars"])]
-            it = {**{k: v for k, v in it.items() if k != "vars"}, "p": p, "a": [a], "accent": a}
-        out.append(_t("warm", "review", it, lk=st.item_id.split(":")[0]))
+        it = _card(st.item_id, st.reps)
+        if it:
+            out.append(_t("warm", "review", it, lk=st.item_id.split(":")[0]))
     out += [t for st in due_words(user, words) if (t := _word_card(st))]
     syn = vocab.syn_candidates(user)
     if syn:
@@ -285,15 +292,37 @@ def prep_tasks(user, sc: dict, rng) -> list[dict]:
 REPAIR_TASKS = 10  # etwa 5 Minuten
 
 
+REPAIR_MIN = 3  # mit weniger Aufgaben lohnt keine Reparatur
+
+
 def repair_tasks(user, code: str, rng) -> list[dict]:
-    """Baustelle reparieren: Aufgaben mit diesem Fehlercode aus gelernten oder erkannten Lektionen."""
-    pool = []
-    for L in done_lessons(user):
+    """Baustelle reparieren: Aufgaben mit diesem Fehlercode aus gelernten oder erkannten Lektionen. Reichen sie nicht,
+    füllen Regelkarten auf, bei Wortschatz und Akzenten eigene Wörter."""
+    pool: list[tuple[str, dict, str | None]] = []
+    done = done_lessons(user)
+    for L in done:
         pool += [("choice", x, L["id"]) for x in L.get("choice", []) + L.get("mixed", []) if x.get("code") == code]
         pool += [("type", x, L["id"]) for x in L.get("type", []) if x.get("code") == code]
     rng.shuffle(pool)
+    more: list[tuple[str, dict, str | None]] = []
+    if len(pool) < REPAIR_TASKS:
+        for L in done:
+            for n, x in enumerate(L.get("srs", [])):
+                if x["code"] == code and (it := _card(f"{L['id']}:{n}", rng.randrange(4))):
+                    more.append(("review", it, L["id"]))
+        if code in ("LEX", "ORT"):
+            own = [w for i in sorted(vocab.known_ids(user)) if (w := vocab.task_item(i))]
+            more += [("vtype", w, None) for w in own if code == "LEX" or ACCENT.search(w["es"])]
+        rng.shuffle(more)
     info = f"Baustelle: {tasks.CODES.get(code, code)}"
-    return [_t("practice", typ, x, lk=lid, info=info) for typ, x, lid in pool[:REPAIR_TASKS]]
+    return [
+        _t("practice", typ, x, info=info, **({"lk": lid} if lid else {}))
+        for typ, x, lid in (pool + more)[:REPAIR_TASKS]
+    ]
+
+
+def can_repair(user, code: str) -> bool:
+    return len(repair_tasks(user, code, random.Random(0))) >= REPAIR_MIN
 
 
 ENTRY_TASKS = 5
