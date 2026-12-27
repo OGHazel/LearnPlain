@@ -59,10 +59,10 @@ def word_id(form: str) -> str | None:
     """Das eine Wort, zu dem eine angetippte oder getippte Form am ehesten gehört: Grundform vor gebeugter Form,
     früheres im Kurs vor späterem. Funktionswörter und Wendungen zählen nicht."""
     form, ver = form.strip().lower(), version()
-    if form in _glossary(ver):
-        return None
     words = _words(ver)
     for _ in range(3):  # wie beim Antippen: bis zu zwei angehängte Pronomen abtrennen
+        if form in _glossary(ver):  # „Lola“ ist kein „lo“
+            return None
         ids = [i for i in _form_ids(form, ver) if " " not in ARTICLE.sub("", words[i]["es"])]
         if ids:
             return next((i for i in ids if ARTICLE.sub("", words[i]["es"]).lower() == form), ids[0])
@@ -73,9 +73,18 @@ def word_id(form: str) -> str | None:
     return None
 
 
+def _mid_sentence(text: str, m: re.Match) -> bool:
+    before = text[: m.start()].rstrip(" \"'«“”„(")
+    return bool(before) and before[-1] not in ".!?¿¡:…–-\n"
+
+
 def word_ids(text: str) -> list[str]:
-    """Inhaltswörter eines spanischen Textes, jedes einmal, in Lesereihenfolge."""
-    found = (word_id(t) for t in TOKEN.findall(text.lower()))
+    """Inhaltswörter eines spanischen Textes, jedes einmal, in Lesereihenfolge. Großgeschriebenes mitten im Satz
+    ist ein Name: „Me llamo Tomás“ übt nicht „tomar“."""
+    if text.isupper():
+        text = text.lower()
+    tokens = (m for m in TOKEN.finditer(text) if not (m[0][0].isupper() and _mid_sentence(text, m)))
+    found = (word_id(m[0]) for m in tokens)
     return list(dict.fromkeys(i for i in found if i))
 
 
@@ -239,7 +248,7 @@ def _glossary(ver: int) -> dict:
     return row.data.get("func", {}) if row else {}
 
 
-TOKEN = re.compile(r"[a-záéíóúüñ]+")
+TOKEN = re.compile(r"[a-záéíóúüñ]+", re.IGNORECASE)
 ARTICLE = re.compile(r"^(el|la|los|las) ")
 ENCLITIC = re.compile(r"(me|te|se|le|lo|la|nos|os|les|los|las)$")
 
