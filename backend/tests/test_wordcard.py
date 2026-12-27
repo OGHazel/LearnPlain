@@ -159,3 +159,21 @@ def test_words_of_recognized_lessons_count_as_known(client, user):
     LessonState.objects.create(user=user, lesson_id=L["id"], status=LessonState.SKIPPED, day=DAY)
     after = scenarios.count(sc, scenarios.word_state(user, scenarios.words_of(sc)))
     assert after["ok"] > before["ok"] == 0 and after["total"] == before["total"]
+
+
+@pytest.mark.parametrize(
+    "text, want",
+    [
+        ("Me llamo Tomás.", ["llamar"]),
+        ("Soy Lola y vivo en Dolores İİİİİİ", ["ser", "vivir"]),
+        ("ME GUSTA LA MESA", ["gustar", "mesa"]),
+        ("La mesa es grande. Mesas, ¿Mesa? «Mesa»", ["mesa", "ser", "grande"]),
+    ],
+)
+def test_names_are_not_vocabulary(user, text, want):
+    """Regression (Review): Tomás stand als tomar, Lola als lo, Dolores als dolor im Heft."""
+    assert catalog.word_ids(text) == want
+
+
+def test_stripped_pronouns_leave_no_function_words(user):
+    assert catalog.word_id("lola") is None
