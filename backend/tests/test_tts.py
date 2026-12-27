@@ -241,3 +241,18 @@ def test_many_errors_stop_the_run(client, tmp_path, settings, monkeypatch):
     monkeypatch.setattr(PickyEngine, "bad", {"*"})
     with pytest.raises(RuntimeError, match="kein Ton"):
         audio_renderer.render(tmp_path, "dummy", only=("word",), limit=200)
+
+
+def test_ctrl_c_stops_parallel_run_quickly(client, tmp_path, settings):
+    # Changes after CR 15: nach Strg+C renderten die Prozesse die ganze restliche Warteschlange weiter
+    from apps.content.models import AudioClip
+
+    def log(line):
+        if "Clips/s" in line:  # erste Fortschrittszeile: jetzt drückt jemand Strg+C
+            raise KeyboardInterrupt
+
+    with pytest.raises(KeyboardInterrupt):
+        audio_renderer.render(tmp_path, "dummy", only=("word",), limit=600, workers=2, log=log)
+    files = {p.name for p in tmp_path.glob("*/*")}
+    assert 60 <= len(files) < 200, len(files)  # Fortschritt kommt bei 60
+    assert {f.split("/")[1] for f in AudioClip.objects.values_list("file", flat=True)} == files  # nichts verloren

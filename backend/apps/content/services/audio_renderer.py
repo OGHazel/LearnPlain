@@ -97,23 +97,27 @@ def render(
             batches = [items[k : k + BATCH] for k in range(0, len(items), BATCH)]
             # ProcessPoolExecutor statt multiprocessing.Pool: stirbt ein Prozess oder scheitert das Laden der
             # Stimme, bricht er mit BrokenProcessPool ab, statt Prozesse endlos neu zu starten oder zu hängen
-            with ProcessPoolExecutor(
-                workers,
-                mp_context=mp.get_context("spawn"),
-                initializer=render_worker.start,
-                initargs=(engine, voice, threads),
-            ) as pool:
-                futures = [pool.submit(render_worker.work, str(root), b) for b in batches]
-                try:
-                    for f in as_completed(futures):
-                        for res in f.result():
-                            finish(*res)
-                except BrokenProcessPool as ex:
-                    pool.shutdown(cancel_futures=True)
-                    raise RuntimeError(
-                        "Arbeitsprozess abgestürzt oder Stimme nicht ladbar (Stimme vorhanden? genug RAM für "
-                        f"{workers} Prozesse?). Ohne --workers zeigt der Lauf die genaue Meldung."
-                    ) from ex
+            ctx = mp.get_context("spawn")
+            stop = ctx.Event()
+            pool = ProcessPoolExecutor(
+                workers, mp_context=ctx, initializer=render_worker.start, initargs=(engine, voice, threads, stop)
+            )
+            futures = [pool.submit(render_worker.work, str(root), b) for b in batches]
+            try:
+                for f in as_completed(futures):
+                    for res in f.result():
+                        finish(*res)
+            except BrokenProcessPool as ex:
+                raise RuntimeError(
+                    "Arbeitsprozess abgestürzt oder Stimme nicht ladbar (Stimme vorhanden? genug RAM für "
+                    f"{workers} Prozesse?). Ohne --workers zeigt der Lauf die genaue Meldung."
+                ) from ex
+            finally:  # Abbruch: Offenes verwerfen, laufende Clips zu Ende bringen und mitnehmen
+                stop.set()
+                pool.shutdown(cancel_futures=True)
+                for f in futures:
+                    if not f.cancelled() and not f.exception():
+                        existing.update({h: root / h[:2] / name for h, name, _ in f.result() if name})
     finally:  # auch bei Abbruch (Fehler, Strg+C): was fertig ist, kommt in die App
         rows = [
             AudioClip(

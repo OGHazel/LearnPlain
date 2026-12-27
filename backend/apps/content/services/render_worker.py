@@ -3,11 +3,14 @@
 nur der Hauptprozess."""
 
 import os
+import signal
 from pathlib import Path
+from typing import Any
 
 from .tts import ENGINES, Engine, to_opus
 
 _tts: Engine | None = None
+_stop: Any = None  # multiprocessing.Event: der Hauptprozess bricht ab
 
 
 def render_file(tts: Engine, root: Path, h: str, text: str) -> Path:
@@ -21,8 +24,9 @@ def render_file(tts: Engine, root: Path, h: str, text: str) -> Path:
     return part.replace(sub / f"{h}{part.suffix}")
 
 
-def start(engine: str, voice: str, threads: int) -> None:
+def start(engine: str, voice: str, threads: int, stop: Any) -> None:
     """Initialisierung je Prozess: Rechen-Threads begrenzen, dann Stimme laden."""
+    signal.signal(signal.SIGINT, signal.SIG_IGN)  # Strg+C geht an alle Prozesse; anhalten sagt der Hauptprozess
     for var in ("OMP_NUM_THREADS", "MKL_NUM_THREADS"):
         os.environ[var] = str(threads)
     import django  # noqa: PLC0415
@@ -34,7 +38,8 @@ def start(engine: str, voice: str, threads: int) -> None:
         torch.set_num_threads(threads)
     except ImportError:
         pass
-    global _tts
+    global _tts, _stop
+    _stop = stop
     _tts = ENGINES[engine](voice)
 
 
@@ -47,7 +52,12 @@ def try_file(tts: Engine, root: Path, h: str, text: str) -> tuple[str, str, str]
 
 
 def work(root: str, batch: list[tuple[str, str]]) -> list[tuple[str, str, str]]:
-    """Ein Paket Clips rendern."""
+    """Ein Paket Clips rendern; bei einem Abbruch nur den laufenden Clip zu Ende bringen."""
     if _tts is None:
         raise RuntimeError("Arbeitsprozess ohne Stimme: start() lief nicht")
-    return [try_file(_tts, Path(root), h, text) for h, text in batch]
+    done = []
+    for h, text in batch:
+        if _stop is not None and _stop.is_set():
+            break
+        done.append(try_file(_tts, Path(root), h, text))
+    return done
