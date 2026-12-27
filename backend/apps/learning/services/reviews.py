@@ -10,10 +10,16 @@ from .srs import MASTERED_DAYS, schedule
 RECOGNIZE, PRODUCE, RULE = ReviewState.RECOGNIZE, ReviewState.PRODUCE, ReviewState.RULE
 
 
+def _review(st: ReviewState, grade: int) -> None:
+    # updated setzt nur save(), also eine Antwort; Antippen (update) lässt es stehen
+    elapsed = (timezone.localdate() - timezone.localtime(st.updated).date()).days
+    schedule(st, grade, elapsed=elapsed)
+    st.save()
+
+
 def record(user, item_kind: str, item_id: str, grade: int, skill: str = RECOGNIZE) -> dict:
     st, _ = ReviewState.objects.get_or_create(user=user, item_kind=item_kind, item_id=item_id, skill=skill)
-    schedule(st, grade)
-    st.save()
+    _review(st, grade)
     return {"item_id": st.item_id, "due": st.due, "interval": st.interval}
 
 
@@ -23,8 +29,7 @@ def record_if_exists(user, item_kind: str, item_id: str, grade: int, skill: str)
     st = ReviewState.objects.filter(user=user, item_kind=item_kind, item_id=item_id, skill=skill).first()
     if st is None:
         return False
-    schedule(st, grade)
-    st.save()
+    _review(st, grade)
     return True
 
 

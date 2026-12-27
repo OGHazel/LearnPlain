@@ -10,7 +10,9 @@ from django.utils import timezone
 MASTERED_DAYS = 21
 
 
-def schedule(state, grade: int, now=None):
+def schedule(state, grade: int, now=None, elapsed: int | None = None):
+    """elapsed: Kalendertage seit der letzten Wiederholung. Kam die Karte früher dran als geplant (angetippt oder
+    am selben Tag noch einmal), wächst der Abstand nur aus der wirklich vergangenen Zeit und schrumpft nicht."""
     now = now or timezone.now()
     grade = max(0, min(3, grade))
     if grade == 0:
@@ -19,6 +21,9 @@ def schedule(state, grade: int, now=None):
         state.interval = 0
         state.ease = max(1.3, state.ease - 0.2)
         state.due = now + timedelta(minutes=10)
+    elif elapsed is not None and state.reps and elapsed < int(state.interval):
+        state.interval = max(state.interval, round(elapsed * state.ease, 1))
+        state.due = now + timedelta(days=state.interval)
     else:
         state.reps += 1
         if state.reps == 1:
