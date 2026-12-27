@@ -41,7 +41,7 @@ docker compose logs backend | grep -A2 Einladungslink
 ```
 
 Windows: Den Projektordner nicht in OneDrive (auch nicht auf dem Desktop, wenn OneDrive ihn sichert)
-ablegen, sondern zum Beispiel unter `C:\dev\LearnPlain`. Sonst landen `secrets/` und rund 19.000 Audiodateien in der Cloud.
+ablegen, sondern zum Beispiel unter `C:\dev\LearnPlain`. Sonst landen `secrets/` und rund 20.000 Audiodateien in der Cloud.
 Der erste Build dauert je nach Rechner und Leitung 10 Minuten und mehr, spätere kommen aus dem Cache.
 
 Windows (PowerShell im Projektordner, nur Docker Desktop nötig; das Skript läuft in einem
@@ -152,7 +152,7 @@ Zurück: `main` des alten Stands auschecken, neu bauen und das Backup einspielen
 ## Audio (einmal vorab rendern)
 
 Gerendert werden Wörter, Beispielsätze, Puzzles, alle spanischen Sätze aus Lektionen und Szenarien (Lücken mit
-Lösung) und jede Wortform daraus fürs Antippen, zusammen rund 19.000 Clips. Ohne Clips liest die Browserstimme vor.
+Lösung) und jede Wortform daraus und aus den Beispielsätzen fürs Antippen, zusammen rund 20.000 Clips. Ohne Clips liest die Browserstimme vor.
 Die App muss laufen (Abschnitt Start), denn die Zuordnung Text zu Clip steht in der Datenbank.
 
 Zwei Engines stehen zur Wahl, beide laufen auf der CPU. Es gilt immer die Stimme des letzten Laufs:
@@ -176,7 +176,7 @@ docker compose --profile kokoro build kokoro
 # 2. Modell laden (~330 MB, bleibt im Volume hfcache) und Stimme anhören: 10 Sätze, mit em_alex und em_santa wiederholen
 docker compose --profile kokoro run --rm kokoro python manage.py render_audio --engine kokoro --voice ef_dora --only sentence --limit 10
 
-# 3. Tempo messen: 19.000 geteilt durch die Clips/s ergibt die Laufzeit in Sekunden
+# 3. Tempo messen: 20.000 geteilt durch die Clips/s ergibt die Laufzeit in Sekunden
 docker compose --profile kokoro run --rm kokoro python manage.py render_audio --engine kokoro --voice ef_dora --workers 4 --limit 200
 
 # 4. Alles rendern

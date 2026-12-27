@@ -43,6 +43,9 @@ def _walk(node: Any, out: list[str], key: str = "") -> None:
             out.append(fill(s, sol))
         if isinstance(node.get("t"), str) and ("ok" in node or "fb" in node):  # Auswahl im Rollenspiel
             out.append(node["t"])
+        w = node.get("w")
+        if isinstance(w, list) and "de" in node and all(isinstance(x, str) for x in w):  # Satz ordnen
+            out.append(" ".join(w))
         if "p" in node and solution(node):  # Wiederholungskarte: spanische Antwort
             out.append(spoken(solution(node) or ""))
         if isinstance(node.get("text"), str) and isinstance(node.get("q"), list):  # Lesetext: Fragen auf Spanisch
@@ -72,4 +75,7 @@ def sentences() -> set[str]:
 
 
 def forms() -> set[str]:
-    return {w for s in sentences() for w in WORD.findall(s.lower())}
+    """Einzelne Wörter: zum Antippen in Übungen und Beispielsätzen, dazu die Minimalpaare."""
+    texts = [*sentences(), *(w["ex_es"] for w in catalog.words().values())]
+    texts += [p[side]["es"] for p in catalog.speech().get("pairs", []) for side in ("a", "b")]
+    return {w for s in texts for w in WORD.findall(s.lower())}

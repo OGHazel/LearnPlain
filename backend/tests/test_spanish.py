@@ -125,3 +125,28 @@ def test_every_rendered_sentence_can_be_found(client):
     longest = max(s, key=len)
     assert client.get("/api/content/audio", {"text": longest}).status_code == 200
     assert client.get("/api/content/audio", {"text": "x" * (AUDIO_TEXT_MAX + 1)}).status_code == 422
+
+
+def test_everything_the_app_speaks_has_a_clip(db):
+    # Changes after CR 15: „Satz ordnen“, Minimalpaare und Wörter aus Beispielsätzen fielen auf die Browserstimme zurück
+    from apps.content.models import Word
+    from apps.content.services import catalog
+
+    clips = {t for _, _, t in audio_renderer.targets(set(audio_renderer.KINDS))}
+    orders: list[str] = []
+
+    def walk(n):
+        if isinstance(n, dict):
+            if isinstance(n.get("w"), list) and "de" in n:
+                orders.append(tasks._say("order", n) or "")
+            for v in n.values():
+                walk(v)
+        elif isinstance(n, list):
+            for v in n:
+                walk(v)
+
+    walk([*catalog.lessons(), *catalog.checks(), *catalog.scenarios()])
+    assert orders and not set(orders) - clips
+    assert not {p[side]["es"] for p in catalog.speech()["pairs"] for side in "ab"} - clips
+    examples = Word.objects.exclude(ex_es="").values_list("ex_es", flat=True)
+    assert not {w for ex in examples for w in spanish.WORD.findall(ex.lower())} - clips
