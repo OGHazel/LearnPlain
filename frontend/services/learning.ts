@@ -81,10 +81,15 @@ export function whenQuiet(pause = 250, max = 60_000): Promise<void> {
   });
 }
 
-// Vor dem ersten Klick oder Tastendruck darf eine Seite nichts abspielen (NotAllowedError): dann nachholen
-const GESTURES = ["pointerdown", "keydown"] as const;
-function onFirstGesture(run: () => void) {
-  const go = () => { for (const g of GESTURES) window.removeEventListener(g, go); run(); };
+// Vor der ersten Eingabe darf eine Seite nichts abspielen (NotAllowedError): dann nachholen. Welche Eingabe zählt,
+// entscheidet der Browser (Touch erst beim Loslassen, Escape gar nicht), darum bis zum Erfolg weiter versuchen.
+const GESTURES = ["pointerdown", "pointerup", "click", "keydown"] as const;
+function playOnGesture(a: HTMLAudioElement, failed: () => void) {
+  const forget = () => { for (const g of GESTURES) window.removeEventListener(g, go); };
+  const go = () => {
+    if (playing !== a) return forget();   // inzwischen spricht etwas anderes
+    a.play().then(forget, e => { if ((e as Error)?.name !== "NotAllowedError") { forget(); failed(); } });
+  };
   for (const g of GESTURES) window.addEventListener(g, go);
 }
 
@@ -103,9 +108,8 @@ export async function speak(text: string, audioUrl?: string | null, wait = false
     try { await a.play(); }
     catch (e) {   // Browserstimme nur, wenn der Clip selbst nicht geht
       if (playing !== a) end();   // inzwischen von einer neuen Ausgabe abgelöst
-      else if ((e as Error)?.name === "NotAllowedError") {
-        onFirstGesture(() => { if (playing === a) a.play().catch(end); });
-      } else { end(); return await speakBrowser(text, wait); }
+      else if ((e as Error)?.name === "NotAllowedError") playOnGesture(a, end);
+      else { end(); return await speakBrowser(text, wait); }
     }
     if (wait) await ended;
   } finally { searching(); }
