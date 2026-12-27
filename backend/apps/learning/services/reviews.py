@@ -56,10 +56,6 @@ def due_until(user, until):
     return ReviewState.objects.filter(user=user, due__lt=until)
 
 
-def due_count(user) -> int:
-    return ReviewState.objects.filter(user=user, due__lte=timezone.now()).count()
-
-
 def word_intervals(user) -> dict[str, float]:
     """item_id -> Intervall in Tagen, für alle gesehenen Wörter."""
     return dict(

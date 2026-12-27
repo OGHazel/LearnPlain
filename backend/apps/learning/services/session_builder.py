@@ -11,9 +11,8 @@ from apps.content.services import catalog
 
 from ..models import LessonState
 from . import clock, reviews, tasks, vocab
-from .garden import DAILY_WORDS, WORD_ROUND, due_words
+from .garden import DAILY_WORDS, MAX_RULE_CARDS, WORD_ROUND, due_words
 
-MAX_RULE_CARDS = 15
 NEW_WORDS = 8
 SPOKEN = 2  # davon laut gesagt, wenn das Mikrofon an ist
 

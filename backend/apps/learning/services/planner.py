@@ -58,9 +58,10 @@ def days_since_new(user, profile) -> int:
 
 def plan(user, profile) -> dict[str, Any]:
     """Art der heutigen Sitzung mit Kapiteln; Grundlage für Anzeige und Sitzungsaufbau."""
-    rules, words = garden.daily_load(user)
+    rules, words = garden.all_due(user)
     today_words = min(words, garden.DAILY_WORDS)
-    due = rules + today_words
+    due = min(rules, garden.MAX_RULE_CARDS) + today_words  # so viel nimmt die Sitzung wirklich
+    backlog = rules + today_words  # sperrt neuen Stoff
     nxt = next_lesson(user)
     kind: str = "review"
     lesson: dict | None = None
@@ -68,7 +69,7 @@ def plan(user, profile) -> dict[str, Any]:
         kind, lesson = "check", catalog.checks()[0] if catalog.checks() else None
     elif profile.consolidate and catalog.lesson(profile.consolidate):
         kind, lesson = "consolidate", catalog.lesson(profile.consolidate)
-    elif nxt is not None and (due <= MAX_DUE_FOR_NEW or days_since_new(user, profile) >= MAX_DAYS_WITHOUT_NEW):
+    elif nxt is not None and (backlog <= MAX_DUE_FOR_NEW or days_since_new(user, profile) >= MAX_DAYS_WITHOUT_NEW):
         kind, lesson = "lesson", nxt
     if lesson is None:  # z. B. keine Nachprüfung im Inhalt: dann Wiederholung
         kind = "review"
@@ -87,7 +88,7 @@ def plan(user, profile) -> dict[str, Any]:
         "entry": lambda: f"🔎 Kurzer Check: {title} – kannst du das schon?",
         "review": lambda: (
             "🔁 Viele Wiederholungen – heute kein neuer Stoff"
-            if due > MAX_DUE_FOR_NEW
+            if backlog > MAX_DUE_FOR_NEW
             else "🔁 Wiederholen und festigen"
         ),
     }[kind]()

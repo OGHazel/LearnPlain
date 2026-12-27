@@ -8,6 +8,7 @@ from ..models import ReviewState
 from . import clock, reviews
 
 DAILY_WORDS = 12  # Wörter in der Tagessitzung
+MAX_RULE_CARDS = 15  # Regelkarten in der Tagessitzung
 WORD_ROUND = 20  # Wörter je Übungsrunde aus dem Wörterbuch
 STAGES = (3, 7, 21)  # Abstand in Tagen, ab dem ein Wort die nächste Stufe erreicht (wie memoryIcon im Frontend)
 
@@ -27,8 +28,8 @@ def _watered_today(user) -> set[str]:
 
 def due_words(user, limit: int | None = None, days: int = 1) -> list[ReviewState]:
     """Heute fällige Wörter (days=2: bis morgen), je Wort eine Karte (die schwächere Fähigkeit) und höchstens
-    einmal am Tag. Zuerst, was gemessen an seinem Abstand
-    am längsten wartet: Ein Setzling vertrocknet schneller als ein Baum."""
+    einmal am Tag. Zuerst, was gemessen an seinem Abstand am längsten wartet:
+    Ein Setzling vertrocknet schneller als ein Baum."""
     per: dict[str, ReviewState] = {}
     words = catalog.words()
     done = _watered_today(user) if days == 1 else set()
@@ -45,16 +46,16 @@ def count_due(user, days: int = 1) -> int:
     return len(due_words(user, days=days))
 
 
-def daily_load(user, days: int = 1) -> tuple[int, int]:
-    """(Karten der Tagessitzung ohne Wörter, alle fälligen Wörter). Die Sitzung nimmt höchstens DAILY_WORDS davon."""
-    rules = reviews.due_until(user, clock.day_offset(days)).exclude(item_kind="word").count()
+def all_due(user, days: int = 1) -> tuple[int, int]:
+    """(alle fälligen Regelkarten, alle fälligen Wörter). Karten aus Spielen kommen in keiner Sitzung vor."""
+    rules = reviews.due_until(user, clock.day_offset(days)).filter(item_kind="rule").count()
     return rules, count_due(user, days)
 
 
 def due_tomorrow(user) -> int:
     """So viele Wiederholungen bringt die Tagessitzung morgen mit."""
-    rules, words = daily_load(user, days=2)
-    return rules + min(words, DAILY_WORDS)
+    rules, words = all_due(user, days=2)
+    return min(rules, MAX_RULE_CARDS) + min(words, DAILY_WORDS)
 
 
 def summary(user) -> dict:
