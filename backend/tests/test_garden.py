@@ -7,7 +7,7 @@ import pytest
 from django.contrib.auth import get_user_model
 
 from apps.content.services import catalog
-from apps.learning.models import LearnerProfile, ReviewState
+from apps.learning.models import LearnerProfile, LearnSession, ReviewState
 from apps.learning.services import clock, planner, session_builder
 
 from .conftest import post
@@ -146,3 +146,28 @@ def test_tapped_words_are_due_tomorrow_however_many(client, user, monkeypatch):
     monkeypatch.setattr(clock, "today", lambda: DAY + timedelta(days=1))
     g = garden(client)
     assert g["due"] == g["total"] > 30
+
+
+def finish_round(client, sid):
+    while not (r := answer_right(client, sid)).get("finished"):
+        pass
+    return r
+
+
+def answer_right(client, sid):
+    pos = LearnSession.objects.get(id=sid).pos
+    t = server_task(sid, pos)
+    value = {"knew": True} if t["type"] == "vflip" else {"text": t["item"]["a"][0]}
+    return answer(client, sid, pos, value).json()
+
+
+def test_a_word_round_does_not_close_the_day(client, user):
+    """Regression (Review): Nach einer Wortrunde stand auf „Heute“ „Geschafft!“ ohne Weg zur Tageslektion."""
+    plant(user, 5)
+    finish_round(client, post(client, "/api/learning/sessions", {"kind": "words"}).json()["id"])
+    t = client.get("/api/learning/today").json()
+    assert t["done"] is False and t["week"]["count"] == 1  # zählt als Lerntag, aber nicht als Tagessitzung
+    daily = post(client, "/api/learning/sessions").json()
+    assert client.get("/api/learning/today").json()["done"] is False  # nur angefangen
+    LearnSession.objects.filter(id=daily["id"]).update(finished_at=clock.day_offset(0))
+    assert client.get("/api/learning/today").json()["done"] is True

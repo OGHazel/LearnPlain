@@ -28,7 +28,6 @@ class Conflict(Exception):
     pass
 
 
-DAILY = ("lesson", "consolidate", "review", "check")  # Tagessitzung: höchstens eine pro Tag
 EXTRA = ("entry", "scenario", "prep", "repair", "pick", "words")  # zusätzlich möglich, zählen nicht als Tagessitzung
 REPAIR_MIN = 3
 
@@ -165,7 +164,7 @@ def start(
     if open_:
         return open_
     # Ein Einstiegs-Check oder ein Szenario zählt nicht als Tagessitzung
-    if LearnSession.objects.filter(user=user, day=day, kind__in=DAILY).exists():
+    if planner.daily_done(user):
         raise AlreadyDone()
     plan = planner.plan(user, profile)
     return LearnSession.objects.create(
