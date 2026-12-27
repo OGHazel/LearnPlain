@@ -7,7 +7,7 @@ import pytest
 from django.contrib.auth import get_user_model
 
 from apps.content.services import catalog
-from apps.learning.models import LearnerProfile, LearnSession, ReviewState
+from apps.learning.models import LearnerProfile, LearnSession, LessonState, ReviewState
 from apps.learning.services import clock, planner, reviews, session_builder
 
 from .conftest import post
@@ -292,3 +292,25 @@ def test_resumed_daily_session_keeps_spoken_words_that_were_never_due(client, us
     a = post(client, "/api/learning/sessions", speak).json()
     b = post(client, "/api/learning/sessions", speak).json()
     assert sum(t["type"] == "vsay" for t in a["tasks"]) == sum(t["type"] == "vsay" for t in b["tasks"]) == 1
+
+
+def open_rule_cards(sid):
+    s = LearnSession.objects.get(id=sid)
+    return [t["item"]["card"] for t in s.tasks[s.pos :] if t["type"] == "review"]
+
+
+@pytest.mark.parametrize("start", [{}, {"kind": "scenario", "scenario": "A1-K1-S2"}])
+def test_resumed_session_skips_rules_practiced_elsewhere(client, user, start):
+    """Regression (Review): Nach „Üben“ am Spickzettel kamen dieselben Regelkarten in der offenen Sitzung noch einmal."""
+    LessonState.objects.create(user=user, lesson_id="L02", status=LessonState.LEARNED, day=DAY)
+    for n in range(4):
+        reviews.add_new(user, "rule", f"L02:{n}", reviews.RULE, clock.day_offset(0))
+    sid = post(client, "/api/learning/sessions", start).json()["id"]
+    cards = open_rule_cards(sid)
+    assert len(cards) == 4
+    for card in cards[:2]:
+        reviews.record(user, "rule", card, 2, reviews.RULE)
+    reviews.record(user, "rule", cards[2], 0, reviews.RULE)  # falsch: bleibt dran
+    s = post(client, "/api/learning/sessions", start).json()
+    assert s["id"] == sid and open_rule_cards(sid) == cards[2:]
+    assert "apply" in s["chapters"] or start  # der Rest der Sitzung bleibt
