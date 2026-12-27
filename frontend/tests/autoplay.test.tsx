@@ -5,11 +5,13 @@ import { afterEach, beforeEach, expect, it, vi } from "vitest";
 const speak = vi.fn(async () => {});
 const answer = vi.fn();
 const getSession = vi.fn();
+const whenQuiet = vi.fn(async () => {});
 vi.mock("@/services/learning", () => ({
   startSession: vi.fn(async () => SESSION),
   getSession: (...a: unknown[]) => getSession(...a),
   answer: (...a: unknown[]) => answer(...a),
   speak: (...a: unknown[]) => speak(...(a as [])),
+  whenQuiet: () => whenQuiet(),
 }));
 
 
@@ -25,7 +27,7 @@ const SESSION = {
 };
 const res = (over: object) => ({ ok: true, done: true, feedback: {}, next: 1, inserted: 0, finished: false, result: null, ...over });
 
-beforeEach(() => { localStorage.clear(); speak.mockClear(); answer.mockReset(); getSession.mockReset(); });
+beforeEach(() => { localStorage.clear(); speak.mockClear(); answer.mockReset(); getSession.mockReset(); whenQuiet.mockReset(); });
 afterEach(cleanup);
 
 it("liest die neue Aufgabe beim Erscheinen vor", async () => {
@@ -55,6 +57,23 @@ it("nach der Antwort: erst den Satz zu Ende sprechen, dann weiter", async () => 
   await new Promise(r => setTimeout(r, 1200));
   expect(getSession).not.toHaveBeenCalled();  // spricht noch
   await act(async () => { finish(); await new Promise(r => setTimeout(r, 500)); });
+  expect(getSession).toHaveBeenCalledTimes(1);
+});
+
+it("Rollenspiel zu Ende: erst weiter, wenn der Schlusssatz des Gegenübers verklungen ist", async () => {
+  // Changes after CR 13: die nächste Aufgabe schnitt die Verabschiedung nach 900 ms ab
+  const startSession = (await import("@/services/learning")).startSession as unknown as ReturnType<typeof vi.fn>;
+  startSession.mockResolvedValueOnce({ ...SESSION, tasks: [{ ch: "scene", type: "role", item: { steps: [], at: 0 } }, SESSION.tasks[0]] });
+  let quiet = () => {};
+  whenQuiet.mockImplementation(() => new Promise<void>(r => { quiet = r; }));
+  const h = renderHook(() => useLearnSession("daily"));
+  await waitFor(() => expect(h.result.current.task?.type).toBe("role"));
+  answer.mockResolvedValue(res({ feedback: { step_done: true, next_step: null } }));
+  getSession.mockResolvedValue({ ...SESSION, pos: 1 });
+  await act(async () => { await h.result.current.send({ text: "Adiós" }); });
+  await new Promise(r => setTimeout(r, 1200));
+  expect(getSession).not.toHaveBeenCalled();  // „¡Hasta luego!“ läuft noch
+  await act(async () => { quiet(); await new Promise(r => setTimeout(r, 500)); });
   expect(getSession).toHaveBeenCalledTimes(1);
 });
 

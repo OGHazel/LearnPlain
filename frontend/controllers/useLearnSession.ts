@@ -51,7 +51,10 @@ export function useLearnSession(kind: SessionKind = "daily", scenario = "", code
       if (r.finished) setResult(r.result);
       const say = r.feedback?.say && autoplay() ? r.feedback.say : "";
       if (!r.finished && r.done && r.ok !== false) {
-        if (say) {   // erst den vollständigen Satz zu Ende sprechen, dann weiter
+        if (task?.type === "role" && autoplay()) {   // Schlusssatz des Gegenübers erst ausklingen lassen
+          const mine = advance.current;
+          setTimeout(() => learning.whenQuiet().then(() => { if (advance.current === mine) cont(); }), 300);
+        } else if (say) {   // erst den vollständigen Satz zu Ende sprechen, dann weiter
           const mine = advance.current;
           learning.speak(say, null, true).then(() => {
             if (advance.current === mine) timer.current = setTimeout(() => { cont(); }, 300);

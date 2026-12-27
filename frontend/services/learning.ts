@@ -44,22 +44,58 @@ async function clipFor(text: string): Promise<string | null> {
 }
 
 let playing: HTMLAudioElement | null = null;
+// Wie viele Ausgaben gerade laufen (oder ihren Clip suchen); abgebrochene melden sich über `cancels` ab
+let active = 0;
+const cancels = new Set<() => void>();
+function begin(): () => void {
+  active++;
+  let done = false;
+  return () => { if (!done) { done = true; active--; } };
+}
+/** Endet bei Ende, Fehler oder Abbruch der Ausgabe und meldet sie dann ab. */
+function untilEnd(attach: (res: () => void) => void): Promise<void> {
+  const end = begin();
+  return new Promise<void>(res => {
+    const finish = () => { cancels.delete(finish); end(); res(); };
+    cancels.add(finish);
+    attach(finish);
+  });
+}
 function stop() {
   playing?.pause(); playing = null;
   if (typeof window !== "undefined" && "speechSynthesis" in window) window.speechSynthesis.cancel();
+  for (const f of [...cancels]) f();
+}
+
+/** Erfüllt, sobald eine kurze Weile nichts mehr vorgelesen wird, auch nicht zwischen zwei Sätzen. */
+export function whenQuiet(pause = 250, max = 60_000): Promise<void> {
+  const start = Date.now();
+  let quietSince = 0;
+  return new Promise(res => {
+    const tick = () => {
+      if (active) quietSince = 0; else if (!quietSince) quietSince = Date.now();
+      if ((quietSince && Date.now() - quietSince >= pause) || Date.now() - start > max) return res();
+      setTimeout(tick, 50);
+    };
+    tick();
+  });
 }
 
 /** Spielt den Text; immer nur eine Ausgabe gleichzeitig. Mit `wait` erst fertig, wenn er zu Ende gesprochen ist. */
 export async function speak(text: string, audioUrl?: string | null, wait = false): Promise<void> {
-  const url = audioUrl || await clipFor(text);
-  stop();
-  if (!url) return speakBrowser(text, wait);
-  const a = new Audio(url);
-  a.playbackRate = tempo();
-  playing = a;
-  const ended = new Promise<void>(res => { a.onended = () => res(); a.onerror = () => res(); });
-  try { await a.play(); } catch { return speakBrowser(text, wait); }
-  if (wait) await ended;
+  const searching = begin();     // schon während der Clip gesucht wird, gilt die App als „spricht“
+  try {
+    const url = audioUrl || await clipFor(text);
+    stop();
+    if (!url) return await speakBrowser(text, wait);
+    const a = new Audio(url);
+    a.playbackRate = tempo();
+    playing = a;
+    let end = () => {};
+    const ended = untilEnd(done => { end = done; a.onended = done; a.onerror = done; });
+    try { await a.play(); } catch { end(); return await speakBrowser(text, wait); }
+    if (wait) await ended;
+  } finally { searching(); }
 }
 
 /** Spanische Stimme des Browsers: Spanien zuerst, sonst irgendeine spanische; sonst entscheidet der Browser. */
@@ -73,7 +109,7 @@ function speakBrowser(text: string, wait: boolean): Promise<void> {
   const u = new SpeechSynthesisUtterance(text); u.lang = "es-ES"; u.rate = 0.9 * tempo();
   const v = spanishVoice(window.speechSynthesis.getVoices?.() ?? []);
   if (v) u.voice = v;
-  const ended = new Promise<void>(res => { u.onend = () => res(); u.onerror = () => res(); });
+  const ended = untilEnd(done => { u.onend = done; u.onerror = done; });
   window.speechSynthesis.cancel(); window.speechSynthesis.speak(u);
   return wait ? ended : Promise.resolve();
 }

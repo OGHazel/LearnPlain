@@ -64,3 +64,25 @@ it("die Browserstimme bekommt die spanische Stimme", async () => {
   await speak("¿Dónde está la estación?");
   expect(utts[0].voice).toBe(es);
 });
+
+// Changes after CR 13: „spricht gerade“ zuverlässig erkennen (Grundlage fürs Weiterschalten nach Rollenspielen)
+import { whenQuiet } from "@/services/learning";
+
+it("whenQuiet wartet, bis der Clip zu Ende ist, und auch über die Lücke zwischen zwei Sätzen", async () => {
+  const clips: { onended: (() => void) | null }[] = [];
+  vi.stubGlobal("Audio", class { playbackRate = 1; onended: (() => void) | null = null; onerror = null;
+    constructor() { clips.push(this); } play() { return Promise.resolve(); } pause() {} });
+  answer("/audio/a.opus");
+  let quiet = false;
+  const first = speak("Uno.", "/audio/a.opus", true);
+  whenQuiet(100).then(() => { quiet = true; });
+  await new Promise(r => setTimeout(r, 200));
+  expect(quiet).toBe(false);                 // Clip läuft noch
+  clips[0].onended?.(); await first;
+  const second = speak("Dos.", "/audio/b.opus", true);  // gleich der nächste Satz
+  await new Promise(r => setTimeout(r, 200));
+  expect(quiet).toBe(false);
+  clips[1].onended?.(); await second;
+  await new Promise(r => setTimeout(r, 250));
+  expect(quiet).toBe(true);
+});
