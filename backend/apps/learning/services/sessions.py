@@ -188,7 +188,7 @@ def _skip_watered(user, s: LearnSession) -> None:
     rest = [
         t
         for t in s.tasks[s.pos :]
-        if not (t.get("review") and t["type"] in ("vflip", "vtype")) or t["item"]["id"] in due
+        if not (t.get("review") and t["type"] in ("vflip", "vtype", "vsay")) or t["item"]["id"] in due
     ]
     if len(rest) < len(s.tasks) - s.pos:
         s.tasks = s.tasks[: s.pos] + rest
