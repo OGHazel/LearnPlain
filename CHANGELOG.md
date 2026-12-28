@@ -4,6 +4,12 @@ Zählweise: `Hauptversion.Aufgabe.Korrektur`. Eine neue Aufgabe erhöht die mitt
 nach Review oder Fehlern die letzte (1.0.1). Die Version steht in der App unter „Fortschritt“ und auf der
 Anmeldeseite. Neue Version zuoberst.
 
+## 1.2.1 – 2026-12-28
+
+Korrekturen nach dem Review von Aufgabe 19:
+- Lückentext im Stapel: Fast richtig zählt nicht mehr als richtig, sondern gibt einen zweiten Versuch. „Hypotonie“ ging
+  vorher als Tippfehler für „Hypertonie“ durch
+
 ## 1.2.0 – 2026-12-28
 
 Frei lernen, unter „Wörter“ gibt es jetzt vier Bereiche:

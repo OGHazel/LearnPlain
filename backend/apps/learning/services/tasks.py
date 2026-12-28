@@ -558,7 +558,11 @@ def h_qa(task, it, st, ans, is_word):
 
 def h_cloze(task, it, st, ans, is_word):
     r = decks.check_cloze(_text(ans), it["a"])
-    return _card_res(task, it, r["ok"], (1 if r["near"] else 2) if r["ok"] else 0, near=r["near"])
+    if r["near"] and not st.get("near"):
+        # Tippfehler oder Gegenteil („Hypotonie“ statt „Hypertonie“)? Das weiß nur, wer getippt hat.
+        st["near"] = True
+        return _res(False, False, feedback={"hint": "Knapp daneben. Schau dir die Schreibung noch einmal genau an."})
+    return _card_res(task, it, r["ok"], (1 if st.get("near") else 2) if r["ok"] else 0)
 
 
 def h_pick(task, it, st, ans, is_word):

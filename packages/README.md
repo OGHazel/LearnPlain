@@ -42,7 +42,7 @@ source = "Skript Anatomie, S. 12"        # Pflicht: Woher weißt du das?
 | `type` | Ablauf | Besonderheit |
 |---|---|---|
 | `qa` | Antwort aufdecken, selbst einschätzen | |
-| `cloze` | Lücke ausfüllen | `q` enthält genau einmal `___`; `a` darf eine Liste richtiger Antworten sein. Tippfehler in Wörtern ab 5 Buchstaben sind erlaubt, Zahlen müssen stimmen |
+| `cloze` | Lücke ausfüllen | `q` enthält genau einmal `___`; `a` darf eine Liste richtiger Antworten sein. Wer knapp danebenliegt, bekommt ab 5 Buchstaben einen zweiten Versuch |
 | `choice` | Eine Antwort wählen | `wrong` ist eine Liste mit 1 bis 5 falschen Antworten |
 
 Texte haben höchstens 1000 Zeichen, ein Stapel höchstens 5000 Karten. Eine Runde bringt zuerst Fälliges, dann bis zu

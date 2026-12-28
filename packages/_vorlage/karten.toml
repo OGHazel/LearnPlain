@@ -10,7 +10,7 @@ a = "Weil jede erfolgreiche Erinnerung das Vergessen verlangsamt."
 why = "Wiederholt wird kurz bevor man es vergisst, nicht jeden Tag."
 source = "Beispiel, bitte ersetzen"
 
-# cloze: Lücke ___ ausfüllen. Mehrere richtige Antworten als Liste. Kleine Tippfehler zählen, Zahlen müssen stimmen.
+# cloze: Lücke ___ ausfüllen. Mehrere richtige Antworten als Liste. Bei kleinen Tippfehlern gibt es einen zweiten Versuch.
 [[cards]]
 id = "beispiel-luecke"
 type = "cloze"

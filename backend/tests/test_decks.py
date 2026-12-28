@@ -274,12 +274,12 @@ def test_wrong_card_comes_again_and_stays_due(client, anatomy):
     [
         ("aorta", True, False),
         (" Die Aorta! ", False, False),
-        ("Aorte", True, True),
+        ("Aorte", False, True),
         ("HAUPTSCHLAGADER", True, False),
         ("Vene", False, False),
     ],
 )
-def test_cloze_tolerates_small_typos(typed, ok, near):
+def test_cloze_recognizes_near_misses(typed, ok, near):
     r = decks.check_cloze(typed, ["Aorta", "Hauptschlagader"])
     assert (r["ok"], r["near"]) == (ok, near)
 
@@ -336,3 +336,24 @@ def test_only_admins_see_import_problems(client, user, root):
 def test_unknown_deck_is_404(client, user):
     assert start(client, "gibtsnicht").status_code == 404
     assert LearnSession.objects.count() == 0
+
+
+# ---------- Regressionen aus dem Review ----------
+
+
+@pytest.mark.parametrize("second, ok", [("Hypertonie", True), ("Hypotonie", False), ("Hypertoni", False)])
+def test_near_miss_gets_one_more_try_and_never_counts_as_right(client, user, root, second, ok):
+    """„Hypotonie“ statt „Hypertonie“ sieht aus wie ein Tippfehler, ist aber das Gegenteil."""
+    write_deck(
+        root, cards='[[cards]]\nid = "k"\ntype = "cloze"\nq = "Bluthochdruck: ___"\na = "Hypertonie"\nsource = "S."\n'
+    )
+    run_import(root)
+    sid = start(client).json()["id"]
+    r = answer(client, sid, 0, {"text": "Hypotonie"}).json()
+    assert (r["ok"], r["done"]) == (False, False)
+    assert r["feedback"]["hint"] and "Hypertonie" not in str(r)  # Hinweis ohne Lösung
+    assert not ReviewState.objects.filter(user=user, item_kind="card").exists()
+    r = answer(client, sid, 0, {"text": second}).json()
+    assert (r["ok"], r["done"], r["feedback"]["exact"]) == (ok, True, "Hypertonie")
+    assert LearnSession.objects.get(id=sid).stats["total"] == 1
+    assert ReviewState.objects.get(user=user, item_kind="card").last_grade == (1 if ok else 0)

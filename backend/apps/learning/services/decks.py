@@ -79,7 +79,7 @@ def _task(card: dict, rng) -> tuple[str, dict]:
 
 
 def check_cloze(raw: str, accepted: list[str]) -> dict:
-    """Groß und klein ist egal, ein kleiner Tippfehler in längeren Wörtern auch. Zahlen müssen genau stimmen."""
+    """Groß und klein ist egal. near: fast richtig, nur bei längeren Wörtern und nie bei Zahlen."""
     v = grading.norm(raw)
     targets = [grading.norm(a) for a in accepted]
     if v in targets:
@@ -91,4 +91,4 @@ def check_cloze(raw: str, accepted: list[str]) -> dict:
         and len(t) <= 200
         for t in targets
     )
-    return {"ok": near, "near": near}
+    return {"ok": False, "near": near}
