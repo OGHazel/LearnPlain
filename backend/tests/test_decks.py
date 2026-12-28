@@ -357,3 +357,28 @@ def test_near_miss_gets_one_more_try_and_never_counts_as_right(client, user, roo
     assert (r["ok"], r["done"], r["feedback"]["exact"]) == (ok, True, "Hypertonie")
     assert LearnSession.objects.get(id=sid).stats["total"] == 1
     assert ReviewState.objects.get(user=user, item_kind="card").last_grade == (1 if ok else 0)
+
+
+@pytest.mark.parametrize(
+    "head, says",
+    [
+        ({"title": "x" * 201}, "title"),
+        ({"title": "a\\u0000b"}, "title"),
+        ({"license": "x" * 81}, "license"),
+        ({"authors": "x" * 201}, "authors"),
+        ({"authors": "a\\u0000b"}, "authors"),
+    ],
+)
+def test_unstorable_manifest_skips_only_this_deck(db, root, capsys, head, says):
+    """Titel mit 201 Zeichen ergab einen Datenbankfehler, der auch Kurs und andere Stapel aufhielt."""
+    d = write_deck(root)
+    old = {"title": "Anatomie", "license": "CC0-1.0", "authors": "Jemand"}
+    text = (d / "paket.toml").read_text(encoding="utf-8")
+    for key, value in head.items():
+        text = text.replace(f'"{old[key]}"', f'"{value}"')
+    (d / "paket.toml").write_text(text, encoding="utf-8")
+    write_deck(root, "bio", title="Bio")
+    run_import(root)
+    err = capsys.readouterr().err
+    assert "paket.toml" in err and says in err
+    assert list(Deck.objects.values_list("id", flat=True)) == ["bio"] and Word.objects.count() > 5000

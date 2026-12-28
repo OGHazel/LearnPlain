@@ -11,6 +11,8 @@ FORMAT = 1  # Paketformat, das diese App versteht
 KINDS = ("course", "deck")  # course: kompletter Kurs; deck: Lernstapel mit Karten
 ID = re.compile(r"[a-z0-9][a-z0-9-]{0,39}")
 VERSION = re.compile(r"\d+\.\d+\.\d+")
+MAX = {"title": 200, "version": 20, "license": 80}  # Zeichen, wie in der Tabelle Deck
+MAX_AUTHOR = 200
 
 
 class PackageError(Exception):
@@ -50,6 +52,9 @@ def _load(folder: Path) -> Package:
     authors = data.get("authors")
     if not isinstance(authors, list) or not authors or not all(isinstance(a, str) and a.strip() for a in authors):
         raise PackageError(f"{where}: authors braucht mindestens einen Namen")
+    for key, limit, values in [(k, n, [data[k]]) for k, n in MAX.items()] + [("authors", MAX_AUTHOR, authors)]:
+        if any(len(v) > limit or "\0" in v for v in values):
+            raise PackageError(f"{where}: {key} darf höchstens {limit} Zeichen und kein Nullzeichen enthalten")
     if not ID.fullmatch(data["id"]):
         raise PackageError(f"{where}: id darf nur Kleinbuchstaben, Ziffern und Bindestriche enthalten (höchstens 40)")
     if not VERSION.fullmatch(data["version"]):
