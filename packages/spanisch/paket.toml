@@ -1,0 +1,8 @@
+# Steckbrief dieses Inhaltspakets. Aufbau: packages/README.md
+format = 1
+id = "spanisch"
+kind = "course"
+title = "Spanisch für Deutschsprachige (A1–C1)"
+version = "1.0.0"
+license = "CC-BY-4.0"
+authors = ["OGHazel"]

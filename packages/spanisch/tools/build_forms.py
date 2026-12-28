@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Baut content/forms.json: je Wort die Tabelle seiner Formen (Zeiten und Personen, Mehrzahl, vier Adjektivformen)
+"""Baut forms.json: je Wort die Tabelle seiner Formen (Zeiten und Personen, Mehrzahl, vier Adjektivformen)
 und die flache Liste für Suche, Antippen und Bewertung („tengo“ -> tener).
 
   python tools/build_forms.py            # schreibt forms.json

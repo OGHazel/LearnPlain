@@ -1,15 +1,6 @@
-Django>=5.1,<6.2
+# Laufzeit. Bewusst ohne GPL-Pakete: Piper steht in requirements-piper.txt
+Django>=6.1,<6.2
 django-ninja>=1.3
 argon2-cffi>=23.1
 psycopg[binary]>=3.2
 gunicorn>=23
-pytest>=8
-pytest-django>=4.9
-# Coverage-Bericht als Artefakt in der CI (nur Bericht, keine Mindestquote)
-pytest-cov>=7
-# Tests bauen Lektionen aus YAML (content/tools/build_lessons.py)
-pyyaml>=6
-pyyaml>=6  # Tests der Inhaltswerkzeuge
-# Sprachausgabe (CPU) für render_audio
-piper-tts>=1.3  # synthesize_wav: Stimme wird einmal geladen
-# Kokoro: eigener Render-Container, siehe requirements-kokoro.txt und Dockerfile.kokoro

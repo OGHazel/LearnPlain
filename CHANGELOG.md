@@ -4,6 +4,14 @@ Zählweise: `Hauptversion.Aufgabe.Korrektur`. Eine neue Aufgabe erhöht die mitt
 nach Review oder Fehlern die letzte (1.0.1). Die Version steht in der App unter „Fortschritt“ und auf der
 Anmeldeseite. Neue Version zuoberst.
 
+## 1.1.0 – 2026-12-28
+
+- Offen: Code unter MIT, Spanischkurs unter CC BY 4.0, dazu CONTRIBUTING.md und eine Liste der Fremdlizenzen
+- Inhalte sind Pakete: Der Kurs liegt in `packages/spanisch`, `packages/README.md` beschreibt das Format. Kaputte Pakete
+  meldet der Import mit Datei und Grund, die bisherigen Inhalte bleiben
+- Kokoro ist die Standardstimme. Piper (GPL) ist nur noch auf Wunsch im Image, siehe README, Abschnitt Audio
+- Aufgeräumt: keine Test-Pakete mehr im Image, Mailversand im neuen Django-Format, Cache-Schlüssel ohne Sonderzeichen
+
 ## 1.0.1 – 2026-12-27
 
 Korrekturen nach dem Review von Aufgabe 14:

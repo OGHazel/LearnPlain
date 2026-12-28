@@ -12,7 +12,7 @@ import yaml
 
 from apps.content.services import catalog
 
-CONTENT = Path(__file__).resolve().parents[2] / "content"
+CONTENT = Path(__file__).resolve().parents[2] / "packages" / "spanisch"
 TOOLS = CONTENT / "tools"
 
 

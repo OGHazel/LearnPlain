@@ -5,6 +5,7 @@ import shutil
 import struct
 import subprocess
 import wave
+from importlib.util import find_spec
 from pathlib import Path
 
 from django.conf import settings
@@ -25,7 +26,7 @@ def _piper_voice():
     try:
         from piper_tts import PiperVoice  # noqa: PLC0415
     except ImportError:
-        from piper import PiperVoice  # type: ignore[no-redef]  # noqa: PLC0415
+        from piper import PiperVoice  # type: ignore[no-redef, unused-ignore]  # noqa: PLC0415
     return PiperVoice
 
 
@@ -61,7 +62,7 @@ class KokoroEngine(Engine):
         self.pipe = KPipeline(lang_code="e", repo_id="hexgrad/Kokoro-82M")  # e = Spanisch
 
     def render(self, text, out_wav):
-        import numpy as np  # noqa: PLC0415  (kommt mit piper-tts bzw. kokoro)
+        import numpy as np  # noqa: PLC0415  (kommt mit kokoro)
 
         audio = np.concatenate([np.asarray(a, dtype=np.float32) for _, _, a in self.pipe(text, voice=self.voice)])
         pcm = (np.clip(audio, -1.0, 1.0) * 32767).astype("<i2")
@@ -92,6 +93,32 @@ class DummyEngine(Engine):
 
 
 ENGINES = {"piper": PiperEngine, "kokoro": KokoroEngine, "dummy": DummyEngine}
+# Optionale Pakete je Engine (eines davon genügt) und wie man sie bekommt
+NEEDS = {
+    "piper": (
+        ("piper_tts", "piper"),
+        "Piper ist nicht installiert (GPL, deshalb nur auf Wunsch): "
+        "docker compose build --build-arg WITH_PIPER=1 backend, danach docker compose up -d",
+    ),
+    "kokoro": (
+        ("kokoro",),
+        "Kokoro läuft nur im eigenen Container: "
+        "docker compose --profile kokoro run --rm kokoro python manage.py render_audio",
+    ),
+}
+
+
+class EngineMissing(Exception):
+    """Die Engine ist nicht installiert; der Text sagt, wie man sie bekommt."""
+
+
+def check(engine: str) -> None:
+    """Ist die Engine installiert? Sucht nur, lädt nichts: Kokoro belegt sonst auch im Hauptprozess Speicher."""
+    modules, hint = NEEDS.get(engine, ((), ""))
+    if modules and not any(find_spec(m) for m in modules):
+        raise EngineMissing(hint)
+
+
 DEFAULT_VOICE = {"piper": "es_ES-davefx-medium", "kokoro": "ef_dora", "dummy": "ton"}
 
 

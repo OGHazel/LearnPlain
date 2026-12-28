@@ -1,9 +1,10 @@
-# Inhalte der Spanisch-App: Wörter und Texte
+# Spanischkurs: Wörter, Texte, Lektionen und Szenarien
 
-Dieser Ordner enthält die Lerninhalte getrennt von der App. Jeder Cluster hat einen eigenen Ordner mit `words.json` und `texts.json`. `A1-K1` ist vollständig ausgearbeitet und dient als Vorlage für alle anderen.
+Dieses Paket enthält die Lerninhalte getrennt von der App (Paketformat: [../README.md](../README.md), Lizenz: [CC BY 4.0](LICENSE)). Jeder Cluster hat einen eigenen Ordner mit `words.json` und `texts.json`. `A1-K1` ist vollständig ausgearbeitet und dient als Vorlage für alle anderen.
 
 ```
-content/
+packages/spanisch/
+  paket.toml           Steckbrief des Pakets
   clusters.json        18 Cluster: Stufe, Blöcke, Szenarien, Ziel-Wortzahl, Reihenfolge
   func_words.json      Funktionswörter je Stufe (gelten als bekannt)
   A1-K1/

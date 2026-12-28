@@ -77,4 +77,4 @@ def user_from_token(uid: str, token: str):
 
 
 def smtp_configured() -> bool:
-    return bool(settings.EMAIL_HOST)
+    return settings.SMTP_CONFIGURED

@@ -47,7 +47,7 @@ def play(client, s):
     raise AssertionError("Sitzung endet nicht")
 
 
-CONTENT = Path(__file__).resolve().parents[2] / "content"
+CONTENT = Path(__file__).resolve().parents[2] / "packages" / "spanisch"
 
 
 def _ids(name, key):

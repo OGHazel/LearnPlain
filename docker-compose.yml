@@ -27,7 +27,7 @@ services:
     env_file: .env
     environment:
       POSTGRES_HOST: db
-      CONTENT_DIR: /content
+      PACKAGES_DIR: /packages
       AUDIO_DIR: /audio
       # Aussprache-Dienst (Profil speech): nur das Backend spricht mit ihm, mit Login und Größenlimit
       SPEECH_URL: http://speech:8001
@@ -36,7 +36,7 @@ services:
       - django_secret_key
       - email_host_password
     volumes:
-      - ./content:/content:ro
+      - ./packages:/packages:ro
       - ./audio:/audio
       - ./voices:/voices:ro
     depends_on:
@@ -71,7 +71,7 @@ services:
     env_file: .env
     environment:
       POSTGRES_HOST: db
-      CONTENT_DIR: /content
+      PACKAGES_DIR: /packages
       AUDIO_DIR: /audio
       HF_HOME: /models
     secrets:
@@ -79,7 +79,7 @@ services:
       - django_secret_key
       - email_host_password
     volumes:
-      - ./content:/content:ro
+      - ./packages:/packages:ro
       - ./audio:/audio
       - hfcache:/models
     depends_on:

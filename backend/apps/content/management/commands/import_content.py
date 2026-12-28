@@ -1,21 +1,22 @@
-"""Inhalte aus dem content-Ordner importieren (Logik: services.importer)."""
+"""Inhaltspakete aus packages/ importieren (Logik: services.packages und services.importer)."""
 
 from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
 
-from apps.content.services.importer import ImportError_, import_all
+from apps.content.services.importer import ImportError_, import_packages
+from apps.content.services.packages import PackageError
 
 
 class Command(BaseCommand):
-    help = "Inhalte aus dem content-Ordner importieren"
+    help = "Inhaltspakete aus packages/ importieren"
 
     def add_arguments(self, parser):
-        parser.add_argument("--dir", default=str(settings.CONTENT_DIR))
+        parser.add_argument("--dir", default=str(settings.PACKAGES_DIR))
 
     def handle(self, *args, **opts):
         try:
-            s = import_all(opts["dir"], warn=self.stderr.write)
-        except ImportError_ as ex:
+            s = import_packages(opts["dir"], warn=self.stderr.write)
+        except (ImportError_, PackageError) as ex:
             raise CommandError(str(ex)) from ex
         self.stdout.write(
             self.style.SUCCESS(

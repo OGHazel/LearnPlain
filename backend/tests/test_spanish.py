@@ -77,7 +77,7 @@ def test_every_function_word_has_a_translation():
     import json
     from pathlib import Path
 
-    root = Path(__file__).resolve().parents[2] / "content"
+    root = Path(__file__).resolve().parents[2] / "packages" / "spanisch"
     func = {w for ws in json.loads((root / "func_words.json").read_text(encoding="utf-8")).values() for w in ws}
     gloss = json.loads((root / "glossary.json").read_text(encoding="utf-8"))["func"]
     assert sorted(func - set(gloss)) == []

@@ -6,6 +6,8 @@ und Django-Admin (/admin/login). Gezählt wird pro Benutzername, weil hinter dem
 alle Anfragen von derselben Adresse kommen.
 """
 
+import hashlib
+
 from django.contrib.auth.backends import ModelBackend
 from django.core.cache import cache
 from django.core.exceptions import PermissionDenied
@@ -16,7 +18,8 @@ BACKEND = "apps.accounts.services.lockout.LockoutModelBackend"
 
 
 def _key(username: str) -> str:
-    return "login-fails:" + (username or "").strip().lower()[:150]
+    # als Hash: Namen dürfen Leerzeichen und Umlaute enthalten und beliebig lang sein, Cache-Schlüssel nicht
+    return "login-fails:" + hashlib.sha256((username or "").strip().lower().encode()).hexdigest()
 
 
 def is_locked(username: str) -> bool:

@@ -8,7 +8,7 @@ from pathlib import Path
 
 import pytest
 
-TOOLS = Path(__file__).resolve().parents[2] / "content" / "tools"
+TOOLS = Path(__file__).resolve().parents[2] / "packages" / "spanisch" / "tools"
 sys.path.insert(0, str(TOOLS))  # forms.py lädt conjugate.py aus demselben Ordner
 _spec = importlib.util.spec_from_file_location("forms", TOOLS / "forms.py")
 forms = importlib.util.module_from_spec(_spec)

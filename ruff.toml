@@ -1,4 +1,4 @@
-# Python-Prüfung für Backend, Inhaltswerkzeuge und Aussprache-Dienst (läuft in .github/workflows/qa.yml).
+# Python-Prüfung für Backend, Inhaltswerkzeuge und Aussprache-Dienst (läuft in .github/workflows/ci.yml).
 # Bewusst schlank: echte Fehler (F, E9), typische Bugs (B) und Sicherheitsmuster (S).
 # Feste Version: Formatierung und Regeln ändern sich zwischen Versionen (CI nutzt dieselbe)
 required-version = "==0.17.7"
@@ -16,7 +16,7 @@ ignore = [
 
 [lint.per-file-ignores]
 "backend/tests/**" = ["S101", "S105", "S106", "S603", "S607", "B017"]   # Tests: assert, Test-Passwörter, Unterprozesse
-"content/tools/**" = ["S603", "S607"]
+"packages/*/tools/**" = ["S603", "S607"]
 
 [format]
 # ruff format ist Pflicht (QA-Job „Python (ruff)“): einheitlich formatiert, keine Stil-Diskussionen im Review

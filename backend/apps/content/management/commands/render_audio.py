@@ -7,10 +7,10 @@ python manage.py render_audio --workers 4      # 4 Prozesse parallel, Kerne werd
 """
 
 from django.conf import settings
-from django.core.management.base import BaseCommand
+from django.core.management.base import BaseCommand, CommandError
 
 from apps.content.services.audio_renderer import KINDS, render
-from apps.content.services.tts import ENGINES
+from apps.content.services.tts import ENGINES, EngineMissing, check
 
 
 class Command(BaseCommand):
@@ -24,6 +24,11 @@ class Command(BaseCommand):
         parser.add_argument("--workers", type=int, default=1, help="parallele Prozesse (je einmal die Stimme im RAM)")
 
     def handle(self, *args, **o):
+        # Stimme gleich prüfen: Aus parallelen Prozessen käme nur „Arbeitsprozess abgestürzt“ an
+        try:
+            check(o["engine"])
+        except EngineMissing as ex:
+            raise CommandError(str(ex)) from ex
         s = render(
             settings.AUDIO_DIR,
             o["engine"],

@@ -18,8 +18,7 @@ def post(c, url, data):
 
 @pytest.fixture
 def admin_client(db, settings):
-    settings.EMAIL_BACKEND = "django.core.mail.backends.locmem.EmailBackend"
-    settings.EMAIL_HOST = "smtp.example.org"
+    settings.SMTP_CONFIGURED = True
     User.objects.create_superuser("chef", password="ein-sicheres-pw-123")
     c = Client()
     c.login(username="chef", password="ein-sicheres-pw-123")
@@ -65,9 +64,24 @@ def test_admin_action_resends(admin_client):
     assert len(mail.outbox) == 1 and "Neues Passwort" in mail.outbox[0].subject
 
 
-def test_create_learner_command(db, settings, capsys):
-    settings.EMAIL_BACKEND = "django.core.mail.backends.locmem.EmailBackend"
+def test_create_learner_command(db, capsys):
     call_command("create_learner", "lisa", email="lisa@example.org", invite=True)
     assert "konto/passwort?uid=" in capsys.readouterr().out
     assert len(mail.outbox) == 1
     assert not User.objects.get(username="lisa").is_staff
+
+
+def test_smtp_settings_reach_the_mail_backend(settings):
+    from config.mail import mailers
+
+    settings.MAILERS = mailers("smtp.example.org", 465, "ich", "geheim", tls=False, ssl=True)
+    m = mail.mailers["default"]
+    assert (m.host, m.port, m.username, m.password, m.timeout) == ("smtp.example.org", 465, "ich", "geheim", 15)
+    assert m.use_ssl is True and m.use_tls is False
+
+
+def test_without_smtp_mails_go_to_the_log(settings):
+    from config.mail import mailers
+
+    settings.MAILERS = mailers("", 587, "", "", tls=True, ssl=False)
+    assert type(mail.mailers["default"]).__module__ == "django.core.mail.backends.console"
