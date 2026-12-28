@@ -103,7 +103,7 @@ NEEDS = {
     "kokoro": (
         ("kokoro",),
         "Kokoro läuft nur im eigenen Container: "
-        "docker compose --profile kokoro run --rm kokoro python manage.py render_audio",
+        "docker compose --profile kokoro run --rm kokoro python manage.py render_audio --engine kokoro",
     ),
 }
 

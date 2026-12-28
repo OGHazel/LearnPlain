@@ -258,7 +258,7 @@ def test_ctrl_c_stops_parallel_run_quickly(client, tmp_path, settings):
     assert {f.split("/")[1] for f in AudioClip.objects.values_list("file", flat=True)} == files  # nichts verloren
 
 
-@pytest.mark.parametrize("engine, says", [("piper", "WITH_PIPER=1"), ("kokoro", "--profile kokoro")])
+@pytest.mark.parametrize("engine, says", [("piper", "WITH_PIPER=1"), ("kokoro", "--profile kokoro .* --engine kokoro")])
 def test_missing_engine_says_how_to_get_it(tmp_path, settings, monkeypatch, engine, says):
     """Piper (GPL) und Kokoro sind nicht im normalen Backend-Image: Hinweis statt Traceback."""
     import sys
