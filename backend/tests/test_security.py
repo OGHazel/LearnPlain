@@ -238,3 +238,24 @@ def test_lockout_works_for_names_with_spaces_and_umlauts(db):
         assert lockout.is_locked(f" {name.upper()} ")
         lockout.clear(name)
         assert not lockout.is_locked(name)
+
+
+@pytest.mark.parametrize("bad", ["\\u0000", "\\ud800", "a\\u0000b"])
+def test_unstorable_characters_are_a_clean_rejection(client, bad):
+    """Regression (Review): Nullzeichen und halbe Unicode-Zeichen kann PostgreSQL nicht speichern, es kam ein 500."""
+    client.raise_request_exception = False
+    for url, body in {
+        "/api/auth/login": f'{{"username": "{bad}", "password": "x"}}',
+        "/api/auth/login ": f'{{"username": "max", "password": "{bad}"}}',
+        "/api/learning/taps": f'{{"form": "{bad}"}}',
+        "/api/learning/placement/next": f'{{"mode": "quick", "answers": {{"{bad}": 1}}}}',
+    }.items():
+        r = client.post(url.strip(), body, content_type="application/json")
+        assert r.status_code == 400, (url, r.status_code)
+    for url in ("/api/learning/vocab?q=%00", "/api/content/words?q=ab%00", "/api/content/lookup?form=%00"):
+        assert client.get(url).status_code == 400, url
+
+
+def test_normal_unicode_still_works(client):
+    r = client.post("/api/learning/taps", '{"form": "\\ud83c\\udf31 ni\\u00f1o"}', content_type="application/json")
+    assert r.status_code not in (400, 500)
