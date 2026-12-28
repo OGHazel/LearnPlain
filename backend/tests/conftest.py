@@ -1,9 +1,8 @@
-"""Gemeinsame Fixtures: echte Postgres-Testdatenbank mit dem echten content-Ordner."""
+"""Gemeinsame Fixtures: echte Postgres-Testdatenbank mit dem echten Kurs aus packages/spanisch."""
 
 import json
 
 import pytest
-from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core.management import call_command
 from django.test import Client
@@ -13,7 +12,7 @@ from django.test import Client
 def django_db_setup(django_db_setup, django_db_blocker):
     with django_db_blocker.unblock():
         call_command("createcachetable", verbosity=0)
-        call_command("import_content", dir=str(settings.BASE_DIR.parent / "content"), verbosity=0)
+        call_command("import_content", verbosity=0)
 
 
 def post(c, url, data=None):

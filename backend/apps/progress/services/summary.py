@@ -9,7 +9,9 @@ from apps.learning.services import garden, reviews
 
 
 def _key(user) -> str:
-    return f"progress2:{user.id}:{catalog.version()}:{sessions.last_finished_id(user)}:{reviews.last_change(user)}"
+    changed = reviews.last_change(user)
+    stamp = changed.timestamp() if changed else 0  # Datumstext enthält Leerzeichen
+    return f"progress2:{user.id}:{catalog.version()}:{sessions.last_finished_id(user)}:{stamp}"
 
 
 def summary(user) -> dict:

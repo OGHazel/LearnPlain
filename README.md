@@ -11,14 +11,15 @@ backend   Django      Modularer Monolith mit Django Ninja (API) und Django-Admin
                       Jedes Modul in models/ schemas/ services/ controllers/ gegliedert.
   apps/speech         Weiterleitung an den Aussprache-Dienst: nur mit Login, Aufnahmen bis 2 MB
   apps/accounts       Konten: ein Admin, Lernende nur per Admin/Datenbank, Einladung per SMTP
-  apps/content        Inhalte (Import aus content/), Prozess-Cache, Audio-Rendering
+  apps/content        Inhalte (Import aus packages/), Prozess-Cache, Audio-Rendering
   apps/learning       Wiederholungsplan (vereinfachtes SM-2, später gegen FSRS tauschbar)
   apps/games          Spielrunden aus den vorberechneten Pools, Sitzungen, Versuche
   apps/progress       Fortschritt pro Cluster (gecacht in Postgres)
   apps/story          Platzhalter für Kapitel und Dialoge
 speech    FastAPI     Ausspracheprüfung mit wav2vec2 auf der GPU (pron_server.py)
 db        PostgreSQL  Daten und Cache-Tabelle (Django DatabaseCache)
-content/              Quelle der Wahrheit für alle Inhalte (JSON, siehe content/README.md)
+packages/             Inhaltspakete, je Ordner eins (siehe packages/README.md)
+  spanisch            der Kurs: Quelle der Wahrheit für alle Inhalte
 audio/                vorgerenderte Audiodateien (Opus), werden nicht eingecheckt
 voices/               Piper-Stimmen (.onnx), werden nicht eingecheckt
 ```
@@ -121,17 +122,17 @@ Lernende sehen den Admin-Bereich nicht und kommen dort auch nicht hinein.
 
 ```bash
 # Wörter bauen, Formen für die Suche, Lektionen und Szenarien bauen, prüfen, Spiel-Pools neu berechnen
-python content/tools/build_words.py A1-K2
-python content/tools/build_forms.py          # forms.json: „tengo“ findet tener
-python content/tools/build_lessons.py        # <Cluster>/lessons.yaml und placement.yaml -> JSON
-python content/tools/build_scenarios.py A1-K1
-python content/tools/check_content.py
-python content/tools/build_games.py
+python packages/spanisch/tools/build_words.py A1-K2
+python packages/spanisch/tools/build_forms.py          # forms.json: „tengo“ findet tener
+python packages/spanisch/tools/build_lessons.py        # <Cluster>/lessons.yaml und placement.yaml -> JSON
+python packages/spanisch/tools/build_scenarios.py A1-K1
+python packages/spanisch/tools/check_content.py
+python packages/spanisch/tools/build_games.py
 # in die Datenbank übernehmen
 docker compose exec backend python manage.py import_content
 ```
 
-Lektionen stehen in `content/<Cluster>/lessons.yaml`: Theorie als einfaches Markdown (**fett**,
+Lektionen stehen in `packages/spanisch/<Cluster>/lessons.yaml`: Theorie als einfaches Markdown (**fett**,
 *kursiv*, Tabellen, `> Kontrast`), dazu Aufgaben (choice, type, order, mixed, read, write),
 Regelkarten (srs) und die Wörter, die die Lektion einführt. Der Checker lässt nur Wörter zu, die bis
 zu diesem Cluster bekannt sind oder in der Lektion selbst eingeführt werden.
@@ -148,6 +149,8 @@ docker compose up -d --build          # Migrationen und Inhalte laufen beim Star
 
 Zurück: `main` des alten Stands auschecken, neu bauen und das Backup einspielen
 (`docker compose exec -T db psql -U lernapp lernapp < backup.sql` in eine leere Datenbank).
+
+Bis 1.0.1 lagen die Inhalte in `content/`. Bleibt der Ordner nach dem Update leer oder mit `__pycache__` zurück, kann er weg.
 
 ## Audio (einmal vorab rendern)
 
@@ -200,11 +203,18 @@ abgestürzt“, war es meist zu wenig Speicher: mit weniger Prozessen neu starte
 
 ### Piper
 
+Piper steht unter GPL und ist deshalb nicht im normalen Image. Einmal mit Piper bauen (nach jedem Update wieder):
+
+```bash
+docker compose build --build-arg WITH_PIPER=1 backend
+docker compose up -d
+```
+
 Die Dateien `.onnx` und `.onnx.json` der Stimme (Beispiel `es_ES-davefx-medium`) von
 huggingface.co/rhasspy/piper-voices herunterladen und in `voices/` legen. Dann:
 
 ```bash
-docker compose exec backend python manage.py render_audio --voice es_ES-davefx-medium --workers 4
+docker compose exec backend python manage.py render_audio --engine piper --voice es_ES-davefx-medium --workers 4
 ```
 
 ### Gilt für beide
@@ -220,7 +230,7 @@ docker compose exec backend python manage.py render_audio --voice es_ES-davefx-m
 
 ```bash
 # Postgres lokal (Datenbank/Benutzer lernapp), dann:
-cd backend && pip install -r requirements.txt
+cd backend && pip install -r requirements-dev.txt
 python manage.py migrate && python manage.py createcachetable
 python manage.py import_content && python manage.py ensure_user   # gibt den Admin-Link aus
 python manage.py runserver 8000
@@ -261,3 +271,10 @@ mit Suche nach Formen. Bewertet wird auf dem Server, jede Antwort ist sofort ges
 
 Freies Üben (über „Weg“): Artikel-Swipe, False-Friend-Falle, Satzpuzzle (alle drei Stufen).
 Neue Spiele: Anleitung in [ARCHITECTURE.md](ARCHITECTURE.md).
+
+## Lizenz und Mitmachen
+
+- Code: [MIT](LICENSE). Forken, ändern und weitergeben ist erlaubt.
+- Spanischkurs in `packages/spanisch`: [CC BY 4.0](packages/spanisch/LICENSE), also frei nutzbar mit Nennung von „OGHazel, LearnPlain“.
+  Er ist größtenteils mit KI-Hilfe entstanden und nicht von Muttersprachlern lektoriert. Fehler gefunden? Bitte melden.
+- Fremde Bestandteile: [DRITTLIZENZEN.md](DRITTLIZENZEN.md). Mitmachen: [CONTRIBUTING.md](CONTRIBUTING.md).

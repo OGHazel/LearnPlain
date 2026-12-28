@@ -75,7 +75,7 @@ export type Simulation = { days: SimDay[]; memory: Overview["memory"] };
 
 export type LessonStatus = LessonRef & { cluster: string; block: number; can: string; status: "learned" | "skipped" | "next" | "open" };
 
-// Theorie als Blöcke (content/tools/build_lessons.py): Inline-Teile [Stil, Text], Stil "" | "b" | "i"
+// Theorie als Blöcke (packages/spanisch/tools/build_lessons.py): Inline-Teile [Stil, Text], Stil "" | "b" | "i"
 export type Inline = [string, string][];
 export type TheoryBlock = { t: "p" | "note"; c: Inline } | { t: "table"; head: Inline[]; rows: Inline[][] };
 

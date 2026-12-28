@@ -1,4 +1,4 @@
-"""Importiert den content-Ordner (JSON) in die Datenbank.
+"""Importiert ein Inhaltspaket (JSON) in die Datenbank.
 
 Idempotent: vorhandene Einträge werden aktualisiert, nicht mehr vorhandene gelöscht.
 """
@@ -21,7 +21,7 @@ from ..models import (
     Text,
     Word,
 )
-from . import catalog
+from . import catalog, packages
 
 WORD_FIELDS = {"id", "es", "de", "wt", "g", "kind", "scen", "ex", "ff", "mn", "e", "cl", "lvl"}
 SLOT_EXTRA = ("traps", "scen", "tenses", "trap_sentences", "status", "warn")
@@ -32,8 +32,13 @@ class ImportError_(Exception):
 
 
 def _read(path: Path):
-    with open(path, encoding="utf-8") as fh:
-        return json.load(fh)
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh)
+    except FileNotFoundError:
+        raise ImportError_(f"Datei fehlt: {path}") from None
+    except json.JSONDecodeError as ex:
+        raise ImportError_(f"{path}: kein gültiges JSON, Zeile {ex.lineno} ({ex.msg})") from None
 
 
 def _word(w: dict, cid: str, order: int, forms: dict) -> Word:
@@ -62,11 +67,15 @@ def _word(w: dict, cid: str, order: int, forms: dict) -> Word:
     )
 
 
+def import_packages(root: Path, warn=print) -> dict:
+    """Alle Pakete unter root prüfen und den Kurs importieren."""
+    p = packages.course(root)
+    return import_all(p.path, warn, {"package": p.id, "package_version": p.version})
+
+
 @transaction.atomic
-def import_all(root: Path, warn=print) -> dict:
+def import_all(root: Path, warn=print, package: dict | None = None) -> dict:
     root = Path(root)
-    if not (root / "clusters.json").exists():
-        raise ImportError_(f"Kein content-Ordner unter {root}")
     clusters = _read(root / "clusters.json")["clusters"]
     games = _read(root / "games.json")
     forms = _read(root / "forms.json") if (root / "forms.json").exists() else {}
@@ -211,6 +220,6 @@ def import_all(root: Path, warn=print) -> dict:
     Scenario.objects.exclude(id__in=keep["s"]).delete()
     Cluster.objects.exclude(id__in=keep["cl"]).delete()
     stats["clusters"] = len(keep["cl"])
-    ContentImport.objects.create(stats=stats)
+    ContentImport.objects.create(stats={**stats, **(package or {})})
     transaction.on_commit(catalog.invalidate)
     return stats

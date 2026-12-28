@@ -183,7 +183,6 @@ RELEASES = [
 
 @pytest.mark.parametrize("baseline,seed,verify", RELEASES)
 def test_upgrade_keeps_progress(baseline, seed, verify):
-    from django.conf import settings
     from django.core.management import call_command
 
     from apps.content.services import catalog
@@ -192,6 +191,6 @@ def test_upgrade_keeps_progress(baseline, seed, verify):
     ids = seed(old)
     migrate(latest())
     # wie beim Start des Containers: nach den Migrationen die Inhalte neu importieren
-    call_command("import_content", dir=str(settings.BASE_DIR.parent / "content"), verbosity=0)
+    call_command("import_content", verbosity=0)
     catalog.invalidate()
     verify(ids)

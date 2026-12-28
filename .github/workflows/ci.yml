@@ -51,8 +51,8 @@ jobs:
         with:
           python-version: "3.14"
           cache: pip
-          cache-dependency-path: backend/requirements.txt
-      - run: pip install -r backend/requirements.txt
+          cache-dependency-path: backend/requirements-dev.txt
+      - run: pip install -r backend/requirements-dev.txt
       - name: pytest (Pflicht-Tests, JUnit, Coverage)
         working-directory: backend
         run: >-
@@ -90,8 +90,8 @@ jobs:
         with:
           python-version: "3.14"
           cache: pip
-          cache-dependency-path: backend/requirements.txt
-      - run: pip install -r backend/requirements.txt
+          cache-dependency-path: backend/requirements-dev.txt
+      - run: pip install -r backend/requirements-dev.txt
       - name: Alten Stand befüllen, migrieren, prüfen
         working-directory: backend
         run: python -m pytest -q -m migrations --junitxml=../reports/upgrade-junit.xml
@@ -127,8 +127,8 @@ jobs:
         with:
           python-version: "3.14"
           cache: pip
-          cache-dependency-path: backend/requirements.txt
-      - run: pip install -r backend/requirements.txt
+          cache-dependency-path: backend/requirements-dev.txt
+      - run: pip install -r backend/requirements-dev.txt
       - name: Jede Lektion und jedes Szenario komplett spielen
         working-directory: backend
         run: python -m pytest -q -m walkthrough --junitxml=../reports/walkthrough-junit.xml
@@ -175,9 +175,9 @@ jobs:
       - uses: astral-sh/ruff-action@v3
         with:
           version: "0.17.7"   # wie required-version in ruff.toml, nicht „neueste“
-          args: check --output-format github backend content/tools speech
+          args: check --output-format github backend packages/spanisch/tools speech
       - name: Formatierung (ruff format)
-        run: ruff format --check --diff backend content/tools speech
+        run: ruff format --check --diff backend packages/spanisch/tools speech
 
   mypy:
     name: Backend (mypy)
@@ -190,9 +190,9 @@ jobs:
         with:
           python-version: "3.14"
           cache: pip
-          cache-dependency-path: backend/requirements.txt
+          cache-dependency-path: backend/requirements-dev.txt
       # mypy nur in der CI (nicht im Image); feste Version, damit neue Releases nicht zufällig rot machen
-      - run: pip install -r backend/requirements.txt "mypy==2.5.0"
+      - run: pip install -r backend/requirements-dev.txt "mypy==2.5.0"
       - name: Typprüfung
         working-directory: backend
         run: mypy apps config
@@ -209,7 +209,7 @@ jobs:
           python-version: "3.14"
       - run: pip install pip-audit
       - name: Backend und Aussprache-Dienst
-        run: pip-audit -r backend/requirements.txt -r speech/requirements.txt
+        run: pip-audit -r backend/requirements-dev.txt -r backend/requirements-piper.txt -r speech/requirements.txt
       # Kokoro-Render-Container: Python 3.12 (kokoro kann kein 3.14), torch als CPU-Build wie im Dockerfile
       - uses: actions/setup-python@v7
         with:
@@ -246,13 +246,13 @@ jobs:
           python-version: "3.14"
       - run: pip install pyyaml
       - name: Checker (0 Fehler)
-        run: python content/tools/check_content.py
+        run: python packages/spanisch/tools/check_content.py
       - name: Erzeugte Dateien aktuell
         run: |
-          sh content/tools/rebuild_all.sh
-          if ! git diff --quiet -- content; then
-            git diff --stat -- content
-            echo "::error::Erzeugte Inhaltsdateien sind veraltet: sh content/tools/rebuild_all.sh ausführen und committen"
+          sh packages/spanisch/tools/rebuild_all.sh
+          if ! git diff --quiet -- packages; then
+            git diff --stat -- packages
+            echo "::error::Erzeugte Inhaltsdateien sind veraltet: sh packages/spanisch/tools/rebuild_all.sh ausführen und committen"
             exit 1
           fi
 

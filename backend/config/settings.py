@@ -6,6 +6,7 @@ from pathlib import Path
 
 from django.core.exceptions import ImproperlyConfigured
 
+from .mail import mailers
 from .secrets import read_secret
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -100,10 +101,10 @@ DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 SESSION_COOKIE_AGE = 60 * 60 * 24 * 60  # 60 Tage angemeldet bleiben
 CSRF_COOKIE_HTTPONLY = False  # das Frontend liest den Token für den Header
 
-CONTENT_DIR = Path(env("CONTENT_DIR", BASE_DIR.parent / "content"))
+PACKAGES_DIR = Path(env("PACKAGES_DIR", BASE_DIR.parent / "packages"))
 AUDIO_DIR = Path(env("AUDIO_DIR", BASE_DIR.parent / "audio"))
 VOICES_DIR = Path(env("VOICES_DIR", BASE_DIR.parent / "voices"))
-TTS_ENGINE = env("TTS_ENGINE", "piper")
+TTS_ENGINE = env("TTS_ENGINE", "kokoro")
 
 # Spiele, die das Frontend schon kann. Neues Spiel: View-Komponente bauen, Rundenaufbau in
 # apps/games/services/round_builder.py ergänzen, hier eintragen.
@@ -126,15 +127,13 @@ AUTH_PASSWORD_VALIDATORS = [
 PASSWORD_RESET_TIMEOUT = 60 * 60 * 24 * 7  # Einladungslinks gelten 7 Tage
 APP_BASE_URL = env("APP_BASE_URL", "http://localhost:3000").rstrip("/")
 
-EMAIL_HOST = env("EMAIL_HOST", "")
-EMAIL_PORT = int(env("EMAIL_PORT", "587"))
-EMAIL_HOST_USER = env("EMAIL_HOST_USER", "")
-EMAIL_HOST_PASSWORD = read_secret("EMAIL_HOST_PASSWORD", "")
-EMAIL_USE_TLS = env("EMAIL_USE_TLS", "1") == "1"
-EMAIL_USE_SSL = env("EMAIL_USE_SSL", "0") == "1"
-EMAIL_TIMEOUT = 15
-DEFAULT_FROM_EMAIL = env("DEFAULT_FROM_EMAIL", EMAIL_HOST_USER or "lernapp@localhost")
-# Ohne SMTP-Server landen Mails im Log; der Admin sieht den Link dann direkt in der Oberfläche.
-EMAIL_BACKEND = (
-    "django.core.mail.backends.smtp.EmailBackend" if EMAIL_HOST else "django.core.mail.backends.console.EmailBackend"
+SMTP_CONFIGURED = bool(env("EMAIL_HOST", ""))
+MAILERS = mailers(
+    env("EMAIL_HOST", ""),
+    int(env("EMAIL_PORT", "587")),
+    env("EMAIL_HOST_USER", ""),
+    read_secret("EMAIL_HOST_PASSWORD", ""),
+    tls=env("EMAIL_USE_TLS", "1") == "1",
+    ssl=env("EMAIL_USE_SSL", "0") == "1",
 )
+DEFAULT_FROM_EMAIL = env("DEFAULT_FROM_EMAIL", env("EMAIL_HOST_USER", "") or "lernapp@localhost")

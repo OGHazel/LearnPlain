@@ -227,3 +227,14 @@ def test_admin_login_page_is_locked_too(db):
     r = c.post("/admin/login/", {"username": "boss", "password": "richtiges-admin-pw-1", "next": "/admin/"})
     assert r.status_code == 200  # Formular erneut, keine Weiterleitung in den Admin
     assert "_auth_user_id" not in c.session
+
+
+def test_lockout_works_for_names_with_spaces_and_umlauts(db):
+    from apps.accounts.services import lockout
+
+    for name in ("Jörg Müller", "x" * 5000, ""):
+        for _ in range(lockout.MAX_FAILS):
+            lockout.record_failure(name)
+        assert lockout.is_locked(f" {name.upper()} ")
+        lockout.clear(name)
+        assert not lockout.is_locked(name)

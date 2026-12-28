@@ -256,3 +256,31 @@ def test_ctrl_c_stops_parallel_run_quickly(client, tmp_path, settings):
     files = {p.name for p in tmp_path.glob("*/*")}
     assert 60 <= len(files) < 200, len(files)  # Fortschritt kommt bei 60
     assert {f.split("/")[1] for f in AudioClip.objects.values_list("file", flat=True)} == files  # nichts verloren
+
+
+@pytest.mark.parametrize("engine, says", [("piper", "WITH_PIPER=1"), ("kokoro", "--profile kokoro")])
+def test_missing_engine_says_how_to_get_it(tmp_path, settings, monkeypatch, engine, says):
+    """Piper (GPL) und Kokoro sind nicht im normalen Backend-Image: Hinweis statt Traceback."""
+    import sys
+
+    from django.core.management import CommandError, call_command
+
+    settings.VOICES_DIR, settings.AUDIO_DIR = tmp_path, tmp_path / "audio"
+    (tmp_path / "es_ES-davefx-medium.onnx").write_bytes(b"x")
+    for module in ("piper", "piper_tts", "kokoro"):
+        monkeypatch.setitem(sys.modules, module, None)
+    monkeypatch.setattr(audio_renderer, "targets", lambda only: [("word", "mesa", "la mesa")])
+    with pytest.raises(CommandError, match=says):
+        call_command("render_audio", engine=engine, verbosity=0)
+
+
+def test_kokoro_is_the_default_engine(settings):
+    assert settings.TTS_ENGINE == "kokoro"
+
+
+def test_runtime_requirements_are_free_of_gpl_and_test_packages():
+    from pathlib import Path
+
+    text = (Path(__file__).resolve().parents[1] / "requirements.txt").read_text(encoding="utf-8").lower()
+    lines = [x.split("#")[0].strip() for x in text.splitlines()]
+    assert not [x for x in lines if x.startswith(("piper", "pytest", "pyyaml", "kokoro"))]

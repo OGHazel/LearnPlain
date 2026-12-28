@@ -1,0 +1,7 @@
+# Entwicklung und CI: Tests und Inhaltswerkzeuge, nicht im Image
+-r requirements.txt
+pytest>=8
+pytest-django>=4.9
+pytest-cov>=7   # Coverage-Bericht als Artefakt in der CI (nur Bericht, keine Mindestquote)
+pyyaml>=6       # Werkzeuge der Kurse bauen JSON aus YAML
+numpy>=2        # Tests der Kokoro-Anbindung
