@@ -12,9 +12,10 @@ from apps.progress.controllers import router as progress
 from apps.speech.controllers import router as speech
 from apps.story.controllers import router as story
 
+from .parser import SafeTextParser
 from .version import VERSION
 
-api = NinjaAPI(title="Lernapp Spanisch", version=VERSION, auth=django_auth)
+api = NinjaAPI(title="Lernapp Spanisch", version=VERSION, auth=django_auth, parser=SafeTextParser())
 
 
 @api.get("/health", auth=None, tags=["system"])
