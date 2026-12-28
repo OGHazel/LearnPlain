@@ -102,7 +102,8 @@ def sites(user) -> dict[str, list[dict]]:
 
 def numbers(user, last_speed: int | None) -> dict:
     right = total = 0
-    for st in LearnSession.objects.filter(user=user).values_list("stats", flat=True):
+    spanish = LearnSession.objects.filter(user=user).exclude(kind="deck")  # Stapel haben andere Themen
+    for st in spanish.values_list("stats", flat=True):
         right += (st or {}).get("right", 0)
         total += (st or {}).get("total", 0)
     return {

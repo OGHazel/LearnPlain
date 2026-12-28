@@ -398,3 +398,13 @@ def test_result_keeps_due_and_new_apart(client, user, root):
         r = solve_card(client, sid, i, right=i >= 6).json()
         i += 1
     assert (r["result"]["left"], r["result"]["new"]) == (6, 30)
+
+
+def test_decks_do_not_change_the_spanish_hit_rate(client, anatomy):
+    s = start(client).json()
+    for i in range(3):
+        solve_card(client, s["id"], i, right=False)
+    assert client.get("/api/progress/overview").json()["numbers"]["rate"] is None
+    s = post(client, "/api/learning/sessions", {"kind": "forms", "code": "pres", "scope": "all"}).json()
+    answer(client, s["id"], 0, {"text": server_task(s["id"], 0)["item"]["a"][0]})
+    assert client.get("/api/progress/overview").json()["numbers"]["rate"] == 100
