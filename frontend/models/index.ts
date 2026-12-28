@@ -98,7 +98,8 @@ export type Feedback = { exact?: string; why?: string; hint?: string; rule?: str
   score?: number; words?: { w: string; score: number; status: "g" | "y" | "r" }[];
   issues?: { id: string; word: string; g: string; exp: string; got: string }[]; heard?: string | null; unsure?: boolean };
 export type SessionResult = { pct: number; new_cards: number; can: string | null; consolidate: boolean; due_tomorrow: number; words_left?: number;
-  left?: number;  // forms, deck: was heute noch geht
+  left?: number;  // forms, deck: heute noch fällig
+  new?: number;   // deck: noch nie gesehene Karten
   repair?: { done: boolean; goal: number };
   check: { passed: boolean; pct: number; goal: number } | null;
   entry?: { lesson: string; passed: boolean; right: number; total: number };

@@ -382,3 +382,19 @@ def test_unstorable_manifest_skips_only_this_deck(db, root, capsys, head, says):
     err = capsys.readouterr().err
     assert "paket.toml" in err and says in err
     assert list(Deck.objects.values_list("id", flat=True)) == ["bio"] and Word.objects.count() > 5000
+
+
+def big_deck(root, n):
+    one = '[[cards]]\nid = "k{0}"\ntype = "qa"\nq = "Frage {0}"\na = "Antwort"\nsource = "S."\n'
+    write_deck(root, cards="".join(one.format(k) for k in range(n)))
+    run_import(root)
+
+
+def test_result_keeps_due_and_new_apart(client, user, root):
+    """Nach einer Runde mit 10 neuen Karten stand da „Heute noch dran: 36“, fällig waren 6."""
+    big_deck(root, 40)
+    sid, i, r = start(client).json()["id"], 0, {"finished": False}
+    while not r["finished"]:
+        r = solve_card(client, sid, i, right=i >= 6).json()
+        i += 1
+    assert (r["result"]["left"], r["result"]["new"]) == (6, 30)

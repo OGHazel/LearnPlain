@@ -538,6 +538,6 @@ def finish(user, s: LearnSession) -> dict:
     if s.kind == "forms":
         result["left"] = verb_forms.count_due(user, st["choice"]["tense"])
     if s.kind == "deck":
-        result["left"] = decks.count_left(user, st["choice"]["deck"])
+        result |= decks.counts(user, st["choice"]["deck"])
     result["due_tomorrow"] = garden.due_tomorrow(user)
     return result

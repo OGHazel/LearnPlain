@@ -155,6 +155,24 @@ it("Lückentext: letzte Erklärung bleibt stehen, bis man weitergeht; kein Spani
   expect(screen.getByRole("link", { name: /Nächste Runde/ }).getAttribute("href")).toBe("/lernen?art=deck&stapel=bio");
 });
 
+it("Ergebnis im Stapel: neue Karten sind ein Angebot, kein Rückstand", async () => {
+  const finish = (left: number) => server({ "/learning/sessions": session([{ ch: "practice", type: "qa", item: { q: "F", exact: "A", why: "", note: "" } }]),
+    "/learning/sessions/1/answers": { ok: true, done: true, feedback: { plain: true }, next: 1, inserted: 0, finished: true, result: { ...done, left, new: 30 } } });
+  finish(0);
+  render(<LearnView art="deck" stapel="bio" />);
+  fireEvent.click(await screen.findByRole("button", { name: /Wusste ich$/ }));
+  expect(await screen.findByText(/Alles gegossen/)).toBeTruthy();
+  expect(screen.queryByText(/noch dran/)).toBeNull();
+  expect(screen.getByText(/30 neue Karten/)).toBeTruthy();
+  expect(screen.getByRole("link", { name: /Neue Karten lernen/ }).getAttribute("href")).toBe("/lernen?art=deck&stapel=bio");
+  cleanup();
+  finish(6);
+  render(<LearnView art="deck" stapel="bio" />);
+  fireEvent.click(await screen.findByRole("button", { name: /Wusste ich$/ }));
+  expect((await screen.findByText(/Heute noch dran/)).textContent).toBe("Heute noch dran: 6");
+  expect(screen.getByRole("link", { name: /Nächste Runde/ })).toBeTruthy();
+});
+
 it("Verbform: zeigt Verb, Person und Zeit, liest nichts vor", async () => {
   const spoken = vi.fn();
   vi.stubGlobal("speechSynthesis", { speak: spoken, cancel: vi.fn(), getVoices: () => [] });

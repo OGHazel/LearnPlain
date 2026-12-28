@@ -10,6 +10,7 @@ Korrekturen nach dem Review von Aufgabe 19:
 - Lückentext im Stapel: Fast richtig zählt nicht mehr als richtig, sondern gibt einen zweiten Versuch. „Hypotonie“ ging
   vorher als Tippfehler für „Hypertonie“ durch
 - Ein zu langer Titel oder ein Nullzeichen im Steckbrief eines Stapels hält den übrigen Import nicht mehr auf
+- Nach einer Stapelrunde stehen fällige und neue Karten getrennt da statt zusammen unter „Heute noch dran“
 
 ## 1.2.0 – 2026-12-28
 

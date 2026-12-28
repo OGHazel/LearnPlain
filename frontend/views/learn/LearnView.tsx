@@ -119,7 +119,8 @@ export default function LearnView({ art = "daily", scenario = "", code = "", lek
     );
   }
   if (s.result && (s.session.kind === "forms" || s.session.kind === "deck")) {
-    const forms = s.session.kind === "forms", left = s.result.left ?? 0;
+    const forms = s.session.kind === "forms", left = s.result.left ?? 0, fresh = s.result.new ?? 0;
+    const more = left > 0 || fresh > 0 || (forms && !!code);
     const again = forms ? formsHref(code, verben) : deckHref(stapel);
     return (
       <main>
@@ -127,8 +128,9 @@ export default function LearnView({ art = "daily", scenario = "", code = "", lek
         <h1 className="center">{left ? "Runde geschafft!" : "Alles gegossen!"}</h1>
         <p className="center muted">{s.session.deck?.title ? `${s.session.deck.title} · ` : ""}{s.result.pct} % richtig</p>
         {left > 0 && <p className="center">Heute noch dran: <b>{left}</b></p>}
-        {(left > 0 || (forms && code)) && <a className="primary" href={again} style={{ textAlign: "center" }}>{left ? "💧 Nächste Runde" : "🌱 Weitere Verben"}</a>}
-        <a className={left || (forms && code) ? "secondary" : "primary"} href={homeOf(kind)} style={{ textAlign: "center" }}>{forms ? "Zu den Formen" : "Zu den Stapeln"}</a>
+        {fresh > 0 && <p className="center muted">Und {fresh === 1 ? "eine neue Karte" : `${fresh} neue Karten`}, wenn du magst.</p>}
+        {more && <a className="primary" href={again} style={{ textAlign: "center" }}>{left ? "💧 Nächste Runde" : forms ? "🌱 Weitere Verben" : "🌱 Neue Karten lernen"}</a>}
+        <a className={more ? "secondary" : "primary"} href={homeOf(kind)} style={{ textAlign: "center" }}>{forms ? "Zu den Formen" : "Zu den Stapeln"}</a>
       </main>
     );
   }

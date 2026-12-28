@@ -34,11 +34,11 @@ def count_due(user) -> int:
     return len(_due(states, states))
 
 
-def count_left(user, deck_id: str) -> int:
-    """Was in diesem Stapel heute noch geht: fällige und neue Karten."""
+def counts(user, deck_id: str) -> dict:
+    """left: heute noch fällig, new: noch nie gesehen (ein Angebot, kein Rückstand)."""
     cards = catalog.decks().get(deck_id, {"cards": {}})["cards"]
     states = _states(user)
-    return len(_due(states, cards)) + sum(i not in states for i in cards)
+    return {"left": len(_due(states, cards)), "new": sum(i not in states for i in cards)}
 
 
 def overview(user) -> dict:
