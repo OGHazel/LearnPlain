@@ -3,7 +3,8 @@
 from django.conf import settings
 from django.core.management.base import BaseCommand, CommandError
 
-from apps.content.services.importer import ImportError_, import_packages
+from apps.content.services.course_check import ImportError_
+from apps.content.services.importer import import_packages
 from apps.content.services.packages import PackageError
 
 

@@ -3,7 +3,6 @@
 Idempotent: vorhandene Einträge werden aktualisiert, nicht mehr vorhandene gelöscht.
 """
 
-import json
 from pathlib import Path
 
 from django.db import transaction
@@ -21,24 +20,11 @@ from ..models import (
     Text,
     Word,
 )
-from . import catalog, packages
+from . import catalog, course_check, packages
+from .course_check import read as _read
 
 WORD_FIELDS = {"id", "es", "de", "wt", "g", "kind", "scen", "ex", "ff", "mn", "e", "cl", "lvl"}
 SLOT_EXTRA = ("traps", "scen", "tenses", "trap_sentences", "status", "warn")
-
-
-class ImportError_(Exception):
-    pass
-
-
-def _read(path: Path):
-    try:
-        with open(path, encoding="utf-8") as fh:
-            return json.load(fh)
-    except FileNotFoundError:
-        raise ImportError_(f"Datei fehlt: {path}") from None
-    except json.JSONDecodeError as ex:
-        raise ImportError_(f"{path}: kein gültiges JSON, Zeile {ex.lineno} ({ex.msg})") from None
 
 
 def _word(w: dict, cid: str, order: int, forms: dict) -> Word:
@@ -76,6 +62,7 @@ def import_packages(root: Path, warn=print) -> dict:
 @transaction.atomic
 def import_all(root: Path, warn=print, package: dict | None = None) -> dict:
     root = Path(root)
+    course_check.check(root)  # vor der ersten Änderung: Was hier durchkommt, kann der Import schreiben
     clusters = _read(root / "clusters.json")["clusters"]
     games = _read(root / "games.json")
     forms = _read(root / "forms.json") if (root / "forms.json").exists() else {}

@@ -1,14 +1,15 @@
 """Inhaltspakete (Aufgabe 18): Jeder Ordner unter packages/ mit paket.toml ist ein Paket. Fremde Pakete dürfen kaputt
 sein; dann sagt die App verständlich, was in welcher Datei fehlt, und behält ihre bisherigen Inhalte."""
 
+import json
 import shutil
 
 import pytest
 from django.conf import settings
 from django.core.management import CommandError, call_command
 
-from apps.content.models import ContentImport, Word
-from apps.content.services import importer, packages
+from apps.content.models import Cluster, ContentImport, Lesson, Word
+from apps.content.services import course_check, importer, packages
 
 GOOD = {
     "format": 1,
@@ -122,7 +123,7 @@ def test_broken_content_file_keeps_the_old_content(db, tmp_path):
 
 def test_missing_course_files_are_reported(db, tmp_path):
     package(tmp_path)
-    with pytest.raises(importer.ImportError_, match="clusters.json"):
+    with pytest.raises(course_check.ImportError_, match="clusters.json"):
         importer.import_packages(tmp_path)
 
 
@@ -143,3 +144,102 @@ def test_a_broken_package_does_not_stop_the_app(tmp_path):
     steps = log.read_text().splitlines()
     assert r.returncode == 0 and steps[-1] == "gunicorn" and "python manage.py ensure_user" in steps
     assert "bisherigen Inhalten" in r.stderr
+
+
+# ---------- kaputte Inhalte ----------
+
+
+@pytest.fixture
+def course(tmp_path):
+    dst = tmp_path / "kurs"
+    skip = shutil.ignore_patterns("tools", "*.yaml", "*.txt")
+    shutil.copytree(settings.PACKAGES_DIR / "spanisch", dst, ignore=skip)
+    return dst
+
+
+def edit(path, change):
+    data = json.loads(path.read_text(encoding="utf-8"))
+    change(data)
+    path.write_text(json.dumps(data), encoding="utf-8")
+
+
+def refused(root):
+    """Import scheitert mit einer Meldung, und alle Inhalte sind noch da."""
+    before = (Word.objects.count(), Lesson.objects.count(), Cluster.objects.count())
+    with pytest.raises(CommandError) as ex:
+        call_command("import_content", dir=str(root.parent), verbosity=0)
+    assert (Word.objects.count(), Lesson.objects.count(), Cluster.objects.count()) == before and min(before) > 10
+    return str(ex.value)
+
+
+@pytest.mark.parametrize(
+    "file, text, says",
+    [
+        ("clusters.json", '{"clusters": []}', "leer"),
+        ("clusters.json", "[]", "clusters"),
+        ("A1-K1/words.json", "{}", "Liste"),
+        ("A1-K1/words.json", '["mesa"]', "Eintrag 1"),
+        ("A1-K1/lessons.json", '{"lessons": {}}', "Liste"),
+        ("games.json", "{}", "games"),
+        ("games/A1-K1.json", "[]", "slots"),
+        ("placement.json", "{}", "items"),
+        ("forms.json", "[]", "forms.json"),
+        ("forms.json", '{"mesa": []}', "mesa"),
+    ],
+)
+def test_wrong_shape_never_empties_the_app(db, course, file, text, says):
+    """Regression (Review): Ein Kurs ohne Cluster löschte alle 5.653 Wörter und meldete „fertig“."""
+    (course / file).write_text(text, encoding="utf-8")
+    msg = refused(course)
+    assert file.split("/")[-1] in msg and says in msg
+
+
+@pytest.mark.parametrize("what", ["words", "lessons"])
+def test_a_course_needs_words_and_lessons(db, course, what):
+    for f in course.glob(f"*/{what}.json"):
+        f.unlink()
+    assert "keine" in refused(course)
+
+
+@pytest.mark.parametrize(
+    "file, change, says",
+    [
+        ("A1-K1/words.json", lambda d: d[2].pop("es"), "es fehlt"),
+        ("A1-K1/words.json", lambda d: d[2].update(es=5), "es"),
+        ("A1-K1/words.json", lambda d: d[2].update(de="Tisch"), "de"),
+        ("A1-K1/words.json", lambda d: d[2].update(ex=["nur eins"]), "ex"),
+        ("A1-K1/words.json", lambda d: d[2].update(id="x" * 200), "80 Zeichen"),
+        ("A1-K1/words.json", lambda d: d[2].update(es="a\0b"), "Nullzeichen"),
+        ("A1-K1/words.json", lambda d: d.append(dict(d[2])), "doppelt"),
+        ("A1-K2/words.json", lambda d: d[2].update(id="mesa_nr1_doppelt"), None),
+        ("A1-K1/lessons.json", lambda d: d["lessons"][0].pop("title"), "title fehlt"),
+        ("A1-K1/scenarios.json", lambda d: d["scenarios"][0].pop("id"), "id fehlt"),
+        ("A1-K1/texts.json", lambda d: d["texts"][0].pop("id"), "id fehlt"),
+        ("B2-K13/puzzles.json", lambda d: d["items"][0].pop("de"), "de fehlt"),
+        ("clusters.json", lambda d: d["clusters"][0].update(level="Anfänger"), "2 Zeichen"),
+        ("clusters.json", lambda d: d["clusters"][0].update(id="../A1"), "id"),
+        ("games.json", lambda d: d["games"][0].pop("skill"), "skill fehlt"),
+        ("games/A1-K1.json", lambda d: d["slots"][0].update(game="gibtsnicht"), "gibtsnicht"),
+    ],
+)
+def test_broken_entries_are_named(db, course, file, change, says):
+    """Regression (Review): Statt Datei und Eintrag kam „KeyError: 'es'“."""
+    edit(course / file, change)
+    if says is None:  # eine neue ID ist erlaubt
+        call_command("import_content", dir=str(course.parent), verbosity=0)
+        call_command("import_content", verbosity=0)
+        return
+    msg = refused(course)
+    assert file in msg and "Eintrag" in msg and says in msg
+
+
+def test_same_word_in_two_clusters_names_both(db, course):
+    words = json.loads((course / "A1-K1/words.json").read_text(encoding="utf-8"))
+    edit(course / "A1-K2/words.json", lambda d: d.append(words[0]))
+    msg = refused(course)
+    assert words[0]["id"] in msg and "A1-K1" in msg and "A1-K2" in msg
+
+
+def test_wrong_encoding_in_content_is_reported(db, course):
+    (course / "A1-K1/words.json").write_bytes('[{"es": "niño"}]'.encode("latin-1"))
+    assert "UTF-8" in refused(course)

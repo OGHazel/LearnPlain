@@ -4,6 +4,14 @@ Zählweise: `Hauptversion.Aufgabe.Korrektur`. Eine neue Aufgabe erhöht die mitt
 nach Review oder Fehlern die letzte (1.0.1). Die Version steht in der App unter „Fortschritt“ und auf der
 Anmeldeseite. Neue Version zuoberst.
 
+## 1.1.1 – 2026-12-28
+
+Korrekturen nach dem Review von Aufgabe 18:
+- Der Import prüft einen Kurs vollständig, bevor er etwas ändert, und nennt bei Fehlern Datei, Eintrag und Grund.
+  Ein leerer Kurs löscht die Inhalte nicht mehr
+- Der Hinweis auf den Kokoro-Container funktioniert auch mit alter `.env`
+- Nicht speicherbare Zeichen in Eingaben (z. B. im Login) ergeben eine saubere Ablehnung statt eines Serverfehlers
+
 ## 1.1.0 – 2026-12-28
 
 - Offen: Code unter MIT, Spanischkurs unter CC BY 4.0, dazu CONTRIBUTING.md und eine Liste der Fremdlizenzen
