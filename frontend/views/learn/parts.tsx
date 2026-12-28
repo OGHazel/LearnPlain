@@ -25,7 +25,7 @@ export function FeedbackBox({ last, cont }: { last: AnswerResult | null; cont: (
   return (
     <div role="status" aria-live="polite">
       <div className={`fb ${cls}`}>
-        {last.ok === true && <b>{f.near ? "Fast – kleiner Tippfehler. " : f.accent ? "Richtig – achte auf die Akzente. " : "¡Correcto! "}</b>}
+        {last.ok === true && <b>{f.near ? "Fast – kleiner Tippfehler. " : f.accent ? "Richtig – achte auf die Akzente. " : f.plain ? "Richtig! " : "¡Correcto! "}</b>}
         {last.ok === true && f.other && f.exact && <>Passt auch. Gesucht war: <b>{f.exact}</b>. </>}
         {last.ok === true && (f.accent || f.near) && f.exact && <>Genau: <b>{f.exact}</b>. </>}
         {last.ok === false && last.done && f.exact && <>Richtig wäre: <b>{f.exact}</b>. </>}
@@ -34,7 +34,7 @@ export function FeedbackBox({ last, cont }: { last: AnswerResult | null; cont: (
         {f.why && <div>{f.why}</div>}
         {f.note && <div className="muted">{f.note}</div>}
       </div>
-      {last.done && last.ok === false && <button className="primary" autoFocus onClick={cont}>Weiter</button>}
+      {last.done && (last.ok === false || f.plain) && <button className="primary" autoFocus onClick={cont}>Weiter</button>}
     </div>
   );
 }

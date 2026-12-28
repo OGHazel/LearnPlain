@@ -19,7 +19,7 @@ import re
 
 from apps.content.services import catalog, spanish
 
-from . import grading
+from . import decks, grading, verb_forms
 from .numbers_es import digits_to_words
 
 CODES = {
@@ -49,6 +49,11 @@ HIDDEN = {
     "pair": {"target"},
     "vsay": {"a", "accent", "alt", "es", "ex", "id"},
     "vflip": {"a", "accent", "alt"},
+    "form": {"a", "person"},
+    # Stapel: auch die id kann die Lösung verraten („aorta“)
+    "qa": {"a", "id", "why", "source"},
+    "cloze": {"a", "id", "why", "source"},
+    "pick": {"a", "id", "why", "source"},
 }  # id ist der spanische Wortstamm
 
 
@@ -88,6 +93,8 @@ def public(task: dict) -> dict:
         it["help"] = {"first": exact.lstrip("¿¡-")[:1], "len": len(exact)}
     if t == "choice" and task.get("st", {}).get("phase") == "r":
         it["phase"] = "r"  # Begründung ist dran (wichtig nach Neuladen)
+    if t == "qa" and task.get("st", {}).get("shown"):  # schon aufgedeckt (wichtig nach Neuladen)
+        it.update(_revealed(task["item"]))
     if t == "pair":
         it["say"] = task["item"][task["item"]["target"]]["es"]
     if t == "role":
@@ -511,7 +518,60 @@ def h_dict(task, it, st, ans, is_word):
     return _res(r["ok"], True, [r["ok"]], feedback={"exact": it["es"], "accent": r.get("accent")})
 
 
+def h_form(task, it, st, ans, is_word):
+    """Verbform eintippen (Formen-Trainer). Der Lernstand gehört zu Verb und Zeit."""
+    wid, _, tense = it["id"].rpartition(":")
+    r = verb_forms.check(wid, tense, it["person"], _text(ans), it["a"][0])
+    again = bool(task.get("again"))
+    srs = [] if again else [("form", it["id"], "produce", (1 if r["accent"] else 2) if r["ok"] else 0)]
+    if r["ok"]:
+        feedback = {k: r[k] for k in ("ok", "accent", "near", "exact")}
+        return _res(True, True, [True], ["ORT"] if r["accent"] else [], feedback=feedback, srs=srs)
+    feedback = {"exact": r["exact"], "hint": r["hint"]}
+    return _res(False, True, [False], [r["code"]], feedback=feedback, srs=srs, again=not again)
+
+
+def _revealed(it) -> dict:
+    return {"exact": it["a"][0], "why": it["why"], "note": f"Quelle: {it['source']}"}
+
+
+def _card_res(task, it, ok: bool, grade: int, **feedback) -> dict:
+    """Ergebnis einer Stapelkarte: mit Erklärung und Quelle; Falsches kommt in derselben Runde noch einmal."""
+    again = bool(task.get("again"))
+    feedback = {**_revealed(it), "plain": True, **feedback}  # plain: Erklärung zum Lesen, nicht gleich weiter
+    srs = [] if again else [("card", it["id"], "recognize", grade)]
+    return _res(ok, True, [ok], feedback=feedback, srs=srs, again=not ok and not again)
+
+
+def h_qa(task, it, st, ans, is_word):
+    """Frage und Antwort: erst aufdecken, dann selbst einschätzen."""
+    if not st.get("shown"):
+        if ans.get("show") is not True:
+            raise BadAnswer("Bitte erst die Antwort aufdecken")
+        st["shown"] = True
+        return _res(None, False, feedback=_revealed(it))
+    knew = ans.get("knew")
+    if not isinstance(knew, bool):
+        raise BadAnswer("„knew“ muss true oder false sein")
+    return _card_res(task, it, knew, 2 if knew else 0)
+
+
+def h_cloze(task, it, st, ans, is_word):
+    r = decks.check_cloze(_text(ans), it["a"])
+    return _card_res(task, it, r["ok"], (1 if r["near"] else 2) if r["ok"] else 0, near=r["near"])
+
+
+def h_pick(task, it, st, ans, is_word):
+    ok = _idx(ans, "o", len(it["o"])) == it["a"]
+    solution = {**it, "a": [it["o"][it["a"]]]}
+    return _card_res(task, solution, ok, 2 if ok else 0)
+
+
 HANDLERS = {
+    "form": h_form,
+    "qa": h_qa,
+    "cloze": h_cloze,
+    "pick": h_pick,
     "parrot": h_parrot,
     "pair": h_pair,
     "vsay": h_vsay,

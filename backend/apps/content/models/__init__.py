@@ -6,6 +6,7 @@ befüllt `services.importer` (aufgerufen von `manage.py import_content`).
 
 from .audio import AudioClip
 from .cluster import Cluster, ContentImport
+from .deck import Card, Deck
 from .game import GameSlot, GameType
 from .lesson import Lesson, PlacementItem
 from .puzzle import Puzzle
@@ -15,8 +16,10 @@ from .word import Word
 
 __all__ = [
     "AudioClip",
+    "Card",
     "Cluster",
     "ContentImport",
+    "Deck",
     "GameSlot",
     "GameType",
     "Lesson",

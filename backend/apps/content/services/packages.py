@@ -8,7 +8,7 @@ from pathlib import Path
 
 MANIFEST = "paket.toml"
 FORMAT = 1  # Paketformat, das diese App versteht
-KINDS = ("course",)  # course: kompletter Kurs mit Clustern, Lektionen und Szenarien
+KINDS = ("course", "deck")  # course: kompletter Kurs; deck: Lernstapel mit Karten
 ID = re.compile(r"[a-z0-9][a-z0-9-]{0,39}")
 VERSION = re.compile(r"\d+\.\d+\.\d+")
 
@@ -67,22 +67,37 @@ def _load(folder: Path) -> Package:
     )
 
 
-def discover(root: Path) -> list[Package]:
-    """Alle Pakete unter root, nach Ordnername. Kaputte Pakete sind ein Fehler, kein stilles Weglassen."""
+def scan(root: Path) -> tuple[list[Package], list[PackageError]]:
+    """Alle Pakete unter root, nach Ordnername, und was an den übrigen kaputt ist."""
     root = Path(root)
     folders = sorted(d for d in root.iterdir() if d.is_dir() and d.name[0] not in "._") if root.is_dir() else []
     out: dict[str, Package] = {}
+    errors: list[PackageError] = []
     for d in folders:
-        p = _load(d)
-        if p.id in out:
-            raise PackageError(f"Pakete „{out[p.id].path.name}“ und „{d.name}“ haben dieselbe id „{p.id}“")
-        out[p.id] = p
-    return list(out.values())
+        try:
+            p = _load(d)
+            if p.id in out:
+                raise PackageError(f"Pakete „{out[p.id].path.name}“ und „{d.name}“ haben dieselbe id „{p.id}“")
+            out[p.id] = p
+        except PackageError as ex:
+            errors.append(ex)
+    return list(out.values()), errors
+
+
+def discover(root: Path) -> list[Package]:
+    """Wie scan, aber ein kaputtes Paket ist ein Fehler."""
+    found, errors = scan(root)
+    if errors:
+        raise errors[0]
+    return found
 
 
 def course(root: Path) -> Package:
     """Der Kurs. Es gibt genau einen: Lernpfad und Einstufung laufen über seine Lektionen."""
-    found = [p for p in discover(root) if p.kind == "course"]
+    packages, errors = scan(root)
+    found = [p for p in packages if p.kind == "course"]
+    if not found and errors:
+        raise errors[0]  # vermutlich ist er das kaputte Paket
     if not found:
         raise PackageError(f"Kein Kurs unter {root} gefunden")
     if len(found) > 1:

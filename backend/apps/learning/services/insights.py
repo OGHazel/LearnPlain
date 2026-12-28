@@ -65,7 +65,7 @@ def cheat(user) -> list[dict]:
 
 def memory(user) -> dict:
     out = {name: 0 for name, _ in STAGES}
-    for iv in ReviewState.objects.filter(user=user).values_list("interval", flat=True):
+    for iv in ReviewState.objects.filter(user=user).exclude(item_kind="card").values_list("interval", flat=True):
         out[next(name for name, top in STAGES if top is None or iv < top)] += 1
     out["total"] = sum(out.values())
     return out

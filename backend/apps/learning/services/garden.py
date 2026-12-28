@@ -26,6 +26,20 @@ def _watered_today(user) -> set[str]:
     )
 
 
+def urgency(st: ReviewState) -> tuple:
+    """Sortierschlüssel für Fälliges: Zuerst, was gemessen an seinem Abstand am längsten wartet."""
+    late = (clock.day_offset(0) - st.due).total_seconds() / 86400 / max(st.interval, 1)
+    return (-late, st.interval, st.item_id)
+
+
+def count_stages(intervals) -> list[int]:
+    """Wie viele Setzlinge, Jungpflanzen, Jungbäume und große Bäume."""
+    out = [0] * (len(STAGES) + 1)
+    for interval in intervals:
+        out[sum(interval >= at for at in STAGES)] += 1
+    return out
+
+
 def due_words(user, limit: int | None = None, days: int = 1) -> list[ReviewState]:
     """Heute fällige Wörter (days=2: bis morgen), je Wort eine Karte (die schwächere Fähigkeit) und höchstens
     einmal am Tag. Zuerst, was gemessen an seinem Abstand am längsten wartet:
@@ -36,9 +50,7 @@ def due_words(user, limit: int | None = None, days: int = 1) -> list[ReviewState
     for st in reviews.due_until(user, clock.day_offset(days)).filter(item_kind="word").order_by("interval", "-skill"):
         if st.item_id in words and st.item_id not in done:
             per.setdefault(st.item_id, st)
-    today = clock.day_offset(0)
-    late = lambda st: (today - st.due).total_seconds() / 86400 / max(st.interval, 1)  # noqa: E731
-    out = sorted(per.values(), key=lambda st: (-late(st), st.interval, st.item_id))
+    out = sorted(per.values(), key=urgency)
     return out if limit is None else out[:limit]
 
 
@@ -67,11 +79,8 @@ def summary(user) -> dict:
         if wid in words:
             weakest[wid] = min(interval, weakest.get(wid, interval))
             load[wid] = min(1, load.get(wid, 0) + 1 / max(interval, 1))  # höchstens einmal am Tag
-    stages = [0] * (len(STAGES) + 1)
-    for interval in weakest.values():
-        stages[sum(interval >= at for at in STAGES)] += 1
     return {
-        "stages": stages,
+        "stages": count_stages(weakest.values()),
         "total": len(weakest),
         "due": count_due(user),
         "daily": DAILY_WORDS,

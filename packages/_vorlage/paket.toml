@@ -1,0 +1,8 @@
+# Vorlage für einen Lernstapel. Ordner kopieren, umbenennen (ohne Unterstrich) und hier anpassen.
+format = 1
+id = "mein-stapel"          # Kleinbuchstaben, Ziffern, Bindestriche; danach nie mehr ändern
+kind = "deck"
+title = "Mein Stapel"
+version = "0.1.0"
+license = "CC-BY-4.0"       # Kürzel nach spdx.org/licenses
+authors = ["Dein Name"]

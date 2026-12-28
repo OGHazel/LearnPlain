@@ -12,7 +12,7 @@ Schön, dass du hier bist. Code, Kommentare, Commits und PRs sind auf Deutsch.
 | Du willst | Ort |
 |---|---|
 | Einen Fehler im Spanischkurs beheben | `packages/spanisch/` (Quelldateien `*.txt`, `*.yaml`, danach neu bauen) |
-| Eigene Inhalte ergänzen | eigener Ordner unter `packages/`, Aufbau in [packages/README.md](packages/README.md) |
+| Eigene Lernstapel ergänzen | `packages/_vorlage` kopieren, Aufbau in [packages/README.md](packages/README.md) |
 | Die App ändern | `backend/` und `frontend/`, Schichten in [ARCHITECTURE.md](ARCHITECTURE.md) |
 
 ## Regeln

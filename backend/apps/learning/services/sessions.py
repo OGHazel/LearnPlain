@@ -14,7 +14,20 @@ from django.utils import timezone
 from apps.content.services import catalog
 
 from ..models import Answer, DayLog, ErrorLog, LearnerProfile, LearnSession, LessonState, SoundStat
-from . import clock, garden, insights, planner, reviews, seen, scenarios, session_builder, tasks, vocab
+from . import (
+    clock,
+    decks,
+    garden,
+    insights,
+    planner,
+    reviews,
+    seen,
+    scenarios,
+    session_builder,
+    tasks,
+    verb_forms,
+    vocab,
+)
 
 
 class NotPlaced(Exception):
@@ -29,7 +42,9 @@ class Conflict(Exception):
     pass
 
 
-EXTRA = ("entry", "scenario", "prep", "repair", "pick", "words", "rule", "relearn")  # zählen nicht als Tagessitzung
+FREE = ("learn", "forms", "deck")  # frei gewählt: ausgesuchte Wörter, Verbformen, Lernstapel
+EXTRA = ("entry", "scenario", "prep", "repair", "pick", "words", "rule", "relearn", *FREE)  # keine Tagessitzung
+CREATED_BY_ANSWER = ("form", "card")  # Lernstand entsteht mit der ersten Antwort, nicht erst am Ende
 ADAPT_MIN_ANSWERS = 4
 ADAPT_THRESHOLD = 0.7  # darunter: Zusatzaufgaben bzw. am Folgetag festigen
 CHECK_PASS = 0.85
@@ -58,6 +73,7 @@ def public(s: LearnSession) -> dict:
         "repair": {"code": s.lesson_id, "label": tasks.CODES.get(s.lesson_id, s.lesson_id)}
         if s.kind == "repair"
         else None,
+        "deck": decks.label(s.stats["choice"]["deck"]) if s.kind == "deck" else None,
         "lesson": {"id": lesson["id"], "title": lesson["title"], "emoji": lesson.get("emoji", "")} if lesson else None,
         "chapters": chapters(s.tasks),
         "tasks": [tasks.public(t) for t in s.tasks],
@@ -71,7 +87,15 @@ def get(user, sid: int) -> LearnSession | None:
 
 @transaction.atomic
 def start(
-    user, kind: str = "daily", scenario_id: str = "", code: str = "", speak: bool = False, lesson_id: str = ""
+    user,
+    kind: str = "daily",
+    scenario_id: str = "",
+    code: str = "",
+    speak: bool = False,
+    lesson_id: str = "",
+    words=(),
+    scope: str = "mine",
+    deck_id: str = "",
 ) -> LearnSession:
     """Tagessitzung (Plan von heute) oder Szenario-Einheit bzw. Wort-Vorbereitung für ein Szenario.
     Eine angefangene Sitzung derselben Art wird fortgesetzt, auch über Mitternacht."""
@@ -178,6 +202,8 @@ def start(
         if not built:
             raise Conflict("Heute sind alle Wörter gegossen.")
         return LearnSession.objects.create(user=user, day=day, kind="words", tasks=built, stats=_fresh_stats())
+    if kind in FREE:
+        return _start_free(user, kind, list(dict.fromkeys(words)), code, scope, deck_id)
     if kind != "daily":
         raise ValueError(f"Unbekannte Art: {kind}")
     # Tagessitzung oder Einstiegs-Check (beides startet über den Tagesplan) fortsetzen
@@ -201,6 +227,50 @@ def start(
         lesson_id=plan["lesson"]["id"] if plan["lesson"] else "",
         tasks=session_builder.build(user, plan, speak),
         stats=_fresh_stats(),
+    )
+
+
+def _start_free(user, kind: str, words: list[str], code: str, scope: str, deck_id: str) -> LearnSession:
+    """Frei gewählte Runde. choice hält fest, was gewählt war: Nur dieselbe Wahl setzt eine angefangene Runde fort."""
+    rng = random.Random(f"{user.id}:{timezone.now().timestamp()}")
+    if kind == "deck" and deck_id not in catalog.decks():
+        raise LookupError()
+    choices: dict[str, dict[str, Any]] = {
+        "learn": {"words": words},
+        "forms": {"tense": code, "scope": scope},
+        "deck": {"deck": deck_id},
+    }
+    choice = choices[kind]
+    unfinished = LearnSession.objects.filter(user=user, finished_at__isnull=True, kind=kind).order_by("-id")
+    if kind == "learn":  # die Lernseite öffnet immer die neueste Auswahl, ältere zählen nicht mehr
+        open_ = unfinished.first()
+        if open_ and words and open_.stats["choice"] != choice:
+            open_ = None
+    else:
+        open_ = unfinished.filter(stats__choice=choice).first()
+    if open_:
+        return open_
+    if kind == "learn":
+        if not words:
+            raise Conflict("Such dir erst Wörter aus.")
+        seen.remember(user, words)  # gleich merken: Wer mittendrin aufhört, verliert seine Auswahl nicht
+        built = session_builder.learn_tasks(user, words, rng)
+    elif kind == "deck":
+        built = [session_builder.practice_task(typ, it) for typ, it in decks.round_items(user, deck_id, rng)]
+        if not built:
+            raise Conflict("In diesem Stapel ist heute nichts mehr dran.")
+    else:
+        if code and code not in verb_forms.TITLES:
+            raise ValueError(f"Unbekannte Zeit: {code}")
+        built = [session_builder.practice_task("form", it) for it in verb_forms.round_items(user, code, scope, rng)]
+        if not built:
+            raise Conflict(
+                "Du hast noch keine Verben im Heft. Nimm „Alle Verben“ oder such dir unter „Entdecken“ welche aus."
+                if code
+                else "Heute ist keine Form fällig."
+            )
+    return LearnSession.objects.create(
+        user=user, day=clock.today(), kind=kind, tasks=built, stats={**_fresh_stats(), "choice": choice}
     )
 
 
@@ -309,7 +379,10 @@ def answer(user, sid: int, index: int, value: dict, trusted: bool = False) -> di
             s.stats["p_total"] += 1
             s.stats["p_right"] += bool(ok)
     for kind, item_id, skill, grade in res.get("srs", []):
-        reviews.record_if_exists(user, kind, item_id, grade, skill)
+        if kind in CREATED_BY_ANSWER:
+            reviews.record(user, kind, item_id, grade, skill)
+        else:
+            reviews.record_if_exists(user, kind, item_id, grade, skill)
     if text := tasks.written(task, value, res):
         # Wörter, die diese Sitzung gerade einführt, legt erst ihr Abschluss an
         intro = {w["id"] for t in s.tasks if t["type"] == "vintro" for w in t["item"]["words"]}
@@ -462,5 +535,9 @@ def finish(user, s: LearnSession) -> dict:
         result["repair"] = {"done": insights.repaired(st, s.lesson_id), "goal": round(100 * insights.REPAIR_PASS)}
     if s.kind == "words":
         result["words_left"] = garden.count_due(user)
+    if s.kind == "forms":
+        result["left"] = verb_forms.count_due(user, st["choice"]["tense"])
+    if s.kind == "deck":
+        result["left"] = decks.count_left(user, st["choice"]["deck"])
     result["due_tomorrow"] = garden.due_tomorrow(user)
     return result

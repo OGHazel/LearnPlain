@@ -33,7 +33,7 @@ Module:
 | Modul | Inhalt |
 |---|---|
 | `accounts` | Anmeldung, Einladungen und Passwort-Links per SMTP |
-| `content` | Inhaltspakete aus `packages/` prüfen und importieren, Katalog mit Prozess-Cache, Audio-Rendering |
+| `content` | Inhaltspakete aus `packages/` (Kurs und Lernstapel) prüfen und importieren, Katalog mit Prozess-Cache, Audio-Rendering |
 | `learning` | Wiederholungsplan (SM-2, `services/srs.py`) und Lernstände |
 | `games` | Spielrunden bauen (`services/round_builder.py`), Sitzungen und Antworten |
 | `progress` | Fortschritt pro Cluster; keine eigenen Tabellen, liest über die Services von learning/games |

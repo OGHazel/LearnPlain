@@ -38,6 +38,10 @@ def _t(ch, typ, item, **kw):
     return {"ch": ch, "type": typ, "item": item, **kw}
 
 
+def practice_task(typ: str, item: dict) -> dict:
+    return _t("practice", typ, item)
+
+
 def done_lessons(user) -> list[dict]:
     ids = set(LessonState.objects.filter(user=user).values_list("lesson_id", flat=True))
     return [L for L in catalog.lessons() if L["id"] in ids]
@@ -122,6 +126,21 @@ def word_tasks(user, ids, rng, intro=True) -> tuple[list, list]:
         neu.append(_t("neu" if intro else "practice", "vmc", vocab.mc_item(w["id"], ids, rng)))
     practice = [_t("practice", "vtype", w) for w in rng.sample(items, len(items))]
     return neu, practice
+
+
+INTRO_AT_ONCE = 5  # so viele neue Wörter zeigt eine Einführung höchstens
+
+
+def learn_tasks(user, ids: list[str], rng) -> list[dict]:
+    """Selbst ausgesuchte Wörter lernen: in kleinen Gruppen kennenlernen, dann alle eintippen."""
+    neu: list[dict] = []
+    practice: list[dict] = []
+    for k in range(0, len(ids), INTRO_AT_ONCE):
+        n, p = word_tasks(user, ids[k : k + INTRO_AT_ONCE], rng)
+        neu += n
+        practice += p
+    rng.shuffle(practice)
+    return neu + practice
 
 
 def _parrot_pool(user, lesson: dict | None) -> list[dict]:

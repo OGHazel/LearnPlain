@@ -175,9 +175,57 @@ def verify_aufgabe_4(ids):
     assert planner.plan(u, LearnerProfile.objects.get(user=u))["kind"] in ("consolidate", "lesson", "review")
 
 
+# ---------- Stand „Aufgabe 18“ (1.1.1): Wortgarten und Inhaltspakete; noch ohne Lernstapel und Verbformen ----------
+
+AUFGABE_18 = [("content", "0004_speech"), ("games", "0002_session_items"), ("learning", "0007_sound_stats")]
+
+
+def seed_aufgabe_18(apps):
+    User = apps.get_model("auth", "User")
+    m = {n: apps.get_model("learning", n) for n in ("LearnerProfile", "ReviewState", "LearnSession")}
+    Word, Cluster = apps.get_model("content", "Word"), apps.get_model("content", "Cluster")
+    AudioClip = apps.get_model("content", "AudioClip")
+    c = Cluster.objects.create(id="A1-K1", level="A1", title="Alt", blocks=[], scenarios=[], order=0)
+    Word.objects.create(id="tener", es="tener", de=["haben"], wt="V", emoji="", cluster=c, order=0, extra={})
+    AudioClip.objects.create(item_kind="word", item_id="tener", text="tener", voice="v", hash="h", file="k.mp3")
+    u = User.objects.create(username="achtzehn", password="!")
+    m["LearnerProfile"].objects.create(user=u, placed_on=timezone.localdate())
+    m["ReviewState"].objects.create(user=u, item_kind="word", item_id="tener", skill="recognize", interval=9.0, reps=4)
+    item = {"id": "tener", "es": "tener", "de": ["haben"], "a": ["tener"], "emoji": ""}
+    s = m["LearnSession"].objects.create(
+        user=u,
+        day=timezone.localdate(),
+        kind="words",
+        tasks=[{"ch": "warm", "type": "vtype", "item": item}],
+        stats={"right": 0, "total": 0, "p_right": 0, "p_total": 0, "adapted": False, "errors": {}},
+    )
+    return {"user": u.id, "session": s.id}
+
+
+def verify_aufgabe_18(ids):
+    from django.contrib.auth import get_user_model
+
+    from apps.content.models import AudioClip, Card, Deck
+    from apps.learning.models import ReviewState
+    from apps.learning.services import decks, planner, sessions
+
+    u = get_user_model().objects.get(id=ids["user"])
+    st = ReviewState.objects.get(user=u)
+    assert (st.item_id, st.skill, st.interval, st.reps) == ("tener", "recognize", 9.0, 4)
+    assert AudioClip.objects.get().file == "k.mp3"  # gerenderte Stimmen bleiben
+    assert not Deck.objects.exists() and not Card.objects.exists() and decks.overview(u)["decks"] == []
+    assert planner.today(u)["free"] == {"forms": 0, "decks": 0}
+    # die angefangene Wortrunde geht zu Ende, danach laufen die neuen Arten mit dem alten Heft
+    assert sessions.start(u, "words").id == ids["session"]
+    assert sessions.answer(u, ids["session"], 0, {"text": "tener"})["finished"] is True
+    s = sessions.start(u, "forms", code="pres")
+    assert {t["item"]["id"] for t in s.tasks} == {"tener:pres"}
+
+
 RELEASES = [
     pytest.param(GRUNDGERUEST, seed_grundgeruest, verify_grundgeruest, id="grundgeruest"),
     pytest.param(AUFGABE_4, seed_aufgabe_4, verify_aufgabe_4, id="aufgabe-4"),
+    pytest.param(AUFGABE_18, seed_aufgabe_18, verify_aufgabe_18, id="aufgabe-18"),
 ]
 
 
