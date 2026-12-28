@@ -12,6 +12,7 @@ Korrekturen nach dem Review von Aufgabe 19:
 - Ein zu langer Titel oder ein Nullzeichen im Steckbrief eines Stapels hält den übrigen Import nicht mehr auf
 - Nach einer Stapelrunde stehen fällige und neue Karten getrennt da statt zusammen unter „Heute noch dran“
 - Stapel zählen nicht mehr in die Trefferquote unter „Fortschritt“
+- Paketdateien dürfen als „UTF-8 mit BOM“ gespeichert sein, wie es manche Windows-Programme tun
 
 ## 1.2.0 – 2026-12-28
 

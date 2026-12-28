@@ -21,7 +21,7 @@ def load(p: Package) -> list[dict]:
     """Alle Karten eines Stapels, geprüft. Der erste Fehler bricht mit Datei, Karte und Grund ab."""
     where = f"Paket „{p.path.name}“, {FILE}"
     try:
-        data = tomllib.loads((p.path / FILE).read_text(encoding="utf-8"))
+        data = tomllib.loads((p.path / FILE).read_text(encoding="utf-8-sig"))  # -sig: mit und ohne BOM
     except FileNotFoundError:
         raise PackageError(f"{where}: Datei fehlt") from None
     except UnicodeDecodeError:

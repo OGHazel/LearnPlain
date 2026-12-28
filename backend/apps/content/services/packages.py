@@ -33,7 +33,7 @@ class Package:
 def _load(folder: Path) -> Package:
     where = f"Paket „{folder.name}“, {MANIFEST}"
     try:
-        data = tomllib.loads((folder / MANIFEST).read_text(encoding="utf-8"))
+        data = tomllib.loads((folder / MANIFEST).read_text(encoding="utf-8-sig"))  # -sig: mit und ohne BOM
     except FileNotFoundError:
         raise PackageError(f"Paket „{folder.name}“: {MANIFEST} fehlt (Aufbau: packages/README.md)") from None
     except UnicodeDecodeError:

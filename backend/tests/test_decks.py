@@ -408,3 +408,12 @@ def test_decks_do_not_change_the_spanish_hit_rate(client, anatomy):
     s = post(client, "/api/learning/sessions", {"kind": "forms", "code": "pres", "scope": "all"}).json()
     answer(client, s["id"], 0, {"text": server_task(s["id"], 0)["item"]["a"][0]})
     assert client.get("/api/progress/overview").json()["numbers"]["rate"] == 100
+
+
+def test_files_saved_as_utf8_with_bom(db, root, capsys):
+    """Windows-Programme setzen gern ein unsichtbares Zeichen an den Dateianfang (BOM)."""
+    d = write_deck(root)
+    for name in ("paket.toml", "karten.toml"):
+        (d / name).write_bytes(b"\xef\xbb\xbf" + (d / name).read_bytes())
+    run_import(root)
+    assert Card.objects.count() == 3 and "Übersprungen" not in capsys.readouterr().err
