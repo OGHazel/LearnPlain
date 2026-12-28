@@ -15,7 +15,8 @@ license = "CC-BY-4.0"             # Kürzel nach spdx.org/licenses
 authors = ["OGHazel"]
 ```
 
-Alle Felder sind Pflicht. Fehlt etwas oder passt das Format nicht, bricht der Import ab, nennt Datei und Grund, und
+Alle Felder sind Pflicht. Der Import prüft zuerst alles: Steckbrief, Aufbau der Dateien, Pflichtfelder, Längen und doppelte
+IDs. Passt etwas nicht, ändert er nichts, nennt Datei, Eintrag und Grund, und
 die App läuft mit den bisherigen Inhalten weiter. Der Grund steht in `docker compose logs backend`. Ordner, die mit `.` oder `_` beginnen, ignoriert die App.
 
 ## Was heute geht
