@@ -30,6 +30,13 @@ class PlacementOut(Schema):
     start: str | None
 
 
+WordId = Annotated[str, Field(min_length=1, max_length=80)]
+
+
+class WordsIn(Schema):
+    words: list[WordId] = Field(min_length=1, max_length=20)
+
+
 class TapIn(Schema):
     form: str = Field(min_length=1, max_length=40)
 
@@ -40,10 +47,15 @@ class AnswerIn(Schema):
 
 
 class StartIn(Schema):
-    kind: Literal["daily", "scenario", "prep", "repair", "pick", "words", "rule", "relearn"] = "daily"
+    kind: Literal[
+        "daily", "scenario", "prep", "repair", "pick", "words", "rule", "relearn", "learn", "forms", "deck"
+    ] = "daily"
     lesson: str = Field(default="", max_length=16)  # pick: offene Lektion; rule, relearn: gelernte
     scenario: str = Field(default="", max_length=24)
-    code: str = Field(default="", max_length=8)
+    code: str = Field(default="", max_length=8)  # repair: Fehlercode; forms: Zeit, leer = alles Fällige
+    words: list[WordId] = Field(default=[], max_length=20)  # learn: ausgesuchte Wörter
+    deck: str = Field(default="", max_length=40)
+    scope: Literal["mine", "all"] = "mine"  # forms: eigene Verben oder alle
     speak: bool = False  # Mikrofon an: Sprech-Aufgaben; aus: Diktat statt Nachsprechen
 
 

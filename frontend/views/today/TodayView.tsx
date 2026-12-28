@@ -37,6 +37,8 @@ export default function TodayView() {
           </div>
           <button className="linkbtn small" onClick={mic.toggle} aria-pressed={mic.on}>
             {mic.on ? "🎤 Sprechen ist an – tippen, um ohne Mikrofon zu lernen" : "🔇 Ohne Mikrofon – tippen, um Sprechen einzuschalten"}</button>
+          {data.free.forms > 0 && <p className="small center"><a href="/woerter/formen">💧 {data.free.forms} {data.free.forms === 1 ? "Verbform ist" : "Verbformen sind"} fällig</a></p>}
+          {data.free.decks > 0 && <p className="small center"><a href="/woerter/stapel">💧 {data.free.decks} {data.free.decks === 1 ? "Karte ist" : "Karten sind"} in deinen Stapeln fällig</a></p>}
           {data.scenario && <a className="card scn-next" href={`/lernen?art=scenario&szenario=${encodeURIComponent(data.scenario.id)}`}>
             <span aria-hidden>{data.scenario.emoji}</span> Weiter mit <b>{data.scenario.title}</b>
             <div className="muted small">Einheit {data.scenario.unit + 1} von {data.scenario.units}: {data.scenario.next}</div>

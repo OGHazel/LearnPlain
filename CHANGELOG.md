@@ -4,6 +4,27 @@ Zählweise: `Hauptversion.Aufgabe.Korrektur`. Eine neue Aufgabe erhöht die mitt
 nach Review oder Fehlern die letzte (1.0.1). Die Version steht in der App unter „Fortschritt“ und auf der
 Anmeldeseite. Neue Version zuoberst.
 
+## 1.2.1 – 2026-12-28
+
+Korrekturen nach dem Review von Aufgabe 19:
+- Lückentext im Stapel: Fast richtig zählt nicht mehr als richtig, sondern gibt einen zweiten Versuch. „Hypotonie“ ging
+  vorher als Tippfehler für „Hypertonie“ durch
+- Ein zu langer Titel oder ein Nullzeichen im Steckbrief eines Stapels hält den übrigen Import nicht mehr auf
+- Nach einer Stapelrunde stehen fällige und neue Karten getrennt da statt zusammen unter „Heute noch dran“
+- Stapel zählen nicht mehr in die Trefferquote unter „Fortschritt“
+- Paketdateien dürfen als „UTF-8 mit BOM“ gespeichert sein, wie es manche Windows-Programme tun
+
+## 1.2.0 – 2026-12-28
+
+Frei lernen, unter „Wörter“ gibt es jetzt vier Bereiche:
+- **Entdecken:** alle Wörter des Kurses nach Niveau, Thema und Wortart stöbern, bis zu 20 merken oder gleich lernen
+- **Formen:** Verbformen je Zeit trainieren, mit den eigenen oder allen Verben. Jede Kombination aus Verb und Zeit wächst
+  vom Setzling zum Baum
+- **Stapel:** Karten zu beliebigen Themen als Inhaltspaket (Frage und Antwort, Lückentext, Auswahl). Vorlage in
+  `packages/_vorlage`, Aufbau in `packages/README.md`. Ein kaputter Stapel hält weder den Kurs noch andere Stapel auf
+- „Heute“ weist auf fällige Formen und Karten hin; die Tagessitzung bleibt unverändert
+- Datenbank-Backups (`*.sql`, `*.dump`) ignoriert Git jetzt
+
 ## 1.1.1 – 2026-12-28
 
 Korrekturen nach dem Review von Aufgabe 18:

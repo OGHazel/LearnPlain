@@ -15,3 +15,7 @@ reports/
 
 # erzeugt von tsc (inkrementell), ändert sich bei jeder Typprüfung
 *.tsbuildinfo
+
+# Datenbank-Backups: enthalten Lernstand, E-Mail-Adressen und Passwort-Hashes
+*.sql
+*.dump

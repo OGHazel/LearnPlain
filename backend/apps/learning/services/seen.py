@@ -35,6 +35,20 @@ def tap(user, form: str) -> dict:
     return {"word": {"id": wid, "es": catalog.words()[wid]["es"]}, "new": new}
 
 
+@transaction.atomic
+def remember(user, ids) -> dict:
+    """Selbst ausgesuchte Wörter merken: neue ab morgen in der Wiederholung, der Lernstand der anderen bleibt."""
+    ids = list(dict.fromkeys(ids))
+    if unknown := [i for i in ids if i not in catalog.words()]:
+        raise ValueError(f"Unbekanntes Wort: {unknown[0]}")
+    added = 0
+    for wid in ids:
+        added += not _cards(user, wid).exists()
+        reviews.add_new(user, "word", wid, reviews.RECOGNIZE, clock.day_offset(1))
+        reviews.add_new(user, "word", wid, reviews.PRODUCE, clock.day_offset(2))
+    return {"added": added, "known": len(ids) - added}
+
+
 def practiced(user, text: str, skip=()) -> int:
     """Selbst richtig geschriebene Wörter, die noch nicht im Heft stehen, als geübt anlegen."""
     ids = [i for i in catalog.word_ids(text) if i not in skip]

@@ -16,7 +16,17 @@ def start(request, data: StartIn | None = None):
     data = data or StartIn()
     try:
         return sessions.public(
-            sessions.start(request.user, data.kind, data.scenario, data.code, data.speak, data.lesson)
+            sessions.start(
+                request.user,
+                data.kind,
+                data.scenario,
+                data.code,
+                data.speak,
+                data.lesson,
+                data.words,
+                data.scope,
+                data.deck,
+            )
         )
     except LookupError as ex:
         raise HttpError(404, "Nicht gefunden.") from ex

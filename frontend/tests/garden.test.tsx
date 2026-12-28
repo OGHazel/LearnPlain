@@ -40,7 +40,7 @@ it("leerer Garten zeigt nichts", () => {
 });
 
 const today = (more: number, done = false) => vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({
-  needs_placement: false, day_no: 3, done, due_tomorrow: 12, scenario: null, week: { goal: 5, count: 0, days: [] },
+  needs_placement: false, day_no: 3, done, due_tomorrow: 12, scenario: null, free: { forms: 0, decks: 0 }, week: { goal: 5, count: 0, days: [] },
   plan: { kind: "lesson", label: "Neu", due: 14, due_words: 12, more_words: more, new_words: 5, chapters: ["warm"], lesson: null },
 }))));
 

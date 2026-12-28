@@ -1,7 +1,8 @@
 "use client";
 // Sitzungs-Player: Kapitel oben, eine Aufgabe nach der anderen, am Ende das Ergebnis.
 import type { ComponentType } from "react";
-import { useLearnSession } from "@/controllers/useLearnSession";
+import { deckHref, formsHref } from "@/controllers/useFree";
+import { homeOf, useLearnSession } from "@/controllers/useLearnSession";
 import { learnHref } from "@/controllers/useScenarios";
 import { CHAPTERS, ERROR_CODES, words } from "@/models";
 import type { SessionKind } from "@/models";
@@ -10,6 +11,7 @@ import ChoiceTask from "./ChoiceTask";
 import OrderTask from "./OrderTask";
 import type { TaskProps } from "./parts";
 import { FlipTask, IntroTask, NoticeTask, ReadTask, TheoryTask } from "./SimpleTasks";
+import QaTask from "./QaTask";
 import RoleTask from "./RoleTask";
 import SpeakTask, { DictTask } from "./SpeakTask";
 import TextTask from "./TextTask";
@@ -20,11 +22,13 @@ const LABELS: Record<string, string> = {
   write: "Schreiben", review: "Wiederholung", vintro: "Neue Wörter", vmc: "Wort erkennen", vflip: "Wort erkennen",
   vtype: "Wort eintippen", vsyn: "Synonym", role: "Rollenspiel",
   parrot: "Nachsprechen", pair: "Minimalpaar", vsay: "Wort sagen", dict: "Diktat",
+  form: "Verbform", qa: "Frage", cloze: "Lücke füllen", pick: "Auswahl",
 };
 const VIEWS: Record<string, ComponentType<TaskProps & { kind: string }>> = {
   theory: TheoryTask, notice: NoticeTask, choice: ChoiceTask, vmc: ChoiceTask, type: TextTask, review: TextTask,
   vtype: TextTask, vsyn: TextTask, order: OrderTask, read: ReadTask, write: WriteTask, vintro: IntroTask, vflip: FlipTask,
   role: RoleTask, parrot: SpeakTask, pair: SpeakTask, vsay: SpeakTask, dict: DictTask,
+  form: TextTask, qa: QaTask, cloze: TextTask, pick: ChoiceTask,
 };
 
 type RepeatProps = { offer: ReturnType<typeof useLearnSession>["offer"]; decide: (yes: boolean) => void; note: string };
@@ -47,14 +51,14 @@ function RepeatSheet({ offer, decide, note }: RepeatProps) {
   );
 }
 
-const KINDS: SessionKind[] = ["daily", "scenario", "prep", "repair", "pick", "words", "rule", "relearn"];
-const FROM_PROGRESS: SessionKind[] = ["repair", "rule", "relearn"];   // dort gestartet, dorthin zurück
+const KINDS: SessionKind[] = ["daily", "scenario", "prep", "repair", "pick", "words", "rule", "relearn", "learn", "forms", "deck"];
 
-export default function LearnView({ art = "daily", scenario = "", code = "", lektion = "" }:
-  { art?: string; scenario?: string; code?: string; lektion?: string }) {
+export default function LearnView({ art = "daily", scenario = "", code = "", lektion = "", verben = "", stapel = "" }:
+  { art?: string; scenario?: string; code?: string; lektion?: string; verben?: string; stapel?: string }) {
   const kind = KINDS.includes(art as SessionKind) ? (art as SessionKind) : "daily";
   const s = useLearnSession(kind, kind === "scenario" || kind === "prep" ? scenario.slice(0, 24) : "",
-                            kind === "repair" ? code.slice(0, 8) : "", ["pick", "rule", "relearn"].includes(kind) ? lektion.slice(0, 16) : "");
+                            ["repair", "forms"].includes(kind) ? code.slice(0, 8) : "", ["pick", "rule", "relearn"].includes(kind) ? lektion.slice(0, 16) : "",
+                            verben, kind === "deck" ? stapel.slice(0, 40) : "");
   if (s.error && !s.session) return <main><Failed message={s.error} retry={s.reload} /></main>;
   if (!s.session) return <main><Loading /></main>;
   if (s.result?.entry) {
@@ -103,6 +107,33 @@ export default function LearnView({ art = "daily", scenario = "", code = "", lek
       </main>
     );
   }
+  if (s.result && s.session.kind === "learn") {
+    return (
+      <main>
+        <div className="done-hero" aria-hidden>🌱</div>
+        <h1 className="center">Eingepflanzt!</h1>
+        <p className="center">Deine Wörter stehen im Heft und kommen ab morgen in der Wiederholung wieder.</p>
+        <a className="primary" href="/woerter/entdecken" style={{ textAlign: "center" }}>Weitere Wörter entdecken</a>
+        <a className="secondary" href="/woerter" style={{ textAlign: "center" }}>Zu meinem Heft</a>
+      </main>
+    );
+  }
+  if (s.result && (s.session.kind === "forms" || s.session.kind === "deck")) {
+    const forms = s.session.kind === "forms", left = s.result.left ?? 0, fresh = s.result.new ?? 0;
+    const more = left > 0 || fresh > 0 || (forms && !!code);
+    const again = forms ? formsHref(code, verben) : deckHref(stapel);
+    return (
+      <main>
+        <div className="done-hero" aria-hidden>{left ? "💧" : "🌳"}</div>
+        <h1 className="center">{left ? "Runde geschafft!" : "Alles gegossen!"}</h1>
+        <p className="center muted">{s.session.deck?.title ? `${s.session.deck.title} · ` : ""}{s.result.pct} % richtig</p>
+        {left > 0 && <p className="center">Heute noch dran: <b>{left}</b></p>}
+        {fresh > 0 && <p className="center muted">Und {fresh === 1 ? "eine neue Karte" : `${fresh} neue Karten`}, wenn du magst.</p>}
+        {more && <a className="primary" href={again} style={{ textAlign: "center" }}>{left ? "💧 Nächste Runde" : forms ? "🌱 Weitere Verben" : "🌱 Neue Karten lernen"}</a>}
+        <a className={more ? "secondary" : "primary"} href={homeOf(kind)} style={{ textAlign: "center" }}>{forms ? "Zu den Formen" : "Zu den Stapeln"}</a>
+      </main>
+    );
+  }
   if (s.result) {
     const r = s.result;
     return (
@@ -123,7 +154,7 @@ export default function LearnView({ art = "daily", scenario = "", code = "", lek
         {r.top_error && <div className="card">🔧 Häufigster Fehler heute: <b>{r.top_error.code} · {ERROR_CODES[r.top_error.code] ?? r.top_error.label}</b> ({r.top_error.count}×)</div>}
         {r.consolidate && <p>Morgen festigen wir diese Lektion noch einmal, bevor Neues kommt.</p>}
         <RepeatSheet offer={s.offer} decide={s.decide} note={s.repeatNote} />
-        {FROM_PROGRESS.includes(kind)
+        {homeOf(kind) === "/fortschritt"
           ? <a className={r.repair && !r.repair.done ? "secondary" : "primary"} href="/fortschritt" style={{ textAlign: "center" }}>Zum Fortschritt</a>
           : <a className="primary" href="/" style={{ textAlign: "center" }}>Fertig</a>}
       </main>
@@ -137,7 +168,7 @@ export default function LearnView({ art = "daily", scenario = "", code = "", lek
   return (
     <main>
       <div className="topbar">
-        <a className="x" href={kind === "words" ? "/woerter" : FROM_PROGRESS.includes(kind) ? "/fortschritt" : "/"} aria-label="Pause – später weitermachen">✕</a>
+        <a className="x" href={homeOf(kind)} aria-label="Pause – später weitermachen">✕</a>
         <div className="dots">{session.chapters.map((c, k) => <span key={c} className={`dot ${c === nowCh ? "now" : k < idx ? "past" : ""}`}>
           {CHAPTERS[c].e}{c === nowCh ? ` ${CHAPTERS[c].n}` : ""}</span>)}</div>
       </div>

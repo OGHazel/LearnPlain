@@ -10,7 +10,14 @@ import { speechWay, type SpeechWay } from "./useSpeaking";
 
 const AUTO_NEXT_MS = 900;
 
-export function useLearnSession(kind: SessionKind = "daily", scenario = "", code = "", lesson = "") {
+// Wo eine Runde herkommt: dorthin führen ✕, „Fertig“ und der Hinweis, dass nichts mehr dran ist
+const HOME: Partial<Record<SessionKind, string>> = {
+  words: "/woerter", learn: "/woerter/entdecken", forms: "/woerter/formen", deck: "/woerter/stapel",
+  repair: "/fortschritt", rule: "/fortschritt", relearn: "/fortschritt",
+};
+export const homeOf = (kind: SessionKind) => HOME[kind] ?? "/";
+
+export function useLearnSession(kind: SessionKind = "daily", scenario = "", code = "", lesson = "", scope = "", deck = "") {
   const [session, setSession] = useState<LearnSessionData | null>(null);
   const [last, setLast] = useState<AnswerResult | null>(null);
   const [result, setResult] = useState<SessionResult | null>(null);
@@ -21,21 +28,24 @@ export function useLearnSession(kind: SessionKind = "daily", scenario = "", code
   const [offer, setOffer] = useState<RepeatOffer | null>(null);
   const [repeatNote, setRepeatNote] = useState("");
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const ending = useRef<SessionResult | null>(null);   // Ergebnis, das noch wartet, bis die letzte Erklärung gelesen ist
   const advance = useRef(0);   // zählt Weiterschalten; ein spät fertiger Satz schaltet nicht doppelt weiter
 
   const load = useCallback(() => {
     setError("");
-    speechWay().then(w => { setWay(w); return learning.startSession(kind, scenario, code, w !== "none", lesson); }).then(setSession).catch(e => {
-      if (e.status === 409) { window.location.href = kind === "words" ? "/woerter" : ["repair", "rule", "relearn"].includes(kind) ? "/fortschritt" : "/"; return; }
+    speechWay().then(w => { setWay(w);
+      return learning.startSession(kind, { scenario, code, speak: w !== "none", lesson, scope: scope === "all" ? "all" : "mine", deck }); }).then(setSession).catch(e => {
+      if (e.status === 409) { window.location.href = homeOf(kind); return; }
       setError(e.message);
     });
-  }, [kind, scenario, code, lesson]);
+  }, [kind, scenario, code, lesson, scope, deck]);
   useEffect(() => { load(); return () => { if (timer.current) clearTimeout(timer.current); }; }, [load]);
 
   const cont = useCallback(async () => {
     if (!session) return;
     if (timer.current) { clearTimeout(timer.current); timer.current = null; }
     advance.current++;
+    if (ending.current) { setResult(ending.current); return; }
     try { setSession(await learning.getSession(session.id)); setLast(null); }
     catch (e: any) { setError(e.message); }
   }, [session]);
@@ -48,9 +58,10 @@ export function useLearnSession(kind: SessionKind = "daily", scenario = "", code
                                       : await learning.answer(session.id, session.pos, value);
       setLast(r);
       if (r.offer) setOffer(r.offer);
-      if (r.finished) setResult(r.result);
+      const read = !!r.feedback?.plain && task?.type !== "qa";
+      if (r.finished) { if (read) ending.current = r.result; else setResult(r.result); }
       const say = r.feedback?.say && autoplay() ? r.feedback.say : "";
-      if (!r.finished && r.done && r.ok !== false) {
+      if (!r.finished && r.done && r.ok !== false && !read) {
         if (task?.type === "role" && autoplay()) {   // Schlusssatz des Gegenübers erst ausklingen lassen
           const mine = advance.current;
           setTimeout(() => learning.whenQuiet().then(() => { if (advance.current === mine) cont(); }), 300);

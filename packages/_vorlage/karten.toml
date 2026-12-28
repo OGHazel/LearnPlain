@@ -1,0 +1,28 @@
+# Je Karte ein Abschnitt [[cards]]. Pflicht: id, type, q, a, source. Freiwillig: why (Erklärung nach der Antwort).
+# Die id einer Karte nie ändern: Daran hängt der Lernstand.
+
+# qa: Frage lesen, Antwort aufdecken, selbst einschätzen. Gut für alles, was man in eigenen Worten sagt.
+[[cards]]
+id = "beispiel-frage"
+type = "qa"
+q = "Warum wachsen die Abstände zwischen den Wiederholungen?"
+a = "Weil jede erfolgreiche Erinnerung das Vergessen verlangsamt."
+why = "Wiederholt wird kurz bevor man es vergisst, nicht jeden Tag."
+source = "Beispiel, bitte ersetzen"
+
+# cloze: Lücke ___ ausfüllen. Mehrere richtige Antworten als Liste. Bei kleinen Tippfehlern gibt es einen zweiten Versuch.
+[[cards]]
+id = "beispiel-luecke"
+type = "cloze"
+q = "Die kleinste Stufe im Wortgarten heißt ___."
+a = ["Setzling", "Sämling"]
+source = "Beispiel, bitte ersetzen"
+
+# choice: a ist richtig, wrong sind 1 bis 5 falsche Antworten. Die App mischt sie.
+[[cards]]
+id = "beispiel-auswahl"
+type = "choice"
+q = "Wie viele neue Karten zeigt eine Runde höchstens?"
+a = "10"
+wrong = ["5", "20"]
+source = "Beispiel, bitte ersetzen"

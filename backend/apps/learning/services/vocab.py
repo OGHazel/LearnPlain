@@ -105,6 +105,15 @@ def states(user, ids=None) -> dict[str, dict]:
     return per
 
 
+def _entry(w: dict, skills: dict) -> dict:
+    """Wort mit Gedächtnisstand, wie es Vokabelheft und Stöbern zeigen."""
+    return {
+        **{k: w[k] for k in ("id", "es", "de", "wt", "emoji")},
+        "recognize": skills.get(reviews.RECOGNIZE),
+        "produce": skills.get(reviews.PRODUCE),
+    }
+
+
 def notebook(user, wt: str | None = None, q: str | None = None) -> list[dict]:
     """Eigene Wörter mit Gedächtnisstand je Fähigkeit (Erkennen, Sagen)."""
     words = catalog.words()
@@ -115,18 +124,39 @@ def notebook(user, wt: str | None = None, q: str | None = None) -> list[dict]:
         w = words.get(wid)
         if not w or (wt and w["wt"] != wt) or (allowed is not None and wid not in allowed):
             continue
-        out.append(
-            {
-                "id": wid,
-                "es": w["es"],
-                "de": w["de"],
-                "wt": w["wt"],
-                "emoji": w["emoji"],
-                "recognize": skills.get(reviews.RECOGNIZE),
-                "produce": skills.get(reviews.PRODUCE),
-            }
-        )
+        out.append(_entry(w, skills))
     return sorted(out, key=lambda x: x["es"].split(" ")[-1])
+
+
+PAGE = 50  # Wörter je Seite beim Stöbern
+
+
+def discover(user, *, level="", cluster="", wt="", q="", new=False, offset=0) -> dict:
+    """Alle Wörter des Kurses zum Stöbern, in Kursreihenfolge; Suche auch nach Formen und deutscher Bedeutung."""
+    words = catalog.words()
+    levels = {c["id"]: c["level"] for c in catalog.clusters()}
+    seq = {cid: n for n, cid in enumerate(levels)}
+    found = set(catalog.search(q, limit=500)) if q else None
+    known = known_ids(user) if new else set()
+    needle = q.strip().lower()
+
+    def fits(w: dict) -> bool:
+        return (
+            (not level or levels.get(w["cluster_id"]) == level)
+            and (not cluster or w["cluster_id"] == cluster)
+            and (not wt or w["wt"] == wt)
+            and w["id"] not in known
+            and (found is None or w["id"] in found or any(needle in de.lower() for de in w["de"]))
+        )
+
+    hits = sorted((w for w in words.values() if fits(w)), key=lambda w: (seq.get(w["cluster_id"], 99), w["order"]))
+    page = hits[offset : offset + PAGE]
+    per = states(user, [w["id"] for w in page])
+    return {
+        "total": len(hits),
+        "page": PAGE,
+        "items": [{**_entry(w, per.get(w["id"], {})), "cluster": w["cluster_id"]} for w in page],
+    }
 
 
 def top_codes(user, days: int = 14, n: int = 2) -> list[str]:

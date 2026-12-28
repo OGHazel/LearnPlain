@@ -9,6 +9,7 @@ from django.db import transaction
 
 from ..models import (
     Cluster,
+    Deck,
     ContentImport,
     GameSlot,
     GameType,
@@ -20,7 +21,7 @@ from ..models import (
     Text,
     Word,
 )
-from . import catalog, course_check, packages
+from . import catalog, course_check, decks, packages
 from .course_check import read as _read
 
 WORD_FIELDS = {"id", "es", "de", "wt", "g", "kind", "scen", "ex", "ff", "mn", "e", "cl", "lvl"}
@@ -54,9 +55,27 @@ def _word(w: dict, cid: str, order: int, forms: dict) -> Word:
 
 
 def import_packages(root: Path, warn=print) -> dict:
-    """Alle Pakete unter root prüfen und den Kurs importieren."""
+    """Kurs und Lernstapel importieren. Ohne heilen Kurs passiert nichts; ein kaputter Stapel wird übersprungen
+    und behält seinen bisherigen Stand."""
     p = packages.course(root)
-    return import_all(p.path, warn, {"package": p.id, "package_version": p.version})
+    found, errors = packages.scan(root)
+    problems = [str(ex) for ex in errors]
+    with transaction.atomic():
+        ready = []
+        for d in (x for x in found if x.kind == "deck"):
+            try:
+                ready.append((d, decks.load(d)))
+            except packages.PackageError as ex:
+                problems.append(str(ex))
+        info = {"package": p.id, "package_version": p.version, "decks": len(ready), "skipped": problems}
+        stats = import_all(p.path, warn, info)
+        for order, (d, cards) in enumerate(ready):
+            decks.save(d, cards, order)
+        if not errors:  # bei kaputtem Steckbrief ist unklar, welcher Stapel gemeint ist: lieber nichts löschen
+            Deck.objects.exclude(id__in=[x.id for x in found if x.kind == "deck"]).delete()
+    for text in problems:
+        warn(f"Übersprungen: {text}")
+    return stats
 
 
 @transaction.atomic

@@ -6,7 +6,7 @@ from typing import Any
 from apps.content.services import catalog
 
 from ..models import DayLog, LearnerProfile, LearnSession, LessonState
-from . import clock, garden, scenarios, vocab
+from . import clock, decks, garden, scenarios, verb_forms, vocab
 
 DAILY = ("lesson", "consolidate", "review", "check")  # Tagessitzung: höchstens eine pro Tag
 MAX_DUE_FOR_NEW = 45  # mehr fällige Karten: heute kein neuer Stoff …
@@ -134,4 +134,8 @@ def today(user) -> dict:
         "plan": plan(user, profile),
         "due_tomorrow": garden.due_tomorrow(user),
         "scenario": scenarios.current(user),
+        "free": {
+            "forms": verb_forms.count_due(user),
+            "decks": decks.count_due(user),
+        },  # frei Gelerntes, das wieder dran ist
     }

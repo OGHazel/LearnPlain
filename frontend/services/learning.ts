@@ -1,4 +1,4 @@
-import type { AnswerResult, Garden, LookupResult, Simulation, SpeedResult, SpeedRound, TapResult, WordDetail, ScenarioDetail, ScenarioSummary, SessionKind, LearnSessionData, LessonStatus, PlacementMode, PlacementNext, PlacementResult, Today, VocabEntry, WordCard } from "@/models";
+import type { AnswerResult, DecksOverview, DiscoverPage, FormsOverview, Garden, LookupResult, Simulation, SpeedResult, SpeedRound, TapResult, WordDetail, ScenarioDetail, ScenarioSummary, SessionKind, LearnSessionData, LessonStatus, PlacementMode, PlacementNext, PlacementResult, Today, VocabEntry, WordCard } from "@/models";
 import { request } from "./http";
 import { tempo } from "./tempo";
 
@@ -9,8 +9,9 @@ export const placementNext = (mode: PlacementMode, answers: Record<string, numbe
 export const place = (mode: PlacementMode, answers: Record<string, number | null>) =>
   request<PlacementResult>("/learning/placement", { method: "POST", body: { mode, answers } });
 export const repeatLesson = (id: string) => request<{ next: string | null }>(`/learning/lessons/${id}/repeat`, { method: "POST" });
-export const startSession = (kind: SessionKind = "daily", scenario = "", code = "", speak = false, lesson = "") =>
-  request<LearnSessionData>("/learning/sessions", { method: "POST", body: { kind, scenario, code, speak, lesson } });
+export type StartOptions = { scenario?: string; code?: string; speak?: boolean; lesson?: string; words?: string[]; scope?: string; deck?: string };
+export const startSession = (kind: SessionKind = "daily", options: StartOptions = {}) =>
+  request<LearnSessionData>("/learning/sessions", { method: "POST", body: { kind, ...options } });
 export function answerSpeech(id: number, index: number, wav: Blob) {
   const f = new FormData();
   f.append("index", String(index));
@@ -30,6 +31,16 @@ export function vocab(params: { wt?: string; q?: string }) {
   const qs = new URLSearchParams(Object.entries(params).filter(([, v]) => v) as [string, string][]).toString();
   return request<VocabEntry[]>(`/learning/vocab${qs ? `?${qs}` : ""}`);
 }
+export function discover(p: { level: string; cluster: string; wt: string; q: string; fresh: boolean; offset: number }) {
+  const { fresh, offset, ...text } = p;
+  const qs = new URLSearchParams(Object.entries(text).filter(([, v]) => v));
+  if (fresh) qs.set("new", "true");
+  if (offset) qs.set("offset", String(offset));
+  return request<DiscoverPage>(`/learning/discover?${qs}`);
+}
+export const rememberWords = (words: string[]) => request<{ added: number; known: number }>("/learning/vocab", { method: "POST", body: { words } });
+export const forms = () => request<FormsOverview>("/learning/forms");
+export const decks = () => request<DecksOverview>("/learning/decks");
 export const garden = () => request<Garden>("/learning/garden");
 export const searchWords = (q: string) => request<WordCard[]>(`/content/words?q=${encodeURIComponent(q)}`);
 

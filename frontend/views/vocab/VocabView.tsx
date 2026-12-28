@@ -5,6 +5,7 @@ import { WT_NAMES } from "@/models";
 import { Art } from "@/views/layout/Rich";
 import TabBar from "@/views/layout/TabBar";
 import GardenCard from "@/views/vocab/GardenCard";
+import VocabTabs from "@/views/vocab/VocabTabs";
 import WordCard from "@/views/vocab/WordCard";
 import { Failed, Loading } from "@/views/layout/Status";
 
@@ -16,6 +17,7 @@ export default function VocabView() {
     <>
       <main>
         <h1>Wörter</h1>
+        <VocabTabs active="/woerter" />
         {v.gardenError && <Failed message={v.gardenError} retry={v.loadGarden} />}
         {v.garden && !v.q && <GardenCard g={v.garden} />}
         <input type="search" placeholder="Suchen – auch „tengo“ oder „mesas“" aria-label="Wörter suchen" lang="es"
@@ -26,7 +28,7 @@ export default function VocabView() {
         <p className="muted small">👁 erkennen · 🗣 selbst sagen · 🌱 neu → 🌿 → 🌳 → 🌲 sitzt · Wort antippen zeigt alle Formen</p>
         {v.cardError && <div className="error" role="alert">{v.cardError}</div>}
         {v.error ? <Failed message={v.error} retry={v.retry} /> : !v.items ? <Loading /> : v.items.length === 0
-          ? <p className="muted">{v.q || v.wt ? "Nicht in deinem Vokabelheft – vielleicht kommt das Wort noch." : "Noch keine Wörter – starte deine erste Sitzung unter „Heute“."}</p>
+          ? <p className="muted">{v.q || v.wt ? "Nicht in deinem Vokabelheft – vielleicht kommt das Wort noch." : "Noch keine Wörter – starte deine erste Sitzung unter „Heute“ oder such dir unter „Entdecken“ welche aus."}</p>
           : <div className="card">{v.items.map(w => (
             <div key={w.id} className="vocab-row">
               <span aria-hidden style={{ fontSize: 22 }}>{w.emoji}</span>

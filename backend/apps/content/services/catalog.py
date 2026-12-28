@@ -12,7 +12,7 @@ from typing import Any
 
 from django.conf import settings
 
-from ..models import Cluster, ContentImport, GameSlot, Lesson, PlacementItem, Puzzle, Scenario, SpeechSet, Word
+from ..models import Cluster, ContentImport, Deck, GameSlot, Lesson, PlacementItem, Puzzle, Scenario, SpeechSet, Word
 from .audio import spoken
 
 
@@ -36,6 +36,7 @@ def invalidate() -> None:
     _speech.cache_clear()
     _forms.cache_clear()
     _forms_plain.cache_clear()
+    _decks.cache_clear()
 
 
 @lru_cache(maxsize=4)
@@ -199,6 +200,28 @@ def need_scenario(sid: str) -> dict:
     if sc is None:
         raise LookupError(f"Szenario {sid} gibt es nicht (mehr)")
     return sc
+
+
+@lru_cache(maxsize=4)
+def _decks(ver: int) -> dict:
+    return {
+        d.id: {
+            **{k: getattr(d, k) for k in ("id", "title", "license", "authors")},
+            "cards": {c.id: {**c.data, "id": c.id, "type": c.type} for c in d.cards.all()},
+        }
+        for d in Deck.objects.prefetch_related("cards")
+    }
+
+
+def decks() -> dict:
+    """Lernstapel nach id, jeweils mit allen Karten in ihrer Reihenfolge."""
+    return _decks(version())
+
+
+def import_problems() -> list[str]:
+    """Pakete, die der letzte Import übersprungen hat, mit Grund."""
+    row = ContentImport.objects.order_by("-id").values_list("stats", flat=True).first()
+    return (row or {}).get("skipped", [])
 
 
 def placement() -> list:
